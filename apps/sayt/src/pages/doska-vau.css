@@ -1588,9 +1588,9 @@ html.bayram .jl-doska .ds-pod strong {
   font: 700 13px / 1.1 var(--f-oyin);
 }
 /* o'yinchi transporti javob ranglarida (qizil, ko'k, sariq, yashil) bo'lmaydi: binafsha, feruza, pushti, kulrang */
-.ts-r0 img { filter: hue-rotate(270deg) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
-.ts-r1 img { filter: hue-rotate(178deg) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
-.ts-r2 img { filter: hue-rotate(318deg) brightness(1.25) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r0 img { filter: hue-rotate(calc(270deg - var(--baza, 0deg))) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r1 img { filter: hue-rotate(calc(178deg - var(--baza, 0deg))) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
+.ts-r2 img { filter: hue-rotate(calc(318deg - var(--baza, 0deg))) brightness(1.25) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
 .ts-r3 img { filter: grayscale(1) brightness(1.15) drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }
 .ts-u--men b {
   background: #ffd43b;
@@ -1643,3 +1643,22 @@ html.bayram .jl-doska .ds-pod strong {
   flex-direction: row;
   min-height: 76px;
 }
+/* 17.12 (Sultan 8 karta, 1B): doskadagi ishtirokchilar poygasida transport javob ranglarida emas — telefondagi bilan bir xil */
+.ip-ulov img.ip-r0 { filter: hue-rotate(calc(270deg - var(--baza, 0deg))); }
+.ip-ulov img.ip-r1 { filter: hue-rotate(calc(178deg - var(--baza, 0deg))); }
+.ip-ulov img.ip-r2 { filter: hue-rotate(calc(318deg - var(--baza, 0deg))) brightness(1.25); }
+.ip-ulov img.ip-r3 { filter: grayscale(1) brightness(1.15); }
+/* yangi transportlarda avatar o'rni: samolyot kabinasi, qayiqda o'tirgan, velosipedda haydovchi boshi, lokomotiv kabinasi */
+.ip--shar .ip-ulov,
+.ip--bulut .ip-ulov { height: clamp(48px, 8vh, 84px); }
+.ip--shar .ip-yuz,
+.ip--bulut .ip-yuz { left: 66%; top: 24%; width: auto; height: 34%; aspect-ratio: 1; }
+.ip--baliq .ip-yuz,
+.ip--sandiq .ip-yuz { left: 50%; top: 14%; height: 52%; aspect-ratio: 1; }
+.ip--urur .ip-yuz { left: 30%; top: 6%; height: 30%; aspect-ratio: 1; }
+.ip--poyezd .ip-yuz { left: 26%; top: 28%; height: 32%; aspect-ratio: 1; }
+.ip--shar .ip-ulov img { animation: none; }
+.ip--baliq .ip-ulov,
+.ip--sandiq .ip-ulov { height: clamp(34px, 5.6vh, 60px); }
+.ip--urur .ip-ulov { height: clamp(56px, 9.5vh, 100px); }
+.ip--poyezd .ip-ulov { height: clamp(48px, 8vh, 86px); }

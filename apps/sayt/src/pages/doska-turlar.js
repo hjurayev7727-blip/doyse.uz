@@ -60,7 +60,7 @@ function tartib(q, tq) {
   const L = tq && q.to ? q.to : q.o || [];
   return h(
     'div.ds-tr',
-    L.map((v, j) => h('div.ds-tr__q', { class: 'o-k' + (j % 4), style: { '--d': String(j) } }, h('b', tq ? String(j + 1) : shakl(j)), h('span', v))),
+    L.map((v, j) => h('div.ds-tr__q', { class: 'o-k' + (j % 4), style: { '--d': String(j) } }, h('b', tq ? String(j + 1) : String.fromCharCode(65 + j)), h('span', v))),
     tq ? natijaQator(tq) : null,
   );
 }

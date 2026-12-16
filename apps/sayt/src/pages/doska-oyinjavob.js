@@ -4,7 +4,6 @@
 // Harakat savol vaqtiga bog'langan (CSS: --jami, --otgan), kech ochilgan doska ham to'g'ri joydan davom etadi.
 import './doska-oyinjavob.css';
 import { h } from '../core/dom.js';
-import { shakl } from '../oyin/shakl.js';
 import { savolTuri } from './doska-turlar.js';
 import { avatar, avatarRang } from './doska-sahna.js';
 
@@ -40,7 +39,7 @@ export function oyinJavob(s, k) {
   const n = q.o.length;
   // oz — javob matni rasm ICHIDA turadigan o'yinlar (16.12, Sultan 3-karta: «doskada B»): yozuvni rasm o'ramiga qo'yadi
   const el = (j, v, ichi, oz) => {
-    const yoz = h('div.oj-yozuv', shakl(j), h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null);
+    const yoz = h('div.oj-yozuv', h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null);
     return h(
       'div.oj-el',
       { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : '') + (String(v).length > 40 ? ' oj-el--uzun' : String(v).length > 14 ? ' oj-el--orta' : ''), style: { '--j': String(j) } },
@@ -52,11 +51,11 @@ export function oyinJavob(s, k) {
     // 16.12 (Sultan: «baliq, shar, poyezd mashinalardek real»): Gemini 3D sharlar, javob shar ichidagi oq doirada
     shar: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-shar', img('shar-' + (j % 4)), y))),
     // 16.12 (Sultan kartalari 3-4): Gemini 3D mashinalar, eshikdagi oq doirada variant shakli; trek foni — tribuna va asfalt
-    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', h('img', { src: RASM + 'mashina-' + (j % 4) + '.webp', alt: '', draggable: false }), shakl(j))))), h('i.oj-marra')],
+    yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', h('img', { src: RASM + 'mashina-' + (j % 4) + '.webp', alt: '', draggable: false }))))), h('i.oj-marra')],
     // 16.12 (kartalar 1-2, 14): javob matni bulut ichida, Gemini 3D samolyot; samolyot izi — o'yin ichidagi taymer
     bulut: () => [h('i.oj-osmon-iz'), h('img.oj-samolyot', { src: RASM + 'samolyot.webp', alt: '', draggable: false }), q.o.map((v, j) => el(j, v, null))],
     // vagon ochiq: javob taxtasi — vagondagi yuk, belgi vagon yonidagi oq panelda; tunnel — fon rasmining o'zi (niqob bilan oldinga chiqadi)
-    poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', img('lokomotiv', '.oj-lokomotiv'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-vagon', y, img('vagon-' + (j % 4)), h('i.oj-vagon-belgi', shakl(j))))))],
+    poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', img('lokomotiv', '.oj-lokomotiv'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-vagon', y, img('vagon-' + (j % 4))))))],
     baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-baliq', img('baliq-' + (j % 4)), y)))],
     // 16.12 (Sultan: «Oltin, Qal'a, Labirint, Ur-ur ham real»): Gemini 3D rasmlar, javob rasmdagi oq taxtada
     // Ur-ur: ko'rsichqonlar taxta ko'taradi; ochilganda bolg'a to'g'risini uradi, xatolari iniga kiradi
@@ -84,24 +83,20 @@ export const telefonOyin = k => (oyinJavobli(k) ? '.oj-tel.oj-tel--' + ICHI[k] :
 /* 16.12 (Sultan: «poygada ishtirokchilarni ham shunaqa qilish — raqobat kuchayadi»):
    javob ochilgach pastdan ishtirokchilar poygasi chiqadi — har o'yinchi o'z mashinasi (samolyotda — samolyoti) bilan,
    avvalgi joyidan yangi joyiga haydaydi. Yetakchi marraga savollar ulushicha yaqinlashadi: oxirgi savolda — marrada. */
-const ULOV = {
-  yolak: i => RASM + 'mashina-' + (i % 4) + '.webp',
-  bulut: () => RASM + 'samolyot.webp',
-  // 16.12 (8 karta, 5A): sharlar, baliqlar, poyezdda — o'yinning o'z Gemini rasmi, oq doira/panelda o'yinchi avatari
-  shar: i => RASM + 'shar-' + (i % 4) + '.webp',
-  baliq: i => RASM + 'baliq-' + (i % 4) + '.webp',
-  poyezd: i => RASM + 'vagon-' + (i % 4) + '.webp',
-  urur: i => RASM + 'korsichqon-' + (i % 4) + '.webp',
-  labirint: () => RASM + 'yuguruvchi.webp',
-  sandiq: i => RASM + 'sandiq-' + (i % 4) + '.webp',
-  qala: i => RASM + 'ritsar-' + (i % 4) + '.webp',
-};
+// 17.12 (Sultan 8 karta, 1B): o'yinchilar transporti javob rasmlaridan boshqa shaklda (o'yinga mos), rangi esa
+// javob ranglari (qizil, ko'k, sariq, yashil) emas — binafsha, feruza, pushti, kulrang (.ip-r0..3 / .ts-r0..3 filtri)
+// odam (yuguruvchi, ritsar) rangga bo'yalmaydi — yuzi ham bo'yalib qoladi; ritsarlar o'z rangli variantida qoladi
+const ULOV_RASM = { yolak: 'kart', bulut: 'samolyot', shar: 'samolyot', baliq: 'qayiq', poyezd: 'lokomotiv', urur: 'velosiped', labirint: 'yuguruvchi', sandiq: 'qayiq' };
+const ULOV = { ...Object.fromEntries(Object.entries(ULOV_RASM).map(([k, v]) => [k, () => RASM + v + '.webp'])), qala: i => RASM + 'ritsar-' + (i % 4) + '.webp' };
+// rasmning asl rangi (hue): filtr har rasmda bir xil yakuniy rangga olib keladi
+const ULOV_BAZA = { samolyot: 55, lokomotiv: 225 };
+const ulovRang = (k, r) => (k === 'labirint' || k === 'qala' ? null : { class: 'ip-r' + (r % 4), style: { '--baza': (ULOV_BAZA[ULOV_RASM[k]] || 0) + 'deg' } });
 // 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport emoji bilan chiziladi
 const BELGI_ULOV = { ustun: '🧗', panjara: '⭐', suzish: '🎈' };
 /** Mexanika kaliti → ishtirokchilar poygasi turi (o'yin ichidagi javobli o'yinlar o'z turida, qolganlari sahna joylashuvi bo'yicha). */
 export const ipTuri = (k, l) => ICHI[k] || l || 'oddiy';
 const ulovChiz = (k, n, r, orin) => {
-  if (ULOV[k]) return [h('img', { src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : k === 'bulut' ? null : h('i.ip-yuz', avatar(n))];
+  if (ULOV[k]) return [h('img', { ...ulovRang(k, r), src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : h('i.ip-yuz', avatar(n))];
   if (BELGI_ULOV[k]) return [h('i.ip-emoji', { 'aria-hidden': 'true' }, BELGI_ULOV[k]), avatar(n, 'ip-av-kichik')];
   return avatar(n);
 };
@@ -129,7 +124,7 @@ export function telefonSahna() {
       if (!x) {
         const band = [...bor.values()].map(z => z.r);
         const r = y.men ? 0 : [1, 2, 3].find(c => !band.includes(c));
-        x = { r, el: h('div.ts-u', { class: 'ts-r' + r + (y.men ? ' ts-u--men' : '') }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](0), alt: '', draggable: false })) };
+        x = { r, el: h('div.ts-u', { class: (ulovRang(t, r) ? 'ts-r' + r : '') + (y.men ? ' ts-u--men' : '') }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](r), alt: '', draggable: false, style: { '--baza': (ULOV_BAZA[ULOV_RASM[t]] || 0) + 'deg' } })) };
         bor.set(y.n, x);
         node.append(x.el);
       }

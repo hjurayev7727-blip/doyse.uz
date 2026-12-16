@@ -1253,6 +1253,19 @@ export async function doskaSahifa(kod, o = {}) {
     for (let f = 1; f >= 0.6 && k.offsetHeight > el.clientHeight * 0.34; f -= 0.08) m.style.setProperty('--sig', f.toFixed(2));
     const past = k.offsetTop + k.offsetHeight + 14;
     el.style.setProperty('--karta', past + 'px');
+    yozuvSigdir(el);
+  }
+  // 17.12 (Sultan 6-karta: «ikkalasi ham, qo'pol buzilmasin»): uzun javob avval sal kichrayadi (ko'pi bilan ~25%),
+  // shunda ham 3 qatordan oshsa — qog'oz (oq taxta) silliq cho'ziladi (.oj-yozuv--chozil), matn kesilmaydi
+  function yozuvSigdir(el) {
+    for (const s of el.querySelectorAll('.oj-el .oj-yozuv > span')) {
+      const cs = getComputedStyle(s);
+      const f0 = parseFloat(cs.fontSize);
+      const lh = parseFloat(cs.lineHeight) || f0 * 1.2;
+      let f = f0;
+      while (s.offsetHeight > (lh * f * 3) / f0 + 2 && f > f0 * 0.76) s.style.fontSize = (f -= 0.5) + 'px';
+      s.parentElement.classList.toggle('oj-yozuv--chozil', s.offsetHeight > (lh * f * 3) / f0 + 2);
+    }
   }
   // 15.12: uzun savol bir ekranga sig'masa avval sahna yashiriladi, keyin harflar oz-ozdan kichrayadi — variant hech qachon kesilmaydi
   function sigdir() {
