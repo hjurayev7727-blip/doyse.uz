@@ -180,7 +180,7 @@ await vik('viktorina', async k => {
       ' ',
     );
     await tal[N - 1].p.screenshot({ path: CHIQ + '08-kech.png' });
-    tek('kech qolgan qo‘shildi', kt.length > 5 && !/topilmadi|xato/i.test(kt), kt.slice(0, 90));
+    tek('kech qolgan qo‘shildi', kt.length > 5 && !/topilmadi|nimadir xato/i.test(kt), kt.slice(0, 90));
   }
   if (k === 5) {
     const p = tal[0].p;

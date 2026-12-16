@@ -68,6 +68,9 @@ const bot = ([tez, jim]) => {
     const b = [...document.querySelectorAll('.o-javoblar .o-jav:not(:disabled)')],
       q = document.querySelector('.o-savol__matn')?.textContent || '';
     const ov = [...document.querySelectorAll('.jl-ovoz button:not(:disabled)')];
+    // seminarda bir nechta kazus va ovoz bosqichi bor: bosqich tugagach bayroqlar qaytadan ochiladi
+    if (!document.querySelector('.jl-ovoz')) window.__kz = 0;
+    if (!document.querySelector('.jl-maydon textarea')) window.__och = 0;
     if (ov.length && !window.__kz) {
       window.__kz = 1;
       setTimeout(
