@@ -41,6 +41,11 @@ export const TUR = {
   jadval: [1, 15],
   yoqlama: [1, 15], // QR yo'qlama — kim ulansa ro'yxatda
   doska: [1, 30], // doska o'yini (g) — n ta savol
+  // 17.12 (ma'ruza vositalari): Siz sudyasiz (taymer + hukm), shartlar ro'yxati (bir nechtasini belgilash), qaror daraxti (bosqichli ovoz)
+  sudya: [1, 10],
+  shart: [1, 15],
+  daraxt: [1, 20],
+  turnir: [4, 20], // Duel turnir — n savol 4 bosqichga (guruh, chorak, yarim final, final)
 };
 export const DOSKA_G = [
   'omad',
@@ -95,14 +100,22 @@ export function cleanSg(L) {
       if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
       if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, ''); // metodika yoki Doyse kazusi
       if (t === 'video' && /^[A-Za-z0-9_-]{11}$/.test(String(x.yt || ''))) o.yt = String(x.yt);
+      if (t === 'video' && MP4_RE.test(String(x.mp4 || ''))) o.mp4 = String(x.mp4); // 17.12: yuklangan yoki saytdagi mp4
+      if (t === 'video' && x.mp4 && POSTER_RE.test(String(x.pos || ''))) o.pos = String(x.pos);
       if (ANS_T.includes(t)) Object.assign(o, cleanAnsSg(t, x));
       return o;
     })
     .filter(Boolean);
 }
 // 15.11: taqdimot (slaydlar: t — matn/rasm, q — tekshiruv savoli, p — PDF) va javob turlari; javob kalitlari (c, ok, it[].c) talabaga ko'rsatilmaydi (dosye stageView)
-export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'],
-  FILE_RE = /^\d{1,15}\/[a-z0-9]{12}\.(pdf|png|jpg|webp)$/,
+export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval', 'sudya', 'shart', 'daraxt'],
+  FILE_RE = /^\d{1,15}\/[a-z0-9]{12}\.(pdf|png|jpg|webp|mp4)$/,
+  // 17.12: video — ustoz yuklagan mp4 (/api/tq/...) yoki saytning o'z videosi (/video/..., /jazo/<dars>/v/...)
+  MP4_RE = /^(\d{1,15}\/[a-z0-9]{12}\.mp4|\/(video|jazo)\/[a-z0-9-]{1,40}(\/v)?\/[a-z0-9_-]{1,40}\.mp4)$/,
+  POSTER_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/(video|jazo)\/[a-z0-9-]{1,40}(\/v)?\/[a-z0-9_-]{1,40}\.(jpg|webp|png))$/,
+  RASM_RE = /^\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)$/,
+  // slayd rasmi: yuklangan fayl yoki saytdagi qolip rasmi
+  SL_IMG_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/rasm\/[a-z0-9_/-]{1,80}\.(png|jpg|webp))$/,
   SL_MAX = 30;
 const opts = (L, a, b, n) => {
   const o = (Array.isArray(L) ? L : [])
@@ -121,6 +134,9 @@ export const sents = t =>
     .map(x => x.trim())
     .filter(Boolean)
     .slice(0, 30); // matndan belgilash: gaplar
+// slayd turlari: t — matn/rasm (M12 ko'rinishi: rasm fon, bandlar birma-bir), q — savol, p — PDF,
+// 17.12 (ma'ruza vositalari): tl — vaqt chizig'i, fl — ag'dariladigan kartalar, tb — solishtirish jadvali, iq — modda matni (iqtibos)
+const SL_K = ['tl', 'fl', 'tb', 'iq'];
 function cleanSl(x) {
   const k = x?.k;
   if (k === 'q') {
@@ -131,8 +147,30 @@ function cleanSl(x) {
     return FILE_RE.test(String(x.f || '')) && String(x.f).endsWith('.pdf')
       ? { k, f: String(x.f), h: str(x.h, 80) }
       : null;
-  const o = { k: 't', h: str(x?.h, 120), txt: str(x?.txt, 900) };
-  if (FILE_RE.test(String(x?.img || '')) && !String(x.img).endsWith('.pdf')) o.img = String(x.img);
+  const img = SL_IMG_RE.test(String(x?.img || '')) ? { img: String(x.img) } : {};
+  if (k === 'tl' || k === 'fl') {
+    const A = k === 'tl' ? ['d', 't', 40, 200] : ['a', 'b', 80, 300];
+    const it = (Array.isArray(x.it) ? x.it : [])
+      .slice(0, 8)
+      .map(y => ({ [A[0]]: str(y?.[A[0]], A[2]), [A[1]]: str(y?.[A[1]], A[3]) }))
+      .filter(y => y[A[0]] || y[A[1]]);
+    return it.length ? { k, h: str(x.h, 120), it } : null;
+  }
+  if (k === 'tb') {
+    const cols = (Array.isArray(x.cols) ? x.cols : []).slice(0, 4).map(v => str(v, 60));
+    const n = cols.length;
+    const rows = (Array.isArray(x.rows) ? x.rows : [])
+      .slice(0, 10)
+      .map(r => Array.from({ length: n }, (_, i) => str(Array.isArray(r) ? r[i] : '', 160)))
+      .filter(r => r.some(Boolean));
+    return n >= 2 && rows.length ? { k, h: str(x.h, 120), cols, rows } : null;
+  }
+  if (k === 'iq') {
+    const txt = str(x.txt, 900);
+    return txt ? { k, h: str(x.h, 120), txt, src: str(x.src, 120), ...img } : null;
+  }
+  const o = { k: 't', h: str(x?.h, 120), txt: str(x?.txt, 900), ...img };
+  if (x?.no) o.no = str(x.no, 40); // ustki kichik yozuv (masalan «I QISM»)
   return o.h || o.txt || o.img ? o : null;
 }
 export function cleanAnsSg(t, x) {
@@ -148,6 +186,33 @@ export function cleanAnsSg(t, x) {
       ...(txt0 ? { txt: txt0 } : {}),
       ...(x.c != null && x.c !== '' ? { c: idx(x.c, V.length), e: str(x.e, 400) } : {}), // to'g'ri yechim — doskada oxirida ochiladi
     };
+  }
+  // 17.12: Siz sudyasiz — kazus, variantlar, taymer (soniya), to'g'ri hukm va izoh (doskada oxirida ochiladi)
+  if (t === 'sudya') {
+    const o = opts(x.o, 2, 4, 80);
+    const V = o.length ? o : ['Ha', 'Yoʻq'];
+    const tm = Math.round(Number(x.tm));
+    return { q: q || 'Siz sudyasiz: qanday hukm?', o: V, ...(txt0 ? { txt: txt0 } : {}), tm: [15, 20, 30, 45, 60, 90].includes(tm) ? tm : 30, c: idx(x.c, V.length), e: str(x.e, 400) };
+  }
+  // 17.12: shartlar ro'yxati — talaba bajarilgan shartlarni belgilaydi (ok — to'g'ri to'plam)
+  if (t === 'shart') {
+    const o = opts(x.o, 2, 8, 120);
+    if (!o.length) return { q, o: ['Shart 1', 'Shart 2'], ok: [] };
+    return {
+      q: q || 'Qaysi shartlar bajarilgan?',
+      o,
+      ...(txt0 ? { txt: txt0 } : {}),
+      ok: [...new Set((Array.isArray(x.ok) ? x.ok : []).map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < o.length))],
+      ...(x.e ? { e: str(x.e, 400) } : {}),
+    };
+  }
+  // 17.12: qaror daraxti — tugunlar (Ha/Yo'q savoli), har javob keyingi tugun (raqam) yoki natija (matn)
+  if (t === 'daraxt') {
+    const raw = (Array.isArray(x.nd) ? x.nd : []).slice(0, 10);
+    const n = raw.length;
+    const to = v => (Number.isInteger(v) && v > 0 && v < n ? v : str(v, 160) || 'Natija');
+    const nd = raw.map(y => ({ q: str(y?.q, 200) || 'Savol', to: [to(y?.to?.[0]), to(y?.to?.[1])] }));
+    return { q: q || 'Qaror daraxti', ...(txt0 ? { txt: txt0 } : {}), nd: nd.length ? nd : [{ q: 'Savol', to: ['Ha', 'Yoʻq'] }] };
   }
   // ochiq savol: mez — namunaviy javob (AI bahosi va ustoz uchun, talabaga ko'rsatilmaydi)
   if (t === 'ochiq') return { q, ...(txt0 ? { txt: txt0 } : {}), ...(x.mez ? { mez: str(x.mez, 1500) } : {}) };
@@ -178,7 +243,7 @@ export function cleanAnsSg(t, x) {
 }
 // daqiqa: savol-javob bosqichi — savoliga ~0,8 daq; klassik seminar — 80 daq; vazifa darsdan tashqari
 export const minOf = s =>
-  ['zanjir', 'sorov', 'nazorat', 'doska'].includes(s.t)
+  ['zanjir', 'sorov', 'nazorat', 'doska', 'turnir'].includes(s.t)
     ? Math.ceil(s.n * 0.8)
     : s.t === 'uy'
       ? 0

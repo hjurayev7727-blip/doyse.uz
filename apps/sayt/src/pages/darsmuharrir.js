@@ -9,7 +9,7 @@ import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { DOSKA_NOM, TURLAR, OZ_K, oyinTanlovi, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
+import { DOSKA_NOM, MARUZA_T, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
 import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
@@ -325,6 +325,23 @@ function muharrir(l, fans, query) {
   }
 
   // 16.12 (47 karta 33A): bitta «+ Bosqich qo'shish» — Yaratishdagi rasmli katalog ochiladi
+  // 17.12 (Sultan, 15-karta): ma'ruza vositalari — alohida bo'lim, bir bosishda tayyor namunali bosqich
+  const vosita = (ikonka, nom, izoh, yasa) =>
+    h('button.dm-vosita', { type: 'button', onclick: () => (l.sg.length >= 20 ? (holat.textContent = 'Ko‘pi bilan 20 bosqich') : (l.sg.push(yasa()), ozgar(), setTimeout(() => node.querySelector('.dm-bosqich:last-child details.dm-mazmun')?.setAttribute('open', ''), 50))) }, ikon(ikonka, { o: 22 }), h('strong', nom), h('small', izoh));
+  const vositalar = h(
+    'section.dm-karta.dm-vositalar',
+    h('h2.dm-sar', 'Ma’ruza vositalari'),
+    h('p.dm-meta-qator', 'Bosing — darsning oxiriga namunali bosqich qo‘shiladi, «Mazmuni»da o‘zgartirasiz.'),
+    h(
+      'div.dm-vositalar__q',
+      vosita('monitor', 'Slaydlar', 'M12 ko‘rinishi: rasm fon, vaqt chizig‘i, ag‘darma kartalar, jadval, iqtibos', () => ({ t: 'taqdim', name: 'Ma’ruza slaydlari', n: 15, sl: [{ k: 't', no: 'I QISM', h: 'Sarlavha', txt: 'Birinchi band\nIkkinchi band' }] })),
+      vosita('video', 'Video (mp4)', 'Faylni yuklaysiz — saytning o‘zida, reklamasiz', () => ({ t: 'video', name: 'Video', n: 5 })),
+      vosita('bolga', 'Siz sudyasiz', 'Kazus, 30 soniya taymer, ovozlar foizi va hukm', () => ({ t: 'sudya', name: 'Siz sudyasiz', n: 3, txt: '', q: 'Qanday hukm chiqarasiz?', o: ['', ''], tm: 30, c: 0, e: '' })),
+      vosita('tasdiq', 'Shartlar ro‘yxati', 'Talaba bajarilgan shartlarni telefonda belgilaydi', () => ({ t: 'shart', name: 'Shartlar', n: 4, txt: '', q: 'Qaysi shartlar bajarilgan?', o: ['', ''], ok: [] })),
+      vosita('kubok', 'Duel turnir', '12 savol, 4 bosqich: guruh → chorak → yarim final → final; chempionga sertifikat', () => ({ t: 'turnir', name: 'Duel turnir', n: 12 })),
+      vosita('ustunlar', 'Qaror daraxti', 'Har tugunda Ha / Yo‘q ovozi, oxirida qaror', () => ({ t: 'daraxt', name: 'Qaror daraxti', n: 6, txt: '', q: 'Qaysi modda qo‘llanadi?', nd: [{ q: '', to: ['', ''] }] })),
+    ),
+  );
   const qosh = h(
     'div.dm-qosh',
     tugma('Bosqich qo‘shish', {
@@ -376,6 +393,7 @@ function muharrir(l, fans, query) {
     ),
     tek,
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
+    vositalar,
     ozBlok,
   );
   // doskadagi tekshiruvdan kelgan havola: ?savol=3 yoki ?bosqich=2
@@ -427,6 +445,37 @@ function katalogOyna(tanla, faqat) {
   d.showModal();
 }
 
+/* ---------- 17.12: slayd turlari va fayl yuklash ---------- */
+const SLAYD_NOM = { t: 'Matn / rasm', q: 'Savol (so‘rov)', tl: 'Vaqt chizig‘i', fl: 'Ag‘darma kartalar', tb: 'Solishtirish jadvali', iq: 'Modda / iqtibos' };
+const SLAYD_YANGI = {
+  t: () => ({ k: 't', h: '', txt: '' }),
+  q: () => ({ k: 'q', q: '', o: ['', ''], c: 0 }),
+  tl: () => ({ k: 'tl', h: '', it: [{ d: '', t: '' }] }),
+  fl: () => ({ k: 'fl', h: '', it: [{ a: '', b: '' }] }),
+  tb: () => ({ k: 'tb', h: '', cols: ['', ''], rows: [['', '']] }),
+  iq: () => ({ k: 'iq', h: '', txt: '', src: '' }),
+};
+const YUK_XATO = { size: 'Fayl juda katta.', type: 'Bu turdagi fayl qabul qilinmaydi.', slow: 'Juda ko‘p yuklandi, birozdan keyin.', off: 'Fayl yuklash hozir ishlamayapti.', auth: 'Qayta kiring.' };
+/** /api/tq/up ga xom fayl yuklaydi; tayyor bo'lsa `tayyor(kalit)` chaqiriladi. */
+function faylTugma(accept, nom, tayyor) {
+  const inp = h('input', { type: 'file', accept, hidden: true });
+  const btn = h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => inp.click() }, ikon('plus', { o: 16 }), h('span', nom));
+  inp.onchange = async () => {
+    const f = inp.files?.[0];
+    if (!f) return;
+    btn.disabled = true;
+    btn.lastChild.textContent = 'Yuklanmoqda…';
+    const r = await fetch('/api/tq/up', { method: 'POST', headers: { 'X-Token': S.token || '' }, body: f })
+      .then(x => x.json())
+      .catch(() => ({ err: 'net' }));
+    btn.disabled = false;
+    btn.lastChild.textContent = nom;
+    if (r.ok) tayyor(r.f);
+    else xabarnoma(YUK_XATO[r.err] || 'Yuklanmadi. Qayta urinib ko‘ring.', 'xato');
+  };
+  return h('span', btn, inp);
+}
+
 /* ---------- bosqich mazmuni (eski «kengaytirilgan muharrir» o'rniga) ---------- */
 const BOSH = {
   doska: () => ({ g: 'omad', name: 'Omad g‘ildiragi', n: 6 }),
@@ -456,7 +505,12 @@ const MAZMUN = {
     (MK ||= getJ('/data/metodika.json')).then(M => tanla.append(...(M?.metod || []).map(m => h('option', { value: m.id, selected: m.id === s.ref }, m.nom))));
     return [maydon('Metodika', tanla)];
   },
-  video: (s, saqla) => [
+  video: (s, saqla, chiz) => [
+    // 17.12 (Sultan, 2-karta): mp4 yuklash — video saytning o'zida
+    maydon(
+      'mp4 fayl (80 MB gacha)',
+      h('div.dm-fayl', s.mp4 ? h('video', { src: s.mp4.startsWith('/') ? s.mp4 : '/api/tq/' + s.mp4, controls: true, preload: 'metadata' }) : null, faylTugma('video/mp4', s.mp4 ? 'Boshqa video' : 'mp4 yuklash', f => ((s.mp4 = f), (s.yt = undefined), saqla(), chiz()))),
+    ),
     maydon(
       'YouTube havolasi',
       h('input.kiritma', {
@@ -483,6 +537,46 @@ const MAZMUN = {
     maydon('Savol', kir(s, 'q', saqla, { ph: 'Masalan: Sud kimni haq deb topadi?' })),
     maydon('Variantlar (har qatorda bittasi, 2–6 ta)', h('textarea.kiritma', { rows: 4, value: (s.o || []).join('\n'), oninput: e => ((s.o = qatorlar(e.target.value).slice(0, 6)), saqla()), onchange: chiz })),
     maydon('To‘g‘ri yechim (ixtiyoriy)', h('select.kiritma', { onchange: e => ((s.c = e.target.value === '' ? undefined : +e.target.value), saqla()) }, h('option', { value: '' }, 'Yo‘q'), (s.o || []).map((o, j) => h('option', { value: j, selected: s.c === j }, o)))),
+  ],
+  // 17.12: Siz sudyasiz
+  sudya: (s, saqla, chiz) => [
+    maydon('Kazus matni', kir(s, 'txt', saqla, { ko: 5, max: 1500, ph: 'Holat: …' })),
+    maydon('Savol', kir(s, 'q', saqla, { ph: 'Qanday hukm chiqarasiz?' })),
+    maydon('Variantlar (har qatorda bittasi, 2–4 ta)', h('textarea.kiritma', { rows: 4, value: (s.o || []).join('\n'), oninput: e => ((s.o = qatorlar(e.target.value).slice(0, 4)), saqla()), onchange: chiz })),
+    maydon('To‘g‘ri hukm', h('select.kiritma', { onchange: e => ((s.c = +e.target.value), saqla()) }, (s.o || []).map((o, j) => h('option', { value: j, selected: s.c === j }, o || j + 1 + '-variant')))),
+    maydon('Hukm izohi (ochilganda doskada)', kir(s, 'e', saqla, { ko: 2, max: 400, ph: 'Masalan: JK 64-m. 3-q. — muddat to‘xtatiladi' })),
+    maydon('Taymer', h('select.kiritma', { onchange: e => ((s.tm = +e.target.value), saqla()) }, [15, 20, 30, 45, 60, 90].map(t => h('option', { value: t, selected: (s.tm || 30) === t }, t + ' soniya')))),
+  ],
+  // 17.12: shartlar ro'yxati
+  shart: (s, saqla, chiz) => [
+    maydon('Kazus matni', kir(s, 'txt', saqla, { ko: 4, max: 1500 })),
+    maydon('Savol', kir(s, 'q', saqla, { ph: 'Qaysi shartlar bajarilgan?' })),
+    maydon('Shartlar (har qatorda bittasi, 2–8 ta)', h('textarea.kiritma', { rows: 6, value: (s.o || []).join('\n'), oninput: e => ((s.o = qatorlar(e.target.value).slice(0, 8)), (s.ok = (s.ok || []).filter(k => k < s.o.length)), saqla()), onchange: chiz })),
+    h('fieldset.dm-ok', h('legend', 'Bajarilgan (to‘g‘ri) shartlar'), (s.o || []).map((o, j) => h('label', h('input', { type: 'checkbox', checked: (s.ok || []).includes(j), onchange: e => ((s.ok = e.target.checked ? [...new Set([...(s.ok || []), j])] : (s.ok || []).filter(x => x !== j)), saqla()) }), ' ', o))),
+    maydon('Izoh (ochilganda)', kir(s, 'e', saqla, { ko: 2, max: 400 })),
+  ],
+  // 17.12: qaror daraxti — «savol | Ha bo'lsa | Yo'q bo'lsa»; raqam — keyingi savol, matn — qaror
+  daraxt: (s, saqla) => [
+    maydon('Kazus matni', kir(s, 'txt', saqla, { ko: 4, max: 1500 })),
+    maydon('Sarlavha savol', kir(s, 'q', saqla, { ph: 'Qaysi modda qo‘llanadi?' })),
+    maydon(
+      'Tugunlar: «savol | Ha bo‘lsa | Yo‘q bo‘lsa». Raqam — o‘sha qatordagi savolga o‘tadi, matn — qaror (10 tagacha)',
+      h('textarea.kiritma', {
+        rows: 7,
+        placeholder: 'Muddat o‘tganmi? | 2 | 64-modda emas\nShaxs yashiringanmi? | 64-m. 3-q.: muddat to‘xtatiladi | 64-modda: ozod qilinadi',
+        value: (s.nd || []).map(y => [y.q, ...y.to.map(t => (typeof t === 'number' ? t + 1 : t))].join(' | ')).join('\n'),
+        oninput: e => {
+          s.nd = qatorlar(e.target.value)
+            .slice(0, 10)
+            .map(x => {
+              const [q, a, b] = x.split('|').map(y => (y || '').trim());
+              const to = v => (/^\d+$/.test(v) ? Number(v) - 1 : v || 'Natija');
+              return { q, to: [to(a), to(b)] };
+            });
+          saqla();
+        },
+      }),
+    ),
   ],
   belgi: (s, saqla, chiz) => {
     const ok = h('fieldset.dm-ok', h('legend', 'To‘g‘ri gaplar'));
@@ -525,16 +619,30 @@ const MAZMUN = {
     const qayta = () => mount(ro, s.sl.map((g, j) => slayd(g, j)));
     const slayd = (g, j) => {
       const ochir = h('button.dm-kichik', { type: 'button', 'aria-label': j + 1 + '-slaydni o‘chirish', onclick: () => (s.sl.splice(j, 1), saqla(), qayta()) }, ikon('yop', { o: 16 }));
-      if (g.k === 'p' || g.img) return h('li.dm-slayd', h('span', (j + 1) + '. ' + (g.k === 'p' ? 'PDF slayd' : 'Rasmli slayd') + (g.h ? ': ' + g.h : '')), ochir);
-      const turSel = h('select.kiritma', { 'aria-label': 'Slayd turi', onchange: e => ((s.sl[j] = e.target.value === 'q' ? { k: 'q', q: '', o: ['', ''], c: 0 } : { k: 't', h: '', txt: '' }), saqla(), qayta()) }, h('option', { value: 't', selected: g.k === 't' }, 'Matn'), h('option', { value: 'q', selected: g.k === 'q' }, 'Savol'));
+      if (g.k === 'p') return h('li.dm-slayd', h('span', (j + 1) + '. PDF slayd' + (g.h ? ': ' + g.h : '')), ochir);
+      const turSel = h('select.kiritma', { 'aria-label': 'Slayd turi', onchange: e => ((s.sl[j] = SLAYD_YANGI[e.target.value]()), saqla(), qayta()) }, Object.entries(SLAYD_NOM).map(([k, n]) => h('option', { value: k, selected: g.k === k }, n)));
+      const rasm = () => h('div.dm-fayl', g.img ? h('img', { src: g.img.startsWith('/') ? g.img : '/api/tq/' + g.img, alt: '' }) : null, faylTugma('image/png,image/jpeg,image/webp', g.img ? 'Rasmni almashtirish' : 'Fon rasmi', f => ((g.img = f), saqla(), qayta())), g.img ? h('button.dm-kichik', { type: 'button', 'aria-label': 'Rasmni olib tashlash', onclick: () => ((g.img = undefined), saqla(), qayta()) }, ikon('yop', { o: 16 })) : null);
+      // «a | b» qatorlari ↔ [{a, b}]
+      const juft = (k1, k2, ph, n = 8) => h('textarea.kiritma', { rows: 5, placeholder: ph, value: (g.it || []).map(y => y[k1] + ' | ' + y[k2]).join('\n'), oninput: e => ((g.it = qatorlar(e.target.value).slice(0, n).map(x => { const [a, ...b] = x.split('|'); return { [k1]: a.trim(), [k2]: b.join('|').trim() }; })), saqla()) });
       const ichi =
-        g.k === 'q'
+        g.k === 'tl'
+          ? [kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), juft('d', 't', 'Sana yoki bosqich | voqea (har qatorda bittasi, 8 tagacha)')]
+          : g.k === 'fl'
+            ? [kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), juft('a', 'b', 'Old tomoni | orqa tomoni (bosganda ochiladi)')]
+            : g.k === 'tb'
+              ? [
+                  kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }),
+                  h('textarea.kiritma', { rows: 6, placeholder: 'Birinchi qator — ustunlar: Belgi | 66-modda | 66¹-modda\nKeyingilari — qatorlar: Kim uchun | … | …', value: [g.cols || [], ...(g.rows || [])].map(r => r.join(' | ')).join('\n'), oninput: e => { const [c, ...r] = qatorlar(e.target.value).map(x => x.split('|').map(y => y.trim())); g.cols = (c || []).slice(0, 4); g.rows = r.slice(0, 10); saqla(); } }),
+                ]
+              : g.k === 'iq'
+                ? [kir(g, 'h', saqla, { ph: 'Ustki yozuv (masalan: JK 66-modda)', max: 120 }), kir(g, 'txt', saqla, { ko: 4, ph: 'Modda matni yoki iqtibos', max: 900 }), kir(g, 'src', saqla, { ph: 'Manba', max: 120 }), rasm()]
+                : g.k === 'q'
           ? [
               kir(g, 'q', saqla, { ph: 'Savol' }),
               h('textarea.kiritma', { rows: 3, placeholder: 'Variantlar, har qatorda bittasi', value: (g.o || []).join('\n'), oninput: e => ((g.o = qatorlar(e.target.value).slice(0, 6)), saqla()), onchange: qayta }),
               h('select.kiritma', { 'aria-label': 'To‘g‘ri javob', onchange: e => ((g.c = +e.target.value), saqla()) }, (g.o || []).map((o, k) => h('option', { value: k, selected: g.c === k }, 'To‘g‘ri: ' + o))),
             ]
-          : [kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), kir(g, 'txt', saqla, { ko: 3, ph: 'Matn', max: 900 })];
+          : [kir(g, 'no', saqla, { ph: 'Ustki yozuv (ixtiyoriy, masalan: I QISM)', max: 40 }), kir(g, 'h', saqla, { ph: 'Sarlavha', max: 120 }), kir(g, 'txt', saqla, { ko: 3, ph: 'Matn — har qator alohida band bo‘lib birma-bir chiqadi', max: 900 }), rasm()];
       return h('li.dm-slayd', h('div.dm-slayd__bosh', h('b', j + 1 + '.'), turSel, ochir), ...ichi);
     };
     qayta();

@@ -1,0 +1,84 @@
+/* 17.12: ma'ruza slaydlari (doska va talaba telefoni) — M12 ko'rinishi, vaqt chizig'i, ag'darma kartalar, jadval, iqtibos */
+@keyframes ef-chiq {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.ef-slayd-ramka--t,
+.ef-slayd-ramka--iq {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+.ef-slayd__ichi { display: grid; gap: var(--s3); justify-items: center; padding: var(--s5); position: relative; }
+.ef-slayd__no { font: 700 14px/1 Montserrat, sans-serif; letter-spacing: 0.18em; color: var(--sariq, #ffc800); }
+.ef-slayd ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); text-align: left; max-width: 900px; }
+.ef-slayd li { font-size: clamp(18px, 1.8vw, 26px); padding-left: 28px; position: relative; opacity: 0; animation: ef-chiq 0.5s ease forwards; animation-delay: calc(var(--i) * 0.35s + 0.2s); }
+.ef-slayd li::before { content: ''; position: absolute; left: 0; top: 0.5em; width: 12px; height: 12px; border-radius: 3px; background: var(--sariq, #ffc800); }
+.ef-slayd--fon { min-height: 58vh; align-content: end; justify-items: start; color: #fff; text-align: left; }
+.ef-slayd--fon .ef-slayd__ichi { justify-items: start; padding: var(--s6, 48px); }
+.ef-slayd__fon { position: absolute; inset: 0; background: center / cover no-repeat; }
+.ef-slayd__fon::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.7) 55%, rgba(15, 23, 42, 0.25) 100%); }
+.ef-slayd--fon h2 { font: 800 clamp(30px, 4vw, 56px)/1.08 Montserrat, sans-serif; max-width: 18ch; }
+.ef-slayd--fon p { color: rgba(255, 255, 255, 0.88); max-width: 46ch; }
+.ef-slayd__chiziq { width: 72px; height: 5px; border-radius: 3px; background: var(--sariq, #ffc800); }
+.ef-tl, .ef-fl, .ef-tb { display: grid; gap: var(--s4); width: 100%; }
+.ef-tl h2, .ef-fl h2, .ef-tb h2 { margin: 0; font: 700 clamp(24px, 2.6vw, 38px)/1.15 Montserrat, sans-serif; text-align: center; }
+.ef-tl__q { list-style: none; margin: 0; padding: 24px 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--s3); position: relative; }
+.ef-tl__q::before { content: ''; position: absolute; left: 0; right: 0; top: 33px; height: 4px; border-radius: 2px; background: var(--sariq, #ffc800); }
+.ef-tl__q li { display: grid; gap: 8px; justify-items: center; text-align: center; padding-top: 30px; position: relative; opacity: 0; animation: ef-chiq 0.5s ease forwards; animation-delay: calc(var(--i) * 0.4s + 0.2s); }
+.ef-tl__q li::before { content: ''; position: absolute; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #0f172a; border: 4px solid var(--sariq, #ffc800); }
+.ef-tl__q b { font: 800 20px/1.1 Montserrat, sans-serif; color: #d6283a; }
+.ef-tl__q span { font-size: 17px; line-height: 1.35; }
+.ef-fl__q { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--s3); }
+.ef-fl__k { position: relative; min-height: 150px; border: 0; padding: 0; background: none; cursor: pointer; perspective: 900px; opacity: 0; animation: ef-chiq 0.45s ease forwards; animation-delay: calc(var(--i) * 0.12s); }
+.ef-fl__old, .ef-fl__orqa { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; border-radius: 14px; font-size: 19px; line-height: 1.3; backface-visibility: hidden; transition: transform 0.55s; }
+.ef-fl__old { background: #0f172a; color: #fff; font-weight: 700; }
+.ef-fl__orqa { background: var(--sariq, #ffc800); color: #0f172a; transform: rotateY(180deg); }
+.ef-fl__k[aria-pressed='true'] .ef-fl__old { transform: rotateY(-180deg); }
+.ef-fl__k[aria-pressed='true'] .ef-fl__orqa { transform: rotateY(0); }
+.ef-tb table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: clamp(15px, 1.4vw, 20px); border-radius: 12px; overflow: hidden; }
+.ef-tb th { background: #0f172a; color: #fff; text-align: left; padding: 12px 16px; font-family: Montserrat, sans-serif; }
+.ef-tb th:first-child { background: #1e293b; }
+.ef-tb td { padding: 12px 16px; border-bottom: 1px solid var(--chiziq); vertical-align: top; }
+.ef-tb td:first-child { font-weight: 700; }
+.ef-tb tbody tr { opacity: 0; animation: ef-chiq 0.45s ease forwards; animation-delay: calc(var(--i) * 0.3s + 0.2s); }
+.ef-tb tbody tr:nth-child(even) td { background: rgba(255, 200, 0, 0.08); }
+.ef-iq { position: relative; min-height: 50vh; display: grid; place-items: center; padding: var(--s5); }
+.ef-iq__fon { position: absolute; inset: 0; background: center / cover no-repeat; opacity: 0.18; }
+.ef-iq blockquote { position: relative; margin: 0; max-width: 960px; padding: 32px 40px 32px 56px; border-left: 8px solid var(--sariq, #ffc800); background: rgba(255, 255, 255, 0.9); border-radius: 0 16px 16px 0; display: grid; gap: 12px; text-align: left; }
+.ef-iq blockquote::before { content: '“'; position: absolute; left: 12px; top: -8px; font: 800 88px/1 Georgia, serif; color: var(--sariq, #ffc800); }
+.ef-iq small { font: 700 14px/1 Montserrat, sans-serif; letter-spacing: 0.12em; color: #d6283a; text-transform: uppercase; }
+.ef-iq p { margin: 0; font-size: clamp(20px, 2vw, 30px); line-height: 1.4; font-weight: 500; }
+.ef-iq cite { font-style: normal; font-weight: 700; color: #475569; }
+@media (prefers-reduced-motion: reduce) {
+  .ef-slayd li, .ef-tl__q li, .ef-fl__k, .ef-tb tbody tr { animation: none; opacity: 1; }
+}
+/* telefon: slayd ixcham, vaqt chizig'i tik */
+.jl-slayd { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--chiziq); }
+.jl-slayd .ef-slayd { display: grid; gap: 10px; justify-items: start; text-align: left; }
+.jl-slayd .ef-slayd__ichi { padding: 20px; justify-items: start; }
+.jl-slayd .ef-slayd--fon { min-height: 38vh; }
+.jl-slayd .ef-slayd--fon h2 { font-size: 26px; }
+.jl-slayd .ef-slayd li { font-size: 17px; }
+.jl-slayd .ef-tl, .jl-slayd .ef-fl, .jl-slayd .ef-tb { padding: 16px; }
+.jl-slayd .ef-tl h2, .jl-slayd .ef-fl h2, .jl-slayd .ef-tb h2 { font-size: 21px; }
+.jl-slayd .ef-iq { min-height: 0; padding: 16px; }
+.jl-slayd .ef-iq blockquote { padding: 20px 18px 20px 30px; }
+.jl-slayd .ef-iq p { font-size: 18px; }
+@media (max-width: 700px) {
+  .ef-tl__q { grid-auto-flow: row; padding: 0 0 0 28px; }
+  .ef-tl__q::before { left: 9px; right: auto; top: 0; bottom: 0; width: 4px; height: auto; }
+  .ef-tl__q li { justify-items: start; text-align: left; padding-top: 0; }
+  .ef-tl__q li::before { left: -28px; }
+  .ef-tb table { font-size: 14px; }
+  .ef-tb th, .ef-tb td { padding: 8px; }
+}
+
+/* chempion sertifikati (doska va telefon) */
+.ef-sert { position: relative; display: grid; gap: 12px; justify-items: center; text-align: center; width: min(760px, 100%); padding: 48px 40px; border-radius: 20px; background: radial-gradient(circle at 50% 0, #1e293b, #0f172a 70%); color: #fff; border: 3px solid var(--sariq, #ffc800); box-shadow: inset 0 0 0 10px #0f172a, inset 0 0 0 12px rgba(255, 200, 0, 0.5); color-scheme: dark; animation: ef-chiq 0.6s ease; }
+.ef-sert small { letter-spacing: 0.3em; color: var(--sariq, #ffc800); font-weight: 700; }
+.ef-sert h2 { margin: 0; font: 700 clamp(20px, 2.4vw, 30px)/1.2 Montserrat, sans-serif; }
+.ef-sert strong { font: 800 clamp(34px, 5vw, 64px)/1.05 Montserrat, sans-serif; color: var(--sariq, #ffc800); }
+.ef-sert p { margin: 0; font-size: 18px; color: rgba(255, 255, 255, 0.85); }
+.ef-sert span { font-size: 14px; color: rgba(255, 255, 255, 0.6); }
+.jl-sert .ef-sert { padding: 32px 20px; }

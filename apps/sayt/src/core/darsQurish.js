@@ -21,7 +21,14 @@ export const TURLAR = {
   jadval: ['Jadval', 'daqiqa', 1, 15],
   yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
   doska: ["Doska o'yini", 'savol', 1, 30],
+  // 17.12: ma'ruza vositalari
+  sudya: ['Siz sudyasiz', 'daqiqa', 1, 10],
+  shart: ['Shartlar ro‘yxati', 'daqiqa', 1, 15],
+  daraxt: ['Qaror daraxti', 'daqiqa', 1, 20],
+  turnir: ['Duel turnir', 'savol', 4, 20],
 };
+/** 17.12: muharrirda alohida «Ma'ruza vositalari» bo'limidan qo'shiladigan turlar (umumiy ro'yxatda yo'q). */
+export const MARUZA_T = ['sudya', 'shart', 'daraxt', 'turnir'];
 /** Doska o'yinlari (doska-oyinlar.js DOSKA_OYIN) — dars bosqichi sifatida: [kalit, nom, rasm]. */
 export const DOSKA_NOM = [
   ['omad', 'Omad g‘ildiragi', 'race'],
@@ -134,7 +141,7 @@ function oyinQoy(L, K) {
 /** O'z savollari Studiyadan dars yig'ish sahifasiga brauzer xotirasida o'tadi (havolaga sig'maydi). */
 export const OZ_K = 'dy_dars_oz';
 /** Bosqich davomiyligi (daqiqa) — eski minOf. */
-export const daqiqa = s => (['zanjir', 'sorov', 'nazorat', 'doska'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
+export const daqiqa = s => (['zanjir', 'sorov', 'nazorat', 'doska', 'turnir'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n);
 export const jamiDaqiqa = l => (l?.sg || []).reduce((a, s) => a + daqiqa(s), 0);
 
 // eski yqKazus: savollar ichidan eng uzun «holat»li matn — kazus bosqichi bo'sh qolmasin

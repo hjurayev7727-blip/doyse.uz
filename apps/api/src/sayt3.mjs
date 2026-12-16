@@ -1215,11 +1215,27 @@ export const PUBLIC_SAYT3 = {
       ...(sur ? { sur } : {}),
       auto: b.auto === 0 || sur === 'ustoz' || o.rj === 'tx' || o.rj === 'dg' ? 0 : 1, // S3: standart — avtomatik (vaqt tugasa yoki hamma javob bersa keyingisi)
       ...(SAHNA.includes(b.sc) ? { sc: b.sc } : {}), // L1 (14.12): doska sahnasi (poyga, minora, ...) — faqat ko'rinish
+      // 17.12 (Duel turnir): keyingi bosqichga o'tganlar — faqat shular javob beradi, qolganlar tomoshabin
+      ...(Array.isArray(b.faqat) && b.faqat.length ? { faqat: b.faqat.slice(0, 200).map(x => str(x, 60)) } : {}),
+      ...(b.tur ? { tur: str(b.tur, 40) } : {}),
       ...(cls && cls.tg === s.tg ? { cls: cls.id } : {}),
       ...(gr ? { gr } : {}),
     });
     if (gr) await S.set('lvg_' + gr, code); // guruh talabalari ilovada «Jonli o'yin» tugmasini ko'radi (live.my)
     return { ok: 1, code, ...(qayta ? { qayta: 1 } : {}) };
+  },
+  // 17.12 (Duel turnir): chempion e'lon qilinadi — telefonida sertifikat chiqadi (faqat xona egasi)
+  async 'web.live.champ'(S, b) {
+    const s = await webWho(S, b);
+    if (!s) return { err: 'auth' };
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      R = await S.get('lr_' + code);
+    if (!R || R.host !== s.tg) return { err: 'code' };
+    R.champ = { n: str(b.n, 60), t: str(b.t, 80), d: now() };
+    await S.set('lr_' + code, R);
+    return { ok: 1 };
   },
   async 'live.join'(S, b) {
     const code = String(b.code || '')
@@ -1379,6 +1395,8 @@ export const PUBLIC_SAYT3 = {
       ...(R.pz ? { pz: 1 } : {}),
       ...(R.ph === 'tan' ? { tanEnds: R.tanEnds } : {}),
       ...(R.nom ? { nom: R.nom } : {}),
+      ...(R.tur ? { tur: R.tur } : {}),
+      ...(R.champ ? { champ: R.champ } : {}),
       ...(R.dgs ? { dgs: R.dgs } : {}),
       // doska o'yinida qayta berilgan savol (asl) — asl raqami bilan
       ...(R.used ? { used: R.o?.rj === 'dg' ? R.used.map(i => R.qs[i]?.asl ?? i) : R.used } : {}),
@@ -1401,6 +1419,7 @@ export const PUBLIC_SAYT3 = {
       const ko = q && !rev ? JS.korinadi(R, p.tm, b.pid, q) : null; // N11: hamkorlikda — variantlarning bir qismi
       if (ko) out.me.ko = ko;
     }
+    if (p && R.faqat && !R.faqat.includes(p.n)) out.me.out = 1; // 17.12: turnirdan chiqqan
     if (p && R.ph === 'end') out.mine = mistakes(R, p);
     // 15.12: dars yakunlandi — talabaning butun dars bo'yicha xatolari (savol va to'g'ri javob)
     if (p && R.yop) {
@@ -1450,6 +1469,7 @@ export const PUBLIC_SAYT3 = {
     const Q = R.qs[i];
     if (!Q) return { err: 'phase' };
     if (p.a[i] != null) return { ok: 1, dup: 1 };
+    if (R.faqat && !R.faqat.includes(p.n)) return { err: 'out' }; // 17.12: turnirdan chiqqan — tomoshabin
     if (R.nav != null && p.tm !== R.nav) return { err: 'nav' }; // B6: navbatdagi jamoa javob beradi
     if (R.cut && R.cut.includes(Number(b.j)) && !Q.tur) return { err: 'j' };
     const ends = self ? p.e : R.ends;
