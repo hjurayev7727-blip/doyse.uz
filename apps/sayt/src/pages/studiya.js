@@ -102,7 +102,7 @@ const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', 
 /** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
 const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
 // 17.12: tayyor ma'ruza qoliplari (data/maruza-*.js): qolip id → mavzu
-const MARUZA_SET = { m13: 'jh-m13' };
+const MARUZA_SET = { m13: 'jh-m13', kazus13: 'jh-m13' };
 const qolipUrl = q =>
   q.id === 'jazo' || q.id === 'ozod' || MARUZA_SET[q.id]
     ? (kirganmi() ? '/studiya/dars/yangi?set=' + (MARUZA_SET[q.id] ? MARUZA_SET[q.id] + '&tpl=' + q.id : q.id === 'ozod' ? 'jh-m13&tpl=ozod' : 'jh-m12&tpl=toliq') : '/kirish?qayt=' + encodeURIComponent('/studiya'))
