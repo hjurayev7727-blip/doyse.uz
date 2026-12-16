@@ -6,6 +6,7 @@ import './doska-oyinjavob.css';
 import { h } from '../core/dom.js';
 import { shakl } from '../oyin/shakl.js';
 import { savolTuri } from './doska-turlar.js';
+import { avatar, avatarRang } from './doska-sahna.js';
 
 const RASM = '/rasm/oyin/el/';
 const ICHI = { bal: 'shar', race: 'yolak', plane: 'bulut', fish: 'baliq', yol: 'poyezd' };
@@ -19,6 +20,8 @@ export const OYIN_QOIDA = {
 };
 /** Variantlari o'yin ichida chiqadigan o'yinlar. */
 export const oyinJavobli = k => k in ICHI;
+/** 16.12 (vau): o'yin kaliti → sahna turi (shar, yolak, bulut, baliq, poyezd). */
+export const oyinIchi = k => ICHI[k] || '';
 
 /** s — xona holati ('q' yoki 'rev'), k — o'yin (mexanika) kaliti. Mos kelmasa null — oddiy javob plitalari qoladi. */
 export function oyinJavob(s, k) {
@@ -34,7 +37,7 @@ export function oyinJavob(s, k) {
   const el = (j, v, ichi) =>
     h(
       'div.oj-el',
-      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : ''), style: { '--j': String(j) } },
+      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : '') + (String(v).length > 40 ? ' oj-el--uzun' : ''), style: { '--j': String(j) } },
       ichi,
       h('div.oj-yozuv', shakl(j), h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null),
     );
@@ -59,3 +62,39 @@ export function oyinJavob(s, k) {
 
 /** Telefon: variant tugmalari ham o'sha o'yin ko'rinishida (shar, yo'lak, bulut, baliq). */
 export const telefonOyin = k => (oyinJavobli(k) ? '.oj-tel.oj-tel--' + ICHI[k] : '');
+
+/* 16.12 (Sultan: «poygada ishtirokchilarni ham shunaqa qilish — raqobat kuchayadi»):
+   javob ochilgach pastdan ishtirokchilar poygasi chiqadi — har o'yinchi o'z mashinasi (samolyotda — samolyoti) bilan,
+   avvalgi joyidan yangi joyiga haydaydi. Yetakchi marraga savollar ulushicha yaqinlashadi: oxirgi savolda — marrada. */
+const ULOV = { yolak: i => RASM + 'mashina-' + (i % 4) + '.webp', bulut: () => RASM + 'samolyot.webp' };
+/** pl — reyting (ball bo'yicha), eski — Map(ism → {v, s}), k — oyinIchi, ulush — o'tgan savollar ulushi (0..1). */
+export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6 } = {}) {
+  const top = pl.slice(0, soni);
+  const eng = Math.max(1, ...top.map(x => x.s || 0));
+  const ulov = ULOV[k];
+  const qator = top.map((x, i) => {
+    const v = Math.min(1, ulush * ((x.s || 0) / eng));
+    // har o'yinchiga doimiy rang (qizil, ko'k, sariq, yashil — kelish tartibida), o'rni almashsa ham mashinasi o'zgarmaydi
+    const a = eski.get(x.n) || { v: 0, s: 0, r: eski.size % 4 };
+    const qosh = Math.max(0, (x.s || 0) - (a.s || 0));
+    const el = h(
+      'div.ip-q',
+      { style: { '--i': String(i), '--av': avatarRang(x.n) } },
+      h('div.ip-ism', h('b.ip-orin', String(i + 1)), avatar(x.n), h('span', x.n)),
+      h(
+        'div.ip-iz',
+        h(
+          'div.ip-ulov',
+          { style: { '--v0': a.v.toFixed(3), '--v': v.toFixed(3) } },
+          ulov ? [h('img', { src: ulov(a.r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(i + 1)) : null] : avatar(x.n),
+          qosh ? h('span.ip-qosh', '+' + qosh.toLocaleString('ru-RU')) : null,
+        ),
+      ),
+      h('strong.ip-ball', (x.s || 0).toLocaleString('ru-RU')),
+    );
+    eski.set(x.n, { v, s: x.s || 0, r: a.r });
+    return el;
+  });
+  const qolgan = pl.length - top.length;
+  return h('section.ip.ip--' + (k || 'oddiy'), { 'aria-label': 'Ishtirokchilar poygasi' }, h('header.ip-sar', h('span', k === 'bulut' ? 'Osmon poygasi' : 'Ishtirokchilar poygasi'), qolgan > 0 ? h('small', '+' + qolgan + ' o‘yinchi') : null), h('div.ip-trek', qator, h('i.ip-marra')));
+}

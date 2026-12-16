@@ -520,7 +520,8 @@ function doska(l, EF) {
       oxirgi ? null : tugma('Yakunlash', { tur: 'oq', kichik: true, onclick: () => yakunla(false) }),
     );
     mount(rels, l.sg.map((y, i) => h('button.ef-rel' + (i === EF.i ? '.ef-rel--faol' : i < EF.i ? '.ef-rel--otdi' : ''), { type: 'button', 'aria-current': i === EF.i ? 'step' : null, onclick: () => go(i) }, h('span', String(i + 1)), h('b', y.name))));
-    ildiz.classList.toggle('ef--oyin', !!EF.ichki); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
+    ildiz.classList.toggle('ef--oyin', !!EF.ichki);
+    ildiz.classList.remove('ef--rel-ochiq'); // o'yin paytida ortiqcha sarlavha va pastki qator yashiriladi
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
     mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo'), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich }));
   }
@@ -575,7 +576,9 @@ function doska(l, EF) {
       if (n % 2 === 1) pultOqi();
     }, 1000),
   );
-  mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);
+  // 16.12 (vau, 5-karta): o'yin paytida chapdagi bosqichlar yashirin — pastki burchakdagi tugma bilan ochiladi
+  const relTugma = h('button.ef-rel-tugma', { type: 'button', 'aria-label': 'Bosqichlar', title: 'Bosqichlar', onclick: () => ildiz.classList.toggle('ef--rel-ochiq') }, ikon('menyu', { o: 20 }), h('span', 'Bosqichlar'));
+  mount(ildiz, h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq, relTugma);
   chiz();
   if (KORIK() && !EF.codes.length) setTimeout(() => (XONALI.includes(s().t) ? xonaOch() : s().t === 'yoqlama' || pult()), 300); // ko'rik: telefon ulanishi uchun xona o'zi ochiladi
   else setTimeout(tekshir, 300);
