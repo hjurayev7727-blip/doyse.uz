@@ -4,7 +4,7 @@ export function telTartib(o, urug) {
   let x = 2166136261;
   for (let i = 0; i < urug.length; i++) x = Math.imul(x ^ urug.charCodeAt(i), 16777619);
   const tasodif = () => ((x = Math.imul(x ^ (x >>> 15), 2246822507) ^ Math.imul(x ^ (x >>> 13), 3266489909)), (x >>> 0) / 4294967296);
-  const qotgan = j => /hammasi|barchasi|hech (biri|qaysi)|yuqoridagi/i.test(String(o[j]));
+  const qotgan = j => /hammasi|barchasi|^barcha |hech (biri|qaysi)|yuqoridagi/i.test(String(o[j]));
   const erkin = o.map((_, j) => j).filter(j => !qotgan(j));
   for (let i = erkin.length - 1; i > 0; i--) {
     const k = Math.floor(tasodif() * (i + 1));

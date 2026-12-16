@@ -30,7 +30,8 @@ import { ozFon } from './doska-tema.js';
 import { harakatli, yolda } from '../oyin/yolda.js';
 import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
 import { telTartib } from '../oyin/telTartib.js';
-import { oyinJavob, telefonOyin, OYIN_QOIDA, oyinIchi, ishtirokchiPoyga, ipTuri } from './doska-oyinjavob.js';
+import { telYaqin } from '../oyin/telYaqin.js';
+import { oyinJavob, telefonOyin, OYIN_QOIDA, oyinIchi, ishtirokchiPoyga, ipTuri, telefonSahna } from './doska-oyinjavob.js';
 import { sozlamaPanel, oyinchilarPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha, dgFon, dgRoyxat, dgTozala, DOSKA_OYIN, jNom, jRang } from './doska-oyinlar.js';
 import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
@@ -110,10 +111,43 @@ async function oyinchi(kod) {
     orinEl.hidden = false;
     mount(orinEl, h('span', i + 1 + '-o‘rin / ' + B.length + (old ? ' · oldingizda ' + old.n + ' (+' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) + ')' : ' · siz birinchisiz!')), h('span.ds-orin__iz', { style: { '--v': ((B[i].s || 0) / eng).toFixed(3) } }, h('i')));
   }
+  const sahnaTel = telefonSahna();
   document.documentElement.classList.add('toliq-ekran');
-  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, kodEl), orinChip, ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon);
+  mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, kodEl), orinChip, ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon, sahnaTel.node);
 
   let st = null;
+  let sahnaBall = 0;
+  // 17.12 (Sultan: «telda zoom bo'lsin»): savol va javob matni o'lchami — telefonda eslab qolinadi
+  const ZOOM = [0.85, 1, 1.2, 1.45];
+  const zoomQoy = n => {
+    ildiz.dataset.zoom = String(n);
+    ildiz.style.setProperty('--zm', String(ZOOM[n]));
+    for (const b of maydon.querySelectorAll('.jl-zoom__b')) b.disabled = +b.dataset.d < 0 ? n === 0 : n === ZOOM.length - 1;
+  };
+  let zoomN = 1;
+  try {
+    const z = Number(localStorage.getItem('dy_tel_zoom') ?? 1);
+    if (ZOOM[z]) zoomN = z;
+  } catch {}
+  zoomQoy(zoomN);
+  const zoomTugma = d =>
+    h(
+      'button.jl-zoom__b',
+      {
+        type: 'button',
+        'data-d': String(d),
+        'aria-label': d < 0 ? 'Matnni kichraytirish' : 'Matnni kattalashtirish',
+        disabled: d < 0 ? zoomN === 0 : zoomN === ZOOM.length - 1,
+        onclick: () => {
+          zoomQoy((zoomN = Math.min(ZOOM.length - 1, Math.max(0, zoomN + d))));
+          try {
+            localStorage.setItem('dy_tel_zoom', String(zoomN));
+          } catch {}
+        },
+      },
+      d < 0 ? 'A−' : 'A+',
+    );
+  let jadval = []; // savol paytida server jadval bermaydi — oxirgisi saqlanadi
   let kalitChiz = '';
   let soroq = null;
   let D = null; // zanjir ma'lumotlari
@@ -153,6 +187,14 @@ async function oyinchi(kod) {
     const sk = SAHNALAR[s.sc]?.k || mexSahna(s.sc || 'arena');
     ildiz.classList.toggle('jl--oyin', oyinda);
     if (oyinda) ildiz.style.setProperty('--sahna-rasm', `url("/rasm/oyin/${sk}.webp")`);
+    // 17.12: o'yin ichidagi javobli o'yinlarda tiniq fon va pastda o'yinchi + yaqin raqiblari
+    if (s.board) jadval = s.board;
+    // 17.12 (Sultan: «harakatlar javobni sotib qo'ymasin»): javob berilgach transport javob ochilguncha joyida turadi
+    if (s.ph !== 'q' || s.me?.a == null) sahnaBall = s.me?.s || 0;
+    const turi = oyinda && s.ph !== 'lobby' ? oyinIchi(sk) : '';
+    for (const c of [...ildiz.classList]) if (c.startsWith('jl--ts-') && c !== 'jl--ts-' + turi) ildiz.classList.remove(c);
+    if (turi) ildiz.classList.add('jl--ts-' + turi);
+    sahnaTel.chiz(sk, turi && s.me && s.o?.pt !== 0 ? telYaqin(jadval, men(s), sahnaBall) : null);
     if (dars.faol) return; // dars bosqichi (kazus, taqdimot, javob) ekranda — o'yin chizilmaydi
     nomEl.textContent = oyinda ? sahnaNomi(s.sc || 'arena') : s.title || 'Jonli o‘yin';
     ballEl.textContent = s.me ? s.me.s + ' ball' : '';
@@ -280,7 +322,7 @@ async function oyinchi(kod) {
       );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');
-      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : '') + (q.o.some(x => String(x).length > 26) ? '.jl-bir' : '') + telefonOyin(SAHNALAR[s.sc]?.k || s.sc), tug), s.o?.pu === 0 ? null : pu);
+      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, h('div.jl-zoom', zoomTugma(-1), s.ends ? h('div.o-taymer', chiziq) : h('i'), zoomTugma(1)), h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : '') + (q.o.some(x => String(x).length > 26) ? '.jl-bir' : '') + telefonOyin(SAHNALAR[s.sc]?.k || s.sc), tug), s.o?.pu === 0 ? null : pu);
       mount(maydon, node);
       if (s.ends) {
         const jami = Math.max(1, s.ends - Date.now());
