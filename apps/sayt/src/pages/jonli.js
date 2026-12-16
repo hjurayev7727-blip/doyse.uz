@@ -28,6 +28,7 @@ import { temaQo } from './doska-tema.js';
 import { ozFon } from './doska-tema.js';
 import { harakatli, yolda } from '../oyin/yolda.js';
 import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
+import { telTartib } from '../oyin/telTartib.js';
 import { oyinJavob, telefonOyin, OYIN_QOIDA, oyinIchi, ishtirokchiPoyga, ipTuri } from './doska-oyinjavob.js';
 import { sozlamaPanel, oyinchilarPanel } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha, dgFon, dgRoyxat, dgTozala, DOSKA_OYIN, jNom, jRang } from './doska-oyinlar.js';
@@ -58,6 +59,7 @@ const apiT = (a, b, ms = 8000) => {
 };
 const auth = () => ({ token: S.token, stok: S.stok });
 const PU_NOM = { ff: ['50/50', 'Ikki noto‘g‘ri javob olib tashlanadi'], x2: ['×2', 'Shu savolga ikki karra ball'], sh: ['2-imkon', 'Adashsangiz yana bir urinish'] };
+
 
 export default async function jonli({ p, path }) {
   const doska = path.startsWith('/doska/');
@@ -264,10 +266,13 @@ async function oyinchi(kod) {
       }
       // N11: jamoa hamkorligi — har a'zoga variantlarning bir qismi
       const ko = me.ko ? new Set(me.ko) : null;
-      const tug = q.o.map((o, j) =>
+      // 17.12 (Sultan: «yashil deb aytib qo'yishi mumkin»): har telefonda javoblar tartibi va rangi o'zicha —
+      // pid + savol bo'yicha doimiy (qayta chizilganda o'zgarmaydi); serverga asl raqam (j) ketadi
+      const tartib = telTartib(q.o, pid + '|' + s.i + '|' + (q.q || ''));
+      const tug = tartib.map((j, r) =>
         ko && !ko.has(j)
-          ? h('div.o-jav.jl-yashirin', { class: 'o-k' + (j % 4) }, shakl(j), h('span', ikon('odamlar', { o: 18 })))
-          : h('button.o-jav', { type: 'button', class: 'o-k' + (j % 4), disabled: kesilgan.includes(j), onclick: e => javob(j, e.currentTarget) }, shakl(j), h('span', o)),
+          ? h('div.o-jav.jl-yashirin', { class: 'o-k' + (r % 4) }, shakl(r), h('span', ikon('odamlar', { o: 18 })))
+          : h('button.o-jav', { type: 'button', class: 'o-k' + (r % 4), disabled: kesilgan.includes(j), onclick: e => javob(j, e.currentTarget) }, shakl(r), h('span', q.o[j])),
       );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');

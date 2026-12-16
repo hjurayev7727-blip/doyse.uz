@@ -920,3 +920,73 @@
   font-size: clamp(22px, 6.4vw, 28px);
   line-height: 1.2;
 }
+
+/* 17.12 (Sultan: «telda hammasi bir xil»): telefon tugmasida o'yinning o'z rasmi — ko'rsichqon, sandiq, shar, baliq... */
+.oj-tel--urur .o-jav.o-k0 { --ti: url('/rasm/oyin/el/korsichqon-0.webp'); }
+.oj-tel--urur .o-jav.o-k1 { --ti: url('/rasm/oyin/el/korsichqon-1.webp'); }
+.oj-tel--urur .o-jav.o-k2 { --ti: url('/rasm/oyin/el/korsichqon-2.webp'); }
+.oj-tel--urur .o-jav.o-k3 { --ti: url('/rasm/oyin/el/korsichqon-3.webp'); }
+.oj-tel--sandiq .o-jav.o-k0 { --ti: url('/rasm/oyin/el/sandiq-0.webp'); }
+.oj-tel--sandiq .o-jav.o-k1 { --ti: url('/rasm/oyin/el/sandiq-1.webp'); }
+.oj-tel--sandiq .o-jav.o-k2 { --ti: url('/rasm/oyin/el/sandiq-2.webp'); }
+.oj-tel--sandiq .o-jav.o-k3 { --ti: url('/rasm/oyin/el/sandiq-3.webp'); }
+.oj-tel--labirint .o-jav.o-k0 { --ti: url('/rasm/oyin/el/darvoza-0.webp'); }
+.oj-tel--labirint .o-jav.o-k1 { --ti: url('/rasm/oyin/el/darvoza-1.webp'); }
+.oj-tel--labirint .o-jav.o-k2 { --ti: url('/rasm/oyin/el/darvoza-2.webp'); }
+.oj-tel--labirint .o-jav.o-k3 { --ti: url('/rasm/oyin/el/darvoza-3.webp'); }
+.oj-tel--qala .o-jav.o-k0 { --ti: url('/rasm/oyin/el/minora-0.webp'); }
+.oj-tel--qala .o-jav.o-k1 { --ti: url('/rasm/oyin/el/minora-1.webp'); }
+.oj-tel--qala .o-jav.o-k2 { --ti: url('/rasm/oyin/el/minora-2.webp'); }
+.oj-tel--qala .o-jav.o-k3 { --ti: url('/rasm/oyin/el/minora-3.webp'); }
+.oj-tel--shar .o-jav.o-k0 { --ti: url('/rasm/oyin/el/shar-0.webp'); }
+.oj-tel--shar .o-jav.o-k1 { --ti: url('/rasm/oyin/el/shar-1.webp'); }
+.oj-tel--shar .o-jav.o-k2 { --ti: url('/rasm/oyin/el/shar-2.webp'); }
+.oj-tel--shar .o-jav.o-k3 { --ti: url('/rasm/oyin/el/shar-3.webp'); }
+.oj-tel--baliq .o-jav.o-k0 { --ti: url('/rasm/oyin/el/baliq-0.webp'); }
+.oj-tel--baliq .o-jav.o-k1 { --ti: url('/rasm/oyin/el/baliq-1.webp'); }
+.oj-tel--baliq .o-jav.o-k2 { --ti: url('/rasm/oyin/el/baliq-2.webp'); }
+.oj-tel--baliq .o-jav.o-k3 { --ti: url('/rasm/oyin/el/baliq-3.webp'); }
+.oj-tel--poyezd .o-jav.o-k0 { --ti: url('/rasm/oyin/el/vagon-0.webp'); }
+.oj-tel--poyezd .o-jav.o-k1 { --ti: url('/rasm/oyin/el/vagon-1.webp'); }
+.oj-tel--poyezd .o-jav.o-k2 { --ti: url('/rasm/oyin/el/vagon-2.webp'); }
+.oj-tel--poyezd .o-jav.o-k3 { --ti: url('/rasm/oyin/el/vagon-3.webp'); }
+.oj-tel--yolak .o-jav.o-k0 { --ti: url('/rasm/oyin/el/mashina-0.webp'); }
+.oj-tel--yolak .o-jav.o-k1 { --ti: url('/rasm/oyin/el/mashina-1.webp'); }
+.oj-tel--yolak .o-jav.o-k2 { --ti: url('/rasm/oyin/el/mashina-2.webp'); }
+.oj-tel--yolak .o-jav.o-k3 { --ti: url('/rasm/oyin/el/mashina-3.webp'); }
+.oj-tel--bulut .o-jav.o-k0 { --ti: url('/rasm/oyin/el/samolyot.webp'); }
+.oj-tel--bulut .o-jav.o-k1 { --ti: url('/rasm/oyin/el/samolyot.webp'); }
+.oj-tel--bulut .o-jav.o-k2 { --ti: url('/rasm/oyin/el/samolyot.webp'); }
+.oj-tel--bulut .o-jav.o-k3 { --ti: url('/rasm/oyin/el/samolyot.webp'); }
+.oj-tel--urur .o-jav::before,
+.oj-tel--sandiq .o-jav::before,
+.oj-tel--labirint .o-jav::before,
+.oj-tel--qala .o-jav::before,
+.oj-tel--shar .o-jav::before,
+.oj-tel--baliq .o-jav::before,
+.oj-tel--poyezd .o-jav::before,
+.oj-tel--yolak .o-jav::before,
+.oj-tel--bulut .o-jav::before {
+  content: '';
+  flex: none;
+  width: 64px;
+  height: 58px;
+  background: var(--ti) center / contain no-repeat;
+  filter: drop-shadow(0 3px 3px rgb(0 0 0 / 30%));
+}
+/* bir ustunli (uzun javob) tugmada rasm chapda, kichikroq */
+.o-javoblar.jl-bir.oj-tel .o-jav::before {
+  width: 48px;
+  height: 44px;
+}
+.o-javoblar.jl-bir.oj-tel .o-jav {
+  gap: 12px;
+}
+
+.oj-tel .o-jav .o-shakl {
+  display: none;
+}
+.o-savol .oj-tel .o-jav span {
+  font-size: clamp(21px, 6vw, 26px);
+  line-height: 1.2;
+}

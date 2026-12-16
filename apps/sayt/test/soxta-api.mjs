@@ -216,7 +216,7 @@ const POST = {
   // L7: doska sinovi uchun o'yinchilar
   ...((globalThis.ISMLAR = ['Jasur T.', 'Malika R.', 'Sardor', 'Bekzod', 'Dilnoza A.', 'Aziz', 'Madina', 'Shahzod', 'Nilufar', 'Otabek', 'Kamola', 'Javohir', 'Sevara', 'Bobur', 'Zarina', 'Umid', 'Feruza', 'Doniyor', 'Laylo', 'Ulug‘bek']), {}),
   'web.live.new': b => ({ ok: 1, code: b.chain ? '222222' : '482913' }),
-  'live.join': () => ({ ok: 1, pid: 'p1', title: 'Zaruriy mudofaa' }),
+  'live.join': () => ({ ok: 1, pid: 'p' + Math.random().toString(36).slice(2, 8), title: 'Zaruriy mudofaa' }),
   'live.state': b => {
     if (b.code === '000000') { globalThis.LB ||= Date.now(); const k = Math.min(ISMLAR.length, Math.floor((Date.now() - LB) / 700)); return { ok: 1, title: 'Zaruriy mudofaa', ph: 'lobby', i: 0, n: 10, board: ISMLAR.slice(0, k).map(n => ({ n, s: 0, ok: 0, no: 0 })) }; }
     if (/^90\d{4}$/.test(b.code)) { const K = ['quiz', 'juft', 'xot', 'tas', 'ana', 'mill', 'mole', 'bal', 'plane', 'maze', 'hang', 'ord', 'norma', 'gold', 'race', 'byuro', 'tower', 'fish', 'court', 'surv', 'yol', 'dalil', 'kodeks'][+b.code.slice(4) % 23]; return { ok: 1, title: 'Zaruriy mudofaa', mode: 'chain', ph: 'play', st: 0, chain: [{ k: K, n: 8 }], board: ISMLAR.slice(0, 9).map((n, j) => ({ n, s: 900 - j * 90, h: 8 - (j % 8), so: Math.max(0, 7 - j), d: j === 0 ? 1 : 0 })) }; }
