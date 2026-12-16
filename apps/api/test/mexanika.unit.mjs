@@ -262,5 +262,10 @@ const sanoq = B => {
   assert.equal(B.find(p => p.n === 'Oq Bars').hn, 'Talaba 0');
   await ust('next', code);
   assert.equal((await so('live.laqab', { code, pid: a.pid, n: 'Boshqa' })).err, 'phase');
+  // hamma birga kiradi — laqablar takrorlanmaydi
+  for (let k = 0; k < 10; k++) {
+    const L = await kir(await och({ tm: 20, ism: 'laqab' }), TT.length);
+    assert.equal(new Set(L.map(x => x.n)).size, TT.length, 'bir vaqtda kirganlarga alohida laqab');
+  }
 }
 console.log('mexanika.unit: hammasi o‘tdi');

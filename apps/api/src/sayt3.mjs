@@ -1250,7 +1250,7 @@ export const PUBLIC_SAYT3 = {
       });
     // N15: kech qo'shilish taqiqlangan bo'lsa; laqab yoki yomon so'zli ism o'rniga laqab
     if (R.o?.late === 0 && R.ph !== 'lobby') return { err: 'late' };
-    if (R.o?.ism === 'laqab') (n = JS.laqab(pid + code, R.laq || [])), (hn.hn = asl);
+    if (R.o?.ism === 'laqab') hn.hn = asl;
     let tm = null;
     // 15.12: 30 talaba birga kirganda xona yozuvi ustma-ust tushmasin (jamoa yo'qolishi, boshlangan o'yin lobbyga qaytishi) — atomik yozuv
     if (R.o?.jam || R.o?.ism === 'laqab')
@@ -1259,7 +1259,8 @@ export const PUBLIC_SAYT3 = {
         'lr_' + code,
         R,
         X => {
-          if (R.o.ism === 'laqab') X.laq = [...(X.laq || []), n].slice(-300);
+          // laqab ham shu yozuv ichida tanlanadi: bir vaqtda kirgan ikki o'yinchiga bir xil laqab tushmasin
+          if (R.o.ism === 'laqab') (n = JS.laqab(pid + code, X.laq || [])), (X.laq = [...(X.laq || []), n].slice(-300));
           tm = JS.jamoagaQosh(X, pid); // N11: jamoa (eng kichigiga)
           return X;
         },
