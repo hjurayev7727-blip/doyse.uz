@@ -254,7 +254,8 @@ function forma(G) {
     'fieldset.g-qadam',
     h('legend', h('span', '3'), 'Sozlama va saqlash'),
     sozlama,
-    h('label.yr-pub', h('input', { type: 'checkbox', checked: !!G.pub, onchange: e => (G.pub = e.target.checked ? 1 : 0) }), h('span', 'Kutubxonaga qo‘shish — boshqa ustozlar nusxa olib ishlata oladi, muallif sifatida siz ko‘rsatilasiz (admin tasdig‘idan keyin)')),
+    // 16.12 (47 karta 4): Creator ishi doim ochiq — belgi yo'q, faqat izoh
+    h('p.yr-pub', h('span', 'Saqlangach Kutubxonada ochiq bo‘ladi: boshqalar nusxa olib ishlata oladi, Creator sifatida siz ko‘rsatilasiz.')),
     h('div.yr-nav', tugma('2-qadam', { tur: 'oq', onclick: () => korsat(2) }), h('button.btn.btn--sariq.g-tugma', { type: 'button', onclick: saqla }, ikon('tasdiq', { o: 18 }), h('span', G.id ? 'Saqlash' : 'Saqlash va havola olish'))),
   );
   const QN = ['Tur', 'Mavzu va savollar', 'Sozlama'];

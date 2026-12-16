@@ -39,8 +39,17 @@ const les = (
     },
   })
 ).les;
-assert.equal((await c('korish', B, { id: les.id })).err, 'id', 'ulashilmagan dars ko‘rinmaydi');
-assert.equal((await c('nusxa', B, { id: les.id })).err, 'id');
+// 16.12 (Sultan, 47 karta 4: «Har doim»): Creator darsi saqlanishi bilan ochiq — Kutubxonada (drpub) va havola orqali
+assert.equal((await c('korish', B, { id: les.id })).ok, 1, 'saqlangan dars ochiq');
+const pub = (await mkS().get('drpub')) || [];
+assert.ok(
+  pub.some(x => x.id === les.id && x.by === 'Aziza' && x.n === 1),
+  'Kutubxonada Creator nomi bilan',
+);
+assert.ok(
+  !JSON.stringify(pub).includes('501') && !JSON.stringify(pub).includes('3-guruh'),
+  'Kutubxonada tg va guruh yo‘q',
+);
 assert.equal((await c('ulash', B, { id: les.id })).err, 'id', 'begona darsni ulashib bo‘lmaydi');
 assert.equal((await c('ulash', A, { id: les.id })).ok, 1);
 assert.equal((await c('korish', null, { id: les.id })).err, 'auth');
@@ -58,6 +67,24 @@ for (const [id, ts] of [
   ['r2', 9],
 ])
   await mkS().set('drn_501_' + id, { id, les: les.id, ts });
+// 47 karta 8A: bir xil nomli ikkinchi nusxa — «(2)»
+const n2 = await c('nusxa', B, { id: les.id });
+assert.equal((await c('list', B)).les.find(x => x.id === n2.id).nm, 'Dars (2)', 'takror nusxa raqamlanadi');
+// shikoyat: bir kishidan bir marta; 3 ta turli kishidan keyin Kutubxonadan yashiriladi
+const sh = token => PUBLIC_DARS['web.shikoyat'](mkS(), { token, tur: 'dars', id: les.id, why: 'nojo‘ya' });
+await sh(B);
+await sh(B);
+assert.ok(
+  ((await mkS().get('drpub')) || []).some(x => x.id === les.id),
+  'bitta kishining 2 shikoyati yetmaydi',
+);
+const T3 = (await session(mkS(), 503, 'Cho‘lpon')).token;
+const T4 = (await session(mkS(), 504, 'Dilnoza')).token;
+await sh(T3);
+assert.equal((await sh(T4)).ok, 1);
+assert.ok(!((await mkS().get('drpub')) || []).some(x => x.id === les.id), '3 shikoyatdan keyin yashiriladi');
+await c('save', A, { les: { ...les } });
+assert.ok(!((await mkS().get('drpub')) || []).some(x => x.id === les.id), 'qayta saqlansa ham qaytib chiqmaydi');
 assert.deepEqual((await c('list', A, { ot: 1 })).ot, { [les.id]: { n: 2, ts: 9 } });
 assert.equal((await c('list', A)).ot, undefined);
 await c('del', A, { id: les.id });

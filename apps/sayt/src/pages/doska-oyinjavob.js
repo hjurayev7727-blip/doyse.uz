@@ -34,21 +34,26 @@ export function oyinJavob(s, k) {
   const jami = (q.t || s.o?.tm || 20) * 1000;
   const qoldi = s.ends ? Math.max(0, s.ends - Date.now()) : jami;
   const n = q.o.length;
-  const el = (j, v, ichi) =>
-    h(
+  // oz — javob matni rasm ICHIDA turadigan o'yinlar (16.12, Sultan 3-karta: «doskada B»): yozuvni rasm o'ramiga qo'yadi
+  const el = (j, v, ichi, oz) => {
+    const yoz = h('div.oj-yozuv', shakl(j), h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null);
+    return h(
       'div.oj-el',
-      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : '') + (String(v).length > 40 ? ' oj-el--uzun' : ''), style: { '--j': String(j) } },
-      ichi,
-      h('div.oj-yozuv', shakl(j), h('span', v), rev && s.dist ? h('b.oj-son', String(dist[j] || 0)) : null),
+      { class: 'oj-r' + (j % 4) + (rev ? (j === q.c ? ' oj-el--togri' : ' oj-el--xato') : '') + (kes.has(j) ? ' oj-el--kesik' : '') + (String(v).length > 40 ? ' oj-el--uzun' : String(v).length > 14 ? ' oj-el--orta' : ''), style: { '--j': String(j) } },
+      oz ? oz(yoz) : [ichi, yoz],
     );
+  };
+  const img = (nom, cls = '') => h('img' + cls, { src: RASM + nom + '.webp', alt: '', draggable: false });
   const T = {
-    shar: () => q.o.map((v, j) => el(j, v, [h('i.oj-shar', shakl(j)), h('i.oj-ip')])),
+    // 16.12 (Sultan: «baliq, shar, poyezd mashinalardek real»): Gemini 3D sharlar, javob shar ichidagi oq doirada
+    shar: () => q.o.map((v, j) => el(j, v, null, y => h('div.oj-shar', img('shar-' + (j % 4)), y))),
     // 16.12 (Sultan kartalari 3-4): Gemini 3D mashinalar, eshikdagi oq doirada variant shakli; trek foni — tribuna va asfalt
     yolak: () => [q.o.map((v, j) => el(j, v, h('i.oj-iz', h('i.oj-mashina', h('img', { src: RASM + 'mashina-' + (j % 4) + '.webp', alt: '', draggable: false }), shakl(j))))), h('i.oj-marra')],
     // 16.12 (kartalar 1-2, 14): javob matni bulut ichida, Gemini 3D samolyot; samolyot izi — o'yin ichidagi taymer
     bulut: () => [h('i.oj-osmon-iz'), h('img.oj-samolyot', { src: RASM + 'samolyot.webp', alt: '', draggable: false }), q.o.map((v, j) => el(j, v, null))],
-    poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', h('i.oj-lokomotiv'), q.o.map((v, j) => el(j, v, h('i.oj-vagon', shakl(j)))))],
-    baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, h('i.oj-baliq', shakl(j))))],
+    // vagon ochiq: javob taxtasi — vagondagi yuk, belgi vagon yonidagi oq panelda; tunnel — fon rasmining o'zi (niqob bilan oldinga chiqadi)
+    poyezd: () => [h('i.oj-tunnel'), h('div.oj-tarkib', img('lokomotiv', '.oj-lokomotiv'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-vagon', y, img('vagon-' + (j % 4)), h('i.oj-vagon-belgi', shakl(j))))))],
+    baliq: () => [h('i.oj-qarmoq'), q.o.map((v, j) => el(j, v, null, y => h('div.oj-baliq', img('baliq-' + (j % 4)), y)))],
   };
   return h(
     'div.oj',
@@ -66,14 +71,20 @@ export const telefonOyin = k => (oyinJavobli(k) ? '.oj-tel.oj-tel--' + ICHI[k] :
 /* 16.12 (Sultan: «poygada ishtirokchilarni ham shunaqa qilish — raqobat kuchayadi»):
    javob ochilgach pastdan ishtirokchilar poygasi chiqadi — har o'yinchi o'z mashinasi (samolyotda — samolyoti) bilan,
    avvalgi joyidan yangi joyiga haydaydi. Yetakchi marraga savollar ulushicha yaqinlashadi: oxirgi savolda — marrada. */
-const ULOV = { yolak: i => RASM + 'mashina-' + (i % 4) + '.webp', bulut: () => RASM + 'samolyot.webp' };
-// 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport CSS/emoji bilan chiziladi
-const BELGI_ULOV = { shar: 'shar', baliq: '🐟', poyezd: '🚃', ustun: '🧗', panjara: '⭐', suzish: '🎈' };
+const ULOV = {
+  yolak: i => RASM + 'mashina-' + (i % 4) + '.webp',
+  bulut: () => RASM + 'samolyot.webp',
+  // 16.12 (8 karta, 5A): sharlar, baliqlar, poyezdda — o'yinning o'z Gemini rasmi, oq doira/panelda o'yinchi avatari
+  shar: i => RASM + 'shar-' + (i % 4) + '.webp',
+  baliq: i => RASM + 'baliq-' + (i % 4) + '.webp',
+  poyezd: i => RASM + 'vagon-' + (i % 4) + '.webp',
+};
+// 16.12 (Sultan: «har o'yinda o'z transporti»): rasmi yo'q o'yinlarda transport emoji bilan chiziladi
+const BELGI_ULOV = { ustun: '🧗', panjara: '⭐', suzish: '🎈' };
 /** Mexanika kaliti → ishtirokchilar poygasi turi (o'yin ichidagi javobli o'yinlar o'z turida, qolganlari sahna joylashuvi bo'yicha). */
 export const ipTuri = (k, l) => ICHI[k] || l || 'oddiy';
 const ulovChiz = (k, n, r, orin) => {
-  if (ULOV[k]) return [h('img', { src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : null];
-  if (BELGI_ULOV[k] === 'shar') return h('i.ip-shar', { style: { '--sh': avatarRang(n) } }, avatar(n));
+  if (ULOV[k]) return [h('img', { src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : k === 'bulut' ? null : h('i.ip-yuz', avatar(n))];
   if (BELGI_ULOV[k]) return [h('i.ip-emoji', { 'aria-hidden': 'true' }, BELGI_ULOV[k]), avatar(n, 'ip-av-kichik')];
   return avatar(n);
 };

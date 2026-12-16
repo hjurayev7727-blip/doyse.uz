@@ -22,7 +22,7 @@ const MAXSUS = [
   [/^\/dars\/urinish\//, (m, q) => (/^darslik-(\d+)-/.test(q.get('d') || '') ? '/sertifikat/darslik/' + /^darslik-(\d+)-/.exec(q.get('d'))[1] : '/dars')],
   [/^\/dars\//, () => '/dars'],
   [/^\/kurslar\/([^/]+)\/(dars|test)/, m => '/kurslar/' + m[1]],
-  [/^\/studiya\/(dars|natija)\//, () => '/studiya/darslar'],
+  [/^\/studiya\/(dars|natija)\//, () => '/studiya?tab=mening'],
   [/^\/studiya\/(oyin|yarat)/, () => '/studiya'],
   [/^\/studiya\//, () => '/studiya'],
   [/^\/(oyin|duel|musobaqa|kartochka|kazus|u)(\/|$)/, () => '/oyinlar'],

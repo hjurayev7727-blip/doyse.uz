@@ -440,6 +440,27 @@ async function ulashilgan(S, id) {
   return les ? { les, tg } : null;
 }
 
+// 16.12 (Sultan, 47 karta 4: «Har doim»): Creator ishi doim ochiq — saqlangan dars avtomatik Kutubxonaga chiqadi (drpub),
+// havola orqali ko'rish/nusxa uchun drx_ ham yoziladi. 3 ta turli shikoyatdan keyin yashiriladi (drh_<id>), o'chirilsa — chiqadi.
+const PUB_MAX = 300;
+export async function drPub(S, les, tg, on, ism) {
+  const L = ((await S.get('drpub')) || []).filter(x => x.id !== les.id);
+  if (on && !les.tez && les.sg?.length && !(await S.get('drh_' + les.id))) {
+    const by = str(await nameOfTg(S, tg, (await getUser(S, tg))?.name || ism), 60);
+    L.unshift({
+      id: les.id,
+      nm: les.nm,
+      by,
+      fanN: les.fanN || '',
+      n: les.sg.length,
+      k: [...new Set(les.sg.map(x => (x.t === 'zanjir' ? x.k : x.t === 'doska' ? 'dg:' + x.g : x.t)))].slice(0, 3),
+      ts: now(),
+    });
+    await S.set('drx_' + les.id, tg);
+  }
+  await S.set('drpub', L.slice(0, PUB_MAX));
+}
+
 export const PUBLIC_DARS = {
   async 'web.dars.list'(S, b) {
     const r = await me(S, b);
@@ -465,6 +486,7 @@ export const PUBLIC_DARS = {
     if (i >= 0) L[i] = les;
     else L.unshift(les);
     await S.set('drs_' + r.s.tg, L);
+    await drPub(S, les, r.s.tg, true, r.s.name);
     return { ok: 1, les };
   },
   // 15.12: darsni havola orqali boshqa ustozga berish — ulash (egasi) → korish va nusxa (havolani ochgan ustoz)
@@ -496,9 +518,39 @@ export const PUBLIC_DARS = {
     if (!u) return { err: 'id' };
     const L = await list(S, r.s.tg);
     if (L.length >= MAX) return { err: 'max', lim: MAX };
-    const les = cleanLes({ ...u.les, tags: [] }); // yangi id; guruh belgilari egasiniki — ko'chmaydi
+    // 16.12 (47 karta, 8A): bir xil nomli nusxaga «(2)», «(3)» qo'shiladi — Ishlarimda farqlanadi
+    const asl = String(u.les.nm || '').replace(/ \(\d+\)$/, '');
+    let nm = asl;
+    for (let i = 2; L.some(x => x.nm === nm) && i < 100; i++) nm = asl + ' (' + i + ')';
+    const les = cleanLes({ ...u.les, nm, tags: [] }); // yangi id; guruh belgilari egasiniki — ko'chmaydi
     await S.set('drs_' + r.s.tg, [les, ...L]);
     return { ok: 1, id: les.id };
+  },
+  // 16.12 (47 karta 4): Kutubxonadagi Creator ishiga shikoyat — bir kishidan bir marta; 3 ta turli shikoyat bo'lsa ish yashiriladi
+  async 'web.shikoyat'(S, b) {
+    const r = await me(S, b);
+    if (r.err) return r;
+    const tur = b.tur === 'ug' ? 'ug' : 'dars';
+    const id = String(b.id || '').slice(0, 40);
+    if (!/^[\w-]{3,40}$/.test(id)) return { err: 'id' };
+    const k = 'shk_' + tur + '_' + id;
+    const L = (await S.get(k)) || [];
+    if (!L.some(x => x.tg === r.s.tg)) L.push({ tg: r.s.tg, why: str(b.why, 200), ts: now() });
+    await S.set(k, L.slice(0, 50));
+    if (L.length >= 3) {
+      if (tur === 'dars') {
+        await S.set('drh_' + id, 1);
+        await S.set(
+          'drpub',
+          ((await S.get('drpub')) || []).filter(x => x.id !== id),
+        );
+      } else
+        await S.set(
+          'ugpub',
+          ((await S.get('ugpub')) || []).filter(x => x !== id),
+        );
+    }
+    return { ok: 1 };
   },
   async 'web.dars.del'(S, b) {
     const r = await me(S, b);
@@ -508,6 +560,7 @@ export const PUBLIC_DARS = {
       (await list(S, r.s.tg)).filter(x => x.id !== String(b.id || '')),
     );
     if (ID_RE.test(String(b.id || '')) && (await S.get('drx_' + b.id)) === r.s.tg) await S.del('drx_' + b.id);
+    await drPub(S, { id: String(b.id || '') }, r.s.tg, false);
     if ((await S.get('drsl_' + r.s.tg))?.id === String(b.id || '')) await S.del('drsl_' + r.s.tg); // doskadagi dars o'chirilsa — doska yozuvi ham
     return { ok: 1 };
   },

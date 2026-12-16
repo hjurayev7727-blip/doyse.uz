@@ -36,6 +36,10 @@ html:has(.jl-doska, .jl) .bayram-qor {
 html:is(:has(.jl-doska), :has(.jl), :has(.ef)) .bayram-qor {
   display: none;
 }
+/* 16.12 (47 karta, 21A): Studiya, Yaratish va dars muharririda ham qor yo'q (bosh sahifada qoladi) */
+html:is(:has(.st-ish), :has(.dm), :has(.g-usta)) .bayram-qor {
+  display: none;
+}
 .bayram-salyut {
   z-index: 70;
 }

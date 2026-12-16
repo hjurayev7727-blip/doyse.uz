@@ -27,3 +27,59 @@ export async function mavzuSavollari(set) {
   const r = g ? await apiGet('oyin', { id: g.id }, { ttl: 3600_000 }).catch(() => ({})) : {};
   return (r.items || []).filter(x => x.q && x.o?.length >= 2);
 }
+
+/** 16.12 (47 karta, 25A): bitta qidiruv maydoni «Mavzu yozing…» — fan o'zi aniqlanadi.
+    Qaytaradi: { node, val() → set ('fan-t'), nom() → mavzu nomi, fan() → fan id, qoy(set) }. */
+export function mavzuQidiruv(F, { bosh: set0, ozgar } = {}) {
+  let L = [];
+  let tanlangan = null;
+  const fanN = id => F.find(f => f.id === id)?.n || '';
+  const kiritma = h('input.kiritma.mq__kirit', { type: 'search', placeholder: 'Mavzu yozing… (masalan: jazo tayinlash)', 'aria-label': 'Mavzu', autocomplete: 'off', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'mq-ruyxat' });
+  const ruyxat = h('ul.mq__ruyxat#mq-ruyxat', { role: 'listbox', hidden: true });
+  const belgi = h('small.mq__fan');
+  const qoy = x => {
+    tanlangan = x;
+    kiritma.value = x ? x.nom : '';
+    belgi.textContent = x ? fanN(x.fan) : '';
+    yop();
+    ozgar?.();
+  };
+  const yop = () => ((ruyxat.hidden = true), kiritma.setAttribute('aria-expanded', 'false'));
+  const kichik = s => s.toLocaleLowerCase('uz').replace(/[‘’ʻʼ`']/g, "'");
+  const izla = () => {
+    const q = kichik(kiritma.value.trim());
+    const T = (q ? L.filter(x => kichik(x.nom + ' ' + fanN(x.fan)).includes(q)) : L).slice(0, 8);
+    ruyxat.replaceChildren(...(T.length ? T.map(x => h('li', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(x)) }, h('span', x.nom), h('small', fanN(x.fan)))) : [h('li.mq__yoq', 'Topilmadi')]));
+    ruyxat.hidden = false;
+    kiritma.setAttribute('aria-expanded', 'true');
+  };
+  kiritma.addEventListener('input', () => {
+    if (tanlangan && kiritma.value !== tanlangan.nom) ((tanlangan = null), (belgi.textContent = ''), ozgar?.());
+    izla();
+  });
+  kiritma.addEventListener('focus', izla);
+  kiritma.addEventListener('blur', () => setTimeout(yop, 150));
+  kiritma.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      const b = ruyxat.querySelector('li[role=option]');
+      if (b && !ruyxat.hidden) b.dispatchEvent(new Event('pointerdown'));
+    } else if (e.key === 'Escape') yop();
+  });
+  apiGet('oyinlar', {}, { ttl: 3600_000 })
+    .catch(() => ({}))
+    .then(R => {
+      const kor = new Set();
+      const fanlar = new Set(F.map(f => f.id));
+      L = (R.list || []).filter(g => fanlar.has(g.fan) && !kor.has(g.fan + '-' + g.t) && kor.add(g.fan + '-' + g.t)).map(g => ({ set: g.fan + '-' + g.t, fan: g.fan, nom: g.title }));
+      const x = L.find(y => y.set === set0);
+      if (x) qoy(x);
+    });
+  return {
+    node: h('div.mq', kiritma, belgi, ruyxat),
+    val: () => tanlangan?.set || '',
+    nom: () => tanlangan?.nom || '',
+    fan: () => tanlangan?.fan || '',
+    qoy: set => qoy(L.find(y => y.set === set) || null),
+  };
+}

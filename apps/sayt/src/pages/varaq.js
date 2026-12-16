@@ -14,7 +14,7 @@ export default async function varaq({ query }) {
   const q = Object.fromEntries(['gid', 'les', 'run', 'xato'].map(k => [k, query?.get(k) || undefined]));
   const r = await api('web.varaq', { token: S.token, ...q });
   if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), xato(r.err)) };
-  if (!r.qs.length) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), bosh({ ikonka: 'vazifa', nom: 'Savol topilmadi', matn: 'Darsga savol qo‘shing, varaqa shu savollardan tayyorlanadi.', amal: tugma('Darslarim', { href: '/studiya/darslar' }) })) };
+  if (!r.qs.length) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), bosh({ ikonka: 'vazifa', nom: 'Savol topilmadi', matn: 'Darsga savol qo‘shing, varaqa shu savollardan tayyorlanadi.', amal: tugma('Ishlarim', { href: '/studiya?tab=mening' }) })) };
   return {
     title: r.title, // PDF fayl nomi ham shu
     node: h(

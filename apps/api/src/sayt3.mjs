@@ -959,10 +959,12 @@ export const PUBLIC_SAYT3 = {
       L.unshift(id);
       await S.set(lk, L);
     }
-    const T = (await teacherOf(S, s.tg)) || (await ustOpen(S, s.tg)),
-      want = b.g?.pub ? 1 : 0;
-    // 116: ommaviy — admin tasdig'idan keyin; tahrir qilingan tasdiqlangan o'yin qayta ko'rikka
-    const st = want ? 'wait' : '';
+    const T = (await teacherOf(S, s.tg)) || (await ustOpen(S, s.tg));
+    // 16.12 (Sultan, 47 karta 4: «Har doim»): Creator o'yini doim ochiq — admin navbatisiz Kutubxonaga chiqadi;
+    // 3 ta shikoyat olgan (shk_ug_<id>) yoki admin rad etgan o'yin qaytib chiqmaydi
+    const yashir = old?.st === 'no' || ((await S.get('shk_ug_' + id)) || []).length >= 3;
+    const want = 0;
+    const st = yashir ? 'no' : 'ok';
     const it = {
       ...g,
       id,
@@ -978,7 +980,7 @@ export const PUBLIC_SAYT3 = {
       ts: now(),
     };
     await S.set('ug_' + id, it);
-    await ugPubIdx(S, id, false);
+    await ugPubIdx(S, id, st === 'ok');
     await ugQueue(S, id, !!want);
     return { ok: 1, id, st };
   },
@@ -2029,7 +2031,9 @@ export async function hamjamiyat(S) {
     cr = Object.values(W)
       .sort((a, b) => b.p - a.p)
       .slice(0, 10);
-  return { ok: 1, list, creators: cr };
+  // 16.12 (47 karta 4): Creatorlar darslari — avtomatik ochiq (dars.mjs drPub)
+  const les = ((await S.get('drpub')) || []).slice(0, 60);
+  return { ok: 1, list, creators: cr, les };
 }
 
 export const ADMIN_SAYT3 = {

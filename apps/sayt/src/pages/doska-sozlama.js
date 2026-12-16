@@ -5,7 +5,6 @@ import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { ikon } from '../ui/ikon.js';
 import { KUYLAR, SOZ, musiqa } from '../core/ovoz.js';
-import { TEMALAR, temaNamuna } from './doska-tema.js';
 import { MEX_SAHNA, avatar } from './doska-sahna.js';
 import { jNom, jRang } from './doska-oyinlar.js';
 import { SAVOL_TUR } from './savol-yozish.js';
@@ -119,14 +118,7 @@ export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
       almash('tel', 'Telefonda savol matni'),
       h('h3', ikon('kubok', { o: 18 }), 'To‘liq reyting'),
       h('div.dz-chiplar', chip('lb', 1, 'Har savol'), chip('lb', 2, 'Har 2 ta'), chip('lb', 3, 'Har 3 ta'), chip('lb', 5, 'Har 5 ta'), chip('lb', 0, 'Oxirida')),
-      h('h3', ikon('oyna', { o: 18 }), 'Tema'),
-      h(
-        'div.dz-temalar',
-        Object.keys(TEMALAR).map(k => {
-          const t = temaNamuna(k);
-          return h('button.dz-tema' + (o.tema === k ? '.on' : ''), { type: 'button', title: t.nom, 'aria-label': t.nom, style: { background: t.fon }, onclick: () => yubor({ o: { tema: k } }) }, t.J.map(c => h('i', { style: { background: c } })));
-        }),
-      ),
+      // 16.12 (47 karta, 42A): Tema tanlovi yo'q — har o'yin o'z rangida
       s.o?.rj === 'oddiy' && [h('h3', ikon('oyinlar', { o: 18 }), 'Sahna'), h('select.kiritma', { onchange: e => yubor({ sc: e.target.value }) }, Object.entries(MEX_SAHNA).map(([k, x]) => h('option', { value: k, selected: s.sc === k }, x.nom)))],
       h('h3', ikon('naushnik', { o: 18 }), 'Musiqa va ovoz'),
       h('select.kiritma', { onchange: e => yubor({ o: { mus: e.target.value } }) }, Object.entries(KUYLAR).map(([k, n]) => h('option', { value: k, selected: (o.mus || '') === k }, n))),

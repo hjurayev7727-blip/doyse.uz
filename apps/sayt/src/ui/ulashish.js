@@ -9,8 +9,9 @@ import { ikon } from './ikon.js';
 export const tgUlash = (url, matn) => 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(matn);
 
 /** oldin — havola ishlashi uchun avval bajariladigan ish (masalan, darsni ulashilgan deb belgilash); false qaytarsa oyna ochilmaydi. */
-export function ulashish(nom, yol, { oldin } = {}) {
-  const och = async () => {
+/** 16.12 (47 karta, 7B): «⋯» menyu ichidan ochish uchun — tugmasiz, faqat oynani ochadigan funksiya. */
+export function ulashishOch(nom, yol, { oldin } = {}) {
+  return async () => {
     if (oldin && (await oldin()) === false) return;
     const url = saytHavola(yol);
     const kiritma = h('input.kiritma', { value: url, readOnly: true, 'aria-label': 'Havola', onclick: e => e.target.select() });
@@ -35,5 +36,8 @@ export function ulashish(nom, yol, { oldin } = {}) {
     document.body.append(d);
     d.showModal();
   };
+}
+export function ulashish(nom, yol, opt = {}) {
+  const och = ulashishOch(nom, yol, opt);
   return h('button.btn.btn--oq.btn--kichik.ulash-tug', { type: 'button', 'aria-label': 'Ulashish', onclick: och }, ikon('ulash', { o: 18 }), h('span', 'Ulashish'));
 }

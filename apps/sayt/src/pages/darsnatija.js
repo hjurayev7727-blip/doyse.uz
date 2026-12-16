@@ -47,7 +47,7 @@ async function royxat() {
               ),
             ),
           )
-        : bosh({ ikonka: 'grafik', nom: 'Hali dars o‘tkazilmagan', matn: 'Darsni doskada boshlang — yakunlagach natija shu yerda saqlanadi.', amal: tugma('Darslarim', { href: '/studiya/darslar' }) }),
+        : bosh({ ikonka: 'grafik', nom: 'Hali dars o‘tkazilmagan', matn: 'Darsni doskada boshlang — yakunlagach natija shu yerda saqlanadi.', amal: tugma('Ishlarim', { href: '/studiya?tab=mening' }) }),
     ),
   };
 }
@@ -117,7 +117,7 @@ async function bitta(id) {
     // S30 (13.12): talaba × savol jadvali — eng qiyin savol tepada; Excel (CSV) yuklab olish
     Q.length && rows.length ? jadval(Q, rows) : (run.xato || []).length && rows.length ? jurnalJadval(run, rows) : null,
     ...(r.tasks || []).map(t => h('section.karta', h('h2.h3', 'Vazifa: ' + t.title), String(t.gid).startsWith('n-') ? tugma('Nazoratni kuzatish', { tur: 'oq', kichik: true, href: '/studiya/nazorat/' + t.gid.slice(2) }) : null, h('p.kichik', 'Muddat: ' + sana(t.until) + ' · bajardi: ' + t.done.length), t.done.length ? h('ul.ug-top', t.done.map(d => h('li', h('span', d.n), h('strong', d.b + '%')))) : null)),
-    h('div.imt-ball__amal', tugma('Uyga vazifa berish', { href: '/studiya/vazifa?run=' + id, kichik: true, ikonka: 'vazifa' }), tugma('Excelga yuklash', { tur: 'oq', kichik: true, ikonka: 'grafik', onclick: () => excel(run, rows, r.kelmadi || [], Q) }), tugma('Varaqa', { tur: 'oq', kichik: true, ikonka: 'kitob', href: '/studiya/varaq?run=' + id }), tugma('Darslarim', { tur: 'oq', href: '/studiya/darslar', kichik: true }), ochir),
+    h('div.imt-ball__amal', tugma('Uyga vazifa berish', { href: '/studiya/vazifa?run=' + id, kichik: true, ikonka: 'vazifa' }), tugma('Excelga yuklash', { tur: 'oq', kichik: true, ikonka: 'grafik', onclick: () => excel(run, rows, r.kelmadi || [], Q) }), tugma('Varaqa', { tur: 'oq', kichik: true, ikonka: 'kitob', href: '/studiya/varaq?run=' + id }), tugma('Ishlarim', { tur: 'oq', href: '/studiya?tab=mening', kichik: true }), ochir),
   );
   return { title: 'Natija: ' + run.nm, node };
 }
