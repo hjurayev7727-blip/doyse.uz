@@ -113,6 +113,32 @@ const MEM = {
   zor: ['🔥 {n} +{b} ball!', '⚡ {n} chaqmoqdek!', '💪 {n} kuchli javob!'],
 };
 const tanla = (a, i, x) => a[Math.abs(i) % a.length].replace('{n}', x.n ?? '').replace('{k}', x.k ?? '').replace('{b}', x.b ?? '');
+/** 17.12 (Sultan: «telda hammasi bir xil»): telefon pastidagi sahna — o'yinchi va yaqin raqiblari o'yin transportida.
+    Elementlar ism bo'yicha saqlanadi: ball o'zgarsa transport joyidan silliq siljiydi. Rasmi yo'q o'yinda sahna yashirin. */
+export function telefonSahna() {
+  const bor = new Map(); // ism → { el, r }
+  const node = h('div.ts', { hidden: true, 'aria-hidden': 'true' });
+  const chiz = (k, yaqin) => {
+    const t = ICHI[k];
+    node.hidden = !ULOV[t] || !yaqin;
+    if (node.hidden) return;
+    if (node.dataset.t !== t) (bor.clear(), node.replaceChildren(), (node.dataset.t = t));
+    for (const [n, x] of bor) if (!yaqin.some(y => y.n === n)) (x.el.remove(), bor.delete(n));
+    yaqin.forEach((y, i) => {
+      let x = bor.get(y.n);
+      if (!x) {
+        const band = [...bor.values()].map(z => z.r);
+        const r = y.men ? 0 : [1, 2, 3].find(c => !band.includes(c));
+        x = { r, el: h('div.ts-u', { class: y.men ? 'ts-u--men' : '' }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](r), alt: '', draggable: false })) };
+        bor.set(y.n, x);
+        node.append(x.el);
+      }
+      x.el.style.setProperty('--v', y.v.toFixed(3));
+      x.el.style.setProperty('--q', String(i));
+    });
+  };
+  return { node, chiz };
+}
 /** pl — reyting (ball bo'yicha), eski — Map(ism → {v, s, r, o}), k — ipTuri, ulush — o'tgan savollar ulushi (0..1). */
 export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6, savol = 0 } = {}) {
   const top = pl.slice(0, soni);

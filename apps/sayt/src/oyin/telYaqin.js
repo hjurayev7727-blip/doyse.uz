@@ -1,0 +1,10 @@
+/** Telefon sahnasi (17.12): o'yinchining o'zi va reytingda eng yaqin ikki raqibi. v — uchovining eng yuqori baliga nisbatan 0..1. */
+export function telYaqin(board, men, ball = 0) {
+  const raqib = (board || [])
+    .filter(x => x.n !== men)
+    .map(x => ({ n: x.n, s: x.s || 0 }))
+    .sort((a, b) => Math.abs(a.s - ball) - Math.abs(b.s - ball))
+    .slice(0, 2);
+  const eng = Math.max(1, ball, ...raqib.map(x => x.s));
+  return [{ n: men, s: ball, men: true }, ...raqib].map(x => ({ ...x, v: Math.max(0, x.s) / eng }));
+}
