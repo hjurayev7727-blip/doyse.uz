@@ -112,7 +112,8 @@ export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval', 'su
   FILE_RE = /^\d{1,15}\/[a-z0-9]{12}\.(pdf|png|jpg|webp|mp4)$/,
   // 17.12: video — ustoz yuklagan mp4 (/api/tq/...) yoki saytning o'z videosi (/video/..., /jazo/<dars>/v/...)
   MP4_RE = /^(\d{1,15}\/[a-z0-9]{12}\.mp4|\/(video|jazo)\/[a-z0-9-]{1,40}(\/v)?\/[a-z0-9_-]{1,40}\.mp4)$/,
-  POSTER_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/(video|jazo)\/[a-z0-9-]{1,40}(\/v)?\/[a-z0-9_-]{1,40}\.(jpg|webp|png))$/,
+  POSTER_RE =
+    /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/(video|jazo)\/[a-z0-9-]{1,40}(\/v)?\/[a-z0-9_-]{1,40}\.(jpg|webp|png))$/,
   RASM_RE = /^\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)$/,
   // slayd rasmi: yuklangan fayl yoki saytdagi qolip rasmi
   SL_IMG_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/rasm\/[a-z0-9_/-]{1,80}\.(png|jpg|webp))$/,
@@ -172,10 +173,25 @@ function cleanSl(x) {
   if (k === 'kr') {
     const it = (Array.isArray(x.it) ? x.it : [])
       .slice(0, 6)
-      .map(y => ({ a: str(y?.a, 80), b: str(y?.b, 300), ...(y?.u ? { u: str(y.u, 20) } : {}), ...(Number.isInteger(y?.c) && y.c >= 0 && y.c < 6 ? { c: y.c } : {}), ...(Number.isFinite(+y?.w) && +y.w > 0 ? { w: Math.min(100, +y.w | 0) } : {}) }))
+      .map(y => ({
+        a: str(y?.a, 80),
+        b: str(y?.b, 300),
+        ...(y?.u ? { u: str(y.u, 20) } : {}),
+        ...(Number.isInteger(y?.c) && y.c >= 0 && y.c < 6 ? { c: y.c } : {}),
+        ...(Number.isFinite(+y?.w) && +y.w > 0 ? { w: Math.min(100, +y.w | 0) } : {}),
+      }))
       .filter(y => y.a || y.b);
     // 17.12: qator — rangli qatorlar; bar — o'suvchi ustunlar; daraxt — ildiz + shoxlar; ikki — ikki ustunli taqqoslash
-    return it.length ? { k, h: str(x.h, 120), it, ...(['son', 'raqam', 'qator', 'bar', 'daraxt', 'ikki'].includes(x.v) ? { v: x.v } : {}), ...(x.r ? { r: str(x.r, 160) } : {}), ...qo } : null;
+    return it.length
+      ? {
+          k,
+          h: str(x.h, 120),
+          it,
+          ...(['son', 'raqam', 'qator', 'bar', 'daraxt', 'ikki'].includes(x.v) ? { v: x.v } : {}),
+          ...(x.r ? { r: str(x.r, 160) } : {}),
+          ...qo,
+        }
+      : null;
   }
   if (k === 'zr') {
     const it = (Array.isArray(x.it) ? x.it : [])
@@ -183,7 +199,13 @@ function cleanSl(x) {
       .map(y => ({
         a: str(y?.a, 60),
         b: str(y?.b, 120),
-        s: (Array.isArray(y?.s) ? y.s : []).slice(0, 5).map(z => ({ w: Math.max(2, Math.min(100, Number(z?.w) | 0)), c: ['g', 'h', 'x', 'r'].includes(z?.c) ? z.c : 'g', t: str(z?.t, 60) })),
+        s: (Array.isArray(y?.s) ? y.s : [])
+          .slice(0, 5)
+          .map(z => ({
+            w: Math.max(2, Math.min(100, Number(z?.w) | 0)),
+            c: ['g', 'h', 'x', 'r'].includes(z?.c) ? z.c : 'g',
+            t: str(z?.t, 60),
+          })),
       }))
       .filter(y => y.a && y.s.length);
     return it.length ? { k, h: str(x.h, 120), it, ...qo } : null;
@@ -224,7 +246,14 @@ export function cleanAnsSg(t, x) {
     const o = opts(x.o, 2, 4, 80);
     const V = o.length ? o : ['Ha', 'Yoʻq'];
     const tm = Math.round(Number(x.tm));
-    return { q: q || 'Siz sudyasiz: qanday hukm?', o: V, ...(txt0 ? { txt: txt0 } : {}), tm: [15, 20, 30, 45, 60, 90].includes(tm) ? tm : 30, c: idx(x.c, V.length), e: str(x.e, 400) };
+    return {
+      q: q || 'Siz sudyasiz: qanday hukm?',
+      o: V,
+      ...(txt0 ? { txt: txt0 } : {}),
+      tm: [15, 20, 30, 45, 60, 90].includes(tm) ? tm : 30,
+      c: idx(x.c, V.length),
+      e: str(x.e, 400),
+    };
   }
   // 17.12: shartlar ro'yxati — talaba bajarilgan shartlarni belgilaydi (ok — to'g'ri to'plam)
   if (t === 'shart') {
@@ -234,7 +263,11 @@ export function cleanAnsSg(t, x) {
       q: q || 'Qaysi shartlar bajarilgan?',
       o,
       ...(txt0 ? { txt: txt0 } : {}),
-      ok: [...new Set((Array.isArray(x.ok) ? x.ok : []).map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < o.length))],
+      ok: [
+        ...new Set(
+          (Array.isArray(x.ok) ? x.ok : []).map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < o.length),
+        ),
+      ],
       ...(x.e ? { e: str(x.e, 400) } : {}),
     };
   }
@@ -244,7 +277,11 @@ export function cleanAnsSg(t, x) {
     const n = raw.length;
     const to = v => (Number.isInteger(v) && v > 0 && v < n ? v : str(v, 160) || 'Natija');
     const nd = raw.map(y => ({ q: str(y?.q, 200) || 'Savol', to: [to(y?.to?.[0]), to(y?.to?.[1])] }));
-    return { q: q || 'Qaror daraxti', ...(txt0 ? { txt: txt0 } : {}), nd: nd.length ? nd : [{ q: 'Savol', to: ['Ha', 'Yoʻq'] }] };
+    return {
+      q: q || 'Qaror daraxti',
+      ...(txt0 ? { txt: txt0 } : {}),
+      nd: nd.length ? nd : [{ q: 'Savol', to: ['Ha', 'Yoʻq'] }],
+    };
   }
   // ochiq savol: mez — namunaviy javob (AI bahosi va ustoz uchun, talabaga ko'rsatilmaydi)
   if (t === 'ochiq') return { q, ...(txt0 ? { txt: txt0 } : {}), ...(x.mez ? { mez: str(x.mez, 1500) } : {}) };
@@ -302,13 +339,40 @@ export async function topGuruhga(S, ustoz, nom, dars, rows) {
   if (!tok || !S.db || !rows?.length) return 0;
   const t = String(nom).toLowerCase().trim();
   const { results } = await S.db.prepare('SELECT chat, title FROM tg_chat').all();
-  const c = results.find(x => String(x.title || '').toLowerCase().trim() === t) || results.find(x => String(x.title || '').toLowerCase().includes(t));
+  const c =
+    results.find(
+      x =>
+        String(x.title || '')
+          .toLowerCase()
+          .trim() === t,
+    ) ||
+    results.find(x =>
+      String(x.title || '')
+        .toLowerCase()
+        .includes(t),
+    );
   if (!c) return 0;
-  const m = await fetch('https://api.telegram.org/bot' + tok + '/getChatMember?chat_id=' + c.chat + '&user_id=' + Number(ustoz)).then(x => x.json()).catch(() => null);
+  const m = await fetch(
+    'https://api.telegram.org/bot' + tok + '/getChatMember?chat_id=' + c.chat + '&user_id=' + Number(ustoz),
+  )
+    .then(x => x.json())
+    .catch(() => null);
   if (!['creator', 'administrator'].includes(m?.result?.status)) return 0;
   const top = [...rows].sort((a, b) => (b.s || 0) - (a.s || 0)).slice(0, 10);
-  const text = '🏆 <b>' + escH(dars) + '</b>\nDars yakunlandi. TOP-10:\n\n' + top.map((x, i) => (['🥇', '🥈', '🥉'][i] || i + 1 + '.') + ' ' + escH(x.n) + ' — <b>' + (x.s || 0) + '</b>').join('\n');
-  const r = await fetch('https://api.telegram.org/bot' + tok + '/sendMessage', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: c.chat, text, parse_mode: 'HTML', disable_web_page_preview: true }) }).then(x => x.json()).catch(() => null);
+  const text =
+    '🏆 <b>' +
+    escH(dars) +
+    '</b>\nDars yakunlandi. TOP-10:\n\n' +
+    top
+      .map((x, i) => (['🥇', '🥈', '🥉'][i] || i + 1 + '.') + ' ' + escH(x.n) + ' — <b>' + (x.s || 0) + '</b>')
+      .join('\n');
+  const r = await fetch('https://api.telegram.org/bot' + tok + '/sendMessage', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ chat_id: c.chat, text, parse_mode: 'HTML', disable_web_page_preview: true }),
+  })
+    .then(x => x.json())
+    .catch(() => null);
   return r?.ok ? 1 : 0;
 }
 export function cleanLes(b, old) {
