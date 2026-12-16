@@ -67,7 +67,7 @@ export const QOLIPLAR = {
   klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
 };
 /** 15.12: doska va telefonda to'liq tekshirilgan o'yinlar. Qolganlari ham ko'rinadi, «Sinovda» belgisi bilan (Sultan qarori). */
-const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court'];
+const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court', 'yol'];
 export const sinovda = k => !KORINADI.includes(k);
 export const oyinTanlovi = () => [...OYINLAR].sort((a, b) => sinovda(a[0]) - sinovda(b[0]));
 /* ---------- 16.12: to'plamning o'yini bitta kalitda — to'plam qatori, «Yaratish» yo'li va server (toplam.mjs OY_RE) bir xil o'qiydi ----------
@@ -148,7 +148,17 @@ function kazusMatni(items) {
 
 /** Mavzu (set = fan-t) + qolip → saqlashga tayyor dars obyekti. */
 export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom }) {
-  if (tpl === 'ozod') return structuredClone((await import('../data/seminar-ozod.js')).default); // savollari ichida — tayyor seminar
+  if (tpl === 'ozod') {
+    // savollari ichida — tayyor seminar; 16.12 (Sultan): test savollari aralash tartibda (og'zakilar oxirida qoladi)
+    const d = structuredClone((await import('../data/seminar-ozod.js')).default);
+    const T = d.qs.filter(x => x.tur !== 'og');
+    for (let i = T.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [T[i], T[j]] = [T[j], T[i]];
+    }
+    d.qs = [...T, ...d.qs.filter(x => x.tur === 'og')];
+    return d;
+  }
   const r = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
   const G = (r.list || []).filter(g => g.fan + '-' + g.t === set);
   if (!G.length) return { err: 'mavzu' };
