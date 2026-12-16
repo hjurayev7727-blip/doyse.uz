@@ -554,3 +554,11 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
   .kon-pastki { position: sticky; bottom: calc(64px + env(safe-area-inset-bottom)); z-index: 5; padding: 10px 0; background: linear-gradient(transparent, var(--fon, #fff) 30%); }
   .kon-pastki .g-tugma { width: 100%; }
 }
+
+/* 16.12 (Sultan, 5-karta): Yaratish bitta tekis sahifa — raqamli qadamlar yo'q, katalog guruhlari tabda, kartalar ixcham */
+.kon-tekis > legend { font: 700 18px/1.3 var(--f-sarlavha); display: flex; gap: 10px; align-items: baseline; }
+.kon-gtab { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+.kon-gtab .chip[aria-selected='true'] { background: #ffc800; border-color: #ffc800; color: #1a1a1a; font-weight: 700; }
+.kon-gizoh { margin: 0 0 10px; color: var(--matn-2, #5b6577); font-size: 14px; }
+.kon-tekis .kon-tor { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.kon-tekis .kon-k strong { font-size: 14px; padding-bottom: 8px; }

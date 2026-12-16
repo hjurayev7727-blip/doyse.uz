@@ -312,29 +312,34 @@ function yangiDars(F, format, fanId) {
     saqla();
     korish();
   };
-  mount(
-    katalog,
-    ...KON_GURUH().map(([nom, izoh, L]) =>
+  // 16.12 (Sultan, 5-karta): bitta sahifa, ichma-ich emas — katalog guruhlari tab bilan, bir vaqtda bittasi ko'rinadi
+  const GR = KON_GURUH();
+  let grI = 0;
+  const grTab = h('div.kon-gtab', { role: 'tablist', 'aria-label': 'O‘yin guruhlari' });
+  const grJoy = h('div');
+  const grChiz = () => {
+    mount(grTab, ...GR.map(([nom, , L], i) => h('button.chip', { type: 'button', role: 'tab', 'aria-selected': String(i === grI), onclick: () => ((grI = i), grChiz()) }, nom + ' · ' + L.length)));
+    const [, izoh, L] = GR[grI];
+    mount(
+      grJoy,
+      h('p.kon-gizoh', izoh),
       h(
-        'section.kon-guruh',
-        h('h4', nom, h('small', izoh)),
-        h(
-          'div.kon-tor',
-          ...L.map(x =>
-            h(
-              'button.kon-k',
-              { type: 'button', dataset: { k: x.k }, 'aria-label': x.nom + ' — qo‘shish', onclick: () => (st.oyin.push(x.k), chizOyin()) },
-              h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }),
-              h('span.kon-k__son', '+'),
-              h('strong', x.nom),
-              h('small', x.izoh),
-              x.sinov ? h('span.belgi', 'Sinovda') : null,
-            ),
+        'div.kon-tor',
+        ...L.map(x =>
+          h(
+            'button.kon-k',
+            { type: 'button', dataset: { k: x.k }, 'aria-label': x.nom + ' — qo‘shish', onclick: () => (st.oyin.push(x.k), chizOyin()) },
+            h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy', width: 320, height: 180 }),
+            h('span.kon-k__son', '+'),
+            h('strong', x.nom),
+            x.sinov ? h('span.belgi', 'Sinovda') : null,
           ),
         ),
       ),
-    ),
-  );
+    );
+    chizOyin();
+  };
+  mount(katalog, grTab, grJoy);
 
   /* Sozlamalar (yig'ma): vaqt, reyting, musiqa, uyga vazifa */
   const chipT = (nom, kalit, L) =>
@@ -395,7 +400,7 @@ function yangiDars(F, format, fanId) {
     doska.style.setProperty('--fr', k ? `url(/rasm/oyin/${k.rasm}.webp)` : 'none');
   };
   const tugmaMatn = h('span', 'Darsni yaratish');
-  const ikkinchi = h('fieldset.g-qadam', h('legend', h('span', '2'), 'O‘yinlar', jamiEl), h('p.st-izoh', 'Bir nechtasini tanlang, tartibini sudrab yoki ↑↓ bilan o‘zgartiring. Bitta o‘yinni ikki marta ham qo‘shsa bo‘ladi.'), tanlangan, katalog);
+  const ikkinchi = h('fieldset.g-qadam.kon-tekis', h('legend', 'O‘yinlar', jamiEl), tanlangan, katalog);
   const usta = h(
     'form.g-forma.kon',
     {
@@ -417,7 +422,7 @@ function yangiDars(F, format, fanId) {
         bor(kir('/studiya/dars/yangi?' + new URLSearchParams(q)));
       },
     },
-    h('fieldset.g-qadam', h('legend', h('span', '1'), 'Mavzu va savollar'), ...m.node, manba, ozJoy, aiJoy),
+    h('fieldset.g-qadam.kon-tekis', h('legend', 'Mavzu va savollar'), ...m.node, manba, ozJoy, aiJoy),
     ikkinchi,
     sozlama,
     xabar,
@@ -425,7 +430,7 @@ function yangiDars(F, format, fanId) {
     h('div.kon-pastki', h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('dars', { o: 18 }), tugmaMatn)),
   );
   manbaQoy(st.manba);
-  chizOyin();
+  grChiz();
   if (format) queueMicrotask(() => document.getElementById('st-gen')?.scrollIntoView());
   return h('section#st-gen.g-usta', sekSarlavha('Yaratish', { id: 'st-gen-n' }), h('div.st-usta', usta, h('aside.st-korish', h('span.kichik', 'Doskada'), doska)));
 }
