@@ -8,6 +8,7 @@ import './styles/asos.css';
 import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
+import './styles/maskot.css';
 import './styles/bayram.css';
 import './styles/telefon.css'; // 17.12: telefon va mini app yangi dizayni
 import { bayramYukla } from './core/bayram.js';

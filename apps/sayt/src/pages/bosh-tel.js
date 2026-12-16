@@ -10,6 +10,7 @@ import { progress } from '../ui/komponent.js';
 import { tariflar } from '../data/tariflar.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh-tel.css';
+import { maskot } from '../ui/maskot.js';
 
 const R = id => `/rasm/oyin/${id}.webp`;
 const OYIN = [
@@ -89,7 +90,7 @@ function asosiyKarta(ish) {
       k.p ? progress(k.p[0], k.p[1], { nom: k.nom }) : null,
       h('span.ut-asosiy__tug', k.tug, ikon('strelka', { o: 18 })),
     ),
-    h('img.ut-asosiy__maskot', { src: '/rasm/maskot.webp', alt: '', width: 140, height: 140, loading: 'eager' }),
+    maskot({ kay: 'salom', o: 132, cls: 'ut-asosiy__maskot' }),
   );
 }
 
@@ -159,7 +160,7 @@ function mehmonHero(st, kun) {
     h('h1', 'Huquqni ', h('em', 'o‘ynab'), ' o‘rganing'),
     h('p', `Milliy sertifikat, ${fanSoni} ta fan, jonli o‘yinlar va AI ustoz — bitta ilovada.`),
     h('div.ut-mehmon__tug', h('a.btn.btn--sariq', { href: '/kirish' }, 'Bepul boshlash'), kun != null && h('span.ut-kun', ikon('kalendar', { o: 14 }), 'Imtihongacha ', h('b', son(kun) + ' kun'))),
-    h('img.ut-mehmon__maskot', { src: '/rasm/maskot.webp', alt: '', width: 160, height: 160 }),
+    maskot({ kay: 'quvonch', libos: bayrammi() ? 'qorbobo' : null, o: 140, cls: 'ut-mehmon__maskot' }),
   );
 }
 function qandayIshlaydi() {

@@ -1,0 +1,184 @@
+/* 17.12: Doysi maskoti — harakatlar (ui/maskot.js) */
+.maskot {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+.maskot__svg {
+  display: block;
+  overflow: visible;
+}
+.maskot__svg * {
+  transform-box: view-box;
+}
+.maskot__tana {
+  transform-origin: 105px 188px;
+  animation: mk-nafas 3.2s ease-in-out infinite;
+}
+.maskot__ko {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: mk-kozqis 4.6s infinite;
+}
+.maskot__qorachiq {
+  transform: translate(var(--kx, 0), var(--ky, 0));
+  transition: transform 0.25s ease-out;
+}
+.maskot__qol {
+  transition: transform 0.3s;
+}
+.maskot--salom .maskot__qol--o {
+  animation: mk-silkit 2.8s ease-in-out infinite;
+}
+.maskot--quvonch .maskot__tana {
+  animation: mk-sakra 1.1s cubic-bezier(0.3, 0.6, 0.4, 1) infinite;
+}
+.maskot--quvonch .maskot__qogoz {
+  animation: mk-qogoz 1.1s ease-in-out infinite;
+}
+.maskot--quvonch .maskot__yulduz {
+  animation: mk-yiltira 1.1s ease-in-out infinite;
+}
+.maskot--oylayapti .maskot__tana {
+  animation: mk-oyla 3s ease-in-out infinite;
+}
+.maskot--oylayapti .maskot__qorachiq {
+  transform: translate(5px, -5px);
+}
+.maskot--oylayapti .maskot__fikr {
+  animation: mk-nafas 2s ease-in-out infinite;
+}
+.maskot--xafa .maskot__tana {
+  animation: mk-xafa 3.6s ease-in-out infinite;
+}
+.maskot--xafa .maskot__qorachiq {
+  transform: translate(0, 4px);
+}
+.maskot--xafa .maskot__yosh {
+  animation: mk-yosh 1.6s ease-in infinite;
+}
+.maskot--uyqu .maskot__tana {
+  animation: mk-nafas 4.5s ease-in-out infinite;
+}
+.maskot--uyqu .maskot__z {
+  animation: mk-z 2.4s ease-out infinite;
+}
+.maskot__uchqun {
+  transform-origin: 204px 112px;
+  animation: mk-yiltira 1.6s ease-in-out infinite;
+}
+/* bosilganda */
+.maskot--sakra .maskot__tana {
+  animation: mk-bosildi 0.7s cubic-bezier(0.3, 0.6, 0.4, 1) !important;
+}
+.maskot--sakra .maskot__qol--ch,
+.maskot--sakra .maskot__qol--o {
+  animation: none;
+}
+.maskot--sakra .maskot__qol--ch {
+  transform: rotate(-60deg);
+}
+.maskot--sakra .maskot__qol--o {
+  transform: rotate(60deg);
+}
+.maskot__pufak {
+  position: fixed;
+  z-index: 1000;
+  width: max-content;
+  max-width: min(240px, calc(100vw - 20px));
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: #fff;
+  color: #1a1a1a;
+  font: 700 13.5px / 1.3 var(--f-matn, sans-serif);
+  text-align: center;
+  box-shadow: 0 8px 24px -8px rgb(15 23 42 / 35%);
+  opacity: 0;
+  transform: translateY(6px) scale(0.9);
+  transform-origin: var(--uch, 50%) 100%;
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+}
+.maskot__pufak::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: var(--uch, 50%);
+  margin-left: -7px;
+  border: 7px solid transparent;
+  border-top-color: #fff;
+}
+.maskot__pufak--past::after {
+  top: auto;
+  bottom: 100%;
+  border-top-color: transparent;
+  border-bottom-color: #fff;
+}
+.maskot__pufak--bor {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@keyframes mk-nafas {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-3px) scale(1.015, 0.985); }
+}
+@keyframes mk-kozqis {
+  0%, 94%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+@keyframes mk-silkit {
+  0%, 55%, 100% { transform: rotate(0); }
+  62% { transform: rotate(-120deg); }
+  70% { transform: rotate(-95deg); }
+  78% { transform: rotate(-125deg); }
+  86% { transform: rotate(-100deg); }
+}
+@keyframes mk-sakra {
+  0%, 100% { transform: translateY(0) scale(1.06, 0.9); }
+  15% { transform: translateY(0) scale(0.96, 1.05); }
+  50% { transform: translateY(-26px) scale(1, 1); }
+  85% { transform: translateY(0) scale(1.02, 0.97); }
+}
+@keyframes mk-qogoz {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes mk-yiltira {
+  0%, 100% { opacity: 0.4; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+@keyframes mk-oyla {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(-4deg) translateY(-2px); }
+}
+@keyframes mk-xafa {
+  0%, 100% { transform: translateY(4px) scale(1.03, 0.95); }
+  50% { transform: translateY(5px) scale(1.04, 0.94); }
+}
+@keyframes mk-yosh {
+  0% { transform: translateY(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(24px); opacity: 0; }
+}
+@keyframes mk-z {
+  0% { transform: translate(0, 0) scale(0.6); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(14px, -22px) scale(1.2); opacity: 0; }
+}
+@keyframes mk-bosildi {
+  0% { transform: scale(1.08, 0.88); }
+  40% { transform: translateY(-30px) scale(0.95, 1.06) rotate(-4deg); }
+  75% { transform: translateY(0) scale(1.05, 0.93); }
+  100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .maskot *,
+  .maskot {
+    animation: none !important;
+    transition: none !important;
+  }
+}
