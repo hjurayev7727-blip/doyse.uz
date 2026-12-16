@@ -138,8 +138,22 @@
       transform 260ms var(--ease),
       opacity 200ms;
   }
+  /* 17.12 (Sultan karta): faol tab ostida suyuq sariq pufak — tab almashganda oqib o'tadi */
   .tablar > .sirpan {
-    display: none;
+    display: block;
+    top: 0;
+    box-sizing: border-box;
+    border: 5px solid transparent;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #fff3c4, #ffe58a) padding-box;
+    box-shadow: none;
+    transition: transform 0.5s cubic-bezier(0.3, 1.45, 0.5, 1), width 0.5s cubic-bezier(0.3, 1.45, 0.5, 1), opacity 0.2s;
+  }
+  .tablar:has(.tab--markaz.faol) > .sirpan {
+    opacity: 0;
+  }
+  .tab.faol .tab__ik {
+    animation: tab-sakra 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
   }
   .tab--markaz .markaz__uchqun .ikon path {
     fill: currentColor;
@@ -373,4 +387,27 @@
   html.bayram .chat-av::before {
     display: none;
   }
+}
+
+/* 17.12 (Sultan karta): sahifa o'tishlari iOS kabi — ichkariga o'ngdan, orqaga chapdan, tablar orasida yengil ko'tarilish */
+@media (max-width: 1023px) and (prefers-reduced-motion: no-preference) {
+  .asosiy { transition: transform 0.2s; }
+  .asosiy.kirdi > * > * { animation: none !important; }
+  .asosiy.kirdi[data-otish='ichkari'] > * { animation: otish-ong 0.38s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+  .asosiy.kirdi[data-otish='orqa'] > * { animation: otish-chap 0.34s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+  .asosiy.kirdi[data-otish='tab'] > * { animation: otish-tab 0.3s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+}
+@keyframes otish-ong { from { transform: translateX(42%); opacity: 0.4 } to { transform: none; opacity: 1 } }
+@keyframes otish-chap { from { transform: translateX(-28%); opacity: 0.5 } to { transform: none; opacity: 1 } }
+@keyframes otish-tab { from { transform: translateY(10px) scale(0.985); opacity: 0 } to { transform: none; opacity: 1 } }
+
+@keyframes tab-sakra { 0% { transform: translateY(0) scale(1) } 40% { transform: translateY(-5px) scale(1.18) } 100% { transform: none } }
+
+/* 17.12 (Sultan karta): katta sarlavha aylantirilganda tepaga — logo o'rniga kichik nom */
+@media (max-width: 1023px) {
+  .yuqori__nom { position: absolute; left: 16px; top: 50%; max-width: 46%; transform: translateY(-30%); opacity: 0; font: 800 17px/1.2 var(--f-sarlavha); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: opacity 0.2s, transform 0.25s; }
+  html.sarlavha-kichik .yuqori__nom { opacity: 1; transform: translateY(-50%); }
+  html.sarlavha-kichik .yuqori { background: rgb(255 255 255 / 94%); }
+  html.sarlavha-kichik .yuqori a.logo { opacity: 0; transform: translateY(-6px); }
+  .yuqori a.logo { transition: opacity 0.2s, transform 0.25s; }
 }

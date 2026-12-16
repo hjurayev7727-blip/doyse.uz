@@ -34,8 +34,8 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
   return h(
     'div.sahifa.ut',
     kirgan ? salom(kun) : mehmonHero(st, kun),
-    kirgan ? asosiyKarta(ish) : null,
-    kirgan ? korsatkich() : null,
+    // 17.12 (Sultan karta): bento — turli o'lchamli, och pastel bloklar
+    kirgan ? bento(ish, kun) : null,
     ichki?.takror,
     yollar(),
     oyinlar(),
@@ -58,10 +58,8 @@ function salom(kun) {
     h('div', h('small', vaqt), h('h1', ism(S.ism) || "Do'stim")),
     h(
       'div.ut-salom__ong',
-      S.seriya > 0 && h('a.ut-seriya', { href: '/kabinet/natijalar', 'aria-label': 'Seriya: ' + S.seriya + ' kun' }, ikon('olov', { o: 16 }), son(S.seriya)),
       h('a.ut-ibtn', { href: '/qidiruv', 'aria-label': 'Qidiruv' }, ikon('qidiruv', { o: 20 })),
     ),
-    kun != null && h('a.ut-kun', { href: '/sertifikat' }, ikon('kalendar', { o: 14 }), 'Imtihongacha ', h('b', son(kun) + ' kun')),
   );
 }
 
@@ -92,6 +90,23 @@ function asosiyKarta(ish) {
   );
 }
 
+/* ---------- 2–3. bento panjara: vazifa (keng), seriya + imtihon (yarim), 3 ta ko'rsatkich ---------- */
+function bento(ish, kun) {
+  const P = [
+    ['To‘g‘ri javob', S.aniq == null ? '—' : S.aniq + '%', '/kabinet/natijalar', 'tasdiq', 'yashil'],
+    ['Reyting', S.orin ? S.orin + '-o‘rin' : '—', '/kabinet/natijalar', 'kubok', 'binafsha'],
+    ['Coin', son(S.tanga || 0), '/coin', 'tanga', 'sariq'],
+  ];
+  return h(
+    'section.ut-bento',
+    { 'aria-label': 'Bugun' },
+    asosiyKarta(ish),
+    h('a.ut-b.ut-b--olov', { href: '/kabinet/natijalar' }, h('span.ut-b__ik', { class: S.seriya > 0 ? 'ut-b__ik--yonik' : '' }, '🔥'), h('strong', son(S.seriya || 0)), h('small', 'kunlik seriya')),
+    kun != null && h('a.ut-b.ut-b--kun', { href: '/sertifikat' }, h('span.ut-b__ik', ikon('kalendar', { o: 18 })), h('strong', son(kun)), h('small', 'kun imtihongacha')),
+    ...P.map(([nom, q, url, ik, r]) => h('a.ut-b.ut-b--kichik', { href: url, class: 'ut-b--' + r }, h('span.ut-b__ik', ikon(ik, { o: 16 })), h('strong', q), h('small', nom))),
+  );
+}
+
 /* ---------- 3. ko'rsatkichlar: 3 ta ixcham plitka ---------- */
 function korsatkich() {
   const P = [
@@ -118,12 +133,41 @@ function oyinlar() {
     'section.ut-sek',
     { 'aria-labelledby': 'ut-oyin' },
     h('div.ut-sek__bosh', h('h2.ut-sek__nom#ut-oyin', 'O‘ynab o‘rganing'), h('a.ut-sek__bar', { href: '/oyinlar' }, 'Barchasi', ikon('ong', { o: 16 }))),
-    h(
-      'ul.ut-oyinlar',
-      ...OYIN.map(([nom, id]) => h('li', h('a.ut-oyin', { href: '/oyinlar/' + id }, h('img', { src: R(id), alt: '', width: 300, height: 200, loading: 'lazy' }), h('span', nom)))),
-      h('li', h('a.ut-oyin.ut-oyin--hammasi', { href: '/oyinlar' }, h('span.ut-oyin__plus', ikon('strelka', { o: 22 })), h('span', 'Barcha o‘yinlar'))),
+    karusel3d(
+      h(
+        'ul.ut-oyinlar.ut-oyinlar--3d',
+        ...OYIN.map(([nom, id]) => h('li', h('a.ut-oyin', { href: '/oyinlar/' + id }, h('span.ut-oyin__rasm', h('img', { src: R(id), alt: '', width: 300, height: 200, loading: 'lazy' })), h('span', nom)))),
+        h('li', h('a.ut-oyin.ut-oyin--hammasi', { href: '/oyinlar' }, h('span.ut-oyin__plus', ikon('strelka', { o: 22 })), h('span', 'Barcha o‘yinlar'))),
+      ),
     ),
   );
+}
+
+/** 17.12 (Sultan karta): 3D karusel — markazdagi o'yin katta, yonidagilar qiyshayib kichrayadi, rasm ichida parallaks */
+function karusel3d(ul) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return ul;
+  let kut = false;
+  const yangila = () => {
+    kut = false;
+    const r = ul.getBoundingClientRect();
+    const m = r.left + r.width / 2;
+    for (const li of ul.children) {
+      const b = li.getBoundingClientRect();
+      const d = Math.max(-1.4, Math.min(1.4, (b.left + b.width / 2 - m) / (r.width / 2)));
+      li.style.setProperty('--d', d.toFixed(3));
+      li.style.setProperty('--ad', Math.abs(d).toFixed(3));
+    }
+  };
+  const so = () => {
+    if (!kut) {
+      kut = true;
+      requestAnimationFrame(yangila);
+    }
+  };
+  ul.addEventListener('scroll', so, { passive: true });
+  addEventListener('resize', so, { passive: true });
+  requestAnimationFrame(() => requestAnimationFrame(yangila));
+  return ul;
 }
 
 /* ---------- 6. bayram marafoni: och, qizil-oltin, sanoq ---------- */
