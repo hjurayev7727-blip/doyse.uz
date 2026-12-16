@@ -1,0 +1,79 @@
+/* 17.12: poyga transportlari do'koni (Hamyon → Transport, telefonda «Transportim») */
+.tr-izoh { margin: 0 0 12px; color: var(--matn-2, #5b6270); font-size: 14px; }
+.tr-panjara {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+.tr-k {
+  --r: #8a94a6;
+  position: relative;
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 18px;
+  background: #fff;
+  border: 2px solid color-mix(in srgb, var(--r) 30%, transparent);
+  box-shadow: 0 6px 18px rgb(20 30 60 / 8%);
+}
+.tr-k--n { --r: #2f8cff; }
+.tr-k--e { --r: #9b51e0; }
+.tr-k--a { --r: #f2a20c; }
+.tr-k--taq { border-color: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 18%), 0 6px 18px rgb(20 30 60 / 8%); }
+.tr-rasm {
+  display: grid;
+  place-items: center;
+  height: 92px;
+  border-radius: 12px;
+  background: radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--r) 18%, #fff), #f6f7fb 70%);
+}
+.tr-rasm img { max-width: 88%; max-height: 80px; object-fit: contain; filter: drop-shadow(0 6px 6px rgb(0 0 0 / 22%)); }
+.tr-nom { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+.tr-nom b { font-size: 15px; }
+.tr-daraja { font-size: 12px; font-weight: 700; color: var(--r); }
+.tr-tugma { width: 100%; justify-content: center; }
+.tr-narx { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; }
+.tr-belgi {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: #16a34a;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+}
+/* telefonda «Transportim» oynasi */
+.tr-oyna {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 60;
+  max-height: 82vh;
+  overflow: auto;
+  padding: 16px 14px 22px;
+  border-radius: 22px 22px 0 0;
+  background: #f4f6fb;
+  box-shadow: 0 -10px 40px rgb(0 0 0 / 25%);
+}
+.tr-oyna header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.tr-oyna header b { font-size: 18px; }
+.tr-oyna .tr-panjara { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.tr-oyna .tr-rasm { height: 74px; }
+.tr-oyna .tr-rasm img { max-height: 64px; }
+.jl-transport {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 14px 8px 8px;
+  border: 0;
+  border-radius: 99px;
+  background: #fff;
+  color: #1d2433;
+  font: 800 15px / 1 var(--f-oyin, inherit);
+  box-shadow: 0 6px 16px rgb(0 0 0 / 18%);
+  cursor: pointer;
+}
+.jl-transport img { height: 30px; width: auto; }

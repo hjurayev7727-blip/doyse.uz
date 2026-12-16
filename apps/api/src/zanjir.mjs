@@ -136,4 +136,5 @@ export const row = (p, st) => ({
   h: p.cs === st ? p.h || 0 : 0, // shu o'yindagi javoblar soni (doskada jonli progress)
   so: p.cs === st ? p.so || 0 : 0, // shu o'yindagi to'g'ri javoblar
   ...(p.t != null ? { t: p.t } : {}),
+  ...(p.u ? { u: p.u } : {}), // 17.12: do'kon transporti
 });

@@ -1678,3 +1678,17 @@ html.bayram .jl-doska .ds-pod strong {
 .jl.jl--ts-yogoch { --ts-fon: url('/rasm/oyin/el/fon-ustaxona.webp') center / cover no-repeat; }
 .jl.jl--ts-bordoska { --ts-fon: url('/rasm/oyin/el/fon-sinf.webp') center / cover no-repeat; }
 .jl.jl--ts-zina { --ts-fon: url('/rasm/oyin/el/fon-zina.webp') center / cover no-repeat; }
+
+/* 17.12 (Sultan, do'kon 8 karta): coinga olingan transport — hamma poygada; o'yinchi avatari transport ustida kichik pufakda */
+.ip-q .ip-ulov:has(.ip-dokon) { height: clamp(44px, 7.5vh, 80px); }
+.ip-q .ip-ulov img.ip-dokon { animation: none; filter: none; }
+.ip-q .ip-ulov:has(.ip-dokon) .ip-yuz {
+  left: 50%;
+  top: -14%;
+  width: auto;
+  height: 46%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #fff;
+}
+.ts-u--dokon img { filter: drop-shadow(0 5px 6px rgb(0 0 0 / 35%)); }

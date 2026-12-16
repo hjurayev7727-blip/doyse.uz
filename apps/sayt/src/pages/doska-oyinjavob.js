@@ -145,7 +145,11 @@ const ulovRang = (k, r) => (k === 'qala' || ULOV_RASM[k] === 'yuguruvchi' ? null
 const BELGI_ULOV = { ustun: '🧗', panjara: '⭐', suzish: '🎈' };
 /** Mexanika kaliti → ishtirokchilar poygasi turi (o'yin ichidagi javobli o'yinlar o'z turida, qolganlari sahna joylashuvi bo'yicha). */
 export const ipTuri = (k, l) => ICHI[k] || l || 'oddiy';
-const ulovChiz = (k, n, r, orin) => {
+// 17.12 (Sultan, do'kon 8 karta): coinga olingan transport — hamma poygada o'z rangida (filtrsiz); ustoz Sozlamalarda o'chira oladi
+export const DOKON_ULOV = ['velosiped', 'kart', 'delfin', 'qayiq', 'mototsikl', 'ot', 'samolyot', 'vertolyot', 'tank', 'lokomotiv', 'raketa', 'ajdar'];
+const dokonRasm = u => (DOKON_ULOV.includes(u) ? RASM + u + '.webp' : '');
+const ulovChiz = (k, n, r, orin, u) => {
+  if (dokonRasm(u)) return [h('img.ip-dokon', { src: dokonRasm(u), alt: '', draggable: false }), h('i.ip-yuz', avatar(n))];
   if (ULOV[k]) return [h('img', { ...ulovRang(k, r), src: ULOV[k](r), alt: '', draggable: false }), k === 'yolak' ? h('b.ip-raqam', String(orin)) : h('i.ip-yuz', avatar(n))];
   if (BELGI_ULOV[k]) return [h('i.ip-emoji', { 'aria-hidden': 'true' }, BELGI_ULOV[k]), avatar(n, 'ip-av-kichik')];
   return avatar(n);
@@ -171,10 +175,18 @@ export function telefonSahna() {
     for (const [n, x] of bor) if (!yaqin.some(y => y.n === n)) (x.el.remove(), bor.delete(n));
     yaqin.forEach((y, i) => {
       let x = bor.get(y.n);
+      if (x && x.u !== (y.u || '')) (x.el.remove(), bor.delete(y.n), (x = null)); // transport almashgan (ustoz o'chirdi/yoqdi)
       if (!x) {
         const band = [...bor.values()].map(z => z.r);
         const r = y.men ? 0 : [1, 2, 3].find(c => !band.includes(c));
-        x = { r, el: h('div.ts-u', { class: (ulovRang(t, r) ? 'ts-r' + r : '') + (y.men ? ' ts-u--men' : '') }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](r), alt: '', draggable: false, style: { '--baza': (ULOV_BAZA[ULOV_RASM[t]] || 0) + 'deg' } })) };
+        const dk = dokonRasm(y.u);
+        x = {
+          r,
+          u: y.u || '',
+          el: dk
+            ? h('div.ts-u.ts-u--dokon', { class: y.men ? 'ts-u--men' : '' }, h('b', y.men ? 'Siz' : y.n), h('img', { src: dk, alt: '', draggable: false }))
+            : h('div.ts-u', { class: (ulovRang(t, r) ? 'ts-r' + r : '') + (y.men ? ' ts-u--men' : '') }, h('b', y.men ? 'Siz' : y.n), h('img', { src: ULOV[t](r), alt: '', draggable: false, style: { '--baza': (ULOV_BAZA[ULOV_RASM[t]] || 0) + 'deg' } })),
+        };
         bor.set(y.n, x);
         node.append(x.el);
       }
@@ -185,7 +197,7 @@ export function telefonSahna() {
   return { node, chiz };
 }
 /** pl — reyting (ball bo'yicha), eski — Map(ism → {v, s, r, o}), k — ipTuri, ulush — o'tgan savollar ulushi (0..1). */
-export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6, savol = 0 } = {}) {
+export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6, savol = 0, ul = true } = {}) {
   const top = pl.slice(0, soni);
   const eng = Math.max(1, ...top.map(x => x.s || 0));
   const memlar = [];
@@ -207,7 +219,7 @@ export function ishtirokchiPoyga(pl, eski, { k, ulush = 1, soni = 6, savol = 0 }
         h(
           'div.ip-ulov',
           { style: { '--v0': a.v.toFixed(3), '--v': v.toFixed(3) } },
-          ulovChiz(k, x.n, a.r, i + 1),
+          ulovChiz(k, x.n, a.r, i + 1, ul && x.u),
           qosh ? h('span.ip-qosh', '+' + qosh.toLocaleString('ru-RU')) : null,
           mem ? h('span.ip-mem', { style: { '--m': String(memlar.length - 1) } }, mem) : null,
         ),

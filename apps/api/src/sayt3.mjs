@@ -13,7 +13,7 @@ import { getUser, checkInitData } from './tg.mjs';
 import { issueToken } from './auth.mjs';
 import { enrollments } from './fan.mjs';
 import { memsOfTg } from './mem.mjs';
-import { earnCoins, spendCoins } from './v33.mjs';
+import { earnCoins, spendCoins, ulovOf } from './v33.mjs';
 import { ugNotify, rl, siteAdmin } from './sayt4.mjs';
 import { now, rateOk, dayTK, kvUpdate } from './util.mjs';
 import { GROUPS } from './game.mjs';
@@ -485,7 +485,13 @@ async function liveBoard(S, code, R, host) {
   return (await kvRange(S, 'la_' + code + '_'))
     .map(r => parse(r.v))
     .filter(Boolean)
-    .map(p => ({ n: p.n, s: p.s, ...(host && p.hn ? { hn: p.hn } : {}), ...boardAcc(R, p, host) }))
+    .map(p => ({
+      n: p.n,
+      s: p.s,
+      ...(p.u ? { u: p.u } : {}),
+      ...(host && p.hn ? { hn: p.hn } : {}),
+      ...boardAcc(R, p, host),
+    }))
     .sort((a, b) => b.s - a.s)
     .slice(0, 200);
 }
@@ -1237,6 +1243,21 @@ export const PUBLIC_SAYT3 = {
     await S.set('lr_' + code, R);
     return { ok: 1 };
   },
+  // 17.12 (Sultan, do'kon): telefonda «Transportim»dan keyin — o'yinchi yozuvidagi transport hamyondagi taqilgani bilan yangilanadi
+  async 'live.ulov'(S, b) {
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      k = pkey(code, b.pid),
+      p = b.pid ? await S.get(k) : null;
+    if (!p) return { err: 'pid' };
+    const u = await ulovOf(S, p.tg, p.pk).catch(() => '');
+    if ((p.u || '') !== u) {
+      const { u: _u, ...q } = p;
+      await S.set(k, u ? { ...q, u } : q);
+    }
+    return { ok: 1, u };
+  },
   async 'live.join'(S, b) {
     const code = String(b.code || '')
         .replace(/\D/g, '')
@@ -1256,6 +1277,7 @@ export const PUBLIC_SAYT3 = {
     if (R.o?.ism !== 'laqab') n = yagonaIsm(n, await zPlayers(S, code));
     const pid = rid(8);
     const asl = n;
+    const ul = await ulovOf(S, tg, pk).catch(() => ''); // 17.12: do'kondan taqilgan poyga transporti
     if (R.o?.ism !== 'laqab' && !JS.sozFiltr(n)) n = JS.laqab(pid + code, R.laq || []);
     const hn = n !== asl ? { hn: asl } : {}; // asl ism — faqat ustozga
     if (R.chain)
@@ -1265,6 +1287,7 @@ export const PUBLIC_SAYT3 = {
         ...(tg ? { tg } : {}),
         ...(m ? { m: 1 } : {}),
         ...(pk ? { pk } : {}),
+        ...(ul ? { u: ul } : {}),
       });
     // N15: kech qo'shilish taqiqlangan bo'lsa; laqab yoki yomon so'zli ism o'rniga laqab
     if (R.o?.late === 0 && R.ph !== 'lobby') return { err: 'late' };
@@ -1292,6 +1315,7 @@ export const PUBLIC_SAYT3 = {
       ...(tg ? { tg } : {}),
       ...(m ? { m: 1 } : {}),
       ...(pk ? { pk } : {}),
+      ...(ul ? { u: ul } : {}),
       ...(tm != null ? { tm } : {}),
       ...fresh(),
     });

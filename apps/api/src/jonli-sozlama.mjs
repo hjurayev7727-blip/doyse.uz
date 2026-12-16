@@ -44,6 +44,7 @@ export function sozlama(o = {}, tmStd = 20) {
     late: o.late === 0 || o.late === '0' ? 0 : 1, // kech qo'shilish
     tel: o.tel === 0 || o.tel === '0' ? 0 : 1, // telefonda savol matni
     pu: o.pu === 0 || o.pu === '0' ? 0 : 1, // kuchaytirgichlar
+    ul: o.ul === 0 || o.ul === '0' ? 0 : 1, // 17.12: talabalarning do'kon transporti poygada (ustoz o'chira oladi)
     // 15.12: dars doskasida (12 katak, arqon) jamoa shart — tanlanmasa 2 ta; telefonda ham jamoasi ko'rinadi
     jam: [2, 3, 4].includes(+o.jam) ? +o.jam : o.rj === 'dg' ? 2 : 0,
     hk: +o.jam && o.hk ? 1 : 0, // jamoa hamkorligi (Quizlet Live)
@@ -55,7 +56,7 @@ export function sozlama(o = {}, tmStd = 20) {
   };
 }
 // O'yin paytida o'zgartirsa bo'ladigan sozlamalar (N9): rejim va jamoalar emas
-export const OZGARUVCHAN = ['tm', 'pt', 'tz', 'sr', 'lb', 'tel', 'pu', 'tema', 'mus', 'hodisa'];
+export const OZGARUVCHAN = ['tm', 'pt', 'tz', 'sr', 'lb', 'tel', 'pu', 'ul', 'tema', 'mus', 'hodisa'];
 // O'yinchiga ko'rinadigan qismi
 export const ochiq = o =>
   o
@@ -68,6 +69,7 @@ export const ochiq = o =>
         lb: o.lb,
         tel: o.tel,
         pu: o.pu,
+        ul: o.ul,
         jam: o.jam,
         hk: o.rj === 'self' ? 0 : o.hk, // o'z tezligida har kim o'zi javob beradi
         rj: o.rj,

@@ -715,7 +715,7 @@ export const PUBLIC_Y9 = {
     const id = String(b.id || ''),
       it = SHOP_BY.get(id),
       p = Math.floor(Number(b.p) || 0);
-    if (!it?.cos || it.cos === 'm6' || it.ach || p < 10) return fail('bad');
+    if (!it?.cos || it.cos === 'm6' || it.cos === 'ul' || it.ach || p < 10) return fail('bad');
     if (!(await rl(S, 'bzput:' + w.uid, 10, 3600))) return fail('slow');
     if (!(await ownTake(S, w.pk, id))) return fail('item');
     const l = rnd(8);
