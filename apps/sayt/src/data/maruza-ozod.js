@@ -167,8 +167,8 @@ export default {
     },
     {
      "k": "vz",
-     "no": "VAZIYAT 2 · «Moskvadagi ikki yil»",
-     "h": "To‘rt yil o‘tdimi?",
+     "no": "VAZIYAT 2 · «Moskvadagi 2 yil»",
+     "h": "4 yil o‘tdimi?",
      "txt": "**2020-yil 1-mart.** Akmal uncha og‘ir bo‘lmagan jinoyat qildi (muddat — 4 yil).\n**2021-yil 1-mart.** Ayblanuvchi bo‘lgach, Moskvaga qochdi va familiyasini o‘zgartirdi.\n**2023-yil 1-mart.** Qaytib keldi va o‘zi arz qildi.\nAdvokat: «2024-yil martda 4 yil to‘ladi — ishni yoping!»"
     },
     {
@@ -392,9 +392,9 @@ export default {
   },
   {
    "t": "shart",
-   "name": "JK 66: olti shart",
+   "name": "JK 66: 6 shart",
    "n": 4,
-   "txt": "«N» (19 yosh) birinchi marta do‘stining noutbukini o‘g‘irladi (uncha og‘ir bo‘lmagan jinoyat). Ikki kundan keyin o‘zi kelib aybini bo‘yniga oldi, noutbukni qaytardi va sherigini ko‘rsatdi. Ammo tergovda «jabrlanuvchining o‘zi aybdor, afsuslanmayman» deb turib oldi.",
+   "txt": "«N» (19 yosh) birinchi marta do‘stining noutbukini o‘g‘irladi (uncha og‘ir bo‘lmagan jinoyat). 2 kundan keyin o‘zi kelib aybini bo‘yniga oldi, noutbukni qaytardi va sherigini ko‘rsatdi. Ammo tergovda «jabrlanuvchining o‘zi aybdor, afsuslanmayman» deb turib oldi.",
    "q": "«N» uchun qaysi shartlar bajarilgan?",
    "o": [
     "Birinchi marta",
@@ -411,7 +411,7 @@ export default {
     4,
     5
    ],
-   "e": "Chin ko‘ngildan pushaymonlik yo‘q — JK 66 qo‘llanmaydi: olti shart birga bo‘lishi kerak."
+   "e": "Chin ko‘ngildan pushaymonlik yo‘q — JK 66 qo‘llanmaydi: 6 shart birga bo‘lishi kerak."
   },
   {
    "t": "video",
@@ -575,7 +575,7 @@ export default {
        "Dilshod uchun muddat **og‘dirgan paytdan** — 2018-yil mart"
       ],
       [
-       "2 · Moskvadagi ikki yil",
+       "2 · Moskvadagi 2 yil",
        "Qochgan 2 yil hisoblanmaydi — muddat **2026-yil 1-mart**da to‘ladi"
       ],
       [
@@ -616,7 +616,7 @@ export default {
   },
   {
    "t": "video",
-   "name": "Video: yarashuvning to‘rt sharti",
+   "name": "Video: yarashuvning 4 sharti",
    "n": 4,
    "mp4": "/video/m13/v3.mp4",
    "pos": "/video/m13/v3.jpg"
