@@ -940,3 +940,14 @@
 @media (prefers-reduced-motion: reduce) {
   .ef-tan__muqova img, .ef-tan__bosh { animation: none; }
 }
+
+/* 16.12 (Sultan, 12 karta 10B-11B): efir pillalari va menyusi — liquid glass (muqova ustida) */
+.ef--vau .ef-sar,
+.ef--vau .ef-oyoq,
+.ef-menyu__ichi {
+  background: linear-gradient(135deg, rgb(255 255 255 / 55%), rgb(255 255 255 / 30%));
+  -webkit-backdrop-filter: var(--lg-blur);
+  backdrop-filter: var(--lg-blur);
+  border: 1px solid var(--lg-chet);
+  box-shadow: var(--lg-soya);
+}

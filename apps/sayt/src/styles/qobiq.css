@@ -880,3 +880,61 @@
     display: none !important;
   }
 }
+
+/* ---------- 16.12 (Sultan, 12 karta 10B + 11B): Liquid glass — faqat suzuvchi panel va menyular (kartalar oq qoladi), kuchli Apple uslubi:
+   shaffof oq, kuchli xiralik va to'yinganlik, yuqori chetda yaltiroq, ichki nur, yumshoq tashqi soya ---------- */
+:root {
+  --lg-fon: linear-gradient(135deg, rgb(255 255 255 / 58%), rgb(255 255 255 / 34%));
+  --lg-blur: saturate(200%) blur(26px) brightness(1.06);
+  --lg-chet: rgb(255 255 255 / 70%);
+  --lg-soya:
+    inset 0 1.5px 0 rgb(255 255 255 / 95%),
+    inset 0 -1px 0 rgb(255 255 255 / 35%),
+    inset 1px 0 0 rgb(255 255 255 / 40%),
+    inset 0 0 24px rgb(255 255 255 / 30%),
+    0 18px 40px -16px rgb(16 24 40 / 28%),
+    0 2px 6px rgb(16 24 40 / 8%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='kun']) {
+    --lg-fon: linear-gradient(135deg, rgb(40 36 30 / 62%), rgb(20 18 14 / 42%));
+    --lg-chet: rgb(255 255 255 / 16%);
+    --lg-soya: inset 0 1px 0 rgb(255 255 255 / 22%), inset 0 0 24px rgb(255 255 255 / 5%), 0 18px 40px -16px rgb(0 0 0 / 60%);
+  }
+}
+:root[data-tema='tun'] {
+  --lg-fon: linear-gradient(135deg, rgb(40 36 30 / 62%), rgb(20 18 14 / 42%));
+  --lg-chet: rgb(255 255 255 / 16%);
+  --lg-soya: inset 0 1px 0 rgb(255 255 255 / 22%), inset 0 0 24px rgb(255 255 255 / 5%), 0 18px 40px -16px rgb(0 0 0 / 60%);
+}
+.shisha,
+.aylangan .yuqori,
+.sm-oyna,
+.ef--vau .ef-sar,
+.ef--vau .ef-oyoq,
+.ef-menyu__ichi {
+  background: var(--lg-fon);
+  -webkit-backdrop-filter: var(--lg-blur);
+  backdrop-filter: var(--lg-blur);
+  border: 1px solid var(--lg-chet);
+  box-shadow: var(--lg-soya);
+}
+.yuqori.shisha {
+  background: linear-gradient(180deg, rgb(255 255 255 / 62%), rgb(255 255 255 / 38%));
+  border-width: 0 0 1px;
+}
+@media (min-width: 1024px) {
+  .panel.shisha { box-shadow: var(--lg-soya), 0 30px 60px -30px rgb(16 24 40 / 30%); }
+}
+.tablar.shisha { box-shadow: var(--lg-soya), 0 24px 50px -18px rgb(16 24 40 / 35%); }
+/* faol tab va menyu bandi — shisha ichida yorqin «tomchi» */
+.tablar .tab[aria-current='page'],
+.tablar .tab.faol {
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 4px 12px -4px rgb(16 24 40 / 25%);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .shisha, .aylangan .yuqori, .sm-oyna, .ef--vau .ef-sar, .ef--vau .ef-oyoq, .ef-menyu__ichi { background: rgb(255 255 255 / 94%); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .shisha, .aylangan .yuqori, .sm-oyna, .ef--vau .ef-sar, .ef--vau .ef-oyoq, .ef-menyu__ichi { background: var(--yuza, #fff); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
