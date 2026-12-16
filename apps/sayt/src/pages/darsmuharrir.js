@@ -145,7 +145,7 @@ export async function nusxaSahifa({ p }) {
       bosh0(r.les.nm),
       h(
         'section.dm-karta',
-        h('p.dm-meta', [r.by && 'Ustoz: ' + r.by, r.les.fanN, jamiDaqiqa(r.les) + ' daqiqa', r.les.qs ? r.les.qs + ' ta o‘z savoli' : ''].filter(Boolean).join(' · ')),
+        h('p.dm-meta', [r.by && 'Creator: ' + r.by, r.les.fanN, jamiDaqiqa(r.les) + ' daqiqa', r.les.qs ? r.les.qs + ' ta o‘z savoli' : ''].filter(Boolean).join(' · ')),
         h('ol.dm-ulash', ...r.les.sg.map((s, i) => h('li', h('span.dm-raqam', String(i + 1)), h('strong', s.name), h('small', daqiqa(s) + ' daqiqa')))),
         r.ozi ? tugma('Tahrirlash', { href: '/studiya/dars/' + p.id }) : tugma('O‘zimga nusxalash', { ikonka: 'plus', onclick: nusxa }),
       ),

@@ -353,33 +353,54 @@ function mening() {
   return [h('div.ish-bosh', sekSarlavha('Ishlarim', { id: 'st-men' }), tugma('Yangi dars', { href: '/studiya?tur=dars', ikonka: 'plus', kichik: true })), ishlarim()];
 }
 
+// 16.12 (47 karta 1A-4, 20A): Kutubxona — Creatorlar ishlari (talaba yoki ustoz; saqlangani avtomatik ochiq), har kartada
+// «Creator: Ism» va shikoyat; «Talabalar savollari» shu yerda; tayyor ma'ruzalar pastda.
+function shikoyat(tur, id) {
+  return h('button.ish-shk', {
+    type: 'button',
+    title: 'Shikoyat qilish',
+    'aria-label': 'Shikoyat qilish',
+    onclick: async e => {
+      if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent('/studiya?tab=kutubxona'));
+      const why = prompt('Nima noto‘g‘ri? (masalan: xato javob, nojo‘ya matn)');
+      if (why == null) return;
+      const b = e.currentTarget;
+      const r = await api('web.shikoyat', { token: S.token, tur, id, why });
+      if (r.ok) ((b.disabled = true), (b.lastChild.textContent = 'Yuborildi'));
+    },
+  }, ikon('xato', { o: 16 }), h('span', 'Shikoyat'));
+}
 function kutubxona(F) {
-  // S27 (13.12): ustozlar kutubxonasi — tasdiqlangan ommaviy o'yinlar; muallif ko'rinadi, nusxa olib o'zingizga moslaysiz
-  const ustoz = h('div.dm-royxat.dm-royxat--karta', skelet('qator', 3));
-  apiGet('hamjamiyat', {}, { ttl: 600_000 })
+  const joy = h('div.ishlar', skelet('qator', 3));
+  apiGet('hamjamiyat', {}, { ttl: 120_000 })
     .then(r => {
-      const L = (r.list || []).slice(0, 30);
-      mount(
-        ustoz,
-        ...(L.length
-          ? L.map(g =>
-              h(
-                'div.dm-qator.ish-qator',
-                h('span.dm-qator__ikon', ikon('oyinlar', { o: 22 })),
-                h('a.dm-qator__matn', { href: '/u/' + g.id }, h('strong', g.title), h('small', [g.by ? 'Muallif: ' + g.by : '', g.n + ' ta savol', g.p ? g.p + ' marta o‘ynaldi' : ''].filter(Boolean).join(' · '))),
-                h('span.ish-amal', tugma('Nusxa olish', { kichik: true, tur: 'oq', href: kir('/studiya/yarat?nusxa=' + g.id) }), tugma('O‘ynash', { kichik: true, href: '/u/' + g.id })),
-              ),
-            )
-          : [bosh({ ikonka: 'studiya', nom: 'Hali ulashilgan ish yo‘q', matn: 'O‘yin yaratishda «Kutubxonaga qo‘shish» belgisini qo‘ying.', amal: tugma('Yaratish', { href: '/studiya/yarat' }) })]),
-      );
+      const D = (r.les || []).map(l => ({
+        ts: l.ts || 0,
+        node: h(
+          'article.ish',
+          h('a.ish__bosh', { href: '/studiya/dars/' + l.id + '/nusxa' }, h('span.ish__rasm', ...(l.k || ['quiz']).map(k => h('img', { src: '/rasm/oyin/' + (k.startsWith('dg:') ? 'race' : { kazus: 'dalil', notes: 'kodeks', sorov: 'quiz' }[k] || k) + '.webp', alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => e.target.remove() }))), h('span.ish__matn', h('strong', l.nm), h('small', ['Dars', l.n + ' bosqich', l.fanN].filter(Boolean).join(' · ')))),
+          h('span.ish__belgi', 'Dars'),
+          h('div.ish__amal', l.by ? h('small.ish-creator', 'Creator: ' + l.by) : null, shikoyat('dars', l.id), tugma('Ko‘rish', { href: '/studiya/dars/' + l.id + '/nusxa', kichik: true })),
+        ),
+      }));
+      const O = (r.list || []).slice(0, 60).map(g => ({
+        ts: g.ts || 0,
+        node: h(
+          'article.ish',
+          h('a.ish__bosh', { href: '/u/' + g.id }, h('span.ish__rasm', h('img', { src: '/rasm/oyin/quiz.webp', alt: '', loading: 'lazy', width: 96, height: 54 })), h('span.ish__matn', h('strong', g.title), h('small', ['O‘yin', g.n + ' savol', g.p ? g.p + ' marta o‘ynaldi' : ''].filter(Boolean).join(' · ')))),
+          h('span.ish__belgi', g.feat ? 'Tavsiya' : 'O‘yin'),
+          h('div.ish__amal', g.by ? h('small.ish-creator', 'Creator: ' + g.by) : null, shikoyat('ug', g.id), tugma('Nusxa', { kichik: true, tur: 'oq', href: kir('/studiya/yarat?nusxa=' + g.id) }), tugma('O‘ynash', { kichik: true, href: '/u/' + g.id })),
+        ),
+      }));
+      const L = [...D, ...O].sort((a, b) => b.ts - a.ts);
+      mount(joy, ...(L.length ? L.map(x => x.node) : [bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', matn: 'Studiyada yaratilgan har bir dars va o‘yin shu yerda chiqadi.', amal: tugma('Yaratish', { href: '/studiya?tur=dars' }) })]));
     })
-    .catch(() => mount(ustoz, h('p.kichik', 'Yuklanmadi')));
+    .catch(() => mount(joy, h('p.kichik', 'Yuklanmadi')));
   return [
-    sekSarlavha('Ustozlar kutubxonasi', { id: 'st-kut-u' }),
-    h('p.st-izoh', 'Boshqa ustozlar ulashgan o‘yin va testlar. Nusxa oling — o‘zingizniki bo‘lib saqlanadi, asl muallif ko‘rsatiladi.'),
-    ustoz,
-    sekSarlavha("Tayyor ma'ruzalar va qoliplar", { id: 'st-kut' }),
-    h('p.st-izoh', 'Har fan mavzulari bo‘yicha tayyor ma’ruza: slaydlar va ichidagi savollar bilan. Oching, o‘zgartiring, jonli o‘tkazing.'),
+    h('div.ish-bosh', sekSarlavha('Kutubxona', { id: 'st-kut-u' }), tugma('Talabalar savollari', { href: '/studiya/talaba-savol', tur: 'oq', kichik: true, ikonka: 'odamlar' })),
+    h('p.st-izoh', 'Creatorlar — talaba va ustozlar — yaratgan dars va o‘yinlar. Nusxa oling, o‘zingizga moslang. Noto‘g‘ri ish bo‘lsa — «Shikoyat».'),
+    joy,
+    sekSarlavha("Tayyor ma'ruzalar", { id: 'st-kut' }),
     F.length
       ? h('div.omq-tor', ...F.map(f => h('div', ommabopQator({ url: oyna('maruza', { fan: f.id }), nom: f.n, izoh: son(f.m || 0) + " ta mavzu · ma'ruza va savollar", ikonka: 'fanlar' }))))
       : bosh({ ikonka: 'fanlar', nom: 'Kutubxona yuklanmadi', matn: "Birozdan keyin qayta urinib ko'ring." }),
@@ -393,7 +414,8 @@ function natijalar() {
     h(
       'div.omq-tor',
       h('div', ommabopQator({ url: '/studiya/natija', nom: "O'tkazilgan darslar", izoh: 'Kim qatnashdi, ballar, eng qiyin savollar, vazifalar', ikonka: 'grafik' })),
-      h('div', ommabopQator({ url: '/studiya?tab=mening#st-men-o', nom: "O'yinlarim natijalari", izoh: 'Havola orqali kim o‘ynadi', ikonka: 'oyinlar' })),
+      h('div', ommabopQator({ url: '/studiya?tab=mening', nom: "O'yinlarim natijalari", izoh: 'Havola orqali kim o‘ynadi', ikonka: 'oyinlar' })),
+      h('div', ommabopQator({ url: '/studiya/vazifa', nom: 'Uyga vazifalar', izoh: 'Berilgan vazifalar va kim bajardi', ikonka: 'vazifa' })),
       h('div', ommabopQator({ url: '/dars/reyting', nom: 'Guruh reytingi', izoh: '«Dars» bo‘limida', ikonka: 'kubok' })),
     ),
   ];
