@@ -26,6 +26,7 @@ import { temaQo } from './doska-tema.js';
 import { ozFon } from './doska-tema.js';
 import { harakatli, yolda } from '../oyin/yolda.js';
 import { javobMaydon, taxta, poygaQator } from './doska-turlar.js';
+import { oyinJavob, telefonOyin } from './doska-oyinjavob.js';
 import { sozlamaPanel, oyinchilarPanel, suratBor, suratTanlov } from './doska-sozlama.js';
 import { dgHub, dgQoshimcha, dgFon, dgRoyxat, dgTozala, DOSKA_OYIN, jNom, jRang } from './doska-oyinlar.js';
 import { bayrammi, girlyanda, salyut } from '../core/bayram.js';
@@ -224,7 +225,7 @@ async function oyinchi(kod) {
       );
       const pu = me.pu ? h('div.jl-pu', Object.entries(PU_NOM).map(([key, [n, iz]]) => h('button.jl-pu__b', { type: 'button', title: iz, disabled: !!me.u?.[key], onclick: () => kuch(key) }, h('strong', n), h('small', me.pu[key] > 0 ? '×' + me.pu[key] : (me.narx || 15) + ' coin')))) : null;
       const chiziq = h('i');
-      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : ''), tug), s.o?.pu === 0 ? null : pu);
+      const node = h('div.o-savol', matnEl, ko ? h('p.jl-izoh', ikon('odamlar', { o: 16 }), ' Jamoadoshlar bilan maslahatlashing') : null, s.ends ? h('div.o-taymer', chiziq) : null, h('div.o-javoblar' + (q.o.length === 2 ? '.jl-ikki' : '') + telefonOyin(SAHNALAR[s.sc]?.k || s.sc), tug), s.o?.pu === 0 ? null : pu);
       mount(maydon, node);
       if (s.ends) {
         const jami = Math.max(1, s.ends - Date.now());
@@ -969,6 +970,8 @@ export async function doskaSahifa(kod, o = {}) {
       const q = s.q || {};
       const dgm = s.o?.rj === 'dg'; // doska o'yini: savol o'yinning o'zi ustida chiqadi
       const ss = savolSahna(s);
+      // 16.12 (Sultan): sharlar, poyga, samolyot, baliq ovi — variantlar o'yinning o'zi ichida (4 rangli plitalar o'rniga)
+      const oj = dgm ? null : oyinJavob(s, SAHNALAR[s.sc]?.k || s.sc);
       const javobN = pl.filter(x => x.j || x.ok + x.no > s.i).length;
       jon.javob = h('span', (s.ph === 'q' ? javobN + ' / ' + pl.length : String(javobN)));
       // N12: to'liq reyting chastotasi
@@ -990,12 +993,12 @@ export async function doskaSahifa(kod, o = {}) {
           // D6 (15.12): katta taymer savol yonida
           h('div.ds-savol-qator', s.ph === 'q' && s.ends ? taymer(s.ends) : null, h('p.ds-savol-matn', q.q)),
           // B11: muhrlangan konvert — javoblar dars oxirigacha yopiq
-          s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : javobMaydon(s),
+          s.dgs?.kv && s.dgs.kv.i === s.i && !s.dgs.kv.d ? h('div.dg-konvert.dg-konvert--kichik', h('i.dg-konvert__muhr')) : oj || javobMaydon(s),
           s.o?.rj === 'dg' ? dgQoshimcha(s, dgCtx) : null,
           s.ph === 'rev' && q.e ? h('p.ds-izoh', q.e) : null,
           panelKor ? ss.pan.node : null,
-          !dgm && s.ph === 'q' && s.ends && harakatli(s.sc) ? yolda(s.sc, (q.t || s.o?.tm || 20) * 1000, s.ends - Date.now()) : null,
-          dgm ? null : ss.sah.node,
+          !dgm && !oj && s.ph === 'q' && s.ends && harakatli(s.sc) ? yolda(s.sc, (q.t || s.o?.tm || 20) * 1000, s.ends - Date.now()) : null,
+          dgm || (oj && s.ph === 'q') ? null : ss.sah.node,
         ),
       );
       ss.sah.yangila(savolQiymat(s));
