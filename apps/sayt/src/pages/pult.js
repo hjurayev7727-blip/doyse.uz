@@ -32,7 +32,7 @@ export default async function pult() {
   };
 
   function chiz() {
-    if (!D?.live || !D.dars) return mount(tana, bosh({ ikonka: 'oyna', nom: 'Doskada dars ochilmagan', matn: 'Kompyuterda darsni doskada boshlang, so‘ng shu sahifa uni boshqaradi.', amal: tugma('Darslarim', { href: '/studiya/darslar', tur: 'oq' }) }));
+    if (!D?.live || !D.dars) return mount(tana, bosh({ ikonka: 'oyna', nom: 'Doskada dars ochilmagan', matn: 'Kompyuterda darsni doskada boshlang, so‘ng shu sahifa uni boshqaradi.', amal: tugma('Ishlarim', { href: '/studiya?tab=mening', tur: 'oq' }) }));
     const { i } = D.live;
     const sg = D.dars.sg;
     const x = sg[i] || {};

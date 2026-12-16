@@ -578,3 +578,27 @@
     grid-area: z;
   }
 }
+
+/* 16.12 (47 karta 32A-34A): bosqich qatori — mini rasm + bitta nom; rasmli katalog oynasi; bosqich savollari */
+.dm-bosqich__asos--bir { display: flex; align-items: center; min-width: 0; }
+.dm-almash { display: inline-flex; align-items: center; gap: 10px; min-width: 0; padding: 4px 10px 4px 4px; border: 0; border-radius: 12px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+button.dm-almash:hover { background: #fff4cc; }
+.dm-almash img { width: 64px; height: 36px; object-fit: cover; border-radius: 8px; flex: none; }
+.dm-almash strong { font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dm-almash small { color: var(--matn-2); white-space: nowrap; }
+.dm-almash--tur { cursor: default; flex: 1; }
+.dm-almash--tur input { flex: 1; min-width: 0; }
+.dm-katalog { width: min(920px, 94vw); max-height: 86vh; padding: 0; border: 0; border-radius: 20px; box-shadow: 0 30px 80px -20px rgb(15 23 42 / 55%); }
+.dm-katalog::backdrop { background: rgb(15 23 42 / 45%); }
+.dm-katalog__bosh { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; background: var(--yuza, #fff); border-bottom: 1px solid var(--chiziq, #eef1f5); font-size: 18px; }
+.dm-katalog__ichi { padding: 6px 18px 18px; }
+.dm-katalog__ichi h3 { margin: 14px 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--matn-2); }
+.dm-katalog__tor { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+.dm-katalog__k { display: grid; gap: 4px; padding: 0 0 8px; overflow: hidden; border: 2px solid transparent; border-radius: 12px; background: var(--yuza, #fff); box-shadow: 0 2px 10px -6px rgb(15 23 42 / 35%); color: inherit; font: inherit; font-weight: 600; font-size: 13.5px; cursor: pointer; }
+.dm-katalog__k:hover { border-color: #ffc800; }
+.dm-katalog__k img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.dm-katalog__k span { padding: 0 8px; }
+.dm-savollar { grid-column: 1 / -1; }
+.dm-savollar summary { cursor: pointer; color: var(--matn-2); font-weight: 600; font-size: 14px; }
+.dm-savollar__ruy { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 4px; font-size: 14px; }
+.dm-savollar__ozgar { list-style: none; margin: 6px 0 0 -22px; }
