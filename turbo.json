@@ -4,7 +4,7 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", "../api/src/**", "../api/scripts/seo_sahifalar.mjs", "../../packages/ui/tokens.css"],
-      "outputs": ["site/platforma.js", "site/platforma.js.map", "site/platforma.css", "site/platforma.*", "site/mehmon.*", "site/yukla.*", "site/ldr.*", "site/index.html", "site/doysecha.js", "site/oyin3core.js", "site/oyin3.css", "site/fan/**", "site/sitemap.xml", "dist/**", ".next/**", "!.next/cache/**"]
+      "outputs": ["site/platforma.js", "site/platforma.js.map", "site/platforma.css", "site/platforma.*", "site/mehmon.*", "site/yukla.*", "site/ldr.*", "site/index.html", "site/glass.css", "site/glass.js", "site/doysecha.js", "site/oyin3core.js", "site/oyin3.css", "site/fan/**", "site/sitemap.xml", "dist/**", ".next/**", "!.next/cache/**"]
     },
     "@doyse/sayt#build": { "dependsOn": ["^build", "@doyse/web#build"], "inputs": ["$TURBO_DEFAULT$", "../web/site/**", "../api/src/**"], "outputs": ["dist/**"] },
     "test": { "dependsOn": ["build"] },
