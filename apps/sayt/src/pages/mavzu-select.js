@@ -1,6 +1,7 @@
 // Fan → mavzu tanlovi (Studiya dars ustasi, AI formasi va savollar bazasi uchun bitta kod).
 import { h } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
+import './mavzu-select.css';
 
 /** F — fanlar; boshFan — oldindan tanlangan fan; yoq(fanNomi) — mavzusi yo'q fanda ko'rsatiladigan blok; ozgar — mavzu almashganda. */
 export function mavzuTanlov(F, { boshFan, yoq, ozgar } = {}) {
@@ -30,11 +31,11 @@ export async function mavzuSavollari(set) {
 
 /** 16.12 (47 karta, 25A): bitta qidiruv maydoni «Mavzu yozing…» — fan o'zi aniqlanadi.
     Qaytaradi: { node, val() → set ('fan-t'), nom() → mavzu nomi, fan() → fan id, qoy(set) }. */
-export function mavzuQidiruv(F, { bosh: set0, ozgar } = {}) {
+export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit = 8, placeholder } = {}) {
   let L = [];
   let tanlangan = null;
   const fanN = id => F.find(f => f.id === id)?.n || '';
-  const kiritma = h('input.kiritma.mq__kirit', { type: 'search', placeholder: 'Mavzu yozing… (masalan: jazo tayinlash)', 'aria-label': 'Mavzu', autocomplete: 'off', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'mq-ruyxat' });
+  const kiritma = h('input.kiritma.mq__kirit', { type: 'search', placeholder: placeholder || 'Mavzu yozing… (masalan: jazo tayinlash)', 'aria-label': 'Mavzu', autocomplete: 'off', role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'mq-ruyxat' });
   const ruyxat = h('ul.mq__ruyxat#mq-ruyxat', { role: 'listbox', hidden: true });
   const belgi = h('small.mq__fan');
   const qoy = x => {
@@ -48,8 +49,8 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar } = {}) {
   const kichik = s => s.toLocaleLowerCase('uz').replace(/[‘’ʻʼ`']/g, "'");
   const izla = () => {
     const q = kichik(kiritma.value.trim());
-    const T = (q ? L.filter(x => kichik(x.nom + ' ' + fanN(x.fan)).includes(q)) : L).slice(0, 8);
-    ruyxat.replaceChildren(...(T.length ? T.map(x => h('li', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(x)) }, h('span', x.nom), h('small', fanN(x.fan)))) : [h('li.mq__yoq', 'Topilmadi')]));
+    const T = (q ? L.filter(x => kichik(x.nom + ' ' + fanN(x.fan)).includes(q)) : L).slice(0, limit);
+    ruyxat.replaceChildren(...(T.length ? T.map(x => h('li', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(x)) }, h('span', x.nom), h('small', soni ? (x.n ? x.n + ' savol' : '') : fanN(x.fan)))) : [h('li.mq__yoq', 'Topilmadi')]));
     ruyxat.hidden = false;
     kiritma.setAttribute('aria-expanded', 'true');
   };
@@ -71,15 +72,21 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar } = {}) {
     .then(R => {
       const kor = new Set();
       const fanlar = new Set(F.map(f => f.id));
-      L = (R.list || []).filter(g => fanlar.has(g.fan) && !kor.has(g.fan + '-' + g.t) && kor.add(g.fan + '-' + g.t)).map(g => ({ set: g.fan + '-' + g.t, fan: g.fan, nom: g.title }));
+      // 17.12 (Sultan karta 10): savollar soni — mavzudagi eng katta to'plam; filtr — o'yin uchun mos mavzular
+      const n = new Map();
+      for (const g of R.list || []) n.set(g.fan + '-' + g.t, Math.max(n.get(g.fan + '-' + g.t) || 0, g.n || 0));
+      L = (R.list || []).filter(g => fanlar.has(g.fan) && !kor.has(g.fan + '-' + g.t) && kor.add(g.fan + '-' + g.t)).map(g => ({ set: g.fan + '-' + g.t, fan: g.fan, nom: g.title, n: n.get(g.fan + '-' + g.t) }));
+      if (filtr) L = L.filter(filtr);
+      if (soni) L = L.filter(x => x.n > 0);
       const x = L.find(y => y.set === set0);
       if (x) qoy(x);
     });
   return {
-    node: h('div.mq', kiritma, belgi, ruyxat),
+    node: h('div.mq' + (soni ? '.mq--soni' : ''), kiritma, belgi, ruyxat),
     val: () => tanlangan?.set || '',
     nom: () => tanlangan?.nom || '',
     fan: () => tanlangan?.fan || '',
     qoy: set => qoy(L.find(y => y.set === set) || null),
+    ochiq: () => (kiritma.focus(), izla()),
   };
 }

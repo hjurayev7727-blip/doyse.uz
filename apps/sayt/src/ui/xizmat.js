@@ -6,7 +6,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { sarlavha, tugma, kirishUrl } from './komponent.js';
 import { ikon } from './ikon.js';
 
-export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, qoshimcha, bloklar = [], url = location.pathname + location.search, kirishShart = true }) {
+export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, qoshimcha, bloklar = [], url = location.pathname + location.search, kirishShart = true, amal = true }) {
   songgiQosh({ nom, url, ikonka });
   return h(
     'div.sahifa.xizmat',
@@ -25,6 +25,7 @@ export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, sa
           soni > 0 && h('li', ikon('odamlar', { o: 16 }), son(soni, true) + ' marta'),
           reyting && h('li', ikon('yulduz', { o: 16, sinf: 'ikon--yulduz' }), String(reyting).replace('.', ',')),
         ),
+        amal &&
         h(
           'div.xizmat__amal',
           // P61 (12.12): bugun bajarilgan bo'lsa — «Bajarildi ✓» + natija + ko'rib chiqish

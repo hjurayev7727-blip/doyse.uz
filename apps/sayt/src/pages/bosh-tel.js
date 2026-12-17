@@ -44,7 +44,7 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
     tadbir(kirgan, kirgan && shop?.season && !shop.season.staff ? shop.season : null),
     !kirgan ? qandayIshlaydi() : null,
     // 17.12 03:28 (Sultan karta): do'stlar faolligi va ustoz kanali Chat → Lentada; bu yerda bitta qator
-    kirgan ? h('a.ut-lenta', { href: '/chat?k=lenta' }, h('span.ut-lenta__ik', ikon('odamlar', { o: 20 })), h('span.ut-lenta__m', h('strong', 'Lenta'), h('small', 'Do‘stlar faolligi va ustoz kanali')), ikon('ong', { o: 18 })) : ichki?.kanal,
+    kirgan ? h('a.ut-lenta', { href: '/chat?k=lenta' }, h('span.ut-lenta__ik', ikon('odamlar', { o: 20 })), h('span.ut-lenta__m', h('strong', 'Lenta')), ikon('ong', { o: 18 })) : ichki?.kanal,
     !kirgan ? raqamlar(st) : null,
     !S.premium && !S.vip ? premium(st, kirgan) : null,
   );
@@ -114,7 +114,7 @@ function maqsadPlita() {
 
 /* ---------- 4. asosiy fishkalar: 3 ta plita ---------- */
 function fishkalar() {
-  return h('nav.ut-fishka', { 'aria-label': 'Asosiy imkoniyatlar' }, ...FISHKA.map(f => h('a.ut-fishka__k', { href: f.url, class: 'ut-fishka--' + f.r }, h('span.ut-fishka__ik', ikon(f.ik, { o: 22 })), h('strong', f.nom), h('small', f.izoh))));
+  return h('nav.ut-fishka', { 'aria-label': 'Asosiy imkoniyatlar' }, ...FISHKA.map(f => h('a.ut-fishka__k', { href: f.url, class: 'ut-fishka--' + f.r }, h('span.ut-fishka__ik', ikon(f.ik, { o: 22 })), h('strong', f.nom))));  // 17.12 (Sultan karta 14): izoh yozuvlari olindi, faqat muhimlari qoladi
 }
 
 /* ---------- 5. o'yinlar (36A): yon tomonga suriladigan rasmlar ---------- */

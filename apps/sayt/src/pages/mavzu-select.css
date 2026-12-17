@@ -1,0 +1,11 @@
+.mq { position: relative; display: grid; gap: 2px; }
+.mq__kirit { font-size: 16px; }
+.mq__fan { color: var(--matn-2); padding-left: 4px; min-height: 1em; }
+.mq__ruyxat { position: absolute; left: 0; right: 0; top: 48px; z-index: 30; margin: 0; padding: 6px; list-style: none; border-radius: 14px; background: var(--yuza, #fff); box-shadow: 0 12px 32px -8px rgb(15 23 42 / 35%); max-height: 320px; overflow: auto; }
+.mq__ruyxat li { display: grid; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.mq__ruyxat li:hover { background: #fff4cc; }
+.mq__ruyxat small { color: var(--matn-2); }
+.mq__yoq { color: var(--matn-2); cursor: default; }
+.mq--soni .mq__ruyxat li { grid-template-columns: 1fr auto; align-items: center; gap: 10px; }
+.mq--soni .mq__ruyxat small { white-space: nowrap; font-weight: 700; color: #a07800; }
+.mq--soni .mq__fan { display: none; }
