@@ -381,19 +381,12 @@
   }
 }
 
-/* 17.12 (Sultan karta): sahifa o'tishlari iOS kabi — ichkariga o'ngdan, orqaga chapdan, tablar orasida yengil ko'tarilish */
-@media (max-width: 1023px) and (prefers-reduced-motion: no-preference) {
-  /* o'tish paytida sahifa yonga surilmasin (smoke: gorizontal surilish) */
+/* 17.12 (Sultan karta + «sahifalar o'ynamasin»): telefonda sahifa o'tish animatsiyasi YO'Q — sahifa joyida, birdaniga almashadi */
+@media (max-width: 1023px) {
   .sahna { overflow-x: clip; }
-  .asosiy { transition: transform 0.2s; }
+  .asosiy.kirdi > *,
   .asosiy.kirdi > * > * { animation: none !important; }
-  .asosiy.kirdi[data-otish='ichkari'] > * { animation: otish-ong 0.38s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
-  .asosiy.kirdi[data-otish='orqa'] > * { animation: otish-chap 0.34s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
-  .asosiy.kirdi[data-otish='tab'] > * { animation: otish-tab 0.3s cubic-bezier(0.2, 0.9, 0.25, 1) both; }
 }
-@keyframes otish-ong { from { transform: translateX(42%); opacity: 0.4 } to { transform: none; opacity: 1 } }
-@keyframes otish-chap { from { transform: translateX(-28%); opacity: 0.5 } to { transform: none; opacity: 1 } }
-@keyframes otish-tab { from { transform: translateY(10px) scale(0.985); opacity: 0 } to { transform: none; opacity: 1 } }
 
 @keyframes tab-sakra { 0% { transform: translateY(0) scale(1) } 40% { transform: translateY(-5px) scale(1.18) } 100% { transform: none } }
 
@@ -485,6 +478,6 @@
 }
 /* 17.12 tuzatish: Studio ichki bo'limlarida «Studio» sarlavhasi + «‹ Studio» + bo'lim nomi uch qavat bo'lib turardi — faqat «‹ Studio» qoladi */
 @media (max-width: 1023px) {
-  .st-ish:has(> .st-orqaga) > :first-child { display: none; }
-  .st-ish > .st-orqaga { margin: 4px 0 -4px; font-weight: 700; }
+  /* 17.12 karta: Studio ichki bo'limida faqat tepadagi «‹ Studio» — sahifadagi katta Studio boshi yo'q */
+  body.ichkarida .st-ish > .bb { display: none; }
 }

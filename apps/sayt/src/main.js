@@ -339,8 +339,8 @@ if (matchMedia('(pointer: coarse)').matches) {
     if (sx == null) return;
     const t = e.touches[0];
     const dx = t.clientX - sx;
-    if (Math.abs(t.clientY - sy) > 40) ((sx = null), (asosiy.style.transform = ''));
-    else asosiy.style.transform = dx > 0 ? `translateX(${Math.min(dx, innerWidth) * 0.6}px)` : '';
+    // 17.12 (Sultan: «sahifalar o'ynamasin»): surish paytida sahifa barmoq bilan siljimaydi
+    if (Math.abs(t.clientY - sy) > 40 || dx < -10) sx = null;
   }, { passive: true });
   addEventListener('touchend', e => {
     if (sx == null) return;

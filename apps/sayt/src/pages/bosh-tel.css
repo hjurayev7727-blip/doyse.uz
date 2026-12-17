@@ -549,10 +549,10 @@
 @keyframes olov-lip { 0%, 100% { transform: scale(1) rotate(-3deg) } 50% { transform: scale(1.15) rotate(3deg) } }
 
 /* 17.12 (Sultan karta): 3D karusel + parallaks */
-.ut-oyinlar--3d { grid-auto-columns: 56%; scroll-snap-type: x mandatory; padding-left: 22%; padding-right: 22%; perspective: 900px; gap: 6px; }
-.ut-oyinlar--3d li { scroll-snap-align: center; transform: rotateY(calc(var(--d, 0) * -28deg)) scale(calc(1 - var(--ad, 0) * 0.16)); transform-origin: 50% 60%; opacity: calc(1 - var(--ad, 0) * 0.35); transition: transform 0.08s linear; will-change: transform; }
+.ut-oyinlar--3d { grid-auto-columns: 56%; scroll-snap-type: x mandatory; gap: 10px; } /* 17.12 karta: chapdan tekis, aylanmaydi (o'ynamasin) */
+.ut-oyinlar--3d li { scroll-snap-align: start; }
 .ut-oyinlar--3d .ut-oyin__rasm { display: block; overflow: hidden; border-radius: 22px; aspect-ratio: 4 / 5; box-shadow: 0 18px 30px -16px rgb(16 24 40 / 55%); }
-.ut-oyinlar--3d .ut-oyin__rasm img { width: 130%; max-width: none; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; transform: translateX(calc(-11.5% + var(--d, 0) * -9%)); }
+.ut-oyinlar--3d .ut-oyin__rasm img { width: 130%; max-width: none; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; transform: translateX(-11.5%); }
 .ut-oyinlar--3d .ut-oyin > span:last-child { text-align: center; font-size: 15px; }
 .ut-oyinlar--3d .ut-oyin--hammasi { aspect-ratio: 4 / 5; }
 

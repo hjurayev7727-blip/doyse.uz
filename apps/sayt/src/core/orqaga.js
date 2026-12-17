@@ -3,10 +3,11 @@
 import { bor, moslash } from './router.js';
 
 /** Bo'lim boshlari: bu yerda orqaga strelka chiqmaydi. */
-const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/coin', '/hammasi', '/ustoz', '/aplus']);
+const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/hammasi', '/ustoz', '/aplus']);
 /** K4: bo'lim ichidagi yonma-yon tablar — bir daraja, strelka yo'q. */
 // P6 (12.12): Sertifikat tablari (Kitoblar ham) va Hamyon tablari (Do'kon, Bozor, Auksion...) — yonma-yon, strelka yo'q.
-const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija|kitoblar|darsliklar)|dars\/(notes|reyting|guruh)|coin\/(olish|yuborish|shop|bozor|auksion|sovgalar|afsonalar))\/?$/;
+// 17.12 (Sultan karta): Coin sahifalari — ichki sahifa (orqaga strelka, telefonda pastki tab yo'q)
+const YONMA = /^\/(sertifikat\/(qonunlar|testlar|natija|kitoblar|darsliklar)|dars\/(notes|reyting|guruh))\/?$/;
 
 /** Ota bo'limni topish: avval maxsus qoidalar, keyin manzildan bitta bo'g'inni olib tashlash. */
 const idli = (yol, q) => yol + (q.get('id') ? '?id=' + encodeURIComponent(q.get('id')) : '');
@@ -34,6 +35,8 @@ const MAXSUS = [
 ];
 
 export function ota(path, q = new URLSearchParams(location.search)) {
+  // 17.12 (Sultan karta): Studio ichki bo'limlari (Ishlarim, Kutubxona, Yangi dars) — tepada bitta «‹ Studio»
+  if (/^\/studiya\/?$/.test(path) && (q.get('tab') || q.get('tur'))) return '/studiya';
   if (ILDIZ.has(path) || YONMA.test(path)) return null;
   for (const [re, f] of MAXSUS) {
     const m = re.exec(path);

@@ -74,7 +74,6 @@ export default async function studiya({ query }) {
         ].map(([n, u, ik]) => h('a', { href: u, 'aria-current': tab && u.endsWith(tab) ? 'page' : null }, ikon(ik, { o: 20 }), h('span', n))),
       ),
     }),
-    tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studio')) : null,
     ...[ichi].flat(),
   );
   return { title: 'Studio', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
