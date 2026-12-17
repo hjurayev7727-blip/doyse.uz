@@ -317,6 +317,60 @@ export const minOf = s =>
       : s.t === 'sem'
         ? 80
         : s.n;
+/* 17.12 (Sultan, havola kartalari): dars havolasi doyse.uz/<fan>/<nom> — tiresiz qisqa nom, ustoz o'zgartira oladi; nom o'zgarsa eski havola yo'naltiriladi.
+   kv: dsl_<fan>_<nom> → { id, tg } (eski nomlar ham qoladi). Ochiqlik (oc): ochiq (Kutubxona, sitemap) · havola (faqat havolasi bor) · yopiq. */
+export const FAN_KOD = ['jh', 'dhn', 'fh', 'kh', 'mah'];
+export const OC = ['ochiq', 'havola', 'yopiq'];
+const SL_RE = /^[a-z0-9]{3,20}$/;
+const SL_STOP = new Set([
+  'maruza',
+  'seminar',
+  'darsi',
+  'dars',
+  'bilan',
+  'uchun',
+  'haqida',
+  'qism',
+  'mavzu',
+  'kazus',
+  'nazorat',
+]);
+export const fanKodi = les => {
+  const f = String(les?.set || '').split('-')[0];
+  return FAN_KOD.includes(f) ? f : 'dars';
+};
+/** «Huquqning shakli (manbalari) · ma'ruza» → manbalari; qavs bo'lmasa — birinchi mazmunli so'z. Faqat a-z va raqam, tiresiz. */
+export function slugNomdan(nm) {
+  const t = String(nm || '')
+    .toLowerCase()
+    .replace(/[ʻʼ’‘`'´]/g, '');
+  const qavs = t.match(/\(([^)]{3,40})\)/)?.[1];
+  const so = ((qavs || t).match(/[a-z]+/g) || []).filter(w => !SL_STOP.has(w) && w.length >= 4);
+  const w = so.find(x => x.length <= 14) || (so[0] || 'dars').slice(0, 12);
+  return w.slice(0, 14);
+}
+export const slugToza = x => {
+  const t = String(x || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+  return SL_RE.test(t) ? t : '';
+};
+/** Bo'sh nom topadi (band bo'lsa 2, 3…). Eski nomlar o'chmaydi — shu dars bo'lsa o'zi qoladi. */
+export async function slugBer(S, les, tg, tanlov) {
+  const fk = fanKodi(les);
+  const asos = slugToza(tanlov) || (les.fk === fk && les.sl ? les.sl : slugNomdan(les.nm));
+  for (let n = 1; n < 60; n++) {
+    const sl = (n === 1 ? asos : asos.slice(0, 18) + n).slice(0, 20);
+    const k = 'dsl_' + fk + '_' + sl;
+    const r = await S.get(k);
+    if (!r || r.id === les.id) {
+      if (!r) await S.set(k, { id: les.id, tg });
+      return { fk, sl };
+    }
+    if (slugToza(tanlov) && n === 1) return { err: 'band' }; // ustoz o'zi tanlagan nom band
+  }
+  return { fk, sl: asos + rnd(3, ABC) };
+}
 export const cleanTags = L =>
   [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6); // guruh yoki sinf nomi — faqat yorliq
 // 16.12 (Studiya konstruktori): darsga umumiy sozlama — savol vaqti, reyting chastotasi, musiqa (o'yinda doskadan almashtirsa bo'ladi)
@@ -385,6 +439,8 @@ export function cleanLes(b, old) {
     sg: cleanSg(b?.sg),
     ...(qs.length ? { qs } : {}),
     ...darsO(b?.o),
+    ...(old?.sl ? { sl: old.sl, fk: old.fk } : {}),
+    oc: OC.includes(b?.oc) ? b.oc : old?.oc || 'ochiq',
     ts: now(),
     c0: old?.c0 || now(),
   };
@@ -622,9 +678,22 @@ async function ulashilgan(S, id) {
 const PUB_MAX = 300;
 export async function drPub(S, les, tg, on, ism) {
   const L = ((await S.get('drpub')) || []).filter(x => x.id !== les.id);
-  if (on && !les.tez && les.sg?.length && !(await S.get('drh_' + les.id))) {
+  if (on && !les.tez && les.sg?.length && les.oc !== 'yopiq')
+    await S.set('drx_' + les.id, tg); // havola orqali ko'rish (ochiq va faqat-havola)
+  else if (les.oc === 'yopiq') await S.del('drx_' + les.id);
+  if (
+    on &&
+    !les.tez &&
+    les.sg?.length &&
+    les.oc !== 'yopiq' &&
+    les.oc !== 'havola' &&
+    !(await S.get('drh_' + les.id))
+  ) {
     const by = str(await creatorIsmi(S, tg, ism), 60);
     L.unshift({
+      sl: les.sl,
+      fk: les.fk,
+      min: les.sg.reduce((a, x) => a + minOf(x), 0),
       id: les.id,
       nm: les.nm,
       by,
@@ -633,9 +702,40 @@ export async function drPub(S, les, tg, on, ism) {
       k: [...new Set(les.sg.map(x => (x.t === 'zanjir' ? x.k : x.t === 'doska' ? 'dg:' + x.g : x.t)))].slice(0, 3),
       ts: now(),
     });
-    await S.set('drx_' + les.id, tg);
   }
   await S.set('drpub', L.slice(0, PUB_MAX));
+}
+
+/** Ochiq sahifa (kirishsiz): fan + nom (yoki id) bo'yicha. Eski nom yangisiga yo'naltiradi (client sl farqini ko'radi). */
+export async function darsOchiq(S, fan, sl, id) {
+  let tg, dId;
+  if (id && ID_RE.test(String(id))) {
+    dId = String(id);
+    tg = await S.get('drx_' + dId);
+  } else if (FAN_KOD.includes(fan) || fan === 'dars') {
+    const reg = SL_RE.test(String(sl || '')) ? await S.get('dsl_' + fan + '_' + sl) : null;
+    if (reg) ({ id: dId, tg } = reg);
+  }
+  const les = tg ? (await list(S, tg)).find(x => x.id === dId) : null;
+  if (!les || les.oc === 'yopiq' || !les.sg?.length) return null;
+  return {
+    ok: 1,
+    id: les.id,
+    nm: les.nm,
+    fk: les.fk || fanKodi(les),
+    sl: les.sl || '',
+    fanN: les.fanN || '',
+    oc: les.oc || 'ochiq',
+    by: str(await creatorIsmi(S, tg, (await getUser(S, tg))?.name), 60),
+    min: les.sg.reduce((a, x) => a + minOf(x), 0),
+    qs: les.qs?.length || 0,
+    sg: les.sg.map(x => ({ t: x.t, name: x.name, n: x.n, min: minOf(x) })),
+    ts: les.ts,
+  };
+}
+/** Ochiq darslar ro'yxati (faqat «Ochiq»): fan bo'yicha yoki hammasi. */
+export async function darslarOchiq(S, fan) {
+  return ((await S.get('drpub')) || []).filter(x => x.sl && (!fan || x.fk === fan)).slice(0, 100);
 }
 
 export const PUBLIC_DARS = {
@@ -660,6 +760,9 @@ export const PUBLIC_DARS = {
       i = ID_RE.test(id) ? L.findIndex(x => x.id === id) : -1;
     if (i < 0 && L.length >= MAX) return { err: 'max', lim: MAX };
     const les = cleanLes(b.les, i >= 0 ? L[i] : null);
+    const yo = await slugBer(S, les, r.s.tg, b.les?.sl && b.les.sl !== les.sl ? b.les.sl : '');
+    if (yo.err) return { err: yo.err };
+    Object.assign(les, yo);
     if (i >= 0) L[i] = les;
     else L.unshift(les);
     await S.set('drs_' + r.s.tg, L);
@@ -672,8 +775,15 @@ export const PUBLIC_DARS = {
     if (r.err) return r;
     const id = String(b.id || '');
     if (!(await list(S, r.s.tg)).some(x => x.id === id)) return { err: 'id' };
+    const L = await list(S, r.s.tg);
+    const les = L.find(x => x.id === id);
+    if (les.oc === 'yopiq') return { err: 'yopiq' };
+    if (!les.sl) {
+      Object.assign(les, await slugBer(S, les, r.s.tg, ''));
+      await S.set('drs_' + r.s.tg, L);
+    }
     await S.set('drx_' + id, r.s.tg);
-    return { ok: 1 };
+    return { ok: 1, fk: les.fk, sl: les.sl };
   },
   async 'web.dars.korish'(S, b) {
     const r = await me(S, b);
@@ -685,6 +795,8 @@ export const PUBLIC_DARS = {
       ok: 1,
       ozi: u.tg === r.s.tg ? 1 : 0,
       by: str(await nameOfTg(S, u.tg, (await getUser(S, u.tg))?.name), 60),
+      fk: u.les.fk,
+      sl: u.les.sl,
       les: { nm, fanN, sg: sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: qs?.length || 0 },
     };
   },
