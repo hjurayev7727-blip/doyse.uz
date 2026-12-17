@@ -158,12 +158,12 @@ function yangiDars(F, format, fanId) {
   const durBtn = [45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', dataset: { n }, 'aria-checked': String(qdur === n), onclick: () => durOqi(n) }, n + ' daqiqa'));
   const qdKir = h('input.kiritma.kon-dur', { type: 'number', min: 15, max: 240, step: 5, value: qdur, inputMode: 'numeric', 'aria-label': 'Dars vaqti, daqiqa', onchange: e => durOqi(Number(e.target.value)) });
   const TURLAR2 = [
-    ['maruza', 'Ma’ruza', 'Ustoz gapiradi: slaydlar va so‘rovlar, oxirida 1 ta o‘yin'],
-    ['seminar', 'Seminar', 'Talabalar ishlaydi: o‘yinlar, sudya, kazus, so‘rov'],
+    ['maruza', 'Ma’ruza'],
+    ['seminar', 'Seminar'],
   ];
   const qolip = h(
     'div.kon-turlar',
-    h('div.kon-tur-q', ...TURLAR2.map(([tur, nom, izoh]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom), h('small', izoh)); turBtn.push(b); return b; })),
+    h('div.kon-tur-q', ...TURLAR2.map(([tur, nom]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom)); turBtn.push(b); return b; })),
     h('div.g-dur', { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' }, ...durBtn, h('label.kon-dur-yoz', h('span', 'yoki o‘zingiz yozing:'), qdKir, h('span', 'daqiqa'))),
   );
 
