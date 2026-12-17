@@ -382,32 +382,44 @@ function shikoyat(tur, id) {
     },
   }, ikon('xato', { o: 16 }), h('span', 'Shikoyat'));
 }
+// 17.12 (Sultan karta 17): Creator ismi bosilsa — shu Creatorning barcha ochiq ishlari (Kutubxona filtri)
+const creatorUrl = n => '/studiya?tab=kutubxona&creator=' + encodeURIComponent(n);
+const creatorHavola = n => h('a.ish-creator', { href: creatorUrl(n) }, 'Creator: ' + n);
 function kutubxona(F) {
+  const cr = new URLSearchParams(location.search).get('creator') || '';
   const joy = h('div.ishlar', skelet('qator', 3));
   apiGet('hamjamiyat', {}, { ttl: 120_000 })
     .then(r => {
       const D = (r.les || []).map(l => ({
         ts: l.ts || 0,
+        by: l.by || '',
         node: h(
           'article.ish',
           h('a.ish__bosh', { href: '/studiya/dars/' + l.id + '/nusxa' }, h('span.ish__rasm', ...(l.k || ['quiz']).map(k => h('img', { src: '/rasm/oyin/' + (k.startsWith('dg:') ? 'race' : { kazus: 'dalil', notes: 'kodeks', sorov: 'quiz' }[k] || k) + '.webp', alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => e.target.remove() }))), h('span.ish__matn', h('strong', l.nm), h('small', ['Dars', l.n + ' bosqich', l.fanN].filter(Boolean).join(' · ')))),
           h('span.ish__belgi', 'Dars'),
-          h('div.ish__amal', l.by ? h('small.ish-creator', 'Creator: ' + l.by) : null, shikoyat('dars', l.id), tugma('Ko‘rish', { href: '/studiya/dars/' + l.id + '/nusxa', kichik: true })),
+          h('div.ish__amal', l.by ? creatorHavola(l.by) : null, shikoyat('dars', l.id), tugma('Ko‘rish', { href: '/studiya/dars/' + l.id + '/nusxa', kichik: true })),
         ),
       }));
       const O = (r.list || []).slice(0, 60).map(g => ({
         ts: g.ts || 0,
+        by: g.by || '',
         node: h(
           'article.ish',
           h('a.ish__bosh', { href: '/u/' + g.id }, h('span.ish__rasm', h('img', { src: '/rasm/oyin/quiz.webp', alt: '', loading: 'lazy', width: 96, height: 54 })), h('span.ish__matn', h('strong', g.title), h('small', ['O‘yin', g.n + ' savol', g.p ? g.p + ' marta o‘ynaldi' : ''].filter(Boolean).join(' · ')))),
           h('span.ish__belgi', g.feat ? 'Tavsiya' : 'O‘yin'),
-          h('div.ish__amal', g.by ? h('small.ish-creator', 'Creator: ' + g.by) : null, shikoyat('ug', g.id), tugma('Nusxa', { kichik: true, tur: 'oq', href: kir('/studiya/yarat?nusxa=' + g.id) }), tugma('O‘ynash', { kichik: true, href: '/u/' + g.id })),
+          h('div.ish__amal', g.by ? creatorHavola(g.by) : null, shikoyat('ug', g.id), tugma('Nusxa', { kichik: true, tur: 'oq', href: kir('/studiya/yarat?nusxa=' + g.id) }), tugma('O‘ynash', { kichik: true, href: '/u/' + g.id })),
         ),
       }));
-      const L = [...D, ...O].sort((a, b) => b.ts - a.ts);
+      const L = [...D, ...O].filter(x => !cr || x.by === cr).sort((a, b) => b.ts - a.ts);
       mount(joy, ...(L.length ? L.map(x => x.node) : [bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', matn: 'Studiyada yaratilgan har bir dars va o‘yin shu yerda chiqadi.', amal: tugma('Yaratish', { href: '/studiya?tur=dars' }) })]));
     })
     .catch(() => mount(joy, h('p.kichik', 'Yuklanmadi')));
+  if (cr)
+    return [
+      h('div.ish-bosh', sekSarlavha(cr, { id: 'st-creator' }), tugma('Barcha ishlar', { href: '/studiya?tab=kutubxona', tur: 'oq', kichik: true })),
+      h('p.st-izoh', 'Creator · ochiq dars va o‘yinlari'),
+      joy,
+    ];
   return [
     h('div.ish-bosh', sekSarlavha('Kutubxona', { id: 'st-kut-u' }), tugma('Talabalar savollari', { href: '/studiya/talaba-savol', tur: 'oq', kichik: true, ikonka: 'odamlar' })),
     h('p.st-izoh', 'Creatorlar — talaba va ustozlar — yaratgan dars va o‘yinlar. Nusxa oling, o‘zingizga moslang. Noto‘g‘ri ish bo‘lsa — «Shikoyat».'),

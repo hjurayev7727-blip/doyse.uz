@@ -8,6 +8,7 @@
 //   gt_<gr>_<id>         Creator topshirig'i (istalgan o'yin)   gtr_<id>_<tg> — talaba natijasi (+ xato savollar)
 //   lr_<kod> / la_<kod>_<pid> — jonli xona holati / o'yinchi javoblari     lvg_<gr> — guruhga ochilgan xona kodi (lg_ emas: u jamoa ligasi)     lvj_<gr>_<ts> — guruh jurnali (jonli o'yin natijasi)
 //   vid_<fan>-<t>        umumiy mavzu videosi (admin yoki tasdiqlangan Creator videosi)   vidc_<id> — Creator videosi (guruhlari uchun)
+import { creatorIsmi, texnikIsm } from './fio.mjs';
 import { who, webWho, session, oyinList, oyinGet } from './sayt.mjs';
 import { getUser, checkInitData } from './tg.mjs';
 import { issueToken } from './auth.mjs';
@@ -2068,7 +2069,7 @@ export async function hamjamiyat(S) {
   const list = [];
   for (const id of L) {
     const g = await S.get('ug_' + id);
-    if (g && g.st === 'ok') list.push(ugCard(g));
+    if (g && g.st === 'ok') list.push({ ...ugCard(g), _tg: g.by === 'Shtab' ? g.tg : undefined });
   }
   list.sort((a, b) => b.feat - a.feat); // 130: «Tavsiya» oldinda
   const W = (await S.get('cw_' + week())) || {},
@@ -2077,6 +2078,23 @@ export async function hamjamiyat(S) {
       .slice(0, 10);
   // 16.12 (47 karta 4): Creatorlar darslari — avtomatik ochiq (dars.mjs drPub)
   const les = ((await S.get('drpub')) || []).slice(0, 60);
+  // 17.12 (Sultan karta 16): eski «Shtab» yozuvlari — profil ismiga (bir marta tuzatiladi va saqlanadi)
+  let tuz = 0;
+  for (const x of les)
+    if (texnikIsm(x.by)) {
+      const n = await creatorIsmi(S, await S.get('drx_' + x.id), '');
+      if (n) (x.by = n), tuz++;
+    }
+  if (tuz) {
+    const hamma = (await S.get('drpub')) || [];
+    const M = new Map(les.map(x => [x.id, x.by]));
+    await S.set(
+      'drpub',
+      hamma.map(x => (M.has(x.id) ? { ...x, by: M.get(x.id) } : x)),
+    );
+  }
+  for (const x of list) if (texnikIsm(x.by) && x._tg) x.by = await creatorIsmi(S, x._tg, '');
+  for (const x of list) delete x._tg;
   return { ok: 1, list, creators: cr, les };
 }
 

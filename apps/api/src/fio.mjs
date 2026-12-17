@@ -43,3 +43,25 @@ export async function fioNeed(S, tg, raw, cur) {
   return { name };
 }
 export const nameOfTg = async (S, tg, uName) => (await S.get('fio_' + tg))?.name || uName || '';
+
+// 17.12 (Sultan karta 15–16): Creator nomi — profildagi ism-familiya. «Shtab» (bot admin kodi) hech qachon chiqmaydi.
+const texnik = n => !n || /^shtab$/i.test(String(n).trim());
+export async function creatorIsmi(S, tg, sName) {
+  if (!tg) return texnik(sName) ? '' : sName;
+  const f = (await S.get('fio_' + tg))?.name;
+  if (!texnik(f)) return f;
+  const u = await S.db
+    .prepare('SELECT name FROM tg_user WHERE tg = ?')
+    .bind(tg)
+    .first()
+    .catch(() => null);
+  if (!texnik(u?.name)) return u.name;
+  if (!texnik(sName)) return sName;
+  const m = await S.db
+    .prepare("SELECT name FROM mem WHERE tg = ? AND name <> '' AND lower(name) <> 'shtab' LIMIT 1")
+    .bind(tg)
+    .first()
+    .catch(() => null);
+  return m?.name || '';
+}
+export const texnikIsm = texnik;

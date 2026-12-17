@@ -12,7 +12,7 @@ import { ugTeacher, ugPremium, ustOpen, kvRange, parse, liveOk, xatolar, gameMet
 import { ask, cost, month, rl } from './sayt4.mjs';
 import { journal as clsJournal, LIM } from './sinf.mjs';
 import { grJournal } from './teacher.mjs';
-import { nameOfTg } from './fio.mjs';
+import { nameOfTg, creatorIsmi } from './fio.mjs';
 import { getUser } from './tg.mjs';
 import { ZK } from './zanjir.mjs';
 import { savolTekshir } from './jonli-sozlama.mjs';
@@ -623,7 +623,7 @@ const PUB_MAX = 300;
 export async function drPub(S, les, tg, on, ism) {
   const L = ((await S.get('drpub')) || []).filter(x => x.id !== les.id);
   if (on && !les.tez && les.sg?.length && !(await S.get('drh_' + les.id))) {
-    const by = str(await nameOfTg(S, tg, (await getUser(S, tg))?.name || ism), 60);
+    const by = str(await creatorIsmi(S, tg, ism), 60);
     L.unshift({
       id: les.id,
       nm: les.nm,

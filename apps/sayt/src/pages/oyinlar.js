@@ -6,7 +6,8 @@ import { h, mount } from '../core/dom.js';
 import { api, apiGet } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { bosh, tugma, bolimBosh, ommabopQator, skelet } from '../ui/komponent.js';
+import { bosh, tugma, bolimBosh, ommabopQator, skelet, kirishUrl } from '../ui/komponent.js';
+import { mavzuQidiruv } from './mavzu-select.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
 import { MEXANIKA, MASHQLAR, MEX_TALAB } from '../data/katalog.js';
 import { ikon } from '../ui/ikon.js';
@@ -27,8 +28,8 @@ function oyinKarta(o) {
   return h(
     'a.oyin-karta',
     {
-      href: '/oyin/' + o.id,
-      onclick: kirganmi() ? e => (e.preventDefault(), mavzuTanla(o)) : null,
+      // 17.12 (Sultan karta 6): karta o'yin sahifasini ochadi — u yerda fan va mavzu tanlanadi
+      href: '/oyinlar/' + o.id,
     },
     h('span.oyin-karta__rasm', o.rasm ? h('img', { src: o.rasm, alt: '', loading: 'lazy', width: 320, height: 200 }) : ikon(o.ikonka || 'oyinlar', { o: 36 })),
     // U28 (13.12): rasm + nom (tavsif yo'q); rekord bo'lsa — rekord; U27: «Yangi» faqat qo'shilganiga 14 kun bo'lmagan o'yinda
@@ -211,6 +212,7 @@ function mavzuBoyicha(fans, list, query) {
 function oyinXizmat(id) {
   const o = [...MEXANIKA, ...MASHQLAR].find(x => x.id === id);
   if (!o) return import('./topilmadi.js').then(m => m.default());
+  if (MEXANIKA.some(x => x.id === id)) return oyinSahifa(o);
   return {
     title: o.nom,
     desc: o.tavsif,
@@ -229,6 +231,64 @@ function oyinXizmat(id) {
         ...(id === 'chempionat' ? [{ nom: 'Fanlar bo‘yicha chempionat', ichi: h('div.ruyxat', h('a.qator', { href: '/musobaqa' }, h('span.qator__matn', h('strong', 'Yakshanba chempionati: fanlar'), h('small', 'Yuridik fanlar bo‘yicha haftalik bellashuv')), ikon('ong', { o: 18, sinf: 'qator__strelka' }))) }] : []),
       ],
     }),
+  };
+}
+
+/** 17.12 (Sultan 12:06 + kartalar 6–10, 19): o'yin sahifasi Studio'dek — rasm, 1 qator tavsif, fan (mening fanim avtomatik,
+    chip bilan almashadi), mavzu (Studio qidiruvi, yonida savollar soni), pastda bitta «Boshlash». Izoh bloklari yo'q. Faqat kirganlar. */
+async function oyinSahifa(o) {
+  const [r, L] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))]);
+  const MAV = new Map();
+  for (const g of L.list || []) {
+    const k = g.fan + '-' + g.t;
+    if (!MAV.has(k)) MAV.set(k, { id: k, fan: g.fan, t: g.t, nom: g.title, tur: new Set() });
+    MAV.get(k).tur.add(g.type);
+  }
+  const talab = MEX_TALAB[o.id];
+  const bor = m => ({ q: m.tur.has('quiz'), p: m.tur.has('xotira'), t: m.tur.has('tasnif'), w: m.fan === 'jh' || m.fan === 'dhn', o: m.fan === 'xoh' })[talab];
+  const mos = new Set([...MAV.values()].filter(m => (talab ? bor(m) : mavzuOyinlari(m).some(x => x.id === o.id))).map(m => m.id));
+  const F = (r.fans || []).filter(f => [...mos].some(k => k.startsWith(f.id + '-')));
+  const mening = [S.joriyFan, ...(S.fanlarim || []).map(m => m.fan)].filter(id => F.some(f => f.id === id));
+  // mening fanlarim oldinda
+  F.sort((a, b) => (mening.includes(a.id) ? mening.indexOf(a.id) : 99) - (mening.includes(b.id) ? mening.indexOf(b.id) : 99));
+  let fan = mening[0] || F[0]?.id;
+  const kirgan = kirganmi();
+  const xato = h('p.oy-xato', { role: 'status' });
+  const boshla = tugma('Boshlash', {
+    ikonka: 'strelka',
+    keng: true,
+    onclick: () => {
+      if (!kirgan) return void location.assign(kirishUrl(location.pathname));
+      const set = m.val();
+      if (!set) {
+        xato.textContent = 'Avval mavzuni tanlang';
+        return m.ochiq();
+      }
+      location.assign('/oyin/' + o.id + '?set=' + set + '&go=1');
+    },
+  });
+  const mqJoy = h('div.oy-mavzu');
+  let m;
+  const mqChiz = () => {
+    m = mavzuQidiruv(F.filter(f => f.id === fan), { filtr: x => mos.has(x.set), soni: true, limit: 40, placeholder: 'Mavzuni yozing yoki tanlang', ozgar: () => (xato.textContent = '') });
+    mqJoy.replaceChildren(m.node);
+  };
+  const chiplar = h('div.oy-fanlar', { role: 'radiogroup', 'aria-label': 'Fan' });
+  const chipChiz = () =>
+    chiplar.replaceChildren(
+      ...F.map(f =>
+        h('button.chip', { type: 'button', role: 'radio', 'aria-checked': String(f.id === fan), class: f.id === fan ? 'faol' : '', onclick: () => ((fan = f.id), chipChiz(), mqChiz()) }, f.n),
+      ),
+    );
+  chipChiz();
+  mqChiz();
+  const panel = F.length
+    ? h('section.karta.oy-panel', h('label.oy-l', 'Fan'), chiplar, h('label.oy-l', 'Mavzu'), mqJoy, xato, boshla)
+    : bosh({ ikonka: 'oyinlar', nom: 'Savollar hali yo‘q', matn: 'Bu o‘yin uchun savollar tez orada qo‘shiladi.' });
+  return {
+    title: o.nom,
+    desc: o.tavsif,
+    node: xizmatSahifa({ yol: [{ nom: "O'yinlar", url: '/oyinlar' }], nom: o.nom, tavsif: o.tavsif, rasm: o.rasm, ikonka: o.ikonka || 'oyinlar', amal: false, qoshimcha: panel }),
   };
 }
 
