@@ -281,3 +281,13 @@
 .pet-javon__k--kiygan { border-color: #ffc800; background: #fff3c4; }
 .pet-javon__k--yopiq { background: #f4f5f7; }
 .pet-javon__k--yopiq .maskot { filter: grayscale(1); opacity: 0.45; }
+/* 17.12: tepa/past chetga yopishganda ham mo'ralaydi */
+.pet--yashirin[data-tomon='tepa'] .pet__ichi { transform: rotate(180deg); }
+.pet--yashirin[data-tomon='past'] .pet__ichi { transform: none; }
+/* 17.12 (Sultan): kompyuterda ustiga kelganda − / + bilan o'lcham */
+.pet__olcham { position: absolute; left: 50%; top: -14px; display: none; gap: 4px; transform: translateX(-50%); }
+.pet__ol { width: 26px; height: 26px; border: 1px solid rgb(0 0 0 / 10%); border-radius: 50%; background: #fff; color: #1a1a1a; font: 700 16px/1 system-ui, sans-serif; cursor: pointer; box-shadow: 0 2px 6px rgb(0 0 0 / 12%); }
+.pet__ol:hover { background: #ffc800; }
+@media (hover: hover) and (pointer: fine) {
+  .pet:not(.pet--yashirin):not(.pet--suril):hover .pet__olcham { display: flex; }
+}
