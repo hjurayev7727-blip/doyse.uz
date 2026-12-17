@@ -41,10 +41,41 @@ export default async function sertXizmat({ id }) {
       natija: natija != null ? natija + '%' : null,
       boshlash: { kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert' }[id] || '/imtihon/' + id + location.search,
       bajarildi: id === 'kunlik' && S.uy?.dt?.n > 0 && S.uy.dt.answered >= S.uy.dt.n ? { izoh: S.uy.dt.answered + ' / ' + S.uy.dt.n + ' savol', korish: '/mashq/bugun' } : null,
+      qoshimcha: id === 'kunlik' || id === 'sinov' ? seriyaBlok(id, r) : null,
       // P60 (12.12): «Qanday ishlaydi» tepadagi tavsifni takrorlardi — olib tashlandi
       bloklar: [],
     }),
   };
+}
+
+// 17.12 (Sultan karta): boshlash sahifasi bo'sh ko'rinmasin — kechagi natija va seriya halqasi
+function seriyaBlok(id, r) {
+  const seriya = S.uy?.streak?.streak ?? S.seriya ?? 0;
+  const bugun = S.uy?.dt?.answered || 0;
+  const jami = S.uy?.dt?.n || 10;
+  let kecha = null;
+  try {
+    const o = JSON.parse(localStorage.getItem('dy_dt_oxirgi') || 'null');
+    const k = new Date(Date.now() - 864e5).toDateString();
+    if (o && o.n) kecha = { yorliq: o.d === k ? 'Kecha' : o.d === new Date().toDateString() ? 'Bugun' : 'Oxirgi marta', matn: o.ok + ' / ' + o.n + ' to‘g‘ri' };
+  } catch {}
+  if (id === 'sinov' && r?.bestRasmiy != null) kecha = { yorliq: 'Eng yaxshi sinov', matn: r.bestRasmiy + '%' };
+  const p = id === 'kunlik' ? Math.min(1, bugun / jami) : Math.min(1, seriya / 7);
+  return h(
+    'section.karta.xs-seriya',
+    h(
+      'div.xs-seriya__halqa',
+      { style: '--p:' + Math.round(p * 100) },
+      h('strong', String(seriya)),
+      h('small', 'kun'),
+    ),
+    h(
+      'div.xs-seriya__matn',
+      h('strong', seriya > 0 ? seriya + ' kunlik seriya' : 'Seriyani bugun boshlang'),
+      h('span', id === 'kunlik' ? 'Bugun: ' + bugun + ' / ' + jami + ' savol' : 'Har kuni kunlik test — seriya o‘sadi'),
+      kecha ? h('span.xs-seriya__kecha', kecha.yorliq + ': ', h('b', kecha.matn)) : h('span.xs-seriya__kecha', 'Birinchi natijangiz shu yerda chiqadi'),
+    ),
+  );
 }
 
 // Natijalarim (eski #/milliy tarixi o'rniga): sert.my — oxirgi 20 urinish

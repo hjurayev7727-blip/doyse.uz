@@ -1720,3 +1720,13 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
 .ulash::backdrop { background: rgba(0, 0, 0, .45); }
 .ulash__bosh { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .ulash__amal { display: grid; gap: 10px; }
+
+/* 17.12 (Sultan karta): kunlik test / sinov — seriya halqasi va kechagi natija */
+.xs-seriya { display: flex; align-items: center; gap: 16px; margin-top: var(--s3); padding: 16px 18px; }
+.xs-seriya__halqa { --p: 0; flex: none; display: grid; place-content: center; text-align: center; width: 72px; height: 72px; border-radius: 50%; background: radial-gradient(closest-side, #fff 78%, transparent 80% 100%), conic-gradient(var(--sariq, #f5c400) calc(var(--p) * 1%), #f1ece0 0); }
+.xs-seriya__halqa strong { font-size: 24px; line-height: 1; font-weight: 800; }
+.xs-seriya__halqa small { font-size: 11px; color: var(--matn-2); }
+.xs-seriya__matn { display: grid; gap: 3px; min-width: 0; }
+.xs-seriya__matn strong { font-size: 17px; }
+.xs-seriya__matn span { color: var(--matn-2); font-size: 14px; }
+.xs-seriya__kecha b { color: var(--matn); }

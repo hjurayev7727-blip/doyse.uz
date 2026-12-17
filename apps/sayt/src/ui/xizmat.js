@@ -6,7 +6,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { sarlavha, tugma, kirishUrl } from './komponent.js';
 import { ikon } from './ikon.js';
 
-export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, bloklar = [], url = location.pathname + location.search, kirishShart = true }) {
+export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, qoshimcha, bloklar = [], url = location.pathname + location.search, kirishShart = true }) {
   songgiQosh({ nom, url, ikonka });
   return h(
     'div.sahifa.xizmat',
@@ -38,6 +38,7 @@ export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, sa
         ),
       ),
     ),
+    qoshimcha || null,
     ...bloklar.map((b, i) => h('details.xizmat__blok', { open: i === 0 }, h('summary', b.nom, ikon('ong', { o: 18 })), h('div.xizmat__blok-ichi', b.ichi))),
   );
 }

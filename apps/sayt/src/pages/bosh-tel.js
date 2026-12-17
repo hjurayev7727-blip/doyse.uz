@@ -133,30 +133,8 @@ function oyinlar() {
   );
 }
 
-/** 17.12 (Sultan karta): 3D karusel — markazdagi o'yin katta, yonidagilar qiyshayib kichrayadi, rasm ichida parallaks */
+/** 17.12 karta: karusel tekis — chapdan boshlanadi, aylanmaydi, sahifa «o'ynamaydi» */
 function karusel3d(ul) {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return ul;
-  let kut = false;
-  const yangila = () => {
-    kut = false;
-    const r = ul.getBoundingClientRect();
-    const m = r.left + r.width / 2;
-    for (const li of ul.children) {
-      const b = li.getBoundingClientRect();
-      const d = Math.max(-1.4, Math.min(1.4, (b.left + b.width / 2 - m) / (r.width / 2)));
-      li.style.setProperty('--d', d.toFixed(3));
-      li.style.setProperty('--ad', Math.abs(d).toFixed(3));
-    }
-  };
-  const so = () => {
-    if (!kut) {
-      kut = true;
-      requestAnimationFrame(yangila);
-    }
-  };
-  ul.addEventListener('scroll', so, { passive: true });
-  addEventListener('resize', so, { passive: true });
-  requestAnimationFrame(() => requestAnimationFrame(yangila));
   return ul;
 }
 

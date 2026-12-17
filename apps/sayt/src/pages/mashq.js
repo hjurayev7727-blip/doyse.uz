@@ -366,6 +366,8 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
   const by = new Map(qs.map(q => [q.id, q]));
   const J = res.map((x, i) => ({ ...x, n: i + 1, q: by.get(x.id) || {} }));
   const xato = J.filter(x => !x.ok);
+  // 17.12 (Sultan karta): kunlik test natijasi eslab qolinadi — ertaga «Kecha: 8 / 10» bo'lib chiqadi
+  if (fin) try { localStorage.setItem('dy_dt_oxirgi', JSON.stringify({ d: new Date().toDateString(), ok, n })); } catch {}
   // zaif mavzular: savol mavzusi (m03 → nomi) — fan katalogidan; bitta mavzu mashqida grafik kerak emas
   const zaif = h('div');
   const fanId = (S.fanlarim || [])[0]?.fan || 'jh';
