@@ -159,7 +159,9 @@ const POST = {
   'web.ak.me': () => ({ ok: 1, daraja: { asosiy: { n: 'Asosiy', narx: 149000, t: 'Barcha darslar, testlar va sertifikat' }, optimal: { n: 'Optimal', narx: 249000, t: 'Asosiy + amaliy topshiriqlarni ustoz tekshiradi' }, ekspert: { n: 'Ekspert', narx: 449000, t: 'Optimal + ustoz bilan shaxsiy sessiya' } } }),
   'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
-  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
+  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
+  // 17.12: sayt ⇄ mini app sozlamalari (xotirada)
+  'web.pref': j => ((globalThis.PREF = { v: { ...(globalThis.PREF?.v || {}), ...j.v }, ts: Date.now() }), { ok: 1, ts: globalThis.PREF.ts }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz' || ROL === 'admin', staff: false, admin: ROL === 'admin', groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 }, shop: SHOP, fr: 'fr_oltin', ul: 'ul_raketa', own: ['nc_kok', 'fr_oltin', 'ul_raketa', 'ul_velosiped', 'ul_ot'], lk: { fr: 'fr_oltin' } }),

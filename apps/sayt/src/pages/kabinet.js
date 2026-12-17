@@ -6,7 +6,6 @@ import { h, mount, son, sana } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
-import { temaQoy } from '../core/harakat.js';
 import { petOchiq } from '../ui/pet.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
@@ -191,7 +190,6 @@ const QISM = {
   bildirishnomalar: () => QURUVCHI.bildirishnomalar(),
   // Sozlamalar (G14, J5, G13): bitta sahifa
   async sozlamalar() {
-    const tema = localStorage.getItem('dy_tema') || 'avto';
     const [nf, mq] = await Promise.all([S.stok ? api('y9.ntf', { stok: S.stok }) : { err: 1 }, import('./musiqam.js')]);
     const kalit = (nom, izoh, yoq, ozgar) => {
       const i = h('input', { type: 'checkbox', role: 'switch', checked: yoq || null, onchange: () => ozgar(i.checked, i) });
@@ -207,10 +205,6 @@ const QISM = {
       blok(
         'Ko‘rinish',
         { id: 's-tema' },
-        chiplar([{ id: 'avto', nom: 'Avto' }, { id: 'kun', nom: 'Yorug‘' }, { id: 'tun', nom: 'Qorong‘i' }], tema, v => {
-          localStorage.setItem('dy_tema', v);
-          temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
-        }, { nom: 'Mavzu' }),
         // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
         h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),

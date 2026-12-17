@@ -264,8 +264,8 @@ function startOch() {
 }
 
 async function ishga() {
-  const tema = localStorage.getItem('dy_tema');
-  if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
+  // 17.12 (Sultan karta): faqat yorug' ko'rinish — sayt ham, mini app ham telefon/Telegram tungi rejimida qorong'i bo'lmaydi
+  document.documentElement.dataset.tema = 'kun';
   await tgBoshlash();
   startOch();
   asosiy = qobiqYasash(document.getElementById('app'));

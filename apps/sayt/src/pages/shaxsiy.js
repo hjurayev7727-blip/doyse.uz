@@ -1,12 +1,11 @@
 // Shaxsiy sahifalar: vazifalar, bildirishnomalar, to'lovlar, sozlamalar, ustoz, tariflar, maqolalar.
 import { vazifaUrl } from './dosye.js';
-import { temaQoy } from '../core/harakat.js';
 import '../styles/bolimlar.css';
 import { sana, h, son } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api, apiGet } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
-import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, chiplar, xabarnoma } from '../ui/komponent.js';
+import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, xabarnoma } from '../ui/komponent.js';
 import { tashqiOch, telegramdami } from '../core/tg.js';
 import { tolovgaOt } from '../core/tolov.js';
 
@@ -179,17 +178,8 @@ export const QURUVCHI = {
     );
   },
   sozlamalar() {
-    const tema = localStorage.getItem('dy_tema') || 'avto';
     return h(
       'div',
-      blok(
-        'Ko‘rinish',
-        { id: 's-tema' },
-        chiplar([{ id: 'avto', nom: 'Avto' }, { id: 'kun', nom: 'Yorug‘' }, { id: 'tun', nom: 'Qorong‘i' }], tema, v => {
-          localStorage.setItem('dy_tema', v);
-          temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
-        }, { nom: 'Mavzu' }),
-      ),
       blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/kabinet', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
       tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
     );

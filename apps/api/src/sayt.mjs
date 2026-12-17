@@ -386,6 +386,7 @@ export const PUBLIC_SAYT = {
       vip: (await extPrem(S, s.tg, true)) ? 1 : 0,
       ob: (await obGet(S, s.tg)) || null,
       fio: (await fioUsed(S, s.tg)) ? 1 : 0,
+      pref: (await S.get('pref_' + s.tg)) || null, // 17.12 (Sultan): sayt va mini app sozlamalari bir xil (maskot, yozuv, ovoz, maqsad, rekordlar)
     };
     // Q7 (12.12): ism bitta so'zdan iborat (Telegramda familiya yo'q) va hali tasdiqlanmagan — sayt bir marta so'raydi
     const ism1 = async n =>
@@ -414,6 +415,27 @@ export const PUBLIC_SAYT = {
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
     return { ok: 1, ...pro, name: u.name || s.name, ism1: await ism1(u.name || s.name), last, my };
+  },
+  // 17.12 (Sultan): sayt (doyse.uz) va mini app (mini.doyse.uz) — ikki alohida manzil, brauzer sozlamalarni alohida eslaydi.
+  // Kichik sozlamalar hisobga saqlanadi: faqat dy_ bilan boshlanuvchi kalitlar, qiymat ≤ 800 belgi, jami ≤ 8 KB.
+  async 'web.pref'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    const v = b.v && typeof b.v === 'object' && !Array.isArray(b.v) ? b.v : null;
+    if (!v) return { err: 'v' };
+    const out = {};
+    for (const [k, x] of Object.entries(v).slice(0, 80)) {
+      if (!/^dy_[a-z0-9_-]{1,40}$/i.test(k)) continue;
+      if (x === null) out[k] = null;
+      else if (typeof x === 'string' && x.length <= 800) out[k] = x;
+    }
+    const eski = (await S.get('pref_' + s.tg))?.v || {};
+    const yangi = { ...eski, ...out };
+    for (const k of Object.keys(yangi)) if (yangi[k] === null) delete yangi[k];
+    if (JSON.stringify(yangi).length > 8192) return { err: 'size' };
+    const ts = now();
+    await S.set('pref_' + s.tg, { v: yangi, ts });
+    return { ok: 1, ts };
   },
   // Q7 (12.12): «Ism Familiya»ni bir marta so'rash — tasdiqlangan ism hamma joyga (fan profillari, tg_user, to'lovlar)
   async 'web.fio'(S, b) {

@@ -513,6 +513,19 @@ export function petUrnat() {
   addEventListener('dy:javob', e => javobga(e.detail?.ok));
   if (matchMedia('(pointer: coarse)').matches) giroUrnat();
   addEventListener('popstate', korinish);
+  // 17.12: boshqa qurilma/manzildagi (sayt ⇄ mini app) maskot sozlamasi kelsa — darhol qo'llanadi
+  addEventListener('dy:pref', e => {
+    const v = e.detail?.[KALIT];
+    if (!v) return;
+    try {
+      holat = { ...holat, ...JSON.parse(v) };
+    } catch {
+      return;
+    }
+    chiz(el.dataset.uxlaydi ? 'uyqu' : asosKay);
+    joylash();
+    korinish();
+  });
   for (const t of ['pointerdown', 'keydown', 'scroll']) addEventListener(t, uygot, { passive: true });
   // SPA o'tishlari (pushState) — yengil tekshiruv
   let oxirgi = location.pathname;
