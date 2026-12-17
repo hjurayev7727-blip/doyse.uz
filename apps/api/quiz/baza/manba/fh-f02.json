@@ -819,6 +819,452 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "fh1-02-51",
+   "tur": "test",
+   "q": "Keksa pensioner Ismoilov Rustam va yangi tug‘ilgan Ismoilova Zarina o‘rtasida fuqarolik huquq va burchlariga ega bo‘lish layoqati jihatidan farq bormi?",
+   "o": [
+    "ha, huquq layoqati yoshga qarab belgilanadi",
+    "yo‘q, fuqarolarning huquq layoqati teng",
+    "ha, chaqaloqning layoqati 14 yoshdan boshlanadi",
+    "ha, huquq layoqati aqliy salohiyatga bog‘liq"
+   ],
+   "c": 1,
+   "e": "Barcha fuqarolarning fuqarolik huquq va burchlariga ega bo‘lish layoqati teng e’tirof etiladi va u tug‘ilgan paytdan vujudga keladi. U yoshga yoki aqliy holatga bog‘liq emas.",
+   "asos": "FK 17-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-52",
+   "tur": "test",
+   "q": "FK 18-moddasiga ko‘ra quyidagilardan qaysi biri fuqaro huquq layoqatining mazmuniga kirmaydi?",
+   "o": [
+    "bank omonatlariga ega bo‘lish va ularni boshqarish",
+    "yuridik shaxslarni o‘zi tashkil etish va boshqarish",
+    "mashg‘ulot turi va yashash joyini erkin tanlash",
+    "boshqa shaxs mol-mulkini o‘zboshimchalik bilan olish"
+   ],
+   "c": 3,
+   "e": "Huquq layoqatining mazmuni mol-mulkka ega bo‘lish, meros olish va vasiyat qilish, bank jamg‘armalari, tadbirkorlik, yuridik shaxs tashkil etish, bitimlar tuzish, zararni talab qilish kabi imkoniyatlarni qamrab oladi. O‘zboshimchalik bunga kirmaydi.",
+   "asos": "FK 18-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-53",
+   "tur": "test",
+   "q": "Normatova Dilfuza turmushga chiqib, qonunda belgilangan tartibda familiyasini o‘zgartirdi. Avvalgi familiyasi bilan olgan huquq va burchlari taqdiri qanday bo‘ladi?",
+   "o": [
+    "ular qayta rasmiylashtirilguncha to‘xtatib turiladi",
+    "ular bekor bo‘ladi, chunki huquq egasi o‘zgargan",
+    "ular sud qarori bilan saqlab qolinishi mumkin",
+    "ular bekor qilinmaydi, ism o‘zgarishi bunga asos emas"
+   ],
+   "c": 3,
+   "e": "Fuqaroning ismini o‘zgartirishi avvalgi ismi bilan olgan huquq va burchlarini bekor qilish yoki o‘zgartirish uchun asos bo‘lmaydi. Huquq egasi o‘sha shaxsning o‘zi bo‘lib qoladi.",
+   "asos": "FK 19-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-54",
+   "tur": "test",
+   "q": "Qodirov Anvar ismini o‘zgartirdi, lekin qarzdorlari va kreditorlariga bu haqda xabar bermadi. Ism o‘zgarganini bilmagani tufayli yuzaga keladigan oqibatlar xavfini kim o‘z zimmasiga oladi?",
+   "o": [
+    "ism o‘zgarganidan bexabar qolgan kreditorlar",
+    "ismni ro‘yxatdan o‘tkazgan organ",
+    "ismini o‘zgartirgan Qodirov Anvarning o‘zi",
+    "qarzdorlar, chunki ular ismni tekshirishi kerak"
+   ],
+   "c": 2,
+   "e": "Ismini o‘zgartirgan fuqaro qarzdorlari va kreditorlariga xabar berish uchun zarur choralarni ko‘rishi shart. Xabarsizlikdan kelib chiqadigan oqibatlar xavfini shu fuqaroning o‘zi o‘z zimmasiga oladi.",
+   "asos": "FK 19-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-55",
+   "tur": "test",
+   "q": "Rustamov Alisher akasining ismidan foydalanib, uning nomidan bank bilan kredit shartnomasi tuzdi. FK bunga qanday baho beradi?",
+   "o": [
+    "yo‘l qo‘yiladi, agar bank bu haqda ogohlantirilgan bo‘lsa",
+    "yo‘l qo‘yiladi, agar ismlar o‘xshash va qarindosh bo‘lsa",
+    "yo‘l qo‘yiladi, agar shartnoma yozma shaklda tuzilgan bo‘lsa",
+    "boshqa shaxs ismidan foydalanib huquq olishga yo‘l qo‘yilmaydi"
+   ],
+   "c": 3,
+   "e": "Boshqa shaxs ismidan foydalanib huquq va burchlarga ega bo‘lishga yo‘l qo‘yilmaydi. Fuqaro huquq va burchlarga faqat o‘z ismi bilan ega bo‘ladi va ularni amalga oshiradi.",
+   "asos": "FK 19-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-57",
+   "tur": "test",
+   "q": "Fuqaro Soliyev Jasurning propiskasi Buxoroda, ammo u 5 yildan beri oilasi bilan asosan Toshkentda yashaydi. FKga ko‘ra uning yashash joyi qayer hisoblanadi?",
+   "o": [
+    "Buxoro, chunki ro‘yxatga olingan joyi shu yerda",
+    "Buxoro, chunki u shu yerda tug‘ilgan",
+    "ikkala shahar, fuqaro o‘zi tanlagan ketma-ketlikda",
+    "Toshkent, chunki u asosan shu yerda yashab turibdi"
+   ],
+   "c": 3,
+   "e": "Fuqaroning doimiy yoki asosan yashab turgan joyi uning yashash joyi hisoblanadi. Ro‘yxatga olingan manzil yoki tug‘ilgan joy bu ma’noda hal qiluvchi emas.",
+   "asos": "FK 21-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-58",
+   "tur": "test",
+   "q": "17 yoshli Ismoilova Gulbahor qonuniy asosda nikohdan o‘tdi. U to‘la muomala layoqatiga qachondan ega bo‘ladi?",
+   "o": [
+    "18 yoshga to‘lgan paytdan e’tiboran, o‘z-o‘zidan",
+    "ota-onasi rozilik bergan paytdan e’tiboran",
+    "sud tegishli qaror chiqargan paytdan e’tiboran",
+    "nikohga kirgan paytdan boshlab, to‘liq hajmda"
+   ],
+   "c": 3,
+   "e": "Voyaga yetgunga qadar qonuniy asosda nikohdan o‘tgan fuqaro nikohdan o‘tgan vaqtdan e’tiboran to‘la hajmda muomala layoqatiga ega bo‘ladi.",
+   "asos": "FK 22-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-59",
+   "tur": "test",
+   "q": "Tuman hokimligi Ismoilov Akmalning muomala layoqatini cheklovchi hujjat chiqardi, bunda qonunda belgilangan shartlar va tartibga rioya qilinmadi. Hujjat qanday baholanadi?",
+   "o": [
+    "haqiqiy, chunki hokimlik vakolatiga kiradi",
+    "haqiqiy, agar Akmal 10 kun ichida e’tiroz bildirmasa",
+    "cheklashni belgilovchi hujjat haqiqiy emas",
+    "haqiqiy, ammo cheklov muddati qisqartiriladi"
+   ],
+   "c": 2,
+   "e": "Qonunda belgilangan hollar va tartibdan tashqari, hech kimning muomala layoqati cheklanishi mumkin emas. Shartlar va tartibga rioya qilmaslik davlat organining cheklash hujjati haqiqiy emasligiga sabab bo‘ladi.",
+   "asos": "FK 23-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-60",
+   "tur": "test",
+   "q": "Ergashev Doston 1-martda yakka tadbirkor sifatida ro‘yxatdan o‘tish uchun ariza berdi, davlat ro‘yxatidan esa 10-martda o‘tkazildi. U tadbirkorlik bilan shug‘ullanishga qachondan haqli?",
+   "o": [
+    "davlat ro‘yxatidan o‘tkazilgan 10-martdan",
+    "ariza topshirilgan 1-martdan boshlab",
+    "ro‘yxatdan o‘tgach 1 oy o‘tgandan keyin",
+    "soliq organi hisobga qo‘ygan kundan boshlab"
+   ],
+   "c": 0,
+   "e": "Fuqaro yakka tadbirkor sifatida davlat ro‘yxatidan o‘tkazilgan paytdan boshlab tadbirkorlik faoliyati bilan shug‘ullanishga haqli bo‘ladi.",
+   "asos": "FK 24-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-61",
+   "tur": "test",
+   "q": "Qonundan yoki milliy odatdan boshqacha tartib kelib chiqmasa, fuqaro huquq va burchlarga qaysi ism bilan ega bo‘ladi va ularni amalga oshiradi?",
+   "o": [
+    "taxallusi yoki mustaqil tanlagan nomi bilan",
+    "familiyasi, nomi va otasining ismi bilan",
+    "nomi bilan, familiyasiz va otasining ismisiz",
+    "pasportdagi qisqartirilgan nomi bilan"
+   ],
+   "c": 1,
+   "e": "Fuqaro, agar qonundan yoki milliy odatdan boshqacha tartib kelib chiqmasa, o‘z familiyasi va nomi, shuningdek otasining ismi bilan huquq va burchlarga ega bo‘ladi hamda ularni amalga oshiradi.",
+   "asos": "FK 19-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-63",
+   "tur": "test",
+   "q": "15 yoshli Ahmedov Alisher ota-onasining roziligisiz noutbuk sotib oldi, keyinroq ota-onasi bitimni yozma ravishda ma’qulladi. Bitim qanday hisoblanadi?",
+   "o": [
+    "ota-ona yozma ma’qullagani uchun haqiqiy hisoblanadi",
+    "haqiqiy emas, chunki bitim oldindan roziliksiz tuzilgan",
+    "haqiqiy emas, chunki ma’qullash 18 yoshdan keyingina mumkin",
+    "sud tasdiqlamaguncha haqiqiy emas hisoblanadi"
+   ],
+   "c": 0,
+   "e": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlar bitimlarni ota-onasining yozma roziligi bilan tuzadi. Roziliksiz tuzilgan bitim ota-ona keyinchalik yozma ma’qullasa, haqiqiy bo‘ladi.",
+   "asos": "FK 27-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-64",
+   "tur": "test",
+   "q": "16 yoshli Karimova Dilnoza ish haqini muntazam foydasiz narsalarga sarflaydi; u to‘la muomalaga layoqatli deb e’lon qilinmagan. Ota-onasi bu holatda nima qila oladi?",
+   "o": [
+    "sudda uning daromadi tasarrufini cheklashni so‘rashi mumkin",
+    "ota-ona o‘z xohishiga ko‘ra uning daromadini olib qo‘yishi mumkin",
+    "Dilnozani muomalaga layoqatsiz deb topishni talab qilishi mumkin",
+    "ish beruvchidan ish haqini ota-onaga berishni talab qilishi mumkin"
+   ],
+   "c": 0,
+   "e": "Yetarli asoslar bo‘lsa, sud ota-onaning iltimosnomasiga muvofiq 14–18 yoshli voyaga yetmaganning ish haqi va boshqa daromadlarini mustaqil tasarruf etish huquqini cheklashi yoki bu huquqdan mahrum qilishi mumkin.",
+   "asos": "FK 27-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-65",
+   "tur": "test",
+   "q": "6 yoshga to‘lmagan Sobirov Temur nomidan kvartira sotib olish bitimini kim tuza oladi?",
+   "o": [
+    "Temurning o‘zi, ota-onasining yozma roziligi bilan",
+    "ota-onasi, farzandlikka oluvchilari yoki vasiylari",
+    "homiylik huquqiga ega bo‘lgan har qanday shaxs",
+    "vasiylik organining tegishli xodimi yoki rahbari"
+   ],
+   "c": 1,
+   "e": "14 yoshga to‘lmagan voyaga yetmaganlar uchun bitimlarni, qonunda ko‘rsatilgan mayda maishiy va shunga o‘xshash bitimlardan tashqari, ularning nomidan ota-onasi, farzandlikka oluvchilari yoki vasiylari tuzadi.",
+   "asos": "FK 29-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-66",
+   "tur": "test",
+   "q": "Sud ruhiy kasalligi sababli muomalaga layoqatsiz deb topgan Rasulov Sarvar davolanib sog‘ayib ketdi. Layoqatsiz deb topishga asos bo‘lgan holatlar bekor bo‘ldi. Sud nima qiladi?",
+   "o": [
+    "layoqatsizlikni saqlab, uni cheklangan layoqatli deb topadi",
+    "muomala layoqatini vasiylik organi qarori bilan tiklaydi",
+    "uni muomalaga layoqatli deb topib, vasiylikni bekor qiladi",
+    "layoqat o‘z-o‘zidan tiklanadi, sud qarori talab etilmaydi"
+   ],
+   "c": 2,
+   "e": "Fuqaroning muomalaga layoqatsiz deb topilishiga sabab bo‘lgan asoslar bekor bo‘lsa, sud uni muomalaga layoqatli deb topadi va unga belgilangan vasiylikni bekor qiladi.",
+   "asos": "FK 30-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-67",
+   "tur": "test",
+   "q": "Ichkilikbozligi sababli muomala layoqati cheklangan Mirzayev Davron ichkilikni tashladi va oilasi ahvoli yaxshilandi. Cheklash va homiylik qanday bekor qilinadi?",
+   "o": [
+    "homiylik organi qarori bilan, sudga murojaat qilinmasdan",
+    "sud cheklashni bekor qiladi, homiylik sud qarori asosida bekor qilinadi",
+    "ikkalasi 1 yildan keyin o‘z-o‘zidan bekor bo‘ladi",
+    "sud cheklashni bekor qiladi, homiylikni homiylik organi o‘zi bekor qiladi"
+   ],
+   "c": 1,
+   "e": "Muomala layoqati cheklanishiga sabab bo‘lgan asoslar bekor bo‘lsa, sud cheklashni bekor qiladi. Fuqaroga belgilangan homiylik sud qarori asosida bekor qilinadi.",
+   "asos": "FK 31-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-68",
+   "tur": "test",
+   "q": "Vasiylik va homiylik organi yo‘qolgan fuqaroning qayerdaligi haqida ma’lumot olingan kundan boshlab 1 yil o‘tgunga qadar ham nimani qilishi mumkin?",
+   "o": [
+    "mol-mulkini muhofaza qiluvchi shaxsni belgilashi mumkin",
+    "uni vafot etgan deb e’lon qilib, mol-mulkni bo‘lishi mumkin",
+    "mol-mulkni davlat mulkiga o‘tkazib yuborishi mumkin",
+    "mol-mulkni kreditorlar o‘rtasida teng taqsimlashi mumkin"
+   ],
+   "c": 0,
+   "e": "Vasiylik va homiylik organi yo‘qolgan fuqaroning qayerdaligi to‘g‘risida ma’lumot olingan kundan boshlab 1 yil o‘tganga qadar ham uning mol-mulkini muhofaza qiluvchi shaxsni belgilashi mumkin.",
+   "asos": "FK 34-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-69",
+   "tur": "test",
+   "q": "Vafot etgan deb e’lon qilingan Nazarov Hasanning uyini Karimov Sodiq uning tirikligini bila turib haq evaziga sotib olgan edi. Hasan qaytib kelgach nima bo‘ladi?",
+   "o": [
+    "Sodiq uyni qaytaradi, imkon bo‘lmasa qiymatini to‘laydi",
+    "Hasan uyni qaytarib ololmaydi, bitim haq evaziga tuzilgan",
+    "Sodiq uyni qaytarmaydi, narxning yarmini to‘lab beradi",
+    "Hasan uy qiymatini sud orqali 10 yil ichida talab qiladi"
+   ],
+   "c": 0,
+   "e": "Haq to‘lashni nazarda tutuvchi bitim asosida mol-mulk olgan shaxs fuqaroning tirikligini bila turib sotib olganligi isbotlansa, mol-mulkni qaytarib berishi shart. Asli holida qaytarishning imkoni bo‘lmasa, qiymati to‘lanadi.",
+   "asos": "FK 37-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-70",
+   "tur": "test",
+   "q": "Manfaatdor shaxslar o‘rtasida nizo bo‘lgan holda fuqarolik holati hujjatlaridagi yozuvni bekor qilish qanday amalga oshiriladi?",
+   "o": [
+    "yozish organining o‘z qarori bilan amalga oshiriladi",
+    "vasiylik organi qarori bilan amalga oshiriladi",
+    "sud tartibida, sud qarori asosida amalga oshiriladi",
+    "Adliya vazirligi buyrug‘i bilan amalga oshiriladi"
+   ],
+   "c": 2,
+   "e": "Fuqarolik holati hujjatlari yozuvlarini bekor qilish va tiklash odatda yozish organi tomonidan amalga oshiriladi. Manfaatdor shaxslar o‘rtasida nizo bo‘lsa yoki yozuvlarda jiddiy tafovutlar bo‘lsa, sud qarori asosida bajariladi.",
+   "asos": "FK 38-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-71",
+   "tur": "tf",
+   "q": "Yakka tartibdagi tadbirkor kreditorlarning pul majburiyatlari bo‘yicha talablarini to‘la hajmda qanoatlantira olmasa, sud tomonidan to‘lovga qobiliyatsiz deb topilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun yakka tartibdagi tadbirkorni to‘lovga qobiliyatsiz deb topish imkonini nazarda tutadi. Bunday tartib-taomil shuningdek soliq majburiyatlarini bajara olmaslikda ham qo‘llanadi.",
+   "asos": "FK 26-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-72",
+   "tur": "tf",
+   "q": "FKga ko‘ra voyaga yetmaganlarga vasiylik va homiylik ularni tarbiyalash maqsadida ham belgilanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Vasiylik va homiylik muomalaga layoqatsiz yoki to‘liq layoqatli bo‘lmagan fuqarolarning huquq va manfaatlarini himoya qilish uchun, voyaga yetmaganlarga esa ularni tarbiyalash maqsadida ham belgilanadi.",
+   "asos": "FK 32-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-73",
+   "tur": "tf",
+   "q": "Bedarak yo‘qolgan deb topilgan fuqaro qaytib kelgan taqdirda, uni bedarak yo‘qolgan deb topish haqidagi qarorni vasiylik va homiylik organi bekor qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday qarorni sud bekor qiladi. Sudning qarori asosida fuqaroning mol-mulkini boshqarish ham bekor qilinadi.",
+   "asos": "FK 35-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-74",
+   "tur": "tf",
+   "q": "Yuridik shaxs tashkil etmasdan amalga oshiriladigan fuqarolarning tadbirkorlik faoliyatiga FK qoidalari qo‘llanilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday faoliyatga nisbatan FK qoidalari qo‘llaniladi, qonunchilikdan yoki huquqiy munosabat mohiyatidan boshqacha tartib anglashilgan hollar bundan mustasno.",
+   "asos": "FK 24-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-75",
+   "tur": "yoz",
+   "q": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlar ota-onasining roziligisiz o‘z ish haqi, ___ va boshqa daromadlarini tasarruf etishga haqli. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "stipendiyasi",
+   "len": 12,
+   "e": "Voyaga yetmagan shaxs ish haqi, stipendiyasi va boshqa daromadlarini ota-ona roziligisiz mustaqil tasarruf etadi, ammo sud yetarli asoslarda bu huquqni cheklashi mumkin.",
+   "asos": "FK 27-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-76",
+   "tur": "yoz",
+   "q": "Fuqaroning to‘la muomala layoqati u ___ yetgan paytdan, ya’ni 18 yoshga to‘lgan paytdan boshlab vujudga keladi. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "voyaga",
+   "len": 6,
+   "e": "18 yoshga to‘lish bilan fuqaro voyaga yetadi va to‘la muomala layoqatiga ega bo‘ladi; qonunda nazarda tutilgan hollarda bu layoqat avvalroq ham vujudga kelishi mumkin.",
+   "asos": "FK 22-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-77",
+   "tur": "yoz",
+   "q": "Fuqaro o‘z majburiyatlari yuzasidan o‘ziga qarashli ___ mol-mulki bilan javob beradi, qonunga muvofiq undiruvni qaratish mumkin bo‘lmagan mol-mulk bundan mustasno. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "butun",
+   "len": 5,
+   "e": "Undirish qaratilishi mumkin bo‘lmagan mol-mulk qonunda sanab o‘tilgan; qolgan barcha mol-mulk fuqaroning majburiyatlari bo‘yicha javobgarlik bazasini tashkil etadi.",
+   "asos": "FK 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-78",
+   "tur": "sl",
+   "q": "Fuqaroning qayerdaligi haqida uning yashash joyida necha yil davomida ma’lumot bo‘lmasa, sud uni bedarak yo‘qolgan deb topishi mumkin?",
+   "v": 1,
+   "mn": 0,
+   "mx": 5,
+   "tol": 0,
+   "e": "Manfaatdor shaxslarning arizasiga ko‘ra sud bunday fuqaroni 1 yil davomida ma’lumot bo‘lmaganidan keyin bedarak yo‘qolgan deb topishi mumkin.",
+   "asos": "FK 33-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-79",
+   "tur": "sl",
+   "q": "Vafot etgan deb e’lon qilish haqidagi qaror bekor qilinganidan keyin fuqaro unga bepul o‘tgan mol-mulkni necha yil mobaynida sud orqali qaytarib berishni talab qilishi mumkin?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Fuqaro bepul o‘tib qolgan mavjud mol-mulkini har qanday shaxsdan 3 yil mobaynida sud orqali qaytarib berishni talab qilishga haqli. Qonunda nazarda tutilgan alohida hollar bundan mustasno.",
+   "asos": "FK 37-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-02-80",
+   "tur": "tr",
+   "q": "Vafot etgan deb e’lon qilingan fuqaro qaytib kelganda yuzaga keladigan huquqiy bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "fuqaro vafot etgan deb e’lon qilinadi",
+    "fuqaro qaytib keladi yoki uning qayerdaligi ma’lum bo‘ladi",
+    "sud vafot etgan deb e’lon qilish haqidagi qarorni bekor qiladi",
+    "fuqaro bepul o‘tgan mol-mulkni 3 yil mobaynida qaytarishni talab qiladi"
+   ],
+   "e": "Fuqaro vafot etgan deb e’lon qilingach, uning qaytib kelishi qarorning bekor qilinishiga olib keladi. Shundan keyin u bepul o‘tib qolgan mol-mulkni qaytarishni 3 yil mobaynida sud orqali talab qilishi mumkin.",
+   "asos": "FK 37-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

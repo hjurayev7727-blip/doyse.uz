@@ -10,7 +10,8 @@
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 25.10.2002 yildagi 27-son «Yarashuv to‘g‘risidagi ishlar bo‘yicha sud amaliyoti haqida»gi qarori, amaldagi tahrir (lex.uz/docs/-1453539)",
   "S.M. Jo‘rayev. Ma’ruza matni M13: Jinoiy javobgarlikdan ozod qilish (Cyber University, 2026)",
   "Jinoyat huquqi (Umumiy qism) darsligi (jinoyat-yagona-kitob), XVI bob 1–7-§",
-  "Jinoyat huquqi 1 fan dasturi, 13-mavzu: Jinoyat javobgarligidan ozod etish"
+  "Jinoyat huquqi 1 fan dasturi, 13-mavzu: Jinoyat javobgarligidan ozod etish",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 16, 18, 36–38, 55–57-1, 64–68-moddalar va Maxsus qismning tegishli moddalari (122-1, 139, 155, 160, 178, 211, 212, 244-2, 244-4, 266) izohlari (lex.uz/uz/docs/111453, amaldagi matn, 2026-dekabr; 64-moddaning 7-qismi 14.10.2026 yildagi O‘RQ-1180, 66-1-moddaning 1-qismi 11.06.2026 yildagi O‘RQ-1151 tahririda)"
  ],
  "savollar": [
   {
@@ -820,6 +821,456 @@
    "len": 13,
    "e": "Unga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va u belgilangan muddatda ixtiyoriy arz qilib, chin ko‘ngildan pushaymon bo‘lgan hamda jinoyatni ochishda faol yordam bergan bo‘lsa, javobgarlikdan ozod etiladi.",
    "asos": "JK 211-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-13-51",
+   "tur": "test",
+   "q": "Valyuta operatsiyalari xodimi Bekmurodov Sardor bankka o‘tkazilishi lozim bo‘lgan chet el valyutasini qasddan yashirdi (JK 178-m. 1-q.). Birinchi marta jinoyat qilgan Sardor, jinoyat aniqlanganidan 20 kun ichida, valyutani bank hisobiga ixtiyoriy o‘tkazdi. Javobgarlik masalasi qanday hal qilinadi?",
+   "o": [
+    "Javobgarlikdan ozod etilishi mumkin: bu masalani sud ixtiyoriy hal qiladi",
+    "Javobgarlikka tortiladi: ozod etish asosi soliq jinoyatlariga tegishli",
+    "Javobgarlikdan ozod etiladi: valyuta 30 kun ichida bankka o‘tkazilgan",
+    "Javobgarlikka tortiladi: bankka o‘tkazish jazoni yengillashtiruvchi holat"
+   ],
+   "c": 2,
+   "e": "Maxsus normada birinchi marta jinoyat sodir etgan shaxs jinoyat aniqlangan kundan 30 kun ichida yashirilgan valyutani vakolatli bank hisobiga o‘tkazishni ta’minlasa, u javobgarlikdan ozod etiladi; bu qoida majburiy tavsifga ega.",
+   "asos": "JK 178-modda, izoh",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-52",
+   "tur": "test",
+   "q": "Normatov Rustam ma’muriy jazo olganidan keyin qizini xorijda yana nazoratsiz qoldirdi (JK 122-1-m. 1-q.). 3 yil oldin shu modda bo‘yicha u bolani 30 kun ichida qaytarib, javobgarlikdan ozod qilingan edi. Bu safar ham bola 20 kunda qaytarildi. Qanday hal qilinadi?",
+   "o": [
+    "Ozod etiladi: bola 30 kun ichida qaytarilgan",
+    "Ozod etilmaydi: ilgari shu modda bo‘yicha ozod etilgan",
+    "Ozod etilishi mumkin: sud ishning holatlarini baholaydi",
+    "Ozod etilmaydi: bola qaytarilishi jazoni yengillashtiradi"
+   ],
+   "c": 1,
+   "e": "Izohdagi ozod qilish asosi ilgari shu modda bo‘yicha javobgarlikdan ozod qilingan shaxslarga qo‘llanmaydi; shu sababli bolaning qaytarilishi takroriy holatda ozod etish uchun yetarli emas.",
+   "asos": "JK 122-1-modda, izoh",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-54",
+   "tur": "test",
+   "q": "Ismoilov Jasur chet el razvedkasi bilan hamkorlikka jalb qilindi. Unga topshiriq berilgach, u hech qanday harakat qilmay, o‘z ixtiyori bilan bu haqda hokimiyat organiga xabar berdi. Javobgarlik masalasi qanday hal qilinadi?",
+   "o": [
+    "Javobgarlikdan ozod qilinadi: topshiriqni bajarmay xabar bergan",
+    "Javobgarlikka tortiladi: bunday jinoyatda ixtiyoriy xabar berish asos emas",
+    "Javobgarlikka tortiladi, jazo eng ko‘p jazoning 2/3 qismidan oshmaydi",
+    "Javobgarlikdan ozod qilinishi mumkin: masalani sud ixtiyoriy hal qiladi"
+   ],
+   "c": 0,
+   "e": "Josuslik moddasiga ko‘ra, hamkorlikka jalb qilingan shaxs topshiriqni bajarish yuzasidan hech qanday harakat qilmasdan, o‘z ixtiyori bilan hokimiyat organlariga xabar bersa, javobgarlikdan ozod qilinadi (majburiy tarzda).",
+   "asos": "JK 160-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-55",
+   "tur": "test",
+   "q": "Quyidagi jinoyatlardan qaysi biri bo‘yicha javobgarlikka tortish muddatlari qo‘llanilmaydi?",
+   "o": [
+    "Qasddan odam o‘ldirish (JK 97-m.)",
+    "Bosqinchilik (JK 164-m.)",
+    "Tovlamachilik (JK 165-m.)",
+    "Qo‘poruvchilik (JK 161-m.)"
+   ],
+   "c": 3,
+   "e": "Muddatlar qo‘llanilmaydigan jinoyatlar ro‘yxati qonunda yopiq; unda qo‘poruvchilik bor, qasddan odam o‘ldirish, bosqinchilik va tovlamachilik esa yo‘q.",
+   "asos": "JK 64-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-56",
+   "tur": "test",
+   "q": "Rahimov Davron uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etdi. Dalillar uni fosh etgach, u jinoyatning ochilishiga faol yordam berdi, zararni to‘liq qopladi va chin ko‘ngildan pushaymon bo‘ldi, lekin aybini bo‘yniga olib arz qilmagan edi. JK 66-m. bo‘yicha qanday hal qilinadi?",
+   "o": [
+    "Ozod etilishi mumkin: qolgan 3 ta shart bajarilgan, arz qilish ahamiyatsiz",
+    "Ozod etilmaydi: aybni bo‘yniga olib arz qilish sharti bajarilmagan",
+    "Ozod etiladi: qonun zararni qoplashni yetarli shart deb hisoblaydi",
+    "Ozod etilmaydi: bu asos og‘ir jinoyatlar uchun belgilangan"
+   ],
+   "c": 1,
+   "e": "Moddada sanalgan 4 ta xatti-harakat birgalikda talab etiladi: arz qilish, chin ko‘ngildan pushaymonlik, ochilishiga faol yordam va zararni bartaraf etish; bittasi yetishmasa, ozod qilishga asos qolmaydi.",
+   "asos": "JK 66-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-57",
+   "tur": "test",
+   "q": "Sobirov Doston uncha og‘ir bo‘lmagan jinoyat sodir etib, aybini bo‘yniga olib arz qildi va zararni ixtiyoriy bartaraf etdi. Jinoyat homiladorligi unga ma’lum bo‘lgan ayolga nisbatan sodir etilgan edi. Sud jazo tayinlashda eng ko‘p jazoning 2/3 qismi cheklovini qo‘llaydimi?",
+   "o": [
+    "Qo‘llaydi: yengillashtiruvchi holatlar shu cheklovga asos bo‘ladi",
+    "Qo‘llamaydi: jazoni og‘irlashtiruvchi holat mavjud",
+    "Qo‘llaydi: og‘irlashtiruvchi holat jazo miqdoriga ta’sir qilmaydi",
+    "Qo‘llamaydi: jinoyat uncha og‘ir bo‘lmagan toifaga kiradi"
+   ],
+   "c": 1,
+   "e": "Cheklov arz qilish va zararni ixtiyoriy bartaraf etish kabi holatlar bo‘lib, jazoni og‘irlashtiruvchi holatlar mavjud bo‘lmaganda qo‘llanadi; ayolning homiladorligi ayon bo‘lishi og‘irlashtiruvchi holat hisoblanadi.",
+   "asos": "JK 57-1-modda 1-qism; JK 56-modda 1-qism «a» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-58",
+   "tur": "test",
+   "q": "Sud-psixiatriya ekspertizasi Qodirov Alisherning jinoyat sodir etilgan paytda aqli noraso bo‘lganini aniqladi. Bu holat qanday huquqiy oqibatga olib keladi?",
+   "o": [
+    "Javobgarlikka tortilmaydi: qilmish aqli norasolik holatida sodir etilgan",
+    "Javobgarlikdan ozod qilinadi: ruhiy buzilish hukmgacha yuzaga kelgan",
+    "Javobgarlikdan ozod qilinadi: ijtimoiy xavflilik xususiyati yo‘qolgan",
+    "Javobgarlikka tortiladi, jazo ruhiy holat hisobga olinib yengillashtiriladi"
+   ],
+   "c": 0,
+   "e": "Qilmish paytidagi aqli norasolik shaxsni javobgarlik subyekti emas qiladi; kasallik tufayli ozod qilish esa jinoyat aqli raso holatda sodir etilib, ruhiy buzilish keyinroq, hukmgacha yuzaga kelgan hollarda qo‘llanadi.",
+   "asos": "JK 18-modda 2-qism; JK 67-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-59",
+   "tur": "test",
+   "q": "Ruziyev Alisher uyiga bostirib kirgan shaxsdan himoyalanib, unga og‘ir shikast yetkazdi. Tergov Alisher zaruriy mudofaa chegarasidan chiqmaganini aniqladi. Tergovchi ishni yarashuv asosida tugatmoqchi. Bu qarorga qanday baho beriladi?",
+   "o": [
+    "Noto‘g‘ri: qilmish jinoyat sanalmaydi, ish oqlash asosida yopiladi",
+    "To‘g‘ri: yarashuv istalgan shikast yetkazish bo‘yicha qo‘llanadi",
+    "Noto‘g‘ri: yarashuv hukm chiqarilgandan keyin rasmiylashtiriladi",
+    "To‘g‘ri: og‘ir shikast yetkazish yarashuv ro‘yxatida ko‘rsatilgan"
+   ],
+   "c": 0,
+   "e": "Zaruriy mudofaa chegarasidan chiqmagan shaxsning qilmishi jinoyat hisoblanmaydi, ya’ni jinoyat tarkibi yo‘q; javobgarlikdan ozod qilish esa tarkibi mavjud qilmish sodir etgan shaxsga nisbatan qo‘llanadi.",
+   "asos": "JK 37-modda 1-qism; JK 66-1-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-60",
+   "tur": "test",
+   "q": "Quyidagi qilmishlardan qaysi biri bo‘yicha yarashilganligi munosabati bilan javobgarlikdan ozod qilish mumkin?",
+   "o": [
+    "Qasddan badanga og‘ir shikast yetkazish (JK 104-m. 1-q.)",
+    "Talonchilik, ya’ni zo‘rlik bilan talon-toroj (JK 166-m.)",
+    "Qasddan badanga yengil shikast yetkazish (JK 109-m.)",
+    "Qasddan odam o‘ldirish, yarashilgan taqdirda (JK 97-m.)"
+   ],
+   "c": 2,
+   "e": "Yarashuv bo‘yicha ozod qilish ro‘yxati yopiq: unda qasddan yengil shikast yetkazish bor, og‘ir shikast yetkazishning asosiy tarkibi, talonchilik va odam o‘ldirish esa yo‘q.",
+   "asos": "JK 66-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-61",
+   "tur": "test",
+   "q": "Haydovchi Boboqulov Azizbek transport harakati xavfsizligi qoidalarini buzib, ehtiyotsizlik orqasida bitta kishining o‘limiga sabab bo‘ldi (JK 266-m. 2-q.). Marhumning ota-onasi bilan yarashdi va zararni qopladi. Yarashuv asosida ozod qilish mumkinmi?",
+   "o": [
+    "Mumkin: ehtiyotsizlik jinoyatlarida yarashuv qo‘llanadi",
+    "Mumkin emas: ro‘yxatda moddaning 1-qismi bor, 2-qismi yo‘q",
+    "Mumkin: marhumning ota-onasi jabrlanuvchi sifatida yarashishi mumkin",
+    "Mumkin emas: ehtiyotsizlik jinoyatlari yarashuv ro‘yxatiga kirmaydi"
+   ],
+   "c": 1,
+   "e": "Transport xavfsizligi qoidalarini buzish bo‘yicha yarashuv ro‘yxatida moddaning faqat 1-qismi ko‘rsatilgan; odam o‘limiga sabab bo‘lgan 2-qism unga kirmaydi.",
+   "asos": "JK 66-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-63",
+   "tur": "test",
+   "q": "Ahmedov Sherzod ma’muriy jazo olganidan keyin ruxsatsiz uchuvchisiz uchadigan apparat sotib olib saqladi (JK 244-4-m. 1-q.). Keyin u apparatni va uning butlovchi qismlarini o‘z ixtiyori bilan topshirdi. Javobgarlik masalasi qanday hal qilinadi?",
+   "o": [
+    "Javobgarlikka tortiladi: topshirish jazoni yengillashtiruvchi holat",
+    "Javobgarlikdan ozod qilinishi mumkin: sud holatlarni ixtiyoriy baholaydi",
+    "Javobgarlikka tortiladi: ixtiyoriy topshirish asosi bu moddada yo‘q",
+    "Javobgarlikdan ozod qilinadi: apparatlarni o‘z ixtiyori bilan topshirgan"
+   ],
+   "c": 3,
+   "e": "Modda izohiga ko‘ra, uchuvchisiz uchadigan apparatlarni, ularning butlovchi va ehtiyot qismlarini o‘z ixtiyori bilan topshirgan shaxs javobgarlikdan ozod qilinadi.",
+   "asos": "JK 244-4-modda, izoh",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-64",
+   "tur": "test",
+   "q": "Qodirov Anvar taqiqlangan tashkilotda ishtirok etdi (JK 244-2-m. 1-q.). Keyin u tashkilot mavjudligi haqida o‘z ixtiyori bilan hokimiyatga xabar berdi va jinoyatni ochishga yordam berdi. Javobgarlik masalasi qanday hal qilinadi?",
+   "o": [
+    "Javobgarlikka tortiladi: bu jinoyatga ozod qilish asoslari qo‘llanmaydi",
+    "Javobgarlikdan ozod qilinadi: ixtiyoriy xabar berib yordam bergan",
+    "Javobgarlikka tortiladi: javobgarlikka tortish muddatlari qo‘llanmaydi",
+    "Javobgarlikdan ozod qilinishi mumkin: bu masala sud ixtiyorida"
+   ],
+   "c": 1,
+   "e": "Modda izohiga ko‘ra, taqiqlangan tashkilotlar mavjudligi to‘g‘risida o‘z ixtiyori bilan xabar qilgan va jinoyatni ochishga yordam bergan shaxs 1-2-qismlardagi jinoyatlar uchun javobgarlikdan ozod qilinadi.",
+   "asos": "JK 244-2-modda, izoh",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-65",
+   "tur": "test",
+   "q": "Jurnalist Tursunov Bobur fuqaro Rahimovani tuhmat qildi (JK 139-m. 1-q.). Bobur aybiga iqror bo‘ldi, Rahimova bilan yarashdi va yetkazilgan zararni bartaraf etdi; avval sudlanmagan. Qanday hal qilinadi?",
+   "o": [
+    "Ozod etilishi mumkin: tuhmat yarashuv ro‘yxatida ko‘rsatilgan",
+    "Ozod etilmaydi: tuhmat bo‘yicha yarashuv qo‘llanmaydi",
+    "Ozod etilishi shart: yarashuv arizasi berilishi bilanoq asos yuzaga keladi",
+    "Ozod etilmaydi: bu asos mulkiy jinoyatlar uchun belgilangan"
+   ],
+   "c": 0,
+   "e": "Tuhmatning 1-2-qismlari yarashuv bo‘yicha ozod qilish ro‘yxatiga kiritilgan; iqrorlik, yarashuv va zararni bartaraf etish shartlari bajarilgani uchun ozod qilish qonuniy, ammo ixtiyoriy hal qilinadi.",
+   "asos": "JK 66-1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-66",
+   "tur": "test",
+   "q": "Do‘kondan 2 ta arzon qalam o‘g‘irlagan Mamedov Elbekning ishida qilmish kam ahamiyatli ekani aniqlandi. Ish qanday asosda hal qilinadi?",
+   "o": [
+    "Javobgarlikdan ozod qilinadi: qilmish xavfliligini yo‘qotgan",
+    "Javobgarlikdan ozod qilinadi: jabrlanuvchi bilan yarashgan",
+    "Jinoyat deb topilmaydi: qilmish kam ahamiyatli, xavfli emas",
+    "Javobgarlikka tortiladi, lekin jazo tayinlanmaydi"
+   ],
+   "c": 2,
+   "e": "Jinoyat alomatlari bo‘lsa-da, kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat jinoyat deb topilmaydi; bu javobgarlikdan ozod qilish emas, balki jinoyat tarkibi mavjud bo‘lmagan holatdir.",
+   "asos": "JK 36-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-67",
+   "tur": "test",
+   "q": "Qilmishda jinoyat tarkibi mavjudligi tan olinib, shaxs oqlanmagan holda ozod qilinadigan asos qaysi?",
+   "o": [
+    "Zaruriy mudofaa holatida zarar yetkazish (JK 37-m.)",
+    "Oxirgi zarurat holatida zarar yetkazish (JK 38-m.)",
+    "Kam ahamiyatli qilmish sodir etish (JK 36-m.)",
+    "Javobgarlikka tortish muddati o‘tishi (JK 64-m.)"
+   ],
+   "c": 3,
+   "e": "Zaruriy mudofaa, oxirgi zarurat va kam ahamiyatli qilmishda jinoyat tarkibi yo‘q va shaxs oqlanadi; muddat o‘tishida esa tarkib mavjud, shaxs oqlanmay, reabilitatsiya qilmaydigan asosda ozod qilinadi.",
+   "asos": "JK 36–38-moddalar; JK 64-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-68",
+   "tur": "test",
+   "q": "Jinoyat uchun javobgarlik JK bo‘yicha nimada ifodalanadi?",
+   "o": [
+    "Shaxsga ayblov e’lon qilinishi va uning ish yuritishga jalb etilishida",
+    "Jinoyat ishi qo‘zg‘atilishi va shaxsning hibsga olinishi hamda saqlanishida",
+    "Sud tomonidan hukm qilish, jazo yoki boshqa huquqiy ta’sir chorasi qo‘llashda",
+    "Ayblov xulosasi tuzilib, ishning sudga yuborilishi va ko‘rilishida"
+   ],
+   "c": 2,
+   "e": "Jinoyat uchun javobgarlik sud tomonidan hukm qilish, jazo yoki boshqa huquqiy ta’sir chorasi qo‘llanishida ifodalanadigan huquqiy oqibat; shu sababli hukm chiqarilmaguncha javobgarlik amalga oshgan hisoblanmaydi.",
+   "asos": "JK 16-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-69",
+   "tur": "test",
+   "q": "Amalda pushaymon bo‘lganda jazo tayinlashda eng ko‘p jazoning 2/3 qismi cheklovi uchun jazoni yengillashtiruvchi qaysi holatlar mavjud bo‘lishi talab etiladi?",
+   "o": [
+    "Aybni tan olish yoki ochishga yordam hamda zararni ixtiyoriy bartaraf etish",
+    "Voyaga yetmaganlik hamda og‘ir oilaviy sharoitda jinoyat sodir etish",
+    "Kuchli ruhiy hayajonlanish hamda jabrlanuvchining g‘ayriqonuniy xatti-harakati",
+    "Zaruriy mudofaa chegarasidan chiqish hamda ishdagi asosli tavakkalchilik"
+   ],
+   "c": 0,
+   "e": "Cheklov 55-moddaning «a» va «b» bandlaridagi holatlar — arz qilish, pushaymonlik yoki faol yordam hamda zararni ixtiyoriy bartaraf qilish — mavjud bo‘lganda qo‘llanadi; qolgan variantlardagi holatlar boshqa bandlarga tegishli.",
+   "asos": "JK 57-1-modda 1-qism; JK 55-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-70",
+   "tur": "test",
+   "q": "Shifokor Abdurahmonova Malika kasb vazifasini lozim darajada bajarmay (JK 116-m. 1-q.) bemor sog‘lig‘iga zarar yetkazdi. U aybiga iqror bo‘ldi, bemor bilan yarashdi va zararni qopladi; avval sudlanmagan. Qanday hal qilinadi?",
+   "o": [
+    "Ozod etilmaydi: kasb vazifasini buzish yarashuv ro‘yxatiga kirmaydi",
+    "Ozod etilishi shart: yarashuv shartlari to‘liq bajarilgani uchun",
+    "Ozod etilmaydi: tibbiyot xodimlariga nisbatan yarashuv qo‘llanmaydi",
+    "Ozod etilishi mumkin: qilmish ro‘yxatda ko‘rsatilgan, shartlar mavjud"
+   ],
+   "c": 3,
+   "e": "Kasb vazifasini lozim darajada bajarmaslik (1-2-qismlar) yarashuv ro‘yxatida bor; iqrorlik, yarashuv va zararni bartaraf etish mavjud, shu sababli ozod qilish «mumkin» tarzida, ixtiyoriy hal qilinadi.",
+   "asos": "JK 66-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-71",
+   "tur": "tf",
+   "q": "JK 65-m. 2-q. bo‘yicha shaxsni ijtimoiy xavflilik xususiyatini yo‘qotgani sababli ozod qilish uchun u aybini bo‘yniga olib arz qilgan bo‘lishi talab etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Normada faqat ish tergov qilinayotgan yoki sudda ko‘rilayotgan paytda sharoit o‘zgarishi tufayli shaxs xavflilik xususiyatini yo‘qotganligi talab etiladi; aybga iqror bo‘lib arz qilish sharti yo‘q.",
+   "asos": "JK 65-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-72",
+   "tur": "tf",
+   "q": "Terrorizmni tayyorlashda ishtirok etgan shaxs javobgarlikdan ozod etilishi uchun uning harakatlarida jinoyatning boshqa tarkibi bo‘lmasligi talab etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Izohga ko‘ra ozod etish hokimiyat organlariga o‘z vaqtida xabar berish yoki boshqa usul bilan og‘ir oqibatlarning oldini olishga faol ko‘maklashgan, harakatlarida boshqa jinoyat tarkibi mavjud bo‘lmagan shaxsga nisbatan qo‘llanadi.",
+   "asos": "JK 155-modda, izoh",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-73",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra javobgarlikdan ozod qilingan shaxs yetkazilgan zararni fuqarolik-huquqiy tartibda qoplash majburiyatidan ham xalos bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ozod qilish shaxsni oqlamaydi va reabilitatsiya qilmaydigan asos hisoblanadi, shu sababli zararni qoplash bo‘yicha fuqarolik-huquqiy majburiyat saqlanib qoladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-13-74",
+   "tur": "tf",
+   "q": "Yarashuv asosida jinoiy javobgarlikdan ozod qilish uchun shaxs o‘z aybiga iqror bo‘lgan bo‘lishi lozim.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Yarashuv bo‘yicha ozod qilish uchun shaxsning aybiga iqror bo‘lishi, jabrlanuvchi bilan yarashishi va zararni bartaraf etishi shartlari birgalikda talab etiladi.",
+   "asos": "JK 66-1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-75",
+   "tur": "tf",
+   "q": "Amalda pushaymon bo‘lganlik munosabati bilan JK 66-m. 1-q. bo‘yicha ozod qilish uchun jinoyat birinchi marta sodir etilgan bo‘lishi talab qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Umumiy asos faqat ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etgan shaxsga nisbatan qo‘llanadi.",
+   "asos": "JK 66-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-76",
+   "tur": "sl",
+   "q": "Mirzayev Davron 2018-yil 1-martda og‘ir jinoyat sodir etib, ayblanuvchi sifatida jalb qilindi, 2019-yil 1-martda tergovdan yashirindi va 2022-yil 1-martda o‘zi kelib aybini bo‘yniga olib arz qildi. Boshqa jinoyat qilmadi. Javobgarlikka tortish muddati qaysi yilda tugaydi?",
+   "v": 2029,
+   "mn": 2020,
+   "mx": 2040,
+   "tol": 0,
+   "e": "Og‘ir jinoyat uchun muddat 8 yil; yashirinishgacha 1 yil o‘tgan, yashirinish davri qo‘shilmaydi va arz qilgan kundan hisob qaytadan tiklanadi, qolgan 7 yil 2029-yilda tugaydi.",
+   "asos": "JK 64-modda 1-qism «v» bandi; JK 64-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-77",
+   "tur": "sl",
+   "q": "Ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etilgan kundan boshlab necha yil o‘tgan bo‘lsa, shaxs yashirinishidan qat’i nazar javobgarlikka tortilishi mumkin emas?",
+   "v": 10,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyat uchun yakuniy muddat 10 yil bo‘lib, bu muddat o‘tgach javobgarlikka tortish mumkin emas.",
+   "asos": "JK 64-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-78",
+   "tur": "yoz",
+   "q": "Pora berishda tovlamachilik qilingan shaxs jinoiy harakatlardan keyin ixtiyoriy arz qilishi lozim bo‘lgan muddat — «o‘ttiz ___». Bo‘sh joyga bitta so‘z yozing.",
+   "w": "sutka",
+   "len": 5,
+   "e": "Izohda ixtiyoriy arz qilish muddati kun bilan emas, 30 sutka bilan belgilangan.",
+   "asos": "JK 211-modda, izoh",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-13-79",
+   "tur": "yoz",
+   "q": "Shaxsning aybsizligini yoki qilmishda jinoyat tarkibi yo‘qligini tasdiqlab, uni oqlaydigan asoslar «___ qiluvchi asoslar» deyiladi. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "reabilitatsiya",
+   "len": 14,
+   "e": "Ma’ruzaga ko‘ra oqlovchi asoslar reabilitatsiya qiluvchi asoslar bo‘lib, javobgarlikdan ozod qilish esa reabilitatsiya qilmaydigan asosdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-13-80",
+   "tur": "tr",
+   "q": "Javobgarlikka tortish muddatining hisoblanishidagi voqealarni qonundagi ketma-ketlikda joylashtiring.",
+   "o": [
+    "Jinoyat sodir etilgan kundan muddat hisoblana boshlaydi",
+    "Javobgarlikka tortilgan shaxs tergov yoki suddan yashirinadi",
+    "Muddatning o‘tishi to‘xtatiladi",
+    "Aybdor ushlanadi yoki aybini bo‘yniga olib arz qiladi",
+    "Muddatning o‘tishi qaytadan tiklanadi"
+   ],
+   "e": "Muddat jinoyat sodir etilgan kundan boshlanadi; shaxs yashirinsa o‘tishi to‘xtatiladi, ushlangan yoki arz qilgan kundan esa qaytadan tiklanadi.",
+   "asos": "JK 64-modda 2-qism, 3-qism",
    "daraja": 2,
    "vaziyat": false,
    "sert": false

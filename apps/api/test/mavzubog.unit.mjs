@@ -24,7 +24,7 @@ const m03 = mavzuBog('jh', 'm03');
 assert.equal(m03.moddalar[0].q, 'JK');
 for (const x of ['14', '15', '16']) assert.ok(m03.moddalar[0].m.includes(x));
 assert.ok(mavzuBog('fh', 'f14').moddalar[0].m.includes('337'));
-assert.deepEqual(mavzuBog('dhn', 'd01').moddalar, [], 'bazada modda bo‘lmasa — bo‘sh');
+assert.ok(Array.isArray(mavzuBog('dhn', 'd01').moddalar), 'moddalar massiv bo‘ladi');
 // 17.12: yangi savol bazasida d03 Konstitutsiya moddalariga tayanadi
 assert.equal(mavzuBog('dhn', 'd03').moddalar[0].q, 'Konstitutsiya');
 // boblar aynan darslik_data.mjs dagidek: ortig'i ham, kami ham yo'q

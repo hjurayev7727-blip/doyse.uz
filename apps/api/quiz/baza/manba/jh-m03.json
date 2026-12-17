@@ -9,7 +9,9 @@
   "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 10–12, 40, 61, 183-moddalar (lex.uz/docs/97664, amaldagi matn)",
   "S.M. Jo‘rayev. Ma’ruza matni M03: Jinoyat tushunchasi va tasnifi (Cyber University, 2026)",
   "M.X. Rustambayev, G.B. Nurmuhammedova. Jinoyat huquqi. Umumiy va Maxsus qism: darslik (2026), III bob: Jinoyat tushunchasi",
-  "Jinoyat huquqi 1 fan dasturi, 3-mavzu: Jinoyat tushunchasi va tasnifi"
+  "Jinoyat huquqi 1 fan dasturi, 3-mavzu: Jinoyat tushunchasi va tasnifi",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 14–18, 23–25, 36, 55-moddalar (lex.uz/docs/-111453, amaldagi matn, 2026-dekabr)",
+  "S.M. Jo‘rayev. Ma’ruza matni M03: Jinoyat va jinoyatlarning tasnifi. Jinoiy javobgarlik va jinoyat tarkibi (Cyber University, 2026)"
  ],
  "savollar": [
   {
@@ -820,6 +822,474 @@
    "daraja": 3,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoyat tarkibi jinoyat tushunchasidan qanday farqlanadi?",
+   "o": [
+    "Tarkib sud hukmi bilan, jinoyat esa qonun bilan belgilanadi",
+    "Jinoyat mavhum model, tarkib esa real hayotdagi hodisa",
+    "Jinoyat real hodisa, tarkib esa baholash uchun mavhum model",
+    "Ikkala tushuncha mazmunan bir xil, atamasi farqlanadi"
+   ],
+   "c": 2,
+   "e": "Jinoyat sodir etiladi va konkret bo‘ladi; tarkib esa qonun chiqaruvchi yaratgan umumlashgan model bo‘lib, u aniqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-51"
+  },
+  {
+   "tur": "test",
+   "q": "JK 16-moddasi 2-qismiga ko‘ra jinoiy javobgarlikka tortish uchun asos nima?",
+   "o": [
+    "Tarkib alomatlari to‘liq mavjud bo‘lgan qilmishni sodir etish",
+    "Shaxsning ijtimoiy xavfli deb topilgan xulq-atvori va turmush tarzi",
+    "Qilmishning ijtimoiy xavfli bo‘lishi va aybning mavjudligi",
+    "Tergovchining ayblanuvchi sifatida jalb etish qarori"
+   ],
+   "c": 0,
+   "e": "Javobgarlik asosi — shaxsning fikri yoki o‘tmishi emas, balki Kodeksdagi tarkibning barcha alomatlari bo‘lgan qilmishdir.",
+   "asos": "JK 16-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-03-52"
+  },
+  {
+   "tur": "test",
+   "q": "Tergovchi Karimova Madina ish holatlarini tahlil qilib, qilmish aldash orqali emas, yashirin tarzda sodir etilganini aniqlab, uni firibgarlik tarkibidan ajratdi va o‘g‘rilik deb topdi. Ma’ruzaga ko‘ra tarkibning qaysi vazifasi namoyon bo‘ldi?",
+   "o": [
+    "Tarbiyalash vazifasi",
+    "Asos bo‘lish vazifasi",
+    "Ogohlantirish vazifasi",
+    "Chegaralash vazifasi"
+   ],
+   "c": 3,
+   "e": "Tarkib jinoiy qilmishni jinoiy bo‘lmagan qilmishdan va bir jinoyat turini boshqasidan ajratish imkonini beradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-03-53"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra quyidagilardan qaysi biri jinoyat tarkibining unsuri hisoblanmaydi?",
+   "o": [
+    "Jinoyatning obyekti",
+    "Jazoning turi va muddati",
+    "Jinoyatning subyekti",
+    "Jinoyatning subyektiv tomoni"
+   ],
+   "c": 1,
+   "e": "Tarkib to‘rt unsurdan iborat: obyekt, obyektiv tomon, subyekt va subyektiv tomon; jazo esa tarkibdan keyin tayinlanadigan huquqiy oqibatdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-54"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra qaysi belgi barcha jinoyat tarkiblari uchun zaruriy (konstitutiv) belgi hisoblanadi?",
+   "o": [
+    "Jinoyatni sodir etish motivi",
+    "Ayb (qasd yoki ehtiyotsizlik shaklida)",
+    "Jinoyat sodir etilgan joy va vaqt",
+    "Jinoyat sodir etishdan ko‘zlangan maqsad"
+   ],
+   "c": 1,
+   "e": "Ayb subyektiv tomonning yagona zaruriy belgisi; motiv, maqsad, joy kabi belgilar esa faqat ayrim tarkiblarda ahamiyatga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-55"
+  },
+  {
+   "tur": "test",
+   "q": "Mahalla to‘yida Yusupov Baxtiyor Karimovning og‘ir haqoratidan kuchli ruhiy hayajonlanib, unga zarba berdi. Kuchli ruhiy hayajonlanish holati Maxsus qism moddasida tarkib belgisi sifatida ko‘rsatilmagan. Ma’ruzaga ko‘ra bu holat qanday ahamiyat kasb etadi?",
+   "o": [
+    "Jazo tayinlashda og‘irlashtiruvchi holat sifatida hisobga olinadi",
+    "Qilmish yengillashtirilgan tarkib bo‘yicha malakalanadi",
+    "Qilmishni jinoyat emas deb topish uchun asos bo‘ladi",
+    "Jazoni yengillashtiruvchi holat sifatida hisobga olinadi"
+   ],
+   "c": 3,
+   "e": "Fakultativ belgi tarkibda nazarda tutilmagan bo‘lsa, u malakalashga ta’sir qilmaydi va faqat jazoni yengillashtiruvchi holat sifatida baholanadi.",
+   "asos": "JK 55-modda 1-qism «d» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-56"
+  },
+  {
+   "tur": "test",
+   "q": "Ergashev Sherzod hujum qilgan shaxsni qaytarish chog‘ida zaruriy mudofaa chegarasidan chetga chiqib, unga og‘ir zarar yetkazdi. Qonun bunday holat uchun alohida yengilroq sanksiyali modda nazarda tutgan. Ma’ruzaga ko‘ra bu tarkib qaysi turga kiradi?",
+   "o": [
+    "Yengillashtiruvchi (privilegiyalangan) tarkib",
+    "Og‘irlashtiruvchi holatli (malakalangan) tarkib",
+    "Asosiy tarkib: og‘irlashtiruvchi belgisiz",
+    "Murakkab tarkib (ikki obyektli konstruksiya)"
+   ],
+   "c": 0,
+   "e": "Qilmishning ijtimoiy xavfliligini pasaytiruvchi belgilarni nazarda tutuvchi tarkib privilegiyalangan tarkib deyiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-03-57"
+  },
+  {
+   "tur": "test",
+   "q": "Maxsus qism moddasining 2-qismida o‘g‘rilik guruh tomonidan oldindan til biriktirib sodir etilgani uchun qattiqroq sanksiya bilan nazarda tutilgan. Ma’ruzaga ko‘ra bunday tarkib qaysi turga kiradi?",
+   "o": [
+    "Privilegiyalangan (yengillashtiruvchi) tarkib",
+    "Asosiy tarkib (1-qismda bayon etiladigan)",
+    "Malakalangan (og‘irlashtiruvchi) tarkib",
+    "Sodda tarkib (bitta obyekt, bitta qilmish)"
+   ],
+   "c": 2,
+   "e": "Asosiy tarkib belgilariga xavfliligini oshiruvchi belgilar qo‘shilsa, tarkib malakalangan bo‘ladi va moddaning keyingi qismlarida beriladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-03-58"
+  },
+  {
+   "tur": "test",
+   "q": "Ahmedov Behzod janjalda Rahimovga qasddan og‘ir shikast yetkazdi; ehtiyotsizlik orqasida jabrlanuvchi vafot etdi, qonun bunday qilmishni qattiqroq javobgarlik bilan bog‘lagan. JK 23-moddasiga ko‘ra jinoyat qanday ayb bilan sodir etilgan deb topiladi?",
+   "o": [
+    "Ehtiyotsizlik orqasida sodir etilgan deb",
+    "Qasd bilan sodir etilgan jinoyat deb",
+    "Aybsiz holda zarar yetkazilgan deb",
+    "Ikki ayb shaklidagi alohida jinoyatlar deb"
+   ],
+   "c": 1,
+   "e": "Qasddan jinoyat sodir etilib, ehtiyotsizlik orqasida boshqa oqibat yuz bergan va qonun qattiqroq javobgarlik belgilagan bo‘lsa, jinoyat qasddan sodir etilgan hisoblanadi.",
+   "asos": "JK 23-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-60"
+  },
+  {
+   "tur": "test",
+   "q": "«Nur Qurilish» MChJ soliq to‘lashdan bo‘yin tovlagani uchun prokuror kompaniyaning o‘ziga jinoiy javobgarlik qo‘llashni so‘radi. Ma’ruzaga ko‘ra qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Mumkin emas: yuridik shaxs jinoyat subyekti emas, javobgar jismoniy shaxs",
+    "Mumkin: kompaniya jinoyat subyekti sifatida javobgarlikka tortiladi",
+    "Mumkin: kompaniyaga jarima va faoliyatni taqiqlash qo‘llanadi",
+    "Mumkin emas: soliq huquqbuzarliklari uchun jinoiy javobgarlik nazarda tutilmagan"
+   ],
+   "c": 0,
+   "e": "Jinoiy javobgarlikka jismoniy shaxslar tortiladi, yuridik shaxs esa jinoyat subyekti hisoblanmaydi.",
+   "asos": "JK 17-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-61"
+  },
+  {
+   "tur": "test",
+   "q": "15 yoshli Tursunov Aziz qo‘shnisining uyidan pul o‘g‘irlab, keyin tutildi. JK 17-moddasi 2-qismiga ko‘ra uning javobgarligi qanday hal etiladi?",
+   "o": [
+    "Javobgar emas: o‘g‘rilik uchun javobgarlik 18 yoshdan boshlanadi",
+    "Javobgar emas: umumiy javobgarlik yoshi 16 yosh",
+    "Javobgar: o‘g‘rilik uchun javobgarlik 14 yoshdan boshlanadi",
+    "Javobgar emas: javobgarlik ota-onasiga yuklanadi"
+   ],
+   "c": 2,
+   "e": "O‘g‘rilik (JK 169) 14 yoshdan javobgarlik nazarda tutilgan jinoyatlar ro‘yxatiga kiradi.",
+   "asos": "JK 17-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-62"
+  },
+  {
+   "tur": "test",
+   "q": "Sud-psixiatriya ekspertizasi Ismoilov Davron qilmishni sodir etish vaqtida ruhiy holati buzilgani tufayli o‘z harakatlarini boshqara olmaganini aniqladi. JK 18-moddasiga ko‘ra qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Javobgarlikka tortiladi, ammo jazosi yengillashtiriladi",
+    "Javobgarlikka tortilmaydi, majburlov tibbiy chorasi tayinlanishi mumkin",
+    "Javobgarlikka tortiladi, jazoni o‘tashdan ozod qilinadi",
+    "Javobgarlikka tortilmaydi va unga boshqa hech qanday chora qo‘llanmaydi"
+   ],
+   "c": 1,
+   "e": "Aqli noraso holatda sodir etilgan qilmish uchun javobgarlik yo‘q; sud majburlov tibbiy choralarini tayinlashi mumkin.",
+   "asos": "JK 18-modda 2-, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-63"
+  },
+  {
+   "tur": "test",
+   "q": "Ishchi Sodiqov Anvar yuk mashinasining g‘ildiragini odatdagidek ulab qo‘ydi. Ishning holatlariga ko‘ra uning sinishi mumkinligini oldindan ko‘ra olmagan va ko‘ra olishi lozim ham bo‘lmagan edi; g‘ildirak uzilib, odam halok bo‘ldi. Qilmishga qanday baho beriladi?",
+   "o": [
+    "Egri qasd bilan sodir etilgan jinoyat",
+    "Ehtiyotsizlik orqasida sodir etilgan jinoyat",
+    "O‘z-o‘ziga ishonib sodir etilgan jinoyat",
+    "Jinoyat emas: aybsiz holda zarar yetkazilgan"
+   ],
+   "c": 3,
+   "e": "Oqibatga ko‘zi yetishi mumkin ham lozim ham bo‘lmasa, aybsiz zarar yetkazilgan hisoblanadi va jinoyat bo‘lmaydi.",
+   "asos": "JK 24-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-64"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoiy javobgarlik amalda qaysi paytdan boshlab realizatsiya qilinadi?",
+   "o": [
+    "Jinoyat ishi sudga yuborilgan paytdan",
+    "Jinoyat sodir etilganligi aniqlangan paytdan",
+    "Ayblov hukmi qonuniy kuchga kirgan paytdan",
+    "Shaxs ayblanuvchi sifatida jalb qilingan paytdan"
+   ],
+   "c": 2,
+   "e": "Jinoyat-huquqiy munosabat jinoyat sodir etilganda yuzaga keladi, javobgarlikning o‘zi esa ayblov hukmi kuchga kirganda amalga oshadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-65"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoiy javobgarlik odatdagi tarzda qachon tugaydi?",
+   "o": [
+    "Sudlanganlik tugagan yoki olib tashlangan paytda",
+    "Jazo to‘liq o‘tab bo‘lingan paytda",
+    "Hukm kuchga kirib, ijro boshlangan paytda",
+    "Jazo tayinlangan va ijro boshlangan paytda"
+   ],
+   "c": 0,
+   "e": "Javobgarlik jazo o‘talishi bilan emas, balki sudlanganlik tugashi yoki olib tashlanishi bilan tugaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-66"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra shaxsning jinoyat qonuni talablariga ongli rioya qilish majburiyatini ifodalovchi javobgarlik turi qaysi?",
+   "o": [
+    "Perspektiv (ijobiy) javobgarlik",
+    "Retrospektiv (salbiy) javobgarlik",
+    "Kollektiv (jamoaviy) javobgarlik",
+    "Subsidiar (qo‘shimcha) javobgarlik"
+   ],
+   "c": 0,
+   "e": "Perspektiv javobgarlik ogohlantirish va tarbiyalash funksiyalari bilan bog‘liq bo‘lib, profilaktika ishining nazariy asosidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-67"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy xavflilikning xususiyatini (sifat ko‘rsatkichini) birinchi navbatda nima belgilaydi?",
+   "o": [
+    "Qilmish sodir etilgan vaqt va joy",
+    "Yetkazilgan zararning hajmi",
+    "Tajovuz obyektining ahamiyati",
+    "Qurol va vositalarning qo‘llanilishi"
+   ],
+   "c": 2,
+   "e": "Xususiyatni birinchi navbatda obyektning ahamiyati belgilaydi; zarar hajmi, usul, vaqt va joy esa darajaga ta’sir qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-68"
+  },
+  {
+   "tur": "test",
+   "q": "Kassir Rustamov katta miqdordagi pulni olish qasdida seyfni ochdi, ammo seyfda arzimas miqdordagi pul chiqdi va u o‘shani oldi. Ma’ruzaga ko‘ra qilmish qanday baholanadi?",
+   "o": [
+    "Jinoyat emas: qilmishda zarar real yetkazilmagan",
+    "Kam ahamiyatli qilmish: JK 36-moddasi bo‘yicha jinoyat emas",
+    "Tamom bo‘lgan jinoyat: olingan arzimas miqdor bo‘yicha",
+    "Kam ahamiyatli emas: jinoyatga suiqasd deb malakalanadi"
+   ],
+   "c": 3,
+   "e": "Kam ahamiyatlilik uchun shaxsning qasdi ham arzimas qilmishga qaratilgan bo‘lishi kerak; katta miqdorni ko‘zlagan bo‘lsa, suiqasd deb malakalanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-03-69"
+  },
+  {
+   "tur": "test",
+   "q": "Qilmishda tarkibning boshqa barcha alomatlari mavjud, ammo subyekt jinoyat sodir etgunga qadar 13 yoshga to‘lgan xolos. JK 16-moddasi 2-qismiga ko‘ra qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Asos bor: boshqa alomatlarning mavjudligi yetarli deb topiladi",
+    "Asos yo‘q: tarkib alomatlari to‘liq mavjud bo‘lishi shart",
+    "Jazodan ozod qilib, ayblov hukmi chiqariladi",
+    "Qilmish kam ahamiyatli qilmish deb topiladi"
+   ],
+   "c": 1,
+   "e": "Javobgarlik uchun tarkibning biror qismi emas, barcha alomatlari mavjud bo‘lishi talab qilinadi; yosh belgisi yo‘q bo‘lsa, tarkib ham yo‘q.",
+   "asos": "JK 16-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-70"
+  },
+  {
+   "tur": "tf",
+   "q": "Ushbu Kodeks bilan qo‘riqlanadigan obyektlarga zarar yetkazish real xavfini keltirib chiqargan qilmish ham JK 14-moddasi 2-qismiga ko‘ra ijtimoiy xavfli deb topiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ijtimoiy xavfli qilmish deb obyektga zarar yetkazadigan yoki shunday zarar yetkazish real xavfini keltirib chiqaradigan qilmish topiladi.",
+   "asos": "JK 14-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-03-71"
+  },
+  {
+   "tur": "tf",
+   "q": "Prokuror Valiyev Sanjar ehtiyotsizlik orqasida sodir etilgan jinoyatni o‘ta og‘ir jinoyat deb topdi. JK 15-moddasiga ko‘ra bu xulosa to‘g‘ri.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ehtiyotsizlik orqasida sodir etilgan jinoyatlar faqat ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan toifalarga kiradi.",
+   "asos": "JK 15-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-72"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra fakultativ belgilar barcha jinoyat tarkiblari uchun zaruriy hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fakultativ belgilar faqat ayrim tarkiblarga xos bo‘lib, ularning ahamiyati konkret moddaning dispozitsiyasiga bog‘liq.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-73"
+  },
+  {
+   "tur": "tf",
+   "q": "17 yoshli aqli raso Qobilov Otabek qasddan o‘g‘rilik sodir etdi. JK 17-moddasiga ko‘ra uning yoshi javobgarlikka tortish uchun yetarli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "16 yosh umumiy javobgarlik yoshi, o‘g‘rilik uchun esa 14 yoshdan javobgarlik belgilangan.",
+   "asos": "JK 17-modda 1-, 2-qismlar",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-03-74"
+  },
+  {
+   "tur": "yoz",
+   "q": "Tarkib belgilarining qonunda aniq sanalishi shaxsni asossiz javobgarlikdan himoya qiladi. Ma’ruzaga ko‘ra tarkibning bu vazifasi ___ vazifasi deyiladi. Bo‘sh joyni to‘ldiring.",
+   "w": "kafolat",
+   "len": 7,
+   "e": "Tarkib uchta vazifani bajaradi: asos bo‘lish, chegaralash va kafolat vazifasi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-75"
+  },
+  {
+   "tur": "yoz",
+   "q": "Davlat majburlovini faqat haqiqatan zarur bo‘lgan hollarda qo‘llash g‘oyasini ifodalovchi lotincha «ultima ___» iborasidagi bo‘sh joyni to‘ldiring (bitta so‘z).",
+   "w": "ratio",
+   "len": 5,
+   "e": "Jinoyat huquqining «ultima ratio» — «oxirgi dalil» tabiati majburlovni oxirgi chora sifatida qo‘llashni bildiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-03-76"
+  },
+  {
+   "tur": "sl",
+   "q": "JK 15-moddasiga ko‘ra qasddan sodir etilgan jinoyat uchun qonunda ozodlikdan mahrum qilishning eng ko‘p muddati necha yildan ortiq bo‘lsa, jinoyat o‘ta og‘ir toifaga kiradi?",
+   "v": 10,
+   "mn": 1,
+   "mx": 25,
+   "tol": 0,
+   "e": "O‘ta og‘ir jinoyatlarga qasddan sodir etilib, 10 yildan ortiq yoki umrbod ozodlikdan mahrum qilish nazarda tutilgan jinoyatlar kiradi.",
+   "asos": "JK 15-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-03-77"
+  },
+  {
+   "tur": "sl",
+   "q": "Talaba Sharipova Dilfuza jinoyat tarkibining vazifalari bo‘yicha referat yozmoqda. Ma’ruzaga ko‘ra u nechta asosiy vazifani yoritishi kerak?",
+   "v": 3,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "Asos bo‘lish, chegaralash va kafolat vazifalari ajratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-03-78"
+  },
+  {
+   "tur": "tr",
+   "q": "JK 15-moddasiga ko‘ra qasddan sodir etilgan jinoyatlarni sanksiyadagi ozodlikdan mahrum qilishning eng ko‘p muddatiga qarab, ijtimoiy xavfi katta bo‘lmagandan o‘ta og‘irgacha tartiblang.",
+   "o": [
+    "Sanksiyada 3 yilgacha ozodlikdan mahrum qilish",
+    "Sanksiyada 5 yilgacha ozodlikdan mahrum qilish",
+    "Sanksiyada 10 yilgacha ozodlikdan mahrum qilish",
+    "Sanksiyada 15 yilgacha ozodlikdan mahrum qilish"
+   ],
+   "e": "3 yilgacha — katta bo‘lmagan, 5 yilgacha — uncha og‘ir, 10 yilgacha — og‘ir, 10 yildan ortiq — o‘ta og‘ir jinoyat.",
+   "asos": "JK 15-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-03-79"
+  },
+  {
+   "tur": "tr",
+   "q": "Quyidagi tushunchalarga oid JK moddalarini Kodeksdagi joylashuv tartibida (kichik raqamdan kattasiga) joylashtiring.",
+   "o": [
+    "Jinoyat tushunchasi",
+    "Jinoyatlarni tasniflash",
+    "Jinoyat uchun javobgarlik va uning asoslari",
+    "Jismoniy shaxslarning javobgarligi",
+    "Aqli rasolik"
+   ],
+   "e": "Tartib: 14-modda — jinoyat tushunchasi, 15 — tasniflash, 16 — javobgarlik asoslari, 17 — jismoniy shaxslarning javobgarligi, 18 — aqli rasolik.",
+   "asos": "JK 14–18-moddalar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-03-80"
   }
  ],
  "kazuslar": [

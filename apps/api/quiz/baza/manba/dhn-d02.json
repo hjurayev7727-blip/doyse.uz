@@ -9,7 +9,8 @@
   "Ma’ruza M02, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 2-bob «Davlat va huquqning kelib chiqishi»",
   "O‘zbekiston Respublikasi Konstitutsiyasi, muqaddima, 2, 4, 7, 9, 10, 12, 13, 19, 20, 21, 58, 69, 127-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
-  "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1135-modda (lex.uz, 2026-dekabr), https://lex.uz/docs/180552"
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1135-modda (lex.uz, 2026-dekabr), https://lex.uz/docs/180552",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 10-modda (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145"
  ],
  "savollar": [
   {
@@ -818,6 +819,451 @@
    "e": "Muallifga ko‘ra jamiyatning davlat tomonidan bevosita qamrab olinmagan qismi fuqarolik jamiyatini tashkil etadi.",
    "asos": "",
    "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-51",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jamiyatning qaysi sohasi fan, din, axloq, san’at, mafkura va ta’limni qamrab oladi?",
+   "o": [
+    "Ijtimoiy soha",
+    "Siyosiy soha",
+    "Ma’naviy soha",
+    "Iqtisodiy soha"
+   ],
+   "c": 2,
+   "e": "Bu soha jamiyat ongining shakllanishini ta’minlaydi; guruhlar va oilalarning o‘zaro munosabati ijtimoiy sohaga, mulkchilik esa iqtisodiy sohaga tegishli.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-52",
+   "tur": "test",
+   "q": "Talaba Qodirova Mohira: «Jamiyatda hamma narsani iqtisodiy soha belgilaydi, boshqa sohalar uning aksi, xolos», dedi. Ma’ruzaga ko‘ra zamonaviy ijtimoiy fanlar bu masalaga qanday yondashadi?",
+   "o": [
+    "Iqtisodiy omil bilan birga boshqa omillar ham ta’sir ko‘rsatgan deb biladi",
+    "Iqtisodiy sohaga bazis sifatida hal qiluvchi rol berilishini qo‘llab-quvvatlaydi",
+    "Tabiiy-geografik sharoitni davlat shakllanishining asosiy belgilovchisi deb biladi",
+    "Ma’naviy sohani boshqa sohalarni belgilovchi omil sifatida ko‘rsatadi"
+   ],
+   "c": 0,
+   "e": "Klassik marksistik nazariya iqtisodiy sohaga hal qiluvchi rol bergan; zamonaviy fan esa davlat va huquq shakllanishiga iqtisodiy, tabiiy-geografik, harbiy-siyosiy, diniy va madaniy omillar birgalikda ta’sir etgan, deb qaraydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-53",
+   "tur": "test",
+   "q": "Siyosiy partiya «Taraqqiyot» Toshkentdagi mitingda: «Biz butun O‘zbekiston xalqi nomidan ish yuritamiz», deb e’lon qildi. Konstitutsiyaga ko‘ra bu e’lon qanday baholanadi?",
+   "o": [
+    "Saylovda ko‘p ovoz olgan partiya xalq nomidan ish yuritadi",
+    "Partiya bunday huquqni Oliy Majlisdan ruxsat olib oladi",
+    "Partiya xalq nomidan jamoat birlashmasi bilan birga ish yuritadi",
+    "Partiya xalq nomidan ish olib borish huquqiga ega bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Xalq nomidan ish olib borish huquqi uni saylagan Oliy Majlis va Prezidentga tegishli; jamiyatning biror qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs bunday huquqqa ega emas.",
+   "asos": "Konstitutsiya 10-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-02-54",
+   "tur": "test",
+   "q": "Etnograf Yusupov Anvar o‘rgangan urug‘da ko‘chish, urush va sulh, nizolarni hal etish hamda oqsoqolni saylash masalalari muhokama qilinadi. Ma’ruzaga ko‘ra bu masalalar qaysi organ vakolatida bo‘lgan?",
+   "o": [
+    "Oqsoqol va yaqin qarindoshlari kengashi",
+    "Urug‘ kattalari ishtirokidagi umumiy yig‘in",
+    "Kohinlar tomonidan tuzilgan ruhoniylar kengashi",
+    "Harbiy sardor boshchiligidagi jangchilar guruhi"
+   ],
+   "c": 1,
+   "e": "Ma’ruzada ibtidoiy jamoaning oliy organi sifatida urug‘ kattalarining umumiy yig‘ini ko‘rsatiladi; oqsoqol, harbiy sardor va kohin esa shu yig‘in tomonidan saylangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-55",
+   "tur": "test",
+   "q": "Arxeolog Tursunova Gulnora o‘rgangan ibtidoiy jamoada ov hududlari va suv manbalari butun jamoaniki bo‘lgan, alohida kishining qo‘lida esa shaxsiy toshbolta va idish-tovoq qolgan. Ma’ruzaga ko‘ra bu holat nimani ko‘rsatadi?",
+   "o": [
+    "Ishlab chiqarish vositalariga xususiy mulk hukmronlik qilganini",
+    "Ishlab chiqarish vositalariga jamoa mulki hukmronlik qilganini",
+    "Ov hududlari oqsoqolning shaxsiy mulki bo‘lganini",
+    "Mulk munosabatlari urug‘lar o‘rtasida ayirboshlashga asoslanganini"
+   ],
+   "c": 1,
+   "e": "Ov hududlari, suv manbalari, keyinchalik yer jamoa mulki bo‘lgan; xususiy mulk mavjud bo‘lmagan, shaxsiy foydalanishdagi mehnat qurollari va uy-ro‘zg‘or buyumlari esa bundan mustasno.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-56",
+   "tur": "test",
+   "q": "Qadimgi vodiydagi bir necha qabila bosqinchilardan mudofaa qilish zaruratidan birlashib ittifoq tuzdi. Ma’ruzaga ko‘ra bunday ittifoq ibtidoiy tashkilot shakllari orasida qanday o‘rin tutadi?",
+   "o": [
+    "Qon-qarindoshlik asosida birlashgan eng kichik birlik hisoblanadi",
+    "O‘zlashtiruvchi xo‘jalik davriga xos eng qadimgi tashkilot hisoblanadi",
+    "Kohinlar boshqaruvi o‘rnatilgan diniy uyushma hisoblanadi",
+    "Davlatchilikka eng yaqin ibtidoiy tashkilot shakli hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Qabilalar ittifoqi odatda harbiy zarurat natijasida vujudga kelgan va aynan shu shakl doirasida hokimiyatning jamoadan ajrala boshlashi kuzatilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-59",
+   "tur": "test",
+   "q": "Qadimgi qabilalardan biri dehqonchilikdan ajralib, chorvachilik bilan shug‘ullana boshladi; sut, go‘sht, jun va teri barqaror ortiqcha mahsulot manbaiga aylandi. Ma’ruzaga ko‘ra bu qaysi mehnat taqsimotiga mos keladi?",
+   "o": [
+    "Ikkinchi mehnat taqsimotiga",
+    "Uchinchi mehnat taqsimotiga",
+    "Qo‘shimcha mehnat taqsimotiga",
+    "Birinchi mehnat taqsimotiga"
+   ],
+   "c": 3,
+   "e": "Chorvachilikning dehqonchilikdan ajralib chiqishi birinchi yirik taqsimot hisoblanadi; aynan chorva birinchi bo‘lib jamg‘ariladigan va ayirboshlanadigan boylikka aylangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-60",
+   "tur": "test",
+   "q": "Qadimgi shaharda yangi qatlam paydo bo‘ldi: ular hech narsa ishlab chiqarmaydi, ammo ayirboshlashni tashkil etib daromad oladi; shu davrda pul, qarz va sudxo‘rlik ham paydo bo‘ldi. Ma’ruzaga ko‘ra bu qaysi mehnat taqsimotiga mos?",
+   "o": [
+    "Birinchi mehnat taqsimotiga",
+    "Uchinchi mehnat taqsimotiga",
+    "Ikkinchi mehnat taqsimotiga",
+    "Qo‘shimcha mehnat taqsimotiga"
+   ],
+   "c": 1,
+   "e": "Savdogarlar qatlamining ajralib chiqishi uchinchi yirik taqsimot bo‘lib, shu bosqichda boylikning to‘planishi tezlashgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-61",
+   "tur": "test",
+   "q": "Qadimgi qabilada o‘smir voyaga yetganini jamoaga e’lon qilish uchun ramziy harakatlar ketma-ketligidan o‘tkazildi. Ma’ruzaga ko‘ra bu mononormaning qaysi tashqi shakli?",
+   "o": [
+    "Odat",
+    "Tabu",
+    "Marosim",
+    "Afsona"
+   ],
+   "c": 2,
+   "e": "Tug‘ilish, voyaga yetish, nikoh va dafn kabi ijtimoiy ahamiyatli voqealarni ramziy harakatlar orqali rasmiylashtirish marosim deb ataladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-62",
+   "tur": "test",
+   "q": "Qadimgi jamoada oqsoqol va kohinning ehtiyoji uchun jamoa a’zolaridan majburiy to‘lov undirilmagan. Ma’ruzaga ko‘ra buning sababi nima?",
+   "o": [
+    "Boshqaruv alohida kasbiy faoliyatga aylanib ulgurmagan edi",
+    "Jamoa a’zolari boshqaruvchilarga ixtiyoriy sovg‘a berishgan",
+    "Majburiy to‘lovlarni kohinlar yig‘ishi taqiqlangan edi",
+    "Ortiqcha mahsulot jamoa omborida to‘planib borgan edi"
+   ],
+   "c": 0,
+   "e": "Boshqaruvni moliyalashtirish zarurati tug‘ilmagan, chunki boshqaruv alohida kasbiy faoliyat emas edi; soliqlar keyinchalik davlat belgisiga aylangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-63",
+   "tur": "test",
+   "q": "Qadimgi Misrda yer va suvga davlat-jamoa mulki ustun bo‘lgan. Ma’ruzaga ko‘ra davlat kelib chiqishining sharqona yo‘lida hukmron qatlamni kimlar tashkil etadi?",
+   "o": [
+    "Boshqaruv apparatining a’zolari — amaldorlar",
+    "Yirik xususiy yer egalari — mulkdorlar qatlami",
+    "Boy savdogarlar va sudxo‘rlar toifasi",
+    "Urug‘ oqsoqollari va kohinlar kengashi"
+   ],
+   "c": 0,
+   "e": "Sharqona yo‘lda hukmron qatlamni mulkdorlar emas, boshqaruv apparati a’zolari tashkil etadi; bu tuzum ba’zan davlat byurokratiyasi hukmronligi deb ham ataladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-64",
+   "tur": "test",
+   "q": "Qadimgi Sug‘d vohasi dehqonlari ko‘chmanchi qabilalar bosqiniga tez-tez uchragach, qal’alar qurib, doimiy qo‘shin saqladi va bir necha vohani yagona siyosiy tuzilmaga birlashtirdi. Ma’ruzaga ko‘ra bu qaysi omilning ta’siri?",
+   "o": [
+    "Sug‘orish tizimini boshqarish zarurati",
+    "Buyuk ipak yo‘li savdosining ehtiyojlari",
+    "Tashqi bosqinchilardan mudofaa qilish zarurati",
+    "Ijtimoiy tabaqalanishning keskinlashuvi"
+   ],
+   "c": 2,
+   "e": "Ma’ruzada O‘rta Osiyo davlatchiligiga ta’sir qilgan ikkinchi muhim omil sifatida mustahkam qal’alar qurish, muntazam harbiy kuch saqlash va vohalarni birlashtirishni taqozo etgan mudofaa zarurati ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-65",
+   "tur": "test",
+   "q": "Amir Temur davrida Movarounnahrda yangi kanallar qazilib, tashlandiq yerlar o‘zlashtirildi; ishni butun havza bo‘ylab muvofiqlashtirish, hashar belgilash va suv nizolarini hal qilish davlat zimmasiga tushdi. Ma’ruzaga ko‘ra bu holat qaysi tezisni tasdiqlaydi?",
+   "o": [
+    "Davlat bir sinfning boshqa sinf ustidan zo‘ravonlik quroli sifatida tug‘iladi",
+    "Yirik jamoat ishlari zarurati markazlashgan hokimiyatga asos bo‘ladi",
+    "Hokimiyat ota hokimiyatining tabiiy davomi sifatida shakllanadi",
+    "Davlat xalq va hukmdor o‘rtasidagi ongli shartnoma natijasida vujudga keladi"
+   ],
+   "c": 1,
+   "e": "Bu holat irrigatsion (gidravlik) nazariyaning asosiy tezisini amaliyotda tasdiqlaydi; shu bilan birga sug‘orish omili davlatning yagona sababi bo‘la olmaydi, mudofaa, savdo va tabaqalanish omillari ham ta’sir ko‘rsatgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-66",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra teologik nazariyaning zaif tomoni nimada?",
+   "o": [
+    "Harbiy omilning davlat genezisidagi rolini inkor etishi",
+    "Biologik qonunlarni jamiyatga mexanik ko‘chirishi",
+    "Ota va davlat hokimiyatini bir-biriga tenglashtirishi",
+    "Ilmiy tekshirishga yaroqsizligi va e’tiqodga tayanishi"
+   ],
+   "c": 3,
+   "e": "Nazariya verifikatsiyaga yaroqsiz, e’tiqodga tayanadi va tarixan ko‘pincha hokimiyatning mutlaqligini oqlash uchun ishlatilgan; kuchli tomoni esa hokimiyatga ma’naviy-axloqiy o‘lchov berishidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-67",
+   "tur": "test",
+   "q": "Siyosatshunos Karimov Otabek mashhur mutafakkirning xalq suvereniteti g‘oyasini sharhlab berdi. Ma’ruzaga ko‘ra bu g‘oyani shartnoma nazariyasi vakillaridan qaysi biri ilgari surgan?",
+   "o": [
+    "Gugo Grotsiy",
+    "Jan-Jak Russo",
+    "Tomas Gobbs",
+    "Sharl Monteskyo"
+   ],
+   "c": 1,
+   "e": "Ma’ruzada Russo xalq suvereniteti g‘oyasini ilgari surgan mutafakkir sifatida ko‘rsatiladi; xalq suvereniteti keyinchalik zamonaviy konstitutsionalizm poydevoriga aylangan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-68",
+   "tur": "test",
+   "q": "Tarixchi Ro‘ziyev Akmal: «Jamiyatning bir qismi boshqa qismini bo‘ysundirib, hukmronligini mustahkamlash uchun majburlov apparatini yaratdi; davlat shunday paydo bo‘ldi», dedi. Ma’ruzaga ko‘ra bu qarash kimning konsepsiyasiga mos?",
+   "o": [
+    "Yevgeniy Dyuring",
+    "Lyudvig Gumplovich",
+    "Karl Kautskiy",
+    "Gerbert Spenser"
+   ],
+   "c": 0,
+   "e": "Ichki zo‘rlik konsepsiyasi (Dyuring) davlat jamiyatning bir qismi boshqasini bo‘ysundirishi natijasida paydo bo‘ladi, deydi; Gumplovich va Kautskiy esa tashqi zo‘rlik, ya’ni bir qabilaning boshqasini bosib olishi variantini ilgari surgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-69",
+   "tur": "test",
+   "q": "Toshkentdagi mahalla fuqarolar yig‘ini raisi Normatova Zulfiya tunda shovqin qilgan yoshlar bilan suhbat o‘tkazib, kelishilgan qoidalarni yig‘ilishda qayd etdi. Ma’ruzaga ko‘ra mahalla fuqarolar yig‘ini qanday maqomga ega?",
+   "o": [
+    "Davlat hokimiyatining mahalliy ijro organi",
+    "Tuman hokimligining quyi tarkibiy bo‘linmasi",
+    "Ichki ishlar organlarining jamoatchilik bo‘limi",
+    "Fuqarolarning o‘zini o‘zi boshqarish organi"
+   ],
+   "c": 3,
+   "e": "Mahalla fuqarolar yig‘ini davlat hokimiyati organi emas; uning ta’sir vositalari asosan ishontirish, jamoat fikri va murosaga keltirishdan iborat, davlat majburlovi esa bu vositalar yetarli bo‘lmaganda ishga tushadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-70",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra G. Spenserning organik nazariyasi qaysi olimning evolyutsiya ta’limoti ta’sirida shakllangan?",
+   "o": [
+    "Karl Vittfogel",
+    "Lev Petrajitskiy",
+    "Charlz Darvin",
+    "Fridrix Engels"
+   ],
+   "c": 2,
+   "e": "Spenser XIX asrda Darvin ta’limoti ta’sirida jamiyat va davlatni tirik organizmga o‘xshatgan; davlat unga ko‘ra tabiiy tanlanish va evolyutsiya natijasida shakllanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-71",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra «mononorma» atamasini ilmiy muomalaga kiritgan rus etnografi va huquqshunosi A.I. kim? (familiyasini yozing)",
+   "w": "pershits",
+   "len": 8,
+   "e": "Atama yunoncha monos (yagona) so‘zidan olingan bo‘lib, ibtidoiy qoidaning ajralmagan, sinkretik tabiatini ifodalaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-72",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra K. Vittfogel irrigatsion nazariyani «Sharq ___» asarida bayon etgan. Tushirib qoldirilgan so‘zni yozing.",
+   "w": "despotizmi",
+   "len": 10,
+   "e": "Muallif qurg‘oqchil mintaqalarda yirik sug‘orish tizimlarini qurish va boshqarish zarurati kuchli markazlashgan hokimiyat hamda ko‘p bosqichli byurokratik apparatni keltirib chiqargan, deb hisoblagan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-73",
+   "tur": "yoz",
+   "q": "Talaba Sodiqov Jahongir davlat kelib chiqishi haqidagi 8 ta nazariyani o‘rganib, tanqidsiz «hammasi qisman to‘g‘ri» degan mazmunsiz xulosa bilan cheklandi. Ma’ruzaga ko‘ra bu xato qanday ataladi? (1 so‘z)",
+   "w": "eklektika",
+   "len": 9,
+   "e": "Barcha nazariyalarni tanqidsiz qo‘shib yuborish eklektika deyiladi; to‘g‘ri yondashuv har bir nazariyaning qaysi tarixiy materialda va qaysi chegaralarda tushuntirish kuchiga ega ekanini aniq ko‘rsatishdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-74",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra potestar hokimiyatning asosiy belgilari nechta?",
+   "v": 6,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ma’ruza bu hokimiyatni jamoadan ajralmagan, obro‘ga tayangan va majburlov apparatiga ega bo‘lmagan hokimiyat sifatida 6 ta belgi orqali tavsiflaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-75",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra jamiyatni tasodifiy olomondan farqlovchi barqaror belgilar nechta?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bu belgilar birgalikdagi hayot faoliyati, barqaror ijtimoiy aloqalar, ijtimoiy hokimiyat, ijtimoiy normalar va o‘zini o‘zi takror ishlab chiqarish qobiliyatidan iborat.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-76",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra jamiyat tuzilishida nechta nisbatan mustaqil soha ajratib ko‘rsatiladi?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bu sohalar o‘zaro ta’sirda bo‘ladi va ularning hech biri boshqalarini butunlay belgilab bera olmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-77",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra ibtidoiy jamoada oqsoqol, harbiy sardor va kohin jamoa tomonidan saylangan va istalgan vaqtda qayta chaqirib olinishi mumkin bo‘lgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Boshqaruvchilar jamoa oldida javobgar bo‘lgan; ularning kuchi majburlovda emas, tajriba, donishmandlik va shaxsiy namunadan iborat obro‘da bo‘lgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra shartnoma nazariyasi zamonaviy fanda davlatning kelib chiqishi haqidagi tarixiy dalil sifatida qimmatga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Arxeologik yoki etnografik dalil ongli ravishda tuzilgan shartnomani tasdiqlamaydi; nazariya davlat hokimiyatining qonuniyligini asoslovchi normativ konsepsiya sifatida qimmatlidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-79",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra davlatni urug‘chilik tashkilotidan farqlovchi belgilarni ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Aholining hududiy prinsip bo‘yicha birlashtirilishi",
+    "Ommaviy hokimiyatning aholidan ajralishi",
+    "Soliqlar va yig‘imlarning joriy etilishi",
+    "Huquqning vujudga kelishi"
+   ],
+   "e": "Ma’ruza belgilarni aholining hududiy tashkil etilishidan boshlab sanaydi va davlat tomonidan o‘rnatilib, uning kuchi bilan ta’minlanadigan huquq bilan yakunlaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-02-80",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra huquq normasi tuzilmasining qismlarini mantiqiy ketma-ketlikda joylashtiring.",
+   "o": [
+    "Gipoteza",
+    "Dispozitsiya",
+    "Sanksiya"
+   ],
+   "e": "Avval qoida qanday sharoitda amal qilishi, so‘ng xulq-atvor qanday bo‘lishi kerakligi, oxirida qoida buzilsa qanday oqibat kelib chiqishi ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 1,
    "vaziyat": false,
    "sert": false
   }

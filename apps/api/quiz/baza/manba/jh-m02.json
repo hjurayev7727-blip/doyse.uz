@@ -9,7 +9,10 @@
   "O‘zbekiston Respublikasi Konstitutsiyasi, 23-modda (lex.uz/docs/6445145)",
   "S.M. Jo‘rayev. Ma’ruza matni M02: Jinoyat qonuni va uning amal qilishi (Cyber University, 2026), 4–5-bo‘limlar",
   "M.X. Rustambayev, G.B. Nurmuhammedova. Jinoyat huquqi. Umumiy va Maxsus qism: darslik (2026), II bob 2–3-§",
-  "Jinoyat huquqi 1 fan dasturi, 2-mavzu: Jinoyat qonuni va uning amal qilishi (vaqt va makon bo‘yicha amal qilish qismi)"
+  "Jinoyat huquqi 1 fan dasturi, 2-mavzu: Jinoyat qonuni va uning amal qilishi (vaqt va makon bo‘yicha amal qilish qismi)",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 1, 11–13, 32-moddalar (lex.uz/docs/-111453, amaldagi matn, 2026-dekabr; 11-moddaning 5-qismi 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun tahririda)",
+  "S.M. Jo‘rayev. Ma’ruza matni M02: Jinoyat qonuni va uning amal qilishi (Cyber University, 2026)",
+  "Jinoyat huquqi 1 fan dasturi, 2-mavzu: Jinoyat qonuni va uning amal qilishi"
  ],
  "savollar": [
   {
@@ -823,6 +826,490 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra quyidagilardan qaysi biri jinoyat qonunining belgisi hisoblanmaydi?",
+   "o": [
+    "Konstitutsiyaviy va xalqaro-huquqiy asosga egaligi",
+    "Qabul qilish subyektining yagonaligi (Oliy Majlis)",
+    "Kodeksdan tashqari alohida qonunlarning mavjudligi",
+    "Kodifikatsiyalanganligi: normalar yagona hujjatda"
+   ],
+   "c": 2,
+   "e": "Jinoyat qonuni kodifikatsiyalangan: barcha normalar Kodeksda to‘plangan, uning tashqarisida amal qiluvchi alohida jinoyat qonunlari mavjud emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-51"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Maxsus qism moddalarida gipoteza qanday ifodalanadi?",
+   "o": [
+    "Yashirin holda; mazmunan Umumiy qism normalarida ifodalangan",
+    "Ochiq holda; moddaning 1-qismida bayon etilgan",
+    "Ochiq holda; sanksiyadan oldingi alohida jumlada ko‘rsatilgan",
+    "Mavjud emas; norma dispozitsiya va sanksiyadan iborat"
+   ],
+   "c": 0,
+   "e": "Maxsus qism matnida odatda dispozitsiya va sanksiya ochiq beriladi; gipoteza vazifasini yosh, aqli rasolik va ayb haqidagi Umumiy qism qoidalari bajaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-52"
+  },
+  {
+   "tur": "test",
+   "q": "Moddada fuqaroga kasalga yordam ko‘rsatishdek faol harakat qilish majburiyati yuklangan va uni bajarmaslik jazolanadi. Ma’ruzaga ko‘ra bu norma vazifasiga ko‘ra qaysi turga kiradi?",
+   "o": [
+    "Ta’riflovchi norma",
+    "Taqiqlovchi norma",
+    "Rag‘batlantiruvchi norma",
+    "Majburlovchi norma"
+   ],
+   "c": 3,
+   "e": "Majburlovchi normalar shaxsdan faol harakat talab qiladi; taqiqlovchi normalar esa muayyan qilmishni sodir etmaslikni yuklaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-53"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Umumiy qism normalarining tuzilishi qanday xususiyatga ega?",
+   "o": [
+    "Dispozitsiya va sanksiya bilan Maxsus qism kabi tuzilgan",
+    "Odatda sanksiyasiz; tushuncha va qoidalarni belgilaydi",
+    "Gipoteza ochiq ifodalangan, qolgan unsurlar yashirin",
+    "Sanksiya ochiq, dispozitsiya esa alohida moddada beriladi"
+   ],
+   "c": 1,
+   "e": "Umumiy qism normalari ta’riflovchi yoki tartibga soluvchi bo‘lib, mustaqil jazo belgilamaydi va Maxsus qism moddalari bilan birga qo‘llanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-54"
+  },
+  {
+   "tur": "test",
+   "q": "Qurilish nazoratchisi Ibragimov Dilshod mehnat muhofazasi qoidalarini buzishga oid jinoyat moddasini tahlil qilmoqda: modda qoidalarni o‘zi sanamay, boshqa soha hujjatlariga murojaat qilishni talab etadi. Ma’ruzaga ko‘ra bu qanday dispozitsiya?",
+   "o": [
+    "Sodda dispozitsiya",
+    "Blanket dispozitsiya",
+    "Tavsiflovchi dispozitsiya",
+    "Havolali dispozitsiya"
+   ],
+   "c": 1,
+   "e": "Qilmish belgilarini aniqlash uchun sohaviy qoidalar va reglamentlarga yuborish blanket dispozitsiyaning belgisidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-55"
+  },
+  {
+   "tur": "test",
+   "q": "Deputat yordamchisi Rahimova Mohira Maxsus qism moddasi qilmish belgilarini takrorlamay, Kodeksning boshqa moddasiga yo‘llanishini aniqladi. Ma’ruzaga ko‘ra bu qanday dispozitsiya?",
+   "o": [
+    "Tavsiflovchi dispozitsiya",
+    "Blanket dispozitsiya",
+    "Sodda dispozitsiya",
+    "Havolali dispozitsiya"
+   ],
+   "c": 3,
+   "e": "Havolali dispozitsiya Kodeksning boshqa moddasi yoki qismiga yo‘llanadi, shu sababli ikkala norma birgalikda o‘qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-56"
+  },
+  {
+   "tur": "test",
+   "q": "Qonun loyihasi ekspertizasida deputat Normatova Gulchehra qilmishning belgilari batafsil sanalgan dispozitsiyani qonuniylik prinsipiga eng mos deb baholadi. Ma’ruzaga ko‘ra u qaysi dispozitsiya?",
+   "o": [
+    "Tavsiflovchi dispozitsiya",
+    "Blanket dispozitsiya",
+    "Sodda (nomlovchi) dispozitsiya",
+    "Havolali dispozitsiya"
+   ],
+   "c": 0,
+   "e": "Tavsiflovchi dispozitsiya qilmish chegaralarini aniq belgilaydi va sud ixtiyoriyligini cheklaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-57"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra sodda dispozitsiyaning asosiy kamchiligi nimada?",
+   "o": [
+    "Qilmish belgilari Kodeksning boshqa moddasiga bog‘liq bo‘lib qoladi",
+    "Qilmish belgilari boshqa sohaning hujjatiga bog‘liq bo‘lib qoladi",
+    "Qilmish mazmuni talqin va sud amaliyotiga bog‘liq bo‘lib qoladi",
+    "Qilmish mazmuni Umumiy qismisiz aniqlanmay qoladi"
+   ],
+   "c": 2,
+   "e": "Sodda dispozitsiya qilmishni faqat nomlaydi, belgilarini ochmaydi; shu bois uning chegarasi talqinga va amaliyotga tayanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-58"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Valiyev Dilmurod ko‘rayotgan moddaning sanksiyasi «3 yildan 5 yilgacha ozodlikdan mahrum qilish» deb belgilangan. Ma’ruzaga ko‘ra bu qaysi sanksiya turi?",
+   "o": [
+    "Kumulyativ sanksiya",
+    "Mutlaq muayyan sanksiya",
+    "Muqobil sanksiya",
+    "Nisbiy muayyan sanksiya"
+   ],
+   "c": 3,
+   "e": "Jazo turi ko‘rsatilib, uning eng kam va eng ko‘p chegarasi belgilangan sanksiya nisbiy muayyan deyiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-59"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Nazarova Zilola ko‘rayotgan moddaning sanksiyasida jarima, majburiy jamoat ishlari va ozodlikni cheklashdan birini tanlash imkoni berilgan. Ma’ruzaga ko‘ra bu qaysi sanksiya turi?",
+   "o": [
+    "Nisbiy muayyan sanksiya",
+    "Muqobil sanksiya",
+    "Mutlaq muayyan sanksiya",
+    "Kumulyativ sanksiya"
+   ],
+   "c": 1,
+   "e": "Bir necha jazo turidan birini tanlashga imkon beruvchi sanksiya muqobil bo‘lib, insonparvarlik prinsipi bilan bog‘liq.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-60"
+  },
+  {
+   "tur": "test",
+   "q": "Moddaning sanksiyasi asosiy jazo bilan birga muayyan huquqdan mahrum qilishni ham nazarda tutadi; uni tayinlash-tayinlamaslik masalasini sud o‘zi hal qiladi. Ma’ruzaga ko‘ra bu qo‘shimcha jazo qanday?",
+   "o": [
+    "Fakultativ qo‘shimcha jazo",
+    "Majburiy qo‘shimcha jazo",
+    "Mutlaq muayyan qo‘shimcha jazo",
+    "Muqobil asosiy jazo turi"
+   ],
+   "c": 0,
+   "e": "Kumulyativ sanksiyada qo‘shimcha jazo majburiy yoki fakultativ bo‘lishi mumkin; tayinlash sud ixtiyorida bo‘lsa — fakultativ.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-61"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra mutlaq muayyan sanksiya nima sababdan amaldagi Jinoyat kodeksida qo‘llanmaydi?",
+   "o": [
+    "Qo‘shimcha jazo tayinlashga yo‘l qo‘ymaydi",
+    "Jazo turini ko‘rsatmay, miqdorini belgilaydi",
+    "Sudga jazoni yakkalashtirish imkonini bermaydi",
+    "Jarimani ozodlikdan mahrum qilishdan ustun qo‘yadi"
+   ],
+   "c": 2,
+   "e": "Mutlaq muayyan sanksiya jazo turi va miqdorini chegarasiz belgilaydi, shu sababli jazoni individuallashtirish imkoni qolmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-62"
+  },
+  {
+   "tur": "test",
+   "q": "Hasanov Doniyor qilmishni 28-iyunda sodir etdi, 1-iyulda shu moddaning sanksiyasini og‘irlashtirgan qonun kuchga kirdi, jinoiy oqibat esa 10-iyulda yuz berdi. Moddada jinoyat harakat bajarilgan paytda tamom bo‘ladi. Qaysi qonun qo‘llanadi?",
+   "o": [
+    "Oqibat yuz bergan paytdagi (10-iyuldagi) qonun",
+    "Qilmish bajarilgan paytdagi (28-iyundagi) qonun",
+    "Qonun kuchga kirgan paytdagi (1-iyuldagi) qonun",
+    "Ish sudda ko‘rilgan paytdagi qonun"
+   ],
+   "c": 1,
+   "e": "Jinoyat harakat bajarilgan paytda tamom bo‘lsa, shu payt sodir etilgan vaqt deb topiladi; keyin kuchga kirgan og‘irlashtiruvchi qonun orqaga qaytish kuchiga ega emas.",
+   "asos": "JK 13-modda 1-qism; JK 13-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-02-63"
+  },
+  {
+   "tur": "test",
+   "q": "Rahimov Ulug‘bek yagona qasd bilan omborxonadan 3 kecha ketma-ket mahsulot olib chiqdi. 2-kechadan keyin shu o‘g‘rilik sanksiyasini og‘irlashtirgan qonun kuchga kirdi, 3-kecha ham olib chiqish davom etdi. Ma’ruzaga ko‘ra qaysi qonun qo‘llanadi?",
+   "o": [
+    "Shaxs uchun yengilroq bo‘lgan qonun",
+    "Birinchi epizod paytidagi eski qonun",
+    "Har bir epizodga o‘z paytidagi qonun alohida",
+    "Oxirgi epizoddagi amaldagi yangi qonun"
+   ],
+   "c": 3,
+   "e": "Davomli jinoyat oxirgi epizod bilan tugaydi; shaxs yangi qonun kuchga kirgach ham qilmishni ongli davom ettirgani uchun shu qonun tatbiq etiladi.",
+   "asos": "JK 13-modda 1-qism; JK 32-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-02-64"
+  },
+  {
+   "tur": "test",
+   "q": "Qilmish 2025-yil iyunda sodir etildi. Yengillashtiruvchi qonun 2025-yil oktabrda kuchga kirib, 2026-yil martda bekor qilindi va sanksiya yana og‘irlashtirildi; ish 2026-yil mayda sudda. Ma’ruzaga ko‘ra ustun nuqtayi nazar bo‘yicha qaysi qonun qo‘llanadi?",
+   "o": [
+    "2026-yil mayda amal qilayotgan qonun",
+    "2025-yil iyundagi (qilmish paytidagi) qonun",
+    "2025-yil oktabrdagi yengil oraliq qonun",
+    "Ikkala qonunning qulay qoidalari birgalikda"
+   ],
+   "c": 2,
+   "e": "Oraliq qonun — qilmish va hukm paytidagi qonunlar orasida amal qilgan yengilroq qonun; insonparvarlik prinsipidan shaxsga eng qulay qonun qo‘llanishi kelib chiqadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-65"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Rashidov Anvar aniq ishda hukm chiqarib, unda Kodeks normasi mazmunini tushuntirdi. Bu tushuntirish faqat shu ishga taalluqli. Ma’ruzaga ko‘ra u talqinning qaysi turi?",
+   "o": [
+    "Kazual sud talqini",
+    "Prinsipial sud talqini",
+    "Doktrinal talqin",
+    "Rasmiy normativ talqin"
+   ],
+   "c": 0,
+   "e": "Aniq ish bo‘yicha hukm yoki qarorda berilib, faqat shu ishga taalluqli bo‘lgan tushuntirish kazual talqin deyiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-66"
+  },
+  {
+   "tur": "test",
+   "q": "Prokuror Nazarov Jamshid javobgarlikdan ozod qilish normasini kengaytirib talqin qilib, uni shaxsga qo‘lladi. Ma’ruzaga ko‘ra bunday talqin joizmi?",
+   "o": [
+    "Joiz: ahvolni yaxshilovchi normani kengaytirish mumkin",
+    "Joiz emas: har qanday kengaytirish analogiyaga aylanadi",
+    "Joiz emas: ozod qilish normalari so‘zma-so‘z talqin qilinadi",
+    "Joiz: prokuror normani kengaytirish vakolatiga ega"
+   ],
+   "c": 0,
+   "e": "Javobgarlikni og‘irlashtiruvchi normani kengaytirish analogiyaga olib keladi; shaxs ahvolini yaxshilovchi normani kengaytirib talqin qilish esa insonparvarlik prinsipiga muvofiq.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-67"
+  },
+  {
+   "tur": "test",
+   "q": "Haydovchi Sobirov Alisher ustidan ayblov xulosasida yo‘l harakati qoidalarining qaysi bandi buzilgani ko‘rsatilmagan. Ma’ruzaga ko‘ra blanket dispozitsiyani qo‘llashda bu ayblov qanday baholanadi?",
+   "o": [
+    "Asosli: haydovchi qoidabuzarlikni umumiy tarzda tan olgan",
+    "Asosli: jinoiylikni Kodeks moddasining o‘zi belgilaydi",
+    "Asossiz: buzilgan qoida bandi ko‘rsatilishi shart",
+    "Asossiz: ayblov xulosasini sud tuzishi lozim"
+   ],
+   "c": 2,
+   "e": "Blanket dispozitsiyada avval sohaviy qoidaning aynan qaysi bandi buzilgani aniqlanadi va ayblov xulosasida ko‘rsatiladi; aks holda ayblov asossiz hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-68"
+  },
+  {
+   "tur": "test",
+   "q": "Tadqiqotchi Sultonov Akbar qonun loyihasi muhokamasi materiallari va normaning qabul qilinish sharoitiga tayanib, uning mazmunini aniqladi. Ma’ruzaga ko‘ra u talqinning qaysi usulidan foydalangan?",
+   "o": [
+    "Tizimli talqin",
+    "Mantiqiy talqin",
+    "Grammatik talqin",
+    "Tarixiy talqin"
+   ],
+   "c": 3,
+   "e": "Normaning qabul qilinish sharoiti, loyiha muhokamasi va institut rivojlanishini o‘rganish tarixiy talqinning mazmunidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-69"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Kodeksga yangi modda kiritilganda tizim buzilmasligi uchun qanday raqamlash usuli qo‘llanadi?",
+   "o": [
+    "Keyingi moddalar tartib bo‘yicha qayta raqamlanadi",
+    "Oldingi raqamga kichik indeks qo‘shiladi (masalan, 45-1)",
+    "Yangi modda Kodeks oxiriga keyingi raqam bilan qo‘shiladi",
+    "Yangi modda harfli belgi bilan raqamlanadi (45-a)"
+   ],
+   "c": 1,
+   "e": "Kichik indeksli raqamlash (41-1, 45-1, 48-1, 57-2, 66-1) tizimni buzmaydi; bunday modda mustaqil norma bo‘lib, havolada indeks ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-70"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra doktrinal talqin majburiy kuchga ega emas, ammo qonunchilikni takomillashtirish va huquqni qo‘llash amaliyotini shakllantirishga ta’sir ko‘rsatadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Olimlar va sharhlovchilar beradigan ilmiy talqin rasmiy majburiyatga ega bo‘lmasa-da, amaliyot va qonun ijodkorligiga ta’sir qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-71"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra jinoyat qonuni kuchini faqat bevosita bekor qilinishi orqali yo‘qotadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun bevosita bekor qilinishidan tashqari, yangi qonun bilan almashtirilishi yoki amal qilish muddatining tugashi bilan ham kuchini yo‘qotadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-72"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra tizimli talqinda Maxsus qism moddasi Umumiy qism qoidalari bilan birgalikda o‘qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Norma Kodeksning boshqa normalari bilan bog‘liqlikda tahlil qilinadi; jinoyat tushunchasi, ayb shakllari va ishtirokchilik qoidalari Maxsus qismni to‘ldiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-73"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra Maxsus qism moddalarining 2-qismi va undan keyingi qismlarida, qoida tariqasida, yengillashtiruvchi belgilar nazarda tutiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Keyingi qismlarda, odatda, malakalovchi (og‘irlashtiruvchi) belgilar va ular uchun kuchaytirilgan sanksiya beriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-74"
+  },
+  {
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra qonunni qabul qilgan organning o‘zi tomonidan beriladigan rasmiy tushuntirish ___ talqin deb ataladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "autentik",
+   "len": 8,
+   "e": "Legal talqinning eng yuqori shakli qonunni qabul qilgan organning o‘z tushuntirishidir; u majburiy kuchga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-75"
+  },
+  {
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra norma matnini so‘zlarning leksik ma’nosi, gap tuzilishi va tinish belgilari asosida tahlil qilish ___ talqin deyiladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "grammatik",
+   "len": 9,
+   "e": "Jinoyat huquqida grammatik talqin birlamchi: qilmish chegarasi qonun matni bilan belgilanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-76"
+  },
+  {
+   "tur": "sl",
+   "q": "Talaba Qodirova Zilola dispozitsiya turlarini jadvalga solmoqda va har bir tur uchun alohida ustun ochmoqchi. Ma’ruzaga ko‘ra unga nechta ustun kerak bo‘ladi?",
+   "v": 4,
+   "mn": 2,
+   "mx": 8,
+   "tol": 0,
+   "e": "Dispozitsiyaning sodda, tavsiflovchi, blanket va havolali turlari farqlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-02-77"
+  },
+  {
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra jinoyat qonunining nechta o‘ziga xos belgisi ajratib ko‘rsatiladi?",
+   "v": 6,
+   "mn": 2,
+   "mx": 10,
+   "tol": 0,
+   "e": "Belgilar: qabul qilish subyektining yagonaligi, normativ tavsif, kodifikatsiyalanganlik, ikki qismli tuzilma, davlat majburlovining kuchliligi, konstitutsiyaviy va xalqaro-huquqiy asos.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-78"
+  },
+  {
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra jinoyat qonunini talqin qilishda usullar amaliyotda qanday ketma-ketlikda qo‘llanadi?",
+   "o": [
+    "Norma matnini grammatik jihatdan tahlil qilish",
+    "Normani Umumiy qism qoidalari va qo‘shni tarkiblar bilan tizimli bog‘lash",
+    "Normaning maqsadiga va Plenum tushuntirishlariga murojaat qilish"
+   ],
+   "e": "Shubha qolsagina maqsadga murojaat qilinadi; matnni chetlab o‘tib, darhol qonun chiqaruvchining maqsadidan boshlash subyektivizmga olib keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-02-79"
+  },
+  {
+   "tur": "tr",
+   "q": "JK 11-moddasining qismlari mazmunini Kodeksdagi tartibda joylashtiring.",
+   "o": [
+    "O‘zbekiston hududida jinoyat sodir etgan shaxsning javobgarligi",
+    "Qilmish O‘zbekiston hududida sodir etilgan deb topiladigan holatlar",
+    "O‘zbekiston bayrog‘i ostidagi yoki portida ro‘yxatga olingan kemada sodir etilgan jinoyat",
+    "Chet el fuqarolarining javobgarligini xalqaro huquq normalari bo‘yicha hal qilish",
+    "Maxsus huquqiy rejimli hududda jinoiy javobgarlik o‘rniga boshqa choralar qo‘llanishi"
+   ],
+   "e": "Modda hududiylik qoidasidan boshlanib, jinoyat joyi mezonlari, kema qoidasi va xalqaro huquqqa havola orqali davom etadi, 2026-yilda kiritilgan 5-qism bilan yakunlanadi.",
+   "asos": "JK 11-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-02-80"
   }
  ],
  "kazuslar": [

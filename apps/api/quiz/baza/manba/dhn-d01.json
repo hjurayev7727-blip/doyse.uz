@@ -9,7 +9,9 @@
   "Ma’ruza M01, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 1-bob «Davlat va huquq nazariyasiga kirish» (1.1–1.6)",
   "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 7, 10, 11, 12, 13, 15, 136, 138-moddalar (lex.uz, 2026-dekabr; 15-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun tahririda), https://lex.uz/docs/6445145",
-  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (O‘RQ-682, 20.04.2021), 18, 41, 43-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/5378966"
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (O‘RQ-682, 20.04.2021), 18, 41, 43-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/5378966",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 2, 7, 10, 12, 14, 15, 138-moddalar (lex.uz, 2026-dekabr; 15-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun tahririda), https://lex.uz/docs/6445145",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (O‘RQ-682, 20.04.2021), 4, 7, 9, 18-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/5378966"
  ],
  "savollar": [
   {
@@ -814,6 +816,489 @@
     "O‘zbekistonda mafkuraviy cheklovlardan xalos bo‘lish"
    ],
    "e": "Qadimda bu bilimlar falsafa doirasida shakllangan, XIX asrda bo‘lajak yuristga barcha sohalar haqida umumiy tasavvur beruvchi kurs paydo bo‘lgan, keyin fan nazariy tahlilga o‘tgan, mustaqillik yillarida esa turli yondashuvlarni erkin qiyoslash imkoniyati yuzaga kelgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-51",
+   "tur": "test",
+   "q": "Konstitutsiyaning 1-moddasiga ko‘ra O‘zbekistonning davlat sifatidagi quyidagi belgilaridan qaysi biri shu moddada ko‘rsatilmagan?",
+   "o": [
+    "Unitar (yagona) davlat",
+    "Suveren, demokratik davlat",
+    "Ijtimoiy va dunyoviy davlat",
+    "Huquqiy va ijtimoiy davlat"
+   ],
+   "c": 0,
+   "e": "Moddada boshqaruvning respublika shakliga ega suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat belgilari sanalgan; unitar tuzilish ko‘rsatilmagan.",
+   "asos": "Konstitutsiya 1-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-52",
+   "tur": "test",
+   "q": "Bir guruh shaxslar Konstitutsiyada nazarda tutilmagan tartibda davlat hokimiyati vakolatlarini o‘zlashtirib, hokimiyat organi faoliyatini to‘xtatib qo‘ydi. Konstitutsiya bu harakatlarga qanday baho beradi?",
+   "o": [
+    "Faqat siyosiy mas’uliyat keltiradi, huquqiy oqibati yo‘q",
+    "Konstitutsiyaga xilof, javobgarlikka tortish asosi",
+    "Xalq nomidan qilingan bo‘lsa, qonuniy hisoblanadi",
+    "Partiya qarori bilan tasdiqlansa, qonuniy bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Hokimiyat vakolatlarini Konstitutsiyada nazarda tutilmagan tartibda o‘zlashtirish yoki organlar faoliyatini to‘xtatish Konstitutsiyaga xilof bo‘lib, javobgarlikka tortish uchun asos bo‘ladi.",
+   "asos": "Konstitutsiya 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-53",
+   "tur": "test",
+   "q": "Siyosiy partiya rahbari Ahmedov «xalq nomidan» qonun loyihasini bekor qilingan deb e’lon qildi. Konstitutsiyaga ko‘ra partiya xalq nomidan shunday ish olib bora oladimi?",
+   "o": [
+    "Ha: partiya xalq manfaatlarini ifodalasa, bu mumkin",
+    "Ha: a’zolarining ko‘pchiligi ovoz bersa, bu mumkin",
+    "Yo‘q: xalq nomidan Oliy Majlis va Prezident yuritadi",
+    "Yo‘q: xalq nomidan Prezident va hukumat ish yuritadi"
+   ],
+   "c": 2,
+   "e": "Xalq nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin; siyosiy partiya, jamoat birlashmasi yoki alohida shaxs bunga haqli emas.",
+   "asos": "Konstitutsiya 10-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-54",
+   "tur": "test",
+   "q": "Deputat Rahimov biror mafkurani davlat mafkurasi sifatida o‘rnatishni taklif qildi. Konstitutsiyaga ko‘ra bunday taklif qanday baholanadi?",
+   "o": [
+    "Prezident farmoni bilan o‘rnatilsa, bu mumkin bo‘ladi",
+    "Oliy Majlis ko‘pchilik ovozi bilan o‘rnatsa, mumkin",
+    "Milliy qadriyatlarga asoslansa, mumkin bo‘ladi",
+    "Mumkin emas: bunday mafkura o‘rnatish taqiqlangan"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya mafkuralar xilma-xilligi asosida jamiyat hayotini ko‘rsatadi va hech bir mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emasligini belgilaydi.",
+   "asos": "Konstitutsiya 12-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-55",
+   "tur": "test",
+   "q": "Fuqaro Qosimov sudda huquqini himoya qilishda, tegishli batafsil qonun bo‘lmagani uchun, to‘g‘ridan-to‘g‘ri Konstitutsiya normasiga tayandi. Konstitutsiya bunga imkon beradimi?",
+   "o": [
+    "Yo‘q: sudda faqat qonun normalari qo‘llanadi",
+    "Ha: bunga faqat Konstitutsiyaviy sudda yo‘l qo‘yiladi",
+    "Ha: Konstitutsiya to‘g‘ridan-to‘g‘ri amal qiladi",
+    "Yo‘q: Konstitutsiya normasi qonun orqali amal qiladi"
+   ],
+   "c": 2,
+   "e": "Konstitutsiya mamlakat hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi.",
+   "asos": "Konstitutsiya 15-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-56",
+   "tur": "test",
+   "q": "Vazirlikning kechroq qabul qilingan buyrug‘i Vazirlar Mahkamasining oldinroq qabul qilingan qaroriga zid chiqdi. Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra qaysi hujjat qo‘llaniladi?",
+   "o": [
+    "Kuchi yuqori Vazirlar Mahkamasi qarori",
+    "Kechroq qabul qilingan vazirlik buyrug‘i",
+    "Aniq masalani batafsil tartibga solgan hujjat",
+    "Sud o‘zi tanlagan hujjatlardan biri"
+   ],
+   "c": 0,
+   "e": "Hujjatlar o‘rtasida tafovut bo‘lsa, yuridik kuchi yuqoriroq hujjat qo‘llanadi; «keyingi hujjat» qoidasi faqat teng kuchli hujjatlarga taalluqli.",
+   "asos": "NHH to‘g‘risidagi qonun 18-modda 2–4-qismlar",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-57",
+   "tur": "test",
+   "q": "Sog‘liqni saqlash sohasini tartibga solish bo‘yicha maxsus vakolat faqat A vazirligida bor. A va B vazirliklari bir xil maqomda; ularning hujjatlari zid. Qaysi hujjat yuqoriroq kuchga ega?",
+   "o": [
+    "Keyinroq qabul qilingan hujjat",
+    "Maxsus vakolatga ega A vazirligi hujjati",
+    "Oldinroq qabul qilingan hujjat",
+    "Hujjatlarning ikkalasi teng kuchda bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Teng kuchli hujjatlarda odatda keyingisi qo‘llanadi, ammo sohani tartibga solish bo‘yicha maxsus vakolatli vazirlik yoki idora hujjati bir xil maqomdagi boshqa idora hujjatidan yuqori kuchga ega.",
+   "asos": "NHH to‘g‘risidagi qonun 18-modda 4–5-qismlar",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-58",
+   "tur": "test",
+   "q": "Fuqaro Nazarov bilan davlat organi munosabatlarida qonunchilikdagi noaniqlik yuzaga keldi. Qonunga ko‘ra bu noaniqlik qanday talqin etiladi?",
+   "o": [
+    "Davlat organi foydasiga talqin qilinadi",
+    "Byudjet manfaatlari ustuvorligida",
+    "Sudning ixtiyoriy mulohazasiga ko‘ra",
+    "Inson foydasiga talqin qilinadi"
+   ],
+   "c": 3,
+   "e": "Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyat va noaniqliklar inson foydasiga talqin etiladi.",
+   "asos": "NHH to‘g‘risidagi qonun 18-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-59",
+   "tur": "test",
+   "q": "Quyidagi hujjatlardan qaysi biri qonunosti hujjati hisoblanadi?",
+   "o": [
+    "Vazirlar Mahkamasining qarori",
+    "Oliy Majlis palatasining qarori",
+    "Konstitutsiyaviy qonun",
+    "Oliy Majlis qabul qilgan qonun"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya, qonunlar va Oliy Majlis palatalarining qarorlari qonun hujjatlari, Prezident farmonlari va qarorlari hamda Vazirlar Mahkamasi qarorlari esa qonunosti hujjatlaridir.",
+   "asos": "NHH to‘g‘risidagi qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-60",
+   "tur": "test",
+   "q": "Qonunlar kim tomonidan yoki qanday yo‘l bilan qabul qilinadi?",
+   "o": [
+    "Prezident farmonlari tarzida, Oliy Majlis kelishuvisiz",
+    "Oliy Majlis tomonidan yoki referendum yo‘li bilan",
+    "Vazirlar Mahkamasi qarori bilan, ijroiya tartibida",
+    "Oliy sud plenumi qarori tarzida, umumiy tartibda"
+   ],
+   "c": 1,
+   "e": "Qonunlar eng muhim va barqaror ijtimoiy munosabatlarni tartibga soladi hamda Oliy Majlis tomonidan yoki referendum o‘tkazish yo‘li bilan qabul qilinadi.",
+   "asos": "NHH to‘g‘risidagi qonun 9-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-61",
+   "tur": "test",
+   "q": "Tuman hokimligi sudning qonuniy kuchga kirgan qarorini «bu qaror hokimlikka taalluqli emas» deb bajarmadi. Konstitutsiyaga ko‘ra bunday xatti-harakat qanday baholanadi?",
+   "o": [
+    "Asosli: ijro etuvchi hokimiyat sud hujjatiga bo‘ysunmaydi",
+    "Asosli: hokimlik o‘z vakolati doirasida qaror qabul qiladi",
+    "Asossiz: sud hujjati faqat nizo taraflari uchun majburiy",
+    "Asossiz: sud hujjatlari barcha organlar uchun majburiy"
+   ],
+   "c": 3,
+   "e": "Sud hokimiyatining hujjatlari barcha davlat organlari, tashkilotlar, mansabdor shaxslar va fuqarolar uchun majburiy bo‘lib, ularni bajarmaslik asossizdir.",
+   "asos": "Konstitutsiya 138-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-62",
+   "tur": "test",
+   "q": "Tadqiqotchi huquq normasining matnini o‘zgarmas, «qotirilgan» holda, boshqa hodisalar bilan aloqalaridan ajratib tahlil qildi. Ma’ruzaga ko‘ra bu qaysi yondashuvga mos keladi?",
+   "o": [
+    "Dialektik metodga",
+    "Sinergetik yondashuvga",
+    "Metafizik yondashuvga",
+    "Aksiologik yondashuvga"
+   ],
+   "c": 2,
+   "e": "Metafizik yondashuv hodisani nisbatan barqaror, o‘zgarmas holatda va aloqalaridan ajratib o‘rganadi; dialektika esa harakat va aloqadorlikka tayanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-63",
+   "tur": "test",
+   "q": "Olim Ro‘ziyev yuzlab alohida sud qarorini o‘rganib, ulardan umumiy qoida chiqardi. Ma’ruzaga ko‘ra bu qaysi umumilmiy metodga mos keladi?",
+   "o": [
+    "Induksiyaga",
+    "Deduksiyaga",
+    "Analogiyaga",
+    "Abstraksiyalashga"
+   ],
+   "c": 0,
+   "e": "Induksiya yakka faktlardan umumiy xulosaga borishdir; deduksiya esa umumiy qoidadan yakka holatga o‘tadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-64",
+   "tur": "test",
+   "q": "Tadqiqotchi Sodiqova Malika korrupsiyani faqat huquqiy emas, iqtisodiy, siyosiy, madaniy va axloqiy omillar bilan bog‘liqlikda o‘rgandi. Ma’ruzaga ko‘ra u qaysi prinsipga amal qilgan?",
+   "o": [
+    "Tarixiylik (tarixiy baholash) prinsipiga",
+    "Kompleks yondashuv prinsipiga",
+    "Obyektivlik (xolislik) prinsipiga",
+    "Plyuralizm (turli qarashlar) prinsipiga"
+   ],
+   "c": 1,
+   "e": "Kompleks yondashuv huquqiy hodisani iqtisodiy, siyosiy, madaniy va axloqiy omillar bilan bog‘liqlikda ko‘rishni anglatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-65",
+   "tur": "test",
+   "q": "Tadqiqotchi «davlat va huquq nima, ular qanday mavjud, mohiyati nimada?» degan savollarga javob izlamoqda. Ma’ruzaga ko‘ra u fanning qaysi funksiyasini amalga oshiradi?",
+   "o": [
+    "Evristik funksiyani",
+    "Prognostik funksiyani",
+    "Ontologik funksiyani",
+    "Mafkuraviy funksiyani"
+   ],
+   "c": 2,
+   "e": "Ontologik funksiya davlat va huquqning borlig‘i va mohiyatini aniqlashga qaratilgan, ya’ni ular nima va qanday mavjud ekanini tushuntiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-66",
+   "tur": "test",
+   "q": "Ilmiy markaz parlament qo‘mitasiga qonun loyihasi bo‘yicha ilmiy xulosa berdi va huquqni sharhlash bo‘yicha tavsiyalar ishlab chiqdi. Ma’ruzaga ko‘ra bu fanning qaysi funksiyasi?",
+   "o": [
+    "Metodologik funksiya",
+    "Mafkuraviy funksiya",
+    "Evristik funksiya",
+    "Amaliy-tashkiliy funksiya"
+   ],
+   "c": 3,
+   "e": "Amaliy-tashkiliy funksiya qonun ijodkorligi va huquqni qo‘llash amaliyotini ilmiy asoslash, loyihalarga xulosa berish hamda sharhlash bo‘yicha tavsiyalar ishlab chiqishni o‘z ichiga oladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra davlat va huquq nazariyasi huquqiy ong va huquqiy xulq-atvorni tushunish kalitini qaysi fandan oladi?",
+   "o": [
+    "Psixologiya fanidan",
+    "Mantiq fanidan",
+    "Siyosatshunoslikdan",
+    "Sotsiologiya fanidan"
+   ],
+   "c": 0,
+   "e": "Ma’ruzada mantiq yuridik tafakkurning shakliy asosini, psixologiya huquqiy ong va xulq-atvorni tushunish kalitini, tarix esa davlat va huquq institutlarining genezisini ta’minlashi aytilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-68",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Gay, Ulpian va Papinian kabi Rim huquqshunoslari qaysi an’anani boshlab bergan?",
+   "o": [
+    "Davlat shakllari tasnifini ishlab chiqishni",
+    "Huquqni ommaviy va xususiy huquqqa ajratishni",
+    "Ideal davlat tuzilishini tavsiflovchi asar yozishni",
+    "Hukmdorning qonunga bo‘ysunishi g‘oyasini"
+   ],
+   "c": 1,
+   "e": "Rim huquqshunoslari huquqni ommaviy va xususiy huquqqa ajratish hamda yuridik tushunchalarni aniq ta’riflash an’anasini boshlagan; davlat shakllari tasnifi Aflotun va Arastuga tegishli.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagi metodlardan qaysi biri sof yuridik (xususiy-huquqiy) metodlar guruhiga kiradi?",
+   "o": [
+    "Matematik metodlar tizimi",
+    "Psixologik metodlar tizimi",
+    "Kibernetik metodlar tizimi",
+    "Huquqiy eksperiment metodi"
+   ],
+   "c": 3,
+   "e": "Sof yuridik metodlarga formal-yuridik, qiyosiy-huquqiy, huquqiy modellashtirish va huquqiy eksperiment kiradi; matematik, psixologik va kibernetik metodlar boshqa fanlardan o‘zlashtirilgan maxsus metodlardir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-70",
+   "tur": "test",
+   "q": "Konstitutsiyaning 14-moddasiga ko‘ra davlat o‘z faoliyatini qaysi prinsiplar asosida amalga oshiradi?",
+   "o": [
+    "Qonuniylik, ommaviylik va markazlashuv",
+    "Ijtimoiy adolat, oshkoralik va ilmiylik",
+    "Qonuniylik, ijtimoiy adolat va birdamlik",
+    "Konstitutsiyaviylik, qonuniylik va barqarorlik"
+   ],
+   "c": 2,
+   "e": "Davlat inson farovonligini va jamiyatning barqaror rivojlanishini ta’minlash maqsadida qonuniylik, ijtimoiy adolat va birdamlik prinsiplariga tayanadi.",
+   "asos": "Konstitutsiya 14-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-71",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra fanning obyekti uning predmetidan torroq bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Obyekt kengroq bo‘lib, bir necha fan uchun umumiy bo‘lishi mumkin; predmet esa obyektning aynan shu fan o‘rganadigan qirrasi sifatida torroqdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-72",
+   "tur": "tf",
+   "q": "Fuqarolar referendum yo‘li bilan normativ-huquqiy hujjatlar qabul qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun fuqarolarga referendum o‘tkazish yo‘li bilan normativ-huquqiy hujjat qabul qilish imkonini beradi.",
+   "asos": "NHH to‘g‘risidagi qonun 4-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-73",
+   "tur": "tf",
+   "q": "Vazirlar Mahkamasining qarorlari qonun hujjatlari qatoriga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun hujjatlariga Konstitutsiya, qonunlar va Oliy Majlis palatalarining qarorlari kiradi, Vazirlar Mahkamasi qarorlari esa qonunosti hujjatlaridir.",
+   "asos": "NHH to‘g‘risidagi qonun 7-modda 2–3-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-74",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra mantiq yuridik tafakkurning shakliy asosini ta’minlaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Mantiq yuridik tafakkurning shakliy asosini beradi, psixologiya va tarix esa boshqa jihatlarda yordam beradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-75",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra siyosiy partiya Oliy Majlis bilan birga xalq nomidan ish olib borishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Xalq nomidan faqat u saylagan Oliy Majlis va Prezident ish olib boradi; siyosiy partiya bunga haqli emas.",
+   "asos": "Konstitutsiya 10-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-76",
+   "tur": "sl",
+   "q": "Konstitutsiyaning yangi tahriri umumxalq referendumida qaysi yilda qabul qilingan?",
+   "v": 2023,
+   "mn": 1990,
+   "mx": 2030,
+   "tol": 0,
+   "e": "Yangi tahrirdagi Konstitutsiya 2023-yil 30-aprelda o‘tkazilgan umumxalq referendumida qabul qilingan.",
+   "asos": "Konstitutsiya matni (2023-yil 30-aprel)",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-77",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra davlat va huquq nazariyasi mustaqil o‘quv va ilmiy fan sifatida nechanchi asrda shakllangan?",
+   "v": 19,
+   "mn": 1,
+   "mx": 21,
+   "tol": 0,
+   "e": "Fan XIX asrda yuridik ta’limning universitetlarda tizimli tashkil etilishi bilan shakllanib, dastlab «huquq ensiklopediyasi» nomi bilan o‘qitilgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-01-78",
+   "tur": "yoz",
+   "q": "Konstitutsiyaning 1-moddasiga ko‘ra O‘zbekiston boshqaruvning «___» shakliga ega bo‘lgan davlat. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "respublika",
+   "len": 10,
+   "e": "Moddada O‘zbekiston boshqaruvning respublika shakliga ega suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat deb belgilangan.",
+   "asos": "Konstitutsiya 1-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-79",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra hech bir mafkura «___» mafkurasi sifatida o‘rnatilishi mumkin emas. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "davlat",
+   "len": 6,
+   "e": "Konstitutsiya mafkuralar xilma-xilligini e’tirof etib, hech qaysi mafkurani davlat mafkurasi sifatida o‘rnatishni taqiqlaydi.",
+   "asos": "Konstitutsiya 12-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-01-80",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra deduksiya yordamida huquqiy xulosa chiqarish bosqichlarini tartiblang.",
+   "o": [
+    "Umumiy huquq normasi (katta muqaddima) aniqlanadi",
+    "Aniq hayotiy holat (kichik muqaddima) o‘rganiladi",
+    "Holat normaga solishtiriladi",
+    "Huquqiy xulosa chiqariladi"
+   ],
+   "e": "Yurist avval umumiy normani aniqlaydi, so‘ng aniq hayotiy holatni o‘rganadi, ularni solishtiradi va huquqiy xulosaga keladi.",
    "asos": "",
    "daraja": 2,
    "vaziyat": false,

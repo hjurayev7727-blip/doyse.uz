@@ -816,6 +816,491 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "fh1-14-51",
+   "tur": "test",
+   "q": "Xaridor Tursunov Akbar sotuvchi topshirgan tovarni qabul qilib olishi shart. Qaysi holatda u tovarni qabul qilmasligi mumkin?",
+   "o": [
+    "Tovarni qabul qilish uchun transport sarfi kutilganidan ancha oshib ketsa",
+    "Tovar sotuvchi omborida emas, boshqa joyda topshirilsa",
+    "Almashtirishni talab qilish yoki shartnomani rad etishga haqli bo‘lsa",
+    "Xaridor tovarga bo‘lgan ehtiyojini yo‘qotgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Sotib oluvchi sotuvchi topshirgan tovarni qabul qilib olishi shart, u tovarni almashtirib berishni talab qilish yoki oldi-sotdi shartnomasini bajarishni rad etishga haqli bo‘lgan hollar bundan mustasno.",
+   "asos": "FK 417-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-52",
+   "tur": "test",
+   "q": "Shartnomada tovar haqini to‘lash muddati belgilanmagan, qonundan ham bunday muddat kelib chiqmaydi. «Atlas Tex» MChJ tovarni oldi. Haqni qachon to‘lashi lozim?",
+   "o": [
+    "Tovar yoki hujjatlari berilgach, kechiktirmasdan",
+    "Tovar berilganidan keyin 30 kun o‘tgach, bir yo‘la",
+    "Tovar berilgan oydan keyingi oyning birinchi kunigacha",
+    "Sotuvchining yozma talabi kelib tushgandan keyin 10 kun ichida"
+   ],
+   "c": 0,
+   "e": "Qonun yoki shartnomadan tovar bahosini muayyan muddatda to‘lash majburiyati kelib chiqmasa, sotib oluvchi uni sotuvchi tovarni yoki tovarni tasarruf qilish hujjatlarini berganidan so‘ng kechiktirmasdan to‘lashi lozim.",
+   "asos": "FK 419-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-53",
+   "tur": "test",
+   "q": "Shartnomada tovar haqini bo‘lib-bo‘lib to‘lash nazarda tutilmagan. «Sam Elektr» MChJ topshirilgan 10 ta stanokni oldi. U qancha haq to‘lashi lozim?",
+   "o": [
+    "Stanoklar bahosining yarmini, qolganini keyingi oy",
+    "Stanoklar bahosining 15 foizini oldindan, qolganini keyin",
+    "Birinchi 5 ta stanok bahosini, qolganini topshirilgach",
+    "Topshirilgan stanoklarning to‘liq bahosi miqdorida"
+   ],
+   "c": 3,
+   "e": "Oldi-sotdi shartnomasida tovar haqini bo‘lib-bo‘lib to‘lash nazarda tutilmagan bo‘lsa, sotib oluvchi sotuvchiga topshirilgan tovarning to‘liq bahosi miqdorida haq to‘lashi lozim.",
+   "asos": "FK 419-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-54",
+   "tur": "test",
+   "q": "Qonunda belgilangan neustoyka (qonuniy neustoyka) taraflar kelishuvi bilan oshirilgan edi. Qarzdor «Zarbdor» MChJ shu holatni neustoykani kamaytirish asosi sifatida keltirmoqda. Sud qanday baholaydi?",
+   "o": [
+    "Oshirilgani kamaytirish uchun yetarli asos hisoblanadi",
+    "Kelishuv bilan oshirilgani o‘z-o‘zidan kamaytirish asosi emas",
+    "Oshirilgani kreditor rozi bo‘lgandagina kamaytirish asosi hisoblanadi",
+    "Oshirish haqidagi kelishuv haqiqiy emas deb topiladi"
+   ],
+   "c": 1,
+   "e": "Qonuniy neustoyka miqdorining taraflar kelishuvi bilan oshirilishi o‘z-o‘zidan undirilayotgan neustoykani kamaytirishga asos bo‘la olmaydi (FK 263-modda 2-qism).",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 4-band; FK 263-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-55",
+   "tur": "test",
+   "q": "Shartnomada tovar haqi topshirilgandan keyin 30 kun ichida to‘lanishi kelishilgan (nasiya). Sotuvchi «Baxt Plast» MChJ tovarni topshirmadi. Xaridor nimaga haqli?",
+   "o": [
+    "Haqni belgilangan muddatda to‘lab, so‘ng zarar undirishga",
+    "To‘lovni to‘xtatib turishga yoki bosh tortib, zarar undirishga",
+    "Haqni oldindan to‘lab, tovar topshirilishini sud orqali talab qilishga",
+    "Tovar topshirilmaguncha unga foiz to‘lab turishga"
+   ],
+   "c": 1,
+   "e": "Sotuvchi nasiyaga sotilgan tovarni topshirish majburiyatini bajarmasa, FK 256-moddasidagi muqobil bajarish qoidalari qo‘llanadi: xaridor o‘z majburiyatini bajarmay turishi yoki bosh tortib, zararni undirishi mumkin.",
+   "asos": "FK 421-modda; FK 256-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-56",
+   "tur": "test",
+   "q": "Sotuvchi «Beruniy Don» MChJ tovarni nasiyaga topshirdi, xaridor «Orzu Non» MChJ muddatida haq to‘lamadi. Sotuvchi nimani talab qilishga haqli?",
+   "o": [
+    "Tovar haqining 2 baravarini jarima sifatida undirishni",
+    "Shartnomani o‘z-o‘zidan bekor deb hisoblashni",
+    "Tovar haqini, qaytarishni emas, 1 yillik muddatda",
+    "Tovar haqini yoki haqi to‘lanmagan tovarni qaytarishni"
+   ],
+   "c": 3,
+   "e": "Tovarni olgan sotib oluvchi haqini to‘lash majburiyatini bajarmasa, sotuvchi topshirilgan tovar haqini to‘lashni yoki haqi to‘lanmagan tovarni qaytarib berishni talab qilishga haqli.",
+   "asos": "FK 421-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-57",
+   "tur": "test",
+   "q": "Nasiya shartnomasida «xaridor tovar topshirilgan kundan boshlab tovar bahosiga teng summaga foiz to‘laydi» deyilgan. Bunday shartga yo‘l qo‘yiladimi?",
+   "o": [
+    "Ha, shartnomada shunday majburiyat nazarda tutilishi mumkin",
+    "Yo‘q, nasiyada foiz nasiya muddati o‘tgach hisoblana boshlaydi",
+    "Ha, ammo foiz stavkasini keyinchalik sud belgilaydi",
+    "Yo‘q, nasiyaga sotuvda foiz olish qonun bilan taqiqlangan"
+   ],
+   "c": 0,
+   "e": "Oldi-sotdi shartnomasida sotib oluvchining tovar topshirilgan kundan boshlab tovar bahosiga teng summa uchun foiz to‘lash majburiyati nazarda tutilishi mumkin.",
+   "asos": "FK 421-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-58",
+   "tur": "test",
+   "q": "«Fayz Savdo» MChJ tovarni 1-martda nasiyaga sotdi, haqi 31-martda to‘lanadi. 15-martda tovar narxi oshdi. Boshqacha kelishuv yo‘q. Xaridor qaysi narxda to‘laydi?",
+   "o": [
+    "To‘lov kuni 31-martdagi oshgan narxda",
+    "1 va 31-mart narxlarining o‘rtachasida",
+    "Tovar sotilgan 1-martdagi narxda",
+    "Sotuvchi belgilagan yangi narxda"
+   ],
+   "c": 2,
+   "e": "Qonunchilik yoki shartnomada boshqacha tartib bo‘lmasa, tovarni nasiyaga sotish u sotilgan kundagi narxlarda amalga oshiriladi.",
+   "asos": "FK 421-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-59",
+   "tur": "test",
+   "q": "«Sam Plast» MChJ mahsulotni yetkazdi; xaridor «Navoiy Sanoat» MChJ qonun yoki shartnomada belgilangan asoslarsiz tovarni qabul qilmadi. Yetkazib beruvchi nimani talab qilishga haqli?",
+   "o": [
+    "Xaridordan tovarni qaytarib olib, haqini to‘lamaslikni",
+    "Xaridordan tovar bahosining yarmini to‘lashni",
+    "Tovarni sud orqali xaridorga topshirishni",
+    "Xaridordan tovarning to‘liq haqini to‘lashni"
+   ],
+   "c": 3,
+   "e": "Sotib oluvchi qonunchilikda yoki shartnomada belgilangan asoslarsiz tovarni qabul qilmagan yoki rad etgan bo‘lsa, mahsulot yetkazib beruvchi unga tovar haqini to‘lashni talab qilishga haqli.",
+   "asos": "FK 447-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-60",
+   "tur": "test",
+   "q": "Qarz shartnomasida foizlar miqdori belgilangan, qonunda boshqacha tartib yo‘q. Qarz beruvchi Mirzayeva Dilfuza qarz oluvchidan nimani talab qilishga haqli?",
+   "o": [
+    "Qarz summasiga shartnomadagi miqdorda foiz olishni",
+    "Foizni bank hisob stavkasining yarmi bo‘yicha olishni",
+    "Foizlarni sud tartibida belgilangan miqdorda olishni",
+    "Foizsiz qaytarishni, chunki qarz shartnomasi bepul bo‘ladi"
+   ],
+   "c": 0,
+   "e": "Qonunda yoki qarz shartnomasida boshqacha tartib bo‘lmasa, qarz beruvchi qarz oluvchidan qarz summasiga shartnomada belgilangan miqdorda va tartibda foizlar olish huquqiga ega.",
+   "asos": "FK 734-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-61",
+   "tur": "test",
+   "q": "Foizli qarz shartnomasida foizlarni to‘lash tartibi va muddatlari ko‘rsatilmagan; asosiy qarz 4 ta teng qismda qaytarilishi kelishilgan. Foizlar qanday to‘lanadi?",
+   "o": [
+    "Qarz to‘liq qaytarilgandan keyin, foizlarning hammasi bir yo‘la to‘lanadi",
+    "Asosiy qarzni qaytarish uchun belgilangan tartib va muddatlarda",
+    "Har oyning birinchi kunida, oldindan avans tarzida",
+    "Qarz beruvchi talab qilgandan keyingi 7 kun ichida"
+   ],
+   "c": 1,
+   "e": "Foizlarni to‘lash tartibi va muddatlari shartnomada belgilanmagan bo‘lsa, ular asosiy qarzni qaytarish uchun nazarda tutilgan tartibda va muddatlarda to‘lanadi.",
+   "asos": "FK 734-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-62",
+   "tur": "test",
+   "q": "Pardayev Sanjar foizsiz qarz oldi; qaytarish muddati kelmagan, ammo mablag‘i paydo bo‘ldi. Sanjar qarzni muddatidan oldin qaytara oladimi?",
+   "o": [
+    "Yo‘q, qarz beruvchi roziligisiz muddatidan oldin qaytarilmaydi",
+    "Ha, lekin qarz beruvchiga qo‘shimcha haq to‘lagan holda",
+    "Ha, foizsiz qarz muddatidan oldin qaytarilishi mumkin",
+    "Yo‘q, muddati kelguncha qaytarish qonun bilan taqiqlanadi"
+   ],
+   "c": 2,
+   "e": "Foizsiz qarz summasi qarz oluvchi tomonidan muddatidan oldin qaytarilishi mumkin.",
+   "asos": "FK 735-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-63",
+   "tur": "test",
+   "q": "Qarz shartnomasida qarz 6 ta teng qismda qaytarilishi kelishilgan. Qarz oluvchi «Gul Don» MChJ 3-qismni to‘lash muddatini buzdi. Qarz beruvchi nimani talab qilishga haqli?",
+   "o": [
+    "Qolgan barcha summani foizlari bilan oldindan qaytarishni",
+    "Buzilgan 3-qismni, qolganini keyingi muddatlarda qaytarishni",
+    "Qarzni sudsiz bekor qilib, foizlarni undirmaslikni",
+    "Qolgan summaning yarmini muddatidan oldin qaytarishni"
+   ],
+   "c": 0,
+   "e": "Qarz bo‘lib-bo‘lib qaytarilishi nazarda tutilgan bo‘lsa va navbatdagi qism muddati buzilsa, qarz beruvchi qolgan barcha summani tegishli foizlar bilan muddatidan oldin qaytarishni talab qilishga haqli.",
+   "asos": "FK 736-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-64",
+   "tur": "test",
+   "q": "Qarz shartnomasida foizlar qarzni qaytarish muddatidan oldin to‘lanishi kelishilgan; qarz oluvchi foizni to‘lamadi. Qarz beruvchi nimaga haqli?",
+   "o": [
+    "Foizlarni undirib, qarz muddatida qaytarilishini kutishga",
+    "Foiz muddatini kechiktirib, qarzni o‘zgartirmaslikka",
+    "Qarzni foizlari bilan muddatidan oldin qaytarishni",
+    "Shartnomani haqiqiy emas deb topishni talab qilishga"
+   ],
+   "c": 2,
+   "e": "Qarz shartnomasida foizlarni qarzning o‘zini qaytarish muddatidan oldin to‘lash nazarda tutilgan bo‘lsa va bu majburiyat buzilsa, qarz beruvchi qarz summasini foizlari bilan muddatidan oldin qaytarishni talab qilishga haqli.",
+   "asos": "FK 736-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-65",
+   "tur": "test",
+   "q": "Bank omonatchi «Hamkor Invest» MChJning omonatni qaytarish haqidagi talabini qonunda belgilangan muddatda bajarmadi; omonatga foizlar to‘langan. Bank yana nima qilishi shart?",
+   "o": [
+    "Omonat foizi to‘langanligi sababli zarar to‘lamaydi",
+    "Zararni, omonat foizi to‘langanidan qat’i nazar",
+    "Zararning yarmini, omonat foizlarini hisobga olib",
+    "Omonat summasining 15 foizi miqdorida jarima"
+   ],
+   "c": 1,
+   "e": "Bank omonatni qaytarish haqidagi talabni belgilangan muddatlarda bajarmasa, omonatga foizlar to‘lashdan qat’i nazar, keltirilgan zararni to‘lashi shart.",
+   "asos": "FK 766-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-66",
+   "tur": "test",
+   "q": "«Savdo Bank» mijozi «Asr Print» MChJga kelgan 30 mln so‘m hisobvaraqqa o‘z vaqtida kiritilmadi. MChJ talab qilsa, bank nima qilishi shart?",
+   "o": [
+    "Summani 30 kun ichida hisobvaraqqa kiritib qo‘yishi",
+    "Summani oy oxirida hisobvaraqqa kiritib qo‘yishi",
+    "Summani kiritmasdan, uning o‘rniga zararni to‘lashi",
+    "Summani darhol hisobvaraqqa kiritib qo‘yishi"
+   ],
+   "c": 3,
+   "e": "Mijozga kelgan pul mablag‘lari hisobvaraqqa o‘z vaqtida kiritilmagan bo‘lsa, bank mijozning talabi bilan tegishli summani darhol hisobvaraqqa kiritib qo‘yishi shart, qonunda nazarda tutilgan hollar bundan mustasno.",
+   "asos": "FK 785-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-67",
+   "tur": "test",
+   "q": "«Qadam Bank» mijozning hisobvaragʻidan mablag‘larni o‘tkazish haqidagi farmoyishlarini o‘z vaqtida bajarmadi. Bank javobgar bo‘ladimi?",
+   "o": [
+    "Yo‘q, farmoyish bajarish muddati bank ixtiyorida bo‘ladi",
+    "Yo‘q, bank mablag‘ni saqlash uchun javob beradi",
+    "Ha, qonunda nazarda tutilgan hollar bundan mustasno",
+    "Ha, ammo mijoz e’tiroz bildirgan taqdirdagina"
+   ],
+   "c": 2,
+   "e": "Bank hisobvaraqdan mablag‘larni o‘z vaqtida bermaganligi va mijozning o‘tkazish haqidagi farmoyishlarini o‘z vaqtida bajarmaganligi uchun ham javobgar bo‘ladi, qonunda nazarda tutilgan hollar bundan mustasno.",
+   "asos": "FK 785-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-68",
+   "tur": "test",
+   "q": "Qonunga muvofiq kredit tashkiloti bo‘lmagan «Tex Lizing» MChJning kreditlash qilishiga ruxsat berilgan. Uning kreditlash munosabatlariga qaysi shartnoma qoidalari qo‘llanadi?",
+   "o": [
+    "Qarz shartnomasi to‘g‘risidagi qoidalar",
+    "Kredit shartnomasi to‘g‘risidagi qoidalar",
+    "Omonat shartnomasi to‘g‘risidagi qoidalar",
+    "Hisobvaraq shartnomasi to‘g‘risidagi qoidalar"
+   ],
+   "c": 1,
+   "e": "Kredit tashkilotlari bo‘lmagan tijorat tashkilotlarining kreditlashni amalga oshirishiga yo‘l qo‘yilgan hollarda kredit shartnomasi qoidalari ularning kreditlash munosabatlariga nisbatan qo‘llanadi.",
+   "asos": "FK 744-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-69",
+   "tur": "test",
+   "q": "Soliq organi «Shirin Meva» MChJdan mulkiy jarimani asossiz undirdi; mablag‘ qaytarilmoqda. MChJ shu mablag‘dan foydalanilgani uchun FK 327-moddasi foizlarini talab qila oladimi?",
+   "o": [
+    "Ha, foizlar qaytarilgan summaga to‘liq hisoblanadi",
+    "Ha, soliq to‘lovlari stavkasi miqdorida foiz hisoblanadi",
+    "Yo‘q, MChJ soliq organiga hech qanday mulkiy talab qo‘yolmaydi",
+    "Yo‘q, foiz hisoblanmaydi, zarar FK 14-moddaga ko‘ra qoplanadi"
+   ],
+   "c": 3,
+   "e": "Mulkiy jarimalar sifatida asossiz undirilgan mablag‘lar qaytarilganda ulardan foydalanilgani uchun foizlar hisoblanmaydi va 327-modda qo‘llanmaydi; yuridik shaxs FK 14-moddasiga muvofiq zararni qoplashni talab qilishga haqli.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 6-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-70",
+   "tur": "test",
+   "q": "Qaysi tashkilotlar fuqarolardan pul mablag‘larini omonatga jalb qilish huquqiga ega?",
+   "o": [
+    "Qonunchilikda belgilangan tartibda litsenziyalangan banklar",
+    "Ustav kapitali yetarli bo‘lgan boshqa tijorat tashkilotlari",
+    "Davlat ro‘yxatidan o‘tgan investitsiya kompaniyalari",
+    "Davlat ro‘yxatidan o‘tgan sug‘urta tashkilotlari"
+   ],
+   "c": 0,
+   "e": "Pul mablag‘larini omonatlarga jalb qilish huquqiga qonunchilikda belgilangan tartibda litsenziya berilgan banklar ega bo‘ladilar.",
+   "asos": "FK 760-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-71",
+   "tur": "tf",
+   "q": "Omonat qabul qilish huquqiga ega bo‘lmagan shaxs bank omonati shartnomasi shartlari bilan yuridik shaxsning pul mablag‘ini qabul qilsa, bitimlarning haqiqiy emasligi qoidalari qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday shaxs bank omonati shartnomasi shartlari asosida yuridik shaxsning pul mablag‘larini qabul qilgan bo‘lsa, bitimlar haqiqiy bo‘lmasligining asoslari va oqibatlariga doir qoidalar qo‘llanadi.",
+   "asos": "FK 760-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-72",
+   "tur": "tf",
+   "q": "Qarz shartnomasi bo‘yicha turga xos alomatlari bilan belgilangan ashyolar berilganda foizlar har doim to‘lanishi shart, bu shartnomada ko‘zda tutilganligiga bog‘liq emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Turga xos alomatlari bilan belgilangan ashyolar topshirilganda foizlar ularning miqdori va shakli shartnomada ko‘zda tutilgan hollarda to‘lanishi kerak.",
+   "asos": "FK 734-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-73",
+   "tur": "tf",
+   "q": "Kreditor ijroni qabul qilishdan bo‘yin tovlasa, qarzdor pul summasini notarius depozitiga qo‘ysa ham majburiyat bajarilgan hisoblanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Pul summasini yoki qimmatli qog‘ozlarni notarius yoxud sud depozitiga qo‘yish majburiyatni bajarish hisoblanadi; kreditorning bo‘yin tovlashi depozitga qo‘yish uchun asoslardan biridir.",
+   "asos": "FK 249-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-74",
+   "tur": "tf",
+   "q": "Sotib oluvchi shartnomada nazarda tutilgan tovar haqini oldindan to‘lash majburiyatini bajarmasa, FK 256-moddasidagi muqobil bajarish qoidalari qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Tovar haqini oldindan to‘lash majburiyati bajarilmaganda FK 256-moddasida nazarda tutilgan qoidalar qo‘llanadi.",
+   "asos": "FK 420-modda 2-qism; FK 256-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-75",
+   "tur": "yoz",
+   "q": "Chek saqlovchi chek beruvchi, avalchilar va indossantlarga nisbatan da’vo qo‘zg‘atganda, ular saqlovchi oldida qanday javobgar bo‘ladilar? (1 so‘z)",
+   "w": "solidar",
+   "len": 7,
+   "e": "Chek bo‘yicha majburiyatli shaxslar chek saqlovchi oldida solidar javobgar bo‘ladilar; saqlovchi ularning birortasiga, bir nechtasiga yoki barchasiga da’vo qo‘zg‘atishi mumkin.",
+   "asos": "FK 816-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-76",
+   "tur": "yoz",
+   "q": "Chek bo‘yicha pul to‘lashdan bosh tortilganini notarius tasdiqlaydigan harakat qanday ataladi? (1 so‘z: «... bildirish»)",
+   "w": "norozilik",
+   "len": 9,
+   "e": "Chek bo‘yicha to‘lashdan bosh tortilganlik usullaridan biri notarius tomonidan norozilik bildirishdir.",
+   "asos": "FK 814-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-77",
+   "tur": "sl",
+   "q": "Chek saqlovchi chekni haq to‘lashga taqdim etish muddati tugagan kundan boshlab majburiyatli shaxslarga da’vo qo‘zg‘ata oladigan muddat necha oy?",
+   "v": 6,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Chek saqlovchining majburiyatli shaxslarga da’vosi chekni haq to‘lashga taqdim etish muddati tamom bo‘lgan kundan 6 oy mobaynida qo‘zg‘atilishi mumkin.",
+   "asos": "FK 816-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-78",
+   "tur": "sl",
+   "q": "Kreditor «Dala Agro» MChJning pul mablag‘laridan qonunsiz foydalanilishi tufayli ko‘rgan zarari 12 mln so‘m, FK 327-moddasi bo‘yicha unga tegishli foizlar esa 5 mln so‘m. Kreditor foizlardan tashqari yana necha mln so‘m talab qilishga haqli?",
+   "v": 7,
+   "mn": 0,
+   "mx": 20,
+   "tol": 0,
+   "e": "Zarar foizlar summasidan oshib ketsa, kreditor zararning shu summadan ortiqcha qismini talab qilishga haqli: 12 − 5 = 7.",
+   "asos": "FK 327-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-79",
+   "tur": "tr",
+   "q": "Chek bo‘yicha pul to‘lanmaganda saqlovchining harakatlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Chek haq to‘lash uchun taqdim etiladi",
+    "To‘lovchi chek bo‘yicha pul to‘lashdan bosh tortadi",
+    "Bosh tortganlik qonunda belgilangan usullardan biri bilan tasdiqlanadi",
+    "Chek saqlovchi majburiyatli shaxslarga da’vo qo‘zg‘atadi"
+   ],
+   "e": "Avval chek taqdim etiladi, to‘lovchi bosh tortsa, bu tasdiqlanadi, shundan so‘ng saqlovchi majburiyatli shaxslarga da’vo qo‘zg‘ata oladi.",
+   "asos": "FK 814-modda; FK 816-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-14-80",
+   "tur": "tr",
+   "q": "Xaridor yetkazib beruvchi topshirgan tovarni rad etgandagi voqealarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Xaridor topshirilgan tovarni qonuniy asosda rad etadi",
+    "Xaridor tovarning butligini ta’minlab, yetkazib beruvchini darhol xabardor qiladi",
+    "Yetkazib beruvchi oqilona muddatda tovarni tasarruf etmaydi",
+    "Xaridor tovarni realizatsiya qiladi yoki qaytarib yuboradi",
+    "Yetkazib beruvchi xaridorning zarur xarajatlarini qoplaydi"
+   ],
+   "e": "Rad etgan xaridor tovarni saqlab, yetkazib beruvchini xabardor qiladi; yetkazib beruvchi oqilona muddatda tasarruf etmasa, xaridor tovarni sotadi yoki qaytaradi, xarajatlarni esa yetkazib beruvchi qoplaydi.",
+   "asos": "FK 447-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
   }
  ],
  "kazuslar": [

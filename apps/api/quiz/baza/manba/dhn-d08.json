@@ -10,7 +10,10 @@
   "DHN darslik, 8-bob «Ijtimoiy munosabat va huquq»",
   "O‘zbekiston Respublikasi Konstitutsiyasi, 4, 35, 60, 75, 76-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
   "O‘zbekiston Respublikasi Fuqarolik kodeksi, 6, 8, 9, 12, 114, 116, 1135-moddalar (lex.uz/docs/-111189, amaldagi tahrir; 114-moddaning 3-qismi va 116-moddaning 2-qismi 05.06.2024 yildagi O‘RQ-931 tahririda)",
-  "O‘zbekiston Respublikasi Oila kodeksi, 14-modda; Mehnat kodeksi, 4-modda; Ma’muriy javobgarlik to‘g‘risidagi kodeks, 41, 212-moddalar (lex.uz, amaldagi tahrir)"
+  "O‘zbekiston Respublikasi Oila kodeksi, 14-modda; Mehnat kodeksi, 4-modda; Ma’muriy javobgarlik to‘g‘risidagi kodeks, 41, 212-moddalar (lex.uz, amaldagi tahrir)",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 35-modda (lex.uz, 2026-dekabr)",
+  "O‘zbekiston Respublikasining Fuqarolik kodeksi, 5, 6, 9-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-111189",
+  "O‘zbekiston Respublikasining Mehnat kodeksi (28.10.2022), 16, 105, 182-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-6257288"
  ],
  "savollar": [
   {
@@ -817,6 +820,487 @@
    "e": "Ibtidoiy jamoada odat, axloq va dinning boshlang‘ich shakllari ajratilmagan qoidalarda birlashgan; an’anaviy jamiyatda odat va din yetakchi bo‘lgan, zamonaviy davlatda esa huquq markaziy o‘ringa chiqqan.",
    "asos": "",
    "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-51",
+   "tur": "test",
+   "q": "Dehqon Mamatov Bahrom bog‘ida yolg‘iz o‘zi daraxt ekdi. Ma’ruzaga ko‘ra bu harakat nima uchun ijtimoiy munosabat hisoblanmaydi?",
+   "o": [
+    "Munosabat huquq normasi bilan tartibga solinmaganligi sababli ijtimoiy hisoblanmaydi",
+    "Munosabat kamida 2 ishtirokchini talab qiladi, bu yerda inson tabiat bilan aloqada",
+    "Daraxt ekish takrorlanuvchi emas, shuning uchun ijtimoiy munosabat hisoblanmaydi",
+    "Munosabat faqat rasmiy tashkilotlar o‘rtasida yuzaga kelganda ijtimoiy hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Ijtimoiy munosabat kamida ikki ishtirokchi o‘rtasidagi o‘zaro aloqadir; yakka shaxsning tabiatga munosabati o‘z-o‘zidan ijtimoiy munosabat emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-52",
+   "tur": "test",
+   "q": "Tuman soliq inspeksiyasi tadbirkor Nazarov Husan ustidan soliq to‘lash haqida qaror chiqardi. Ma’ruzaga ko‘ra munosabat ishtirokchilarining maqomi bo‘yicha qaysi turga kiradi?",
+   "o": [
+    "Gorizontal, ya’ni teng huquqli subyektlar o‘rtasidagi munosabat",
+    "Norasmiy, ya’ni institutsionallashmagan munosabat",
+    "Ko‘p tomonlama, ya’ni 3 dan ortiq ishtirokchili munosabat",
+    "Vertikal, ya’ni bo‘ysunishga asoslangan munosabat"
+   ],
+   "c": 3,
+   "e": "Maqomi bo‘yicha munosabatlar gorizontal (teng subyektlar o‘rtasida) va vertikal (bo‘ysunish asosidagi) turlarga bo‘linadi; soliq organi qarori bo‘ysunishga asoslanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-53",
+   "tur": "test",
+   "q": "Soliq to‘g‘risidagi qonunda to‘lov stavkasi qat’iy belgilangan va tomonlar uni kelishuv bilan o‘zgartira olmaydi. Ma’ruzaga ko‘ra bu huquqiy tartibga solishning qaysi metodiga xos?",
+   "o": [
+    "Imperativ, ya’ni hokimiyatli-buyruq xarakterdagi metodga",
+    "Dispozitiv, ya’ni tenglikka asoslangan metodga",
+    "Individual, ya’ni bir martalik ko‘rsatma metodiga",
+    "Korporativ, ya’ni ichki qoidalarga asoslangan metodga"
+   ],
+   "c": 0,
+   "e": "Imperativ metod hokimiyatli-buyruq xarakterga ega bo‘lib, tomonlarga qoidani o‘zgartirish erkinligini bermaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-54",
+   "tur": "test",
+   "q": "Ikki tadbirkor mol yetkazish muddati va narxini o‘zaro kelishib shartnoma tuzdi. Ma’ruzaga ko‘ra bu munosabat huquqiy tartibga solishning qaysi metodiga asoslanadi?",
+   "o": [
+    "Imperativ, ya’ni hokimiyatli-buyruq metodiga",
+    "Axloqiy, ya’ni jamoatchilik fikriga asoslangan metodga",
+    "Dispozitiv, ya’ni tenglikka asoslangan metodga",
+    "Texnik, ya’ni standartlarga asoslangan metodga"
+   ],
+   "c": 2,
+   "e": "Dispozitiv metodda tomonlar tengligi va o‘z xulq-atvorini kelishuv bilan belgilash erkinligi asosiy o‘rin tutadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-55",
+   "tur": "test",
+   "q": "Xodim Soliyeva bilan tuzilgan mehnat shartnomasiga normal ish vaqti haftasiga 48 soat deb yozildi. Mehnat kodeksiga ko‘ra bu shart qanday baholanadi?",
+   "o": [
+    "Haqiqiy: ish vaqti shartnoma tomonlarining kelishuvi bilan erkin belgilanadi",
+    "Haqiqiy, agar xodim bunga yozma rozilik bergan va tomonlar imzolagan bo‘lsa",
+    "Haqiqiy emas: shartnoma xodim ahvolini qonundagidan yomonlashtira olmaydi",
+    "Haqiqiy emas: normal ish vaqtini faqat jamoa shartnomasi belgilaydi"
+   ],
+   "c": 2,
+   "e": "Normal ish vaqti haftasiga 40 soatdan oshmaydi; xodim holatini yomonlashtiradigan shart kiritilgan bo‘lsa, u haqiqiy bo‘lmaydi, shartnomaning qolgan qismi esa kuchda qoladi.",
+   "asos": "Mehnat kodeksi 105-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-56",
+   "tur": "test",
+   "q": "Mehnat shartnomasida xodim Ismoilovaga qonunda nazarda tutilganidan qo‘shimcha 3 kunlik ta’til berildi. Mehnat kodeksiga ko‘ra bu shart qanday baholanadi?",
+   "o": [
+    "Mumkin: shartnomada qo‘shimcha huquq va kafolatlar nazarda tutilishi mumkin",
+    "Mumkin emas: ta’til muddati qonunda belgilanganidan oshirilishi taqiqlanadi",
+    "Mumkin emas: bunday shart faqat davlat organi qarori bilan kiritiladi",
+    "Mumkin, ammo bu holda xodimning boshqa huquqlari cheklanadi"
+   ],
+   "c": 0,
+   "e": "Mehnat shartnomasida qonunchilikda nazarda tutilganiga nisbatan qo‘shimcha huquqlar va kafolatlar berilishi mumkin; yomonlashtiruvchi shartlar esa taqiqlanadi.",
+   "asos": "Mehnat kodeksi 16-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-57",
+   "tur": "test",
+   "q": "Mevalar ulgurji bozorida savdogarlar bitimlar bo‘yicha hisob-kitobni 3 kunda amalga oshirish qoidasiga amal qiladi, qonunda bu haqda norma yo‘q. Fuqarolik kodeksiga ko‘ra bu qoida nima hisoblanadi?",
+   "o": [
+    "Huquqiy norma: u davlat tomonidan sanksiya berilgani sababli majburiy hisoblanadi",
+    "Korporativ norma: u bozor ma’muriyati a’zolari uchun majburiy hisoblanadi",
+    "Diniy norma: muqaddas manbalardan kelib chiqib, e’tiqod qiluvchilar uchun majburiy",
+    "Ish muomalasi odati: tadbirkorlik sohasida vujudga kelgan, qonunda yo‘q qoida"
+   ],
+   "c": 3,
+   "e": "Tadbirkorlik faoliyatining biror sohasida vujudga kelgan, keng qo‘llaniladigan va qonunchilikda nazarda tutilmagan xulq-atvor qoidasi ish muomalasi odati hisoblanadi.",
+   "asos": "Fuqarolik kodeksi 6-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-58",
+   "tur": "test",
+   "q": "Shartnomada to‘lov muddati 10 kun deb yozilgan, ammo shu sohada odatda to‘lov 30 kunda amalga oshiriladi. Fuqarolik kodeksiga ko‘ra qaysi qoida qo‘llanadi?",
+   "o": [
+    "Sohadagi 30 kunlik odat: odat shartnomadan ustun turadi",
+    "Shartnomadagi 10 kunlik muddat: shartnomaga zid odat qo‘llanilmaydi",
+    "O‘rtacha 20 kunlik muddat: sud ikkala qoidani birlashtiradi",
+    "Sohadagi 30 kunlik odat, agar bir taraf unga yozma e’tiroz bildirmasa"
+   ],
+   "c": 1,
+   "e": "Majburiy qonunchilik normalariga yoki shartnomaga zid bo‘lgan ish muomalasi odatlari, mahalliy odat va an’analar qo‘llanilmaydi.",
+   "asos": "Fuqarolik kodeksi 6-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-59",
+   "tur": "test",
+   "q": "Sud da’vo ishida qonunda bevosita nazarda tutilmagan javobgarlikni o‘xshash normaga tayanib tatbiq etmoqchi. Fuqarolik kodeksiga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: javobgarlik normalari o‘xshashlik bo‘yicha qo‘llanilmaydi",
+    "Yo‘l qo‘yiladi: qonun o‘xshashligi har qanday munosabatga nisbatan qo‘llanadi",
+    "Yo‘l qo‘yiladi, agar o‘xshash norma Konstitutsiyada mustahkamlangan bo‘lsa",
+    "Yo‘l qo‘yilmaydi: sud o‘xshash normani qo‘llash uchun Oliy sud rozilik beradi"
+   ],
+   "c": 0,
+   "e": "Qonun o‘xshashligi bo‘sh joyni to‘ldiradi, ammo fuqarolik huquqlarini cheklaydigan va javobgarlik belgilaydigan normalarni o‘xshashlik bo‘yicha qo‘llashga yo‘l qo‘yilmaydi.",
+   "asos": "Fuqarolik kodeksi 5-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-60",
+   "tur": "test",
+   "q": "Qo‘shni Tursunov Karim ehtiyotsizlik bilan qo‘shnisi Aliyev Ravshanning avtomobilini shikastlab, zararni qoplashdan bosh tortdi. Ma’ruzaga ko‘ra Ravshan nima qila oladi?",
+   "o": [
+    "Mahalla yig‘inidan Karimni jazolashni so‘raydi, uning qarori majburan ijro etiladi",
+    "Karimdan axloqiy tavba kutadi, chunki bunday holatda huquqiy himoya mavjud emas",
+    "Sudga da’vo bilan murojaat qiladi, sud qarori davlat majburlovi bilan ijro etiladi",
+    "Karimni jamoatchilik qoralashiga qoldiradi, bu zararni qoplashni ta’minlaydi"
+   ],
+   "c": 2,
+   "e": "Huquq normasi buzilganda shaxs vakolatli organ — sudga murojaat qiladi va sud qarori majburiy ijro tartibida davlat majburlovi bilan ta’minlanadi; axloq normasida bunday mexanizm yo‘q.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-61",
+   "tur": "test",
+   "q": "Bola Dilshod yaqin do‘stiga nisbatan ichida g‘azab saqlab yuribdi, buni hech kimga bildirmaydi. Ma’ruzaga ko‘ra bu kechinma nima uchun huquqiy tartibga solish predmetiga kirmaydi?",
+   "o": [
+    "Ichki kechinma ijtimoiy ahamiyatli bo‘lgani uchun axloq bilan tartibga solinadi",
+    "Ichki kechinma tashqi nazorat obyekti bo‘la olmaydi: uni tashqaridan tekshirib bo‘lmaydi",
+    "Ichki kechinma irodaviy bo‘lgani sababli faqat odat normasi bilan tartibga solinadi",
+    "Ichki kechinma qonunda sanksiya bilan ta’minlanmagan, huquq uni qamray olmaydi"
+   ],
+   "c": 1,
+   "e": "Huquqiy tartibga solish predmetiga irodaviy, ijtimoiy ahamiyatli va tashqi tomondan nazorat qilinishi mumkin bo‘lgan munosabatlar kiradi; ichki kechinma nazorat obyekti bo‘la olmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-62",
+   "tur": "test",
+   "q": "Fuqaro Abdullayev Rahim o‘z uyida yolg‘iz o‘zi qaysi musiqani tinglashini tanladi, bu hech kimning manfaatiga daxl qilmaydi. Ma’ruzaga ko‘ra bu holat nima uchun huquqiy tartibga solish predmetiga kirmaydi?",
+   "o": [
+    "Irodaviy xarakterga ega emas: musiqa tanlash ongli xulq-atvor hisoblanmaydi",
+    "Takrorlanuvchi emas: musiqa tanlash har kuni turlicha bo‘ladi",
+    "Rasmiy tashkilotlar ishtirok etmagani uchun huquq normalari bunga qo‘llanilmaydi",
+    "Ijtimoiy ahamiyatga ega emas: sof shaxsiy, boshqalarga daxlsiz holat"
+   ],
+   "c": 3,
+   "e": "Sof shaxsiy, boshqalarga daxlsiz holatlar ijtimoiy ahamiyatga ega bo‘lmagani uchun huquqiy tartibga solish predmetiga kirmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-63",
+   "tur": "test",
+   "q": "Faraz qilaylik, normada «tadbirkor hisobotni 10 kun ichida topshirishi shart» deb yozilgan. Ma’ruzaga ko‘ra bu huquqiy tartibga solishning qaysi usuliga misol?",
+   "o": [
+    "Ruxsat berish: harakatni amalga oshirish imkoni subyektiv huquq shaklida beriladi",
+    "Taqiqlash: muayyan harakatdan tiyilish talabi huquqbuzarlik tarkibi bilan bog‘lanadi",
+    "Rag‘batlantirish: harakat uchun mukofot belgilanib, majburiyat yuklanmaydi",
+    "Majburlash: faol harakat zaruriyati yuridik burch shaklida yuklanadi"
+   ],
+   "c": 3,
+   "e": "Majburlash usuli subyektga faol harakat qilish zaruriyatini yuklaydi va yuridik burch shaklida ifodalanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-64",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy normaning irodaviy (volyuntar) xarakteri nimani bildiradi?",
+   "o": [
+    "Norma tabiat qonuni kabi inson irodasiga bog‘liq bo‘lmasdan amal qiladi",
+    "Norma ongli iroda mahsuli, shu bois o‘zgartirilishi mumkin",
+    "Norma faqat davlat irodasi bilan yaratilib, jamoaviy iroda uni o‘zgartira olmaydi",
+    "Norma aniq shaxsga qaratilgan bir martalik ko‘rsatma sifatida yaratiladi"
+   ],
+   "c": 1,
+   "e": "Norma jamoaviy iroda (odat, axloq) yoki rasmiy hokimiyat irodasi (huquq) sifatida shakllanadi, shu bois uni o‘zgartirish va bekor qilish mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-65",
+   "tur": "test",
+   "q": "Jamiyat ehtiyojlaridan uzilib qolgan eski norma rasman kuchda, ammo hech kim unga rioya qilmaydi. Ma’ruzaga ko‘ra bu normaning qaysi belgisi yo‘qolganini ko‘rsatadi?",
+   "o": [
+    "Sanksiya bilan ta’minlanganlik",
+    "Xulq-atvor namunasi bo‘lish",
+    "Ijtimoiy shartlanganlik",
+    "Umumiy xarakterga ega bo‘lish"
+   ],
+   "c": 2,
+   "e": "Ijtimoiy shartlanganligini yo‘qotgan norma, hatto rasman kuchda qolsa ham, amalda bajarilmay qo‘yadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-66",
+   "tur": "test",
+   "q": "Tadbirkor Saidov shartnoma tuzishdan oldin uning bajarilishi davlat majburlovi bilan ta’minlanishini biladi. Ma’ruzaga ko‘ra bu normativ tartibga solishning qaysi obyektiv sababiga mos keladi?",
+   "o": [
+    "Oldindan ko‘ra bilish ehtiyoji, ya’ni barqaror kutilmalar tizimi",
+    "Resurslarning cheklanganligi, ya’ni moddiy ne’matlar taqchilligi",
+    "Manfaatlar to‘qnashuvi, ya’ni ziddiyatlarning muqarrar bo‘lishi",
+    "Mehnat taqsimoti va kooperatsiya, ya’ni harakatlar muvofiqligi"
+   ],
+   "c": 0,
+   "e": "Normativ tartibga solish ishtirokchilarga barqaror kutilmalar tizimini beradi: ular boshqalar qanday harakat qilishini taxmin qila oladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-67",
+   "tur": "test",
+   "q": "Qishloqdagi yangi kelinni oqsoqol duosi bilan kutib olish odatiga davlat na tan beradi, na uni taqiqlaydi. Ma’ruzaga ko‘ra bu odat qanday maqomda?",
+   "o": [
+    "Huquqiy odat sifatida huquq manbai maqomiga ega bo‘ladi",
+    "Jamiyatga zid hisoblanib, buzilishi uchun javobgarlik belgilanadi",
+    "Huquqiy ahamiyatsiz, sof ijtimoiy norma sifatida amal qiladi",
+    "Texnik-huquqiy norma sifatida normativ hujjatda mustahkamlanadi"
+   ],
+   "c": 2,
+   "e": "Davlat odatga befarq qarasa, u huquqiy jihatdan ahamiyatsiz qoladi va faqat ijtimoiy norma sifatida amal qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-68",
+   "tur": "test",
+   "q": "Kompaniyaning ichki qoidasida xodimni 3 kunga ish haqisiz ishdan chetlatish nazarda tutilgan, bu esa qonunga zid. Ma’ruzaga ko‘ra bu ichki qoida qanday yuridik kuchga ega?",
+   "o": [
+    "Yuridik kuchga ega emas, sud uni bekor qilishi mumkin va u qo‘llanmaydi",
+    "Yuridik kuchga ega, chunki korporativ norma tashkilot a’zolari uchun majburiy",
+    "Yuridik kuchga ega, agar xodim ish boshlaganda qoidani imzolagan bo‘lsa",
+    "Yuridik kuchga ega emas, ammo uni bekor qilish uchun ish beruvchining roziligi kerak"
+   ],
+   "c": 0,
+   "e": "Korporativ norma qonun va Konstitutsiyaga zid bo‘lmasligi lozim; bu shartga javob bermaydigan ichki qoida yuridik kuchga ega bo‘lmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-69",
+   "tur": "test",
+   "q": "Fuqaro Hamroyev hech qaysi dinga e’tiqod qilmaydi. Ma’ruzaga ko‘ra dunyoviy davlatda huquq normasi unga nisbatan qanday amal qiladi?",
+   "o": [
+    "Majburiy emas: huquq normasi faqat din tutuvchi shaxslarga taalluqli",
+    "Majburiy: huquq normasi e’tiqodidan qat’i nazar tegishli shaxslarga taalluqli",
+    "Majburiy emas, chunki e’tiqodsiz shaxs diniy normalar bilan bog‘lanmagan",
+    "Majburiy, agar u o‘zi diniy tashkilotga a’zo bo‘lib turgan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Huquq normasi umummajburiy: u din tutish-tutmasligidan qat’i nazar tegishli shaxslarga taalluqli, diniy norma esa e’tiqod qiluvchilarga qaratilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-70",
+   "tur": "test",
+   "q": "Maktab direktori Qodirov Zafar o‘quvchilarga o‘z diniy qarashlarini majburan singdirdi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yiladi, agar o‘quvchilarning ota-onalari e’tiroz bildirmasa",
+    "Yo‘l qo‘yiladi, chunki maktab direktori ta’lim jarayonini erkin tashkil etadi",
+    "Yo‘l qo‘yilmaydi, ammo bu haqda faqat diniy tashkilot qaror qabul qiladi",
+    "Yo‘l qo‘yilmaydi: diniy qarashlarni majburan singdirishga yo‘l qo‘yilmaydi"
+   ],
+   "c": 3,
+   "e": "Vijdon erkinligi kafolatlangan: har kim xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega, diniy qarashlarni majburan singdirish mumkin emas.",
+   "asos": "Konstitutsiya 35-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-71",
+   "tur": "sl",
+   "q": "Mehnat kodeksiga ko‘ra xodim uchun ish vaqtining normal davomiyligi haftasiga necha soatdan ortiq bo‘lishi mumkin emas?",
+   "v": 40,
+   "mn": 10,
+   "mx": 100,
+   "tol": 0,
+   "e": "5 kunlik yoki 6 kunlik ish haftasida normal ish vaqti haftasiga 40 soatdan oshmaydi.",
+   "asos": "Mehnat kodeksi 182-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-72",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy munosabat tarkibiy jihatdan nechta unsurdan iborat?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ijtimoiy munosabat subyektlar, obyekt va mazmun unsurlaridan iborat.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-73",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra huquqni boshqa ijtimoiy regulyatorlardan ajratuvchi belgilar nechta sanab o‘tilgan?",
+   "v": 6,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Davlat bilan bog‘liqlik, rasmiy aniqlik, umummajburiylik, tizimlilik, protsessual ta’minlanganlik va institutsional himoya — jami 6 ta belgi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-74",
+   "tur": "tf",
+   "q": "Mehnat kodeksiga ko‘ra mehnat shartnomasining ayrim shartlari haqiqiy bo‘lmasa, butun shartnoma haqiqiy emas hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shartnoma ayrim shartlarining haqiqiy emasligi uni umuman haqiqiy emas qilmaydi.",
+   "asos": "Mehnat kodeksi 105-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-75",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra imperativ va dispozitiv metodlar sof holda kamdan kam uchraydi, aksariyat sohalarda ular uyg‘unlashadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Masalan, mehnat shartnomasi kelishuv bilan tuziladi (dispozitiv), ish vaqti me’yori esa qonun bilan qat’iy belgilanadi (imperativ).",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-76",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra huquq normasi buzilganda shaxs davlatning maxsus organlariga, birinchi navbatda sudga murojaat qilish imkoniga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Institutsional himoya huquqning belgisi; axloq yoki odat normasi buzilganda bunday rasmiy himoya mexanizmi mavjud emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-77",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra texnik normalar tor ma’noda ijtimoiy norma hisoblanadi, chunki ular «odam — odam» munosabatini tartibga soladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Texnik normalar «odam — texnika» va «odam — tabiat» munosabatini tartibga soladi, shu bois tor ma’noda ijtimoiy norma emas; davlat ularga majburiy kuch bersa, texnik-huquqiy norma vujudga keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-78",
+   "tur": "tf",
+   "q": "Fuqarolik kodeksiga ko‘ra boshqa shaxslar huquqini buzmaslik talablariga rioya qilmagan shaxsga sud huquqni himoya qilishni rad etishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fuqarolik huquqlarini amalga oshirishda boshqalar huquqini buzmaslik, ma’naviy tamoyillarni hurmat qilish va huquqni suiiste’mol qilmaslik talablariga rioya qilinmasa, sud himoyani rad etishi mumkin.",
+   "asos": "Fuqarolik kodeksi 9-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-79",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra huquqiy tartibga solishning hokimiyatli-buyruq xarakterdagi metodi qanday ataladi? (1 so‘z)",
+   "w": "imperativ",
+   "len": 9,
+   "e": "Imperativ metod hokimiyatli-buyruq, dispozitiv metod esa tenglikka asoslangan usuldir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-80",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy norma buzilgan holatda nazarda tutiladigan salbiy oqibat qanday ataladi? (1 so‘z)",
+   "w": "sanksiya",
+   "len": 8,
+   "e": "Har bir ijtimoiy norma uni buzish holati uchun salbiy oqibat — sanksiyani nazarda tutadi; uning turi norma turiga qarab farqlanadi.",
+   "asos": "",
+   "daraja": 2,
    "vaziyat": false,
    "sert": false
   }

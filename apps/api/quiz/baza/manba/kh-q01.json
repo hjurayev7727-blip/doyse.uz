@@ -9,7 +9,9 @@
   "«Cyber University» davlat universiteti «Konstitutsiyaviy huquq» fanining o‘quv dasturi (2026/2027), M1/A1 «Konstitutsiyaviy huquqqa kirish»",
   "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 3, 6, 8, 15, 21, 67, 92, 94, 95, 98, 104, 107, 109, 111, 118, 119, 124, 125, 127, 128-moddalar",
   "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun (20.04.2021, O‘RQ-682; 2023-yil O‘RQ-880, 2024-yil O‘RQ-909, O‘RQ-976, 2025-yil O‘RQ-1054, 2026-yil O‘RQ-1158, O‘RQ-1166, O‘RQ-1190 o‘zgartishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-5378966",
-  "Nazariy savollar: dasturning M1/A1 mavzusi (konstitutsiyaviy-huquqiy munosabatlar, normalar tushunchasi, tuzilishi va turlari) doirasida, o‘zakda «Dasturga ko‘ra», sert=false; dasturdagi asosiy adabiyot (Konstitutsiyaviy huquq: darslik. — T.: TDYU, 2024) matni qo‘lda yo‘q"
+  "Nazariy savollar: dasturning M1/A1 mavzusi (konstitutsiyaviy-huquqiy munosabatlar, normalar tushunchasi, tuzilishi va turlari) doirasida, o‘zakda «Dasturga ko‘ra», sert=false; dasturdagi asosiy adabiyot (Konstitutsiyaviy huquq: darslik. — T.: TDYU, 2024) matni qo‘lda yo‘q",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 3, 6, 8, 15, 21, 67, 92, 94, 95, 98, 104, 107, 109, 111, 118, 119, 124, 125, 127, 128-moddalar — shuningdek 7, 10-moddalar",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun (20.04.2021, O‘RQ-682; 2023-yil O‘RQ-880, 2024-yil O‘RQ-909, O‘RQ-976, 2025-yil O‘RQ-1054, 2026-yil O‘RQ-1158, O‘RQ-1166, O‘RQ-1190 o‘zgartishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-5378966 — yangi savollarda ishlatilgan moddalar: 8, 9, 14, 17, 25, 28, 30, 31, 32, 33, 34, 35, 36, 45, 46"
  ],
  "savollar": [
   {
@@ -823,6 +825,489 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": true
+  },
+  {
+   "id": "kh-01-51",
+   "tur": "test",
+   "q": "Vazirlikning Toshkent shahar boshqarmasi boshlig‘i Saidov Orif tadbirkorlar uchun yangi hisobot qoidalarini o‘z buyrug‘i bilan belgiladi. «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra bu buyruq qanday maqomga ega?",
+   "o": [
+    "Normativ-huquqiy hujjat: boshqarma hududida buyruq chiqaradi",
+    "Normativ-huquqiy hujjat: vazirlik kelishsa kuchga kiradi",
+    "Normativ-huquqiy hujjat emas: hududiy organga ruxsat yo‘q",
+    "Normativ-huquqiy hujjat: hokim tasdiqlagach amal qiladi"
+   ],
+   "c": 2,
+   "e": "Vazirliklar va idoralarning tarkibiy bo‘linmalari hamda hududiy organlari normativ-huquqiy hujjatlar qabul qilishga haqli emas.",
+   "asos": "NHH Qonuni 14-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-52",
+   "tur": "test",
+   "q": "Vazir Karimov Sherzod o‘z vazirligi nomidan qaror qabul qilishni yakka tartibda amalga oshiradi. Qonunga ko‘ra uning normativ-huquqiy hujjati qanday ataladi?",
+   "o": [
+    "Buyruq",
+    "Qaror",
+    "Farmoyish",
+    "Nizom"
+   ],
+   "c": 0,
+   "e": "Buyruqlar vazirlik yoki idora nomidan qaror qabul qilish yakka tartibda amalga oshiriladigan rahbarlar tomonidan qabul qilinadi.",
+   "asos": "NHH Qonuni 14-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-53",
+   "tur": "test",
+   "q": "Dasturga ko‘ra quyidagilardan qaysi biri konstitutsiyaviy huquqning manbalariga kiradi?",
+   "o": [
+    "Fuqarolik-huquqiy shartnoma matni",
+    "Sud tomonidan chiqarilgan hukm",
+    "Yuridik shaxsning ichki ustavi",
+    "Konstitutsiyaviy qonunlar"
+   ],
+   "c": 3,
+   "e": "Dasturda konstitutsiyaviy huquqning manbalari va tizimi alohida mavzu sifatida keltirilgan; asosiy manba — Konstitutsiya va konstitutsiyaviy qonunlar.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-54",
+   "tur": "test",
+   "q": "Vazirlik tarkibidagi Qonunchilik departamenti boshlig‘i Umarova Dildora departament nomidan butun tarmoq uchun majburiy qoidalar tasdiqlamoqchi. «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra qaysi hujjat vazirlik maqomini va vazifalarini belgilaydi?",
+   "o": [
+    "Yo‘riqnoma: organning maqomi va funksiyalarini aniqlashtiradi",
+    "Nizom: organning maqomi va vazifalarini belgilaydi",
+    "Reglament: organning huquq va majburiyatlarini tasdiqlaydi",
+    "Doktrina: organning milliy manfaatlardagi o‘rnini belgilaydi"
+   ],
+   "c": 1,
+   "e": "Nizom davlat organlari va tashkilotlarning maqomini, asosiy vazifalarini, funksiyalarini, huquq va majburiyatlarini belgilaydi.",
+   "asos": "NHH Qonuni 17-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-55",
+   "tur": "test",
+   "q": "Hokimlik xodimi Nazarov Bobur fuqarolarga davlat xizmatlarini ko‘rsatishda arizalarni ko‘rib chiqish tartibini belgilovchi hujjat tayyormoqda. Qonunga ko‘ra bunday hujjat qanday ataladi?",
+   "o": [
+    "Strategiya",
+    "Reglament",
+    "Konsepsiya",
+    "Yo‘riqnoma"
+   ],
+   "c": 1,
+   "e": "Reglament davlat organlarining ish tartibini, shuningdek ma’muriy tartib-taomillarni amalga oshirish tartibini belgilaydi.",
+   "asos": "NHH Qonuni 17-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-56",
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra qaysi hujjat mamlakatning u yoki bu sohadagi milliy manfaatlarini ta’minlash maqsadlari, vazifalari va prinsiplarini belgilaydi?",
+   "o": [
+    "Strategiya",
+    "Konsepsiya",
+    "Reglament",
+    "Doktrina"
+   ],
+   "c": 3,
+   "e": "Doktrina milliy manfaatlarni ta’minlash maqsadlari, vazifalari, prinsiplari va asosiy yo‘nalishlarini belgilaydi.",
+   "asos": "NHH Qonuni 17-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-57",
+   "tur": "test",
+   "q": "Vazirlik buyruq loyihasini kelishish uchun manfaatdor idoraga yubordi. Idora rahbari Rahmonov Anvar loyihaga viza qo‘yishi uchun ko‘pi bilan qancha vaqt beriladi?",
+   "o": [
+    "5 ish kuni",
+    "3 ish kuni",
+    "7 ish kuni",
+    "10 ish kuni"
+   ],
+   "c": 0,
+   "e": "Vazirliklar va idoralarning normativ-huquqiy hujjatlari loyihalariga viza 5 ish kuni ichida qo‘yiladi.",
+   "asos": "NHH Qonuni 30-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-58",
+   "tur": "test",
+   "q": "Qonunga ko‘ra normativ-huquqiy hujjatlar loyihalarini kelishish muddatlarining o‘z vaqtida bajarilishi ustidan davlat boshqaruvi organlarida nazoratni qaysi organ amalga oshiradi?",
+   "o": [
+    "Adliya vazirligi",
+    "Prokuratura organlari",
+    "Vazirlar Mahkamasi",
+    "Qonunchilik palatasi"
+   ],
+   "c": 2,
+   "e": "Davlat boshqaruvi va mahalliy ijro etuvchi organlarda loyihalarni o‘z vaqtida ko‘rib chiqish hamda kelishish ustidan nazoratni Vazirlar Mahkamasi amalga oshiradi.",
+   "asos": "NHH Qonuni 31-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-59",
+   "tur": "test",
+   "q": "Qonun loyihasini tayyorlayotgan ishchi guruh a’zosi Ismoilov Nodir loyihaning lingvistik ekspertizasini ham o‘zi o‘tkazmoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Ha: ishlab chiquvchi o‘z loyihasini eng yaxshi biladi",
+    "Ha: ishchi guruh rahbari ruxsat bersa, mumkin",
+    "Yo‘q: lingvistik ekspertizani faqat Adliya vazirligi o‘tkazadi",
+    "Yo‘q: ekspert loyihani tayyorlamagan shaxs bo‘lishi kerak"
+   ],
+   "c": 3,
+   "e": "Loyihani tayyorlashda bevosita ishtirok etmagan tashkilotlar va shaxslar ekspert sifatida jalb qilinadi; ekspertlar baholashda mustaqildir.",
+   "asos": "NHH Qonuni 25-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-60",
+   "tur": "test",
+   "q": "Ishlab chiquvchi Ergashev Murod loyihaning ekspert xulosasidagi 3 ta taklifni inobatga olmadi. Qonunga ko‘ra u nima qilishi lozim?",
+   "o": [
+    "Xulosani to‘liq bajarishi shart: takliflar majburiy kuchga ega",
+    "Ma’lumotnoma tayyorlab, bandlar sababini tushuntirishi",
+    "Loyihani ekspertga qaytarib, takliflarni o‘chirtirishi",
+    "Inobatga olmagani uchun sudga murojaat qilishi shart"
+   ],
+   "c": 1,
+   "e": "Ekspert xulosalari tavsiya xususiyatiga ega; inobatga olinmagan bandlar yuzasidan tushuntirishlar berilgan holda ma’lumotnoma tayyorlanadi.",
+   "asos": "NHH Qonuni 25-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-61",
+   "tur": "test",
+   "q": "Viloyat hokimi qarori loyihasi huquqiy ekspertiza uchun Adliya vazirligining hududiy bo‘linmasiga kelib tushdi. Ekspertiza qancha muddatda o‘tkaziladi?",
+   "o": [
+    "2 ish kuni ichida",
+    "10 kun ichida",
+    "5 ish kuni ichida",
+    "20 kun ichida"
+   ],
+   "c": 2,
+   "e": "Hokim qarorlari loyihalarining huquqiy ekspertizasi 5 ish kuni ichida, Kengash qarorlariniki esa 2 ish kuni ichida o‘tkaziladi.",
+   "asos": "NHH Qonuni 28-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-62",
+   "tur": "test",
+   "q": "Adliya vazirligi Vazirlar Mahkamasi qarori loyihasi bo‘yicha 10 kunlik muddatda ekspertizani tugatolmadi: loyiha qo‘shimcha o‘rganishni talab qiladi. Muddat qancha uzaytirilishi mumkin?",
+   "o": [
+    "5 kungacha",
+    "3 kungacha",
+    "10 kungacha",
+    "20 kungacha"
+   ],
+   "c": 0,
+   "e": "Qo‘shimcha o‘rganish talab qilinsa, qonunlar, Prezident va Vazirlar Mahkamasi hujjatlari loyihalarini ko‘rib chiqish muddati 5 kungacha uzaytirilishi mumkin.",
+   "asos": "NHH Qonuni 28-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-63",
+   "tur": "test",
+   "q": "Vazirlik qonun loyihasini xalqaro hujjatlar va xorijiy qonunchilikning batafsil tahlilini o‘z ichiga olgan qiyosiy jadvalsiz kiritdi. Bu qonun loyihasi qanday ko‘rib chiqiladi?",
+   "o": [
+    "Ko‘rib chiqilmaydi (istisno: kuchini yo‘qotish loyihasi)",
+    "Ko‘rib chiqiladi, lekin jadval keyinroq talab qilinadi",
+    "Ko‘rib chiqiladi, ammo qabul qilish muddati uzaytiriladi",
+    "Ko‘rib chiqilmaydi, istisnolar esa umuman nazarda tutilmagan"
+   ],
+   "c": 0,
+   "e": "Qiyosiy jadvalsiz kiritilgan qonun loyihasi ko‘rib chiqilmaydi; boshqa qonunlarni o‘z kuchini yo‘qotgan deb topish nazarda tutilgan loyiha bundan mustasno.",
+   "asos": "NHH Qonuni 32-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-64",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi qarorining davlat tilidagi matni bilan uning ingliz tilidagi tarjimasi o‘rtasida tafovut aniqlandi. Sud qaysi matnni qo‘llaydi?",
+   "o": [
+    "Ingliz tilidagi matnni",
+    "Foydalanuvchi tanlagan matnni",
+    "Davlat tilidagi matnni",
+    "Ikkala matnning umumiy qismini"
+   ],
+   "c": 2,
+   "e": "Davlat tilidagi matn bilan boshqa tildagi matn o‘rtasida tafovut bo‘lsa, normativ-huquqiy hujjatning davlat tilidagi matni qo‘llaniladi.",
+   "asos": "NHH Qonuni 33-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-65",
+   "tur": "test",
+   "q": "Qashqadaryo viloyat xalq deputatlari Kengashi qaror qabul qildi. Qonunga ko‘ra bu qarorning rasmiy matnini kim tasdiqlaydi?",
+   "o": [
+    "Viloyat hokimi shaxsan",
+    "Tegishli Kengash raisi",
+    "Qonunchilik palatasi Spikeri",
+    "Vazirlar Mahkamasi Bosh vaziri"
+   ],
+   "c": 1,
+   "e": "Xalq deputatlari Kengashlarining qarorlariga nisbatan rasmiy matnni tegishli Kengash raisi tasdiqlaydi.",
+   "asos": "NHH Qonuni 36-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-66",
+   "tur": "test",
+   "q": "Hududda favqulodda holat joriy etildi. Viloyat hokimining amaldagi qarori Prezidentning favqulodda holat haqidagi farmoniga zid. Qarorning amal qilishi qanday hal etiladi?",
+   "o": [
+    "Qaror favqulodda holat e’lon qilingan zahoti o‘z-o‘zidan bekor bo‘ladi",
+    "Uni faqat tegishli Kengash to‘xtatib turishi mumkin",
+    "Qaror kuchini saqlaydi: farmon unga ta’sir etmaydi",
+    "Prezident favqulodda holat davrida to‘xtatib turishga haqli"
+   ],
+   "c": 3,
+   "e": "Prezident favqulodda holat joriy etilgan hududda farmoniga zid hujjatlarning amal qilishini favqulodda holat muddatida to‘xtatib turishga haqli.",
+   "asos": "NHH Qonuni 45-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-67",
+   "tur": "test",
+   "q": "Yangi qonun qabul qilinishi munosabati bilan teng yuridik kuchga ega 40 ta qonunga o‘zgartish kiritish lozim. Bu o‘zgartishlar qanday rasmiylashtiriladi?",
+   "o": [
+    "Har bir qonun bo‘yicha alohida qonun qabul qilinadi",
+    "Alohida hujjat sifatida, loyiha bilan birga taqdim etiladi",
+    "Asosiy qonun matniga ilova tarzida kiritib qo‘yiladi",
+    "Vazirlar Mahkamasi qarori bilan keyinroq amalga oshiriladi"
+   ],
+   "c": 1,
+   "e": "O‘zgartishlar soni ancha ko‘p bo‘lsa, ular alohida hujjat sifatida rasmiylashtiriladi; uni ishlab chiquvchi tayyorlaydi va loyiha bilan bir vaqtda taqdim etadi.",
+   "asos": "NHH Qonuni 46-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-68",
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjat loyihalaridan qaysi biri tartibga solish ta’sirini baholashdan o‘tkazilishi shart bo‘lgan toifaga kiradi?",
+   "o": [
+    "Tadbirkorlik faoliyatiga ta’sir ko‘rsatuvchi loyihalar",
+    "Faqat davlat sirlariga oid loyihalar",
+    "Rasmiy tabriknomalar bo‘yicha loyihalar",
+    "Faqat mahalliy bayramlarga oid loyihalar"
+   ],
+   "c": 0,
+   "e": "Tadbirkorlik faoliyatiga, fuqarolarning huquq va erkinliklariga hamda atrof muhitga ta’sir ko‘rsatuvchi hujjatlar va loyihalar tartibga solish ta’sirini baholashdan o‘tkaziladi.",
+   "asos": "NHH Qonuni 35-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-69",
+   "tur": "test",
+   "q": "Navoiy viloyatida yangi tartibga solish usuli samaradorligini aniqlash uchun uni 1 yil davomida faqat bitta tumanda sinovdan o‘tkazish rejalashtirilmoqda. Qonunchilikda bu qanday ataladi?",
+   "o": [
+    "Huquqiy ekspertiza",
+    "Huquqiy monitoring",
+    "Ta’sirni baholash",
+    "Huquqiy eksperiment"
+   ],
+   "c": 3,
+   "e": "Huquqiy eksperiment — normativ-huquqiy hujjat yoki normaning samaradorligini muayyan hududda cheklangan holda, belgilangan vaqt oralig‘ida sinovdan o‘tkazishdir.",
+   "asos": "NHH Qonuni 34-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-70",
+   "tur": "test",
+   "q": "Siyosiy partiya rahbari Murodov Alisher mitingda «O‘zbekiston xalqi nomidan» yangi qonunni o‘zi kuchga kiritganini e’lon qildi. Konstitutsiyaga ko‘ra bunday harakat qanday baholanadi?",
+   "o": [
+    "Partiya ko‘pchilik ovoz olgan bo‘lsa, bunga haqli",
+    "Faqat Prezident ruxsatidan keyin bunga haqli",
+    "Partiya xalq nomidan ish olib borishga haqli emas",
+    "Mitingda e’lon qilinsa, qonuniy hisoblanadi"
+   ],
+   "c": 2,
+   "e": "Xalq nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin; partiya yoki jamoat birlashmasi xalq nomidan ish yuritishga haqli emas.",
+   "asos": "Konstitutsiya 10-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-71",
+   "tur": "tf",
+   "q": "Konstitutsiyaga o‘zgartish kiritilishini nazarda tutuvchi qonunlar konstitutsiyaviy qonunlar tarzida qabul qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Normativ-huquqiy hujjatlar to‘g‘risidagi Qonunga ko‘ra Konstitutsiyaga o‘zgartish va qo‘shimchalar konstitutsiyaviy qonun shaklida kiritiladi.",
+   "asos": "NHH Qonuni 9-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-72",
+   "tur": "tf",
+   "q": "Vazirliklar va idoralar qonun hujjatlarida vakolat berilmagan bo‘lsa ham, o‘z tashabbusi bilan normativ-huquqiy hujjatlar qabul qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vazirliklar va idoralar normativ-huquqiy hujjatlarni ularga tegishli vakolat berilgan taqdirdagina qabul qilishi mumkin.",
+   "asos": "NHH Qonuni 14-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-73",
+   "tur": "tf",
+   "q": "Ekspertlarning normativ-huquqiy hujjat loyihasi bo‘yicha xulosalari ishlab chiquvchi uchun majburiy kuchga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ekspert xulosalari tavsiya xususiyatiga ega.",
+   "asos": "NHH Qonuni 25-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-74",
+   "tur": "tf",
+   "q": "Dasturga ko‘ra konstitutsiyaviy-huquqiy normaning dispozitsiyasi subyektlarning xulq-atvor qoidasini belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Normaning dispozitsiya qismi huquq va majburiyatlar, ya’ni xulq-atvor qoidasini ifodalaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-75",
+   "tur": "yoz",
+   "q": "Konstitutsiya mamlakatning butun hududida ___ yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "oliy",
+   "len": 4,
+   "e": "Konstitutsiya butun hududda oliy yuridik kuchga ega bo‘lib, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makon asosini tashkil etadi.",
+   "asos": "NHH Qonuni 8-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-76",
+   "tur": "yoz",
+   "q": "Oliy Majlis Senatining qaroriga nisbatan rasmiy matnni tasdiqlovchi shaxs lavozimi qanday ataladi? (bitta so‘z)",
+   "w": "rais",
+   "len": 4,
+   "e": "Senat qarorlarining rasmiy matnini Senat Raisi tasdiqlaydi.",
+   "asos": "NHH Qonuni 36-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-77",
+   "tur": "sl",
+   "q": "Xalq deputatlari Kengashi qarori loyihasining huquqiy ekspertizasi Adliya vazirligining hududiy bo‘linmasi tomonidan necha ish kuni ichida o‘tkaziladi?",
+   "v": 2,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Kengash qarorlari loyihalari 2 ish kuni ichida ekspertizadan o‘tkaziladi.",
+   "asos": "NHH Qonuni 28-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-78",
+   "tur": "sl",
+   "q": "Qonun kuchga kirgan kundan e’tiboran necha yil o‘tgach, uning samaradorligini aniqlash uchun tartibga solish ta’siri baholanishi mumkin?",
+   "v": 5,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Qonun kuchga kirgandan 5 yil o‘tgach, mas’ul organlar va qo‘mitalar tashabbusi bilan baholash o‘tkazilishi mumkin.",
+   "asos": "NHH Qonuni 35-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-79",
+   "tur": "tr",
+   "q": "Adliya vazirligining huquqiy ekspertiza muddatlarini qisqasidan uzunigacha tartiblang.",
+   "o": [
+    "Kengash qarori loyihasi: 2 ish kuni",
+    "Hokim qarori loyihasi: 5 ish kuni",
+    "Vazirlar Mahkamasi qarori loyihasi: 10 kun",
+    "Vazirlik buyrug‘i: 20 kun"
+   ],
+   "e": "Muddatlar: Kengash qarori — 2 ish kuni, hokim qarori — 5 ish kuni, VM qarori loyihasi — 10 kun, vazirlik hujjati — 20 kun.",
+   "asos": "NHH Qonuni 28-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-80",
+   "tur": "tr",
+   "q": "Kelishish uchun yuborilgan loyihalarga viza qo‘yish muddatlarini uzunidan qisqasigacha tartiblang.",
+   "o": [
+    "Qonun hujjatlari loyihasi: 7 ish kuni",
+    "Vazirlik va idora hujjatlari loyihasi: 5 ish kuni",
+    "Vazirlar Mahkamasi qarori loyihasi: 3 ish kuni"
+   ],
+   "e": "Viza muddatlari: qonun hujjatlari — 7, vazirlik va idoralar — 5, Prezident va VM hujjatlari hamda mahalliy qarorlar — 3 ish kuni.",
+   "asos": "NHH Qonuni 30-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

@@ -11,7 +11,8 @@
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 27.12.2016 yildagi 28-son «Jazoni o‘tashdan muddatidan ilgari ozod qilish va jazoni yengilrog‘i bilan almashtirish bo‘yicha sud amaliyoti to‘g‘risida»gi qarori, amaldagi tahrir (lex.uz/docs/3115187)",
   "S.M. Jo‘rayev. Ma’ruza matni M14: Jazodan ozod qilish (Cyber University, 2026)",
   "Jinoyat huquqi (Umumiy qism) darsligi (jinoyat-yagona-kitob), XVII bob 1–10-§",
-  "Jinoyat huquqi 1 fan dasturi, 14-mavzu: Jazodan ozod etish"
+  "Jinoyat huquqi 1 fan dasturi, 14-mavzu: Jazodan ozod etish",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 69–76-moddalar (lex.uz/uz/docs/111453, amaldagi o‘zbekcha matn, 2026-dekabr; 69-moddaning 6-qismi 14.10.2026 yildagi O‘RQ-1180, 73-moddaning 4-qism «v1» bandi 22.06.2026 yildagi O‘RQ-1155 tahririda)"
  ],
  "savollar": [
   {
@@ -823,6 +824,455 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "jh1-14-51",
+   "tur": "test",
+   "q": "Qodirov Sanjar 12 yil ozodlikdan mahrum qilishga hukm qilindi, hukm qonuniy kuchga kirdi. U yashirinmadi, yangi jinoyat ham sodir etmadi, ammo hukm ijro etilmay qoldi. Jazoni ijro etish muddati qanday?",
+   "o": [
+    "10 yil: hukm kuchga kirgan kundan hisoblanadi",
+    "10 yil: jazo tayinlangan kundan hisoblanadi",
+    "15 yil: hukm kuchga kirgan kundan hisoblanadi",
+    "15 yil: jazo tayinlangan kundan hisoblanadi"
+   ],
+   "c": 2,
+   "e": "10 yildan ortiq muddatga ozodlikdan mahrum qilishda ijro muddati 15 yil bo‘lib, hukm qonuniy kuchga kirgan kundan hisoblanadi; tayinlangan kundan hisoblanuvchi 25 yil esa alohida, yakuniy chegara.",
+   "asos": "JK 69-modda 1-qism «g» bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-53",
+   "tur": "test",
+   "q": "Shartli hukm qilingan harbiy xizmatchi Yo‘ldoshev Akbarning sinov muddatidagi xulq-atvori ustidan kim nazorat olib boradi?",
+   "o": [
+    "Ichki ishlar organlari profilaktika inspektori",
+    "Prokuratura organlari va ularning xodimlari",
+    "Sud ijrochilari xizmatining tegishli bo‘limi",
+    "Harbiy qism yoki muassasa qo‘mondonligi"
+   ],
+   "c": 3,
+   "e": "Oddiy shartli hukm qilinganlar ustidan ichki ishlar organlari nazorat qilsa, harbiy xizmatchilar ustidan nazoratni harbiy qism yoki muassasa qo‘mondonligi olib boradi.",
+   "asos": "JK 72-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-54",
+   "tur": "test",
+   "q": "Karimov Bobur I guruh nogironi, ilgari qasddan jinoyati uchun ozodlikdan mahrum qilingan edi. Hozir o‘ta og‘ir jinoyati uchun hukm qilinmoqda, boshqa to‘siq yo‘q. Sud unga shartli hukm qo‘llashi mumkinmi?",
+   "o": [
+    "Mumkin emas: o‘ta og‘ir jinoyatga shartli hukm qo‘llanmaydi",
+    "Mumkin emas: ilgari sudlanganlik shartli hukmga to‘siq",
+    "Mumkin emas: nogironlik guruhi faqat jazoni yengillashtiradi",
+    "Mumkin: I–II guruh nogironlari uchun cheklovdan istisno bor"
+   ],
+   "c": 3,
+   "e": "O‘ta og‘ir jinoyat va ilgari qasddan ozodlikdan mahrum qilinganlik shartli hukmga to‘siq bo‘lsa-da, I–II guruh nogironlari, ayollar, 18 yoshgacha va 60 yoshdan oshganlar bu taqiqdan mustasno.",
+   "asos": "JK 72-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-55",
+   "tur": "test",
+   "q": "Haydarov Anvar uyushgan guruh qatnashchisi sifatida o‘g‘rilik uchun 6 yil ozodlikdan mahrum qilindi, jazoning 3/4 qismini o‘tab bo‘ldi, tartib-qoidani buzmadi. U muddatidan ilgari shartli ozod qilinishi mumkinmi?",
+   "o": [
+    "Mumkin: jazoning 3/4 qismi har qanday toifa uchun yetarli",
+    "Mumkin emas: uyushgan guruh qatnashchilariga qo‘llanmaydi",
+    "Mumkin: tartib-qoidani buzmaslik yagona shart hisoblanadi",
+    "Mumkin emas: o‘g‘rilik bo‘yicha ozod qilish taqiqlangan"
+   ],
+   "c": 1,
+   "e": "Uyushgan guruh yoki jinoiy uyushma ishtirokchilariga muddatidan ilgari shartli ozod qilish qo‘llanilmaydi; o‘talgan qism va xulq-atvor bu taqiqni bartaraf etmaydi.",
+   "asos": "JK 73-modda 4-qism «v» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-56",
+   "tur": "test",
+   "q": "Mahkum Sattorov Elyor 2 yil ozodlikdan mahrum qilingan (hukm 2020-yil 1-martda kuchga kirgan). 2024-yil 1-iyunda unda ruhiy buzilish yuzaga keldi va majburlov chorasi qo‘llanib, jazodan ozod qilindi. 2026-yil 1-oktabrda tuzaldi. Jazo ijro etiladimi?",
+   "o": [
+    "Ijro etiladi: 3 yil majburlov kunidan hisoblanadi, tugamagan",
+    "Ijro etilmaydi: 3 yillik muddat hukm kuchga kirgan kundan o‘tgan",
+    "Ijro etilmaydi: kasallik jazodan butunlay ozod qilgan",
+    "Ijro etiladi: muddat tuzalgan kundan boshlab hisoblanadi"
+   ],
+   "c": 0,
+   "e": "Tuzalgach jazo ijro etilishi uchun ijro muddati tugamagan bo‘lishi kerak va u majburlov chorasi qo‘llangan kundan hisoblanadi; bu yerda 3 yil 2027-yil 1-iyunda tugaydi.",
+   "asos": "JK 75-modda 3-qism; JK 69-modda 1-qism «a» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-57",
+   "tur": "test",
+   "q": "Xizmat bo‘yicha cheklash jazosiga hukm qilingan harbiy xizmatchi Saidova Zarina jazoni o‘tash paytida homiladorlik va tug‘ish ta’tiliga chiqdi. Uning jazosi bo‘yicha qanday qaror qabul qilinadi?",
+   "o": [
+    "Jazo ta’til tugaguncha to‘xtatib turiladi",
+    "Jazoni o‘tashdan butunlay ozod qilinadi",
+    "Jazo ozodlikni cheklashga almashtiriladi",
+    "Jazo o‘tash joyi o‘zgartirilib davom etadi"
+   ],
+   "c": 1,
+   "e": "Xizmat bo‘yicha cheklash jazosiga hukm qilingan harbiy ayollar homiladorlik va tug‘ish ta’tili berilishi munosabati bilan jazoni o‘tashdan ozod qilinadi.",
+   "asos": "JK 75-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-58",
+   "tur": "test",
+   "q": "Maxsus qism normasida amalda pushaymon bo‘lgan shaxs jazodan ozod qilinishi alohida ko‘rsatilgan. Shaxs shu normadagi shartlarni bajargan. Sud qanday yo‘l tutadi?",
+   "o": [
+    "Ozod qilish yoki qilmaslikni ixtiyoriy hal qiladi",
+    "Jazoni yarmiga kamaytirib, ijroga qaratadi",
+    "Shaxsni jazodan ozod qiladi, sudning ixtiyori yo‘q",
+    "Ozod qilishni faqat prokuror roziligi bilan hal qiladi"
+   ],
+   "c": 2,
+   "e": "Umumiy qoida 71-modda 1–2-qismlarida sud «ozod qilishi mumkin», Maxsus qismda alohida ko‘rsatilgan hollarda esa shaxs «ozod qilinishi lozim», ya’ni majburiy.",
+   "asos": "JK 71-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-59",
+   "tur": "test",
+   "q": "Quyidagi jazolardan qaysi biriga hukm qilingan shaxsga nisbatan muddatidan ilgari shartli ozod qilish qo‘llanilmaydi?",
+   "o": [
+    "Ozodlikni cheklash",
+    "Xizmat bo‘yicha cheklash",
+    "Majburiy jamoat ishlari",
+    "Axloq tuzatish ishlari"
+   ],
+   "c": 2,
+   "e": "Muddatidan ilgari shartli ozod qilish ozodlikdan mahrum qilish, intizomiy qism, xizmat bo‘yicha cheklash, ozodlikni cheklash va axloq tuzatish ishlariga nisbatan qo‘llanadi; majburiy jamoat ishlari unga kirmaydi.",
+   "asos": "JK 73-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-61",
+   "tur": "test",
+   "q": "Murodov Sherzod o‘ta og‘ir jinoyati uchun 12 yil ozodlikdan mahrum qilindi. U jazoning kamida necha yilini haqiqatda o‘tagach, jazoning o‘talmagan qismi yengilroq jazo bilan almashtirilishi mumkin?",
+   "o": [
+    "8 yil",
+    "3 yil",
+    "6 yil",
+    "9 yil"
+   ],
+   "c": 0,
+   "e": "O‘ta og‘ir jinoyat uchun almashtirishga jazoning kamida 2/3 qismi haqiqatda o‘tangan bo‘lishi kerak; 12 yilning 2/3 qismi 8 yilni tashkil qiladi.",
+   "asos": "JK 74-modda 3-qism «v» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-62",
+   "tur": "test",
+   "q": "Jazosi yengilrog‘i bilan almashtirilgan shaxs keyinchalik muddatidan ilgari shartli ozod qilinishi mumkinmi?",
+   "o": [
+    "Mumkin emas: bu choralarni birga qo‘llab bo‘lmaydi",
+    "Mumkin: yengilroq jazoning tegishli qismini o‘tagach",
+    "Mumkin emas: almashtirish ozod qilish o‘rnini bosadi",
+    "Mumkin: almashtirilgan kundanoq, qismi o‘talmasa ham"
+   ],
+   "c": 1,
+   "e": "Qonun almashtirilgan shaxsga yengilroq jazoning tegishli qismini o‘tagach, 73-moddadagi qoidalar bo‘yicha muddatidan ilgari shartli ozod qilish imkonini beradi.",
+   "asos": "JK 74-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-63",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagi hollarning qaysi birida qonun sudga ozod qilish bo‘yicha ixtiyor bermay, shaxs jazoni o‘tashdan «ozod qilinishi lozim» deb belgilaydi?",
+   "o": [
+    "Ijtimoiy xavflilikni yo‘qotganlik uchun ozod qilishda",
+    "Amalda pushaymon bo‘lish bo‘yicha umumiy ozod qilishda",
+    "Muddatidan ilgari shartli ozod qilishni qo‘llashda",
+    "Hukmdan keyin ruhiy holati buzilgan shaxsni ozod qilishda"
+   ],
+   "c": 3,
+   "e": "Ma’ruzada ozod qilishning majburiyligi mezoni bo‘yicha JK 75-moddasining 1-qismi, 69-moddasining 1-qismi va 71-moddasining 3-qismi sudga majburiyat yuklaydigan hollar sifatida ko‘rsatilgan; 70, 71 (1–2-q.), 72, 73-moddalarda sud «mumkin» tartibida hal qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-64",
+   "tur": "test",
+   "q": "Ma’ruzadagi shartlilik mezoniga ko‘ra, quyidagilardan qaysi biri shartli ozod qilish turiga kiradi?",
+   "o": [
+    "Jazoni o‘tashdan muddatidan ilgari shartli ozod qilish",
+    "Ijro etish muddati o‘tganligi munosabati bilan ozod qilish",
+    "Ijtimoiy xavflilikni yo‘qotganlik uchun ozod qilish",
+    "Harbiy xizmatchining xizmatga yaroqsizligi bilan ozod qilish"
+   ],
+   "c": 0,
+   "e": "Shartli turlarda ozod qilish shaxsning keyingi xulq-atvoriga bog‘lanadi va bekor qilinishi mumkin; ma’ruzada ular qatoriga shartli hukm va muddatidan ilgari shartli ozod qilish kiritilgan, qolgan variantlar shartsiz turlardir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-65",
+   "tur": "test",
+   "q": "Muddatidan ilgari shartli ozod qilingan Mahmudov Ismoil sud yuklagan «muayyan joylarga bormaslik» majburiyatini jazoning o‘talmagan qismida bajarmadi. Sud qanday masalani ko‘radi?",
+   "o": [
+    "Prokuror iltimosiga ko‘ra jazoni yengilroqqa almashtirishni",
+    "Shartli ozod qilishni avtomatik bekor qilingan deb topishni",
+    "Shartli ozod qilishni bekor qilish va jazoni o‘tash masalasini",
+    "Mahkum aybini bo‘yniga olsa, majburiyatni qayta yuklashni"
+   ],
+   "c": 2,
+   "e": "Majburiyatni bajarmagan shaxsga nisbatan sud nazorat qiluvchi organning taqdimnomasi bilan shartli ozod qilishni bekor qilish va jazoning o‘talmagan qismini o‘tash masalasini ko‘radi.",
+   "asos": "JK 73-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-66",
+   "tur": "test",
+   "q": "Shartli hukm qo‘llash uchun sud qanday xulosaga kelishi lozim?",
+   "o": [
+    "Jazo tayinlash umuman maqsadga muvofiq emas",
+    "Jazoni o‘tamasdan, nazorat bilan tuzatish mumkinligiga",
+    "Jinoyat ijtimoiy xavfi katta bo‘lmagan toifaga kiradi",
+    "Shaxs aybini bo‘yniga olib arz qilgan va zararni qoplagan"
+   ],
+   "c": 1,
+   "e": "Sud jinoyat xususiyati, shaxs va ish holatlarini hisobga olib, aybdorni jazoni o‘tamasdan turib ham xulqi ustidan nazorat orqali tuzatish mumkinligiga qat’iy ishonch hosil qilishi shart.",
+   "asos": "JK 72-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-67",
+   "tur": "test",
+   "q": "Shartli hukm qilingan shaxsga sinov muddati davomida jazoning shartliligini bekor qilish asoslari yuzaga kelmasa, sud qanday qaror chiqaradi?",
+   "o": [
+    "Jazoni yengilrog‘i bilan almashtirish to‘g‘risida",
+    "Sinov muddatini yana 1 yilga uzaytirish to‘g‘risida",
+    "Jazoning yarmini ijro etish to‘g‘risida",
+    "Tayinlangan jazoni ijro etmaslik to‘g‘risida"
+   ],
+   "c": 3,
+   "e": "Sinov muddatida bekor qilish asoslari yuzaga kelmasa, sud tayinlangan jazoni ijro etmaslik to‘g‘risida qaror chiqaradi, ya’ni jazo o‘talmaydi.",
+   "asos": "JK 72-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-68",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, hajm mezoni bo‘yicha jazoning o‘talmagan qismidan ozod qilish yoki uni yengillashtirish qaysi moddalarda ifodalangan?",
+   "o": [
+    "JK 69 va 70-moddalari",
+    "JK 73 va 74-moddalari",
+    "JK 70 va 71-moddalari",
+    "JK 72 va 75-moddalari"
+   ],
+   "c": 1,
+   "e": "Hajm mezoniga ko‘ra 70 va 71-moddalar jazodan to‘liq ozod qilsa, 73 va 74-moddalar jazoning o‘talmagan qismidan ozod qilish yoki uni yengillashtirishni nazarda tutadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, jazodan ozod qilish qoida tariqasida sud hujjati bilan rasmiylashtirilsa, bu qoidadan qaysi institutlar istisno hisoblanadi?",
+   "o": [
+    "Shartli hukm qilish institutlari",
+    "Jazoni almashtirish institutlari",
+    "Ijro muddati o‘tishi bilan ozod qilish",
+    "Amnistiya va afv etish institutlari"
+   ],
+   "c": 3,
+   "e": "Amnistiya va afv etish boshqa davlat organlarining aktlari asosida qo‘llanadi, shu sababli sud hujjati bilan rasmiylashtirish qoidasidan istisno bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-70",
+   "tur": "test",
+   "q": "Axloq tuzatish ishlariga hukm qilingan Ergasheva Dilfuza jazoni o‘tash vaqtida homiladorlik va tug‘ish ta’tiliga chiqdi. Jazoning taqdiri qanday hal qilinadi?",
+   "o": [
+    "Jazoni o‘tashdan butunlay ozod qilinadi",
+    "Jazo ta’til davrida o‘talgan hisoblanadi",
+    "Jazo ozodlikni cheklashga almashtiriladi",
+    "Jazoni o‘tash 1 yilga qoldiriladi"
+   ],
+   "c": 0,
+   "e": "Majburiy jamoat ishlari yoki axloq tuzatish ishlarini o‘tayotgan ayollar homiladorlik va tug‘ish ta’tiliga chiqsa, jazoni o‘tashdan ozod qilinadi.",
+   "asos": "JK 75-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-71",
+   "tur": "tf",
+   "q": "Jazodan ozod qilish javobgarlikning muqarrarligi prinsipini inkor etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Jazodan ozod qilishda shaxs javobgarlikka tortiladi va qilmishiga davlat nomidan salbiy baho beriladi; faqat jazoni ijro etish rejimi o‘zgaradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-72",
+   "tur": "tf",
+   "q": "Umrbod ozodlikdan mahrum qilishga hukm etilgan shaxsga nisbatan ijro muddatlari o‘tishini qo‘llash masalasini sud hal qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Umrbod jazoga hukm etilganlar uchun muddatlar o‘tishini qo‘llash masalasi umumiy tartibda emas, sud tomonidan alohida hal qilinadi.",
+   "asos": "JK 69-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-73",
+   "tur": "tf",
+   "q": "O‘ta og‘ir jinoyati uchun hukm qilingan 17 yoshli shaxsga shartli hukm qo‘llanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "O‘ta og‘ir jinoyat uchun shartli hukm taqiqi 18 yoshga to‘lmagan shaxslarga nisbatan amal qilmaydi, shuning uchun 17 yoshli shaxsga u qo‘llanishi mumkin.",
+   "asos": "JK 72-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-74",
+   "tur": "tf",
+   "q": "Muddatidan ilgari shartli ozod qilish ozodlikni cheklash jazosiga hukm qilingan shaxslarga nisbatan ham qo‘llanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun shartli ozod qilish qo‘llanadigan jazolar doirasiga ozodlikni cheklashni ham kiritgan.",
+   "asos": "JK 73-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-75",
+   "tur": "tf",
+   "q": "Uyushgan guruh qatnashchisiga jazoni yengilrog‘i bilan almashtirish qo‘llanilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Almashtirish muddatidan ilgari shartli ozod qilishdan taqiqlangan shaxslarga, jumladan uyushgan guruh qatnashchilariga nisbatan qo‘llanilmaydi.",
+   "asos": "JK 74-modda 5-qism; JK 73-modda 4-qism «v» bandi",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-76",
+   "tur": "sl",
+   "q": "Uzoq muddatga ozodlikdan mahrum qilingan Nazarov Jahongir jazoni o‘tashda qat’iy tuzalish yo‘liga o‘tdi, intizomiy jazo olmadi. U afv etish haqida iltimosnomani jazoning kamida necha yilini haqiqatda o‘tab bo‘lgach berishi mumkin?",
+   "v": 15,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Qat’iy tuzalish yo‘liga o‘tgan, intizomiy jazo olmagan va halol mehnat qilgan mahkum uzoq muddatli jazoning kamida 15 yilini o‘tagach afv iltimosnomasini beradi.",
+   "asos": "JK 76-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-77",
+   "tur": "sl",
+   "q": "Mahkum Sodiqov Elyor o‘ta og‘ir jinoyati uchun 8 yil ozodlikdan mahrum qilindi. Muddatidan ilgari shartli ozod qilish uchun u jazoning kamida necha yilini haqiqatda o‘tashi kerak?",
+   "v": 6,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "O‘ta og‘ir jinoyat uchun jazoning kamida 3/4 qismi haqiqatda o‘talishi talab etiladi; 8 yilning 3/4 qismi 6 yilga teng.",
+   "asos": "JK 73-modda 3-qism «v» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-78",
+   "tur": "yoz",
+   "q": "Javobgarlikdan ozod qilishdan farqli o‘laroq, jazodan ozod qilishda shaxsga nisbatan ayblov hukmi chiqariladi va u «___» maqomiga ega bo‘ladi. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "mahkum",
+   "len": 6,
+   "e": "Jazodan ozod qilishda ayblov hukmi chiqariladi yoki chiqarilgan bo‘ladi, shaxs esa mahkum maqomida bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-14-79",
+   "tur": "yoz",
+   "q": "JK 75-moddasining nomi: «___ yoki mehnat qobiliyatini yo‘qotish oqibatida jazodan ozod qilish». Bo‘sh joyga bitta so‘z yozing.",
+   "w": "kasallik",
+   "len": 8,
+   "e": "Modda hukmdan keyin og‘ir kasallikka chalingan yoki mehnat qobiliyatini yo‘qotgan shaxsni jazodan ozod qilish masalasini tartibga soladi.",
+   "asos": "JK 75-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-14-80",
+   "tur": "tr",
+   "q": "Shartli hukm qilingan shaxs majburiyatni bajarmaganda jazoning shartliligi bekor qilinishi bosqichlarini tartiblang.",
+   "o": [
+    "Sud shartli hukm qo‘llab, sinov muddatini belgilaydi",
+    "Shaxs sinov muddatida yuklangan majburiyatni bajarmaydi",
+    "Nazorat organi sudga taqdimnoma kiritadi",
+    "Sud shartlilikni bekor qilib, jazoni ijro etish haqida ajrim chiqaradi"
+   ],
+   "e": "Sud shartli hukm qiladi, shaxs majburiyatni buzadi, nazorat organi taqdimnoma kiritadi, sud esa shartlilikni bekor qilib jazoni ijro etishga ajrim chiqaradi.",
+   "asos": "JK 72-modda 1-qism, 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

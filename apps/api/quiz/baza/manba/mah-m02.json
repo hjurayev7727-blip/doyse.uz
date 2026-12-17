@@ -825,6 +825,489 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": true
+  },
+  {
+   "id": "mah1-02-51",
+   "tur": "test",
+   "q": "Tuman hokimligi «Baraka Savdo» MChJga qurilish ruxsatnomasini berdi. Qo‘shni uy egasi Yusupova Malika qurilish uning huquqlariga daxldor ekanini bildirdi. Qonunga ko‘ra Yusupova ma’muriy ish yuritishda qaysi sifatda ishtirok etadi?",
+   "o": [
+    "Uchinchi shaxs sifatidagi ishtirokchi",
+    "Ruxsatnomani oluvchi sifatidagi ishtirokchi",
+    "Organ tomonidan jalb etilgan guvoh",
+    "Organ nomidan harakat qiluvchi vakil"
+   ],
+   "c": 0,
+   "e": "Huquqlari va qonuniy manfaatlariga hujjat daxldor bo‘lgan yoki bo‘lishi mumkin shaxs uchinchi shaxs hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 22-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-52",
+   "tur": "test",
+   "q": "Ma’muriy organ uchinchi shaxsni ma’muriy ish yuritishda ishtirok etishga qachon majburiy tartibda jalb etadi?",
+   "o": [
+    "Manfaatdor shaxs iltimos qilgan hollarda",
+    "Qonunchilikda belgilangan hollarda",
+    "Adresat rozilik bergan hollarda",
+    "Ish 30 ish kunidan oshgan hollarda"
+   ],
+   "c": 1,
+   "e": "Boshqa hollarda organ jalb qilish masalasini o‘z tashabbusi yoki manfaatdor shaxsning iltimosnomasiga ko‘ra hal qiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 22-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-53",
+   "tur": "test",
+   "q": "Ma’muriy ish yuritishda ishtirokchi Bekmuratov Ayrat ish yuritish tilini yaxshi bilmaydi. Qonunga ko‘ra u qanday huquqqa ega?",
+   "o": [
+    "Ish yuritish tilini o‘zgartirishni organdan talab etish",
+    "Tarjima xarajatlarini organ zimmasiga yuklash",
+    "O‘z ona tilida so‘zlash va tarjima xizmatidan foydalanish",
+    "Ishda ishtirok etmasdan, ishni yozma ko‘rishni so‘rash"
+   ],
+   "c": 2,
+   "e": "Ishtirokchilar zarurat bo‘lganda tarjima xizmatidan foydalanishi va o‘z ona tilida so‘zlashi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 25-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-54",
+   "tur": "test",
+   "q": "«Navro‘z Savdo» MChJ ish yuritishdan chiqdi, uning huquqiy vorisi «Oqtepa Agro» MChJ esa ishga kirishdi. Qonunga ko‘ra voris kirishguniga qadar amalga oshirilgan harakatlar vorisga nisbatan qanday?",
+   "o": [
+    "Majburiy emas, voris yangi ariza berishi shart",
+    "Yarmi hajmida majburiy hisoblanadi",
+    "Organ qarori bilan tasdiqlangandagina majburiy",
+    "Oldingi shaxs kabi shu darajada majburiy"
+   ],
+   "c": 3,
+   "e": "Voris ishga kirgunga qadar bajarilgan harakatlar oldingi manfaatdor shaxs uchun qanchalik majburiy bo‘lsa, vorisga ham shunchalik majburiy.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 26-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-55",
+   "tur": "test",
+   "q": "Ma’muriy organ guvoh, ekspert va tarjimonni qaysi holatlar uchun javobgarlik to‘g‘risida ogohlantirishi shart?",
+   "o": [
+    "Yolg‘on ko‘rsatuv, noto‘g‘ri xulosa yoki tarjima uchun",
+    "Ish yuritishga kechikib kelgani va nusxa ko‘chirgani uchun",
+    "Ish natijalarini uchinchi shaxslarga oshkor qilgani uchun",
+    "Boshqa organga xizmat ko‘rsatgani va haq olgani uchun"
+   ],
+   "c": 0,
+   "e": "Ogohlantirish organ uchun majburiy bo‘lib, bila turib bunday ma’lumot berish javobgarlikka sabab bo‘ladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 27-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-56",
+   "tur": "test",
+   "q": "Guvoh Eshmatova Zulfiya organga ko‘rsatuv berishga rozi emas. Qonunchilikda boshqacha qoida bo‘lmasa, guvoh ma’muriy ish yuritishga qanday tartibda jalb etiladi?",
+   "o": [
+    "Majburiy keltirish tartibida jalb etiladi",
+    "Ixtiyoriy tartibda jalb etiladi",
+    "Prokuror sanksiyasi bilan jalb etiladi",
+    "Hokim topshirig‘iga ko‘ra jalb etiladi"
+   ],
+   "c": 1,
+   "e": "Guvoh o‘z xohishiga ko‘ra og‘zaki yoki yozma ko‘rsatuv beradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 28-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-57",
+   "tur": "test",
+   "q": "Mutaxassis Karimov Odil unga topshirilgan masala bo‘yicha zarur bilim va ko‘nikmaga ega emasligini aniqladi. Qonunga ko‘ra u qanday qaror qabul qilishi mumkin?",
+   "o": [
+    "Vazifani boshqa mutaxassisga topshirishi",
+    "Xulosani taxminiy ma’lumotlarga tayanib berishi",
+    "Ish yuritishda ishtirok etishdan bosh tortishi",
+    "Ishtirokni organ roziligisiz davom ettirishi"
+   ],
+   "c": 2,
+   "e": "Zarur bilim bo‘lmasa, mutaxassis ishtirok etishdan bosh tortishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 30-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-58",
+   "tur": "test",
+   "q": "Tuman hokimi «Oqtepa Agro» MChJ uchun majburiy qaror chiqardi, ammo uni Yagona elektron tizimda ro‘yxatdan o‘tkazmadi. Qonunga ko‘ra bu qaror qanday baholanadi?",
+   "o": [
+    "E’lon qilingach, to‘liq kuchga kiradi",
+    "10 kundan keyin avtomatik kuchga kiradi",
+    "Hokim imzolagan paytdan kuchga kiradi",
+    "Huquqiy oqibatlarga olib kelmaydi"
+   ],
+   "c": 3,
+   "e": "Ro‘yxatdan o‘tkazilmagan hujjat tegishli munosabatlarni tartibga solish uchun asos bo‘la olmaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 6-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-59",
+   "tur": "test",
+   "q": "Qonunga ko‘ra xalq deputatlari Kengashi raisi va uning o‘rinbosari o‘z faoliyatini qanday asosda amalga oshiradi?",
+   "o": [
+    "Jamoatchilik asosida amalga oshiradi",
+    "Doimiy ish haqi to‘lanadigan lavozimda",
+    "Hokim topshirig‘iga ko‘ra, shartnoma asosida",
+    "Prezident belgilagan shtat birligida"
+   ],
+   "c": 0,
+   "e": "Rais va o‘rinbosar Kengashning vakolatlari muddatiga saylanadi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 161-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-60",
+   "tur": "test",
+   "q": "Tuman Kengashi raisi etib saylangan Ergashev Botir siyosiy partiya a’zosi. Qonunga ko‘ra u rais vazifalarini bajarish davrida partiya a’zoligi bilan bog‘liq qanday holatda bo‘ladi?",
+   "o": [
+    "Partiya a’zoligini saqlaydi va partiya guruhini boshqaradi",
+    "A’zoligi to‘xtatib turiladi, partiya guruhiga kira olmaydi",
+    "Partiyadan butunlay chiqadi va qayta kirmasligi shart",
+    "A’zoligini saqlab, doimiy komissiyaga rahbarlik qiladi"
+   ],
+   "c": 1,
+   "e": "Rais siyosiy partiyaga a’zolikni to‘xtatib turadi, shuningdek doimiy komissiyalar va partiya guruhlari tarkibiga kirmaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 161-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-61",
+   "tur": "test",
+   "q": "Tuman Kengashi raisi Valiyev Jasur muddatidan ilgari ozod qilinmoqda. Qonunga ko‘ra bu qarorga Kengash deputatlari umumiy sonining qanday ko‘pchiligi ovoz berishi kerak?",
+   "o": [
+    "Umumiy sonning yarmidan ko‘prog‘i",
+    "Umumiy sonning uchdan 1 qismidan ko‘prog‘i",
+    "Umumiy sonning 2/3 qismidan ko‘prog‘i",
+    "Umumiy sonning 3/4 qismi"
+   ],
+   "c": 2,
+   "e": "Masala deputatlarning kamida uchdan 1 qismidan iborat guruh taklifiga binoan ko‘riladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 164-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-62",
+   "tur": "test",
+   "q": "Yangi saylangan tuman Kengashining birinchi sessiyasi qonunga ko‘ra kim tomonidan va qancha muddatda chaqiriladi?",
+   "o": [
+    "Rais tomonidan, kechi bilan 1 oy ichida",
+    "Viloyat Kengashi raisi tomonidan, 1 oy ichida",
+    "Prezident vakili tomonidan, 10 kun ichida",
+    "Hokim tomonidan, kechi bilan 3 hafta ichida"
+   ],
+   "c": 3,
+   "e": "Sessiyani saylovdan keyin hokim chaqiradi; birinchi sessiyani esa saylov komissiyasi raisi ochib beradi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 17-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-63",
+   "tur": "test",
+   "q": "Tuman hokimining o‘rinbosari Qodirov Aziz xususiy MChJda haq to‘lanadigan direktor lavozimini ham egallamoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin emas: bunday lavozimni egallash taqiqlangan",
+    "Mumkin: agar hokim yozma rozilik bersa",
+    "Mumkin: agar ish vaqtidan tashqarida bajarilsa",
+    "Mumkin emas, ammo 1 yildan keyin ruxsat etiladi"
+   ],
+   "c": 0,
+   "e": "Hokim, uning o‘rinbosarlari va hokimlik xodimlari boshqa haq to‘lanadigan lavozimni egallay olmaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-64",
+   "tur": "test",
+   "q": "Samarqand tuman Kengashi qonunchilikka zid qaror qabul qildi. Qonunga ko‘ra bu qaror belgilangan tartibda qaysi organ tomonidan bekor qilinadi?",
+   "o": [
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis Senati",
+    "Viloyat hokimi",
+    "Adliya vazirligi"
+   ],
+   "c": 1,
+   "e": "Senat qarori bilan bekor qilingan Kengash qarori o‘z amalini tugatadi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 26-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-65",
+   "tur": "test",
+   "q": "Vazir Tojiyeva Kamola o‘zi rahbarlik qilayotgan vazirlikda tizimdagi kadrlar siyosatini qanday amalga oshiradi?",
+   "o": [
+    "Vazirlar Mahkamasi ruxsati bilan, har bir lavozim uchun",
+    "Prezident Administratsiyasi bilan kelishib",
+    "Davlat xizmati qonunchiligiga muvofiq mustaqil ravishda",
+    "Vazirlik hay’ati qarori bilan, kollegial tartibda"
+   ],
+   "c": 2,
+   "e": "Vazir kadrlar siyosatini davlat xizmati to‘g‘risidagi qonunchilikka muvofiq mustaqil ravishda amalga oshiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 25-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-66",
+   "tur": "test",
+   "q": "Prezident Bosh vazir Mirzayev Akmalni lavozimidan ozod etdi. Qonunga ko‘ra bu Hukumatning holatiga qanday ta’sir qiladi?",
+   "o": [
+    "Hukumat vazirlardan birining rahbarligida ishlaydi",
+    "Vazirlar Mahkamasi tarkibi avvalgidek saqlanadi",
+    "Hukumat faoliyati Prezident Administratsiyasiga o‘tadi",
+    "Hukumatning bir vaqtda iste’fosiga sabab bo‘ladi"
+   ],
+   "c": 3,
+   "e": "Bosh vazirning ozod etilishi Hukumatning iste’fosiga sabab bo‘ladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 8-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-67",
+   "tur": "test",
+   "q": "Darslikka ko‘ra xususiy shaxslarga beriladigan himoya kafolatlari qatoriga nima kiradi?",
+   "o": [
+    "Sudga shikoyat qilish va zararning davlat tomonidan qoplanishi",
+    "Hujjatlar bilan tanishish va tinglanish imkoniyati",
+    "Huquqni mutanosib cheklash va noaniqlikni shaxs foydasiga talqin qilish",
+    "Murojaat qilish huquqi va qarorning asoslantirilishi"
+   ],
+   "c": 0,
+   "e": "Qolgan variantlar protsessual va moddiy kafolatlarga kiradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-68",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ruxsat berish rejimida asosiy kafolat nima?",
+   "o": [
+    "Ruxsat berish muddatining cheksiz bo‘lishi",
+    "Rad etish asoslarining qonunda to‘liq sanalishi",
+    "Rad etish asoslarini organ o‘zi belgilashi",
+    "Ruxsatnomani istalgan payt qaytarib olish"
+   ],
+   "c": 1,
+   "e": "Rad etish asoslari yopiq ro‘yxat bo‘lib, organ ularni kengaytira olmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-69",
+   "tur": "test",
+   "q": "Raqobat qo‘mitasi boshqa tizimdagi «Oqtepa Agro» MChJga o‘z funksional sohasida majburiy talablar qo‘ydi. Darslikka ko‘ra bu organ va tashkilot o‘rtasida qanday munosabat?",
+   "o": [
+    "Vertikal munosabat",
+    "Gorizontal munosabat",
+    "Diagonal munosabat",
+    "Ichki munosabat"
+   ],
+   "c": 2,
+   "e": "Diagonal munosabatda tarmoqlararo organ boshqa tizimdagi tashkilotga majburiy talablar qo‘yadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-70",
+   "tur": "test",
+   "q": "Vazirlik o‘z vakolatining bir qismini o‘zining viloyat bo‘linmasiga berdi. Darslikka ko‘ra bu markazsizlashtirishning qaysi shakli?",
+   "o": [
+    "Devolyutsiya",
+    "Delegatsiya",
+    "Muvofiqlashtirish",
+    "Dekonsentratsiya"
+   ],
+   "c": 3,
+   "e": "Dekonsentratsiyada vakolat markaziy organning o‘z hududiy bo‘linmasiga beriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-71",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra chet el fuqarosi Smith John qonunda boshqacha belgilanmagan bo‘lsa, O‘zbekistonda ma’muriy organga murojaat qilishi va ma’muriy sudga shikoyat qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Chet elliklar maqomining asosiy qoidasi milliy rejim bo‘lib, farqlar qonunda aniq belgilangan sohalarda qo‘llanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-72",
+   "tur": "tf",
+   "q": "Hokim rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun javobgarlik Kengashga yuklanadi, hokim esa shaxsan javobgar bo‘lmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Hokim o‘z vakolatlarini yakkaboshchilik asosida amalga oshiradi va javobgarlikni shaxsan o‘zi ko‘taradi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-73",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ichki hujjat fuqarolar yoki tashkilotlar uchun majburiy qoidalar belgilasa, u mazmunan normativ-huquqiy hujjat hisoblanadi va davlat ro‘yxatidan o‘tkazilishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ichki tartib tashqi shaxslarga ta’sir qila boshlagan joyda tashqi huquq talablariga bo‘ysunadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-74",
+   "tur": "yoz",
+   "q": "Ma’muriy organ fan, texnika, san’at yoki hunar sohasida maxsus bilimlar talab etiladigan masalalar yuzasidan xulosa olish uchun nimani tayinlashi mumkin? (bitta so‘z)",
+   "w": "ekspertiza",
+   "len": 10,
+   "e": "Ekspert o‘z tekshirishlari natijalari bo‘yicha xulosa taqdim etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 29-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-75",
+   "tur": "yoz",
+   "q": "Tarjima qilish uchun zarur tillarni, shu jumladan kar-soqovlarning imo-ishoralarini biladigan shaxs qonunda kim deb ataladi? (bitta so‘z)",
+   "w": "tarjimon",
+   "len": 8,
+   "e": "Bu shaxs ma’muriy ishni hal qilishga ko‘maklashuvchilardan biri hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 30-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-76",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra qaror qabul qilish vakolatlarining markaziy organlarda to‘planishi qanday ataladi? (bitta so‘z)",
+   "w": "markazlashtirish",
+   "len": 16,
+   "e": "U yagona standart va qat’iy nazoratni ta’minlaydi, lekin sekinlik xavfini tug‘diradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-77",
+   "tur": "sl",
+   "q": "Hokim xalq deputatlari Kengashining qonunchilikka zid qarorini qayta ko‘rib chiqish to‘g‘risida taqdimnoma kiritdi. Kengash taqdimnomani necha oylik muddatda ko‘rib chiqib, qaror qabul qiladi?",
+   "v": 1,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Kengash taqdimnomani qanoatlantirmasa, masala yuqori turuvchi organ tomonidan hal etiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 26-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-78",
+   "tur": "sl",
+   "q": "Viloyat Kengashi taqdim etilgan hokim nomzodlarini necha marta rad etgan taqdirda Prezident hokim vazifasini bajaruvchini tayinlash va Kengashni tarqatib yuborish huquqiga ega?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bunda Kengashga saylov tarqatib yuborish to‘g‘risidagi qaror qabul qilingan kundan 3 oy ichida o‘tkaziladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-79",
+   "tur": "tr",
+   "q": "Viloyat hokimini lavozimga tayinlash bosqichlarini qonunga ko‘ra to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident partiya guruhlari bilan maslahatlashuvlar o‘tkazadi",
+    "Nomzod tasdiqlash uchun viloyat Kengashiga taqdim etiladi",
+    "Nomzod hududni rivojlantirish dasturi va korrupsiyaga qarshi kurash rejasini taqdim etadi",
+    "Kengash deputatlar umumiy sonining ko‘pchilik ovozi bilan nomzodni tasdiqlaydi",
+    "Prezident Kengash qaroriga muvofiq farmon qabul qiladi"
+   ],
+   "e": "Avval maslahatlashuv va taqdim etish, so‘ng dastur taqdimoti va ovoz berish, oxirida Prezident farmoni keladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-80",
+   "tur": "tr",
+   "q": "Xalq deputatlari Kengashi raisini saylash bosqichlarini qonunga ko‘ra to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Kengashning birinchi sessiyasi rais saylashdan boshlanadi",
+    "Har bir partiya deputatlaridan partiyalar vakillari guruhi tashkil etiladi",
+    "Guruh tavsiyasi asosida rais lavozimiga nomzodlar shakllantiriladi",
+    "Nomzod deputatlar umumiy sonining ko‘pchilik ovozini oladi",
+    "Saylanganlik to‘g‘risidagi qarorni sessiyada raislik qiluvchi imzolaydi"
+   ],
+   "e": "Nomzodlar avval partiyalar vakillari guruhi tavsiyasi asosida shakllanadi, so‘ng ovoz beriladi va qaror rasmiylashtiriladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 163-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [
