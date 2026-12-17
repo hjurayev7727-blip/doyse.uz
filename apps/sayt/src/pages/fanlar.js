@@ -18,7 +18,8 @@ export function fanKarta(f) {
   const ochiq = f.st !== 'soon';
   return h(
     'a.fan-karta',
-    { href: '/fanlar/' + f.id, style: b.uslub },
+    // 17.12 03:29 (Sultan karta): «Tez kunda» fanlar kulrang va ixcham
+    { href: '/fanlar/' + f.id, style: ochiq ? b.uslub : null, class: ochiq ? '' : 'fan-karta--tez' },
     h('span.fan-karta__ik', ikon(b.ikon, { o: 24 })),
     h('strong.fan-karta__nom', f.n),
     h('span.fan-karta__meta', ochiq ? fanMeta(f) : 'Tez kunda'),
@@ -32,7 +33,8 @@ export default async function fanlarSahifa() {
   const F = r.fans;
   let soz = '';
   const mening = kirganmi() ? S.fanlarim.map(m => F.find(f => f.id === m.fan)).filter(Boolean) : [];
-  const ochiqKurs = mening[0]?.kurs || 1;
+  // 17.12 03:30 (Sultan karta): «Mening fanlarim» bo'lsa hamma kurs yopiq (takror yo'q); mehmonda 1-kurs ochiq
+  const ochiqKurs = mening.length ? 0 : 1;
 
   // my.gov tartibi: filtr chiplari yo'q — 1–4 kurs alohida guruh bo'lib ketma-ket, qidiruv tepada
   const ruyxat = h('div');
@@ -72,7 +74,8 @@ export default async function fanlarSahifa() {
       }),
       // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
       mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(fanKarta))),
-      ruyxat,
+      // 17.12: «Mening fanlarim» bo'lsa — kurslar «Barcha fanlar» sarlavhasi ostida (bo'sh oraliq o'rniga)
+      mening.length ? h('section', sekSarlavha('Barcha fanlar', { id: 'barcha' }), ruyxat) : ruyxat,
       // 16.12 (Sultan): fan mashqlari O'yinlardan shu yerga ko'chdi
       h(
         'section',

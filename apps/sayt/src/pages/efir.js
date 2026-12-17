@@ -45,7 +45,7 @@ const kesh = {};
 const bir = (k, f) => (kesh[k] ||= f());
 
 export default async function efir({ p }) {
-  const yol = [{ nom: 'Studiya', url: '/studiya' }, { nom: 'Ishlarim', url: '/studiya?tab=mening' }];
+  const yol = [{ nom: 'Studio', url: '/studiya' }, { nom: 'Ishlarim', url: '/studiya?tab=mening' }];
   if (!kirganmi()) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), kirishKerak('Darsni o‘tkazish')) };
   const r = await api('web.dars.list', { token: S.token, guruhlar: 1 });
   if (r.err) return { title: 'Dars doskasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars doskasi' }), xato(r.err)) };

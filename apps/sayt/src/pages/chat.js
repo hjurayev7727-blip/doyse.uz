@@ -408,6 +408,12 @@ function hammasi() {
 
 // Lenta (Threads/X kabi): tanishlar va guruhdoshlar hozir nima qilyapti, bugungi natijalar
 function lenta(O) {
+  // 17.12 03:28 (Sultan karta): ustoz kanali bosh sahifadan shu yerga ko'chdi
+  const kanal = h('div.chat-lenta__kanal');
+  import('./bosh.js').then(m => m.kanalBlok && kanal.append(m.kanalBlok())).catch(() => {});
+  return h('div', kanal, lentaIchi(O));
+}
+function lentaIchi(O) {
   if (!O.lenta?.length) return bosh({ ikonka: 'odamlar', nom: 'Lenta hozircha bo‘sh', matn: 'Guruhdoshlaringiz test ishlasa, o‘yin o‘ynasa yoki darsga kirsa — shu yerda ko‘rinadi.', amal: h('a.btn.btn--sariq', { href: '/chat?k=odamlar' }, 'Odam topish') });
   return h(
     'div.chat-lenta',

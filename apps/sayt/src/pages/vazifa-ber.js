@@ -7,7 +7,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, kirishKerak, bosh, tugma, xato, chiplar } from '../ui/komponent.js';
 
-const YOL = [{ nom: 'Studiya', url: '/studiya' }];
+const YOL = [{ nom: 'Studio', url: '/studiya' }];
 const XATO = { savol: 'Bu to‘plamda variantli savol yetarli emas.', items: 'Bu to‘plamda variantli savol yetarli emas.', max: 'Bu guruhda ochiq vazifalar ko‘p. Avval eskilarini yakunlang.', gid: 'O‘yin topilmadi.' };
 const tanla = (id, L, v) => h('select.kiritma', { id }, L.map(([k, nom]) => h('option', { value: k, selected: String(k) === String(v) }, nom)));
 const maydon = (nom, el) => h('div.maydon', h('label', { for: el.id }, nom), el);

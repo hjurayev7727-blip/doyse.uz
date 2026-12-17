@@ -8,7 +8,9 @@ import './styles/asos.css';
 import './styles/qobiq.css';
 import './styles/komponent.css';
 import './styles/harakat.css';
+import './styles/maskot.css';
 import './styles/bayram.css';
+import './styles/telefon.css'; // 17.12: telefon va mini app yangi dizayni
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
@@ -25,6 +27,7 @@ import { xato, skelet } from './ui/komponent.js';
 import { kirishgaQaytish } from './pages/kirish.js';
 import { darvozali } from './core/darvoza.js';
 import { yozuvBoshla } from './core/yozuv.js';
+import { petUrnat } from './ui/pet.js';
 
 // ---- Yo'llar (K5: haqiqiy manzillar). Har sahifa alohida bo'lak — kerak bo'lganda yuklanadi (K27). ----
 const P = {
@@ -126,8 +129,34 @@ const ESDA = new Map();
 const esdaKalit = r => r.path + location.search;
 let tegdiEsda = false;
 
+// 17.12 (Sultan karta): katta sarlavha ko'rinmay qolganda tepada kichik nom chiqadi (iOS large title)
+let sarlavhaKo;
+function sarlavhaKuzat() {
+  sarlavhaKo?.disconnect();
+  document.documentElement.classList.remove('sarlavha-kichik');
+  const h1 = asosiy.querySelector('h1');
+  const yuq = document.querySelector('.yuqori');
+  if (!h1 || !yuq || !('IntersectionObserver' in window)) return;
+  let nom = yuq.querySelector('.yuqori__nom');
+  if (!nom) {
+    nom = h('span.yuqori__nom', { 'aria-hidden': 'true' });
+    yuq.append(nom);
+  }
+  nom.textContent = h1.textContent.trim();
+  sarlavhaKo = new IntersectionObserver(([e]) => document.documentElement.classList.toggle('sarlavha-kichik', !e.isIntersecting && e.boundingClientRect.top < 80), { rootMargin: '-64px 0px 0px 0px' });
+  sarlavhaKo.observe(h1);
+}
+
+// 17.12 (Sultan karta «iOS kabi»): o'tish yo'nalishi — ichkariga o'ngdan, orqaga chapdan, tablar orasida yengil
+let oldingiYol = '';
+function otishYon(r) {
+  asosiy.dataset.otish = r.pop ? 'orqa' : ota(r.path) && (r.path.startsWith(oldingiYol + '/') || !ota(oldingiYol)) ? 'ichkari' : 'tab';
+  oldingiYol = r.path;
+}
+
 async function chiz(r) {
   const meniki = ++navbat;
+  otishYon(r);
   qobiqYangila(r.path);
   document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
   orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
@@ -138,6 +167,9 @@ async function chiz(r) {
   let esdadan = false;
   if (esda && asosiy.dataset.yol !== r.path) {
     mount(asosiy, esda.node);
+    asosiy.classList.remove('kirdi');
+    void asosiy.offsetWidth;
+    asosiy.classList.add('kirdi');
     document.title = esda.title;
     esdadan = true;
     tegdiEsda = false;
@@ -189,6 +221,7 @@ async function chiz(r) {
     }
     mount(asosiy, node);
     holatPing(r.path);
+    sarlavhaKuzat();
     asosiy.classList.remove('kirdi');
     void asosiy.offsetWidth;
     asosiy.classList.add('kirdi');
@@ -282,4 +315,32 @@ function tabJoyQayt(saqla = false) {
   qoy();
   requestAnimationFrame(qoy);
   return true;
+}
+
+// 17.12: Doysecha pet (Kimi uslubida) — gapirmaydi, harakatlanadi, surib/kattalashtirib bo'ladi
+petUrnat();
+
+// 17.12: chap chetdan o'ngga surish — orqaga (Telegram mini app ichida ham iOS kabi)
+if (matchMedia('(pointer: coarse)').matches) {
+  let sx = null;
+  let sy = 0;
+  addEventListener('touchstart', e => {
+    const t = e.touches[0];
+    sx = t.clientX < 22 && e.touches.length === 1 && ota(location.pathname) ? t.clientX : null;
+    sy = t.clientY;
+  }, { passive: true });
+  addEventListener('touchmove', e => {
+    if (sx == null) return;
+    const t = e.touches[0];
+    const dx = t.clientX - sx;
+    if (Math.abs(t.clientY - sy) > 40) sx = null;
+    else asosiy.style.transform = dx > 0 ? `translateX(${Math.min(dx, innerWidth) * 0.6}px)` : '';
+  }, { passive: true });
+  addEventListener('touchend', e => {
+    if (sx == null) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    sx = null;
+    asosiy.style.transform = '';
+    if (dx > 90) history.back();
+  });
 }

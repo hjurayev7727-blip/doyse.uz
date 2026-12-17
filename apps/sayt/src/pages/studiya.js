@@ -61,7 +61,7 @@ export default async function studiya({ query }) {
   const node = h(
     'div.sahifa.st-ish',
     bolimBosh({
-      nom: 'Studiya',
+      nom: 'Studio',
       izoh: 'Dars va o‘yin yarating — yaratgan har kim Creator',
       rasm: '/rasm/kampus/kinozal.webp',
       // 16.12 (47 karta, 17A): Kutubxona va Natijalar — sarlavha yonida ixcham ikonkalar; «Barcha ishlarim» yo'q
@@ -74,10 +74,10 @@ export default async function studiya({ query }) {
         ].map(([n, u, ik]) => h('a', { href: u, 'aria-current': tab && u.endsWith(tab) ? 'page' : null }, ikon(ik, { o: 20 }), h('span', n))),
       ),
     }),
-    tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studiya')) : null,
+    tab ? h('a.st-orqaga', { href: '/studiya' }, ikon('chap', { o: 18 }), h('span', 'Studio')) : null,
     ...[ichi].flat(),
   );
-  return { title: 'Studiya', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
+  return { title: 'Studio', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
 function yaratish(F, tanlangan, format, fanId) {
@@ -91,6 +91,13 @@ function yaratish(F, tanlangan, format, fanId) {
       'section.st-hero',
       h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni yozing, o‘yinlarni tanlang — dars tayyor.')),
       h('a.btn.btn--sariq.st-hero__tugma', { href: kir('/studiya?tur=dars') }, ikon('plus', { o: 22 }), h('span', 'Yangi dars')),
+    ),
+    // 17.12 (telefon 42A): Kutubxona va Natijalar — «Yangi dars» ostida 2 tugma (faqat telefonda)
+    h(
+      'nav.st-tez',
+      { 'aria-label': 'Studiya bo‘limlari' },
+      h('a', { href: '/studiya?tab=kutubxona' }, ikon('kitob', { o: 22 }), h('span', 'Kutubxona')),
+      h('a', { href: '/studiya?tab=natijalar' }, ikon('grafik', { o: 22 }), h('span', 'Natijalar')),
     ),
     kirganmi() && h('section', sekSarlavha('Ishlarim', { id: 'st-men', barchasi: '/studiya?tab=mening' }), ishlarim({ son: 4, bosh: true })),
     !kirganmi() && kirishKerak('Yaratish'),

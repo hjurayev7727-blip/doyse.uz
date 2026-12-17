@@ -19,7 +19,7 @@ import { darsTekshir, rasmlar } from '../core/savol-tekshir.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
-  { nom: 'Studiya', url: '/studiya' },
+  { nom: 'Studio', url: '/studiya' },
 ];
 const XATO = { noust: 'Hisobingiz bloklangan. Admin bilan bog‘laning.', max: 'Darslar soni chegaraga yetdi (120). Keraksizini o‘chiring.', mavzu: 'Bu mavzuda savollar topilmadi. Boshqa mavzuni tanlang.' };
 const xm = e => XATO[e] || xatoMatni(e);
@@ -132,7 +132,7 @@ export async function nusxaSahifa({ p }) {
   const bosh0 = nom => sarlavha({ yol: YOL, nom });
   if (!kirganmi()) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), kirishKerak('Darsni nusxalash')) };
   const r = await api('web.dars.korish', { token: S.token, id: p.id });
-  if (r.err) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), bosh({ ikonka: 'dars', nom: 'Dars topilmadi', matn: 'Ustoz darsni o‘chirgan bo‘lishi mumkin.', amal: tugma('Studiya', { href: '/studiya' }) })) };
+  if (r.err) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), bosh({ ikonka: 'dars', nom: 'Dars topilmadi', matn: 'Ustoz darsni o‘chirgan bo‘lishi mumkin.', amal: tugma('Studio', { href: '/studiya' }) })) };
   const nusxa = async e => {
     e.currentTarget.disabled = true;
     const n = await api('web.dars.nusxa', { token: S.token, id: p.id });

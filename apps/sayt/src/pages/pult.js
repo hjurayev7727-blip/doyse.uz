@@ -6,7 +6,7 @@ import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { sarlavha, kirishKerak, tugma, bosh } from '../ui/komponent.js';
 
-const YOL = [{ nom: 'Studiya', url: '/studiya' }];
+const YOL = [{ nom: 'Studio', url: '/studiya' }];
 
 export default async function pult() {
   const nom = 'Telefon pult';

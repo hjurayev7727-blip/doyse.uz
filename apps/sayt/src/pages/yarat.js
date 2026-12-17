@@ -16,7 +16,7 @@ import { belgiQator, tp } from './toplam.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
-  { nom: 'Studiya', url: '/studiya' },
+  { nom: 'Studio', url: '/studiya' },
 ];
 /** [tur, nom, izoh, muharrir turi] — server KIND bilan bir xil. */
 export const UTUR = [

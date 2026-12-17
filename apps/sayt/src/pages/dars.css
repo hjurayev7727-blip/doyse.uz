@@ -13,22 +13,24 @@
 .dars-kod__amal { display: grid; gap: var(--s3); min-width: 0; }
 .dars-kod .kod-forma > .maydon-xato { grid-column: 1 / -1; }
 @media (min-width: 1024px) { .dars-kod .qr-skaner { display: none; } }
+/* 17.12 (Sultan 18A): «Bugungi dars» och sariq fonda — to'q fon yo'q */
 .bugun-karta {
   display: grid;
   gap: var(--s3);
   padding: var(--s5);
   border-radius: var(--r);
-  background: var(--kok);
-  color: #fff;
+  background: linear-gradient(160deg, #fff8dc 0%, #fffdf5 100%);
+  box-shadow: 0 0 0 1px rgb(230 180 0 / 28%), var(--soya);
+  color: var(--matn);
 }
 .bugun-karta .h2 {
-  color: #fff;
+  color: var(--matn);
 }
 .bugun-karta p {
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--matn-2);
 }
 .bugun-karta .progress {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgb(230 180 0 / 18%);
 }
 /* M17: qanday ishlaydi */
 .dars-qadam {
@@ -101,3 +103,48 @@
 /* U24: o'zingiz bergan topshiriq */
 .vz-karta--mening { border-left-color: #0e7c66; }
 .dars-qadam-qator { margin: 8px 0 0; }
+
+/* 17.12 (Sultan 40A): QR — kod maydoni ichida kamera belgisi */
+.kod-maydon {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+.kod-maydon .kiritma {
+  width: 100%;
+}
+.kod-maydon .qr-skaner {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+}
+.kod-maydon .qr-skaner .btn {
+  width: 38px;
+  height: 38px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: var(--sariq-och);
+  box-shadow: none;
+}
+.kod-maydon .qr-skaner .btn span {
+  display: none;
+}
+.kod-maydon .qr-skaner .maydon-xato {
+  position: absolute;
+  right: 0;
+  top: 46px;
+  width: 260px;
+}
+@media (max-width: 1023px) {
+  .kod-maydon .kiritma {
+    padding-right: 50px;
+  }
+}
+@media (min-width: 1024px) {
+  .kod-maydon .qr-skaner {
+    display: none;
+  }
+}
+.dars-kod__yakka { justify-self: start; margin-top: 4px; color: var(--matn-2); font-size: 14px; font-weight: 600; }

@@ -36,7 +36,7 @@ function tabJoyla() {
 }
 
 /* ---------- 2. Sanab chiquvchi raqamlar (numbers that count up) ---------- */
-const SANOQ = '.jl-kp strong, .kp strong, .stat strong, .stat__son, .raqam, .imt-ball__halqa strong, [data-sanoq]';
+const SANOQ = '.jl-kp strong, .kp strong, .stat strong, .stat__son, .raqam, .imt-ball__halqa strong, .ut-b strong, .imt-ball__foiz strong, .sert-yol__kun, [data-sanoq]';
 const sanaldi = new WeakSet();
 const ko = 'IntersectionObserver' in window ? new IntersectionObserver(e => e.forEach(x => x.isIntersecting && (ko.unobserve(x.target), sana(x.target)))) : null;
 function sana(el) {

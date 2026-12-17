@@ -85,7 +85,12 @@ export function qobiqYasash(ildiz) {
   const tablar = h(
     'nav.tablar.shisha',
     { 'aria-label': 'Bo‘limlar' },
-    ...TABLAR.map(t => h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 22 }), t.url === '/chat' && h('span.nishon', { hidden: true })), h('span', t.nom))),
+    ...TABLAR.map(t =>
+      t.markaz
+        ? // 17.12 (Sultan 1, 2A, 27): markazda baland sariq doira — sehrli ✦, bosilganda «+» ga aylanadi
+          h('a.tab.tab--markaz', { href: t.url, dataset: { url: t.url }, 'aria-label': t.nom + ': yaratish' }, h('span.markaz__doira', h('span.markaz__uchqun', ikon('uchqun', { o: 26 })), h('span.markaz__plus', ikon('plus', { o: 26 })), h('i.markaz__nur')), h('span', t.nom))
+        : h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 24 })), h('span', t.nom)),
+    ),
   );
   el = { ...el, asosiy, panel, tablar, yuqori };
   // Y10 (15.12): Yangi yil mavsumida sarlavha ostida girlyanda chiroqlari

@@ -17,6 +17,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
+import { natijaMaskot } from '../ui/maskot.js';
 import { DOYSE_MUALLIF, ishonch, muallif } from '../ui/ishonch.js';
 
 const sert = q => q.get('bank') === 'sert';
@@ -257,6 +258,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       });
     if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     tebranish(ok ? 'light' : 'medium');
+    dispatchEvent(new CustomEvent('dy:javob', { detail: { ok: !!ok } })); // 17.12: pet bayram qiladi / boshini chayqaydi
     chiz();
     if (ok) {
       const b = karta.querySelector('.imt-v--togri');
@@ -348,7 +350,6 @@ const xabarnomaYoz = m => xabarnoma(m, 'xato');
 
 /** Q29 (12.12): natija — bayram ekrani (yulduzlar) va bitta «Keyingi qadam». */
 function bayram(foiz, rejim) {
-  const yulduz = foiz >= 90 ? 3 : foiz >= 70 ? 2 : foiz >= 40 ? 1 : 0;
   const kq =
     rejim === 'bugun'
       ? { nom: 'Darslik darsi', izoh: 'Bugungi yo‘lning keyingi bekati', url: '/sertifikat' }
@@ -356,8 +357,7 @@ function bayram(foiz, rejim) {
         ? { nom: 'Sinov imtihoni', izoh: 'Tayyorligingizni to‘liq variantda tekshiring', url: '/sertifikat/sinov' }
           : { nom: 'Kunlik test', izoh: 'Har kuni 10 savol — seriyani uzmang', url: '/sertifikat/kunlik' };
   return h(
-    'section.karta.imt-bayram',
-    h('div.imt-bayram__yulduz', { 'aria-label': yulduz + ' ta yulduz' }, [0, 1, 2].map(i => h('span', { class: i < yulduz ? 'bor' : '' }, '★'))),
+    'section.imt-bayram.imt-bayram--yangi',
     h('a.imt-bayram__keyingi', { href: kq.url }, h('span.kichik', 'Keyingi qadam'), h('strong', kq.nom), h('span.kichik', kq.izoh), ikon('ong', { o: 18 })),
   );
 }
@@ -378,10 +378,10 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
   return h(
     'div.sahifa.imt-natija',
     sarlavha({ yol, nom: 'Natija: ' + nom }),
-    bayram(foiz, rejim),
     h(
-      'section.karta.imt-ball',
-      h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', foiz + '%'), h('span', ok + ' / ' + n)),
+      'section.karta.imt-ball.imt-ball--yangi',
+      natijaMaskot(foiz),
+      h('div.imt-ball__foiz', h('strong', foiz + '%'), h('span', ok + ' / ' + n + ' to‘g‘ri')),
       h(
         'div.imt-ball__matn',
         h('h2.h2', dl ? (dl.err ? 'Natija saqlanmadi' : dl.win ? 'G‘alaba!' : 'Bu safar raqib yutdi') : foiz >= 80 ? 'A’lo natija' : foiz >= 50 ? 'Yaxshi natija' : 'Ko‘proq mashq kerak'),
@@ -390,7 +390,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
         dg && h('p', 'Darajangiz: ', h('strong', dg.level), dg.weak?.length ? ' · Zaif: ' + dg.weak.map(x => x.name).join(', ') : ''),
         fin && (fin.coins || fin.streak) && h('p.imt-ball__mukofot', ikon('olov', { o: 16 }), [fin.streak && fin.streak + ' kunlik seriya', fin.coins && '+' + son(fin.coins) + ' coin'].filter(Boolean).join(' · ')),
         rejim === 'mavzu' && ozlashFoiz(query.get('set') || '') != null && h('p.imt-ball__mukofot', ikon('tasdiq', { o: 16 }), 'Mavzu o‘zlashtirildi: ' + ozlashFoiz(query.get('set') || '') + '%'),
-        rejim !== 'qonun' && rejim !== 'mavzu' && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3, 7 va 14 kundan keyin qaytadi."),
+        rejim !== 'qonun' && rejim !== 'mavzu' && xato.length > 0 && h('p.imt-ogoh', "Xato qilgan savollaringiz Xato kitobiga tushdi: 1, 3, 7 va 14 kundan keyin qaytadi."),
         h(
           'div.imt-ball__amal',
           rejim !== 'xatolar' && xato.length > 0 && tugma('Xatolar ustida ishlash', { href: sert(query) || rejim === 'qonun' ? '/sertifikat/aqlli' : '/mashq/xatolar', ikonka: 'strelka' }),
@@ -400,6 +400,7 @@ function natija({ nom, yol, n, ok, dg, fin, rejim, query, dl, qs, res }) {
         ),
       ),
     ),
+    bayram(foiz, rejim),
     zaif,
     xato.length > 0 &&
       h(

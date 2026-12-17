@@ -15,7 +15,7 @@ import { ikon } from '../ui/ikon.js';
 
 const YOL = [
   { nom: 'Bosh', url: '/' },
-  { nom: 'Studiya', url: '/studiya' },
+  { nom: 'Studio', url: '/studiya' },
 ];
 
 export default async function darsNatija({ p }) {

@@ -7,6 +7,7 @@ import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
 import { temaQoy } from '../core/harakat.js';
+import { petOchiq } from '../ui/pet.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
 import { sarlavha, blok, qator, kirishKerak, progress, bosh, xato, tugma, chiplar, xabarnoma, qadamlar } from '../ui/komponent.js';
@@ -116,9 +117,9 @@ const QISM = {
     if (vaz?.classList?.contains('ruyxat')) [...vaz.children].slice(3).forEach(x => x.remove());
     return h(
       'div',
-      h('section.blok.faqat-tel', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })))),
+      h('section.blok.faqat-tel.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
       h(
-        'section.karta.blok',
+        'section.karta.blok.k-maqsad',
         h('h2.h3', 'Bugungi maqsad'),
         progress(Math.min(bugun, maqsad), maqsad, { nom: 'Kunlik maqsad' }),
         // P86: maqsaddan oshsa — "bajarildi" + maqsadni oshirish
@@ -210,6 +211,8 @@ const QISM = {
           localStorage.setItem('dy_tema', v);
           temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
         }, { nom: 'Mavzu' }),
+        // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
+        h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),
       blok('Yozuv', { id: 's-yoz', izoh: 'Butun sayt matni tanlangan yozuvda ko‘rinadi' }, h('div', { 'data-lotin': '' }, chiplar([{ id: 'lotin', nom: 'Lotin' }, { id: 'kiril', nom: 'Кирилл' }], yozuv(), v => yozuvQoy(v), { nom: 'Yozuv' }))),
       // 16.12 (Sultan kartasi 18): o'z musiqam — Sozlamalar ichida (mp3 yuklash + YouTube havola)

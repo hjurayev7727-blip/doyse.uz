@@ -50,8 +50,8 @@ export const BOLIMLAR = [
   },
   {
     id: 'studiya',
-    nom: 'Studiya',
-    toliq: 'Studiya — ustozlar uchun',
+    nom: 'Studio',
+    toliq: 'Studio — ustozlar uchun',
     ikon: 'studiya',
     url: '/studiya',
     tavsif: "Ustozlar uchun: dars, test va jonli o'yin yarating va o'tkazing.",
@@ -59,14 +59,15 @@ export const BOLIMLAR = [
   },
 ];
 
-/** Telefon va mini app pastki tablari (C1, 11.12): Bosh · Sertifikat · Fanlar · Dars · Chat. Profil — yuqoridagi avatar orqali. */
+/** Telefon va mini app pastki tablari. 17.12 (Sultan, 26 karta): Bosh · Sertifikat · [✦ Studiya — markazda, hamma uchun] · Fanlar · Dars.
+ *  Chat tepa panelga ko'chdi. Profil — yuqoridagi avatar orqali. */
 export const TABLAR = [
-  // P26 (12.12): Kurslar, qidiruv, kod ochiqligida «Bosh» tab yonadi. 16.12 (Sultan): O'yinlar va Studiyada hech bir tab yonmaydi — ikkovi aralashmasin
-  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || /^\/(hammasi|qidiruv|kurslar|kod|duel|musobaqa|yana)(\/|$)/.test(p) },
+  // P26 (12.12): Kurslar, qidiruv, kod ochiqligida «Bosh» tab yonadi. O'yinlar ham Bosh ostida (17.12, 9A: O'yinlar qatori Bosh sahifada)
+  { nom: 'Bosh', ikon: 'bosh', url: '/', mos: p => p === '/' || /^\/(hammasi|qidiruv|kurslar|kod|duel|musobaqa|yana|oyinlar)(\/|$)/.test(p) },
   { nom: 'Sertifikat', ikon: 'sertifikat', url: '/sertifikat', mos: p => p.startsWith('/sertifikat') },
+  { nom: 'Studio', ikon: 'uchqun', url: '/studiya', markaz: true, mos: p => p.startsWith('/studiya') || p.startsWith('/yarat') },
   { nom: 'Fanlar', ikon: 'fanlar', url: '/fanlar', mos: p => p.startsWith('/fanlar') },
   { nom: 'Dars', ikon: 'dars', url: '/dars', mos: p => p.startsWith('/dars') },
-  { nom: 'Chat', ikon: 'chat', url: '/chat', mos: p => p.startsWith('/chat') },
 ];
 
 /** Kompyuter chap menyusi (12.12, G3–G7): ochiq holatda nomlari bilan, tepada burger + logo; tartib telefon tablari bilan bir xil,

@@ -4,13 +4,14 @@
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
-import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh, ommabopQator } from '../ui/komponent.js';
+import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import { imtihonKartalar } from '../ui/imtihon-karta.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
+import { petKayfiyat } from '../ui/pet.js';
 
 
 export const SERT_XIZMAT = [
@@ -100,29 +101,21 @@ export default async function sertifikat({ p }) {
         : kirishKerak("Qonunlar bo'yicha testlar");
   }
 
+  const tel = matchMedia('(max-width: 1023px)').matches;
   return {
     title: 'Huquq milliy sertifikati',
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
+      // 17.12 (telefon 20A): telefonda eng tepada imtihongacha kun + bugungi test, keyin kirishlar
+      tel && kunlikYol({ kun, zaif }),
       tab === '' && imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
-      kunlikYol({ kun, zaif }),
+      !tel && kunlikYol({ kun, zaif }),
       tabNav,
       ichi,
-      // 16.12 (Sultan): O'yinlardan ko'chdi; Kunlik test va Sinov imtihoni shu sahifaning tepasida bor
-      tab === '' &&
-        blok(
-          'Mashqlar',
-          { id: 's-m' },
-          h(
-            'div.omq-tor',
-            ommabopQator({ url: '/sertifikat/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Zaif qonunlaringiz bo‘yicha savollar' }),
-            ommabopQator({ url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', ikonka: 'grafik', izoh: 'Darajangizni 10 daqiqada aniqlang' }),
-          ),
-        ),
     ),
   };
 }
@@ -146,12 +139,17 @@ function kunlikYol({ kun, zaif }) {
     kun != null ? h('div.sert-yol__q', h('span.kichik', 'Imtihongacha'), h('span.sert-yol__kun', son(kun), h('small', ' kun'))) : null,
     h(
       'div.sert-yol__q.sert-yol__q--maskot',
-      // Q17 (15.12): maskot + seriya olovi
-      h('img.sert-yol__maskot', { src: '/rasm/maskot.webp', alt: '', width: 64, height: 64 }),
-      h('span.sert-olov', { class: seriya > 0 ? 'sert-olov--yonik' : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
+      // 17.12: maskot endi pet — seriya so'nayotgan bo'lsa pet uxlaydi, bajarilgan bo'lsa quvonadi
+      (setTimeout(() => (bugunTayyor ? petKayfiyat('quvonch', 4000) : seriya > 0 ? petKayfiyat('uyqu', 30000) : null), 400), null),
+      h('span.sert-olov', { class: seriya > 0 ? (bugunTayyor ? 'sert-olov--yonik' : 'sert-olov--sonmoqda') : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
       // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
       h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
-      tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
+      // 17.12 (Sultan kartasi): yolg'iz «Mashqlar → Diagnostika» bloki o'rniga shu kartada ikkinchi tugma
+      h(
+        'div.sert-yol__tugmalar',
+        tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
+        tugma('Diagnostika', { tur: 'oq', href: '/mashq/diagnostika?bank=sert', ikonka: 'grafik', kichik: true }),
+      ),
     ),
     h(
       'div.sert-yol__q',

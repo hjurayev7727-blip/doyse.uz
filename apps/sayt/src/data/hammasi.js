@@ -59,7 +59,7 @@ export const KATALOG = [
     ],
   },
   {
-    nom: 'Studiya',
+    nom: 'Studio',
     L: [
       ['Dars yaratish (3 qadam)', '/studiya?tur=dars#st-gen', 'uchqun'],
       ['Jonli o‘yin yaratish', '/studiya?tur=jonli', 'oyinlar'],

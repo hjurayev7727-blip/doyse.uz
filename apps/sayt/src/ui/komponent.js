@@ -128,7 +128,7 @@ export function skelet(tur = 'qator', n = 3) {
 /** Bo'sh holat. */
 export function bosh({ ikonka = 'yana', nom, matn, amal }) {
   // Q18: bo'sh holat = maskot rasmi + 1 qator + tugma
-  return h('div.bosh-holat', h('img.bosh-holat__rasm', { src: '/rasm/maskot.webp', alt: '', width: 88, height: 88, loading: 'lazy', 'data-ikon': ikonka }), h('h3.h3', nom), matn && h('p', matn), amal);
+  return h('div.bosh-holat', h('h3.h3', nom), matn && h('p', matn), amal);
 }
 
 /** Xato holati — qayta urinish tugmasi bilan. */
@@ -151,7 +151,6 @@ export function kirishKerak(nima = 'Bu sahifadan foydalanish') {
   document.documentElement.classList.remove('toliq-ekran'); // mehmonga to'liq ekran kerak emas: menyu va chet oraliq qaytadi
   return h(
     'div.kirish-kerak',
-    h('img.kirish-kerak__rasm', { src: '/rasm/maskot.webp', alt: '', width: 72, height: 72 }),
     h('div', h('strong', nima + ' uchun hisobingizga kiring'), h('p', 'Telegram yoki Google orqali, parolsiz — 10 soniya.')),
     tugma('Kirish', { href: kirishUrl() }),
   );

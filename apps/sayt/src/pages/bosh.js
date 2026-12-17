@@ -17,6 +17,7 @@ import { kitobMuqovalar } from '../ui/kitoblar.js';
 import { duelChaqir } from '../ui/odamtanla.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh.css';
+import { boshTel } from './bosh-tel.js';
 
 // P3 → P5 (16.12): «Bugun takrorlash» kartasi. glob — modul hali yo'q bo'lsa ham build yiqilmaydi, fayl qo'shilsa o'zi ulanadi.
 const TAKROR = Object.values(import.meta.glob('../core/takrorlash.js'))[0];
@@ -99,6 +100,14 @@ export default async function bosh() {
     h('div.uy-hero__kartalar', rasmKartalar(kartalar, { nom: 'Tezkor kirish' })),
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
   );
+
+  // 17.12 (Sultan): telefon va mini app — yangi tartibli Bosh sahifa (bosh-tel.js); kompyuter ko'rinishi quyida o'zgarmaydi
+  if (matchMedia('(max-width: 1023px)').matches)
+    return {
+      title: '',
+      desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
+      node: boshTel({ kirgan, st, ish, kun, shop, ichki: { takror: kirgan ? takrorJoy() : null, dostlar: kirgan ? faollikLenta() : null, kanal: kanalBlok() } }),
+    };
 
   return {
     title: '',
@@ -212,7 +221,7 @@ const eshiklar = () =>
     'nav.uy-eshiklar',
     { 'aria-label': 'Nimadan boshlaysiz' },
     ...ESHIK.map(x => h('a.uy-eshik', { href: x.url }, h('img', { src: x.rasm, alt: '', loading: 'eager', width: 320, height: 180 }), h('span.uy-eshik__m', h('strong', x.nom), h('span', x.izoh)), ikon('ong', { o: 20 }))),
-    h('a.uy-ustoz', { href: '/studiya' }, 'Ustozman', ikon('strelka', { o: 16 }), 'Studiya'),
+    h('a.uy-ustoz', { href: '/studiya' }, 'Ustozman', ikon('strelka', { o: 16 }), 'Studio'),
   );
 
 /** P5 joyi: karta kelmaguncha yashirin — oraliq ham qoldirmaydi. */
@@ -443,7 +452,7 @@ function progressKarta() {
 }
 
 /** Q34 + Q35 (12.12): ustoz yuzi (kanal rasmi) va kanalning oxirgi 3 ta posti. */
-function kanalBlok() {
+export function kanalBlok() {
   const joy = h('div.uy-kanal__ichi.karta', ...[0, 1, 2].map(() => h('div.uy-kanal__post.skelet', { 'aria-hidden': 'true' })));
   const bosh = h('div.uy-kanal__ustoz');
   const blok = h('section.uy-kanal', { 'aria-labelledby': 'uy-kan' }, sekSarlavha('Ustoz kanalidan', { id: 'uy-kan', barchasi: 'https://t.me/huquq_juraev' }), bosh, joy);
