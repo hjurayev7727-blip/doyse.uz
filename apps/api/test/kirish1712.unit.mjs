@@ -46,7 +46,10 @@ const g = await session(S(), -3000000000000123, 'Gmail');
 ok((await who(S(), g.token)) === null, 'Google veb-hisobi sessiyasi yo‘q');
 ok((await PUBLIC_GOOGLE['web.login.google'](S(), { cred: 'x' })).err === 'off', 'Google kirish o‘chiq');
 ok(!(await PUBLIC_GOOGLE['web.google.cfg'](S())).id, 'Google tugmasi chiqmaydi');
-ok((await PUBLIC_SAYT['web.fans'](S(), { token: g.token })).err === 'auth', 'Google hisobi qayta Telegram bilan kiradi');
+ok(
+  (await PUBLIC_SAYT['web.fans'](S(), { token: g.token })).err === 'auth',
+  'Google hisobi qayta Telegram bilan kiradi',
+);
 
 // ism-familiya (6-karta B): faqat familiyasi yo'q yoki nikdan so'raladi, tasdiqlangach boshqa so'ralmaydi
 const s0 = await session(S(), 703, 'Vali Aliyev');
