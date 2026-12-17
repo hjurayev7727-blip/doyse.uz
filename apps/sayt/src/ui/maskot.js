@@ -13,7 +13,7 @@ const GAPLAR = ['Salom! Men Doysecha 👋', 'Bugun bitta test ishlaymizmi?', 'Hu
 // old panel tepasida pog'ona, yuz kattaroq. Rang DOIM sariq (jahlda ham) — kayfiyatni yuz, bug', yonoq ko'rsatadi.
 const CX = 110;
 const CY = 128;
-const D = 22;
+const D = 26;
 const MY = CY + 21;
 const chiziq = (d, w = 4.8) => s('path', { d, fill: 'none', stroke: QORA, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
 
@@ -36,7 +36,7 @@ function kozlar(kay) {
         ? chiziq(`M${x - 8} ${CY}q8 7.5 16 0`, 4.8)
         : kay === 'qorqdi'
           ? s('g', { class: 'maskot__qorachiq' }, s('circle', { cx: x, cy: CY, r: 10.5, fill: '#fff', stroke: QORA, 'stroke-width': 4 }), s('circle', { cx: x, cy: CY + 1, r: 4.2, fill: QORA }))
-          : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx: x, cy: CY, rx: 8.5, ry: 10, fill: QORA }), s('circle', { cx: x + 2.8, cy: CY - 3.8, r: 3, fill: '#fff' }), s('circle', { cx: x - 2.6, cy: CY + 4, r: 1.3, fill: '#fff', 'fill-opacity': 0.8 })));
+          : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx: x, cy: CY, rx: 10, ry: 11.5, fill: QORA }), s('circle', { cx: x + 3.2, cy: CY - 4.4, r: 3.5, fill: '#fff' }), s('circle', { cx: x - 2.6, cy: CY + 4, r: 1.3, fill: '#fff', 'fill-opacity': 0.8 })));
   return [ko(CX - D), ko(CX + D)];
 }
 
@@ -49,7 +49,7 @@ function qosh(kay) {
 
 function ogiz(kay) {
   if (kay === 'kuladi' || kay === 'quvonch') {
-    const k = kay === 'kuladi' ? 1 : 0.78;
+    const k = kay === 'kuladi' ? 1.2 : 0.95;
     const w = 13 * k;
     const hh = 18 * k;
     return s('g', { class: 'maskot__ogiz' }, s('path', { d: `M${CX - w} ${MY - 3}h${2 * w}q0 ${hh}-${w} ${hh}t-${w}-${hh}z`, fill: '#3A1A12' }), s('path', { d: `M${CX - w * 0.62} ${MY - 3 + hh * 0.78}q${w * 0.62}-${hh * 0.42} ${w * 1.24} 0q-${w * 0.62} ${hh * 0.3}-${w * 1.24} 0z`, fill: '#FF7D8C' }));
