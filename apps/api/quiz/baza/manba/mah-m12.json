@@ -1,0 +1,1688 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Davlat xizmatlarining raqamli transformatsiyasi: «Elektron hukumat», Interaktiv davlat xizmatlari yagona portali va sun’iy intellekt",
+ "mavzu_id": "m12",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturining M12/S12 mavzusi. Davlat xizmatlarining huquqiy tabiati, subyektlari, front-ofis va back-ofis, ma’muriy reglament va markazlar M11 da qamralgani, «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi elektron ariza va shikoyat (a05, a06) hamda idoralararo hamkorlik (a07) boshqa fayllarda so‘ralgani uchun bu yerda asosiy e’tibor «Elektron hukumat to‘g‘risida»gi Qonun (O‘RQ-395), «Axborotlashtirish to‘g‘risida»gi Qonunning sun’iy intellektga oid yangi normalari va darslikning 12-bobiga qaratilgan.",
+ "dastur_mavzu_raqami": 12,
+ "manbalar": [
+  "«Elektron hukumat to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 09.12.2015, O‘RQ-395 (kuchga kirgan sana 11.06.2016; 2021-yil O‘RQ-683, 2024-yil O‘RQ-964 o‘zgartishlari bilan amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-2833860",
+  "«Axborotlashtirish to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 11.12.2003, 560-II (2026-yil 21-yanvardagi O‘RQ-1115 bilan kiritilgan 3, 4, 6, 7¹, 12¹-moddalardagi sun’iy intellektga oid o‘zgartishlar bilan amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-83472",
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457 (amaldagi tahrir), 6, 14, 54-moddalar: https://lex.uz/docs/-3492199",
+  "Ma’muriy huquq darsligi (2-versiya), 11.3, 12.1–12.6, 16.6, 24.6, 30.6: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M12/S12"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-12-01",
+   "tur": "test",
+   "q": "Qonunga ko‘ra elektron hukumat nima sifatida ta’riflangan?",
+   "o": [
+    "Tashkiliy-huquqiy chora-tadbirlar va texnik vositalar tizimi",
+    "Davlat xizmatlarini ko‘rsatuvchi alohida ijro etuvchi organ",
+    "Davlat organlari rasmiy veb-saytlarining yagona majmui",
+    "Davlat xizmatlarini ko‘rsatuvchi alohida markaziy ijro etuvchi organ"
+   ],
+   "c": 0,
+   "e": "Elektron hukumat davlat xizmatlari ko‘rsatish va idoralararo elektron hamkorlikni ta’minlashga qaratilgan tizim sifatida belgilangan; u alohida organ maqomiga ega emas.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-02",
+   "tur": "test",
+   "q": "Xolmatova Gulchehra Yagona interaktiv davlat xizmatlari portali orqali kadastr ko‘chirmasini so‘radi, ammo arizasi muddatida hal etilmadi. U «Elektron hukumat»ning o‘ziga shikoyat qilmoqchi. Darslikka ko‘ra harakatsizlik uchun kim javob beradi?",
+   "o": [
+    "Portalni texnik jihatdan yurituvchi operator",
+    "Xizmat mazmunan vakolatiga kiradigan organ",
+    "Elektron hukumat deb ataluvchi alohida organ",
+    "Arizani qabul qilgan davlat xizmatlari markazi"
+   ],
+   "c": 1,
+   "e": "Portal arizani tegishli organga yo‘naltiradi; qaror va uning muddati uchun xizmat mazmunan kimning vakolatiga kirsa, o‘sha organ javob beradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-03",
+   "tur": "test",
+   "q": "Qonunga ko‘ra davlat xizmati qanday asosda amalga oshiriladi?",
+   "o": [
+    "Davlat organining o‘z tashabbusiga ko‘ra",
+    "Yuqori turuvchi organning topshirig‘iga ko‘ra",
+    "Ariza beruvchilarning so‘rovlariga ko‘ra",
+    "Prokuratura organining taqdimnomasiga ko‘ra"
+   ],
+   "c": 2,
+   "e": "Davlat xizmati ariza beruvchilarning so‘rovlariga ko‘ra, davlat organlarining vazifalarini bajarish bo‘yicha ko‘rsatiladigan xizmat sifatida ta’riflangan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-04",
+   "tur": "test",
+   "q": "Qonunchilikka muvofiq «Hududiy Kadastr Xizmati» DUKga ko‘chmas mulk bo‘yicha ma’lumotnoma berish funksiyasi yuklatilgan. Rasulov Bekzod «bu davlat organi emas, demak uning xizmati davlat xizmati emas» deb hisoblaydi. Qonunga ko‘ra qaysi yondashuv to‘g‘ri?",
+   "o": [
+    "Davlat xizmatini davlat organlarigina ko‘rsata oladi",
+    "Funksiya yuklatilgan tashkilot ham davlat xizmati ko‘rsata oladi",
+    "Tashkilot xizmati fuqarolik-huquqiy xizmat hisoblanadi",
+    "Tashkilot xizmati hukumat roziligi bilan davlat xizmatiga aylanadi"
+   ],
+   "c": 1,
+   "e": "Davlat xizmati ko‘rsatish funksiyalari qonunchilikka muvofiq boshqa tashkilotlar zimmasiga yuklatilgan bo‘lsa, ular ham davlat xizmatini ko‘rsatishi mumkin.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-05",
+   "tur": "test",
+   "q": "Qonunga ko‘ra «ariza beruvchi» deganda kim tushuniladi?",
+   "o": [
+    "Davlat organiga so‘rov bilan murojaat etgan O‘zbekiston fuqarosi",
+    "Elektron raqamli imzoga ega bo‘lgan jismoniy yoki yuridik shaxs",
+    "Davlat organiga so‘rov bilan murojaat etgan jismoniy yoki yuridik shaxs",
+    "Portalda ro‘yxatdan va identifikatsiyadan o‘tgan jismoniy shaxs"
+   ],
+   "c": 2,
+   "e": "Ta’rif fuqarolik yoki raqamli imzo mavjudligini emas, balki davlat organiga so‘rov bilan murojaat qilish faktini mezon qilib oladi va yuridik shaxslarni ham qamraydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-06",
+   "tur": "test",
+   "q": "Hokimlik Portal orqali ruxsatnoma so‘ragan Yo‘ldosheva Nodiradan soliq qarzi yo‘qligi haqidagi ma’lumotnomani soliq inspeksiyasidan olib, ilova qilishni talab qildi. «Elektron hukumat to‘g‘risida»gi Qonunga ko‘ra hokimlik qanday yo‘l tutishi kerak edi?",
+   "o": [
+    "Ariza beruvchidan ma’lumotnomaning notarial tasdiqlangan nusxasini so‘rashi",
+    "Ma’lumotnomani idoralararo elektron hamkorlik orqali o‘zi olishi",
+    "Arizani ma’lumotnoma taqdim etilguncha ko‘rmasdan qoldirishi",
+    "Soliq inspeksiyasiga ariza beruvchini yo‘llanma bilan yuborishi"
+   ],
+   "c": 1,
+   "e": "Xizmat uchun boshqa davlat organida mavjud hujjat kerak bo‘lsa, xizmat ko‘rsatuvchi organ uni mustaqil ravishda, ariza beruvchining ishtirokisiz oladi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 8-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-07",
+   "tur": "test",
+   "q": "«Bir darcha» prinsipini ifodalovchi 2 ta qonun normasini solishtiring. «Bundan qonunchilikda nazarda tutilgan hollar mustasno» degan qoida qaysi normada bor?",
+   "o": [
+    "Elektron hukumat to‘g‘risidagi qonun 8-moddasida",
+    "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-moddasida",
+    "Axborotlashtirish to‘g‘risidagi qonun 7-moddasida",
+    "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 21-moddasida"
+   ],
+   "c": 1,
+   "e": "Elektron xizmatlarga oid norma istisnosiz qoida sifatida ifodalangan, umumiy ma’muriy tartib-taomillar qonunidagi norma esa qonunchilikda nazarda tutilgan istisnolarga yo‘l qo‘yadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 8-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 14-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-08",
+   "tur": "test",
+   "q": "Davlat xizmatlari agentligi yuridik shaxslar uchun elektron hukumatning yangi yagona identifikatorini joriy etish taklifini tayyorladi. Qonunga ko‘ra yagona identifikatorlar ro‘yxati va ulardan foydalanish tartibini qaysi organ belgilaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "Elektron hukumat sohasidagi vakolatli organ",
+    "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+    "Adliya vazirligi huzuridagi Davlat xizmatlari agentligi"
+   ],
+   "c": 0,
+   "e": "Identifikatorlar ro‘yxati, ularni shakllantirish, yuritish va ulardan foydalanish tartibi, shuningdek ariza beruvchi taqdim etgan identifikatorga muvofiqlikni aniqlash tartibi hukumat darajasida belgilanadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 10-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-09",
+   "tur": "test",
+   "q": "Qonunga ko‘ra bloger hamma erkin foydalanishi mumkin bo‘lgan axborotni o‘z sahifasiga joylashtirgunga qadar qanday majburiyatni bajarishi shart?",
+   "o": [
+    "Axborotni prokuratura bilan kelishib olishi",
+    "Axborot muallifidan yozma ruxsat olishi",
+    "Axborotni notarial tartibda tasdiqlatishi",
+    "Axborotning to‘g‘riligini tekshirishi"
+   ],
+   "c": 3,
+   "e": "Bundan tashqari, joylashtirilgan axborotning noto‘g‘riligi aniqlansa, resurs egasi uni darhol o‘chirib tashlashi kerak.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 12¹-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-10",
+   "tur": "test",
+   "q": "Tuman hokimligi rasmiy veb-saytida yer uchastkalari auksionlari jadvalini e’lon qildi; Saidov Farrux esa Portal orqali qurilishga ruxsatnoma so‘rab, hokimlik bilan elektron yozishma olib bormoqda. Qonunga ko‘ra bu xizmatlar qaysi turlarga kiradi?",
+   "o": [
+    "Birinchisi axborot, ikkinchisi interaktiv xizmat",
+    "Birinchisi interaktiv, ikkinchisi axborot xizmat",
+    "Ikkalasi ham interaktiv davlat xizmati",
+    "Ikkalasi ham axborot davlat xizmati"
+   ],
+   "c": 0,
+   "e": "Organ faoliyati haqidagi axborotni e’lon qilish axborot xizmati, ariza beruvchi bilan ikki tomonlama elektron hamkorlik esa interaktiv xizmat hisoblanadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 18-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-11",
+   "tur": "test",
+   "q": "Yangi elektron xizmat ishga tushirilishidan oldin uni Elektron davlat xizmatlarining yagona reyestriga kiritish masalasi ko‘rilmoqda. Qonunga ko‘ra bu reyestrni kim shakllantiradi va yuritadi?",
+   "o": [
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "Xizmat ko‘rsatuvchi har bir davlat organi",
+    "O‘zbekiston Respublikasi Adliya vazirligi",
+    "Elektron hukumat sohasidagi vakolatli organ"
+   ],
+   "c": 3,
+   "e": "Reyestrni yuritish tartibini hukumat belgilaydi, reyestrni bevosita shakllantirish va yuritish esa elektron hukumat sohasidagi vakolatli organ zimmasida; xizmat ko‘rsatuvchi organlar o‘z xizmatlarini unda ro‘yxatdan o‘tkazishni ta’minlaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 15-modda 2-qism; 19-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-12",
+   "tur": "test",
+   "q": "Ko‘chmas mulkni ro‘yxatdan o‘tkazish bo‘yicha elektron xizmatda kadastr agentligi, soliq organi va hokimlik birgalikda ishtirok etadi. Xizmat reglamentini kadastr agentligi o‘z buyrug‘i bilan tasdiqladi. Qonunga ko‘ra bu tartib to‘g‘rimi?",
+   "o": [
+    "Ha: reglamentni xizmatni asosan ko‘rsatuvchi organ tasdiqlaydi",
+    "Yo‘q: reglamentni elektron hukumat sohasidagi vakolatli organ tasdiqlaydi",
+    "Yo‘q: ko‘p organli xizmat reglamentini Vazirlar Mahkamasi tasdiqlaydi",
+    "Ha: vakolatli organ bilan kelishilganligi reglament uchun kifoya"
+   ],
+   "c": 2,
+   "e": "Xizmatda bir nechta davlat organi ishtirok etsa, reglament hukumat darajasida tasdiqlanadi; shu sababli agentlikning uni yakka o‘zi tasdiqlashi vakolat doirasidan chiqadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 14-modda 1-qism; 16-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-13",
+   "tur": "test",
+   "q": "Ekologiya vazirligi chiqindilarni tashishga ruxsatnoma berish bo‘yicha elektron xizmat reglamentini ishlab chiqdi; xizmatda boshqa organ ishtirok etmaydi. Qonunga ko‘ra reglament qanday tasdiqlanadi?",
+   "o": [
+    "Vazirlik uni Vazirlar Mahkamasiga tasdiqlash uchun kiritadi",
+    "Vakolatli organ bilan kelishilgan holda vazirlikning o‘zi tasdiqlaydi",
+    "Hududiy hokimliklar bilan kelishib, qo‘shma qaror bilan tasdiqlanadi",
+    "Jamoatchilik muhokamasidan so‘ng Oliy Majlis Senati bilan kelishiladi"
+   ],
+   "c": 1,
+   "e": "Davlat organlari o‘z faoliyat sohasidagi elektron xizmat reglamentlarini ishlab chiqadi va elektron hukumat sohasidagi vakolatli organ bilan kelishib tasdiqlaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 16-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-14",
+   "tur": "test",
+   "q": "Qonunga ko‘ra elektron davlat xizmatining reglamenti qanday hujjat?",
+   "o": [
+    "Yakka tartibdagi hujjat",
+    "Ichki texnik yo‘riqnoma",
+    "Ommaviy shartnoma shakli",
+    "Normativ-huquqiy hujjat"
+   ],
+   "c": 3,
+   "e": "Reglament elektron davlat xizmati ko‘rsatishga doir tartib va talablarni belgilaydi, ya’ni noaniq doiradagi shaxslar uchun umummajburiy qoidalar o‘rnatadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-15",
+   "tur": "test",
+   "q": "Ergasheva Malika ma’lumotnoma olish uchun so‘rovni Portal orqali yubordi. Bo‘lim xodimi «elektron so‘rov ma’lumot uchun, qog‘ozdagisini olib keling» dedi. Qonunga ko‘ra xodimning talabi qanday baholanadi?",
+   "o": [
+    "Asossiz: elektron so‘rov qog‘ozdagi so‘rovga tenglashtiriladi",
+    "Asosli: qog‘ozdagi so‘rov elektron so‘rovdan ustun turadi",
+    "Asosli: elektron so‘rov notarial tasdiqdan keyin kuchga kiradi",
+    "Asossiz: elektron so‘rovning kuchi qog‘ozdagisidan yuqori"
+   ],
+   "c": 0,
+   "e": "Qonun so‘rovning elektron va qog‘oz shakllarini huquqiy ahamiyati jihatidan farqlamaydi, shuning uchun qo‘shimcha qog‘oz nusxa talab qilish asossiz.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 21-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-16",
+   "tur": "test",
+   "q": "Qonunga ko‘ra so‘ralayotgan elektron davlat xizmati bo‘yicha javob qaysi muddatlarda yuborilishi kerak?",
+   "o": [
+    "Elektron davlat xizmatining reglamentida belgilangan muddatlarda",
+    "Murojaat ro‘yxatga olingan kundan e’tiboran 15 kalendar kun ichida",
+    "Ariza beruvchi so‘rovda ko‘rsatgan istalgan muddatda",
+    "Vakolatli organ har chorakda belgilaydigan muddatlarda"
+   ],
+   "c": 0,
+   "e": "Javob berish muddati har bir xizmat uchun alohida tasdiqlangan hujjatda belgilanadi va organ shu muddatga rioya qilishi shart.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 22-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-17",
+   "tur": "test",
+   "q": "Portal orqali litsenziya so‘ragan Toshmatov Sherzod arizasi qaysi bosqichda ekanini telefon orqali so‘radi. Xodim «holat shaxsan kelganda aytiladi» dedi. Qonunga ko‘ra Sherzodning huquqi bormi?",
+   "o": [
+    "Yo‘q: holat haqida axborot shaxsan kelganda beriladi",
+    "Ha: xizmat borishi haqida turli shakllarda axborot oladi",
+    "Ha, agar so‘rov elektron raqamli imzo bilan yuborilsa",
+    "Yo‘q: holat haqidagi axborot natija chiqqanidan keyin beriladi"
+   ],
+   "c": 1,
+   "e": "Ariza beruvchi xizmat ko‘rsatilishining borishi haqida rasmiy veb-sayt, telefon, elektron pochta, tezkor aloqa kabi o‘zaro hamkorlik shakllari orqali axborot olishga haqli.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 23-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-18",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi Portal orqali berilgan arizani asossiz rad etdi. Qonunga ko‘ra Usmonova Zarina rad qarori ustidan qayerga shikoyat qilishi mumkin?",
+   "o": [
+    "Portalni yurituvchi vakolatli organning o‘ziga",
+    "Inson huquqlari bo‘yicha vakilga, sudga undan so‘ng",
+    "Bo‘ysunuv tartibida yuqori organga yoki sudga",
+    "Davlat xizmatlari markaziga, keyin Portal operatoriga"
+   ],
+   "c": 2,
+   "e": "Ariza beruvchi elektron xizmat ko‘rsatuvchi organ qarorlari, mansabdor shaxslarning harakati (harakatsizligi) ustidan bo‘ysunuv tartibida yuqori turuvchi organ yoki mansabdor shaxsga yoxud sudga shikoyat qilishi mumkin.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 23-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-19",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagilardan qaysi biri elektron hukumat infratuzilmasi tarkibiga kiradi?",
+   "o": [
+    "Davlat xizmatlari markazlarining binolari va jihozlari",
+    "Idoralararo elektron hamkorlik qilish tizimi",
+    "Mobil aloqa operatorlarining tarmoqlari",
+    "Tijorat banklarining elektron to‘lov tizimlari"
+   ],
+   "c": 1,
+   "e": "Infratuzilma tarkibi Qonunda alohida sanab o‘tilgan; davlat xizmatlari markazlarining binolari, mobil operator tarmoqlari va bank to‘lov tizimlari bu ro‘yxatga kirmaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 25-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-20",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Yagona interaktiv davlat xizmatlari portali qanday maqomga ega?",
+   "o": [
+    "Davlat xizmatlari bo‘yicha qaror qabul qiluvchi markaziy organ",
+    "Davlat organlari rasmiy veb-saytlarining o‘rnini bosuvchi tizim",
+    "Elektron xizmatlar sifatini baholovchi mustaqil davlat organi",
+    "Interaktiv davlat xizmatlaridan foydalanishning yagona nuqtasi"
+   ],
+   "c": 3,
+   "e": "Elektron davlat xizmatlari rasmiy veb-saytlar orqali ham, davlat organlari ko‘rsatadigan interaktiv xizmatlardan foydalanishning yagona nuqtasi bo‘lgan Portal orqali ham ko‘rsatiladi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 28-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-21",
+   "tur": "test",
+   "q": "Vazirlik o‘z rasmiy veb-saytidan elektron xizmat tartibi haqidagi sahifani olib tashladi va «barcha axborot Portalda bor» dedi. Qonunga ko‘ra vazirlikning harakati to‘g‘rimi?",
+   "o": [
+    "Yo‘q: tartib haqidagi axborot o‘z saytida ham joylanadi",
+    "Ha: Portal rasmiy veb-saytlar o‘rnini to‘liq bosadi",
+    "Ha: tartib haqidagi axborot Portalda e’lon qilinishi kifoya",
+    "Yo‘q: axborot vazirlik binosidagi stendda bo‘lishi kerak"
+   ],
+   "c": 0,
+   "e": "Elektron xizmat ko‘rsatuvchi organlar xizmat tartibi haqidagi axborotni o‘z rasmiy veb-saytlariga joylashtirishi shart; Portal bu majburiyatni bekor qilmaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 28-modda 2-qism; 6-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-22",
+   "tur": "test",
+   "q": "Hokimlik elektron xizmatni joriy etish loyihasini xorijiy homiy tashkilot grant mablag‘i hisobidan moliyalashtirmoqchi. Qonunga ko‘ra elektron hukumatni rivojlantirish qanday manbalardan moliyalashtiriladi?",
+   "o": [
+    "Ariza beruvchilar to‘laydigan davlat boji va yig‘im tushumlari",
+    "Davlat budjeti va qonunchilikda taqiqlanmagan manbalar",
+    "Mahalliy budjetlar va hokimliklar jamg‘armalari",
+    "Davlat organlarining o‘z daromadlari va jarimalar"
+   ],
+   "c": 1,
+   "e": "Davlat budjeti mablag‘laridan tashqari qonunchilikda taqiqlanmagan boshqa manbalar ham qo‘llanishi mumkin, shuning uchun grant mablag‘idan foydalanishga yo‘l qo‘yiladi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 30-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-23",
+   "tur": "test",
+   "q": "Ko‘zi ojiz Qosimov Rustam Portal interfeysi ekran o‘quvchi dasturni qo‘llab-quvvatlamagani sababli xizmatdan foydalana olmadi. Qonunga ko‘ra davlat organlarining bu boradagi majburiyati qaysi?",
+   "o": [
+    "Imkoniyati cheklangan shaxslarga zarur shart-sharoit yaratish",
+    "Rustamga qog‘oz ariza blankini pochta orqali muntazam yuborib turish",
+    "Rustamning vakilini elektron raqamli imzo bilan ta’minlash",
+    "Xizmat ko‘rsatishni Rustam uchun bepul qilib qo‘yish"
+   ],
+   "c": 0,
+   "e": "Organlar barcha ariza beruvchilarning elektron xizmatlardan teng foydalanishi uchun, shu jumladan imkoniyati cheklangan shaxslar uchun zarur shart-sharoit yaratishi shart.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 7-modda; 16-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-24",
+   "tur": "test",
+   "q": "Agentlikning elektron xizmatlar ko‘rsatiladigan axborot tizimi hujum natijasida ishdan chiqdi. Agentlik «himoya dasturchi kompaniyaning ishi» dedi. Qonunga ko‘ra bunday tizimlarning axborot xavfsizligini kim ta’minlashi shart?",
+   "o": [
+    "Tizimni yetkazgan xususiy dasturchi",
+    "Internet xizmati ko‘rsatuvchi provayder",
+    "Xizmat ko‘rsatuvchi davlat organlari",
+    "Tizimdan foydalanuvchi ariza beruvchi"
+   ],
+   "c": 2,
+   "e": "Majburiyat elektron xizmat ko‘rsatishda foydalaniladigan axborot tizimlari va resurslaridan foydalanuvchi davlat organlarining o‘ziga yuklatilgan; xususiy pudratchi bilan munosabat bu majburiyatni o‘tkazmaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 12-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-25",
+   "tur": "test",
+   "q": "2 ta vazirlik bitta elektron xizmat jarayonida turli shakldagi ma’lumotnomalardan foydalanmoqda va ularni yagona shaklga keltirish zarur bo‘ldi. Qonunga ko‘ra davlat organlari hujjatlarini birxillashtirishni kim amalga oshiradi?",
+   "o": [
+    "Vazirlar Mahkamasi yagona qaror bilan",
+    "Adliya vazirligi majburiy huquqiy ekspertiza asosida",
+    "Ariza beruvchilar kengashi taklifiga ko‘ra",
+    "Davlat organlari va vakolatli organ birgalikda"
+   ],
+   "c": 3,
+   "e": "Hujjatlarni birxillashtirish bevosita davlat organlari tomonidan elektron hukumat sohasidagi vakolatli organ bilan birgalikda amalga oshiriladi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 9-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-26",
+   "tur": "test",
+   "q": "Agentlik elektron xizmatlar tartibini takomillashtirish rejasini tuzmoqda. Qonunga ko‘ra takomillashtirish yo‘llari qatorida qaysi biri bevosita nomlangan?",
+   "o": [
+    "Xizmatlar uchun to‘lanadigan davlat bojini oshirib borish",
+    "Ariza beruvchi taqdim etadigan hujjatlar sonini qisqartirish",
+    "Har bir xizmat uchun alohida mobil ilova yaratish",
+    "Xizmat ko‘rsatuvchi xodimlar sonini muntazam ko‘paytirish"
+   ],
+   "c": 1,
+   "e": "Hujjatlar sonini kamaytirish Qonunda takomillashtirish yo‘llari qatorida bevosita ko‘rsatilgan; qolgan variantlar Qonunda nazarda tutilmagan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 11-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-27",
+   "tur": "test",
+   "q": "Samarqand viloyati hokimligi yer ajratish bo‘yicha yangi elektron xizmatni joriy etish loyihasini ishlab chiqdi. Qonunga ko‘ra loyiha qanday amalga oshiriladi?",
+   "o": [
+    "Elektron hukumat vakolatli organi bilan kelishib",
+    "Hokimning yakka o‘zi qabul qilgan qarori bilan",
+    "Oliy Majlis Senati bilan oldindan kelishib",
+    "Adliya boshqarmasida davlat ro‘yxatidan o‘tkazib"
+   ],
+   "c": 0,
+   "e": "Mahalliy davlat hokimiyati organlari elektron xizmatlarni joriy etish va idoralararo elektron hamkorlikni tashkil qilish loyihalarini elektron hukumat sohasidagi vakolatli organ bilan kelishib amalga oshiradi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 17-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-28",
+   "tur": "test",
+   "q": "Qonunda sun’iy intellekt qanday tushuncha sifatida ta’riflangan?",
+   "o": [
+    "Mustaqil huquq subyekti",
+    "Texnologik yechimlar majmui",
+    "Davlat axborot resursining turi",
+    "Elektron hujjat aylanishi shakli"
+   ],
+   "c": 1,
+   "e": "Sun’iy intellekt insonning bilim va ko‘nikmalariga taqlid qilish, mustaqil o‘rganish va yechim izlash orqali inson aqliy faoliyatiga taqqoslanadigan natija olish imkonini beruvchi yechimlar jamlanmasi sifatida belgilangan.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-29",
+   "tur": "test",
+   "q": "Vazirlik fuqarolar murojaatlarini saralovchi sun’iy intellekt tizimini joriy etmoqda. Loyiha ekspertizasida bunday tizimga qonunda qo‘yilgan talab so‘raldi. Qonunga ko‘ra sun’iy intellekt asosidagi axborot tizimlariga qanday talab qo‘yiladi?",
+   "o": [
+    "Inson hayoti, sog‘lig‘i va qadr-qimmatiga putur yetkazmasligi",
+    "Davlat organlari tomonidan ishlab chiqilgan bo‘lishi",
+    "Xorijiy dasturiy ta’minot va bulutli xizmatlardan foydalanmasligi",
+    "Har yili Adliya vazirligida qayta sertifikatlanishi"
+   ],
+   "c": 0,
+   "e": "Bunday tizimlar va SI yordamida yaratilgan axborot resurslari insonning hayoti, sog‘lig‘i, erkinligi, sha’ni, qadr-qimmati va boshqa ajralmas huquqlariga zarar yetkazmasligi shart.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 7¹-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-30",
+   "tur": "test",
+   "q": "Agentlik avval qog‘oz arizalarni skanerlab, PDF ko‘rinishida qabul qilardi. Endi esa arizachidan hujjat so‘ramay, ma’lumotni bazalardan o‘zi oladi va takroriy amallarni avtomatlashtirdi. Darslikka ko‘ra ikkinchi bosqichni birinchisidan nima ajratib turadi?",
+   "o": [
+    "Jarayonning o‘zi qayta loyihalanib, ma’lumot bazalardan olinadi",
+    "Qog‘oz hujjatlar elektron nusxaga aylantirilib saqlanadi",
+    "Arizalar elektron pochta orqali qabul qilina boshlaydi",
+    "Xizmat ko‘rsatish funksiyasi xususiy operatorga to‘liq topshiriladi"
+   ],
+   "c": 0,
+   "e": "Darslikka ko‘ra qog‘oz jarayonni elektron shaklga ko‘chirish hali raqamlashtirish bosqichi; keyingi bosqichda jarayon mantig‘i o‘zgaradi va takroriy amallar avtomatlashtiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-31",
+   "tur": "test",
+   "q": "Darslikka ko‘ra elektron davlat xizmati huquqiy jihatdan nimani anglatadi?",
+   "o": [
+    "Alohida huquqiy institut; unga soddalashgan talablar qo‘llanadi",
+    "Fuqarolik-huquqiy xizmat; u shartnoma asosida ko‘rsatiladi",
+    "Axborot xizmati; unga ma’muriy hujjat talablari tatbiq etilmaydi",
+    "Davlat xizmatining shakli; unga umumiy talablar tatbiq etiladi"
+   ],
+   "c": 3,
+   "e": "Darslik qonundagi ta’rifdan elektron xizmat alohida institut emasligi, demak davlat xizmatiga qo‘yiladigan barcha talablar unga to‘liq tatbiq etilishi haqida xulosa chiqaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-32",
+   "tur": "test",
+   "q": "Hokimlik buyrug‘i bilan nafaqa arizalari Portal orqaligina qabul qilinadigan bo‘ldi, qonunda esa bunday talab yo‘q. Internetdan foydalana olmaydigan 74 yoshli Hamroyev To‘lqinning qog‘oz arizasi qabul qilinmadi. Qonunga ko‘ra hokimlikning harakati qanday baholanadi?",
+   "o": [
+    "Noqonuniy: elektron kanal huquq bo‘lib, yagona majburiyat emas",
+    "Noqonuniy: nafaqa masalasi hokimlik vakolatiga kirmaydi",
+    "Qonuniy: hokimlik xizmat kanalini o‘z ixtiyoricha tanlaydi",
+    "Qonuniy: raqamlashtirish qog‘oz kanaldan voz kechishni bildiradi"
+   ],
+   "c": 0,
+   "e": "Qonun xizmatni ariza beruvchining tanloviga ko‘ra olish imkoniyatini kafolatlaydi; organ buyrug‘i bilan qog‘oz kanalni yopish bu kafolatni cheklaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 7-modda; 16-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-33",
+   "tur": "test",
+   "q": "Darslikka ko‘ra sun’iy intellekt texnologiyalarini 2030-yilga qadar rivojlantirish strategiyasi qaysi hujjat bilan tasdiqlangan?",
+   "o": [
+    "Prezidentning PF-6079-son Farmoni",
+    "Vazirlar Mahkamasining 612-son qarori",
+    "Prezidentning PQ-358-son qarori",
+    "Respublikaning O‘RQ-1115-son Qonuni"
+   ],
+   "c": 2,
+   "e": "Darslik SI sohasidagi strategik asos sifatida aynan Prezident qarorini ko‘rsatadi; qolgan hujjatlar boshqa masalalarga oid.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-34",
+   "tur": "test",
+   "q": "Ibragimov Sanjar «Raqamli O‘zbekiston — 2030» strategiyasida belgilangan muddatda tumaniga keng polosali internet o‘tkazilmaganini aytib, hokimlikni majburlash talabi bilan sudga murojaat qildi. Darslikka ko‘ra strategiyaning bu nizodagi ahamiyati qanday?",
+   "o": [
+    "Organlarga vazifa qo‘yadi, lekin odatda subyektiv huquq yaratmaydi",
+    "Fuqaroga sudda bevosita talab qilinadigan huquq beradi",
+    "Qonundan yuqori kuchga ega bo‘lib, sud uchun majburiy",
+    "Xalqaro hamkorlar oldidagi siyosiy va moliyaviy majburiyatni bildiradi"
+   ],
+   "c": 0,
+   "e": "Strategik hujjatlar davlat organlari uchun vazifa va muddat belgilaydi, fuqaro huquqlari esa qonun va reglamentlarda mustahkamlanadi; shu bois strategiya o‘zicha sudda himoya qilinadigan huquq bermaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-35",
+   "tur": "test",
+   "q": "Darslikka ko‘ra O‘RQ-1115-son Qonun Ma’muriy javobgarlik to‘g‘risidagi kodeksning 46²-moddasini qanday qoida bilan to‘ldirgan?",
+   "o": [
+    "Davlat xizmati muddatini buzgan mansabdor shaxsning javobgarligi",
+    "Portalda yolg‘on ma’lumot ko‘rsatgan ariza beruvchining javobgarligi",
+    "Elektron raqamli imzodan g‘ayriqonuniy foydalanganlik uchun javobgarlik",
+    "SI yordamida shaxsga doir ma’lumotlarga xilof ishlov berish uchun javobgarlik"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra bu norma SI qo‘llash bilan bog‘liq huquqbuzarliklar uchun ma’muriy javobgarlikni aniqlashtirdi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-36",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlat boshqaruvida sun’iy intellekt qo‘llashning asosiy huquqiy xavflari qatoriga qaysi biri kiradi?",
+   "o": [
+    "Davlat xizmatlarining tezlashishi",
+    "Ish yuritish xarajatlarining kamayishi",
+    "Javobgarlikning «tarqalib ketishi»",
+    "Ma’lumotlar hajmining qisqarishi"
+   ],
+   "c": 2,
+   "e": "Xato uchun dasturchi, operator yoki mansabdor shaxsdan qaysi biri javob berishi noaniq bo‘lib qolishi darslikda shaffoflikning yo‘qligi bilan birga asosiy xavf sifatida ko‘rsatilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-37",
+   "tur": "test",
+   "q": "«Xavfsiz shahar» kamerasining yuzni aniqlash tizimi Normatov Azizni qidiruvdagi shaxsga o‘xshatib signal berdi. Patrul xodimi tekshirmasdan Azizga nisbatan ushlash bayonnomasini rasmiylashtirdi. Darslikka ko‘ra signal qanday ahamiyatga ega?",
+   "o": [
+    "Ushlash uchun yetarli asos; tekshirish talab etilmaydi",
+    "Dalil sifatida qo‘llanmaydi; signal e’tiborsiz qoldiriladi",
+    "Yakuniy qaror; xodim signalni bajarishga majbur",
+    "Tekshiruv uchun asos; chorani mansabdor shaxs belgilaydi"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra avtomatik signal faqat tekshirishni boshlashga xizmat qiladi, ta’sir chorasini esa holatlarni baholagan mansabdor shaxs qo‘llaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-38",
+   "tur": "test",
+   "q": "Darslikka ko‘ra algoritmik fiskal nazoratda tekshiruv uchun tanlov mezonlarining toifalari qayerda belgilanishi kerak?",
+   "o": [
+    "Dasturiy ta’minotning yopiq texnik topshirig‘ida",
+    "Soliq organi rahbarining og‘zaki ko‘rsatmasida",
+    "Normativ hujjatda, qonuniylik prinsipiga muvofiq",
+    "Tadbirkorlar bilan tuziladigan shartnomalarda"
+   ],
+   "c": 2,
+   "e": "Mezonlar normativ asosga ega bo‘lmasa, tekshiruv tayinlash qonuniylik prinsipiga zid bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-39",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagilardan qaysi biri elektron hukumatning asosiy vazifalaridan biri?",
+   "o": [
+    "Davlat organlarining tuzilmasini qisqartirib, ularni o‘zaro birlashtirish",
+    "Davlat xizmatlarini ko‘rsatishni xususiy sektorga to‘liq o‘tkazib berish",
+    "Naqd bo‘lmagan elektron to‘lovlar va davlat xaridlari tizimini rivojlantirish",
+    "Murojaatlarni shaxsan qabul qilishni bosqichma-bosqich bekor qilish"
+   ],
+   "c": 2,
+   "e": "Qonun vazifalar qatorida bank-moliya sohasidagi faoliyatning elektron shakllarini, shu jumladan masofadan foydalanish tizimlarini rivojlantirishni ham ko‘rsatadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-40",
+   "tur": "test",
+   "q": "Agentlik xizmat ko‘rsatishda Sultonova Lola haqidagi ma’lumotni o‘z idoraviy bazasidan emas, elektron hukumatning markaziy ma’lumotlar bazasidan oldi. Qonunga ko‘ra markaziy ma’lumotlar bazalari qanday maqomga ega?",
+   "o": [
+    "Davlat organlarining ichki foydalanishdagi idoraviy reyestrlari",
+    "Ariza beruvchilar o‘zi to‘ldiradigan ochiq elektron jurnallar",
+    "Xususiy operatorlar yurituvchi tijorat axborot tizimlari",
+    "Yagona markazlashtirilgan manba bo‘lgan davlat axborot resurslari"
+   ],
+   "c": 3,
+   "e": "Ularda davlat xizmatlari va idoralararo elektron hamkorlik uchun organlarning asosiy ma’lumotlari umumlashtiriladi va saqlanadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 26-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-41",
+   "tur": "test",
+   "q": "Hokimlik va kadastr agentligi elektron hamkorlikda qaysi hujjatlar uzatilishini xat yozishma orqali kelishib olmoqchi. Qonunga ko‘ra idoralararo elektron hamkorlik vositasida uzatiladigan hujjatlar ro‘yxati qanday belgilanadi?",
+   "o": [
+    "Organlar rahbarlarining o‘zaro xatlari bilan",
+    "Elektron davlat xizmatlarining reglamentlari bilan",
+    "Har bir so‘rovda ariza beruvchining roziligi bilan",
+    "Prezidentning yillik davlat dasturi bilan"
+   ],
+   "c": 1,
+   "e": "Uzatiladigan hujjatlar va axborot ro‘yxati normativ tarzda, muayyan elektron xizmatlarning tasdiqlangan hujjatlarida belgilanadi, organlarning o‘zaro kelishuviga qoldirilmaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 27-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-42",
+   "tur": "test",
+   "q": "Yusupov Botir davlat axborot tizimidagi o‘zi haqidagi ma’lumotda xato borligini aniqlab, uni tuzatishni so‘radi, ammo tizim egasi unga ma’lumotlarni ko‘rsatishdan bosh tortdi. Qonunga ko‘ra Botirning huquqi qanday?",
+   "o": [
+    "Ma’lumot davlat siri bo‘lgani uchun uni ko‘rishga umuman haqli emas",
+    "Ma’lumotni ko‘rish, lekin tuzatishni so‘rashga haqli emas",
+    "Ko‘rish, aniqlik kiritish va rad etilsa sudga shikoyat qilish",
+    "Prokuratura so‘rovi orqaligina ma’lumot olishga haqli"
+   ],
+   "c": 2,
+   "e": "Shaxs o‘zi haqidagi ma’lumotlardan erkin foydalanish va ularning to‘liqligi hamda to‘g‘riligini ta’minlash uchun aniqlik kiritish huquqiga ega, bundan bosh tortish ustidan sudga shikoyat qilinishi mumkin.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 14-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-43",
+   "tur": "test",
+   "q": "«Nur Invest» MChJ direktori Qodirov Jahongir hokimlikka elektron raqamli imzo bilan tasdiqlangan elektron hujjat yubordi. Xodim qog‘oz nusxasini talab qildi. Qonunga ko‘ra bu elektron hujjat qanday yuridik kuchga ega?",
+   "o": [
+    "Qog‘oz hujjatdan pastroq, yordamchi dalil kuchiga",
+    "Notarial tasdiqdan so‘ng to‘liq kuchga",
+    "Sud tasdiqlagandan keyingina kuchga",
+    "Qog‘oz hujjat bilan bir xil yuridik kuchga"
+   ],
+   "c": 3,
+   "e": "Axborot resurslarida saqlanadigan va ishlov beriladigan, raqamli imzo bilan tasdiqlangan axborot elektron hujjat hisoblanadi va qog‘oz hujjatga tenglashtiriladi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 8-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-44",
+   "tur": "test",
+   "q": "Vazirlik sun’iy intellekt yordamida ma’lumotlarni qayta ishlash uchun o‘zining alohida server infratuzilmasini qurmoqchi. Qonunga ko‘ra axborotlashtirish sohasidagi vakolatli davlat organining SI yo‘nalishidagi vazifalari qatoriga qaysi biri kiradi?",
+   "o": [
+    "SI yordamida qabul qilingan ma’muriy qarorlarni o‘z tashabbusi bilan bekor qilish",
+    "Xususiy kompaniyalarning SI loyihalarini davlat budjetidan to‘liq moliyalashtirish",
+    "Organlar ma’lumotlarini SI asosida qayta ishlash uchun texnik infratuzilma yaratish",
+    "SI tizimlaridan foydalangan davlat xizmatchilarini intizomiy javobgarlikka tortish"
+   ],
+   "c": 2,
+   "e": "Bu vazifa SI yo‘nalishiga investitsiya jalb qilish uchun shart-sharoit yaratish hamda kadrlar tayyorlash bilan birga belgilangan; vazirlikning alohida infratuzilma qurishi shu tizimni takrorlaydi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-45",
+   "tur": "test",
+   "q": "Qonunga ko‘ra elektron hukumat sohasini davlat tomonidan tartibga solishni kimlar amalga oshiradi?",
+   "o": [
+    "Oliy Majlis palatalari va Prezident Administratsiyasi",
+    "Vazirlar Mahkamasi, vakolatli organ va boshqa davlat organlari",
+    "Vazirlar Mahkamasi va xalq deputatlari mahalliy Kengashlari",
+    "Raqamli texnologiyalar vazirligi va Hisob palatasi"
+   ],
+   "c": 1,
+   "e": "Davlat tomonidan tartibga solish hukumat, elektron hukumat sohasidagi vakolatli organ hamda o‘z vakolati doirasidagi boshqa davlat organlari o‘rtasida taqsimlangan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 13-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-46",
+   "tur": "test",
+   "q": "Veb-sayt egasi Xudoyberdiyev Anvar sun’iy intellekt yordamida fuqarolarning shaxsga doir ma’lumotlarini qonunga xilof qayta ishlab, saytda tarqatmoqda va ularni o‘chirmayapti. Qonunga ko‘ra saytdan foydalanish qanday tartibda cheklanishi mumkin?",
+   "o": [
+    "Sud qarori bilan, prokurorning da’vo arizasi asosida",
+    "Vazirlar Mahkamasi belgilagan tartibda maxsus vakolatli organ tomonidan",
+    "Ichki ishlar organining ma’muriy bayonnomasi asosida",
+    "Jabrlanuvchilarning jamoaviy arizasi bilan provayder tomonidan"
+   ],
+   "c": 1,
+   "e": "Resurs egasi taqiqlarga rioya qilmasa va bunday axborotni o‘chirmasa, undan foydalanish hukumat belgilagan tartibda maxsus vakolatli organ tomonidan cheklanishi mumkin.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 12¹-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-47",
+   "tur": "test",
+   "q": "Qonunga ko‘ra elektron hukumat infratuzilmasining qaysi obyekti markaziy ma’lumotlar bazalarini saqlash uchun mo‘ljallangan?",
+   "o": [
+    "Davlat xizmatlari markazlarining hududiy filiallari va bo‘limlari",
+    "Yagona interaktiv davlat xizmatlari portalining serveri",
+    "Har bir vazirlikning idoraviy server xonalari",
+    "Elektron hukumatning ma’lumotlarga ishlov berish markazi"
+   ],
+   "c": 3,
+   "e": "Bu markaz organlarning idoraviy va idoralararo axborot tizimlari, resurslari hamda markaziy bazalarning saqlanishi va integratsiyasi uchun mo‘ljallangan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 29-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-48",
+   "tur": "test",
+   "q": "Sog‘liqni saqlash vazirligi yangi tibbiy ma’lumotnomalar axborot tizimini yaratmoqda va uni markaziy bazalar bilan bog‘lash xarajatini keyinga qoldirmoqchi. Qonunga ko‘ra tizimni yaratishda qanday talab bor?",
+   "o": [
+    "Tizim vazirlikning yopiq ichki tarmog‘ida alohida ishlashi",
+    "Markaziy bazalar bilan integratsiyalashuv imkoniyati bo‘lishi",
+    "Tizim har safar Vazirlar Mahkamasi qarori bilan alohida tasdiqlanishi",
+    "Tizim xorijiy sertifikatlash organidan o‘tkazilishi"
+   ],
+   "c": 1,
+   "e": "Davlat organlari axborot tizimlarini yaratishda idoralararo elektron hamkorlikni ta’minlash uchun ularning markaziy ma’lumotlar bazalari bilan bog‘lanish imkoniyatini oldindan nazarda tutishi kerak.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 27-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-49",
+   "tur": "test",
+   "q": "Tuman hokimligi interaktiv xizmat bo‘yicha arizalarni Portal orqali qabul qiladi, ammo natijani faqat qog‘ozda, arizachi shaxsan kelganda beradi. Qonunga ko‘ra interaktiv xizmatga qo‘yiladigan qaysi talab buzilgan?",
+   "o": [
+    "So‘rov yuborish va natijani olish imkoniyatini ta’minlash",
+    "Xizmatni bepul ko‘rsatish va to‘lovni qaytarish",
+    "Arizachining shaxsini har safar biometrik usulda tasdiqlash",
+    "Xizmatni sutka davomida uzluksiz ko‘rsatish"
+   ],
+   "c": 0,
+   "e": "Interaktiv davlat xizmatlari ariza beruvchiga so‘rov yuborish bilan birga xizmat natijasini ham elektron tarzda olish imkonini berishi kerak.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 20-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-50",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’lumotlarni bitta identifikator atrofida birlashtirish shaxsiy hayot daxlsizligiga xavf tug‘dirgani uchun idoralararo so‘rovlarga qanday talab qo‘yiladi?",
+   "o": [
+    "Har biri sud ruxsati bilan alohida yuborilishi",
+    "Ariza beruvchiga oldindan pochta orqali xabar qilinishi",
+    "Oyiga 1 martadan oshmasligi va yig‘ma yuborilishi",
+    "Har biri qonuniy maqsad bilan asoslanib, qayd etilishi"
+   ],
+   "c": 3,
+   "e": "Darslik bunday so‘rovlarning qonuniy maqsadga bog‘lanishi va qayd etilishini, shaxsga doir ma’lumotlarga ishlov berish esa maxsus qonun talablariga mos bo‘lishini talab qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-51",
+   "tur": "test",
+   "q": "Qonunga ko‘ra «idoralararo elektron hamkorlik qilish» deganda nima tushuniladi?",
+   "o": [
+    "Davlat organlari va fuqarolar o‘rtasidagi elektron yozishma",
+    "Davlat organlarining qog‘ozdagi xatlar bilan hamkorligi",
+    "Davlat organlari o‘rtasida AKT vositasida ma’lumot almashish",
+    "Davlat organlari va banklar o‘rtasidagi to‘lov almashinuvi"
+   ],
+   "c": 2,
+   "e": "Tushuncha faqat davlat organlarining o‘zaro munosabatini qamraydi va axborot-kommunikatsiya texnologiyalari vositasidagi ma’lumot almashinuvini anglatadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-52",
+   "tur": "test",
+   "q": "Akramova Zilola identifikatsiya talab etiladigan elektron xizmat so‘rovini vazirlikka oddiy elektron pochta xati bilan yubordi. Qonunga ko‘ra bunday so‘rov, qoida tariqasida, qanday shaklda bo‘lishi kerak?",
+   "o": [
+    "Elektron hujjat tarzida",
+    "Qog‘oz hujjat tarzida",
+    "Ovozli xabar tarzida",
+    "Notarial nusxa ko‘rinishida"
+   ],
+   "c": 0,
+   "e": "Ariza beruvchining identifikatsiyalanishini talab etuvchi so‘rov, odatda, rekvizitlari bo‘lgan elektron hujjat ko‘rinishida rasmiylashtiriladi; oddiy xat bu talabga javob bermaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 21-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-53",
+   "tur": "test",
+   "q": "«DataSoft» MChJ o‘z mablag‘i hisobidan axborot tizimi yaratdi va uni davlat organlariga xizmat ko‘rsatishda qo‘llamoqda. Qonunga ko‘ra O‘zbekistonda axborot tizimlari kimning mulki bo‘lishi mumkin?",
+   "o": [
+    "Davlat mulki bo‘lishi, xususiy emas",
+    "Xususiy mulk bo‘lishi, davlatniki emas",
+    "Ommaviy hamda xususiy mulk bo‘lishi",
+    "Davlat-xususiy sheriklik mulki bo‘lishi"
+   ],
+   "c": 2,
+   "e": "Qonun axborot resurslari va axborot tizimlarining mulk shaklini cheklamaydi: ular ommaviy mulk ham, xususiy mulk ham bo‘lishi mumkin.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 9-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-54",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qiyosiy ma’muriy huquqda raqamli transformatsiya qaysi avlod protseduralari bilan bog‘lanadi?",
+   "o": [
+    "Individual aktga qaratilgan birinchi avlod",
+    "Qoida ishlab chiqishga oid ikkinchi avlod",
+    "Tarmoqli hamkorlikka tayanuvchi uchinchi avlod",
+    "Sud nazoratiga asoslangan to‘rtinchi avlod"
+   ],
+   "c": 2,
+   "e": "Darslik transformatsiyani idoralararo, tarmoqli hamkorlikka tayanadigan zamonaviy boshqaruv protseduralari bilan bog‘laydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-55",
+   "tur": "test",
+   "q": "Qonunga ko‘ra axborotni axborot resurslariga kiritishning majburiy sharti nima?",
+   "o": [
+    "Axborotni kriptografik shifrlash",
+    "Axborotni sertifikatlash",
+    "Axborotni arxivga topshirish",
+    "Axborotni hujjatlashtirish"
+   ],
+   "c": 3,
+   "e": "Axborot resurslariga faqat tegishli tartibda rasmiylashtirilgan axborot kiritiladi; bu tartibni maxsus vakolatli organ belgilaydi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 8-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-56",
+   "tur": "tf",
+   "q": "Andijonda yashovchi Ahmedova Sevinch Namangan viloyatidagi organ ko‘rsatadigan interaktiv xizmatni Portal orqali olmoqchi. Qonunga ko‘ra ariza beruvchilar uchun mamlakatning butun hududida davlat organlari bilan elektron munosabatga kirishish imkoniyatini yaratish elektron hukumatning vazifalaridan biridir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Elektron hukumat vazifalari qatorida ariza beruvchilarga mamlakat hududining qayerida bo‘lmasin, davlat organlari bilan elektron hukumat doirasida munosabatga kirishish imkonini yaratish ham nazarda tutilgan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-57",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra idoralararo elektron hamkorlik qilish tizimining ishlash tartibini har bir davlat organi o‘zi belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu tizimning ishlash tartibi yagona bo‘lib, uni hukumat belgilaydi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 27-modda 6-qism; 14-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-58",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra ariza beruvchi elektron davlat xizmatlari ko‘rsatish sifatini baholashda ishtirok etish huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu huquq ariza beruvchining Qonunda alohida moddada sanab o‘tilgan huquqlari qatoriga kiradi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 23-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-59",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra sun’iy intellektni joriy etish va rivojlantirish uchun shart-sharoit yaratish axborotlashtirish sohasidagi davlat siyosatining asosiy yo‘nalishlaridan biridir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu yo‘nalish O‘RQ-1115-son Qonun bilan qo‘shilgan bo‘lib, huquqiy, texnologik va iqtisodiy asoslarni belgilashni ham o‘z ichiga oladi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-60",
+   "tur": "tf",
+   "q": "Tadbirkor Sobirova Feruza bir xil elektron xizmat jarayonida 2 ta organ turli shakldagi ma’lumotnoma talab qilayotganini ko‘rdi. Qonunga ko‘ra elektron xizmatda va idoralararo hamkorlikda foydalaniladigan davlat organlari hujjatlari o‘zaro birxillashtirilishi kerak.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunda boshqa organlar so‘rayotgan axborotning bu hujjatlardan chiqarib tashlanishi ham hisobga olinadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 9-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-61",
+   "tur": "tf",
+   "q": "Viloyat hokimligi yangi elektron xizmat uchun o‘zining mintaqaviy identifikatorini joriy qildi va fuqarolarning elektron hukumatdagi yagona identifikatorlaridan foydalanishni to‘xtatdi. Hokimlikning bu yondashuvi Qonunga mos.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Elektron xizmatlar ko‘rsatishda va idoralararo hamkorlikda, axborotni saqlash va unga ishlov berishda yagona identifikatorlardan foydalanish shart.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 10-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-62",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra elektron hukumatning markaziy ma’lumotlar bazalarini yaratish, ulardan foydalanish va ularni saqlash tartibini elektron hukumat sohasidagi vakolatli organ belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Markaziy bazalarni yaratish, ulardan foydalanish va saqlash tartibi hukumat tomonidan belgilanadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 26-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-63",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra sun’iy intellekt tavsiyasi asosidagi qarorda mansabdor shaxs holatlarni mustaqil baholaganini ko‘rsatmasa, mazmunan qamrab olish va tekshirish prinsiplari buziladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Darslik buni Axborotlashtirish qonunidagi yangi talabdan kelib chiqadigan 3 ta talabning birinchisi sifatida ko‘rsatadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-64",
+   "tur": "tf",
+   "q": "Haydarova Munisa elektron xizmat sifatini oshirish bo‘yicha taklifini Portal orqali vazirlikka yubordi. Vazirlik «takliflar deputatlardangina qabul qilinadi» deb javob berdi. Vazirlikning javobi Qonunga mos.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Elektron xizmatlarni takomillashtirish yuzasidan takliflar kiritish har bir ariza beruvchining huquqi sifatida belgilangan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 23-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-65",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra raqamli transformatsiyada «ariza kutish o‘rniga» davlat organi tashabbusi bilan boshlanadigan xizmat qanday ataladi? (bitta so‘z)",
+   "w": "proaktiv",
+   "len": 8,
+   "e": "Bunday xizmatda protsedura organ tashabbusi bilan boshlansa-da, natija ariza beruvchining huquqiy holatiga ta’sir qilgani uchun unga tinglanish va shikoyat kafolatlari saqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-66",
+   "tur": "yoz",
+   "q": "Andijonda ro‘yxatda turgan Hakimov Doston pasportni Toshkentdagi davlat xizmatlari markazida oldi. Darslikka ko‘ra yashash manzili va joylashgan yeridan qat’i nazar xizmat ko‘rsatish tamoyili qanday ataladi? (bitta so‘z)",
+   "w": "eksterritoriallik",
+   "len": 17,
+   "e": "Darslik bu tamoyilni amaliyotda hal qiluvchi tamoyillar qatorida ko‘rsatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-67",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra bitta so‘rov bo‘yicha bir nechta o‘zaro bog‘liq davlat xizmatlarini birgalikda ko‘rsatish qanday xizmat deb ataladi? (bitta so‘z)",
+   "w": "kompozit",
+   "len": 8,
+   "e": "Darslikka ko‘ra bunday xizmatlar PF-113-son Farmon bilan joriy etilgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-68",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra elektron hukumat prinsiplaridan biri uning axborot tizimlari va resurslarining axborot xavfsizligi hamda ___ni ta’minlash deb nomlanadi. Tushib qolgan so‘zni yozing. (bitta so‘z)",
+   "w": "kiberxavfsizlik",
+   "len": 15,
+   "e": "Prinsip nomi 2024-yil 20-sentabrdagi O‘RQ-964-son Qonun bilan yangi tahrirda bayon etilgan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 5-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-69",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra jismoniy shaxslarning shaxsiga taalluqli ma’lumotlar to‘g‘risidagi axborot qaysi toifadagi axborotga kiradi? (bitta so‘z)",
+   "w": "maxfiy",
+   "len": 6,
+   "e": "Bunday axborot resurslarini shakllantirish va ulardan foydalanish tartibi qonunchilik bilan belgilanadi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 13-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-70",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra tarixiy ma’lumotlardagi nomutanosibliklarning algoritm orqali takrorlanishi davlat boshqaruvida sun’iy intellekt qo‘llashning qaysi xavfi deb ataladi? (bitta so‘z)",
+   "w": "kamsitish",
+   "len": 9,
+   "e": "Darslik bu xavfni davlat boshqaruvida SI qo‘llashning asosiy huquqiy xavflari qatorida sanaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-71",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra elektron hukumatning nechta asosiy prinsipi belgilangan?",
+   "v": 7,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Har bir prinsipning mazmuni Qonunda alohida moddada ochib berilgan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 5-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-72",
+   "tur": "sl",
+   "q": "«Elektron hukumat to‘g‘risida»gi Qonun rasmiy e’lon qilingan kundan e’tiboran necha oy o‘tgach kuchga kirishi belgilangan?",
+   "v": 6,
+   "mn": 1,
+   "mx": 24,
+   "tol": 0,
+   "e": "Bu davrda Vazirlar Mahkamasi hukumat qarorlarini Qonunga muvofiqlashtirishi lozim edi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 34-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-73",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra elektron hukumat infratuzilmasi tarkibida nechta element (band) sanab o‘tilgan?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Infratuzilma tarkibi alohida xatboshilarda sanalgan bo‘lib, ulardan ayrimlari 2 ta obyektni birlashtiradi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 25-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-74",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra elektron davlat xizmatlari ko‘rsatish tartibini muntazam takomillashtirishning nechta yo‘li bevosita sanab o‘tilgan?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ro‘yxat «shu jumladan» iborasi bilan berilgan, ya’ni takomillashtirish boshqa yo‘llar bilan ham amalga oshirilishi mumkin.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 11-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-75",
+   "tur": "sl",
+   "q": "«Elektron hukumat to‘g‘risida»gi Qonun qaysi yilda qabul qilingan?",
+   "v": 2015,
+   "mn": 2000,
+   "mx": 2026,
+   "tol": 0,
+   "e": "Qonun qoidalari keyinchalik 2021 va 2024-yillarda o‘zgartirilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-76",
+   "tur": "tr",
+   "q": "«Elektron hukumat to‘g‘risida»gi Qonun qabul qilinishining bosqichlarini xronologik tartibda joylashtiring.",
+   "o": [
+    "Qonunchilik palatasi tomonidan qabul qilindi",
+    "Senat tomonidan ma’qullandi",
+    "Prezident tomonidan imzolandi",
+    "Qonun kuchga kirdi"
+   ],
+   "e": "Qonun avval quyi palatada qabul qilinadi, so‘ng Senatda ma’qullanadi, Prezident imzolaydi va qonunda belgilangan muddat o‘tgach kuchga kiradi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 34-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-77",
+   "tur": "tr",
+   "q": "Darslikka ko‘ra quyidagi hujjatlarni qabul qilingan vaqti bo‘yicha xronologik tartibda joylashtiring.",
+   "o": [
+    "«Axborotlashtirish to‘g‘risida»gi Qonun",
+    "«Elektron hukumat to‘g‘risida»gi Qonun",
+    "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun",
+    "Sun’iy intellektni 2030-yilgacha rivojlantirish strategiyasi",
+    "O‘RQ-1115-son Qonun"
+   ],
+   "e": "Raqamli boshqaruv qonunchiligi umumiy axborotlashtirish qonunidan boshlanib, elektron hukumat va ma’muriy tartib-taomillar qonunlari, so‘ng SI strategiyasi va unga oid qonun o‘zgartishlari bilan rivojlangan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-12-78",
+   "tur": "tr",
+   "q": "«Elektron hukumat to‘g‘risida»gi Qonunda tartibga solingan masalalar guruhlarini moddalar ketma-ketligi bo‘yicha joylashtiring.",
+   "o": [
+    "Elektron hukumat prinsiplari",
+    "Davlat tomonidan tartibga solish",
+    "Elektron davlat xizmatlari",
+    "Elektron hukumat infratuzilmasi",
+    "Nizolarni hal etish va javobgarlik"
+   ],
+   "e": "Qonun umumiy qoidalar va prinsiplardan boshlanib, davlat tomonidan tartibga solish, elektron xizmatlar, elektron hukumat ishlashini tashkil etish va yakunlovchi qoidalar boblari bilan tuzilgan.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 5–12-moddalar; 13–17-moddalar; 18–24-moddalar; 25–29-moddalar; 31–32-moddalar",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-79",
+   "tur": "tr",
+   "q": "Qonunning elektron davlat xizmatlari ko‘rsatishga bag‘ishlangan bobidagi masalalarni moddalar ketma-ketligida joylashtiring.",
+   "o": [
+    "Elektron davlat xizmatlarining turlari",
+    "Elektron davlat xizmatlarining yagona reyestri",
+    "So‘rovga doir talablar",
+    "Javobga doir talablar",
+    "Ariza beruvchining huquqlari"
+   ],
+   "e": "Bob xizmat turlarini belgilashdan boshlanib, reyestr va xizmatlarga doir talablar, so‘rov va javob talablari, ariza beruvchi huquqlari hamda sifatni baholash tartibi bilan yakunlanadi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 18-modda; 19-modda; 21-modda; 22-modda; 23-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-12-80",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra elektron davlat xizmatlari sifatini baholash jarayonini mantiqiy tartibda joylashtiring.",
+   "o": [
+    "Vazirlar Mahkamasi baholash uslubiyotini tasdiqlaydi",
+    "Vakolatli organ uslubiyot va jamoatchilik fikri asosida baholaydi",
+    "Baholash natijalari ommaviy axborot vositalarida e’lon qilinadi",
+    "Xizmat ko‘rsatuvchi organlar sifatni oshirish choralarini ko‘radi"
+   ],
+   "e": "Baholash hukumat tasdiqlagan uslubiyotga tayanadi, natijalar ochiq e’lon qilinadi va xizmat ko‘rsatuvchi organlar ularni hisobga olib choralar ko‘rishi shart.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 14-modda 1-qism; 24-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-12-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Tadbirkor Ismoilov Nodirbek Yagona interaktiv davlat xizmatlari portali orqali ko‘chma savdo uchun ruxsatnoma olish xizmatiga so‘rov yubordi. Elektron davlat xizmatlarining yagona reyestrida bu xizmat uchun 3 ta hujjat ko‘rsatilgan va Nodirbek ularning hammasini ilova qildi. Tuman bo‘limi xodimi qo‘shimcha ravishda bankdan hisobvaraqdagi qoldiq haqida ma’lumotnoma talab qildi. Ma’lumotnoma taqdim etilmagani sababli so‘rov ko‘rib chiqilmasdan qaytarildi. Xodim «bu hujjat bo‘limning ichki ko‘rsatmasida bor» deb tushuntirdi.",
+   "savollar": [
+    "Organ reyestrda ko‘rsatilmagan hujjatni ichki ko‘rsatma asosida talab qilishga haqlimi?",
+    "So‘rovni ko‘rib chiqmasdan qaytarish qonuniymi?"
+   ],
+   "irac": {
+    "muammo": "Elektron davlat xizmatini ko‘rsatuvchi organ Elektron davlat xizmatlarining yagona reyestrida nazarda tutilmagan hujjatni ichki ko‘rsatma asosida talab qilishi va u taqdim etilmagani uchun so‘rovni qaytarishi qonuniymi?",
+    "norma": "«Elektron hukumat to‘g‘risida»gi Qonunning 19-moddasiga ko‘ra elektron davlat xizmatlari Yagona reyestrda ro‘yxatdan o‘tkazilishi kerak, reyestrda esa xizmat ko‘rsatish uchun zarur hujjatlar va ma’lumotlarning ro‘yxati hamda hajmi, ularni taqdim etishga mas’ul organlar ko‘rsatiladi. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 6-moddasiga ko‘ra ma’muriy tartib-taomillar Konstitutsiya, ushbu Qonun va boshqa qonunchilik hujjatlariga muvofiq amalga oshirilishi kerak. Darslikka ko‘ra reyestr xizmatlar doirasini oldindan ma’lum qiladi, unda ko‘rsatilmagan shart yoki hujjatni talab qilish qonuniylik prinsipiga zid keladi.",
+    "tahlil": "Nodirbek reyestrda ko‘rsatilgan hujjatlarning hammasini taqdim etgan. Bank ma’lumotnomasi reyestrdagi ro‘yxatda yo‘q, uni talab qilish bo‘limning ichki ko‘rsatmasiga asoslangan. Ichki ko‘rsatma reyestrda e’lon qilingan hujjatlar ro‘yxatini kengaytira olmaydi: ariza beruvchi xizmat shartlarini oldindan, reyestrdan bilishi kerak. Demak, qo‘shimcha hujjat talabi qonuniy asosga ega emas va uni taqdim etmaslik so‘rovni qaytarish uchun asos bo‘la olmaydi.",
+    "xulosa": "1) Organ reyestrda ko‘rsatilmagan bank ma’lumotnomasini talab qilishga haqli emas. 2) So‘rovni qaytarish qonunga zid; so‘rov reyestrdagi hujjatlar asosida ko‘rib chiqilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Reyestr va ichki ko‘rsatma nisbati masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Elektron hukumat to‘g‘risidagi qonun 19-moddasi va qonuniylik prinsipi ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Taqdim etilgan hujjatlar reyestr bilan solishtirilgan, ichki ko‘rsatmaning kuchi baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 19-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 6-modda"
+  },
+  {
+   "id": "mah1-12-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Davlat xizmatlari markazi xodimi Saidov Behzod tanishining iltimosiga ko‘ra «Ishonch Mikromoliya» MChJga markaz axborot tizimidagi Abdullayeva Shahnozaning yashash manzili va telefon raqamini uzatdi. Shahnoza bunga rozilik bermagan, qonunchilikda esa mikromoliya tashkilotiga bunday ma’lumot berish nazarda tutilmagan. Tashkilot ma’lumotdan Shahnozaning qarindoshi qarzini undirishda foydalandi. Markaz rahbari «ma’lumot davlat tizimida turibdi, uni uzatish xizmat ko‘rsatishga aloqasi yo‘q» deb, xodimning harakatini oqladi.",
+   "savollar": [
+    "Markaz xodimining harakati qonuniymi?",
+    "Markaz rahbarining pozitsiyasini baholang va xodim javobgarligi masalasini hal qiling."
+   ],
+   "irac": {
+    "muammo": "Elektron davlat xizmatlari ko‘rsatuvchi organ axborot tizimidagi shaxsga doir ma’lumotlarni ariza beruvchining roziligisiz va qonunchilikda nazarda tutilmagan holda xususiy tashkilotga uzatishi mumkinmi va buning uchun kim javob beradi?",
+    "norma": "«Elektron hukumat to‘g‘risida»gi Qonunning 12-moddasi 3-qismiga ko‘ra elektron davlat xizmatlari ko‘rsatuvchi davlat organlarining axborot tizimlari va resurslarida saqlanadigan shaxsga doir ma’lumotlardan, ular qaysi ariza beruvchiga taalluqli bo‘lsa, o‘sha ariza beruvchining roziligi bilan ishlov berish, ularni uzatish va olish uchun foydalaniladi, qonunchilikda belgilangan hollar bundan mustasno. 32-moddaga ko‘ra elektron hukumat to‘g‘risidagi qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar bo‘ladi.",
+    "tahlil": "Shahnozaning manzili va telefon raqami shaxsga doir ma’lumot bo‘lib, markazning axborot tizimida saqlanadi. Uzatish uchun Shahnozaning roziligi yo‘q, qonunchilikda ham bunday uzatish nazarda tutilmagan, ya’ni istisno holat mavjud emas. Ma’lumotning davlat tizimida turgani uni erkin uzatishga asos bo‘lmaydi: aksincha, Qonun aynan shunday tizimlardagi ma’lumotlardan foydalanishni rozilik bilan bog‘laydi. Behzod buni bilgan holda tanishining iltimosini bajargan, demak aybli harakat sodir etgan.",
+    "xulosa": "1) Xodimning harakati qonunga xilof. 2) Rahbarning pozitsiyasi asossiz; Behzod belgilangan tartibda javobgar bo‘ladi, Shahnoza esa o‘z huquqlarini ma’muriy shikoyat va sud orqali himoya qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Rozilik va istisno masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "12-moddaning 3-qismi va 32-modda to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Rozilik yo‘qligi, istisno yo‘qligi va aybli harakat faktlar bilan asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 12-modda 3-qism; 32-modda"
+  },
+  {
+   "id": "mah1-12-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Viloyat hokimligi yosh oilalarga uy-joy subsidiyasi ajratishda xususiy «AlgoData» MChJ ishlab chiqqan sun’iy intellekt tizimidan foydalanadi. Tizim Tursunov Bahromning oilasiga past ball berdi. Komissiya qo‘shimcha tekshiruv o‘tkazmay, faqat shu ball asosida subsidiya berishni rad etdi. Rad qarorida «Tizim reytingi yetarli emas» deb yozilgan. Bahrom qaysi ma’lumot past ballga sabab bo‘lganini so‘raganda, hokimlik «algoritm kompaniyaning tijorat siri, xato bo‘lsa kompaniyaga murojaat qiling» deb javob berdi.",
+   "savollar": [
+    "Faqat sun’iy intellekt xulosasiga tayangan rad qarori qonuniymi?",
+    "Qaror asoslash talabiga javob beradimi?",
+    "Tizimdagi xato uchun kim javob beradi?"
+   ],
+   "dastlabki_xulosa": "Rad qarori qonunga zid: inson huquqiga oid qarorda faqat SI xulosasiga tayanish mumkin emas, qaror asoslanmagan, tizim xatosi uchun hokimlik javob beradi.",
+   "irac": {
+    "muammo": "Ma’muriy organ shaxsning huquqiga oid qarorni faqat sun’iy intellekt tizimi bergan ball asosida, sabablarini ochmasdan qabul qilishi mumkinmi va tizim xatosi uchun javobgarlik kimda?",
+    "norma": "«Axborotlashtirish to‘g‘risida»gi Qonunning 7¹-moddasi 2-qismiga ko‘ra insonning huquqi va erkinligiga aloqador yuridik ahamiyatga ega qarorlarni qabul qilishda faqat sun’iy intellektdan foydalangan holda yaratilgan axborot resurslari va SI texnologiyalari asosida ishlaydigan axborot tizimlarining xulosalariga tayanish mumkin emas. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 54-moddasiga ko‘ra ma’muriy hujjatning asoslantiruvchi qismida barcha haqiqiy va yuridik asoslar keltirilishi kerak, organ ishtirokchilarga tanishish imkoniyati berilmagan dalillarga tayanishga haqli emas. Darslikka ko‘ra «algoritm shunday hisobladi» degan izoh asoslash talabini bajarmaydi, SI tizimidagi xato uchun ma’muriy organ javob beradi, tizimni yetkazib bergan kompaniya bilan munosabat esa organning ichki masalasi.",
+    "tahlil": "Subsidiya berish yoki bermaslik Bahrom oilasining huquqiga bevosita ta’sir qiluvchi yuridik ahamiyatga ega qaror. Komissiya hech qanday qo‘shimcha tekshiruvsiz, faqat tizim balliga tayangan, bu 7¹-moddaning 2-qismidagi taqiqqa zid. «Tizim reytingi yetarli emas» degan yozuv qaysi holatlar va mezonlar hal qiluvchi bo‘lganini ko‘rsatmaydi, Bahromga esa bu ma’lumotlar bilan tanishish imkoni berilmagan; demak asoslash talabi bajarilmagan. Tizimni hokimlik qo‘llagan va qarorni o‘z nomidan chiqargan, shuning uchun «AlgoData» MChJ bilan shartnomaviy munosabat Bahromga nisbatan javobgarlikni hokimlikdan soqit qilmaydi; tijorat siri ham qaror asoslarini oshkor qilmaslikka asos bo‘lmaydi.",
+    "xulosa": "1) Faqat SI balliga tayangan rad qarori qonunga zid. 2) Qaror asoslanmagan, chunki hal qiluvchi ma’lumotlar va mezonlar ko‘rsatilmagan. 3) Xato uchun hokimlik javob beradi; qaror bekor qilinib, holatlar mansabdor shaxslar tomonidan mustaqil baholangan holda qayta ko‘rib chiqilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "SI xulosasiga tayanish, asoslash va javobgarlik masalalari qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Axborotlashtirish qonunining 7¹-moddasi va MTT 54-moddasi ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Qarorning huquqqa ta’siri, asoslash yetishmasligi va organ javobgarligi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 7¹-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 54-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Elektron hukumatning yagona identifikatorlari",
+   "tarif": "Jismoniy va yuridik shaxslarga, kadastr va ko‘chmas mulk, geografik va boshqa obyektlarga beriladigan, ularni elektron hukumatda identifikatsiyalash imkonini beruvchi noyob kodlar.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Elektron hukumat sohasidagi vakolatli organ",
+   "tarif": "Elektron hukumat sohasida yagona davlat siyosatini amalga oshiruvchi va davlat organlarining bu sohadagi faoliyatini muvofiqlashtiruvchi organ.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 15-modda"
+  },
+  {
+   "atama": "Idoralararo ma’lumotlar uzatish tarmog‘i",
+   "tarif": "Davlat organlarining idoraviy va idoralararo axborot tizimlari, resurslari va markaziy ma’lumotlar bazalari o‘zaro hamkorligi amalga oshiriladigan tarmoq.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 29-modda 2-qism"
+  },
+  {
+   "atama": "Axborotlashtirish",
+   "tarif": "Shaxslarning axborotga bo‘lgan ehtiyojlarini qondirish uchun axborot resurslari, texnologiyalari va tizimlaridan foydalangan holda sharoit yaratishning tashkiliy, ijtimoiy-iqtisodiy va ilmiy-texnikaviy jarayoni.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Axborot resursi yoki tizimining mulkdori",
+   "tarif": "Axborot resurslariga yoki axborot tizimlariga egalik qiluvchi, ulardan foydalanuvchi va ularni tasarruf etuvchi yuridik yoki jismoniy shaxs.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Axborot resursi yoki tizimining egasi",
+   "tarif": "Qonun yoki mulkdor belgilagan huquqlar doirasida axborot resurslari yoxud tizimlariga egalik qiluvchi, ulardan foydalanuvchi va ularni tasarruf etuvchi shaxs.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Axborot tizimlarining tarmoqlararo bog‘lanishi",
+   "tarif": "Turli axborot tizimlari o‘rtasida axborot almashish uchun ularning mulkdorlari, egalari o‘rtasidagi shartnoma asosida amalga oshiriladigan bog‘lanish.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 18-modda"
+  },
+  {
+   "atama": "Texnika vositalarini sertifikatlashtirish",
+   "tarif": "Axborot tizimlarini tashkil qiluvchi texnika vositalarining qonunchilikda belgilangan tartibda muvofiqligini tasdiqlash; muhofaza qilinadigan axborotga ishlov beruvchi vositalar uchun majburiy.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 17-modda"
+  },
+  {
+   "atama": "Axborot resurslari va tizimlarini muhofaza qilish",
+   "tarif": "Shaxs, jamiyat va davlatning axborot xavfsizligini ta’minlash, axborotning tarqalib ketishi, o‘g‘irlanishi va ruxsatsiz foydalanilishining oldini olishga qaratilgan faoliyat.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 19-modda"
+  },
+  {
+   "atama": "Xalqaro axborot tarmoqlariga ulanish",
+   "tarif": "Axborot tizimlarini xalqaro tarmoqlar va Internetga qonunchilikda belgilangan tartibda ulash; erkin foydalanilishi cheklangan resurslarni saqlovchi tizimlar zarur muhofaza choralaridan keyin ulanadi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 21-modda"
+  },
+  {
+   "atama": "Axborot tizimlaridan bitimlar tuzishda foydalanish",
+   "tarif": "Yuridik va jismoniy shaxslar o‘rtasida bitimlar tuzishda axborot tizimlaridan foydalanish qonunchilik bilan tartibga solinadi.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 16-modda"
+  },
+  {
+   "atama": "Milliy axborot tizimi",
+   "tarif": "Davlat organlarining axborot tizimlari, tarmoq va hududiy axborot tizimlari, shuningdek yuridik va jismoniy shaxslarning axborot tizimlaridan tarkib topgan tizim.",
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 15-modda"
+  },
+  {
+   "atama": "Mobil-ID",
+   "tarif": "2022-yil 1-avgustdan joriy etilgan, shaxsni mobil telefon orqali identifikatsiya qiluvchi, elektron raqamli imzoga muqobil tizim (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "«Raqamli O‘zbekiston — 2030» strategiyasi",
+   "tarif": "Raqamli transformatsiyaning strategik yo‘nalishlarini belgilovchi Prezident hujjatlaridan biri (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Raqamli davr boshqaruvi",
+   "tarif": "«Yangi davlat menejmenti»dan keyingi bosqich: xizmatlarni fuqaro ehtiyoji atrofida qayta birlashtiruvchi va raqamlashtiruvchi boshqaruv (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Yangi davlat menejmenti",
+   "tarif": "XX asr oxiridagi boshqaruv islohotlari konsepsiyasi: xususiy sektor boshqaruv uslublari, samaradorlik standartlari va natijaga yo‘naltirilgan nazoratni davlat sektoriga ko‘chirish (darslik).",
+   "asos": ""
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-12-S1",
+   "vaziyat": "Agentlik elektron xizmat bo‘yicha so‘rovda Rahmonova Sitoradan reglamentda nazarda tutilmagan ma’lumot — turmush o‘rtog‘ining ish joyini ko‘rsatishni talab qildi va bu maydon to‘ldirilmagani uchun so‘rovni rad etdi. Sitora rad javobini sudda nizolamoqda.",
+   "variantlar": [
+    "Rad javobini bekor qilish: so‘rov tarkibiga talablar reglament bilan tasdiqlanadi",
+    "Rad javobini kuchda qoldirish: organ so‘rov maydonlarini o‘zi belgilaydi",
+    "Rad javobini kuchda qoldirish: qo‘shimcha ma’lumot so‘rash organ ixtiyorida"
+   ],
+   "c": 0,
+   "izoh": "So‘rovning tarkibi, hajmi, identifikatsiyasi, rasmiylashtirish va yuborish tartibiga doir talablar xizmat reglamenti bilan tasdiqlanadi; reglamentda yo‘q ma’lumotni talab qilish va shu sababli rad etish asossiz.",
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 21-modda 1-qism"
+  },
+  {
+   "id": "mah1-12-S2",
+   "vaziyat": "Bloger Xoliqov Sardor sun’iy intellekt yordamida Valiyeva Mohinurning suratlari va shaxsiy ma’lumotlarini qayta ishlab, o‘z kanalida uning roziligisiz tarqatdi. Mohinur ma’naviy ziyonni kompensatsiya qilish talabi bilan sudga murojaat qildi. Sardor «ma’lumotlar ijtimoiy tarmoqda ochiq turgan edi, ularni qayta ishlash erkin» deb e’tiroz bildirmoqda.",
+   "variantlar": [
+    "Da’voni rad etish: ochiq manbadagi ma’lumotlarni qayta ishlash cheklanmaydi",
+    "Da’voni ko‘rmasdan qoldirish: avval ma’muriy tartibda murojaat qilish shart",
+    "Da’voni ko‘rib chiqish: huquqi buzilgan shaxs zarar va ziyon uchun sudga haqli"
+   ],
+   "c": 2,
+   "izoh": "Qonun resurs egasiga, shu jumladan blogerga, SI texnologiyalaridan foydalanib shaxsga doir ma’lumotlarga qonunga xilof ishlov berish va ularni tarqatishni taqiqlaydi; bu talab buzilishi natijasida huquqi buzilgan shaxs zararni qoplash va ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi da’vo bilan sudga murojaat qilishga haqli.",
+   "daraja": 2,
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 12¹-modda 1-qism, 5-qism"
+  },
+  {
+   "id": "mah1-12-S3",
+   "vaziyat": "O‘zbekistonning qo‘shni davlat bilan kuchga kirgan xalqaro shartnomasida u davlat fuqarolarining elektron xizmat so‘rovlarini ularning milliy identifikatsiya vositasi orqali qabul qilish nazarda tutilgan. Organ u davlat fuqarosi Alimov Mirzoning so‘rovini «O‘zbekiston qonunchiligidagi identifikatsiya usuli ishlatilmagan» deb rad etdi. Mirzo rad javobini nizolamoqda.",
+   "variantlar": [
+    "Rad javobini kuchda qoldirish: milliy qonunchilik ustun turadi",
+    "Rad javobini bekor qilish: xalqaro shartnoma qoidalari qo‘llaniladi",
+    "Rad javobini kuchda qoldirish: chet el fuqarosi elektron xizmatdan foydalana olmaydi"
+   ],
+   "c": 1,
+   "izoh": "Xalqaro shartnomada elektron hukumat to‘g‘risidagi milliy qonunchilikdagidan boshqacha qoida belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi.",
+   "daraja": 2,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 2-modda 2-qism"
+  },
+  {
+   "id": "mah1-12-S4",
+   "vaziyat": "Vazirlikning rasmiy veb-saytidagi axborot xizmatida litsenziya uchun eskirgan hujjatlar ro‘yxati e’lon qilingan edi. Tadbirkor Sotvoldiyev Ulug‘bek shu ro‘yxat asosida hujjat to‘plab topshirdi va qo‘shimcha xarajat qildi. Vazirlik «saytdagi axborot ma’lumot uchun, unga tayanmaslik kerak edi» deb javob berdi. Ulug‘bek vazirlikning javobini nizolamoqda.",
+   "variantlar": [
+    "Talabni qanoatlantirish: axborot xizmati to‘liq va ishonchli bo‘lishi shart",
+    "Talabni rad etish: saytdagi axborot yuridik ahamiyatga ega emas",
+    "Talabni rad etish: tadbirkor ro‘yxatni telefon orqali aniqlashi kerak edi"
+   ],
+   "c": 0,
+   "izoh": "Axborot davlat xizmatlari to‘liq va ishonchli axborotni o‘z ichiga olishi kerak; organ o‘z saytida e’lon qilgan noto‘g‘ri axborot oqibatlari uchun javob beradi.",
+   "daraja": 2,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 20-modda 1-qism"
+  },
+  {
+   "id": "mah1-12-S5",
+   "vaziyat": "Agentlik Normurodova Dilfuzaning arizasi bo‘yicha ayrim ma’lumotlarni markaziy ma’lumotlar bazasidan emas, o‘zining idoraviy axborot tizimidan oldi va shu asosda ijobiy qaror chiqardi. Shu xizmatga ariza bergan Qayumov Sherali «ma’lumot markaziy bazadangina olinishi shart edi» deb qarorni nizolamoqda.",
+   "variantlar": [
+    "Qarorni bekor qilish: idoraviy tizimdan foydalanish taqiqlangan",
+    "Qarorni bekor qilish: ma’lumot ariza beruvchidan olinishi kerak edi",
+    "Arizani rad etish: zarur boshqa axborot organ tizimida saqlanishi mumkin"
+   ],
+   "c": 2,
+   "izoh": "Xizmat ko‘rsatishda markaziy bazalardagi axborotdan foydalaniladi, biroq xizmat va idoralararo hamkorlik uchun zarur boshqa axborot davlat organlarining axborot tizimlari va resurslarida ham saqlanishi mumkin.",
+   "daraja": 3,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 26-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-12-M1",
+   "topshiriq": "Qonundagi ta’rifni tushuncha bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Axborotni to‘plash, saqlash, ishlov berish va tarqatish uslublari, qurilmalari va jarayonlari",
+     "Axborot texnologiyasi"
+    ],
+    [
+     "Axborot tizimi tarkibidagi elektron shakldagi axborot, ma’lumotlar bazasi",
+     "Axborot resursi"
+    ],
+    [
+     "Axborot resurslari, texnologiyalari va aloqa vositalarining tartibga solingan jami",
+     "Axborot tizimi"
+    ],
+    [
+     "O‘z sahifasiga hamma foydalanishi mumkin bo‘lgan axborot joylashtiruvchi jismoniy shaxs",
+     "Bloger"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "id": "mah1-12-M2",
+   "topshiriq": "Darslikka ko‘ra hujjatni uning asosiy mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "O‘RQ-395-son Qonun",
+     "Elektron hukumat sohasidagi munosabatlarni tartibga solish"
+    ],
+    [
+     "O‘RQ-547-son Qonun",
+     "Shaxsga doir ma’lumotlarga ishlov berish talablari"
+    ],
+    [
+     "560-II-son Qonun",
+     "Axborotlashtirish sohasidagi munosabatlarni tartibga solish"
+    ],
+    [
+     "PF-113-son Farmon",
+     "Elektron raqamli imzoga muqobil Mobil-ID tizimi"
+    ],
+    [
+     "VMQ-612-son qaror",
+     "Ma’lumotnomalar berishning yagona ma’muriy reglamenti"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-12-B1",
+   "matn": "Davlat organlarida foydalaniladigan hujjatlar elektron hujjat aylanishi to‘g‘risidagi qonunchilikka muvofiq, asosan ___ hujjatlar tarzida yaratilishi, jo‘natilishi va saqlanishi kerak.",
+   "javob": [
+    "elektron"
+   ],
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 27-modda 4-qism"
+  },
+  {
+   "id": "mah1-12-B2",
+   "matn": "Qoraqalpog‘iston Respublikasida, viloyatlarda va Toshkent shahrida hududiy rivojlantirish dasturlari elektron hukumat sohasidagi davlat ___ va boshqa dasturlar bilan o‘zaro bog‘liq bo‘lishi kerak.",
+   "javob": [
+    "dasturlari"
+   ],
+   "daraja": 2,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 17-modda 1-qism"
+  },
+  {
+   "id": "mah1-12-B3",
+   "matn": "O‘zlari to‘g‘risidagi ma’lumotlarni ichiga olgan axborot resurslaridan yuridik va jismoniy shaxslarning erkin foydalanishi ___ bilan cheklanishi mumkin.",
+   "javob": [
+    "qonun"
+   ],
+   "daraja": 2,
+   "asos": "Axborotlashtirish to‘g‘risidagi qonun 14-modda 2-qism"
+  },
+  {
+   "id": "mah1-12-B4",
+   "matn": "Elektron davlat xizmatlari ko‘rsatuvchi davlat organlari elektron davlat xizmatlari ko‘rsatish tartibini ___ takomillashtirib borishga qaratilgan chora-tadbirlarni ishlab chiqishi va amalga oshirishi shart.",
+   "javob": [
+    "muntazam"
+   ],
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 11-modda 2-qism"
+  },
+  {
+   "id": "mah1-12-B5",
+   "matn": "Davlat organlarining elektron hukumat sohasidagi faoliyati qonunchilikka muvofiq ___ va shaffof tarzda amalga oshiriladi.",
+   "javob": [
+    "ochiq"
+   ],
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 6-modda 1-qism"
+  }
+ ]
+}

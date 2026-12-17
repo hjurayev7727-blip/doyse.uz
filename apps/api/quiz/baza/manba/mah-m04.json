@@ -1,0 +1,1717 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ommaviy ma’muriyat faoliyatining shakllari",
+ "mavzu_id": "m04",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturining M4/S4 mavzusi: ma’muriy faoliyat shakllarining tushunchasi va tasnifi, ma’muriy-huquqiy shakllar, boshqaruvning huquqiy va huquqiy bo‘lmagan shakllari, shakl va usullar nisbati, ma’muriy reja. Asosiy manba — darslikning 4-bobi (4.1–4.6). Ma’muriy hujjatning batafsil talablari (M6, a08), haqiqiy emasligi (M7), shartnoma (M8), shikoyat (a05) va ijro (a09) boshqa fayllarda qamralgani uchun bu yerda ular faqat shakllarni farqlash nuqtai nazaridan olingan; ruxsat berish hujjatlari darslik 4.3-bo‘limiga muvofiq eng ko‘p uchraydigan huquqiy shakl sifatida kiritilgan.",
+ "dastur_mavzu_raqami": 4,
+ "manbalar": [
+  "Ma’muriy huquq darsligi, 4-bob «Ommaviy ma’muriyat faoliyatining shakllari» (4.1–4.6): manba/darslik/mamuriy-darslik.txt",
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457 (amaldagi tahrir, 2026-yil O‘RQ-1158 o‘zgartishlari bilan), 3, 4, 7, 52, 62-moddalar: https://lex.uz/docs/-3492199",
+  "«Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risida»gi Qonun, 14.07.2021, O‘RQ-701 (amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan), 3, 5, 15, 21, 36, 38–40-moddalar: https://lex.uz/uz/docs/-5511879",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 20.04.2021, O‘RQ-682 (amaldagi tahrir), 3, 19-moddalar: https://lex.uz/uz/docs/-5378966",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023, amaldagi tahrir), 15, 20, 21-moddalar: https://lex.uz/docs/-6445145",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M4/S4"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-04-01",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy faoliyat shakli qaysi savolga javob beradi?",
+   "o": [
+    "Organ qaysi faoliyat yo‘nalishida ishlaydi",
+    "Harakat qanday huquqiy ko‘rinishda qilinadi",
+    "Organ obyektga qaysi vosita bilan ta’sir qiladi",
+    "Organ vakolati qaysi hujjatda belgilangan"
+   ],
+   "c": 1,
+   "e": "Shakl harakatning huquqiy «qolipi»ni bildiradi; faoliyat yo‘nalishi funksiyani, ta’sir vositasi esa usulni tavsiflaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-02",
+   "tur": "test",
+   "q": "Darslikka ko‘ra rejalashtirish, tartibga solish, nazorat va xizmat ko‘rsatish nimaning turlari sifatida keltiriladi?",
+   "o": [
+    "Boshqaruv funksiyalarining",
+    "Boshqaruv usullarining",
+    "Boshqaruv shakllarining",
+    "Ma’muriy-huquqiy rejimlarning"
+   ],
+   "c": 0,
+   "e": "Ular faoliyat yo‘nalishlari bo‘lib, har biri turli huquqiy shakllar orqali amalga oshadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-03",
+   "tur": "test",
+   "q": "Soliq inspeksiyasining «Zarafshon Tekstil» MChJ ustidan nazorati bir necha hujjat, amaliy harakat va yakuniy qaror orqali amalga oshdi. Darslikka ko‘ra bu holat nimani ko‘rsatadi?",
+   "o": [
+    "Bitta shakl bir nechta usul bilan qo‘llanishini",
+    "Nazorat funksiyasi huquqiy bo‘lmagan shakl ekanini",
+    "Bitta funksiya shakllar zanjirida amalga oshishini",
+    "Har bir harakat alohida funksiya ekanini"
+   ],
+   "c": 2,
+   "e": "Nazorat funksiyasi bir-biriga bog‘liq bir necha huquqiy va amaliy shakl orqali namoyon bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-04",
+   "tur": "test",
+   "q": "Darslikka ko‘ra shakllar ta’limotining amaliy qiymati nimada?",
+   "o": [
+    "Shaklga qarab organning tashkiliy tuzilmasi va shtatlari aniqlanadi",
+    "Shaklga qarab qaysi qoidalar va himoya vositalari qo‘llanishi aniqlanadi",
+    "Shaklga qarab mansabdor shaxsning intizomiy javobgarligi aniqlanadi",
+    "Shaklga qarab organga har yili ajratiladigan byudjet mablag‘i aniqlanadi"
+   ],
+   "c": 1,
+   "e": "Har bir shakl o‘ziga xos protsessual talablar va himoya vositalari majmuini «saqlaydi», shuning uchun shaklni aniqlash himoya yo‘lini tanlash sharti hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-05",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy faoliyat shakllarini huquqiy va huquqiy bo‘lmagan shakllarga ajratishning asosiy mezoni nima?",
+   "o": [
+    "Iroda ifodasidagi tomonlar soni",
+    "Hujjatning yozma yoki elektron ifodasi",
+    "Bevosita yuridik oqibatning mavjudligi",
+    "Ta’sirning tashqi yoki ichki yo‘nalishi"
+   ],
+   "c": 2,
+   "e": "Qolgan mezonlar qo‘shimcha hisoblanadi; asosiy tasnif harakat bevosita huquqiy oqibat keltirib chiqarish-chiqarmasligiga tayanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-06",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri darslikka ko‘ra ta’sir yo‘nalishi mezoni bo‘yicha ichki shaklga misol bo‘ladi?",
+   "o": [
+    "Inspeksiyaning korxonaga ko‘rsatma berishi",
+    "Vazirlikning hududiy boshqarmaga topshirig‘i",
+    "Tuman hokimligining fuqaroga ruxsatnoma berishi",
+    "Agentlikning tadbirkorni ro‘yxatga olishi"
+   ],
+   "c": 1,
+   "e": "Ichki shakllar organ tizimi ichidagi buyruq va topshiriqlardir; fuqaro va tashkilotlarga qaratilgan harakatlar tashqi shaklga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-07",
+   "tur": "test",
+   "q": "Tuman hokimligi o‘z bo‘limlariga ichki buyruq chiqarib, unda bozordagi barcha tadbirkorlar har oy bo‘limga savdo hisobotini topshirishini belgiladi. Darslikka ko‘ra bu buyruq qanday baholanadi?",
+   "o": [
+    "Tadbirkorlarga yuborilmagani uchun huquqiy oqibat tug‘dirmaydi",
+    "Ichki buyruq bo‘lgani uchun bo‘limlar uchungina ahamiyatga ega bo‘ladi",
+    "Tashqi shaxsga majburiyat yuklagani uchun mazmunan tashqi hujjatga aylanadi",
+    "Nomida «buyruq» deb atalgani uchun ichki tashkiliy hujjat bo‘lib qolaveradi"
+   ],
+   "c": 2,
+   "e": "Tasnif mexanik emas: ichki hujjat organ tizimidan tashqaridagi shaxsga majburiyat yuklasa, u tashqi hujjat kafolatlarini talab qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-08",
+   "tur": "test",
+   "q": "«Navbahor Agro» MChJga ruxsatnoma axborot tizimida avtomatik shakllantirilib, faqat elektron ko‘rinishda berildi. Darslikka ko‘ra bu hujjatning huquqiy tabiati qanday?",
+   "o": [
+    "Real harakat, chunki qog‘oz shaklidagi hujjat tuzilmagan",
+    "Ma’muriy hujjat, elektron ifoda tabiatini o‘zgartirmaydi",
+    "Axborot shakli, chunki u axborot tizimida yozuv sifatida aks etgan",
+    "Tashkiliy harakat, chunki qarorni inson qabul qilmagan"
+   ],
+   "c": 1,
+   "e": "Ifoda vositasi shaklning huquqiy mohiyatini belgilamaydi: elektron ruxsatnoma ham huquqiy oqibat tug‘diruvchi ma’muriy hujjatdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-09",
+   "tur": "test",
+   "q": "Shahar hokimligi Jo‘rayeva Nodiraning arizasiga oddiy xat bilan «so‘ralgan yer uchastkasini ajratish imkoni yo‘q» deb javob berdi; xatda «qaror» so‘zi yo‘q. Darslikka ko‘ra bu xat qanday baholanadi?",
+   "o": [
+    "Ichki ish yuritishdagi tashkiliy harakat sifatida",
+    "Ma’lumot berish xarakteridagi axborot xati sifatida",
+    "Fuqaroga yuborilgan tushuntirish tavsiyasi sifatida",
+    "Arizani rad etgan ma’muriy organ qarori sifatida"
+   ],
+   "c": 3,
+   "e": "Oliy sud Plenumi tushuntirishiga tayangan holda darslik organ qarori erkin shaklda, masalan, rad javobi tarzida ham qabul qilinishi mumkinligini ko‘rsatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-10",
+   "tur": "test",
+   "q": "Qonunga ko‘ra normativ-huquqiy hujjatni boshqa rasmiy hujjatlardan ajratib turuvchi belgi qaysi?",
+   "o": [
+    "Muayyan shaxs uchun huquqiy oqibat keltirib chiqarishga qaratilgani",
+    "Muayyan jismoniy natijaga erishishga qaratilgani",
+    "Ma’muriy organ va xususiy shaxs kelishuviga asoslangani",
+    "Norma belgilash, o‘zgartirish yoki bekor qilishga qaratilgani"
+   ],
+   "c": 3,
+   "e": "Normativ hujjat qoida o‘rnatadi, ya’ni umummajburiy ko‘rsatma sifatida norma yaratadi; aniq shaxsga qaratilgan ta’sir esa ma’muriy hujjatga xos.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-11",
+   "tur": "test",
+   "q": "Darslikka ko‘ra har bir harakat shakli o‘ziga xos huquqiy oqibatlar, protsessual talablar va himoya vositalari majmuini «saqlashi»ni qaysi olim ta’kidlagan?",
+   "o": [
+    "Nemis olimi H.P. Ipsen",
+    "Nemis olimi E. Shmidt-Assmann",
+    "Nemis olimi Otto Mayer",
+    "Nemis olimi E. Forsthoff"
+   ],
+   "c": 1,
+   "e": "Bu fikr shakllar ta’limotining tizimlashtiruvchi vazifasini ifodalaydi: organ harakatini shaklga kiritish unga qaysi qoidalar tatbiq etilishini aniqlaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-12",
+   "tur": "test",
+   "q": "Shahar hokimligi qaror bilan «Chilonzor-5» mavzesidagi 3 ta ko‘p qavatli uyning egalariga tomni 2 oy ichida ta’mirlash majburiyatini yukladi. Qonun ta’rifiga ko‘ra bu qaror qaysi turga kiradi?",
+   "o": [
+    "Ish yuritish davomidagi protsessual hujjat",
+    "Hokimlikning normativ-huquqiy hujjati",
+    "Hokimlikning ichki tashkiliy-boshqaruv hujjati",
+    "Shaxslar guruhiga qaratilgan ma’muriy hujjat"
+   ],
+   "c": 3,
+   "e": "Qaror muayyan xususiy belgisiga ko‘ra ajratiladigan shaxslar guruhi uchun aniq huquqiy oqibat keltirib chiqaradi, shuning uchun u norma o‘rnatmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-13",
+   "tur": "test",
+   "q": "Madaniyat boshqarmasi «Afrosiyob Tur» MChJ ishini ko‘rish davomida bir nechta qaror qabul qildi. Qonunga ko‘ra ulardan qaysi biri ma’muriy ishni mazmunan hal etadi?",
+   "o": [
+    "Ishga uchinchi shaxsni jalb etish to‘g‘risidagi qaror",
+    "Ish yuritishni to‘xtatib turish haqidagi qaror",
+    "Faoliyatni to‘xtatib turish haqidagi yakuniy qaror",
+    "Ekspertiza tayinlash to‘g‘risidagi qaror"
+   ],
+   "c": 2,
+   "e": "Ish davomida qabul qilinib, ishni hal etmaydigan qarorlar protsessual hujjatdir; korxona huquqiy holatini o‘zgartiruvchi yakuniy qaror ma’muriy hujjat hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-14",
+   "tur": "test",
+   "q": "Tuman hokimligi xodimlari avval qabul qilingan buzish to‘g‘risidagi qaror asosida Sattorov Ravshanning ruxsatsiz qurilgan devorini buzib tashladi. Qonunga ko‘ra buzishning o‘zi qanday baholanadi?",
+   "o": [
+    "Ma’muriy organning protsessual hujjati",
+    "Fuqarolik-huquqiy majburiyat ijrosi",
+    "Ma’muriy organning ma’muriy harakati",
+    "Ma’muriy organning normativ hujjati"
+   ],
+   "c": 2,
+   "e": "Amaliy buzish hujjat emas, lekin huquqiy oqibat tug‘diradi, shuning uchun ma’muriy harakatlar tushunchasiga kiradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-15",
+   "tur": "test",
+   "q": "Tuman hokimligi xodimi Saidov Bobur ish kuni davomida guvohnoma berdi, yig‘ilish o‘tkazdi, yo‘l ta’mirini kuzatdi va tavsiya xati yubordi. Darslikka ko‘ra qaysi biri yuridik ahamiyatli harakatga kiradi?",
+   "o": [
+    "Yo‘l ta’mirini joyida kuzatish",
+    "Idoralararo yig‘ilish o‘tkazish",
+    "Aholiga tavsiya xati yuborish",
+    "Guvohnoma yoki ko‘chirma berish"
+   ],
+   "c": 3,
+   "e": "Ro‘yxatga olish, guvohnoma yoki ko‘chirma berish, xabarnomani qabul qilish kabi rasmiy harakatlar huquqiy shakllar qatoriga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-16",
+   "tur": "test",
+   "q": "Kadastr agentligi Hamidova Zilolaga uy-joyga mulk huquqi haqida ko‘chirma berdi. Darslikka ko‘ra ko‘chirma berish qanday vazifani bajaradi?",
+   "o": [
+    "Mulkdorga yangi majburiyat yuklaydi",
+    "Yangi mulk huquqini vujudga keltiradi",
+    "Mulk huquqini boshqa shaxsga o‘tkazadi",
+    "Mavjud huquqni rasman tasdiqlaydi"
+   ],
+   "c": 3,
+   "e": "Yuridik ahamiyatli harakatlar huquq vujudga kelishining sharti bo‘lishi yoki mavjud huquqni rasman tasdiqlashi mumkin; ko‘chirma ikkinchi guruhga kiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-17",
+   "tur": "test",
+   "q": "Viloyat hokimligi «Sharq Energiya» MChJ bilan quyosh elektr stansiyasi qurish va aholini elektr bilan ta’minlash bo‘yicha davlat-xususiy sheriklik bitimi tuzdi. Darslikka ko‘ra bu qanday huquqiy shakl?",
+   "o": [
+    "Bir tomonlama individual ma’muriy hujjat",
+    "Viloyat hokimligining tashkiliy-boshqaruv harakati",
+    "Ommaviy maqsaddagi moddiy-texnik harakat",
+    "Kelishuvga asoslangan ma’muriy-huquqiy shartnoma"
+   ],
+   "c": 3,
+   "e": "Ommaviy maqsad (infratuzilma, xizmat ko‘rsatish) bu yerda buyruq bilan emas, taraflar kelishuvi vositasida amalga oshiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-18",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy-huquqiy shartnoma bir tomonlama ma’muriy hujjatdan asosan nimasi bilan farqlanadi?",
+   "o": [
+    "Yuridik oqibat keltirib chiqarmaydi",
+    "Xususiy maqsadlarga erishish uchun tuziladi",
+    "Ma’muriy organ ishtirokisiz tuziladi",
+    "Ikki tomonlama irodaga asoslanadi"
+   ],
+   "c": 3,
+   "e": "Shartnoma bir tomonlama buyruq o‘rniga kelishuvga tayanadi, ammo ommaviy maqsadni ko‘zlaydi va huquqiy oqibat tug‘diradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-19",
+   "tur": "test",
+   "q": "Qonunga ko‘ra ruxsat etish xususiyatiga ega hujjat qaysi shakllarda beriladi?",
+   "o": [
+    "Guvohnoma, ko‘chirma, tasdiqnoma va qonunchilikdagi boshqa shakllar",
+    "Xabarnoma, dalolatnoma, ma’lumotnoma va qonunchilikdagi boshqa shakllar",
+    "Ruxsatnoma, kelishuv, xulosa va qonunchilikdagi boshqa shakllar",
+    "Litsenziya, patent, sertifikat va qonunchilikdagi boshqa shakllar"
+   ],
+   "c": 2,
+   "e": "Bunday hujjat vakolatli organ tomonidan beriladi va talablarga rioya etilganda muayyan harakatni amalga oshirish huquqini beradi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-20",
+   "tur": "test",
+   "q": "Tadbirkor Hamroyev Farrux xabardor qilish tartibi joriy etilgan faoliyatni boshlamoqchi. Qonunga ko‘ra faoliyatni boshlash uchun nima talab etilmaydi?",
+   "o": [
+    "Qonunda belgilangan yig‘imni to‘lash",
+    "Vakolatli organning ruxsat berish qarori",
+    "Talab va shartlarga rioya etish majburiyati",
+    "Vakolatli organga xabarnoma yuborish"
+   ],
+   "c": 1,
+   "e": "Bu tartibda faoliyat organ qarorisiz, xabarnoma yuborish va talablarga rioya etish majburiyatini olish orqali boshlanadi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 36-modda 1-qism; Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 38-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-21",
+   "tur": "test",
+   "q": "«Shifo Med» MChJ tibbiy faoliyatga litsenziya oldi. Qonundagi ta’rifga ko‘ra litsenziya jamiyatga qanday huquq beradi?",
+   "o": [
+    "Faoliyat natijasidagi mulkka mutlaq egalik huquqini",
+    "Talab va shartlarga rioya etilishidan qat’i nazar faoliyat yuritish huquqini",
+    "Talab va shartlarga rioya etilgan taqdirda faoliyat yuritish huquqini",
+    "Boshqa shaxslarga shu faoliyatni taqiqlash huquqini"
+   ],
+   "c": 2,
+   "e": "Litsenziya beradigan huquq shartli: u litsenziya talablari va shartlariga majburiy rioya etilishiga bog‘liq.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-22",
+   "tur": "test",
+   "q": "Darslikka ko‘ra litsenziya, ruxsatnoma va xabardor qilish rejimlari o‘zaro asosan nimasi bilan farqlanadi?",
+   "o": [
+    "Hujjatni beruvchi organning hududiy darajasi bilan",
+    "Beriladigan hujjatning amal qilish hududi bilan",
+    "Faoliyatni boshlashdagi ma’muriy yuk darajasi bilan",
+    "Faoliyat subyektining tashkiliy-huquqiy shakli bilan"
+   ],
+   "c": 2,
+   "e": "Litsenziya va ruxsatnoma oldindan ruxsatni talab qiladi, xabardor qilish tartibida esa faoliyat xabarnoma asosida boshlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-23",
+   "tur": "test",
+   "q": "Qonunga ko‘ra litsenziyalash va ruxsat berish tartib-taomillari qanday asosda joriy etiladi?",
+   "o": [
+    "Faoliyat davlat va mahalliy byudjetlarga yuqori soliq tushumlarini ta’minlay olsa",
+    "Faoliyat bilan shug‘ullanuvchi subyektlar soni belgilangan chegaradan oshsa",
+    "Faoliyat turi davlat dasturi yoki hududiy yo‘l xaritasiga kiritilgan bo‘lsa",
+    "Faoliyat hayot, sog‘liq, huquq, xavfsizlik yoki atrof-muhitga zarar keltira olsa"
+   ],
+   "c": 3,
+   "e": "Oldindan ruxsat talab qilish xavf bilan asoslanadi: fuqarolar hayoti, sog‘lig‘i, boshqalar huquqlari, jamoat xavfsizligi yoki atrof-muhitga ziyon yetishi mumkin bo‘lgan hollar nazarda tutiladi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 5-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-24",
+   "tur": "test",
+   "q": "Darslikka ko‘ra quyidagilardan qaysi biri boshqaruvning huquqiy bo‘lmagan shakllariga kiradi?",
+   "o": [
+    "Faoliyatga litsenziya berish",
+    "Hududni dezinfeksiya qilish",
+    "Subsidiya shartnomasini tuzish",
+    "Tadbirkorni ro‘yxatga olish"
+   ],
+   "c": 1,
+   "e": "Dezinfeksiya jismoniy natijaga qaratilgan moddiy-texnik harakat bo‘lib, bevosita yuridik oqibat tug‘dirmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-25",
+   "tur": "test",
+   "q": "Toshkent shahar hokimligi xodimlari ko‘cha bo‘yidagi qurigan daraxtlarni kesib, yo‘lakni tozaladi. Darslikka ko‘ra bu qanday shakl?",
+   "o": [
+    "Ichki tashkiliy-muvofiqlashtiruvchi harakat",
+    "Moddiy-texnik xarakterdagi harakat",
+    "Huquqni tasdiqlovchi yuridik harakat",
+    "Aholini xabardor qiluvchi axborot"
+   ],
+   "c": 1,
+   "e": "Daraxt kesish va tozalash ishlari jismoniy natijaga qaratilgan bo‘lib, huquqiy bo‘lmagan shakllar guruhiga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-26",
+   "tur": "test",
+   "q": "Viloyat sog‘liqni saqlash boshqarmasi «Shirin Taom» MChJ konservasi xavfli ekani haqida OAVda ogohlantirish tarqatdi; korxonaga oldindan hech narsa aytilmadi. Darslikka ko‘ra bunday axborotga qanday talab qo‘yiladi?",
+   "o": [
+    "Tekshirilgan, maqsadga mos, iloji bo‘lsa korxona fikri olingan",
+    "Korxonaning yozma roziligi olinganidan so‘ng tarqatilishi kerak",
+    "Rasmiy qaror bo‘lmagani uchun unga maxsus talablar qo‘yilmaydi",
+    "Sud qarori qonuniy kuchga kirganidan so‘ng tarqatilishi kerak"
+   ],
+   "c": 0,
+   "e": "Ogohlantiruvchi axborot rasmiy qaror bo‘lmasa-da, tadbirkor obro‘si va daromadiga jiddiy ta’sir qiladi, shuning uchun unga ehtiyotkorlik talablari qo‘yiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-27",
+   "tur": "test",
+   "q": "Shahar hokimligining Ismoilova Kamolaga bergan ma’muriy hujjati vakolatli mansabdor shaxs tomonidan imzolangan, lekin muhr qo‘yilmagan. Qonunga ko‘ra bunday hujjat qanday rasmiylashtirilishi kerak edi?",
+   "o": [
+    "Organ muhri bilan, imzo talab etilmaydi",
+    "Vakolatli shaxs imzosi va organ muhri bilan",
+    "Vakolatli shaxs imzosi bilan, muhrsiz",
+    "Notarial tasdiq va organ muhri bilan"
+   ],
+   "c": 1,
+   "e": "Hujjat vakolatli mansabdor shaxs yoki kollegial organ a’zolari imzosi bilan birga organ muhri bilan tasdiqlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 52-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-28",
+   "tur": "test",
+   "q": "Darslikka ko‘ra «huquqiy bo‘lmagan shakl» atamasi qanday ma’noda tushunilishi kerak?",
+   "o": [
+    "Harakat ichki tashkiliy munosabatlar bilan cheklanadi",
+    "Harakat huquq normalari tartibga solishidan tashqarida qoladi",
+    "Harakat ustidan shikoyat qilish imkoniyati mavjud bo‘lmaydi",
+    "Bevosita yuridik oqibat yo‘q, lekin harakat huquq bilan bog‘liq"
+   ],
+   "c": 3,
+   "e": "Real harakat ham mulk, sog‘liq yoki obro‘ga zarar yetkazishi mumkin; shu sababli u qonun ustuvorligi va asosiy huquqlarga bog‘liq bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-29",
+   "tur": "test",
+   "q": "Darslikka ko‘ra boshqaruv usuli nima?",
+   "o": [
+    "Boshqariluvchi obyekt xulq-atvoriga ta’sir ko‘rsatish vositasi",
+    "Ma’muriy organ harakatining tashqariga chiqadigan huquqiy ifodasi",
+    "Ma’muriy organga qonun bilan berilgan vakolatlar majmui",
+    "Ma’muriy organ amalga oshiradigan faoliyatning asosiy yo‘nalishi"
+   ],
+   "c": 0,
+   "e": "Usul ta’sir vositasini bildiradi; tashqi ifoda — shakl, faoliyat yo‘nalishi esa funksiya hisoblanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-30",
+   "tur": "test",
+   "q": "Favqulodda vaziyatlar bo‘limi mahallada yong‘in xavfsizligi bo‘yicha tushuntirish suhbatlari va targ‘ibot tadbirlarini o‘tkazdi. Darslikka ko‘ra bu qaysi boshqaruv usuli?",
+   "o": [
+    "Bilvosita iqtisodiy usul",
+    "Majburlash usuli",
+    "Ishontirish usuli",
+    "Ma’muriy jazo usuli"
+   ],
+   "c": 2,
+   "e": "Tushuntirish, targ‘ibot va ogohlantirish xulq-atvorga majburlovsiz ta’sir ko‘rsatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-31",
+   "tur": "test",
+   "q": "Darslikka ko‘ra boshqaruv usullarining boshqa tasnifida ma’muriy (bevosita) usullarga qaysi usullar qarshi qo‘yiladi?",
+   "o": [
+    "Ishontirish (targ‘ibot) usullari",
+    "Iqtisodiy (bilvosita) usullar",
+    "Majburlash (jazo) usullari",
+    "Tashkiliy (ichki) usullar"
+   ],
+   "c": 1,
+   "e": "An’anaviy uchlik bilan bir qatorda usullar to‘g‘ridan-to‘g‘ri ko‘rsatma va iqtisodiy manfaat orqali bilvosita ta’sirga ham ajratiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-32",
+   "tur": "test",
+   "q": "Hukumat tomchilatib sug‘orishni rivojlantirish uchun imtiyozlar tizimini qarorda belgiladi, fermer Usmonov Bahodirga subsidiya tayinladi va «Agro Suv» MChJ bilan investitsiya bitimi tuzdi. Darslikka ko‘ra bu misol nimani ko‘rsatadi?",
+   "o": [
+    "Bitta usul turli huquqiy shakllarda ifodalanishi mumkinligini",
+    "Bitta shakl bir vaqtda bir necha funksiyani bajarishini",
+    "Har bir huquqiy shakl alohida usulga mos kelishini",
+    "Ommaviy shartnoma boshqa shakllardan ustun turishini"
+   ],
+   "c": 0,
+   "e": "Shakl va usul bir-biriga mos tushmasligi mumkin: bir xil ta’sir usuli normativ hujjat, individual hujjat va shartnomada ifodalangan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-33",
+   "tur": "test",
+   "q": "Hokimlik ko‘chani ta’mirlash uchun 12 ta do‘kon oldidagi yo‘laklarni yopmoqchi. Maqsadga yo‘laklarni navbat bilan yopish orqali ham erishish mumkin, ammo hokimlik hammasini 6 oyga birdaniga yopdi. Qaror tadbirkorlarga tartibda yetkazilgan. Qaysi asos bilan uni nizolash mumkin?",
+   "o": [
+    "Tanlangan chora maqsadga nisbatan ortiqcha og‘ir",
+    "Ko‘chani ta’mirlash hokimlik vakolatiga kirmaydi",
+    "Qaror tadbirkorlarga noto‘g‘ri yetkazilgan",
+    "Ta’mirlash uchun tadbirkorlar roziligi olinmagan"
+   ],
+   "c": 0,
+   "e": "Ta’sir chorasi qonuniy maqsadga mos va yetarli bo‘lishi, manfaatdor shaxslarga imkon qadar kam qiyinchilik tug‘dirishi kerak; yumshoqroq yo‘l mavjud bo‘lgani uchun bu talab buzilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 7-modda; Konstitutsiya 20-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-34",
+   "tur": "test",
+   "q": "Hokimlik «Bek Savdo» MChJga majburiy talabni telefon orqali aytib, hech qanday hujjat bermadi. Darslikka ko‘ra majburlash usuli qoida tariqasida qanday ifodalanishi kerak?",
+   "o": [
+    "Tavsiya xati yoki ommaviy axborot shaklida",
+    "Organ ichidagi tashkiliy topshiriq shaklida",
+    "Asoslangan va shikoyat qilinadigan huquqiy shaklda",
+    "Telefon orqali berilgan ko‘rsatma yoki tushuntirish shaklida"
+   ],
+   "c": 2,
+   "e": "Majburlash shaxs huquqlariga bevosita ta’sir qiladi, shuning uchun u asoslash va shikoyat kafolatlari mavjud bo‘lgan huquqiy shaklda ifodalanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-35",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy reja nimalarni belgilovchi hujjat?",
+   "o": [
+    "Fuqarolar murojaatlari turlari, ularga javob berish muddatlari va mas’ul xodimlar",
+    "Organ tuzilmasi, shtat birliklari, lavozim maoshlari va mukofotlari",
+    "Kelgusi faoliyat maqsadi, tadbirlari, muddatlari, mas’ullari va resurslari",
+    "Huquqbuzarlik turlari, jazolar, ularni qo‘llash organlari va muddatlari"
+   ],
+   "c": 2,
+   "e": "Reja ma’muriyatning kelajakdagi faoliyatini dasturlashtiradi: nimaga erishish, qanday tadbir orqali, qachon, kim va qaysi resurs bilan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-36",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy reja huquqiy shakllar tizimida qanday o‘rin tutadi?",
+   "o": [
+    "Individual ma’muriy hujjatning bir ko‘rinishi sifatida qaraladi",
+    "Normativ va individual hujjatga to‘liq mos kelmaydigan shakl",
+    "Ma’muriy-huquqiy shartnomaning tarkibiy qismi hisoblanadi",
+    "Normativ-huquqiy hujjatning alohida turi sifatida qaraladi"
+   ],
+   "c": 1,
+   "e": "Reja na faqat norma, na faqat individual qaror: uning qoidalari mazmuniga qarab turli huquqiy belgilarga ega bo‘lishi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-37",
+   "tur": "test",
+   "q": "Xorazm viloyati hokimligi tasdiqlagan yillik «yo‘l xaritasi»da tuman bo‘limlari uchun tadbirlar va muddatlar belgilangan, fuqarolarga majburiyat yuklanmagan. Darslikka ko‘ra bu reja kimlar uchun majburiy?",
+   "o": [
+    "Hududdagi tadbirkorlar uchun (tashqi ta’sir)",
+    "Hudud aholisi uchun (tashqi ta’sir)",
+    "Sud va prokuratura uchun (nazorat ta’siri)",
+    "Ijrochi organlar uchun (ichki ta’sir)"
+   ],
+   "c": 3,
+   "e": "Aksariyat rejalar faqat ularni bajaruvchi organlar uchun majburiy bo‘lib, uchinchi shaxslarga bevosita ta’sir qilmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-38",
+   "tur": "test",
+   "q": "Shahar bosh rejasiga o‘zgartirish kiritilib, Nazarov Otabekning yer uchastkasi «turar joy» o‘rniga «ko‘kalamzor hudud» deb belgilandi; endi u uy qura olmaydi. Darslikka ko‘ra rejaning bu qoidasi qanday baholanadi?",
+   "o": [
+    "Uchinchi shaxs huquqiga ta’sir qilgani uchun tegishli kafolatlar talab etiladi",
+    "Reja strategik hujjat bo‘lgani uchun unga qarshi himoya vositasi nazarda tutilmaydi",
+    "Reja mo‘ljal xarakterida bo‘lgani uchun unga amal qilmasa ham bo‘ladi",
+    "Reja ichki hujjat bo‘lgani uchun Otabek huquqiga daxl qilmaydi"
+   ],
+   "c": 0,
+   "e": "Reja qoidasi shaxs huquqlariga bevosita ta’sir qilsa, u ma’muriy yoki normativ hujjat belgilarini oladi va shunga mos kafolatlarni talab qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-39",
+   "tur": "test",
+   "q": "Tuman hokimligi «Barakali Hosil» fermer xo‘jaligidan rejadagi mo‘ljal (yo‘naltiruvchi) ko‘rsatkich — 50 tonna olma yetishtirishni bajarishni yozma talab qildi, aks holda tekshiruv tayinlanishini bildirdi. Darslikka ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Ishontirish usulining qo‘llanishi hisoblanadi",
+    "Majburlash usulining qonuniy shakli hisoblanadi",
+    "Rejaning qonuniy ijrosi hisoblanadi",
+    "Vakolat doirasidan chiqish hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Bozor subyektlari uchun yo‘naltiruvchi reja ko‘rsatkichini majburiy topshiriq sifatida tadbirkordan talab qilish organ vakolatidan tashqariga chiqadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-40",
+   "tur": "test",
+   "q": "Darslikka ko‘ra 2022–2026-yillarda O‘zbekistonda qaysi strategik hujjat amal qildi?",
+   "o": [
+    "Taraqqiyot strategiyasi",
+    "«O‘zbekiston — 2030» strategiyasi",
+    "Ma’muriy islohotlar konsepsiyasi",
+    "Harakatlar strategiyasi"
+   ],
+   "c": 0,
+   "e": "Bu davr uchun Taraqqiyot strategiyasi qabul qilingan; uzoq muddatli ufq alohida strategiyada belgilangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-41",
+   "tur": "test",
+   "q": "Qonunga ko‘ra normativ-huquqiy hujjatlar loyihalarini tayyorlashning istiqbolga mo‘ljallangan rejasi qanday muddatni qamraydi?",
+   "o": [
+    "Kamida 5 yillik muddatni",
+    "1 yildan ortiq muddatni",
+    "Yarim yillik muddatni",
+    "Yillik (12 oylik) muddatni"
+   ],
+   "c": 1,
+   "e": "Qonun joriy rejalarni yarim yillik va yillik, istiqbolga mo‘ljallangan rejalarni esa undan uzoqroq muddatga mo‘ljallangan rejalar sifatida ajratadi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 19-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-42",
+   "tur": "test",
+   "q": "Qonunga ko‘ra normativ-huquqiy hujjatlar loyihalarini tayyorlash rejasida qaysi ma’lumot ko‘rsatilmaydi?",
+   "o": [
+    "Loyihani yozuvchi xodimlarning shaxsiy ma’lumotlari",
+    "Hujjat qabul qilinsa kutilayotgan natijalar",
+    "Loyihani tayyorlash uchun mas’ul davlat organlari",
+    "Tartibga solishni talab qiladigan muammolar tavsifi"
+   ],
+   "c": 0,
+   "e": "Rejada loyiha nomi, muammolar va ularning sabablari, zarurat asosi, turi, muddati, mas’ul organlar va kutilayotgan natijalar ko‘rsatiladi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 19-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-43",
+   "tur": "test",
+   "q": "Vazirlik buyruq loyihasini tayyorlayotganda tadbirkorlar uyushmasi «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi tinglanish tartibini qo‘llashni talab qildi. Bu talab asoslimi?",
+   "o": [
+    "Asossiz: uyushma ma’muriy huquq subyekti hisoblanmaydi",
+    "Asosli: Qonun vazirlikning har bir hujjatiga tatbiq etiladi",
+    "Asossiz: Qonun normativ hujjat tayyorlashga tatbiq etilmaydi",
+    "Asosli: buyruq uyushma a’zolarining huquqlariga daxl qiladi"
+   ],
+   "c": 2,
+   "e": "Normativ-huquqiy hujjatlarni tayyorlash va qabul qilish bu Qonunning qo‘llanish sohasidan chiqarilgan; ularga alohida qonundagi tartib-taomillar qo‘llanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-44",
+   "tur": "test",
+   "q": "Darslikka ko‘ra nemis doktrinasidagi harakat shakllari ta’limoti asosiy tizimlashtiruvchi toifalar sifatida qaysilarini ko‘radi?",
+   "o": [
+    "Huquqiy qoida, reja, tavsiya, ogohlantiruvchi axborot",
+    "Ma’muriy akt, huquqiy qoida, ommaviy shartnoma, real harakat",
+    "Ma’muriy akt, ma’muriy jazo, ma’muriy reja, moddiy-texnik harakat",
+    "Ommaviy shartnoma, subsidiya, litsenziya, xabarnoma"
+   ],
+   "c": 1,
+   "e": "Bu to‘rt toifa ma’muriyat harakatlarini huquqiy rejimiga ko‘ra tizimlashtirishning asosini tashkil etadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-45",
+   "tur": "test",
+   "q": "Darslikka ko‘ra rus ma’muriy huquq doktrinasida boshqaruv shakli qanday ta’riflanadi?",
+   "o": [
+    "Organ faoliyatining tashqi ifodasi, bir jinsli harakatlar turi",
+    "Organ faoliyatining ichki tuzilmasi, bo‘linmalar majmui",
+    "Organ va fuqaro o‘rtasidagi kelishuvning yozma shakli",
+    "Organ vakolatlarining nizom va qonunda mustahkamlangan ro‘yxati"
+   ],
+   "c": 0,
+   "e": "Bu yondashuvda shakl ijro etuvchi organ faoliyatining tashqaridan ko‘rinadigan, bir turdagi harakatlarni birlashtiruvchi ifodasidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-46",
+   "tur": "test",
+   "q": "Bandlik markazi ishsiz Qosimova Feruzaga kasb-hunar kurslari haqida tushuntirish xati yubordi; xatda majburiyat yoki rad javobi yo‘q. Darslikka ko‘ra bu xat qaysi shaklga kiradi?",
+   "o": [
+    "Yuridik ahamiyatli harakatga",
+    "Axborot (tushuntirish) shakliga",
+    "Protsessual hujjat shakliga",
+    "Individual ma’muriy hujjatga"
+   ],
+   "c": 1,
+   "e": "Tushuntirish xatlari va tavsiyalar huquqiy holatni o‘zgartirmaydi, shuning uchun axborot shakllari guruhiga kiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-47",
+   "tur": "test",
+   "q": "Darslikka ko‘ra tashkiliy harakatlarga qaysi misol kiradi?",
+   "o": [
+    "Mahsulot xavfi haqida xabar tarqatish",
+    "Ma’lumotnoma yoki ko‘chirma berish",
+    "Kadrlar malakasini oshirish kurslari",
+    "Hududni dezinfeksiya qilish ishlari"
+   ],
+   "c": 2,
+   "e": "Yig‘ilishlar, ish rejalari, idoralararo muvofiqlashtirish va kadrlar tayyorlash ma’muriyatning tashkiliy faoliyatini tashkil etadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-48",
+   "tur": "test",
+   "q": "Vazirlik ichki bo‘limlari o‘rtasida ish taqsimoti to‘g‘risida buyruq chiqardi; buyruq hech bir jismoniy yoki yuridik shaxsga ta’sir qilmaydi. Qonun ta’rifiga ko‘ra bu ma’muriy-huquqiy faoliyat hisoblanadimi?",
+   "o": [
+    "Yo‘q, u ayrim shaxslarga ta’sir ko‘rsatuvchi faoliyat emas",
+    "Ha, chunki buyruqni vazirlik rahbari imzolagan",
+    "Ha, chunki uni ma’muriy organ o‘z vakolati doirasida amalga oshirgan",
+    "Yo‘q, chunki buyruq normativ-huquqiy hujjat hisoblanadi"
+   ],
+   "c": 0,
+   "e": "Ma’muriy-huquqiy faoliyat ayrim jismoniy yoki yuridik shaxslarga yoxud shaxslar guruhiga ta’sir ko‘rsatuvchi boshqaruv faoliyatidir; sof ichki taqsimot bunga kirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-49",
+   "tur": "test",
+   "q": "Shahar hokimligi qarori bilan shahardagi umumiy ovqatlanish korxonalari uchun ish vaqti qoidalari belgilandi; qaror kelgusida ochiladigan korxonalarga ham qo‘llanadi. Darslikka ko‘ra adresat mezoni bo‘yicha bu qanday shakl?",
+   "o": [
+    "Adresati aniq bo‘lgan individual shakl",
+    "Organ tizimi ichidagi ichki shakl",
+    "Ko‘p tomonlama kelishuvga asoslangan shakl",
+    "Adresati umumiy bo‘lgan normativ shakl"
+   ],
+   "c": 3,
+   "e": "Qoida noaniq doiradagi, shu jumladan hali mavjud bo‘lmagan korxonalarga ham takroran qo‘llanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-50",
+   "tur": "test",
+   "q": "Viloyat qurilish boshqarmasi tadbirkor Mirzayeva Gulnozaga «loyiha hujjatlari bo‘yicha e’tirozimiz yo‘q» degan xat berdi; qonunchilikka ko‘ra bunday xatsiz qurilishni boshlab bo‘lmaydi. Qonunga ko‘ra bu xat qanday hujjat?",
+   "o": [
+    "Ma’lumot beruvchi axborot xati",
+    "Xabarnoma qabul qilinganlik tasdiqnomasi",
+    "Ichki tashkiliy kelishuv hujjati",
+    "Ruxsat etish xususiyatiga ega hujjat"
+   ],
+   "c": 3,
+   "e": "Xat talablarga rioya etilganda muayyan harakatni amalga oshirish huquqini beradi; bunday hujjat kelishuv yoki xulosa ko‘rinishida ham bo‘lishi mumkin.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-51",
+   "tur": "test",
+   "q": "Hokimlik aholini yangi chiqindi saralash qoidalari bilan tanishtirmasdan, ularni bilmay buzgan 40 ta xonadonga darhol majburiy ko‘rsatma yubordi. Darslikka ko‘ra usul tanlash qanday baholanadi?",
+   "o": [
+    "Yumshoqroq vosita yetarli bo‘lsa, majburlashga o‘tish asossiz",
+    "Majburlash tezroq natija bergani uchun ustuvor qo‘llanadi",
+    "Ishontirish usuli jismoniy shaxslarga nisbatan qo‘llanmaydi",
+    "Usulni tanlash organning cheklanmagan ixtiyoriga kiradi"
+   ],
+   "c": 0,
+   "e": "Usul tanlash ta’sir chorasining maqsadga mosligi talabi bilan cheklanadi: maqsadga axborot yoki tushuntirish orqali erishish mumkin bo‘lsa, majburlash ortiqcha bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-52",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi muayyan faoliyat turida litsenziyalar sonini hudud bo‘yicha 3 ta bilan cheklab, ularga mutlaq huquq berdi. Qonunga ko‘ra bunday litsenziyalar, qoida tariqasida, qanday beriladi?",
+   "o": [
+    "Tanlov (tender) asosida",
+    "Ariza navbati tartibida",
+    "Organning ixtiyoriga ko‘ra",
+    "Xabarnoma yuborish asosida"
+   ],
+   "c": 0,
+   "e": "Mutlaq huquq beruvchi, soni cheklangan yakka tartibdagi litsenziyalar teng imkoniyat ta’minlanishi uchun raqobat asosida beriladi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 15-modda 3, 4-qismlar",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-53",
+   "tur": "test",
+   "q": "Hukumat aholi uyida kichik kulolchilik ustaxonasi ochishni tartibga solmoqchi; bu faoliyat jiddiy xavf tug‘dirmaydi. Darslikka ko‘ra ma’muriy yukni xavf darajasiga moslash talabiga qaysi rejim mos keladi?",
+   "o": [
+    "Xabardor qilish tartibi",
+    "Namunaviy litsenziya",
+    "Ruxsatnoma olish tartibi",
+    "Yakka tartibdagi litsenziya"
+   ],
+   "c": 0,
+   "e": "Past xavfli faoliyat uchun oldindan ruxsat o‘rniga yengilroq rejim tanlanadi; ruxsat berish rejimi faoliyat xavfiga mos tanlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-54",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qaysi juftlikda shakl va funksiya to‘g‘ri ajratilgan?",
+   "o": [
+    "Rejalashtirish — shakl, reja tasdiqlash — funksiya",
+    "Tartibga solish — shakl, buyruq chiqarish — funksiya",
+    "Xizmat ko‘rsatish — shakl, guvohnoma berish — funksiya",
+    "Dalolatnoma tuzish — shakl, nazorat — funksiya"
+   ],
+   "c": 3,
+   "e": "Funksiya faoliyat yo‘nalishini bildiradi, shakl esa shu yo‘nalish amalga oshadigan aniq huquqiy ko‘rinishdir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-55",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriyat darajasidagi normativ-huquqiy hujjatlar qaysi organlar tomonidan qabul qilinadi?",
+   "o": [
+    "Oliy Majlis palatalari, Prezident va Konstitutsiyaviy sud",
+    "Fuqarolar yig‘inlari, nodavlat tashkilotlar va siyosiy partiyalar",
+    "Vazirlar Mahkamasi, vazirlik va idoralar, mahalliy hokimiyat organlari",
+    "Oliy sud Plenumi, Bosh prokuratura hamda Adliya vazirligi organlari"
+   ],
+   "c": 2,
+   "e": "Ma’muriyat norma ijodkorligi hukumat qarorlari, idoraviy buyruq va qarorlar hamda mahalliy davlat hokimiyati organlari qarorlarida namoyon bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-56",
+   "tur": "test",
+   "q": "Darslikka ko‘ra quyidagilardan qaysi biri ma’muriy faoliyatning huquqiy shakllari qatoriga kiritilmagan?",
+   "o": [
+    "Axborot va tavsiyalar",
+    "Yuridik ahamiyatli harakatlar",
+    "Ma’muriy-huquqiy shartnoma",
+    "Normativ-huquqiy hujjat"
+   ],
+   "c": 0,
+   "e": "Axborot va tavsiyalar bevosita yuridik oqibat tug‘dirmagani uchun huquqiy bo‘lmagan shakllar guruhiga kiritiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-57",
+   "tur": "test",
+   "q": "Ekologiya inspeksiyasi «Toza Havo» MChJga zararli chiqindilarni tashlashni taqiqladi va ko‘rsatma berdi. Darslikka ko‘ra bu qaysi boshqaruv usuliga kiradi?",
+   "o": [
+    "Majburlash usuliga",
+    "Tavsiya berish usuliga",
+    "Bilvosita iqtisodiy usulga",
+    "Ishontirish usuliga"
+   ],
+   "c": 0,
+   "e": "Ko‘rsatma, taqiq va ma’muriy jazo boshqariluvchi obyekt irodasidan qat’i nazar ta’sir ko‘rsatuvchi majburlash vositalaridir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-58",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriy faoliyat shakli va boshqaruv funksiyasi bir xil tushuncha bo‘lib, sinonim sifatida qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Funksiya faoliyat yo‘nalishini, shakl esa shu yo‘nalish amalga oshadigan huquqiy ko‘rinishni bildiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-59",
+   "tur": "tf",
+   "q": "Tuman hokimligi aholiga suv toshqini xavfi haqida ogohlantirish tarqatdi. Darslikka ko‘ra bunday axborot ham qonun ustuvorligi va asosiy huquqlarga bog‘liq bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Oddiy ma’muriy faoliyat bevosita yuridik oqibat tug‘dirmasa-da, huquqdan tashqarida emas va asosiy huquqlarni hurmat qilishi kerak.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-60",
+   "tur": "tf",
+   "q": "«Avto Ustoz» MChJ yagona litsenziya talablariga javob beruvchi cheklanmagan miqdordagi talabgorlar qatorida litsenziya oldi. Qonunga ko‘ra bu litsenziya namunaviy (oddiy) litsenziya hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Yagona talab va shartlarga javob beruvchi cheklanmagan doiradagi shaxslarga beriladigan litsenziyalar namunaviy turga kiradi; yakka tartibdagilari esa soni cheklangan bo‘ladi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 15-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-61",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra xabardor qilish tartibida amalga oshiriladigan faoliyatning Qonunda nazarda tutilmagan yangi turlarini joriy etish taqiqlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xabardor qilish talab etiladigan faoliyat turlari Qonun ilovasida qat’iy belgilangan va ularni boshqa hujjatlar bilan kengaytirishga yo‘l qo‘yilmaydi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 36-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-62",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra iroda ifodasining tomonlari soni bo‘yicha bir tomonlama akt va ikki yoki ko‘p tomonlama shartnoma farqlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu qo‘shimcha tasnif mezonlaridan biri bo‘lib, ma’muriy akt va ma’muriy-huquqiy shartnomani ajratishga xizmat qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-63",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ommaviy ma’muriyat o‘z vazifalarini bir xil yo‘l bilan bajaradi, shu sababli uning faoliyati yagona shaklda namoyon bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ma’muriyat qoida o‘rnatadi, ruxsatnoma beradi, shartnoma tuzadi, yo‘l quradi, aholini ogohlantiradi, reja tasdiqlaydi — har biri alohida shaklda namoyon bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-64",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra «O‘zbekiston — 2030» strategiyasi qisqa muddatli, yillik rejalashtirish hujjati hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu strategiya uzoq muddatli ufqni belgilaydi; yillik davlat dasturlari va «yo‘l xaritalari» uni aniqlashtiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-65",
+   "tur": "tf",
+   "q": "Viloyat hokimligi «Navro‘z» bayramini o‘tkazish bo‘yicha tuman hokimlari bilan yig‘ilish o‘tkazdi. Darslikka ko‘ra bu yig‘ilish yuridik ahamiyatli harakat hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Yig‘ilish o‘tkazish huquqiy oqibat keltirib chiqarmaydigan tashkiliy harakatdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-66",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra nemis doktrinasida ma’muriyat harakatlarining shakllari haqidagi ta’limot qanday ataladi? (bitta so‘z, nemischa)",
+   "w": "Handlungsformen",
+   "len": 15,
+   "e": "Bu ta’limot ma’muriy akt, huquqiy qoida, ommaviy-huquqiy shartnoma va real harakatni tizimlashtiruvchi toifalar sifatida ko‘radi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-67",
+   "tur": "yoz",
+   "q": "Vazirlik tasdiqlagan rejada hududiy boshqarmalar uchun bajarilishi shart bo‘lgan topshiriqlar belgilandi. Darslikka ko‘ra yuridik kuchi bo‘yicha bu qanday reja? (bitta so‘z)",
+   "w": "direktiv",
+   "len": 8,
+   "e": "Ijrochilar uchun majburiy rejalar bozor subyektlari uchun yo‘naltiruvchi rejalardan farqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-68",
+   "tur": "yoz",
+   "q": "Yo‘l harakatini tartibga soluvchi Qodirov Elyor chorrahada qo‘l ishorasi bilan avtomobillarni to‘xtatdi. Darslikka ko‘ra ifoda vositasi bo‘yicha bu qanday shakl? (bitta so‘z)",
+   "w": "og‘zaki",
+   "len": 6,
+   "e": "Ifoda vositasi bo‘yicha yozma, elektron va bu turdagi shakllar ajratiladi; tartibga soluvchining ishorasi darslikda alohida misol sifatida keltirilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-69",
+   "tur": "yoz",
+   "q": "Tuman hokimligi kam ta’minlangan oilalarga subsidiya, tadbirkorlarga imtiyoz va soddalashtirilgan tartib joriy etdi. Darslikka ko‘ra bu choralar qaysi boshqaruv usuliga kiradi? (bitta so‘z)",
+   "w": "rag‘batlantirish",
+   "len": 15,
+   "e": "Imtiyoz, subsidiya va soddalashtirilgan tartib xulq-atvorga manfaatdorlik orqali ta’sir ko‘rsatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-70",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari qaysi prinsipga asoslanishi kerak? (bitta so‘z)",
+   "w": "mutanosiblik",
+   "len": 12,
+   "e": "Choralar qonunda nazarda tutilgan maqsadlarga erishish uchun yetarli bo‘lishi va ortiqcha og‘ir bo‘lmasligi kerak.",
+   "asos": "Konstitutsiya 20-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-71",
+   "tur": "yoz",
+   "q": "Viloyat hokimligining 5 yillik dasturida fermer xo‘jaliklari uchun hosildorlik bo‘yicha faqat mo‘ljal ko‘rsatkichlari berilgan, ular bozor subyektlarini yo‘naltiradi. Darslikka ko‘ra bu qanday reja? (bitta so‘z)",
+   "w": "indikativ",
+   "len": 9,
+   "e": "Bunday reja ko‘rsatkichlari tadbirkor uchun majburiy topshiriq emas, balki yo‘nalish beruvchi mo‘ljaldir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-72",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra Harakatlar strategiyasi qaysi yilda boshlangan?",
+   "v": 2017,
+   "mn": 2010,
+   "mx": 2026,
+   "tol": 0,
+   "e": "Rejalashtirish tizimida Harakatlar strategiyasidan keyin Taraqqiyot strategiyasi qabul qilingan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-73",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra ma’muriy faoliyatning huquqiy bo‘lmagan shakllari nechta guruhga ajratilgan?",
+   "v": 3,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "Ular tashkiliy harakatlar, moddiy-texnik harakatlar hamda axborot shakllaridir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-74",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra ma’muriy faoliyatning huquqiy shakllari tarkibiga nechta shakl turi kiritilgan?",
+   "v": 4,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "Huquqiy shakllar: normativ-huquqiy hujjat, ma’muriy hujjat, ma’muriy-huquqiy shartnoma va yuridik ahamiyatli harakatlar.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-75",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra boshqaruv usullarining an’anaviy tasnifida nechta usul ajratiladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "An’anaviy tasnif ishontirish va majburlash usullariga manfaatdorlik orqali ta’sir ko‘rsatuvchi yana bir usulni qo‘shadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-76",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra shakllarni tasniflashda asosiy mezondan tashqari nechta qo‘shimcha mezon keltirilgan?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Qo‘shimcha mezonlar: tomonlar soni, ta’sir yo‘nalishi, adresat va ifoda vositasi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-77",
+   "tur": "tr",
+   "q": "Darslikdagi misolga ko‘ra nazorat funksiyasini amalga oshiruvchi shakllar zanjirini tartib bilan joylashtiring.",
+   "o": [
+    "Tekshiruv tayinlash to‘g‘risidagi hujjat",
+    "Joyda o‘tkaziladigan tekshiruv harakatlari",
+    "Tekshiruv natijasida tuzilgan dalolatnoma",
+    "Ta’sir chorasi haqidagi qaror"
+   ],
+   "e": "Nazorat funksiyasi tekshiruvni tayinlashdan boshlanib, amaliy harakatlar va rasmiylashtirish orqali yakuniy qarorga olib boradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-78",
+   "tur": "tr",
+   "q": "Qonundagi ta’rifga ko‘ra xabardor qilish tartib-taomili tadbirlarini tartib bilan joylashtiring.",
+   "o": [
+    "Xabarnoma yuborish",
+    "Xabarnomani qabul qilish",
+    "Xabarnoma qabul qilinganligini tasdiqlash",
+    "Xabardor qiluvchi faoliyatini to‘xtatib turish",
+    "To‘xtatilgan faoliyatni qayta tiklash"
+   ],
+   "e": "Tartib-taomil xabarnoma yuborishdan boshlanib, kerak bo‘lsa faoliyatni to‘xtatib turish va qayta tiklash bilan davom etadi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-79",
+   "tur": "tr",
+   "q": "Qonundagi ta’rifga ko‘ra ruxsat berish tartib-taomili tadbirlarini tartib bilan joylashtiring.",
+   "o": [
+    "Arizani topshirish va qabul qilish",
+    "Arizani ko‘rib chiqish",
+    "Ruxsat etish xususiyatiga ega hujjatni berish",
+    "Hujjat amal qilish muddatini uzaytirish",
+    "Hujjat amal qilishini tugatish"
+   ],
+   "e": "Ruxsat berish tartib-taomili ariza berishdan boshlanib, hujjatni berish, muddatini uzaytirish va amal qilishini tugatish bilan bog‘liq tadbirlarni qamraydi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-80",
+   "tur": "tr",
+   "q": "Normativ-huquqiy hujjatlar loyihalarini tayyorlash rejasida ko‘rsatiladigan ma’lumotlarni Qonunda sanalgan tartibda joylashtiring.",
+   "o": [
+    "Loyihaning nomi",
+    "Sohani tartibga solish holatining tavsifi",
+    "Muammolar tavsifi va sabablarining tahlili",
+    "Loyihani qabul qilish zarurligining asosi",
+    "Loyihani tayyorlash muddatlari"
+   ],
+   "e": "Reja tarkibi mavjud holat va muammolar tavsifidan boshlanib, zarurat asosi va tashkiliy jihatlar (muddat, mas’ullar) bilan yakunlanadi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 19-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-04-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Sirdaryo viloyati Guliston tumanining hokimi qaror qabul qilib, tuman markazidagi savdo do‘konlari egalariga har oy tuman obodonlashtirish jamg‘armasiga 200 ming so‘mdan «ixtiyoriy» badal to‘lashni yukladi. Qarorga ko‘ra badal to‘lamagan do‘konlar ro‘yxati tekshiruv uchun tegishli organlarga yuboriladi. Bunday to‘lov hech bir qonunda nazarda tutilmagan. Tadbirkor Xudoyberdiyev Anvar badal to‘lashdan bosh tortdi va qarorni nizolamoqchi. Hokimlik «qaror tuman obodonligi uchun, bu jamoat manfaati» deb hisoblaydi.",
+   "savollar": [
+    "Hokim qarori bilan tadbirkorlarga qonunda nazarda tutilmagan to‘lov majburiyatini yuklash mumkinmi?",
+    "Anvar badal to‘lamaslikka haqlimi?"
+   ],
+   "irac": {
+    "muammo": "Mahalliy ijro etuvchi hokimiyat organi o‘z qarori bilan shaxsga qonunchilikda belgilanmagan pul majburiyatini uning roziligisiz yuklay oladimi?",
+    "norma": "Konstitutsiyaning 21-moddasi 1-qismiga ko‘ra hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas. 15-moddaning 1-qismiga ko‘ra Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi.",
+    "tahlil": "Badal hech bir qonunda nazarda tutilmagan, demak u qonunchilikda belgilanmagan majburiyatdir. «Ixtiyoriy» deb nomlanishiga qaramay, to‘lamaganlarni tekshiruvga yuborish tahdidi uni amalda majburiy qiladi: bu yerda hujjatning nomi emas, oqibati hal qiluvchi. Anvar badal to‘lashga rozilik bermagan. Jamoat manfaati maqsadi qonunda yo‘q majburiyat yuklash uchun asos bo‘lmaydi, chunki hokimlik qarori Konstitutsiya va qonunlarga bo‘ysunadi.",
+    "xulosa": "1) Hokim qarori bilan qonunda nazarda tutilmagan to‘lov majburiyatini yuklash mumkin emas; qarorning bu qismi Konstitutsiyaga zid. 2) Anvar badal to‘lamaslikka haqli, buning uchun unga tekshiruv yoki boshqa salbiy chora qo‘llanishi qonunga xilof bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Qonunda yo‘q majburiyat yuklash masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 21-moddasi 1-qismi va 15-moddasi to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "«Ixtiyoriy» nom va amaldagi majburiylik farqlangan, rozilik yo‘qligi asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 21-modda 1-qism; Konstitutsiya 15-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Namangan shahrida yashovchi Rahimova Shahnoza uyida kichik non pishirish sexini ochmoqchi; bu faoliyat uchun xabardor qilish tartibi belgilangan. U maxsus elektron tizim orqali elektron raqamli imzo bilan xabarnoma yubordi, yig‘imni to‘ladi va talablarga rioya etishini tasdiqladi. Xabarnomadagi ma’lumotlar to‘g‘ri, u ilgari reyestrga kiritilmagan, faoliyati to‘xtatilmagan va sud tomonidan taqiqlanmagan. Vakolatli organ xodimi xabarnomani «mahallada 3 ta nonvoyxona bor, raqobat ortiqcha» degan sabab bilan qabul qilmadi. Shahnoza organ harakatini nizolamoqchi.",
+   "savollar": [
+    "Vakolatli organ xabarnomani ko‘rsatilgan sabab bilan qabul qilmasligi mumkinmi?",
+    "Talablarga mos xabarnoma qanday tartibda qabul qilinishi kerak edi?"
+   ],
+   "irac": {
+    "muammo": "Vakolatli organ xabarnomani Qonunda sanab o‘tilmagan iqtisodiy maqsadga muvofiqlik asosi bilan qabul qilmasligi mumkinmi?",
+    "norma": "Qonunning 39-moddasi xabarnomani qabul qilmaslik asoslarini to‘liq sanaydi: noto‘g‘ri yoki yolg‘on axborot, yig‘im to‘lanmagani, talablarga rioya etilishi tasdiqlanmagani, avval reyestrga kiritilgan va amal qilayotgan faoliyat, faoliyat to‘xtatib turilgani yoki sud taqiqlagani; boshqa asoslar bo‘yicha qabul qilmaslik taqiqlanadi. 40-moddaning 1-qismiga ko‘ra talablarga rioya qilingan holda yuborilgan xabarnoma maxsus elektron tizim vositasida avtomatik ravishda qabul qilinadi va tasdiqnoma yuboriladi.",
+    "tahlil": "Shahnozaning xabarnomasida noto‘g‘ri ma’lumot yo‘q, yig‘im to‘langan, talablarga rioya etish tasdiqlangan, takroriy yozuv, to‘xtatish va sud taqiqi ham yo‘q. Demak 39-moddadagi asoslarning birortasi mavjud emas. «Raqobat ortiqcha» degan sabab Qonun ro‘yxatida yo‘q va organga bozor ehtiyojini baholash vakolati berilmagan. Bunday sabab bilan rad etish to‘g‘ridan-to‘g‘ri taqiqlangan.",
+    "xulosa": "1) Organ xabarnomani bu sabab bilan qabul qilmasligi mumkin emas, uning harakati qonunga xilof. 2) Xabarnoma maxsus elektron tizimda avtomatik qabul qilinib, Shahnozaga tasdiqnoma yuborilishi va u reyestrga kiritilishi kerak edi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Qabul qilmaslik asoslarining doirasi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "39-modda ro‘yxati va taqiq, 40-modda tartibi ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir asos fabula faktlari bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 39-modda; 40-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Buxoro shahrida «Yashil Makon» ekologik nodavlat notijorat tashkilotini tuzish uchun muassislar adliya organiga barcha hujjatlarni topshirdi. Qonunchilikda belgilangan muddat o‘tib, yana 2 oy o‘tdi, ammo organ na tashkilotni davlat ro‘yxatidan o‘tkazdi, na rad etish to‘g‘risida hujjat qabul qildi. Muassislardan biri Jalilova Mohinur yuqori turuvchi adliya organiga ma’muriy shikoyat berdi. Yuqori organ «hech qanday hujjat qabul qilinmagan, shikoyat qilinadigan predmet yo‘q» deb shikoyatni ko‘rmasdan qaytardi. Ro‘yxatdan o‘tmagani sababli tashkilot ekologik grant tanlovida qatnasha olmadi. Mohinur sudga murojaat qilishni o‘ylamoqda.",
+   "savollar": [
+    "Adliya organining muddatida hujjat qabul qilmasligi qanday huquqiy shaklga kiradi?",
+    "Mohinurning ma’muriy shikoyati ko‘rib chiqilishi kerakmidi?",
+    "Davlat ro‘yxatidan o‘tkazish tashkilot uchun qanday ahamiyatga ega va bu holatda qanday himoya yo‘llari bor?"
+   ],
+   "dastlabki_xulosa": "Organning muddatida qaror qabul qilmasligi ma’muriy harakat (harakat qilmaslik) bo‘lib, uning ustidan ma’muriy shikoyat berish mumkin; yuqori organ shikoyatni qaytarib noto‘g‘ri yo‘l tutgan.",
+   "irac": {
+    "muammo": "Ma’muriy organ hech qanday hujjat qabul qilmagan holda uning harakat qilmasligi ma’muriy shikoyat predmeti bo‘la oladimi va ro‘yxatdan o‘tkazilmaslik tashkilot huquqlariga qanday ta’sir qiladi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 3-moddasiga ko‘ra Qonun ro‘yxatdan o‘tkazish tartib-taomillariga ham tatbiq etiladi. 4-moddada ma’muriy harakatlar ma’muriy organning hujjat hisoblanmaydigan, ammo huquqiy oqibat tug‘diruvchi xatti-harakatlari sifatida belgilangan; bunga organning harakat qilmasligi ham kiradi. 62-moddaga ko‘ra ma’muriy harakatlar, shu jumladan ma’muriy hujjatni qabul qilishni rad etish yoki uni tegishli muddatda qabul qilmaganlik ustidan shikoyat qilinishi mumkin. Darslikka ko‘ra davlat ro‘yxatidan o‘tkazish kabi yuridik ahamiyatli harakatlar ko‘pincha huquq vujudga kelishining sharti bo‘ladi.",
+    "tahlil": "Organ belgilangan muddatda na ro‘yxatdan o‘tkazdi, na rad etdi — bu huquqiy oqibat tug‘diruvchi harakat qilmaslik bo‘lib, hujjat shaklida ifodalanmagan bo‘lsa ham ma’muriy harakatlar tushunchasiga kiradi. 62-modda hujjatni tegishli muddatda qabul qilmaslikni shikoyat predmeti sifatida bevosita nazarda tutadi, shuning uchun «hujjat yo‘q» degan dalil asossiz. Ro‘yxatdan o‘tkazish tashkilotning yuridik shaxs sifatida vujudga kelishi va grantda qatnashish huquqining sharti bo‘lgani uchun harakat qilmaslik muassislar huquqlarini bevosita cheklagan. Mohinur shikoyatni qayta ko‘rib chiqishni talab qilishi yoki harakat qilmaslik ustidan sudga murojaat qilishi mumkin.",
+    "xulosa": "1) Organning muddatida hujjat qabul qilmasligi ma’muriy harakat (harakat qilmaslik) hisoblanadi. 2) Shikoyat ko‘rib chiqilishi shart edi; uni qaytarish qonunga zid. 3) Ro‘yxatdan o‘tkazish tashkilot huquqlari vujudga kelishining sharti; muassislar harakat qilmaslikni ma’muriy yoki sud tartibida nizolashga haqli."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Harakat qilmaslikning shikoyat predmeti bo‘lishi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "3, 4 va 62-moddalar hamda ro‘yxatdan o‘tkazishning ahamiyati ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Harakat qilmaslik, shikoyatni qaytarish va huquqlarga ta’sir faktlar bilan tahlil qilingan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob va himoya yo‘llari berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ma’muriy faoliyat shakli",
+   "tarif": "Ma’muriy organ vakolatini amalga oshirishning o‘ziga xos huquqiy rejimga ega, yuridik oqibatlari bilan boshqalardan farqlanadigan ko‘rinishi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Boshqaruv funksiyasi",
+   "tarif": "Ma’muriyat faoliyatining asosiy yo‘nalishi; u bir yoki bir necha huquqiy shakl orqali amalga oshadi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy hujjat",
+   "tarif": "Ommaviy huquqiy munosabatni yuzaga keltirish, o‘zgartirish yoki tugatishga qaratilgan, aniq shaxs yoki guruh uchun huquqiy oqibat tug‘diruvchi ta’sir chorasi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy harakatlar",
+   "tarif": "Ma’muriy organning ma’muriy yoki protsessual hujjat hisoblanmaydigan, lekin huquqiy oqibat tug‘diruvchi xatti-harakatlari.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Protsessual hujjat",
+   "tarif": "Ma’muriy ish yuritish davomida qabul qilinadigan, ishni mazmunan hal etmaydigan hujjat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy tartib-taomil",
+   "tarif": "Ma’muriy organlarning ma’muriy-huquqiy faoliyatini tartibga soluvchi protsessual qoidalar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy ixtiyoriylik (diskretsion vakolat)",
+   "tarif": "Organning qonunchilik doirasidagi choralardan birini qonuniylik va maqsadga muvofiqlikka baho berib qo‘llash yoki undan voz kechish huquqi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy-huquqiy shartnoma",
+   "tarif": "Ommaviy maqsadga bir tomonlama buyruq o‘rniga kelishuv orqali erishiladigan huquqiy shakl, masalan, investitsiya shartnomasi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Yuridik ahamiyatli harakatlar",
+   "tarif": "Huquqiy shakllar qatoriga kiruvchi rasmiy harakatlar, masalan, xabarnomani qabul qilish (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Tashkiliy harakatlar",
+   "tarif": "Organ ishini tashkil etishga qaratilgan, bevosita yuridik oqibat tug‘dirmaydigan faoliyat, masalan, ish rejalarini tuzish (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Moddiy-texnik harakatlar",
+   "tarif": "Jismoniy natijaga qaratilgan harakatlar, masalan, yo‘lni ta’mirlash yoki ma’lumotlar bazasiga yozuv kiritish (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Axborot shakllari",
+   "tarif": "Aholini ogohlantirish va xavf haqida xabar berish kabi ma’lumot yetkazishga qaratilgan shakllar (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Oddiy ma’muriy faoliyat",
+   "tarif": "Nemis doktrinasida bevosita yuridik oqibatga qaratilmagan harakatlar: schlichtes Verwaltungshandeln yoki Realakt (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Faoliyatning litsenziyalanadigan turi",
+   "tarif": "Hududda amalga oshirilishi uchun litsenziya olish talab qilinadigan, qonun bilan belgilanadigan faoliyat turi.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Davlat xizmatlari pasporti",
+   "tarif": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillaridan o‘tishga oid o‘ziga xos talab, shart va ma’lumotlarni o‘z ichiga olgan hujjat.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Reyestrlar",
+   "tarif": "Berilgan, to‘xtatilgan, tugatilgan litsenziya va ruxsat hujjatlari hamda yuborilgan xabarnomalar haqidagi ma’lumotlar bazalari.",
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-04-S1",
+   "vaziyat": "Tuman hokimligi bo‘limi fuqaro Ortiqov Jamshidga yashash joyidan ma’lumotnoma berishni u mahalladagi shanbalikda qatnashmagani sababli rad etdi. Shanbalikda qatnashish majburiyati hech bir qonunda belgilanmagan. Jamshid rad javobini nizolamoqda.",
+   "variantlar": [
+    "Rad javobini kuchda qoldirish: jamoat ishlarida qatnashish fuqaroning burchi",
+    "Rad javobini bekor qilish: qonunda yo‘q majburiyat uchun xizmat rad etilmaydi",
+    "Rad javobini kuchda qoldirish: ma’lumotnoma berish bo‘lim ixtiyorida"
+   ],
+   "c": 1,
+   "izoh": "Shaxsga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilmaydi; bunday majburiyatni bajarmaganlik xizmat ko‘rsatishni rad etishga asos bo‘la olmaydi.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 21-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-S2",
+   "vaziyat": "Tuman hokimligi «Charm Buyum» MChJga ruxsat etish xususiyatiga ega hujjat berdi; hujjatda ham, tegishli nizom va pasportda ham amal qilish muddati ko‘rsatilmagan, hujjat 1 martalik harakat uchun berilmagan. 2 yildan so‘ng hokimlik «hujjat eskirgan» deb jamiyatga faoliyatni to‘xtatish haqida ko‘rsatma berdi. Jamiyat ko‘rsatmani nizolamoqda.",
+   "variantlar": [
+    "Ko‘rsatmani kuchda qoldirish: bunday hujjat 1 yil amal qiladi",
+    "Ko‘rsatmani kuchda qoldirish: hujjatni har 2 yilda yangilash shart",
+    "Ko‘rsatmani bekor qilish: hujjat muddati, qoida tariqasida, cheklanmaydi"
+   ],
+   "c": 2,
+   "izoh": "Ruxsat etish xususiyatiga ega hujjatning amal qilish muddati nizom yoki pasportda belgilangan hollar va bir martalik harakatlar bundan mustasno, cheklanmaydi; muddat belgilanmagan hujjat «eskirmaydi».",
+   "daraja": 2,
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 21-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-S3",
+   "vaziyat": "Nizomda «kichik hajmdagi» tikuvchilik ustaxonalari uchun xabardor qilish tartibi, qolganlari uchun ruxsatnoma talab qilinadi, ammo «kichik hajm» tushunchasi hech qayerda ta’riflanmagan. 4 ta tikuv mashinasi bilan ishlaydigan tadbirkor Aliyeva Shahlo xabarnoma yuborib, faoliyat boshladi. Inspeksiya «bu kichik hajm emas, ruxsatnoma kerak edi» deb faoliyatni to‘xtatdi. Shahlo inspeksiya qarorini nizolamoqda.",
+   "variantlar": [
+    "Qarorni bekor qilish: noaniqlik tadbirkor foydasiga talqin etiladi",
+    "Qarorni kuchda qoldirish: noaniq hollarda qat’iyroq rejim qo‘llanadi",
+    "Qarorni kuchda qoldirish: hajmni baholash inspeksiyaning mutlaq ixtiyorida"
+   ],
+   "c": 0,
+   "izoh": "Inson bilan davlat organlarining munosabatlarida qonunchilikdagi ziddiyat va noaniqliklar inson foydasiga talqin etiladi; ta’riflanmagan tushuncha tadbirkorga og‘irroq rejimni yuklashga asos bo‘lmaydi.",
+   "daraja": 3,
+   "asos": "Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "id": "mah1-04-S4",
+   "vaziyat": "Viloyat hokimligi to‘yxonalarga «tavsiya» xati yuborib, to‘ylarni soat 22:00 gacha tugatishni so‘radi. Tavsiyaga amal qilmagan «Saodat» to‘yxonasiga xizmat ko‘rsatuvchi tashkilotlar orqali gaz ta’minoti to‘xtatildi. To‘yxona egasi Sobirov Dilshod xatning o‘zini nizolamoqda; hokimlik «bu shunchaki tavsiya, nizolanmaydi» deydi.",
+   "variantlar": [
+    "Arizani ko‘rmasdan qaytarish: tavsiya huquqiy oqibat tug‘dirmaydi",
+    "Arizani mazmunan ko‘rish: tavsiya amalda majburiy talabga aylangan",
+    "Arizani ko‘rmasdan qaytarish: to‘yxona tavsiyani bajarmagan"
+   ],
+   "c": 1,
+   "izoh": "Darslikka ko‘ra «tavsiya» amalda majburiy qo‘llansa, unga amal qilmaganlik uchun salbiy choralar ko‘rilsa, u mazmunan ma’muriy hujjatga aylanadi va tegishli kafolatlar hamda nizolash imkoniyatini talab qiladi.",
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "id": "mah1-04-S5",
+   "vaziyat": "Tadbirkor Bozorov Ilhomga avtomobil ta’mirlash ustaxonasi uchun ruxsatnoma berish rad etildi; rad etishdan oldin u tinglanmadi. Organ «ruxsat berish alohida qonun bilan tartibga solinadi, «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun bu yerda qo‘llanmaydi» deb hisoblaydi. Ilhom rad javobini nizolamoqda.",
+   "variantlar": [
+    "Rad javobini kuchda qoldirish: ruxsat berishga faqat maxsus qonun qo‘llanadi",
+    "Rad javobini bekor qilish: Qonun ruxsat berish tartib-taomillariga ham tatbiq etiladi",
+    "Rad javobini kuchda qoldirish: tinglanish talabi ruxsatnomalarga taalluqli emas"
+   ],
+   "c": 1,
+   "izoh": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun litsenziya, ruxsat berish va ro‘yxatdan o‘tkazish tartib-taomillariga ham tatbiq etiladi, shuning uchun uning tinglanish va boshqa kafolatlari bu ishda ham qo‘llanadi.",
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-04-M1",
+   "topshiriq": "Ma’muriyat harakatini darslikdagi faoliyat shakli bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Vazirlar Mahkamasining qarori bilan qoidalar tasdiqlash",
+     "Normativ-huquqiy hujjat"
+    ],
+    [
+     "Fuqaroga nafaqa tayinlash to‘g‘risidagi qaror",
+     "Ma’muriy hujjat"
+    ],
+    [
+     "Hokimlik va investor o‘rtasidagi investitsiya bitimi",
+     "Ma’muriy-huquqiy shartnoma"
+    ],
+    [
+     "Yo‘l chetidagi ariqni tozalash ishlari",
+     "Moddiy-texnik harakat"
+    ],
+    [
+     "Aholiga ob-havo xavfi haqida xabar tarqatish",
+     "Axborot shakli"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-04-M2",
+   "topshiriq": "Qonundagi atamani uning mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Litsenziat",
+     "Faoliyat turini amalga oshirish uchun litsenziyaga ega shaxs"
+    ],
+    [
+     "Talabgor",
+     "Litsenziya yoki ruxsat hujjatini olish uchun murojaat qilgan shaxs"
+    ],
+    [
+     "Xabardor qiluvchi",
+     "Xabarnoma yuborgan va reyestrga kiritilgan shaxs"
+    ],
+    [
+     "«Yagona darcha» prinsipi",
+     "Boshqa organlar hujjatlarini vakolatli organ o‘zi so‘rab oladi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "id": "mah1-04-M3",
+   "topshiriq": "Qonundagi tushunchani misol bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ma’muriy hujjat",
+     "Korxonaga faoliyat uchun ruxsatnoma berish to‘g‘risidagi qaror"
+    ],
+    [
+     "Protsessual hujjat",
+     "Ishga guvohni chaqirish to‘g‘risidagi qaror"
+    ],
+    [
+     "Ma’muriy harakat",
+     "Arizani belgilangan muddatda ko‘rib chiqmaslik"
+    ],
+    [
+     "Normativ-huquqiy hujjat",
+     "Vazirlikning ro‘yxatdan o‘tgan buyrug‘i bilan tasdiqlangan qoidalar"
+    ]
+   ],
+   "daraja": 3,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 3-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-04-B1",
+   "matn": "Ma’muriy hujjat ___ shaklda qabul qilinadi. Qonunchilikda ma’muriy hujjat boshqa shaklda, shu jumladan boshqa tegishli hujjatni berish yoki muayyan harakatlarni amalga oshirish yo‘li bilan qabul qilinishi mumkinligi hollari nazarda tutilishi mumkin.",
+   "javob": [
+    "yozma"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 52-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-B2",
+   "matn": "Ma’muriy harakatlar — ma’muriy organning jismoniy va yuridik shaxslarga nisbatan ma’muriy-huquqiy faoliyat sohasida amalga oshirilgan, ma’muriy yoki protsessual hujjat bo‘lmagan, yuridik ___ ega harakatlari (___).",
+   "javob": [
+    "ahamiyatga",
+    "harakatsizligi"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "id": "mah1-04-B3",
+   "matn": "Hech kimga uning roziligisiz qonunchilikda ___ majburiyat yuklatilishi mumkin emas.",
+   "javob": [
+    "belgilanmagan"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 21-modda 1-qism"
+  },
+  {
+   "id": "mah1-04-B4",
+   "matn": "Xabarnoma — xabardor qilish tartibida faoliyatni (harakatlarni) amalga oshirishni boshlash (tugatish) uchun xabardor qiluvchi tomonidan ___ organga yuboriladigan ma’lumotlar.",
+   "javob": [
+    "vakolatli"
+   ],
+   "daraja": 1,
+   "asos": "Litsenziyalash, ruxsat berish va xabardor qilish tartib-taomillari to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "id": "mah1-04-B5",
+   "matn": "Normativ-huquqiy hujjatlar loyihalarini tayyorlashni rejalashtirish, qoida tariqasida, huquqiy jihatdan tartibga solish talab qilinadigan muammolarni aniqlash va ___ yakunlari bo‘yicha tayyorlanadigan norma ijodkorligi ishining rejalari (dasturlari) doirasida amalga oshiriladi.",
+   "javob": [
+    "tahlil qilish"
+   ],
+   "daraja": 2,
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 19-modda 1-qism"
+  }
+ ]
+}

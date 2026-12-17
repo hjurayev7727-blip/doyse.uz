@@ -4,7 +4,7 @@
 import { arenaOfFan } from './arena.mjs';
 import { TOPICS } from './game.mjs';
 import { OYIN } from './oyin_data.mjs';
-import { BAZA, onBaza } from './baza.mjs';
+import { BAZA, onBaza, yangiKod } from './baza.mjs';
 import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
@@ -43,9 +43,17 @@ const bazaUstiga = (fan, L) =>
     return { ...T, mc: B.mc.length >= 4 ? B.mc : T.mc, tn: B.tn.length ? B.tn : T.tn, k: [...B.k, ...(T.k || [])] };
   });
 // fan -> [{t, name, mc, tn, k}] (mavzular va ular bo'yicha material)
+// 17.12 (Sultan karta 4, 23): Ma'muriy va Konstitutsiyaviy huquq mavzulari fan dasturi (M1–M15) tartibida — faqat yangi bazadan
+// (eski a01–a10 / k01–k13 savollari yangi mavzularga ko'chirilgan, quiz/baza/manba).
+const DASTUR = new Set(['mah', 'kh']);
 export function topics(fan) {
+  const B = BAZA[fan];
+  if (DASTUR.has(fan) && B && Object.keys(B).length)
+    return Object.entries(B).map(([t, T]) => ({ t, name: T.name, mc: T.mc, tn: T.tn, k: T.k }));
   return bazaUstiga(fan, eskiTopics(fan));
 }
+// Studio ro'yxatidagi savollar soni: bazadagi jonli savollar (barcha turlar) yoki eski bank testlari
+export const jamiSavol = (fan, T) => BAZA[fan]?.[T.t]?.qs?.length || T.mc.length;
 function eskiTopics(fan) {
   if (fan === 'jh')
     return Object.keys(OYIN).map(t => ({
@@ -92,6 +100,7 @@ export function oyinList() {
             type,
             title: T.name,
             n: type === 'quiz' ? Math.min(10, T.mc.length) : type === 'xotira' ? Math.min(6, xoPairs(T).length) : 8,
+            jami: jamiSavol(fan, T),
           });
   return LIST;
 }
@@ -116,8 +125,9 @@ async function bestSet(S, tg, id, n, ok) {
 
 export function oyinGet(id, n = 10) {
   // n — viktorinadagi savollar soni (jonli o'yin mavzu bankidan ko'proq oladi)
-  const [fan, t, type] = String(id || '').split('-');
+  const [fan, t0, type] = String(id || '').split('-');
   if (!FAN_DEF[fan] || !TYPES.includes(type)) return null;
+  const t = DASTUR.has(fan) ? yangiKod(fan, t0) : t0;
   const T = topics(fan).find(x => x.t === t);
   if (!T || !has(T, type)) return null;
   const base = { ok: 1, id, fan, t, type, title: T.name };

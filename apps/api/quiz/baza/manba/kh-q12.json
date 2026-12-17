@@ -1,0 +1,1686 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "O‘zbekiston Respublikasi Prezidentining konstitutsiyaviy maqomi. Vazirlar Mahkamasi",
+ "mavzu_id": "q12",
+ "mavzu_id_izoh": "Fan dasturi M12 mavzusi (dastur tartibida q01–q15): Prezidentlik instituti, Prezidentning davlat hokimiyati tizimidagi o‘rni, saylanishi, vakolatlari, faoliyati kafolatlari va hujjatlari; Vazirlar Mahkamasining o‘rni, shakllantirilishi, tarkibi, vakolatlari, hujjatlari, Bosh vazir maqomi va ishonchsizlik votumi. Darslik qo‘lda yo‘q: savollar Konstitutsiya, «Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun va Saylov kodeksi matniga asoslangan; 1 ta tarixiy savol (sert=false) umume’tirof etilgan sanaga tayanadi.",
+ "dastur_mavzu_raqami": 12,
+ "manbalar": [
+  "«Cyber University» davlat universiteti «Konstitutsiyaviy huquq» fanining o‘quv dasturi (2026/2027), M12/A12 «O‘zbekiston Respublikasi Prezidentining konstitutsiyaviy maqomi. Vazirlar Mahkamasi»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 10, 92–95, 98, 99, 101, 105–119, 124, 128-moddalar",
+  "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun (25.10.2024, O‘RQ-982; 2025-yil O‘RQ-1107, 2026-yil O‘RQ-1142, O‘RQ-1158, O‘RQ-1166 o‘zgartishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-7172667",
+  "O‘zbekiston Respublikasining Saylov kodeksi (25.06.2019, O‘RQ-544; amaldagi tahrir), rasmiy lotin matni: https://lex.uz/docs/-4386848 — 59, 64, 65-moddalar"
+ ],
+ "savollar": [
+  {
+   "id": "kh-12-01",
+   "tur": "test",
+   "q": "O‘zbekistonda Prezident lavozimi ilk bor qachon O‘zbekiston SSR Oliy Kengashi sessiyasida ta’sis etilgan?",
+   "o": [
+    "1991-yil 31-avgustda",
+    "1990-yil 24-martda",
+    "1991-yil 29-dekabrda",
+    "1992-yil 8-dekabrda"
+   ],
+   "c": 1,
+   "e": "Prezidentlik instituti mustaqillikdan oldin, O‘zbekiston SSR Oliy Kengashining sessiyasida joriy etilgan; umumxalq saylovi esa keyinroq, 1991-yil dekabrda o‘tkazilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-02",
+   "tur": "test",
+   "q": "Fuqaro Toshmatov Bekzod 36 yoshda, davlat tilini yaxshi biladi, biroq 7 yil xorijda ishlab, 2 yil oldin O‘zbekistonga qaytgan. Partiya uni Prezidentlikka nomzod qilmoqchi. Konstitutsiyaga ko‘ra Bekzod saylanishi mumkinmi?",
+   "o": [
+    "Mumkin emas: nomzod saylov kunida kamida 40 yoshda bo‘lishi kerak",
+    "Mumkin: fuqarolik muqim yashash talabini qoplaydi",
+    "Mumkin: yosh va davlat tilini bilish talablari bajarilgan",
+    "Mumkin emas: kamida 10 yil muqim yashash talabi bajarilmagan"
+   ],
+   "c": 3,
+   "e": "Prezidentlikka nomzod 35 yoshdan kichik bo‘lmasligi, davlat tilini yaxshi bilishi va bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashagan bo‘lishi kerak; oxirgi shart bajarilmagan.",
+   "asos": "Konstitutsiya 106-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-03",
+   "tur": "sl",
+   "q": "2023-yilgi tahrirdagi Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+   "v": 7,
+   "mn": 3,
+   "mx": 10,
+   "tol": 0,
+   "e": "Yangi tahrirdagi Konstitutsiya Prezidentning vakolat muddatini 7 yil etib belgilagan; saylash tartibi qonun bilan tartibga solinadi.",
+   "asos": "Konstitutsiya 106-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-04",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Prezident va Senat Raisi lavozimlari uchun bir xil cheklov bor: ayni bir shaxs ularni surunkasiga 2 muddatdan ortiq egallay olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ikkala lavozim uchun ham Konstitutsiya bir shaxsning surunkasiga 2 muddatdan ortiq ishlashini taqiqlaydi.",
+   "asos": "Konstitutsiya 106-modda 1-qism; Konstitutsiya 101-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-05",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti qanday saylov huquqi asosida saylanadi?",
+   "o": [
+    "Ko‘p bosqichli, teng va bilvosita saylov huquqlari asosida",
+    "Vakillik organlari deputatlarining qo‘shma majlisida",
+    "Palatalar qo‘shma majlisida ochiq ovoz berish asosida",
+    "Umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida"
+   ],
+   "c": 3,
+   "e": "Prezidentni fuqarolar umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan saylaydi; vakillik organlari qo‘shma majlislarida senatorlar saylanadi.",
+   "asos": "Konstitutsiya 106-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-06",
+   "tur": "test",
+   "q": "Prezident lavozimiga saylangan shaxs vakolat davrida universitetda haq to‘lanadigan professor lavozimini egallab, ma’ruza o‘qishni davom ettirmoqchi. Konstitutsiyaga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin: pedagogik faoliyat taqiqqa kirmaydi",
+    "Mumkin emas: Prezident uchun bunday istisno yo‘q",
+    "Mumkin: Oliy Majlis Senati roziligi olinsa",
+    "Mumkin: Konstitutsiyaviy sudning ijobiy xulosasi olinsa"
+   ],
+   "c": 1,
+   "e": "Prezident o‘z vazifasini bajarib turgan davrda boshqa haq to‘lanadigan lavozimni egallay olmaydi; deputatlar uchun nazarda tutilgan ilmiy, ijodiy va pedagogik faoliyat istisnosi Prezidentga tatbiq etilmaydi.",
+   "asos": "Konstitutsiya 107-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-07",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidentining shaxsi qanday va qonun bilan muhofaza etiladi? (bitta so‘z, «-dir» qo‘shimchasisiz)",
+   "w": "daxlsiz",
+   "len": 7,
+   "e": "Davlat boshlig‘i maqomining kafolati sifatida Prezident shaxsiga nisbatan maxsus huquqiy himoya rejimi o‘rnatilgan.",
+   "asos": "Konstitutsiya 107-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-08",
+   "tur": "sl",
+   "q": "MSK Prezident saylovi natijalarini 2026-yil 30-oktabrda rasmiy e’lon qildi. Saylov kodeksiga ko‘ra saylangan Prezident kechi bilan necha oy ichida qasamyod qilib lavozimga kirishishi kerak?",
+   "v": 2,
+   "mn": 1,
+   "mx": 6,
+   "tol": 0,
+   "e": "Saylangan Prezident natijalar rasmiy e’lon qilingan kundan e’tiboran kechi bilan 2 oy ichida Oliy Majlis palatalarining qo‘shma majlisida qasamyod qiladi.",
+   "asos": "Saylov kodeksi 65-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-09",
+   "tur": "tf",
+   "q": "Yangi saylangan Prezident qasamyod qilguniga qadar amaldagi Prezidentning vakolatlari Senat Raisiga o‘tadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Amaldagi Prezident o‘z vakolatlarini yangi saylangan Prezident lavozimga kirishguniga qadar o‘zi bajaradi; Senat Raisiga vakolat Prezident vazifani bajara olmaydigan holatlardagina o‘tadi.",
+   "asos": "Saylov kodeksi 65-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-10",
+   "tur": "sl",
+   "q": "MSK takroriy ovoz berish kunini tayinlamoqda. Saylov kodeksiga ko‘ra takroriy ovoz berish Prezident saylovi o‘tkazilgan kundan kamida necha kun keyin o‘tkazilishi kerak?",
+   "v": 15,
+   "mn": 5,
+   "mx": 30,
+   "tol": 0,
+   "e": "Takroriy ovoz berish saylov kunidan e’tiboran 1 oy ichida, lekin kamida 15 kun keyin o‘tkaziladigan qilib tayinlanadi.",
+   "asos": "Saylov kodeksi 59-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-11",
+   "tur": "test",
+   "q": "«Taraqqiyot» partiyasining qurultoyi Prezidentlikka nomzod ko‘rsatmoqda. Saylov kodeksiga ko‘ra partiya nomzod ko‘rsatishda qanday qoidaga amal qiladi?",
+   "o": [
+    "2 nomzod ko‘rsatishi mumkin, ikkalasi o‘z a’zosi bo‘lsa",
+    "1 nomzod ko‘rsatadi, u boshqa partiya a’zosi ham bo‘la oladi",
+    "2 nomzod ko‘rsatishi mumkin, biri partiyasiz bo‘lsa",
+    "1 nomzod ko‘rsatadi, u o‘z a’zosi yoki partiyasiz bo‘ladi"
+   ],
+   "c": 3,
+   "e": "Partiyaning yuqori organi Prezidentlikka bitta nomzod ko‘rsatadi va uni o‘z a’zolari orasidan yoki partiyasizlar orasidan tanlaydi.",
+   "asos": "Saylov kodeksi 64-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-12",
+   "tur": "tr",
+   "q": "Prezident saylovining asosiy bosqichlarini to‘g‘ri tartibda joylashtiring (takroriy ovoz berish zarur bo‘lgan holat).",
+   "o": [
+    "Siyosiy partiyalarning yuqori organlari nomzodlar ko‘rsatadi",
+    "Saylovchilar yashirin ovoz berish yo‘li bilan ovoz beradi",
+    "Eng ko‘p ovoz to‘plagan 2 nomzod bo‘yicha takroriy ovoz beriladi",
+    "MSK saylov natijalarini rasmiy ravishda e’lon qiladi",
+    "Saylangan Prezident palatalar qo‘shma majlisida qasamyod qiladi"
+   ],
+   "e": "Nomzodlar ko‘rsatilgach ovoz beriladi, hech kim ko‘pchilik ovoz olmasa takroriy ovoz berish o‘tkaziladi; natijalar e’lon qilingach saylangan shaxs qasamyod qilib lavozimga kirishadi.",
+   "asos": "Saylov kodeksi 64-modda 2-qism; Saylov kodeksi 59-modda 1-qism; Saylov kodeksi 65-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-13",
+   "tur": "test",
+   "q": "Prezident farmoni bilan yangi Ekologiya vazirligi tuzildi. Konstitutsiyaga ko‘ra bu farmon keyinchalik qaysi organning tasdig‘iga kiritiladi?",
+   "o": [
+    "Oliy Majlis Senatining tasdig‘iga",
+    "Qonunchilik palatasining tasdig‘iga",
+    "Palatalar qo‘shma majlisi tasdig‘iga",
+    "Konstitutsiyaviy sudning tasdig‘iga"
+   ],
+   "c": 0,
+   "e": "Vazirliklar va boshqa respublika ijro etuvchi hokimiyat organlarini tuzish va tugatish Prezident vakolati bo‘lib, bu haqdagi farmonlar Senatning mutlaq vakolati doirasida tasdiqlanadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 7-band; Konstitutsiya 95-modda 1-qism 6-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-14",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Sog‘liqni saqlash vaziri lavozimiga nomzod Ergasheva Malikani ma’qullamadi. Qonunga ko‘ra bundan keyingi qadam qanday bo‘ladi?",
+   "o": [
+    "Prezident nomzodni Senat ma’qullasa tayinlaydi",
+    "Prezident ko‘rib chiqish uchun yangi nomzod kiritadi",
+    "Prezident nomzod 3 marta rad etilgach o‘zi tayinlaydi",
+    "Bosh vazir nomzodni vazir vazifasini bajaruvchi qiladi"
+   ],
+   "c": 1,
+   "e": "Hukumat a’zoligiga nomzod rad etilsa, Prezident Qonunchilik palatasiga ko‘rib chiqish va ma’qullash uchun yangi nomzodni kiritadi; nomzod 3 marta rad etilganda tayinlash qoidasi Bosh vazirga taalluqli.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 9-qism; Konstitutsiya 118-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-15",
+   "tur": "test",
+   "q": "Prezident Hisob palatasi raisi lavozimiga Qodirov Shohruhni munosib deb topdi. Konstitutsiyaga ko‘ra Shohruh qanday tartibda lavozimga tayinlanadi?",
+   "o": [
+    "Qonunchilik palatasi ma’qullagach Prezident tayinlaydi",
+    "Senat bilan maslahatlashuvdan so‘ng Prezident tayinlaydi",
+    "Senat ma’qullaganidan keyin Prezident tayinlaydi",
+    "Prezidentning taqdimiga binoan Senat saylaydi"
+   ],
+   "c": 2,
+   "e": "Bosh prokuror va Hisob palatasi raisi Senat ularning nomzodini ma’qullaganidan keyin Prezident tomonidan tayinlanadi; Senat bilan maslahatlashuv Davlat xavfsizlik xizmati raisiga nisbatan qo‘llanadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 11-band; Konstitutsiya 95-modda 1-qism 2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-16",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Davlat xavfsizlik xizmati raisini Prezident Senat uning nomzodini ma’qullaganidan keyin lavozimga tayinlaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu lavozimga tayinlash uchun Senatning ma’qullashi emas, balki Senat bilan maslahatlashuvlar o‘tkazilishi talab etiladi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 12-band; Konstitutsiya 95-modda 1-qism 3-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-17",
+   "tur": "test",
+   "q": "Markaziy bank boshqaruvi raisi lavozimi bo‘shab qoldi. Konstitutsiyaga ko‘ra yangi raisni kim lavozimga tayinlaydi?",
+   "o": [
+    "Senat ma’qullaganidan keyin Prezident tayinlaydi",
+    "Bosh vazir taklifiga binoan Prezident tayinlaydi",
+    "Qonunchilik palatasi ma’qullagach Prezident tayinlaydi",
+    "Prezidentning taqdimiga binoan Senat tayinlaydi"
+   ],
+   "c": 3,
+   "e": "Markaziy bank boshqaruvi raisi nomzodini Prezident taqdim etadi, uni lavozimga tayinlash va lavozimidan ozod etish esa Senatning mutlaq vakolatidir.",
+   "asos": "Konstitutsiya 109-modda 1-qism 13-band; Konstitutsiya 95-modda 1-qism 5-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-18",
+   "tur": "test",
+   "q": "Korrupsiyaga qarshi kurashish agentligi direktori lavozimiga yangi rahbar kerak. Konstitutsiyaga ko‘ra respublika korrupsiyaga qarshi kurashish organining rahbari qanday lavozimga kirishadi?",
+   "o": [
+    "Prezidentning taqdimiga binoan Senat saylaydi",
+    "Senat ma’qullaganidan keyin Prezident tayinlaydi",
+    "Qonunchilik palatasi ma’qullagach Prezident tayinlaydi",
+    "Bosh vazir taqdimiga binoan Prezident tayinlaydi"
+   ],
+   "c": 0,
+   "e": "Respublika korrupsiyaga qarshi kurashish organi va monopoliyaga qarshi organ rahbarlari Prezident taqdim etgan nomzodlar orasidan Senat tomonidan saylanadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 13-band; Konstitutsiya 95-modda 1-qism 1-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-19",
+   "tur": "test",
+   "q": "Farg‘ona viloyat sudi raisi pensiyaga chiqdi. Konstitutsiyaga ko‘ra yangi rais qanday tartibda tayinlanadi?",
+   "o": [
+    "Oliy sud Raisi taqdimiga binoan Senat tayinlaydi",
+    "Prezident taqdimiga binoan Senat saylaydi",
+    "Sudyalar oliy kengashi taqdimiga binoan Prezident",
+    "Adliya vaziri taqdimiga binoan Prezident tayinlaydi"
+   ],
+   "c": 2,
+   "e": "Viloyatlar va Toshkent shahar sudlari raislari va rais o‘rinbosarlarini hamda Harbiy sud raisini Prezident Sudyalar oliy kengashining taqdimiga binoan tayinlaydi va ozod etadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 14-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-20",
+   "tur": "test",
+   "q": "Bosh vazir Samarqand viloyati hokimining ish natijalaridan qoniqmadi. Qonunga ko‘ra Bosh vazir bu borada qanday huquqqa ega?",
+   "o": [
+    "Hokimni o‘z farmoyishi bilan lavozimidan ozod etishga",
+    "Viloyat Kengashiga hokimni ozod etishni topshirishga",
+    "Hokimga nisbatan ishonchsizlik votumi qo‘yishga",
+    "Prezidentga hokimni ozod etish taklifini kiritishga"
+   ],
+   "c": 3,
+   "e": "Viloyat hokimlarini tayinlash va ozod etish Prezident vakolati; Bosh vazir faqat bu haqda Prezidentga takliflar kiritadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 22-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 40-modda 3-qism; Konstitutsiya 109-modda 1-qism 15-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-21",
+   "tur": "tf",
+   "q": "Prezident hokim sha’ni va qadr-qimmatiga dog‘ tushiradigan xatti-harakat sodir etgan tuman hokimini o‘z qarori bilan lavozimidan ozod etishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Tuman va shahar hokimlarini odatda viloyat hokimi tayinlasa ham, Konstitutsiya Prezidentga Konstitutsiya va qonunlarni buzgan yoki hokim sha’niga dog‘ tushirgan hokimni o‘zi ozod etish huquqini bergan.",
+   "asos": "Konstitutsiya 109-modda 1-qism 15-band; Konstitutsiya 124-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-22",
+   "tur": "test",
+   "q": "Bosh vazirning tadbirkorlik subyektlarini tekshirishga doir farmoyishi Prezident farmoniga zid ekani aniqlandi. Qonunga ko‘ra Prezident bu farmoyishga nisbatan qanday vakolatga ega?",
+   "o": [
+    "Bekor qilish uchun Senatga taqdimnoma kiritishga",
+    "Uni o‘zi to‘xtatib turish, bekor qilishga haqli",
+    "Qonunchilik palatasiga bekor qilishni taklif qilishga",
+    "Konstitutsiyaviy sud xulosasi bilan bekor qilishga"
+   ],
+   "c": 1,
+   "e": "Prezident Vazirlar Mahkamasining qarorlari va farmoyishlarini, shuningdek Bosh vazirning farmoyishlarini mustaqil ravishda to‘xtatib turishga va bekor qilishga haqli.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 36-modda 4-qism; Konstitutsiya 109-modda 1-qism 16-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-23",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti Vazirlar Mahkamasi majlislarida raislik qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hukumat majlislarini odatda Bosh vazir o‘tkazsa ham, davlat boshlig‘i ularda raislik qilish huquqiga ega.",
+   "asos": "Konstitutsiya 109-modda 1-qism 16-band; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-24",
+   "tur": "test",
+   "q": "Prezident qonunni e’tirozlari bilan Oliy Majlisga qaytardi. 150 nafar deputatdan 105 tasi, 65 nafar senatordan 42 tasi qonunni avvalgi tahririda ma’qulladi. Prezident qonunni imzolashi shartmi?",
+   "o": [
+    "Shart: Qonunchilik palatasida 2/3 ko‘pchilik to‘plandi",
+    "Shart emas: Senatda 2/3 ko‘pchilik to‘planmadi",
+    "Shart: ikkala palatada ham ko‘pchilik ovoz to‘plandi",
+    "Shart emas: qaror Konstitutsiyaviy sudga o‘tadi"
+   ],
+   "c": 1,
+   "e": "Prezident e’tirozi yengilishi uchun qonun avvalgi tahririda har bir palata a’zolari umumiy sonining kamida 2/3 qismi ovozi bilan ma’qullanishi kerak; 65 nafarning 2/3 qismi 44 nafar bo‘lgani uchun Senatda yetarli ovoz to‘planmagan.",
+   "asos": "Konstitutsiya 99-modda 9-qism, 10-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-25",
+   "tur": "sl",
+   "q": "Prezident e’tirozlari bilan qaytargan qonun avvalgi tahririda har ikki palatada zarur ko‘pchilik ovozi bilan qayta ma’qullandi. Konstitutsiyaga ko‘ra Prezident uni necha kun ichida imzolashi va e’lon qilishi kerak?",
+   "v": 14,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Palatalar Prezident e’tirozini malakali ko‘pchilik bilan yengsa, Prezident qonunni qisqartirilgan muddat — 14 kun ichida imzolashi va e’lon qilishi shart.",
+   "asos": "Konstitutsiya 99-modda 10-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-26",
+   "tur": "test",
+   "q": "Xorijiy jurnalist o‘z mamlakatida ta’qib qilinayotganini aytib, O‘zbekistondan siyosiy boshpana so‘radi. Konstitutsiyaga ko‘ra bu masalani kim hal etadi?",
+   "o": [
+    "O‘zbekiston Respublikasi Ichki ishlar vaziri",
+    "O‘zbekiston Respublikasi Tashqi ishlar vaziri",
+    "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+    "O‘zbekiston Respublikasi Prezidenti"
+   ],
+   "c": 3,
+   "e": "Fuqarolikka va siyosiy boshpana berishga oid masalalarni hal etish davlat boshlig‘ining konstitutsiyaviy vakolati hisoblanadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 22-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-27",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra amnistiya to‘g‘risidagi hujjatni qabul qilish va hukm qilingan shaxslarni afv etish vakolatlari qanday taqsimlangan?",
+   "o": [
+    "Amnistiyani Prezident qabul qiladi, afv etishni Senat amalga oshiradi",
+    "Amnistiyani Senat qabul qiladi, afv etishni Prezident amalga oshiradi",
+    "Amnistiyani Qonunchilik palatasi, afv etishni Oliy sud amalga oshiradi",
+    "Ikkalasini ham Prezident o‘z farmoni bilan amalga oshiradi"
+   ],
+   "c": 1,
+   "e": "Prezident amnistiya to‘g‘risidagi hujjat qabul qilish haqida Senatga taqdimnoma kiritadi va hujjatni Senat qabul qiladi; sud hukm qilgan shaxslarni afv etish esa Prezidentning o‘z vakolatidir.",
+   "asos": "Konstitutsiya 109-modda 1-qism 23-band; Konstitutsiya 95-modda 1-qism 7-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-28",
+   "tur": "test",
+   "q": "Davlat mukofoti — yangi orden ta’sis etish va u bilan fuqarolarni mukofotlash vakolatlari Konstitutsiyaga ko‘ra qanday taqsimlangan?",
+   "o": [
+    "Ta’sis etish – Prezident, mukofotlash – Oliy Majlis palatalari",
+    "Ta’sis etish – Vazirlar Mahkamasi, mukofotlash – Prezident",
+    "Ta’sis etish – Oliy Majlis palatalari, mukofotlash – Prezident",
+    "Ta’sis etish – Prezident, mukofotlash – Vazirlar Mahkamasi"
+   ],
+   "c": 2,
+   "e": "Davlat mukofotlari va unvonlarini ta’sis etish palatalarning birgalikdagi vakolati, ordenlar, medallar va yorliq bilan mukofotlash esa Prezident vakolatidir.",
+   "asos": "Konstitutsiya 93-modda 1-qism 14-band; Konstitutsiya 109-modda 1-qism 21-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-29",
+   "tur": "test",
+   "q": "Konstitutsiyaning amaldagi tahririga ko‘ra Prezident Administratsiyasining huquqiy maqomi, asosiy vazifalari va vakolatlari qanday hujjat bilan belgilanadi?",
+   "o": [
+    "Prezident farmoni bilan belgilanadi",
+    "Prezident qarori bilan belgilanadi",
+    "Senat qarori bilan tasdiqlanadi",
+    "Alohida qonun bilan belgilanadi"
+   ],
+   "c": 3,
+   "e": "Administratsiyani Prezident shakllantirsa va uning Rahbarini tayinlasa-da, uning huquqiy maqomi, vazifalari, ish tartibi va vakolatlari qonun darajasida tartibga solinadi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 24-1-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-30",
+   "tur": "test",
+   "q": "Prezident uzoq muddatli xorijiy safarga ketishi munosabati bilan qonunlarni imzolash vakolatini Bosh vazirga topshiruvchi farmon loyihasi tayyorlandi. Konstitutsiyaga ko‘ra bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Yo‘l qo‘yiladi: Senat roziligi bilan vaqtincha topshirilsa",
+    "Yo‘l qo‘yilmaydi: bunday vakolat Spikerga o‘tadi",
+    "Yo‘l qo‘yiladi: vakolat Senat Raisiga topshirilsa",
+    "Yo‘l qo‘yilmaydi: vakolatni boshqalarga topshirib bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Prezident o‘z vakolatlarini bajarishni davlat organlariga yoki mansabdor shaxslarga topshirishga haqli emas; Senat Raisining vaqtincha vazifani bajarishi faqat Prezident vazifalarini bajara olmaydigan holatlarga tegishli.",
+   "asos": "Konstitutsiya 109-modda 2-qism; Konstitutsiya 112-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-31",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra Oliy Majlis Senati tarqatib yuborilgan taqdirda yangi saylov necha oy mobaynida o‘tkaziladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Palata tarqatib yuborilsa, parlament faoliyati uzilib qolmasligi uchun yangi saylov qisqa muddat — 3 oy mobaynida o‘tkazilishi kerak.",
+   "asos": "Konstitutsiya 111-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-32",
+   "tur": "test",
+   "q": "Prezident og‘ir kasallik sababli o‘z vazifalarini bajara olmaydigan holatga tushdi. Konstitutsiyaga ko‘ra uning vazifa va vakolatlari vaqtincha kimga yuklatiladi?",
+   "o": [
+    "Oliy Majlis Senati Raisiga",
+    "Qonunchilik palatasi Spikeriga",
+    "O‘zbekiston Respublikasi Bosh vaziriga",
+    "Konstitutsiyaviy sud Raisiga"
+   ],
+   "c": 0,
+   "e": "Bunday holatda davlat boshlig‘ining vazifa va vakolatlari vaqtincha Senat Raisiga yuklatiladi va qonunga to‘liq muvofiq Prezident saylovi o‘tkaziladi.",
+   "asos": "Konstitutsiya 112-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-33",
+   "tur": "test",
+   "q": "Vakolat muddati tugashi munosabati bilan iste’foga chiqqan sobiq Prezident Konstitutsiyaga ko‘ra qanday lavozimni egallaydi?",
+   "o": [
+    "Umrbod Qonunchilik palatasi deputati lavozimini",
+    "Konstitutsiyaviy sudning faxriy sudyasi lavozimini",
+    "Xavfsizlik kengashining umrbod a’zosi lavozimini",
+    "Umrbod Oliy Majlis Senatining a’zosi lavozimini"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya muddati tugab iste’foga chiqqan Prezidentga Senatda umrbod a’zolik kafolatini beradi; bu Prezident faoliyatining kafolatlaridan biridir.",
+   "asos": "Konstitutsiya 113-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-34",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra Prezident Senatning nechta a’zosini fan, san’at, adabiyot va boshqa sohalarda alohida xizmat ko‘rsatgan eng obro‘li fuqarolar orasidan tayinlaydi?",
+   "v": 9,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Senatorlarning asosiy qismi hududlardan 4 nafardan saylanadi, 9 nafari esa Prezident tomonidan obro‘li fuqarolar orasidan tayinlanadi.",
+   "asos": "Konstitutsiya 92-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-35",
+   "tur": "test",
+   "q": "Qonunga ko‘ra O‘zbekiston Respublikasi Vazirlar Mahkamasi qanday maqomga ega?",
+   "o": [
+    "Prezident huzuridagi doimiy maslahat-kengash organi",
+    "Ijro etuvchi hokimiyatning hududiy organi",
+    "Oliy Majlisga hisobdor qonun chiqaruvchi organ",
+    "Ijro etuvchi hokimiyatning oliy organi – Hukumat"
+   ],
+   "c": 3,
+   "e": "Vazirlar Mahkamasi O‘zbekiston Respublikasi Hukumati sifatida iqtisodiyot, ijtimoiy va ma’naviy sohalarga rahbarlik qiladigan ijro hokimiyatining eng yuqori bo‘g‘inidir.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-36",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasi O‘zbekiston Respublikasida ijro etuvchi hokimiyatning yagona tizimiga rahbarlik qiladigan qanday organdir? (bitta so‘z)",
+   "w": "kollegial",
+   "len": 9,
+   "e": "Hukumat qarorlari a’zolarning birgalikdagi muhokamasi va ovozi asosida qabul qilinadi, shu sababli qonun uni jamoaviy boshqaruv organi deb belgilaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-37",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra vazirlik tizim ichidagi rahbarlik faoliyatini qanday asosda tashkil etadi? (bitta so‘z)",
+   "w": "yakkaboshchilik",
+   "len": 15,
+   "e": "Vazirlik tegishli sohada yagona davlat siyosatini ishlab chiqadi va amalga oshiradi, tizim ichidagi rahbarlik esa vazirning shaxsiy mas’uliyatiga asoslanadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 4-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-38",
+   "tur": "test",
+   "q": "Hukumat yangi respublika organini tashkil etish taklifini tayyorlamoqda: uning asosiy vazifasi tegishli sohada davlat xizmatlari ko‘rsatish bo‘ladi va u vazirlikning tashkiliy bo‘ysunuvida ishlaydi. Qonunga ko‘ra bu organ qanday turga kiradi?",
+   "o": [
+    "Inspeksiya",
+    "Qo‘mita",
+    "Agentlik",
+    "Vazirlik"
+   ],
+   "c": 2,
+   "e": "Davlat xizmatlari ko‘rsatish va boshqa huquqni qo‘llash vazifalarini asosiy vazifa sifatida bajaruvchi, vazirlik bo‘ysunuvidagi organ agentlik deb ataladi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 4-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-39",
+   "tur": "tf",
+   "q": "Respublika ijro etuvchi hokimiyat organlarining ro‘yxati Vazirlar Mahkamasi tomonidan tasdiqlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu ro‘yxatni davlat boshlig‘i tasdiqlaydi; organlarni tuzish va tugatish ham Prezident farmoniga asosan amalga oshiriladi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 4-modda 7-qism, 8-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-40",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagilardan qaysi biri Vazirlar Mahkamasi faoliyatining asosiy prinsiplari qatorida nomlangan?",
+   "o": [
+    "Demokratik markazlashuv va idoraviy mustaqillik",
+    "Hokimiyat tarmoqlarining bo‘linishi va hamkorligi",
+    "Ijro organlarining Oliy Majlis Senatiga bo‘ysunishi",
+    "Hukumat a’zolarining partiyaviy mutanosibligi"
+   ],
+   "c": 1,
+   "e": "Qonun Konstitutsiya va qonunlar ustunligi, inson huquqlarini ta’minlash, hokimiyat tarmoqlarining bo‘linishi va hamkorligi hamda ochiqlik va shaffoflikni boshqa asosiy prinsiplar qatorida belgilaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 5-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-41",
+   "tur": "test",
+   "q": "Talaba Usmonova Lola hukumat tarkibi haqida ma’lumot tayyorlamoqda. Konstitutsiyaga ko‘ra quyidagilardan qaysi biri Vazirlar Mahkamasi tarkibiga o‘z lavozimi bo‘yicha kiradi?",
+   "o": [
+    "Toshkent shahar xalq deputatlari Kengashining raisi",
+    "Prezident Administratsiyasining Rahbari",
+    "Markaziy bank boshqaruvining raisi",
+    "Qoraqalpog‘iston Respublikasi hukumati boshlig‘i"
+   ],
+   "c": 3,
+   "e": "Hukumat Bosh vazir, uning o‘rinbosarlari va vazirlardan iborat bo‘lib, Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i unga o‘z lavozimi bo‘yicha kiradi.",
+   "asos": "Konstitutsiya 114-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-42",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasi o‘z faoliyatini qanday doirada amalga oshiradi?",
+   "o": [
+    "Prezident belgilaydigan ijro hokimiyati yo‘nalishlari doirasida",
+    "Qonunchilik palatasi belgilaydigan asosiy yo‘nalishlar doirasida",
+    "Bosh vazir tasdiqlaydigan yillik harakat rejasi doirasida",
+    "Senat qarorlarida belgilangan ustuvor yo‘nalishlar doirasida"
+   ],
+   "c": 0,
+   "e": "Hukumat ijro etuvchi hokimiyat faoliyatining Prezident tomonidan belgilanadigan asosiy yo‘nalishlari doirasida ish olib boradi.",
+   "asos": "Konstitutsiya 114-modda 2-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-43",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagilardan qaysi biri Vazirlar Mahkamasining vakolatiga kiradi?",
+   "o": [
+    "Soliqlar va boshqa majburiy to‘lovlarni joriy qilish",
+    "Davlat qarzining eng yuqori miqdorini belgilash",
+    "Aholini ijtimoiy himoyalash tizimi ishini ta’minlash",
+    "Davlat mukofotlari va unvonlarini ta’sis etish"
+   ],
+   "c": 2,
+   "e": "Aholini, shu jumladan nogironligi bo‘lgan shaxslarni ijtimoiy himoya qilish tizimining samarali faoliyatini ta’minlash hukumat vakolati; qolganlari Oliy Majlis palatalarining birgalikdagi vakolatlaridir.",
+   "asos": "Konstitutsiya 115-modda 1-qism 3-band; Konstitutsiya 93-modda 1-qism 10-band, 11-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-44",
+   "tur": "test",
+   "q": "Qonunchilik palatasiga navbatdagi saylovdan so‘ng yangi tarkibdagi Oliy Majlis ish boshladi. Konstitutsiyaga ko‘ra amaldagi Vazirlar Mahkamasining holati qanday bo‘ladi?",
+   "o": [
+    "Vakolatini soqit qiladi, lekin yangi tarkib tuzilguncha ishlab turadi",
+    "Vakolatini saqlaydi, chunki hukumat Prezident vakolati muddatiga tuziladi",
+    "Vakolatini soqit qiladi va faoliyatini shu kundan to‘xtatadi",
+    "Vakolatini saqlaydi, chunki uni palata qayta ma’qullashi shart emas"
+   ],
+   "c": 0,
+   "e": "Amaldagi hukumat yangi saylangan Oliy Majlis oldida vakolatlarini zimmasidan soqit qiladi, biroq yangi tarkib shakllantirilguniga qadar Prezident qaroriga muvofiq faoliyatini davom ettiradi.",
+   "asos": "Konstitutsiya 116-modda 3-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 15-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-45",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasi o‘z faoliyatida faqat Prezident oldida javobgardir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Hukumat o‘z faoliyatida ham Oliy Majlis, ham Prezident oldida javobgar bo‘lib, bu ikki tomonlama javobgarlik hokimiyatlar muvozanatini ta’minlaydi.",
+   "asos": "Konstitutsiya 116-modda 2-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-46",
+   "tur": "test",
+   "q": "Yangi saylangan Oliy Majlis palatalarining mansabdor shaxslari 2027-yil 20-yanvarda saylandi va organlari shakllandi. Konstitutsiyaga ko‘ra Bosh vazir nomzodi qachongacha va qanday tartibda Qonunchilik palatasiga taqdim etiladi?",
+   "o": [
+    "1 oy ichida, barcha fraksiyalar bilan maslahatlashuvdan so‘ng",
+    "15 kun ichida, Senat Kengashi bilan maslahatlashuvdan so‘ng",
+    "1 oy ichida, Konstitutsiyaviy sud xulosasi olinganidan so‘ng",
+    "15 kun ichida, yetakchi fraksiya bilan maslahatlashuvdan so‘ng"
+   ],
+   "c": 0,
+   "e": "Prezident Bosh vazir nomzodini palatalar mansabdor shaxslari saylanib, organlari shakllangandan so‘ng 1 oy ichida, barcha siyosiy partiyalar fraksiyalari bilan maslahatlashuvlar o‘tkazgach taqdim etadi.",
+   "asos": "Konstitutsiya 118-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-47",
+   "tur": "sl",
+   "q": "Prezident Bosh vazir nomzodi bo‘yicha taqdimnomani Qonunchilik palatasiga kiritdi. Konstitutsiyaga ko‘ra palata nomzodni taqdimnoma kiritilgan kundan e’tiboran necha kun ichida ko‘rib chiqadi?",
+   "v": 10,
+   "mn": 3,
+   "mx": 30,
+   "tol": 0,
+   "e": "Hukumat rahbarini tayinlash cho‘zilib ketmasligi uchun Qonunchilik palatasi nomzodni 10 kun ichida ko‘rib chiqishi kerak.",
+   "asos": "Konstitutsiya 118-modda 2-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-48",
+   "tur": "test",
+   "q": "Qonunchilik palatasi 150 deputatdan iborat. Bosh vazir nomzodi ovozga qo‘yilganda majlisda 120 deputat qatnashdi, ulardan 70 nafari «yoqlab» ovoz berdi. Nomzod ma’qullanganmi?",
+   "o": [
+    "Ma’qullangan: majlis ishtirokchilarining yarmidan ko‘pi yoqladi",
+    "Ma’qullanmagan: umumiy sonning yarmidan ko‘pi uni yoqlamadi",
+    "Ma’qullangan: majlisda kvorum bor va nisbiy ko‘pchilik yoqladi",
+    "Ma’qullanmagan: umumiy sonning 2/3 qismi yoqlashi kerak edi"
+   ],
+   "c": 1,
+   "e": "Nomzod deputatlar umumiy sonining yarmidan ko‘pi, ya’ni kamida 76 nafar deputat yoqlagan taqdirda ma’qullanadi; majlis ishtirokchilari soni hisobga asos bo‘lmaydi.",
+   "asos": "Konstitutsiya 118-modda 4-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-49",
+   "tur": "test",
+   "q": "Iqtisodiyot va moliya vaziri lavozimiga nomzod Abdullayev Otabek Qonunchilik palatasida ko‘rib chiqilmoqda. Qonunga ko‘ra u palataga nimani taqdim etadi?",
+   "o": [
+    "Vazirlikning 5 yillik strategiyasi va xarajatlar smetasini",
+    "Hukumatning uzoq istiqbolga mo‘ljallangan harakat dasturini",
+    "Harakatlar rejasini va korrupsiyaga qarshi kurashish rejasini",
+    "Partiya fraksiyasining tavsiyanomasini va saylovoldi dasturini"
+   ],
+   "c": 2,
+   "e": "Hukumat a’zoligiga nomzod hukumat harakat dasturi bilan bog‘liq maqsadli ko‘rsatkichlarga erishish choralarini nazarda tutuvchi harakatlar rejasini hamda korrupsiyaga qarshi kurashish rejasini taqdim etadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 8-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-50",
+   "tur": "tr",
+   "q": "Vazirlar Mahkamasi a’zosini lavozimga tayinlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident nomzodni Qonunchilik palatasiga taqdim etadi",
+    "Mas’ul qo‘mita va partiya fraksiyalari nomzodni dastlabki ko‘rib chiqadi",
+    "Qonunchilik palatasi majlisida nomzod ko‘rib chiqiladi va ma’qullanadi",
+    "Prezident nomzodni lavozimga tayinlaydi",
+    "Vazir o‘z vazifalarini bajarishga kirishadi"
+   ],
+   "e": "Nomzod Prezident taqdimiga binoan avval qo‘mita va fraksiyalarda, so‘ng palata majlisida ko‘riladi; ma’qullangach Prezident uni tayinlaydi va shundan keyin u vazifasiga kirishadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 6-qism, 7-qism, 10-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-51",
+   "tur": "tf",
+   "q": "Prezident Vazirlar Mahkamasining amaldagi tarkibini Qonunchilik palatasining roziligini olmasdan o‘z tashabbusi bilan iste’foga chiqarishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davlat boshlig‘i Bosh vazirni, hukumatning amaldagi tarkibini yoki uning alohida a’zosini o‘z tashabbusi bilan iste’foga chiqarish huquqiga ega.",
+   "asos": "Konstitutsiya 118-modda 7-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 11-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-52",
+   "tur": "test",
+   "q": "Bosh vazir bilan Qonunchilik palatasi o‘rtasidagi ziddiyatlar doimiy tus oldi. 150 deputatdan 45 nafari ishonchsizlik votumi masalasini muhokamaga kiritish taklifini imzoladi. Bu taklif yetarlimi?",
+   "o": [
+    "Yetarli: kamida 30 deputat imzosi talab etiladi",
+    "Yetarli emas: kamida 100 deputat imzosi talab etiladi",
+    "Yetarli: fraksiya rahbarlarining imzosi bilan kifoya",
+    "Yetarli emas: kamida 50 deputat imzosi talab etiladi"
+   ],
+   "c": 3,
+   "e": "Ishonchsizlik votumi masalasi deputatlar umumiy sonining kamida 1/3 qismi, ya’ni 150 deputatdan kamida 50 nafari rasman kiritgan taklif bo‘yicha muhokamaga qo‘yiladi.",
+   "asos": "Konstitutsiya 119-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 12-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-53",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Bosh vazirga nisbatan ishonchsizlik votumi bildirdi. Konstitutsiyaga ko‘ra bu qanday oqibatga olib keladi?",
+   "o": [
+    "Bosh vazir ozod etiladi, hukumat to‘liq tarkibda iste’foga chiqadi",
+    "Bosh vazir ozod etiladi, vazirlar esa lavozimlarida qolaveradi",
+    "Prezident Qonunchilik palatasini tarqatib yuborishga majbur bo‘ladi",
+    "Bosh vazir votum ustidan Konstitutsiyaviy sudga shikoyat qiladi"
+   ],
+   "c": 0,
+   "e": "Votum qabul qilinsa, Prezident Bosh vazirni lavozimidan ozod etish to‘g‘risida qaror qabul qiladi va Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga iste’foga chiqadi.",
+   "asos": "Konstitutsiya 119-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-54",
+   "tur": "tr",
+   "q": "Bosh vazirga nisbatan ishonchsizlik votumi bildirish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Bosh vazir va Qonunchilik palatasi o‘rtasidagi ziddiyatlar doimiy tus oladi",
+    "Deputatlar guruhi Prezident nomiga rasman taklif kiritadi",
+    "Votum masalasi Qonunchilik palatasining muhokamasiga kiritiladi",
+    "Palata deputatlarining malakali ko‘pchiligi votumni yoqlab ovoz beradi",
+    "Prezident Bosh vazirni lavozimidan ozod etish to‘g‘risida qaror qabul qiladi"
+   ],
+   "e": "Votum jarayoni ziddiyatlarning doimiy tus olishi va deputatlar taklifi bilan boshlanadi, palata muhokamasi va ovoz berishdan o‘tadi hamda Prezident qarori bilan yakunlanadi.",
+   "asos": "Konstitutsiya 119-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-55",
+   "tur": "test",
+   "q": "Qonunchilik palatasidagi yetakchi fraksiyalar Bosh vazirni lavozimidan ozod etish tashabbusi bilan chiqdi va Prezident masalani palatada ovozga qo‘ydi. Qonunga ko‘ra tashabbus qanday ovoz olsa, Prezident Bosh vazirni ozod etadi?",
+   "o": [
+    "Deputatlar umumiy sonining yarmidan ko‘prog‘i",
+    "Majlisda qatnashgan deputatlarning kamida 2/3 qismi",
+    "Deputatlar umumiy sonining 2/3 qismidan ko‘prog‘i",
+    "Deputatlar umumiy sonining kamida 1/3 qismi"
+   ],
+   "c": 2,
+   "e": "Fraksiyalar tashabbusi bo‘yicha Bosh vazirni ozod etish uchun tashabbus ovozga qo‘yilganda deputatlar umumiy sonining 2/3 qismidan ko‘prog‘ining ovozini olishi kerak.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 8-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-56",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagi holatlardan qaysi biri Bosh vazirni Prezident tomonidan lavozimidan ozod etish asoslari qatorida nazarda tutilgan?",
+   "o": [
+    "Hukumat bir necha bor qonunlarga zid qarorlar qabul qilgani",
+    "Senat hukumatning yillik ma’ruzasini qoniqarsiz deb topgani",
+    "Bosh vazir o‘rinbosari intizomiy javobgarlikka tortilgani",
+    "Hisob palatasi budjet ijrosida kamchiliklar aniqlagani"
+   ],
+   "c": 0,
+   "e": "Hukumat tomonidan bir necha bor Konstitutsiya va qonunlarga, Prezident hujjatlariga zid qarorlar qabul qilinishi Bosh vazirni ozod etish asoslaridan biridir.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 8-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-57",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasi mamlakat ijtimoiy-iqtisodiy hayotining eng muhim masalalari yuzasidan har yilgi ma’ruzalarni qaysi organga taqdim etadi?",
+   "o": [
+    "Oliy Majlis Senatiga",
+    "Qonunchilik palatasiga",
+    "Palatalar qo‘shma majlisiga",
+    "Prezident Administratsiyasiga"
+   ],
+   "c": 1,
+   "e": "Hukumatning har yilgi ma’ruzasini eshitish Qonunchilik palatasining mutlaq vakolati bo‘lib, bu parlament nazoratining shakllaridan biridir.",
+   "asos": "Konstitutsiya 115-modda 1-qism 11-band; Konstitutsiya 94-modda 1-qism 6-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-58",
+   "tur": "test",
+   "q": "Bosh vazir hukumat a’zolari bilan birgalikda Prezident Murojaatnomasidan kelib chiqadigan yillik davlat dasturi bajarilishi borasida hisobot tayyorlamoqda. Qonunga ko‘ra bunday hisobot qay tarzda taqdim etiladi?",
+   "o": [
+    "Har chorakda Oliy Majlis Qonunchilik palatasiga",
+    "Har yarim yilda Oliy Majlis Senatiga",
+    "Har yarim yilda Qonunchilik palatasiga",
+    "Har chorakda Oliy Majlis Senatiga"
+   ],
+   "c": 2,
+   "e": "Bosh vazir hukumat a’zolari bilan birgalikda har yarim yilda Qonunchilik palatasiga tegishli yilga mo‘ljallangan davlat dasturi bajarilishining borishi to‘g‘risida hisobot beradi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 22-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-59",
+   "tur": "yoz",
+   "q": "Hukumat a’zolarining Qonunchilik palatasi majlisida deputatlar savollariga javob taqdim etishi qonunda «Hukumat ___» deb nomlanadi. Bo‘sh joyga qaysi so‘z qo‘yiladi?",
+   "w": "soati",
+   "len": 5,
+   "e": "Bu shakl deputatlarga hukumat a’zolaridan bevosita majlisda javob olish imkonini beruvchi parlament nazorati vositasidir.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-60",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagilardan qaysi biri Vazirlar Mahkamasi majlislarida doimiy ishtirok etuvchi emas, balki zarurat bo‘lganda majlisga taklif etilishi mumkin bo‘lgan shaxs?",
+   "o": [
+    "Bosh vazirning o‘rinbosari",
+    "Qonunchilik palatasi Spikeri",
+    "Bosh vazirning maslahatchisi",
+    "Qoraqalpog‘iston hukumati boshlig‘i"
+   ],
+   "c": 1,
+   "e": "Bosh vazir o‘rinbosarlari, maslahatchisi, vazirlar va Qoraqalpog‘iston hukumati boshlig‘i majlislarda ishtirok etadi; Spiker, Senat Raisi, sudlar raislari va Bosh prokuror esa zarurat bo‘lganda taklif etilishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 29-modda 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-61",
+   "tur": "test",
+   "q": "Bosh vazir kotibiyati hukumat majlislari uchun 4 ta masalani tayyorlamoqda. Qonunga ko‘ra ulardan qaysi biri faqat Vazirlar Mahkamasining majlisida ko‘rib chiqiladi?",
+   "o": [
+    "Prezident topshiriqlari ijrosini tashkil etish masalalari",
+    "Soliq stavkalarini o‘zgartirish to‘g‘risidagi takliflar",
+    "Qonunchilik tashabbusi tartibida kiritiladigan loyiha",
+    "Murojaatlarni ko‘rib chiqish holatini o‘rganish yakunlari"
+   ],
+   "c": 1,
+   "e": "Budjet, boshqaruv tuzilmasi, davlat qarzi chegaralari, soliq va boshqa majburiy to‘lovlar stavkalari kabi masalalar hukumatning to‘liq tarkibdagi majlisida hal etilishi shart.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 30-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-62",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra Bosh vazir, uning o‘rinbosarlari va maslahatchisi, vazirlar hamda Qoraqalpog‘iston Vazirlar Kengashi raisidan iborat hukumatning doimiy faoliyat ko‘rsatuvchi organi qanday ataladi? (bitta so‘z)",
+   "w": "Rayosat",
+   "len": 7,
+   "e": "Hukumatning joriy masalalarini muntazam hal etish uchun uning tarkibida doimiy ishlovchi organ tuzilgan bo‘lib, u har haftada majlis o‘tkazadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 33-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-63",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasining qarorlarini kim imzolaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Prezidenti",
+    "Bosh vazir kotibiyatining rahbari",
+    "O‘zbekiston Respublikasi Bosh vaziri",
+    "O‘zbekiston Respublikasi adliya vaziri"
+   ],
+   "c": 2,
+   "e": "Hukumat majlislarida raislik qilish va uning qarorlarini imzolash Bosh vazirning konstitutsiyaviy vakolatidir.",
+   "asos": "Konstitutsiya 117-modda 2-band; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 36-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-64",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasining talabalar stipendiyasini oshirishga doir normativ-huquqiy tusdagi qarori 2027-yil 5-martda imzolanib, 10-martda rasmiy e’lon qilindi; qarorda kuchga kirish sanasi ko‘rsatilmagan. Qaror qachondan kuchga kiradi?",
+   "o": [
+    "2027-yil 5-martdan",
+    "2027-yil 11-martdan",
+    "2027-yil 10-martdan",
+    "2027-yil 20-martdan"
+   ],
+   "c": 2,
+   "e": "Hukumatning normativ-huquqiy tusdagi qarorlari, agar ularda kechroq muddat ko‘rsatilmagan bo‘lsa, rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 37-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-65",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasining tezkor va boshqa joriy masalalar bo‘yicha hujjatlari qanday shaklda qabul qilinadi?",
+   "o": [
+    "Qaror shaklida",
+    "Buyruq shaklida",
+    "Bayonnoma shaklida",
+    "Farmoyish shaklida"
+   ],
+   "c": 3,
+   "e": "Normativ-huquqiy tusdagi hujjatlar qarorlar shaklida, tezkor va joriy masalalar bo‘yicha hujjatlar esa boshqa shaklda qabul qilinib, odatda imzolangan kundan kuchga kiradi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 38-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-66",
+   "tur": "test",
+   "q": "Toshkent viloyati hokimining 2 ta qarori qonunchilikka zid deb topildi: biri bozorlarning ish vaqtini cheklagan, ikkinchisi «Baraka Savdo» MChJga yer uchastkasiga huquq bergan. Qonunga ko‘ra Vazirlar Mahkamasi ularni bekor qila oladimi?",
+   "o": [
+    "Yer qarorini bekor qila oladi, bozor qarorini bekor qila olmaydi",
+    "Har ikkala qarorni ham o‘z qarori bilan bekor qilishga haqli",
+    "Bozor qarorini bekor qila oladi, yer qarorini bekor qila olmaydi",
+    "Har ikkala qarorni bekor qilish uchun sudga murojaat qiladi"
+   ],
+   "c": 2,
+   "e": "Hukumat viloyat hokimlarining qonunchilikka zid qarorlarini to‘xtatib turishi va bekor qilishi mumkin, biroq yer uchastkasiga bo‘lgan huquq yoki xususiy mulk huquqi vujudga kelishiga asos bo‘lgan qarorlar bundan mustasno.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 44-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-67",
+   "tur": "tf",
+   "q": "Vazirlar Mahkamasi Qoraqalpog‘iston Respublikasi Vazirlar Kengashining O‘zbekiston Respublikasi qonunlariga zid qarorini o‘zi bekor qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun hukumatga bunday qarorlarning ijrosini o‘z vakolatlari doirasida to‘xtatib turish huquqini beradi, bekor qilish huquqini emas.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 43-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-68",
+   "tur": "test",
+   "q": "Konstitutsiyaviy sud hukumat qarorining Konstitutsiyaga muvofiqligini tekshirmoqda. Qonunga ko‘ra sud majlisida hukumat tomonidan kim ishtirok etishi mumkin?",
+   "o": [
+    "Bosh vazir va O‘zbekiston Respublikasi adliya vaziri",
+    "Prezident Administratsiyasi rahbari va adliya vaziri",
+    "Bosh vazir o‘rinbosari va Oliy sud raisining o‘rinbosari",
+    "Bosh prokuror va O‘zbekiston Respublikasi adliya vaziri"
+   ],
+   "c": 0,
+   "e": "Hukumatning sud hokimiyati bilan hamkorligi doirasida Konstitutsiyaviy sud majlisida Bosh vazir va adliya vaziri ishtirok etishi mumkinligi qonunda belgilangan.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 41-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-69",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi «Turizm to‘g‘risida»gi yangi qonun loyihasini ishlab chiqdi. Qonunga ko‘ra hukumat qonunchilik tashabbusi huquqini qanday amalga oshiradi?",
+   "o": [
+    "Qonun loyihasini Qonunchilik palatasiga kiritish orqali",
+    "Qonun loyihasini Oliy Majlisning Senatiga kiritish orqali",
+    "Qonunchilik taklifini Prezidentga kiritish orqali",
+    "Loyihani palatalar qo‘shma majlisiga kiritish orqali"
+   ],
+   "c": 0,
+   "e": "Hukumat qonunchilik tashabbusi huquqi subyekti bo‘lib, bu huquqni loyihani quyi palataga kiritish orqali amalga oshiradi va uni ko‘rib chiqishda ishtirok etish uchun o‘z vakillarini tayinlaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 21-modda 1-qism, 2-qism; Konstitutsiya 98-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-70",
+   "tur": "test",
+   "q": "Bosh vazirga iqtisodiy islohotlar bo‘yicha maslahatchi lavozimi uchun nomzod tanlandi. Qonunga ko‘ra Bosh vazir maslahatchisini kim lavozimga tayinlaydi?",
+   "o": [
+    "Bosh vazir tomonidan tayinlanadi",
+    "Prezident tomonidan tayinlanadi",
+    "Vazirlar Mahkamasi qarori bilan tayinlanadi",
+    "Qonunchilik palatasi ma’qullagach tayinlanadi"
+   ],
+   "c": 1,
+   "e": "Bosh vazir maslahatchisi davlat boshlig‘i tomonidan lavozimga tayinlanadi va lavozimidan ozod etiladi, uning funksional vazifalarini esa hukumat belgilaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 24-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-71",
+   "tur": "test",
+   "q": "Statistika agentligi direktori Sharipov Akmal raqamli transformatsiya yo‘nalishi bo‘yicha o‘ziga maslahatchi olmoqchi. Qonunga ko‘ra bunday maslahatchini kim lavozimga tayinlaydi?",
+   "o": [
+    "Agentlik direktorining o‘zi",
+    "Vazirlar Mahkamasi qarori bilan",
+    "Prezident belgilagan tartibda",
+    "Bosh vazirning farmoyishi bilan"
+   ],
+   "c": 0,
+   "e": "Respublika ijro etuvchi hokimiyat organlari rahbarlarining alohida yo‘nalishlar bo‘yicha maslahatchilarini shu organlar rahbarlari o‘zlari tayinlaydi va ozod etadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 9-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-72",
+   "tur": "test",
+   "q": "Qonunga ko‘ra respublika ijro etuvchi hokimiyat organlari rahbarlari o‘rinbosarlarining soni kim tomonidan belgilanadi?",
+   "o": [
+    "Vazirlar Mahkamasi tomonidan",
+    "Shu organ rahbarining o‘zi tomonidan",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "Qonunchilik palatasi tomonidan"
+   ],
+   "c": 2,
+   "e": "Respublika ijro etuvchi hokimiyat organlarining tashkiliy tuzilmasi, shtat birliklari va rahbar o‘rinbosarlarining soni hamda faoliyat yo‘nalishlarini davlat boshlig‘i belgilaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-73",
+   "tur": "test",
+   "q": "Agentlik direktori Po‘latova Shahnoza universitetda haq evaziga dars berishni va xususiy konsalting firmasida maslahatchi bo‘lib ishlashni rejalashtirdi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Ikkalasi ham mumkin emas, rahbar boshqa ish bilan band bo‘lmaydi",
+    "Firmada ishlashi mumkin, haq evaziga dars berishi mumkin emas",
+    "Ikkalasi ham mumkin, agar asosiy ishiga zarar yetkazmasa",
+    "Dars berishi mumkin, firmada haq evaziga ishlashi mumkin emas"
+   ],
+   "c": 3,
+   "e": "Respublika ijro etuvchi hokimiyat organlarining rahbarlari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullana olmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 14-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-74",
+   "tur": "test",
+   "q": "Bosh vazir xorijga rasmiy safarga ketdi. Qonunga ko‘ra uning yo‘qligida Bosh vazir vazifasini kim bajarib turadi?",
+   "o": [
+    "Bosh vazir o‘rinbosarlaridan biri",
+    "Qonunchilik palatasi Spikeri",
+    "Bosh vazir kotibiyatining rahbari",
+    "Bosh vazirning maslahatchisi"
+   ],
+   "c": 0,
+   "e": "Hukumat rahbari yo‘qligida uning vazifasini Bosh vazir o‘rinbosarlaridan biri bajarib turadi, bu hukumat ishining uzluksizligini ta’minlaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 22-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-75",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Bosh vazir o‘rinbosarlari o‘rtasida vazifalar qanday taqsimlanadi?",
+   "o": [
+    "Bosh vazir Prezident bilan kelishilgan holda taqsimlaydi",
+    "Prezident Bosh vazirning taklifiga binoan taqsimlaydi",
+    "Bosh vazir Qonunchilik palatasi bilan kelishib taqsimlaydi",
+    "Hukumat majlisida ko‘pchilik ovoz bilan taqsimlanadi"
+   ],
+   "c": 0,
+   "e": "O‘rinbosarlar o‘rtasida vazifalarni taqsimlash Bosh vazirning vakolati bo‘lib, u buni davlat boshlig‘i bilan kelishilgan holda amalga oshiradi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 22-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-76",
+   "tur": "tf",
+   "q": "Namangan viloyati hokimi xorijiy safarda bo‘lgani sababli uning birinchi o‘rinbosari Vazirlar Mahkamasiga ko‘rib chiqish uchun masala kiritdi. Qonunga ko‘ra viloyat hokimining birinchi o‘rinbosari istisno hollarda bunga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hukumatga masala kiritish huquqi viloyatlar va Toshkent shahar hokimlariga, istisno hollarda esa ularning birinchi o‘rinbosarlariga ham berilgan.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 27-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-77",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasi huzurida qaysi organning Doimiy vakolatxonasi faoliyat ko‘rsatadi?",
+   "o": [
+    "Toshkent shahar xalq deputatlari Kengashining",
+    "Qoraqalpog‘iston Respublikasi Vazirlar Kengashining",
+    "Prezident huzuridagi Xavfsizlik kengashi apparatining",
+    "Oliy Majlis Qonunchilik palatasining"
+   ],
+   "c": 1,
+   "e": "Hukumatning Qoraqalpog‘iston Respublikasi hukumati bilan hamkorligini ta’minlash uchun uning huzurida maxsus vakolatxona mavjud bo‘lishi qonunda belgilangan.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 43-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-78",
+   "tur": "test",
+   "q": "Hukumatning rasmiy veb-saytida yangi qarorlar haqidagi axborot 2 hafta yangilanmadi. Qonunga ko‘ra saytga axborot joylashtirish va uni yangilab turish kimning zimmasida?",
+   "o": [
+    "Bosh vazir kotibiyati rahbarining",
+    "Bosh vazirning matbuot xizmatining",
+    "Axborot texnologiyalari vazirligining",
+    "Prezident Administratsiyasining"
+   ],
+   "c": 1,
+   "e": "Hukumat faoliyati ochiqligini ta’minlash doirasida uning rasmiy veb-saytiga axborot joylashtirish va yangilab turish Bosh vazirning matbuot xizmati tomonidan amalga oshiriladi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 47-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-79",
+   "tur": "test",
+   "q": "Surxondaryo viloyati hokimligi devoni o‘z xodimlari sonini ko‘paytirmoqchi. Qonunga ko‘ra mahalliy ijro etuvchi hokimiyat devonlari xodimlarining cheklangan sonini kim belgilaydi?",
+   "o": [
+    "Viloyat hokimining o‘zi belgilaydi",
+    "Viloyat Kengashi tasdiqlaydi",
+    "Vazirlar Mahkamasi belgilaydi",
+    "Prezident Administratsiyasi belgilaydi"
+   ],
+   "c": 2,
+   "e": "Hukumat hududlarni rivojlantirishning asosiy ko‘rsatkichlarini tasdiqlaydi, mahalliy ijro etuvchi hokimiyat devonlari xodimlarining cheklangan sonini va namunaviy tuzilmasini belgilaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 44-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-80",
+   "tur": "test",
+   "q": "O‘zbekiston va xorijiy davlat o‘rtasida ikki tomonlama hamkorlik bo‘yicha hukumatlararo komissiya tuzildi. Qonunga ko‘ra bunday komissiyalar faoliyati tashkil etilishini kim ta’minlaydi?",
+   "o": [
+    "Oliy Majlis Senati",
+    "Tashqi ishlar vazirligi",
+    "Vazirlar Mahkamasi",
+    "Prezident Administratsiyasi"
+   ],
+   "c": 2,
+   "e": "Tashqi siyosatni amalga oshirish va xalqaro munosabatlarni rivojlantirish sohasida hukumat ikki tomonlama hamkorlik bo‘yicha hukumatlararo komissiyalar faoliyatini tashkil etishni ta’minlaydi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 16-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-12-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Xorazm viloyatining Urganch shahrida yashovchi Jumaniyozova Feruza vazir lavozimiga tayinlandi va Toshkentga ishlash uchun keldi. Feruzaning Toshkent shahrida uy-joyi yo‘q, shu sababli u lavozimda ishlab turgan davr uchun xizmat uy-joyi berishni so‘rab ariza yozdi. Bosh vazir kotibiyatining xo‘jalik bo‘limi mudiri Yo‘ldoshev Ilhom arizani «xizmat uy-joyi faqat Bosh vazir o‘rinbosarlariga beriladi» degan izoh bilan qaytardi. Ilhom bundan tashqari, Feruzaga «vazirlar uchun yillik ta’til haq to‘lanmasdan beriladi» deb ma’lum qildi. Feruza bu javoblarning qonuniyligini aniqlashni so‘rab vazirlik yuristiga murojaat qildi.",
+   "savollar": [
+    "Feruza xizmat uy-joyi olishga haqlimi va u qaysi muddatga beriladi?",
+    "Bo‘lim mudirining ta’til haqidagi ma’lumoti to‘g‘rimi?"
+   ],
+   "irac": {
+    "muammo": "Boshqa hududdan taklif qilingan va Toshkentda uy-joyi bo‘lmagan hukumat a’zosiga xizmat uy-joyi va haq to‘lanadigan yillik ta’til berilishi qonunda kafolatlanganmi?",
+    "norma": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonunning 49-moddasi 1-qismiga ko‘ra hukumat a’zolariga haq to‘lanadigan yillik ta’tillar beriladi; 2-qismiga ko‘ra ishlash uchun boshqa hududlardan taklif qilingan hamda Toshkent shahrida uy-joyga ega bo‘lmagan hukumat a’zolariga zaruratga ko‘ra ularning arizasiga binoan lavozimda bo‘lish vaqtida xizmat uy-joyi beriladi.",
+    "tahlil": "Feruza hukumat a’zosi, u Xorazmdan ishlash uchun taklif qilingan va Toshkentda uy-joyi yo‘q; ariza ham berilgan. Demak, qonundagi barcha shartlar mavjud, mudirning kafolatni faqat Bosh vazir o‘rinbosarlari bilan cheklashi qonunga asoslanmagan. Ta’til masalasida qonun hukumat a’zolariga haq to‘lanadigan yillik ta’til kafolatini beradi, mudirning gapi bunga zid.",
+    "xulosa": "1) Ha, Feruza arizasiga binoan xizmat uy-joyi olishga haqli; u lavozimda bo‘lish vaqtiga beriladi. 2) Yo‘q, hukumat a’zolariga haq to‘lanadigan yillik ta’til beriladi; mudirning ikkala javobi ham asossiz."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Uy-joy va ta’til kafolatlari masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "49-moddaning 1-qismi va 2-qismi to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir shart (taklif qilinganlik, uy-joy yo‘qligi, ariza) faktlar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 49-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-12-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Senat a’zosi Allanazarov Ajiniyaz Orolbo‘yi tumanlarida ichimlik suvi ta’minoti yomonlashgani yuzasidan Suv xo‘jaligi vaziri Rahmonov Jamshidga senator so‘rovini yubordi. Belgilangan muddat o‘tsa ham javob kelmadi, vazirlik matbuot kotibi esa «vazir Senat oldida hisobdor emas, uni Qonunchilik palatasi ma’qullagan» deb bayonot berdi. Shu davrda Qonunchilik palatasining bir guruh deputatlari Orolbo‘yi masalasi bo‘yicha Bosh vazirning hisobotini palata majlisida eshitishni taklif qildi. Bosh vazir kotibiyati «Bosh vazir faqat Prezidentga hisobot beradi, palata uni hisobot berishga chaqira olmaydi» deb javob qaytardi. Deputat Nurmatova Gulnora bu holatni huquqiy baholashni so‘radi.",
+   "savollar": [
+    "Vazir senator so‘roviga javob berishi shartmi?",
+    "Qonunchilik palatasi Bosh vazirning ayrim dolzarb masala bo‘yicha hisobotini eshitishga haqlimi va qanday tartibda?"
+   ],
+   "irac": {
+    "muammo": "Hukumat a’zosi Senat a’zosining so‘roviga javob berishga majburmi va Qonunchilik palatasi Bosh vazirning ijtimoiy-iqtisodiy rivojlanishning dolzarb masalasi bo‘yicha hisobotini eshita oladimi?",
+    "norma": "Konstitutsiyaning 118-moddasi 9-qismiga ko‘ra hukumat a’zolari parlament so‘rovlariga, Qonunchilik palatasi deputati va Senat a’zosining so‘rovlariga qonunda belgilangan tartibda javob berishi shart. 94-moddaning 1-qismi 4-bandiga ko‘ra Bosh vazirning dolzarb masalalar yuzasidan hisobotini eshitish Qonunchilik palatasining mutlaq vakolatidir. «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonunning 39-moddasi 5-qismiga ko‘ra palata zarur hollarda bunday hisobotni parlament so‘rovi tartibida eshitishi mumkin.",
+    "tahlil": "Jamshid hukumat a’zosi, so‘rovni esa Senat a’zosi yuborgan; uni Qonunchilik palatasi ma’qullagani javob berish majburiyatidan ozod qilmaydi, chunki Konstitutsiya senator so‘roviga ham javob berishni shart qilgan. Orolbo‘yi suv ta’minoti mamlakatni ijtimoiy-iqtisodiy rivojlantirishning dolzarb masalasi hisoblanadi; Qonunchilik palatasi Bosh vazirning bunday masala bo‘yicha hisobotini eshitish vakolatiga ega, Bosh vazirning Prezident oldidagi javobgarligi parlament nazoratini istisno etmaydi.",
+    "xulosa": "1) Ha, vazir senator so‘roviga qonunda belgilangan tartib va muddatda javob berishi shart. 2) Ha, palata Bosh vazirning hisobotini parlament so‘rovi tartibida eshitishga haqli; kotibiyatning javobi asossiz."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "So‘rovga javob berish va hisobot eshitish masalalari ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 118, 94-moddalari va Qonun 39-moddasi to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Matbuot kotibi va kotibiyat dalillari norma bilan birma-bir rad etilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq va asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 118-modda 9-qism; Konstitutsiya 94-modda 1-qism 4-band; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 5-qism"
+  },
+  {
+   "id": "kh-12-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Navbatdagi saylovdan keyin palatalarning mansabdor shaxslari saylanib, organlari shakllandi. Prezident Bosh vazir lavozimiga Xolmatov Sardor nomzodini Qonunchilik palatasiga taqdim etdi, biroq palata nomzodni ketma-ket 3 marta rad etdi. Shu vaqtda 3 ta viloyatda epidemiya sababli Prezident farmoni bilan favqulodda holat joriy etilgan bo‘lib, farmon palatalar tomonidan tasdiqlangan va u hali amal qilmoqda. Prezident Sardorni Bosh vazir etib tayinladi va Qonunchilik palatasini tarqatib yuborish to‘g‘risidagi qaror loyihasini tayyorlashni topshirdi. Fraksiya rahbari Ergashev Botir «palata ma’qullamagan shaxs Bosh vazir bo‘la olmaydi» deb e’tiroz bildirdi. Boshqa deputat Saidova Zarina esa «palatani hozir tarqatib yuborish Konstitutsiyaga zid» dedi.",
+   "savollar": [
+    "Prezidentning Sardorni Bosh vazir etib tayinlashi qonuniymi?",
+    "Qonunchilik palatasini favqulodda holat amal qilayotgan davrda tarqatib yuborish mumkinmi?"
+   ],
+   "dastlabki_xulosa": "Tayinlash qonuniy, chunki nomzod 3 marta rad etilgan; biroq favqulodda holat amal qilayotgan davrda palatani tarqatib yuborish mumkin emas.",
+   "irac": {
+    "muammo": "Bosh vazir nomzodi Qonunchilik palatasida 3 marta rad etilganda Prezident uni o‘zi tayinlay oladimi va bu holatda palatani favqulodda holat davrida tarqatib yuborish mumkinmi?",
+    "norma": "Konstitutsiyaning 118-moddasi 5-qismiga ko‘ra Bosh vazir lavozimiga taqdim etilgan nomzod 3 marta rad etilgan taqdirda, Prezident Bosh vazirni tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli. 111-moddaning 3-qismiga ko‘ra Qonunchilik palatasi va Senat favqulodda holat amal qilishi davrida tarqatib yuborilishi mumkin emas.",
+    "tahlil": "Nomzod ketma-ket 3 marta rad etilgan, bu esa Prezidentga palata ma’qullashisiz Bosh vazirni tayinlash huquqini beradi; shu sababli Ergashevning e’tirozi asossiz. Tarqatib yuborish huquqi ham shu vaziyatdan kelib chiqadi, ammo u umumiy cheklov bilan bog‘langan: farmon bilan joriy etilgan va tasdiqlangan favqulodda holat hali amal qilmoqda. Favqulodda holat faqat 3 ta viloyatda joriy etilgani taqiqni istisno etmaydi, chunki Konstitutsiya taqiqni hudud bilan cheklamagan. Demak, Saidovaning e’tirozi asosli.",
+    "xulosa": "1) Tayinlash qonuniy. 2) Favqulodda holat amal qilayotgan davrda palatani tarqatib yuborish mumkin emas; qaror loyihasini bu davrda qabul qilish Konstitutsiyaga zid bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Ikkala savolga qisqa taxminiy javob berilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Tayinlash va tarqatib yuborish masalalari alohida qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "118-moddaning 5-qismi va 111-moddaning 3-qismi to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ikkala e’tiroz va favqulodd holatning hududiy doirasi baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Yakuniy xulosa (C)",
+     "mezon": "Har bir savolga asoslangan yakuniy javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 118-modda 5-qism; Konstitutsiya 111-modda 3-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Prezident Administratsiyasi",
+   "tarif": "Prezident o‘z vakolatlarini amalga oshirishni tashkiliy, huquqiy, tahliliy jihatdan ta’minlash maqsadida shakllantiradigan organ; uning Rahbarini Prezident tayinlaydi.",
+   "asos": "Konstitutsiya 109-modda 1-qism 24-1-band"
+  },
+  {
+   "atama": "Prezident huzuridagi maslahat-kengash organlari",
+   "tarif": "Prezident tomonidan shakllantiriladigan, uning huzurida faoliyat yurituvchi maslahat va kengash xususiyatidagi organlar.",
+   "asos": "Konstitutsiya 109-modda 1-qism 24-band"
+  },
+  {
+   "atama": "Prezident farmoni",
+   "tarif": "Prezidentning Konstitutsiya va qonunlarga asoslanib hamda ularni ijro etish yuzasidan chiqaradigan, respublikaning butun hududida majburiy kuchga ega hujjati.",
+   "asos": "Konstitutsiya 110-modda"
+  },
+  {
+   "atama": "Prezident Murojaatnomasi",
+   "tarif": "Prezidentning mamlakat ichki va tashqi siyosatini amalga oshirishning eng muhim masalalari yuzasidan xalqqa va Oliy Majlisga murojaati.",
+   "asos": "Konstitutsiya 109-modda 1-qism 6-band"
+  },
+  {
+   "atama": "Muddatidan ilgari Prezident saylovi",
+   "tarif": "Prezidentning o‘z huquqidan foydalanib, konstitutsiyaviy muddat tugashidan oldin Prezident saylovini tayinlashi.",
+   "asos": "Konstitutsiya 128-modda 3-qism"
+  },
+  {
+   "atama": "Prezident saylovi kuni",
+   "tarif": "Konstitutsiyaviy vakolat muddati tugaydigan yilda oktabr oyi uchinchi 10 kunligining birinchi yakshanbasi.",
+   "asos": "Konstitutsiya 128-modda 2-qism"
+  },
+  {
+   "atama": "Respublika ijro etuvchi hokimiyat organlari tizimi",
+   "tarif": "Vazirliklar, qo‘mitalar, agentliklar va inspeksiyalardan iborat yaxlit tizim.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 4-modda 1-qism"
+  },
+  {
+   "atama": "Bosh vazir kotibiyati",
+   "tarif": "Hukumat faoliyatini huquqiy, tashkiliy-texnik, axborot-tahliliy va protokol jihatdan ta’minlovchi, hujjatlar loyihalarini tayyorlovchi tarkibiy bo‘linma.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 28-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Bosh vazir maslahatchisi",
+   "tarif": "Vazifalar taqsimotiga ko‘ra tegishli yo‘nalishlar bo‘yicha Bosh vazirga takliflar tayyorlanishi va ekspertizadan o‘tkazilishini ta’minlovchi mansabdor shaxs.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 24-modda 1-qism"
+  },
+  {
+   "atama": "Vazirlar Mahkamasining doimiy komissiyalari",
+   "tarif": "Hukumat tuzadigan, vazifalari, funksiyalari va faoliyatini tashkil etish tartibi u tomonidan belgilanadigan doimiy organlar.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 26-modda 1-qism"
+  },
+  {
+   "atama": "Muvaqqat komissiyalar va ishchi organlar",
+   "tarif": "Ayrim masalalar bo‘yicha takliflar tayyorlash, loyihalar ishlab chiqish va hukumatning ayrim topshiriqlarini bajarish uchun tuziladigan organlar.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 26-modda 2-qism"
+  },
+  {
+   "atama": "Hukumatning mavzuli sayyor majlislari",
+   "tarif": "Islohotlar borishini o‘rganish va joylardagi muammolarni hal etish uchun hududlarda o‘tkaziladigan majlislar, jumladan «hukumat kunlari».",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 31-modda 4-qism"
+  },
+  {
+   "atama": "Vazirlar Mahkamasining Oliy Majlisdagi Vakolatli vakili",
+   "tarif": "Qonun ijodkorligi va parlament nazoratida hukumatning Oliy Majlis palatalari bilan hamkorligini ta’minlovchi mansabdor shaxs.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 12-qism, 13-qism"
+  },
+  {
+   "atama": "Senator so‘rovi",
+   "tarif": "Senat a’zosining hukumat yoki uning a’zosiga yuboradigan, qonunda belgilangan tartib va muddatda javob berilishi shart bo‘lgan so‘rovi.",
+   "asos": "Konstitutsiya 118-modda 9-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 11-qism"
+  },
+  {
+   "atama": "Ijro etuvchi hokimiyat organi hay’ati",
+   "tarif": "Respublika ijro etuvchi hokimiyat organi huzurida tuziladigan organ; uning a’zolari Vazirlar Mahkamasi tomonidan tasdiqlanadi.",
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 10-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-12-s1",
+   "vaziyat": "Davlat ishtirokidagi «Hududiy Energiya» AJ Vazirlar Mahkamasi qarorining loyihasini to‘g‘ridan-to‘g‘ri hukumatga kiritdi. Bosh vazir kotibiyati loyihani qaytardi. Jamiyat rahbari Qodirova Sevara «biz davlat ishtirokidagi tashkilotmiz, loyihani bevosita kiritishga haqlimiz» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asosli: davlat ishtirokidagi tashkilotlar loyihani bevosita kiritadi",
+    "E’tiroz asossiz: loyiha sohadagi respublika organi rahbari orqali kiritiladi",
+    "E’tiroz asossiz: loyiha Prezident Administratsiyasi orqali kiritiladi"
+   ],
+   "c": 1,
+   "izoh": "Davlat ishtirokidagi tashkilotlar va xo‘jalik birlashmalari normativ-huquqiy hujjatlar loyihalarini tegishli sohada davlat siyosatini amalga oshiruvchi respublika ijro etuvchi hokimiyat organi rahbari orqali kiritadi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 27-modda 6-qism"
+  },
+  {
+   "id": "kh-12-s2",
+   "vaziyat": "Vazirlar Mahkamasi Prezident bilan kelishilgan holda o‘zining Oliy Majlisdagi Vakolatli vakilini lavozimga tayinladi. Qonunchilik palatasi deputati Haydarov Botir «bu vakil parlamentda ishlaydi, shuning uchun uni palata ma’qullashi shart edi» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asosli: vakil palata ma’qullaganidan keyin tayinlanadi",
+    "E’tiroz asosli: vakilni Senat Prezident taqdimiga binoan tayinlaydi",
+    "E’tiroz asossiz: vakil hukumat tomonidan Prezident bilan kelishib tayinlanadi"
+   ],
+   "c": 2,
+   "izoh": "Hukumatning Oliy Majlisdagi Vakolatli vakili Vazirlar Mahkamasi tomonidan Prezident bilan kelishilgan holda tayinlanadi va ozod etiladi; palata ma’qullashi talab qilinmaydi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 28-modda 4-qism"
+  },
+  {
+   "id": "kh-12-s3",
+   "vaziyat": "Bosh vazir maslahatchisining funksional vazifalari va faoliyatini tashkil etish tartibi Vazirlar Mahkamasining qarori bilan belgilandi. Huquqshunos Ismoilova Kamola «bu masala Bosh vazirning shaxsiy farmoyishi bilan hal etilishi kerak edi» degan fikrni bildirdi.",
+   "variantlar": [
+    "Fikr to‘g‘ri: maslahatchi faoliyatini Bosh vazir farmoyishi belgilaydi",
+    "Fikr noto‘g‘ri: bu tartibni qonunga ko‘ra hukumat belgilaydi",
+    "Fikr noto‘g‘ri: bu tartib Qonunchilik palatasi qarori bilan belgilanadi"
+   ],
+   "c": 1,
+   "izoh": "Bosh vazir maslahatchisining funksional vazifalari va uning faoliyatini tashkil etish tartibi Vazirlar Mahkamasi tomonidan belgilanadi.",
+   "daraja": 3,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 24-modda 3-qism"
+  },
+  {
+   "id": "kh-12-s4",
+   "vaziyat": "Vazirlar Mahkamasi bir qonun normasining Konstitutsiyaga muvofiqligini tekshirish masalasini Konstitutsiyaviy sudga kiritmoqchi. Konstitutsiyaviy sud apparati xodimi Mirzayev Farrux «hukumat bu masalani sudga kirita olmaydi, buni faqat Prezident qiladi» dedi.",
+   "variantlar": [
+    "Xodim haq: hukumat masalani Prezident orqali kiritadi",
+    "Xodim haqsiz: hukumat sud vakolatidagi masalani kirita oladi",
+    "Xodim haq: hukumat masalani Senat qarori bilan kiritadi"
+   ],
+   "c": 1,
+   "izoh": "Vazirlar Mahkamasi Konstitutsiyaviy sudga uning vakolatiga taalluqli masalalarni ko‘rib chiqish uchun kiritishi mumkin.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 41-modda 2-qism"
+  },
+  {
+   "id": "kh-12-s5",
+   "vaziyat": "Qurilish vazirligi va Ekologiya vazirligi o‘rtasida hukumat oldiga qo‘yilgan maqsadli vazifani bajarish yuzasidan kelishmovchilik yuzaga keldi. Vazirlardan biri masalani hal qilish uchun Prezident Administratsiyasiga, ikkinchisi esa Bosh vazirga murojaat qilmoqchi.",
+   "variantlar": [
+    "Kelishmovchilik bo‘yicha qarorni Bosh vazir qabul qiladi",
+    "Kelishmovchilikni Prezident Administratsiyasi hal etadi",
+    "Kelishmovchilik hukumat majlisida ovoz berish bilan hal etiladi"
+   ],
+   "c": 0,
+   "izoh": "Bosh vazir hukumat oldiga qo‘yilgan maqsadli vazifalarni bajarish uchun respublika ijro etuvchi hokimiyat organlari faoliyatini umumiy muvofiqlashtiradi va yuzaga kelgan kelishmovchiliklar bo‘yicha qarorlar qabul qiladi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 22-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-12-m1",
+   "ko_rsatma": "Vazirlar Mahkamasining vakolatini u tegishli bo‘lgan soha bilan moslang",
+   "juftlar": [
+    [
+     "Industrial siyosat olib borilishini ta’minlash",
+     "Iqtisodiyot sohasi"
+    ],
+    [
+     "Davlat qarzini boshqarish strategiyasini tasdiqlash",
+     "Budjet, moliya va soliq sohasi"
+    ],
+    [
+     "Xorijdagi mehnat migrantlari huquqlarini himoya qilish",
+     "Ijtimoiy soha"
+    ],
+    [
+     "Orolbo‘yi ekologik tizimini muhofaza qilish va tiklash",
+     "Ekologiya va atrof-muhitni muhofaza qilish sohasi"
+    ],
+    [
+     "Iqtisodiyotning safarbarlik tayyorgarligini tashkil etish",
+     "Jamoat tartibi, davlat xavfsizligi va mudofaa sohasi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 11-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 12-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 15-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 19-modda 1-qism"
+  },
+  {
+   "id": "kh-12-m2",
+   "ko_rsatma": "Hamkorlik qiluvchi tuzilmani Vazirlar Mahkamasining unga nisbatan qonunda belgilangan vazifasi bilan moslang",
+   "juftlar": [
+    [
+     "Sudlar",
+     "Faoliyatini moddiy-texnika va boshqa jihatdan ta’minlashga ko‘maklashadi"
+    ],
+    [
+     "Huquqni muhofaza qiluvchi organlar",
+     "Faoliyatini moliyaviy va moddiy-texnik jihatdan ta’minlaydi"
+    ],
+    [
+     "Nodavlat notijorat tashkilotlari",
+     "Hukumat vakolatiga oid takliflarini ko‘rib chiqadi"
+    ],
+    [
+     "Prezidentning Xalq qabulxonalari",
+     "Murojaatlar bilan ishlash tizimida hamkorlik qiladi"
+    ],
+    [
+     "Palatalarning qo‘mitalari va komissiyalari",
+     "Tavsiyalarini ko‘rib chiqib, natijasini kelishilgan muddatda xabar qiladi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 41-modda 1-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 42-modda 2-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 45-modda 2-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 46-modda 4-qism; «O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 39-modda 10-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-12-b1",
+   "matn": "O‘zbekiston Respublikasining Prezidenti davlat ___dir va davlat hokimiyati organlarining kelishilgan holda faoliyat yuritishini hamda ___ni ta’minlaydi.",
+   "javob": [
+    "boshlig‘i",
+    "hamkorligi"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 105-modda"
+  },
+  {
+   "id": "kh-12-b2",
+   "matn": "O‘zbekiston Respublikasi Bosh vaziri Vazirlar Mahkamasi faoliyatini tashkil etadi va unga rahbarlik qiladi, uning samarali ishlashi uchun ___ javobgar bo‘ladi.",
+   "javob": [
+    "shaxsan"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 117-modda 1-band"
+  },
+  {
+   "id": "kh-12-b3",
+   "matn": "Respublika ijro etuvchi hokimiyat organlari o‘zlari olib borayotgan davlat siyosatining sifatli va samarali amalga oshirilishi uchun ___ oldida javobgardir.",
+   "javob": [
+    "Vazirlar Mahkamasi"
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 2-qism"
+  },
+  {
+   "id": "kh-12-b4",
+   "matn": "O‘zbekiston xalqiga ___ bilan xizmat qilishga, respublikaning Konstitutsiyasi va qonunlariga qat’iy rioya etishga, fuqarolarning huquqlari va erkinliklariga kafolat berishga, O‘zbekiston Respublikasi Prezidenti zimmasiga yuklatilgan vazifalarni ___ bajarishga tantanali qasamyod qilaman.",
+   "javob": [
+    "sadoqat",
+    "vijdonan"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 108-modda"
+  },
+  {
+   "id": "kh-12-b5",
+   "matn": "Vazirlar Mahkamasi samarali iqtisodiy, ijtimoiy, ___ va budjet siyosati amalga oshirilishi, ilm-fan, madaniyat, ta’lim, sog‘liqni saqlashni rivojlantirishga doir dasturlarning ishlab chiqilishi hamda bajarilishi uchun javobgar bo‘ladi.",
+   "javob": [
+    "soliq"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 115-modda 1-band"
+  }
+ ]
+}
