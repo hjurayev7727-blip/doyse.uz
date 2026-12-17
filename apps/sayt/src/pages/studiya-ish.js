@@ -48,6 +48,7 @@ function guruhTanlov(G) {
 
 /** 17.12: tayyor ma'ruzalar (M11, M12, M13) — «Boshlash» bosilganda ustoz hisobida saqlanadi va darhol doska ochiladi. */
 const TAYYOR = [
+  { tpl: 'dhn13', set: 'dhn-d13', nm: "Huquqning shakli (manbalari) · ma'ruza", iz: '23 so‘rov · 45 slayd · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
   { tpl: 'm13', set: 'jh-m13', nm: "Jinoiy javobgarlikdan ozod qilish · ma'ruza", iz: '4 video · 37 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
   { tpl: 'm12', set: 'jh-m12', nm: "Jazo tayinlash · ma'ruza", iz: '4 video · 24 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
   { tpl: 'm11', set: 'jh-m11', nm: "Jazoning tushunchasi va jazolar tizimi · ma'ruza", iz: '8 video · 22 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
