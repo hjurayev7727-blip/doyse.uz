@@ -84,19 +84,25 @@ async function yangi(q) {
     let l;
     if (el && ELEMENT[el]) l = { nm: 'Yangi dars', set: SET_RE.test(set) ? set : '', fanN: '', tags: [], sg: [ELEMENT[el]()] };
     else {
-      let sgAI, nom;
+      let sgAI, nom, qsAI;
       if (goal) {
         const a = await api('web.dars.ai', { token: S.token, goal: goal === '-' ? '' : goal, title: q.get('mavzu') || '', dur: Number(q.get('dur')) || 80 });
         if (a.err) return qayt('AI dars tuzilmadi', AI_XATO[a.err] || xm(a.err), a.err === 'coins' ? tugma('Coin olish', { href: '/coin/olish' }) : tugma('Shablondan yig‘ish', { href: '/studiya/dars/yangi?set=' + encodeURIComponent(set) + '&tpl=toliq' }));
         if (a.paid) coinYangila(Math.max(0, (S.tanga || 0) - a.paid));
         sgAI = a.sg;
         nom = a.title;
-      }
+        // 17.12: ro'yxatda yo'q mavzu — bazada savol yo'q, o'yin savollarini ham AI tuzadi (xatoda coin qaytadi)
+        if (!set) {
+          const g = await api('web.ug.ai', { token: S.token, type: 'quiz', src: 'free', topic: q.get('mavzu') || nom || '', n: 15 });
+          if (g.err) return qayt('AI savollar tuzilmadi', AI_XATO[g.err] || xm(g.err), tugma('«O‘zim yozaman» bilan yaratish', { href: '/studiya?tur=dars#st-gen' }));
+          qsAI = (g.items || []).filter(x => x.q && x.o?.length >= 2).map(x => ({ q: x.q, o: x.o, c: x.c | 0, ...(x.e ? { e: x.e } : {}) }));
+        }
+      } else if (!set) nom = q.get('mavzu') || '';
       // 16.12: konstruktor (kon=1) — tanlangan o'yinlar tartibi, darsga umumiy sozlama (vaqt, reyting, musiqa)
       const o = {};
       for (const k of ['tm', 'lb']) if (q.get(k) != null && q.get(k) !== '') o[k] = Number(q.get(k));
       if (q.get('mus') != null) o.mus = q.get('mus');
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0' });
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0' });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
@@ -371,7 +377,7 @@ function muharrir(l, fans, query) {
     sarlavha({ yol: [...YOL, { nom: 'Ishlarim', url: '/studiya?tab=mening' }], nom: l.nm }),
     h(
       'section.dm-bosh',
-      h('div.dm-bosh__chap', nom, h('p.dm-meta-qator', meta, holat), !l.set && mavzuTanla(l, fans, () => (metaYangila(), saqla()))),
+      h('div.dm-bosh__chap', nom, h('p.dm-meta-qator', meta, holat), !l.set && !l.qs?.length && mavzuTanla(l, fans, () => (metaYangila(), saqla()))),
       h(
         'div.dm-bosh__amal',
         tugma('Boshlash', { onclick: boshlash(() => bor(efirUrl)), ikonka: 'oyinlar' }),

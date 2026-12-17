@@ -86,6 +86,7 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit 
     val: () => tanlangan?.set || '',
     nom: () => tanlangan?.nom || '',
     fan: () => tanlangan?.fan || '',
+    matn: () => kiritma.value.trim(), // 17.12: ro'yxatda yo'q mavzu (AI va «O'zim yozaman» uchun)
     qoy: set => qoy(L.find(y => y.set === set) || null),
     ochiq: () => (kiritma.focus(), izla()),
   };

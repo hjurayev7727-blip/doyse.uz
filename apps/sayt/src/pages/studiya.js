@@ -104,9 +104,9 @@ function yaratish(F, tanlangan, format, fanId) {
 }
 
 /** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
-const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq' };
+const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq', maruza12: 'maruza12' };
 /** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
-const QOLIP_FORMAT = { tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
+const QOLIP_FORMAT = { maruza12: 'maruza12', tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
 // 17.12: tayyor ma'ruza qoliplari (data/maruza-*.js): qolip id → mavzu
 const MARUZA_SET = { m13: 'jh-m13', kazus13: 'jh-m13', m11: 'jh-m11', m12: 'jh-m12' };
 const qolipUrl = q =>
@@ -229,7 +229,7 @@ function yangiDars(F, format, fanId) {
     if (st.manba === 'ai') return void (sanoqEl.textContent = 'AI savollar sonini o‘zi tanlaydi');
     const jami = st.manba === 'oz' ? ozSavol?.tayyor().length || 0 : m.val() ? (await mavzuSavollari(m.val())).length : 0;
     if (n !== sanoqN) return;
-    if (!m.val() && st.manba !== 'oz') return void (sanoqEl.textContent = 'Mavzuni tanlang');
+    if (!m.val() && st.manba !== 'oz') return void (sanoqEl.textContent = m.matn() ? 'Bu mavzu ro‘yxatda yo‘q — «O‘zim yozaman» yoki «AI» ni tanlang' : 'Mavzuni tanlang');
     const har = sv ? Math.max(3, Math.min(30, Math.floor((jami || 30) / sv))) : 0;
     sanoqEl.textContent = [jami ? jami + ' savol' : '', sv ? 'har o‘yinga ' + har + ' ta' : 'savolli o‘yin tanlanmagan'].filter(Boolean).join(' · ');
   };
@@ -332,10 +332,14 @@ function yangiDars(F, format, fanId) {
 
   const yubor = boshla => {
     const set = m.val();
-    if (!set) return void ((xabar.textContent = 'Mavzuni yozib, ro‘yxatdan tanlang.'), m.node.querySelector('input').focus());
-    if (st.manba === 'ai') return bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set, ai: maqsad.value.trim() || '-', mavzu: m.nom(), dur, ...(boshla ? { boshla: 1 } : {}) })));
+    // 17.12 (Sultan): ro'yxatda yo'q mavzu (masalan, Ma'muriy «Davlat xizmati») — AI va «O'zim yozaman»da yozilgan nom bilan
+    const erkin = !set && st.manba !== 'baza' ? m.matn().slice(0, 120) : '';
+    if (!set && erkin.length < 3)
+      return void ((xabar.textContent = st.manba === 'baza' ? 'Mavzuni ro‘yxatdan tanlang. Ro‘yxatda bo‘lmasa — «O‘zim yozaman» yoki «AI» ni tanlang.' : 'Mavzu nomini yozing.'), m.node.querySelector('input').focus());
+    const nom = set ? m.nom() : erkin;
+    if (st.manba === 'ai') return bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set, ai: maqsad.value.trim() || '-', mavzu: nom, dur, ...(boshla ? { boshla: 1 } : {}) })));
     if (!st.oyin.length) return void (xabar.textContent = 'Kamida bitta o‘yin tanlang.');
-    const q = { set, tpl: st.tpl, kon: 1, oyin: st.oyin.join(','), tm: st.tm, mus: st.mus, uy: st.uy, ...(boshla ? { boshla: 1 } : {}) };
+    const q = { set, ...(set ? {} : { mavzu: nom }), tpl: st.tpl, kon: 1, oyin: st.oyin.join(','), tm: st.tm, mus: st.mus, uy: st.uy, ...(boshla ? { boshla: 1 } : {}) };
     if (st.manba === 'oz') {
       const L = ozSavol?.tayyor() || [];
       if (L.length < 3) return void (xabar.textContent = 'Kamida 3 ta savol yozing.');
