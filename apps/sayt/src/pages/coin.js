@@ -103,20 +103,32 @@ export default async function coin({ p = {} }) {
     ),
   );
   // 12.12 15:36 (Sultan, Z7): bitta Hamyon sahifasi — telefonda ham tablar: Hamyon · Do'kon · Bozor · Auksion
-  const tabId = ['', 'shop', 'transport', 'bozor', 'auksion'];
+  // 17.12 (Sultan karta 10/13): Transport — Do'kon ichida (4 ta yorliq sig'adi); Do'konda «Bezaklar · Transport» tanlovi
+  const tabId = ['', 'shop', 'bozor', 'auksion'];
+  const dokonda = bolim.id === 'shop' || bolim.id === 'transport';
   const tablar = h(
     'nav.ichki-tab.coin-tablar',
     { 'aria-label': 'Hamyon bo‘limlari' },
     ...tabId.map(id => {
       const b = BOLIM.find(x => x.id === id);
-      const faol = id === bolim.id || (!id && !tabId.includes(bolim.id));
+      const faol = id === bolim.id || (id === 'shop' && dokonda) || (!id && !tabId.includes(bolim.id) && !dokonda);
       return h('a', { href: '/coin' + (id ? '/' + id : ''), class: faol ? 'faol' : '', 'aria-current': faol ? 'page' : null }, b.nom);
     }),
   );
   mount(ichi, await (QISM[bolim.id] || QISM[''])(D, qayta));
+  const dokonTanlov = dokonda
+    ? h(
+        'nav.chiplar.coin-dokon-tanlov',
+        { 'aria-label': 'Do‘kon bo‘limlari' },
+        ...[
+          ['shop', 'Bezaklar va sovg‘alar'],
+          ['transport', 'Transport'],
+        ].map(([id, nom]) => h('a.chip', { href: '/coin/' + id, class: id === bolim.id ? 'faol' : '', 'aria-current': id === bolim.id ? 'page' : null }, nom)),
+      )
+    : null;
   return {
     title: bolim.id ? bolim.nom + ' — Hamyon' : 'Hamyon — Doyse coin',
-    node: h('div.sahifa', sarlavha({ yol, nom: 'Hamyon' }), hero, tablar, h('div.coin-joy', menyu, ichi)),
+    node: h('div.sahifa', sarlavha({ yol, nom: 'Hamyon' }), hero, tablar, dokonTanlov, h('div.coin-joy', menyu, ichi)),
   };
 }
 

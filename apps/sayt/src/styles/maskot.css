@@ -207,7 +207,10 @@
   transition: transform 0.25s;
 }
 .pet--ushlandi .pet__ichi {
-  transform: scale(0.94, 1.08);
+  /* 17.12 21:49 (Sultan): bosganda eziladi */
+  transform-origin: 50% 100%;
+  transform: scale(1.2, 0.78);
+  transition-duration: 0.12s;
 }
 .pet--sakra .pet__ichi {
   animation: mk-bosildi 0.7s cubic-bezier(0.3, 0.6, 0.4, 1);
@@ -307,4 +310,27 @@
 .pet__ol:hover { background: #ffc800; }
 @media (hover: hover) and (pointer: fine) {
   .pet:not(.pet--yashirin):not(.pet--suril):hover .pet__olcham { display: flex; }
+}
+
+/* 17.12 21:49 (Sultan): qo'yib yuborilsa prujinadek joyiga qaytadi; ko'p tegilsa qizaradi / qorayadi (shishadi) / oqaradi (kichrayadi) */
+.maskot__yonoq { opacity: 0; transition: opacity 0.35s; }
+.pet .maskot__svg { transition: filter 0.45s, transform 0.45s cubic-bezier(0.3, 1.5, 0.5, 1); transform-origin: 50% 100%; }
+.pet--ezil .pet__ichi { transform-origin: 50% 100%; animation: pet-ezil 0.75s linear; }
+@keyframes pet-ezil {
+  0% { transform: scale(1.22, 0.76) }
+  22% { transform: translateY(-14px) scale(0.86, 1.18) }
+  44% { transform: translateY(0) scale(1.1, 0.9) }
+  64% { transform: scale(0.96, 1.05) }
+  82% { transform: scale(1.02, 0.98) }
+  100% { transform: none }
+}
+.pet--qizil .maskot__yonoq { opacity: 0.85; }
+.pet--qizil .maskot__svg { filter: sepia(0.25) saturate(1.7) hue-rotate(-30deg); }
+.pet--qora .maskot__svg { filter: brightness(0.55) saturate(1.3) hue-rotate(-12deg); transform: scale(1.18); }
+.pet--qora .pet__ichi { animation: pet-titra 0.32s linear 3; }
+.pet--oq .maskot__svg { filter: saturate(0.12) brightness(1.28); transform: scale(0.82); }
+.pet--oq .pet__ichi { animation: pet-titra 0.18s linear 6; }
+@keyframes pet-titra { 0%, 100% { translate: 0 } 25% { translate: -2px 0 } 75% { translate: 2px 0 } }
+@media (prefers-reduced-motion: reduce) {
+  .pet .maskot__svg { transition: none; }
 }

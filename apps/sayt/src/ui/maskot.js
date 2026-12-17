@@ -84,6 +84,8 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cl
       s('circle', { cx: 85, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
       s('circle', { cx: 125, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
       s('path', { d: 'M100 119q5-4 10 0', fill: 'none', stroke: QORA, 'stroke-width': 3.5 }),
+      // 17.12 (Sultan): ko'p tegilsa qizaradi — yonoqlar (odatda ko'rinmaydi)
+      s('g', { class: 'maskot__yonoq', fill: '#FF6B7A' }, s('ellipse', { cx: 62, cy: 142, rx: 11, ry: 6.5 }), s('ellipse', { cx: 148, cy: 142, rx: 11, ry: 6.5 })),
       kozlar(kay),
       ogiz(kay),
       libosi(libos),
@@ -111,7 +113,7 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cl
 // Gap pufagi sahifa darajasida (karta chetida kesilmaydi), ekran ichida qoladi
 let pufak;
 let pufakT;
-function gapirt(el, matn) {
+export function gapirt(el, matn, ms = 2600) {
   if (!pufak) {
     pufak = h('span.maskot__pufak', { role: 'status' });
     document.body.append(pufak);
@@ -134,7 +136,7 @@ function gapirt(el, matn) {
   pufak.style.setProperty('--uch', Math.min(Math.max(markaz - chap, 16), w - 16) + 'px');
   pufak.classList.add('maskot__pufak--bor');
   clearTimeout(pufakT);
-  pufakT = setTimeout(() => pufak.classList.remove('maskot__pufak--bor'), 2600);
+  pufakT = setTimeout(() => pufak.classList.remove('maskot__pufak--bor'), ms);
 }
 
 // Ko'zlar barmoq/kursorga qaraydi: bitta umumiy tinglovchi, rAF bilan

@@ -1,9 +1,10 @@
-// 17.12 (Sultan): Doysecha — ekranda yashaydigan pet (Kimi uslubida). Gapirmaydi, faqat harakat bilan his bildiradi.
+// 17.12 (Sultan): Doysecha — ekranda yashaydigan pet (Kimi uslubida). Bosilsa eziladi va prujinadek qaytadi;
+// 17.12 21:49 (Sultan): ko'p tegilsa gapiradi, qizaradi → jahli chiqib qorayadi (shishadi) → qo'rqib oqaradi (kichrayadi).
 // Surib ko'chiriladi, ikki barmoq (yoki g'ildirak / ikki marta bosish) bilan kattalashadi-kichiklashadi,
 // chetga surilsa yarmi yashirinib mo'ralaydi. Joyi va o'lchami localStorage'da saqlanadi.
 // Boshqa sahifalar kayfiyat beradi: petKayfiyat('quvonch' | 'xafa' | 'oylayapti' | 'uyqu' | 'salom', ms)
 import { h } from '../core/dom.js';
-import { maskot } from './maskot.js';
+import { gapirt, maskot } from './maskot.js';
 import { S } from '../core/sessiya.js';
 
 const KALIT = 'dy_pet';
@@ -287,6 +288,84 @@ function kiyimOch() {
   requestAnimationFrame(() => oyna.classList.add('pet-javon--ochiq'));
 }
 
+
+// 17.12 21:49 (Sultan): «bossa ezilsin, joyiga qaytsin, ko'p tegsa gapirsin, qizarsin, oqarsin, qoraysin, zoom in / zoom out»
+// 1 marta — ezilib sakraydi; 2 — aqlli gap (sahifa, vaqt, seriya); 3-5 — uyalib qizaradi;
+// 6-8 — jahli chiqib qorayadi va shishadi; 9+ — qo'rqib oqaradi va kichrayadi. Tinch qo'yilsa asta asliga qaytadi.
+const GAP = {
+  qizil: ['Hi-hi, qitiq bo‘ldi! ☺️', 'Uyalib ketdim-ku 🙈', 'Voy, sekinroq!', 'Hihi, yana-yana! 😊'],
+  qora: ['Bo‘ldi-da! 😤', 'Men tugma emasman!', 'Hozir arazlayman 😠', 'Jahlim chiqyapti-ya!'],
+  oq: ['Boshim aylandi... 😵', 'Tinch qo‘y, iltimos 🥺', 'Qo‘rqib ketdim...', 'Yordam beringlar! 😱'],
+  yarash: ['Mayli, kechirdim 😊', 'Endi do‘stmiz 🤝', 'Xo‘p, tinchlandim'],
+};
+const tasodif = a => a[Math.floor(Math.random() * a.length)];
+let tegSon = 0;
+let tegT;
+let sovuqT;
+let oxirgiGap = '';
+
+function aqlliGap() {
+  const ism = (S.ism || '').trim().split(/\s+/)[0];
+  const soat = new Date().getHours();
+  const y = location.pathname;
+  const g = [];
+  if (soat < 5) g.push('Hali uxlamadingmi? 🌙', 'Tun yarmi... bitta test va uyquga 😴');
+  else if (soat < 11) g.push(`Xayrli tong${ism ? ', ' + ism : ''}! ☀️`, 'Ertalabki 10 ta savol — miyaga choy ☕');
+  else if (soat >= 22) g.push('Kech bo‘ldi, oxirgi test va uyquga 😴');
+  else g.push(`Salom${ism ? ', ' + ism : ''}! Men Doysecha 👋`);
+  if (S.seriya > 1) g.push(`${S.seriya} kunlik seriya! Uzma 🔥`);
+  else g.push('Bugun seriyani boshlaymizmi? 🔥');
+  if (/^\/sertifikat/.test(y)) g.push('Kunlik test: 10 savol, 10 daqiqa ⏱', 'Imtihonga tayyorlanyapmiz 💪');
+  else if (/^\/fanlar/.test(y)) g.push('Bitta mavzuni tanla — birga o‘qiymiz 📚');
+  else if (/^\/oyinlar/.test(y)) g.push('O‘ynab o‘rganamiz! Sud zali menga yoqadi ⚖️', 'Duelga chiqamizmi? ⚔️');
+  else if (/^\/studiya/.test(y)) g.push('Yangi dars yaratamizmi? ✨');
+  else if (/^\/chat/.test(y)) g.push('Savoling bo‘lsa, AI ustozdan so‘ra 🤖');
+  else if (/^\/kabinet/.test(y)) g.push('Natijalaring zo‘r ketyapti 📈');
+  else if (/^\/coin|hamyon/.test(y)) g.push('Coinlarni tejab ishlat 💰');
+  else g.push('Huquqni o‘ynab o‘rganamiz! ⚖️', 'Bilim — eng zo‘r himoya 🛡️');
+  const tanlov = g.filter(x => x !== oxirgiGap);
+  oxirgiGap = tasodif(tanlov.length ? tanlov : g);
+  return oxirgiGap;
+}
+
+function gapir(matn, ms) {
+  const m = el.querySelector('.maskot');
+  if (m) gapirt(m, matn, ms);
+}
+
+function rangQoy(r) {
+  el.classList.remove('pet--qizil', 'pet--qora', 'pet--oq');
+  if (r) el.classList.add('pet--' + r);
+  el.dataset.rang = r || '';
+}
+
+function tegish() {
+  clearTimeout(tegT);
+  clearTimeout(sovuqT);
+  tegSon++;
+  tegT = setTimeout(() => (tegSon = 0), 1800);
+  el.classList.remove('pet--ezil');
+  void el.offsetWidth;
+  el.classList.add('pet--ezil');
+  navigator.vibrate?.(tegSon >= 6 ? [10, 20, 10] : 12);
+  const oldin = el.dataset.rang || '';
+  const r = tegSon >= 9 ? 'oq' : tegSon >= 6 ? 'qora' : tegSon >= 3 ? 'qizil' : '';
+  if (r) {
+    rangQoy(r);
+    if (r !== oldin || tegSon % 3 === 0) gapir(tasodif(GAP[r]));
+    if (r === 'qora') chiz('xafa');
+    else if (r === 'oq') chiz('oylayapti');
+    else chiz('quvonch');
+  } else if (tegSon === 2) gapir(aqlliGap(), 3200);
+  // tinch qo'yilsa: 4 s dan keyin asliga qaytadi (jahli chiqqan / qo'rqqan bo'lsa yarashadi)
+  sovuqT = setTimeout(() => {
+    const edi = el.dataset.rang;
+    rangQoy('');
+    chiz(el.dataset.uxlaydi ? 'uyqu' : asosKay);
+    if (edi === 'qora' || edi === 'oq') gapir(tasodif(GAP.yarash));
+  }, 4000);
+}
+
 function boshqaruv() {
   const nuqta = new Map();
   let bosh = null; // {x, y, hx, hy, o, d, vaqt, surildi}
@@ -382,7 +461,7 @@ function boshqaruv() {
       prujina();
       saqla();
     } else {
-      sakra();
+      tegish();
     }
     bosh = null;
   };

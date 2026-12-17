@@ -2,6 +2,7 @@
 // telefon va mini app uchun yangi Bosh sahifa. Bitta mantiq: 1) bugun nima qilaman → 2) yo'limni tanlayman → 3) o'ynab o'rganaman
 // → 4) ishonch (ustoz, do'stlar, raqamlar) → 5) Premium. Kompyuter ko'rinishi (bosh.js) o'zgarmaydi.
 import { h, son, ism, sana } from '../core/dom.js';
+import { kunlikMaqsad } from '../core/maqsad.js';
 import { apiGet } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { songgilar } from '../core/malumot.js';
@@ -104,7 +105,7 @@ function bento(ish, kun) {
 }
 
 function maqsadPlita() {
-  const maqsad = Math.max(5, +localStorage.getItem('dy_maqsad') || 20);
+  const maqsad = kunlikMaqsad();
   const bugun = Math.min(S.uy?.streak?.today || 0, maqsad);
   const f = bugun / maqsad;
   const R = 22, C = 2 * Math.PI * R;

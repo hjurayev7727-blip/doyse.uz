@@ -3,7 +3,8 @@
 import { bor, moslash } from './router.js';
 
 /** Bo'lim boshlari: bu yerda orqaga strelka chiqmaydi. */
-const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/oyinlar', '/kurslar', '/studiya', '/kabinet', '/hammasi', '/ustoz', '/aplus']);
+// 17.12 (Sultan karta 4/13): O'yinlar — ichki sahifa («‹ Bosh», tabsiz)
+const ILDIZ = new Set(['/', '/sertifikat', '/fanlar', '/dars', '/chat', '/kurslar', '/studiya', '/kabinet', '/hammasi', '/ustoz', '/aplus']);
 /** K4: bo'lim ichidagi yonma-yon tablar — bir daraja, strelka yo'q. */
 // P6 (12.12): Sertifikat tablari (Kitoblar ham) va Hamyon tablari (Do'kon, Bozor, Auksion...) — yonma-yon, strelka yo'q.
 // 17.12 (Sultan karta): Coin sahifalari — ichki sahifa (orqaga strelka, telefonda pastki tab yo'q)

@@ -6,7 +6,7 @@ import { ikon } from './ikon.js';
 export const IMTIHON = [
   { nom: 'To‘liq sinov imtihoni', izoh: '45 savol, 90 daqiqa', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp', ikon: 'sertifikat', rang: '#C99400' },
   { nom: '40 qonun bo‘yicha', izoh: 'Har bir qonunga alohida test', url: '/sertifikat/qonunlar', rasm: '/rasm/muqova/kh.webp', ikon: 'tarozi', rang: '#C99400' },
-  { nom: 'Mavzu bo‘yicha', izoh: '8–11-sinf darsliklari', url: '/sertifikat#sert-tab', rasm: '/rasm/kampus/kutubxona.webp', ikon: 'maqola', rang: '#C99400' },
+  // 17.12 (Sultan karta 5/13): «Mavzu bo'yicha — 8–11-sinf darsliklari» olindi (pastdagi «Maktab darsliklari» bilan takror edi)
 ];
 /** H6: rasm + nom + bir qator; butun karta bosiladi. Rang faqat belgida (P4). */
 export const bkKarta = b =>

@@ -53,7 +53,7 @@ export default async function duel({ p }) {
         katta('Tasodifiy raqib', 'Bepul, hoziroq', 'olov', { href: '/mashq/duel', rasm: '/rasm/oyin/race.webp' }),
         katta('Do‘stni chaqirish', S.premium ? 'Ismini tanlang' : 'Premium', 'odamlar', { onclick: () => duelChaqir(), rasm: '/rasm/muqova/b-duel.webp' }),
       ),
-      kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
+      kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: d.vs ? HOLAT[d.st] : 'Havolani yuboring', vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
       !L.length ? QADAM() : null,
       tugagan.length ? blok('Oxirgi duellar', {}, h('div.ruyxat', ...tugagan.map(d => qator({ url: '/duel/' + d.id, nom: d.vs ? 'Raqib: ' + d.vs : 'Duel', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'kubok' })))) : null,
     ),

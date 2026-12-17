@@ -9,6 +9,7 @@ import { fanlar } from '../core/malumot.js';
 import { petOchiq } from '../ui/pet.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
+import { kunlikMaqsad, MAQSADLAR, maqsadQoy } from '../core/maqsad.js';
 import { sarlavha, blok, qator, kirishKerak, progress, bosh, xato, tugma, chiplar, xabarnoma, qadamlar } from '../ui/komponent.js';
 import { harflar, tangaBelgi } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
@@ -72,7 +73,7 @@ function ligaYol(r, st) {
   const xp = +(st.score ?? st.xp ?? 0),
     past = +(r.at || 0),
     yuqori = +r.next.at || 1;
-  return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp))} ball`));
+  return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp)).replace(/ /g, '\u00a0')}\u00a0ball`));
 }
 
 // P5 (16.12): haftalik guruh ligasi (Dars guruhi yoki do'stlar) — guruh bo'lmasa blok umuman chiqmaydi; a'zolikni server tekshiradi
@@ -105,7 +106,7 @@ async function guruhLigasi() {
 const QISM = {
   // Umumiy (G10): bugungi maqsad + yaqin vazifalar; telefonda kabinet bo'limlari ro'yxati (H19)
   async ''() {
-    const maqsad = Math.max(5, +localStorage.getItem('dy_maqsad') || 20),
+    const maqsad = kunlikMaqsad(),
       bugun = S.uy?.streak?.today || 0;
     let vaz = null;
     try {
@@ -129,7 +130,7 @@ const QISM = {
               tur: 'oq',
               kichik: true,
               onclick: () => {
-                localStorage.setItem('dy_maqsad', String(maqsad + 10));
+                maqsadQoy(maqsad + 10);
                 location.reload();
               },
             }),
@@ -208,6 +209,7 @@ const QISM = {
         // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
         h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),
+      blok('Kunlik maqsad', { id: 's-maqsad', izoh: 'Har kuni nechta savol ishlaysiz? Bosh sahifadagi halqa shunga qarab to‘ladi' }, h('div', chiplar(MAQSADLAR.map(n => ({ id: String(n), nom: n + ' savol' })), String(kunlikMaqsad()), v => maqsadQoy(+v), { nom: 'Kunlik maqsad' }))),
       blok('Yozuv', { id: 's-yoz', izoh: 'Butun sayt matni tanlangan yozuvda ko‘rinadi' }, h('div', { 'data-lotin': '' }, chiplar([{ id: 'lotin', nom: 'Lotin' }, { id: 'kiril', nom: 'Кирилл' }], yozuv(), v => yozuvQoy(v), { nom: 'Yozuv' }))),
       // 16.12 (Sultan kartasi 18): o'z musiqam — Sozlamalar ichida (mp3 yuklash + YouTube havola)
       kirganmi() ? blok('Musiqam', { id: 's-mus', izoh: 'Doskadagi o‘yinlarda chalinadi: mp3 yuklang yoki YouTube havolasini qo‘ying' }, mq.musiqam()) : null,

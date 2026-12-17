@@ -5,7 +5,8 @@
 //   DIST=<yo'l> node test/smoke.mjs     — boshqa papkadagi build (katalog va soxta API ham o'sha papkadan olinadi)
 //   CHROME=<yo'l>                       — brauzer; berilmasa Playwright chromium'i, lokalda puppeteer keshidagi headless-shell
 //   PAR=3                           — bir vaqtda nechta brauzer (CI da 3, lokalda 1)
-//   FAQAT=sahifa,havola,oyin,mashq      — faqat shu bo'limlar
+//   FAQAT=sahifa,havola,oyin,mashq,telegram — faqat shu bo'limlar
+// 17.12: 375 px da «ustma-ust» (tugma ustida boshqa element, pastki tablar oxirgi tugmani yopishi) va Telegram tungi rejimi ham tekshiriladi.
 //   YOL=/kod,/oyin/mill             — faqat shu manzillar
 // Port ochilmaydi: fayllar ham, API ham Playwright route orqali beriladi.
 import { chromium } from 'playwright-core';
@@ -174,7 +175,42 @@ async function oyna(rol, en) {
     if (/topilmadi/i.test(s.nom)) p.xato('«Sahifa topilmadi» ochildi');
     else if (s.matn < 20) p.xato('sahifa bo‘sh');
     if (s.ortiq > 1) p.xato(`gorizontal surilish +${s.ortiq}px (${s.aybdor})`);
+    if (en === 375) for (const m of await p.ustma()) p.xato(m);
   };
+  // 17.12 (Sultan karta 13/13): telefonda «ustma-ust» — tugma/havola boshqa narsa ostida qolgan; pastki tablar oxirgi tugmani yopgan
+  p.ustma = () =>
+    p.evaluate(async () => {
+      const X = [];
+      const nom = e => e.tagName.toLowerCase() + String(e.getAttribute('class') || '').trim().split(/\s+/).slice(0, 2).map(c => (c ? '.' + c : '')).join('');
+      const yuqori = document.querySelector('.yuqori')?.getBoundingClientRect().bottom || 0;
+      const tab = document.querySelector('.tablar');
+      const tabR = tab && getComputedStyle(tab).display !== 'none' && tab.getBoundingClientRect().height ? tab.getBoundingClientRect() : null;
+      const past = tabR ? tabR.top : innerHeight;
+      const qopqoq = el => {
+        const r = el.getBoundingClientRect();
+        if (r.width < 8 || r.height < 8 || r.top < yuqori + 2 || r.bottom > past - 2 || r.left < 0 || r.right > innerWidth) return null;
+        const t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+        if (!t || el.contains(t) || t.contains(el) || t.closest('.pet, .maskot__pufak, .xabarnoma, [role=dialog], .toast')) return null;
+        return t;
+      };
+      for (const el of document.querySelectorAll('#main a[href], #main button, #main input, #main select')) {
+        if (el.closest('[hidden], details:not([open])') || getComputedStyle(el).visibility === 'hidden' || el.closest('[class*=karusel], [class*=lenta], .chat-doira')) continue;
+        const t = qopqoq(el);
+        if (t) X.push(`ustma-ust: ${nom(el)} «${(el.innerText || el.value || '').trim().slice(0, 24)}» ustida ${nom(t)}`);
+        if (X.length >= 3) break;
+      }
+      // sahifa oxirigacha surilganda oxirgi tugma pastki tablar ostida qolmasin
+      if (tabR) {
+        scrollTo(0, document.documentElement.scrollHeight);
+        await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+        const L = [...document.querySelectorAll('#main a[href], #main button')].filter(e => e.getBoundingClientRect().height > 8 && e.checkVisibility?.({ visibilityProperty: true }) !== false && !e.closest('[hidden], details:not([open])'));
+        const oxirgi = L.sort((a, b) => b.getBoundingClientRect().bottom - a.getBoundingClientRect().bottom)[0];
+        const tt = document.querySelector('.tablar').getBoundingClientRect().top;
+        if (oxirgi && oxirgi.getBoundingClientRect().top + 8 > tt && getComputedStyle(oxirgi).position !== 'fixed') X.push(`pastki tablar oxirgi tugmani yopadi: ${nom(oxirgi)}`);
+        scrollTo(0, 0);
+      }
+      return X;
+    });
   return p;
 }
 /** Ishlarni PAR ta oqimda bajaradi. */
@@ -296,6 +332,22 @@ if (kerak('mashq'))
         await p.tekshir();
         son.mashq++;
       });
+    await w.p?.yop();
+  });
+
+/* ---------- 5. Telegram mini app: tungi rejimda ham sayt bilan bir xil yorug' (17.12, Sultan karta 1/3) ---------- */
+if (kerak('telegram'))
+  ishlar.push(async () => {
+    const w = { rol: 'talaba', en: 375 };
+    await urin(w, '/ [telegram, tungi]', async p => {
+      await p.context().addInitScript(() => {
+        window.Telegram = { WebApp: { initData: 'query_id=x', initDataUnsafe: {}, colorScheme: 'dark', platform: 'ios', ready() {}, expand() {}, onEvent() {}, offEvent() {}, setHeaderColor() {}, setBackgroundColor() {}, setBottomBarColor() {}, BackButton: { show() {}, hide() {}, onClick() {}, offClick() {} }, MainButton: { hide() {} }, HapticFeedback: { impactOccurred() {} } } };
+      });
+      await p.och('/');
+      const t = await p.evaluate(() => document.documentElement.dataset.tema);
+      if (t !== 'kun') p.xato('Telegram tungi rejimida mini app yorug‘ emas (data-tema=' + t + ')');
+      son.tg = 1;
+    });
     await w.p?.yop();
   });
 

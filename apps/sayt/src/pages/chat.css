@@ -1485,3 +1485,8 @@
 .chat-lenta__kanal:not(:empty) { margin-bottom: 16px; }
 .chat-lenta__kanal .uy-kanal h2 { font-size: 17px; }
 .chat-lenta__kanal .uy-kanal { padding: 0 16px; }
+/* 17.12 (Sultan karta 9/13): AI ustoz · Murojaat · E'lonlar — bitta ixcham qator */
+.chat-tez { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 4px 0 10px; }
+.chat-tez__b { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 6px 8px; border-radius: 14px; background: var(--yuza, #fff); box-shadow: 0 1px 3px rgb(15 23 42 / 8%); color: inherit; text-decoration: none; font-weight: 600; font-size: 13px; white-space: nowrap; }
+.chat-tez__b .chat-av { width: 28px; height: 28px; min-width: 28px; }
+.chat-tez__b.faol { box-shadow: inset 0 0 0 2px #ffc800; }
