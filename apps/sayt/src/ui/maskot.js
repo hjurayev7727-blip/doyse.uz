@@ -64,19 +64,19 @@ function qoshimcha(kay) {
   return null;
 }
 
-export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cls = '', gaplar = GAPLAR, ayt = false } = {}) {
+export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cls = '', gaplar = GAPLAR, ayt = false, sodda = false } = {}) {
   const svg = s(
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
     qoshimcha(kay),
-    s('ellipse', { class: 'maskot__soya', cx: 105, cy: 196, rx: 58, ry: 6, fill: '#000', 'fill-opacity': 0.08 }),
+    !sodda && s('ellipse', { class: 'maskot__soya', cx: 105, cy: 196, rx: 58, ry: 6, fill: '#000', 'fill-opacity': 0.08 }),
     s(
       'g',
       { class: 'maskot__tana' },
       // 17.12 (Sultan karta «papka shaklini aniqroq»): orqa panel quloqchasi baland, ichida 2 varaq yaqqol ko'rinadi
       s('path', { d: 'M34 62q0-18 16-18h32q8 0 12 6l7 9h59q16 0 16 16v24H34z', fill: '#E8A900' }),
-      s('g', { class: 'maskot__qogoz' }, s('rect', { x: 62, y: 50, width: 98, height: 50, rx: 6, fill: '#EAF2FF', transform: 'rotate(5 111 75)' }), s('rect', { x: 50, y: 46, width: 102, height: 54, rx: 6, fill: '#fff', transform: 'rotate(-4 101 73)' }), s('path', { d: 'M62 60h52M62 70h68M62 80h44', stroke: '#D9D3C4', 'stroke-width': 4, 'stroke-linecap': 'round', transform: 'rotate(-4 101 73)' })),
-      qollar(kay, libos),
+      !sodda && s('g', { class: 'maskot__qogoz' }, s('rect', { x: 62, y: 50, width: 98, height: 50, rx: 6, fill: '#EAF2FF', transform: 'rotate(5 111 75)' }), s('rect', { x: 50, y: 46, width: 102, height: 54, rx: 6, fill: '#fff', transform: 'rotate(-4 101 73)' }), s('path', { d: 'M62 60h52M62 70h68M62 80h44', stroke: '#D9D3C4', 'stroke-width': 4, 'stroke-linecap': 'round', transform: 'rotate(-4 101 73)' })),
+      !sodda && qollar(kay, libos),
       s('rect', { x: 36, y: 74, width: 138, height: 114, rx: 30, fill: '#FFC800' }),
       s('path', { d: 'M36 150v8q0 30 30 30h78q30 0 30-30v-8q0 24-30 24H66q-30 0-30-24z', fill: '#F2B200' }),
       s('path', { d: 'M52 86q0-4 6-4h94', fill: 'none', stroke: '#fff', 'stroke-opacity': 0.5, 'stroke-width': 5, 'stroke-linecap': 'round' }),

@@ -15,7 +15,7 @@ const YASHIR = /^\/(doska|jonli|efir|kod\/|oyin\/|sertifikat\/oyin|kitob\/|maxfi
 
 let el;
 let ichi;
-let holat = { x: null, y: null, o: 84, yashirin: false, ochiq: true, libos: null, sotib: [] };
+let holat = { x: null, y: null, o: 56, yashirin: false, ochiq: true, libos: null, sotib: [] };
 let asosKay = 'salom';
 let vaqtliT;
 let uyquT;
@@ -29,7 +29,7 @@ const saqla = () => {
 const chegara = (v, a, b) => Math.min(Math.max(v, a), b);
 
 function chiz(kay) {
-  ichi.replaceChildren(maskot({ kay, libos: holat.libos, o: holat.o, gapir: false, cls: 'pet__maskot' }));
+  ichi.replaceChildren(maskot({ kay, libos: holat.libos, o: holat.o, gapir: false, cls: 'pet__maskot', sodda: true }));
 }
 
 const TOSIQ = '.chat-qalam';
@@ -111,7 +111,7 @@ function bekorchilik() {
   );
 }
 
-// 17.12 (Sultan karta): pet kartalar ustiga o'tiradi, oyoqlari osilib turadi; sahifa aylantirilsa karta bilan birga yuradi
+// 17.12 (Sultan karta): pet kartalar ustiga o'tiradi; sahifa aylantirilsa karta bilan birga yuradi
 const OTIR = '.karta, .ut-asosiy, .st-hero, .sert-yol, .ut-yol__k, .ut-mehmon';
 let otirgan = null; // { k: element, dx }
 let otirR = 0;
@@ -169,6 +169,19 @@ function jele(yon) {
   el.classList.add(yon === 'x' ? 'pet--jele-x' : 'pet--jele-y');
   navigator.vibrate?.(10);
 }
+// 17.12 (Sultan karta 1): qiyshaysa — prujinadek tebranib tik holatga qaytadi
+function prujina() {
+  el.classList.remove('pet--prujina');
+  void el.offsetWidth;
+  el.classList.add('pet--prujina');
+}
+// 17.12 (Sultan karta 2): chetga yopishganda suyuqdek cho'zilib, keyin joyiga tushadi
+function oqim() {
+  el.classList.remove('pet--oqim');
+  void el.offsetWidth;
+  el.classList.add('pet--oqim');
+  navigator.vibrate?.(8);
+}
 function otish(vx, vy) {
   otishToxtat();
   const o = holat.o;
@@ -217,6 +230,7 @@ function otish(vx, vy) {
     if (tinch) {
       el.classList.remove('pet--suril', 'pet--uchmoqda');
       joylash();
+      prujina();
       saqla();
       otishR = 0;
       return;
@@ -345,7 +359,7 @@ function boshqaruv() {
       const kH = Math.round((holat.o * 210) / 220);
       const ry = bosh.ry ?? holat.y;
       const tomon = holat.x < -holat.o * 0.25 ? 'chap' : holat.x > innerWidth - holat.o * 0.75 ? 'ong' : ry < 30 ? 'tepa' : ry > innerHeight - kH * 0.7 ? 'past' : null;
-      if (tomon) ((holat.yashirin = true), (holat.tomon = tomon));
+      if (tomon) ((holat.yashirin = true), (holat.tomon = tomon), oqim());
       const k = !holat.yashirin && kartaTop(holat.x, holat.y + kH);
       if (k) {
         el.classList.remove('pet--ushlandi', 'pet--suril');
@@ -355,6 +369,7 @@ function boshqaruv() {
         return;
       }
       joylash();
+      if (!tomon) prujina();
       saqla();
     } else if (holat.yashirin) {
       const kH = Math.round((holat.o * 210) / 220);
@@ -364,6 +379,7 @@ function boshqaruv() {
       holat.yashirin = false;
       holat.tomon = null;
       joylash();
+      prujina();
       saqla();
     } else {
       sakra();
@@ -372,11 +388,16 @@ function boshqaruv() {
   };
   el.addEventListener('pointerup', qoy);
   el.addEventListener('pointercancel', qoy);
-  // ikki marta bosish: o'lchamni almashtirish (kichik ⇄ katta)
+  // 17.12 (Sultan karta 5): ikki marta bosish — o'z joyiga (pastki o'ng burchak) qaytadi, tik turadi
   el.addEventListener('dblclick', () => {
-    holat.o = holat.o < 100 ? 140 : 72;
-    chiz(el.dataset.uxlaydi ? 'uyqu' : asosKay);
+    otishToxtat();
+    tur();
+    holat.x = null;
+    holat.y = null;
+    holat.yashirin = false;
+    holat.tomon = null;
     joylash();
+    prujina();
     saqla();
   });
   // kompyuterda g'ildirak bilan o'lcham
@@ -440,7 +461,6 @@ function giroUrnat() {
       if (!el || el.hidden || e.gamma == null) return;
       const g = Math.max(-30, Math.min(30, e.gamma));
       const b = Math.max(-30, Math.min(30, (e.beta || 45) - 45));
-      el.style.setProperty('--og', g * 0.5 + 'deg');
       const m = el.querySelector('.maskot');
       m?.style.setProperty('--kx', (g / 30) * 4 + 'px');
       m?.style.setProperty('--ky', (b / 30) * 4 + 'px');
@@ -468,9 +488,10 @@ export function petUrnat() {
   if (el || typeof window === 'undefined') return;
   try {
     holat = { ...holat, ...JSON.parse(localStorage.getItem(KALIT) || '{}') };
+    if (holat.o === 84 && !holat.o56) ((holat.o = 56), (holat.o56 = 1)); // eski odatiy o'lcham → yangi kichik (karta 4)
+    holat.o56 = 1;
   } catch {}
   ichi = h('span.pet__ichi');
-  const oyoq = h('span.pet__oyoqlar', h('i'), h('i'));
   // 17.12 (Sultan: «kattalashtirish, kichiklashtirish bo'lsin»): kompyuterda ustiga kelganda − / + tugmalari
   const olcham = d => e => {
     e.stopPropagation();
@@ -480,7 +501,7 @@ export function petUrnat() {
     saqla();
   };
   const tug = (t, d, nom) => h('button.pet__ol', { type: 'button', title: nom, 'aria-label': nom, onpointerdown: e => e.stopPropagation(), onclick: olcham(d) }, t);
-  el = h('div.pet', { 'aria-hidden': 'true' }, oyoq, ichi, h('span.pet__olcham', tug('−', -16, 'Kichiklashtirish'), tug('+', 16, 'Kattalashtirish')));
+  el = h('div.pet', { 'aria-hidden': 'true' }, ichi, h('span.pet__olcham', tug('−', -16, 'Kichiklashtirish'), tug('+', 16, 'Kattalashtirish')));
   document.body.append(el);
   chiz(asosKay);
   joylash();
