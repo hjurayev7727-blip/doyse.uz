@@ -8,7 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bosh, tugma, bolimBosh, ommabopQator, skelet } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
-import { MEXANIKA, MASHQLAR } from '../data/katalog.js';
+import { MEXANIKA, MASHQLAR, MEX_TALAB } from '../data/katalog.js';
 import { ikon } from '../ui/ikon.js';
 import { mavzuOyna, mavzuOyinlari } from './mavzu-tanlov.js';
 import { ozlashFoiz } from '../core/ozlash.js';
@@ -241,7 +241,10 @@ async function mavzuTanla(o) {
     if (!MAV.has(k)) MAV.set(k, { id: k, fan: g.fan, t: g.t, nom: g.title, tur: new Set() });
     MAV.get(k).tur.add(g.type);
   }
-  const mos = [...MAV.values()].filter(m => mavzuOyinlari(m).some(x => x.id === o.id));
+  // 17.12 tuzatish (Sultan: «Fan bo'sh»): sinf o'yinlari (Sud zali, Poyga...) mavzuOyinlari'da yo'q — talab bevosita MEX_TALAB dan
+  const talab = MEX_TALAB[o.id];
+  const bor = m => ({ q: m.tur.has('quiz'), p: m.tur.has('xotira'), t: m.tur.has('tasnif'), w: m.fan === 'jh' || m.fan === 'dhn', o: m.fan === 'xoh' })[talab];
+  const mos = [...MAV.values()].filter(m => (talab ? bor(m) : mavzuOyinlari(m).some(x => x.id === o.id)));
   const fanN = new Map((r.fans || []).map(f => [f.id, f.n]));
   const fanlarR = [...new Set(mos.map(m => m.fan))];
   let fan = fanlarR.includes(S.joriyFan) ? S.joriyFan : fanlarR[0];
