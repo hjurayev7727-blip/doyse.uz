@@ -1,0 +1,1205 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Konstitutsiyaviy huquqqa kirish",
+ "mavzu_id": "k01",
+ "mavzu_id_izoh": "Saytda k01 = «Konstitutsiyaviy huquqqa kirish» (dastur M1/A1: konstitutsiyaviy huquq soha va fan sifatida, predmeti, usullari, normalari, munosabatlari, manbalari va tizimi; konstitutsiyaviy-huquqiy javobgarlik). Darslik qo‘lda yo‘q: nazariy savollar dastur va umumiy qabul qilingan ta’riflarga tayanadi (sert=false, asos bo‘sh yoki misol moddasi), normativ savollar Konstitutsiya va «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga asoslangan.",
+ "dastur_mavzu_raqami": 1,
+ "manbalar": [
+  "«Cyber University» davlat universiteti «Konstitutsiyaviy huquq» fanining o‘quv dasturi (2026/2027), M1/A1 «Konstitutsiyaviy huquqqa kirish»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 3, 6, 8, 15, 21, 67, 92, 94, 95, 98, 104, 107, 109, 111, 118, 119, 124, 125, 127, 128-moddalar",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun (20.04.2021, O‘RQ-682; 2023-yil O‘RQ-880, 2024-yil O‘RQ-909, O‘RQ-976, 2025-yil O‘RQ-1054, 2026-yil O‘RQ-1158, O‘RQ-1166, O‘RQ-1190 o‘zgartishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-5378966",
+  "Nazariy savollar: dasturning M1/A1 mavzusi (konstitutsiyaviy-huquqiy munosabatlar, normalar tushunchasi, tuzilishi va turlari) doirasida, o‘zakda «Dasturga ko‘ra», sert=false; dasturdagi asosiy adabiyot (Konstitutsiyaviy huquq: darslik. — T.: TDYU, 2024) matni qo‘lda yo‘q"
+ ],
+ "savollar": [
+  {
+   "id": "kh-01-01",
+   "tur": "test",
+   "q": "Dasturga ko‘ra konstitutsiyaviy huquq qanday ikki jihatda o‘rganiladi?",
+   "o": [
+    "Mustaqil huquq sohasi va yuridik fan sifatida",
+    "Xalqaro huquq va milliy huquq tarmog‘i sifatida",
+    "Ommaviy huquq va xususiy huquq sohasi sifatida",
+    "Moddiy huquq va protsessual huquq sohasi sifatida"
+   ],
+   "c": 0,
+   "e": "Dastur konstitutsiyaviy huquqni bir tomondan normalar tizimidan iborat huquq sohasi, ikkinchi tomondan shu sohani o‘rganuvchi yuridik fan sifatida ko‘rib chiqadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-02",
+   "tur": "test",
+   "q": "Dasturga ko‘ra quyidagi munosabatlardan qaysi biri konstitutsiyaviy huquq predmetiga kiradi?",
+   "o": [
+    "Oldi-sotdi shartnomasidan kelib chiqadigan fuqarolik-huquqiy munosabatlar",
+    "Davlat hokimiyati organlari tizimini tashkil etish munosabatlari",
+    "Ish beruvchi bilan xodim o‘rtasidagi mehnat munosabatlari",
+    "Er-xotin o‘rtasidagi umumiy mulkka oid munosabatlar"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyaviy huquq jamiyat va davlat hayotining asosiy munosabatlarini, jumladan davlat hokimiyati organlari tizimining tashkil etilishini tartibga soladi; qolgan munosabatlar fuqarolik, mehnat va oila huquqi predmetidir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-03",
+   "tur": "test",
+   "q": "Huquq fakulteti talabasi Rahimov Javohir amaliyotda 4 ta holatni qayd etdi. Dasturga ko‘ra ulardan qaysi biri konstitutsiyaviy-huquqiy munosabatga misol bo‘ladi?",
+   "o": [
+    "Prokuratura xodimiga intizomiy tartibda jazo qo‘llanildi",
+    "Hokimlik o‘z idorasi uchun yangi mebel sotib oldi",
+    "YHXB inspektori haydovchiga ma’muriy jarima soldi",
+    "Senat Bosh prokuror lavozimiga nomzodni ma’qulladi"
+   ],
+   "c": 3,
+   "e": "Bosh prokuror nomzodini ma’qullash Senatning Konstitutsiyada belgilangan mutlaq vakolati bo‘lib, davlat hokimiyati organlari o‘rtasidagi konstitutsiyaviy munosabatdir; qolganlari mehnat, fuqarolik va ma’muriy munosabatlardir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-01-04",
+   "tur": "test",
+   "q": "Dasturga ko‘ra quyidagilardan qaysi biri asosan konstitutsiyaviy-huquqiy munosabatlarga xos subyekt hisoblanadi?",
+   "o": [
+    "O‘zbekiston xalqi sifatidagi umumiy jamoa",
+    "Mas’uliyati cheklangan jamiyat ishtirokchisi",
+    "Yakka tartibdagi tadbirkor sifatidagi fuqaro",
+    "Mehnat shartnomasi asosida ishlovchi xodim"
+   ],
+   "c": 0,
+   "e": "Xalq, davlat, davlat organlari, ma’muriy-hududiy birliklar kabi subyektlar asosan konstitutsiyaviy-huquqiy munosabatlarda qatnashadi; Konstitutsiyaga ko‘ra xalqni millatidan qat’i nazar O‘zbekiston fuqarolari tashkil etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-05",
+   "tur": "test",
+   "q": "Dasturga ko‘ra quyidagilardan qaysi biri konstitutsiyaviy-huquqiy munosabatlar obyektiga misol bo‘ladi?",
+   "o": [
+    "Sotilgan tovarning sifat ko‘rsatkichi",
+    "Mehnat shartnomasining amal qilish muddati",
+    "Davlat hududi va davlat chegarasi",
+    "Jinoyat sodir etish usuli va quroli"
+   ],
+   "c": 2,
+   "e": "Davlat hududi, davlat hokimiyati, davlat ramzlari kabi ne’matlar konstitutsiyaviy-huquqiy munosabatlar obyekti bo‘ladi; Konstitutsiyaga ko‘ra davlat chegarasi va hududi daxlsiz va bo‘linmasdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-06",
+   "tur": "test",
+   "q": "Dasturga ko‘ra konstitutsiyaviy huquqda huquqiy tartibga solishning qaysi usuli ustunlik qiladi?",
+   "o": [
+    "Dispozitiv (taraflar tengligi) usuli",
+    "Imperativ (hokimiyat-buyruq) usuli",
+    "Tavsiyaviy (rag‘batlantirish) usuli",
+    "Shartnomaviy (kelishuv) usuli"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyaviy huquq normalari asosan davlat hokimiyatini tashkil etish va amalga oshirish bilan bog‘liq bo‘lgani uchun ularda qat’iy belgilovchi, majburlovchi usul ustun turadi; dispozitiv usul ham uchraydi, ammo yordamchi o‘rinda.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-07",
+   "tur": "test",
+   "q": "Dasturga ko‘ra Konstitutsiyaning quyidagi normalaridan qaysi biri taqiqlovchi norma hisoblanadi?",
+   "o": [
+    "Qonunchilik palatasi o‘zini o‘zi tarqatib yuborishi mumkin",
+    "Prezident tadbirkorlik faoliyati bilan shug‘ullanishi mumkin emas",
+    "Vazirlar Mahkamasi a’zolari parlament so‘rovlariga javob berishi shart",
+    "Har kim qulay atrof-muhitga ega bo‘lish huquqiga ega"
+   ],
+   "c": 1,
+   "e": "Taqiqlovchi norma muayyan xatti-harakatni man etadi: Prezident o‘z vazifasini bajarib turgan davrda tadbirkorlik bilan shug‘ullana olmaydi; qolgan normalar vakolat beruvchi, majburiyat yuklovchi va huquq beruvchi normalardir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-08",
+   "tur": "test",
+   "q": "Dasturga ko‘ra Konstitutsiyaning «O‘zbekiston Respublikasining poytaxti — Toshkent shahri» degan normasi qaysi turga kiradi?",
+   "o": [
+    "Taqiqlovchi (man etuvchi) norma",
+    "Muvaqqat (vaqtinchalik amal qiluvchi) norma",
+    "Vakolat beruvchi (ruxsat beruvchi) norma",
+    "Belgilovchi (ta’sis etuvchi) norma"
+   ],
+   "c": 3,
+   "e": "Bu norma hech kimga xatti-harakat buyurmaydi va hech narsani man etmaydi, balki muayyan huquqiy holatni qat’iy belgilab qo‘yadi; bunday normalar konstitutsiyaviy huquqqa xosdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-09",
+   "tur": "test",
+   "q": "Qonunchilik palatasi deputati Yo‘ldoshev Akmal qonun loyihalarini kiritish va ko‘rib chiqish tartibini belgilovchi normalarni o‘rganmoqda. Dasturga ko‘ra bu normalar qaysi turga kiradi?",
+   "o": [
+    "Moddiy konstitutsiyaviy-huquqiy normalar",
+    "Protsessual konstitutsiyaviy-huquqiy normalar",
+    "Taqiqlovchi konstitutsiyaviy-huquqiy normalar",
+    "Vaqtinchalik konstitutsiyaviy-huquqiy normalar"
+   ],
+   "c": 1,
+   "e": "Huquq va majburiyatlarni amalga oshirish tartibini, jumladan qonunchilik jarayonining bosqichlarini belgilovchi normalar protsessual normalar hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-01-10",
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri normativ-huquqiy hujjatlar turlari ro‘yxatida nomlanmagan?",
+   "o": [
+    "Oliy Majlis palatalarining qarorlari",
+    "Vazirliklar va idoralarning buyruqlari",
+    "Prezident Administratsiyasi Rahbarining farmoyishlari",
+    "Oliy sud Plenumining sud amaliyotiga oid qarorlari"
+   ],
+   "c": 3,
+   "e": "Qonundagi turlar ro‘yxati qonun chiqaruvchi va ijro etuvchi hokimiyat organlari hamda mahalliy organlar hujjatlarini qamrab oladi; sud Plenumi qarorlari bu ro‘yxatga kiritilmagan.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-11",
+   "tur": "test",
+   "q": "Talaba Usmonov Diyor referatida Prezident farmonini «qonun hujjati» deb atadi. «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra bu to‘g‘rimi?",
+   "o": [
+    "Ha: Prezident farmonlari ham qonun hujjatlari sirasiga to‘liq kiradi",
+    "Ha, agar farmon Senat tasdig‘iga kiritilgan bo‘lsa",
+    "Yo‘q: Prezident farmonlari qonunosti hujjatlari sirasiga kiradi",
+    "Yo‘q: farmonlar normativ-huquqiy hujjat hisoblanmaydi"
+   ],
+   "c": 2,
+   "e": "Qonun Prezident farmonlari va qarorlarini qonunosti hujjatlari qatoriga kiritadi; qonun hujjatlari deb Konstitutsiya va Oliy Majlis tomonidan qabul qilinadigan hujjatlar e’tirof etiladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-12",
+   "tur": "test",
+   "q": "Vazirlik buyrug‘i bilan fuqarolarning chet elga chiqishini cheklash uchun yangi asoslar belgilandi. Bu masala qonunda tartibga solinmagan. Buyruqning bu qoidasi qanday baholanadi?",
+   "o": [
+    "Asosli: vazirlik o‘z sohasida har qanday normani belgilay oladi",
+    "Asosli, agar buyruq Adliya vazirligida ro‘yxatdan o‘tkazilgan bo‘lsa",
+    "Asossiz: bunday cheklovni viloyat hokimining qarori belgilaydi",
+    "Asossiz: huquqlarni cheklash qonun darajasida hal etilishi lozim"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyaga ko‘ra inson huquqlari faqat qonunga muvofiq cheklanishi mumkin, qonunosti hujjatlarida esa qonun darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilashga yo‘l qo‘yilmaydi.",
+   "asos": "Konstitutsiya 21-modda 3-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 11-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-13",
+   "tur": "test",
+   "q": "Aloqa sohasini tartibga solish bo‘yicha maxsus vakolatga ega vazirlik 2025-yilda, xuddi shu maqomdagi boshqa idora 2026-yilda aloqa xizmatlari bo‘yicha bir-biriga zid buyruqlar qabul qildi. Qaysi buyruq qo‘llaniladi?",
+   "o": [
+    "Maxsus vakolatli vazirlikning 2025-yildagi buyrug‘i",
+    "Keyinroq qabul qilingan idoraning 2026-yildagi buyrug‘i",
+    "Adliya vazirligi tanlagan buyruq, nizo hal qilinguncha",
+    "Ikkala buyruq ham Konstitutsiyaviy sud qaroriga qadar"
+   ],
+   "c": 0,
+   "e": "Teng yuridik kuchga ega hujjatlar ziddiyatida odatda keyinroq qabul qilingani qo‘llaniladi, biroq sohani tartibga solish uchun maxsus vakolati bor organ hujjati teng darajadagi boshqa organ hujjatiga nisbatan yuqoriroq yuridik kuchga ega.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 18-modda 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-14",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasining tadbirkorlar zimmasiga yangi hisobot topshirish majburiyatini yuklovchi qarori 2027-yil 1-fevralda rasmiy e’lon qilindi. Qarorda kuchga kirish sanasi ko‘rsatilmagan. U qachondan kuchga kiradi?",
+   "o": [
+    "Rasmiy e’lon qilingan kundan e’tiboran",
+    "E’lon qilingan kundan 1 oy o‘tgach",
+    "E’lon qilingan kundan kamida 3 oy o‘tgach",
+    "Adliya vazirligida ro‘yxatdan o‘tgan kundan"
+   ],
+   "c": 2,
+   "e": "Tadbirkorlik subyektlari zimmasiga yangi majburiyat yuklovchi yoki tartib-taomilni murakkablashtiruvchi hujjatlar ularga moslashish uchun vaqt berish maqsadida e’londan keyin kamida 3 oy o‘tgach kuchga kiradi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 40-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-15",
+   "tur": "test",
+   "q": "2027-yil 1-martda kuchga kirgan qonun muayyan huquqbuzarlik uchun jarimani oshirdi. Qonunda u 2027-yil 1-yanvardan yuzaga kelgan munosabatlarga ham tatbiq etilishi yozilgan. Fevralda huquqbuzarlik sodir etgan Ergashev Sardorga qaysi jarima qo‘llanadi?",
+   "o": [
+    "Huquqbuzarlik vaqtidagi oldingi miqdordagi jarima",
+    "Yangi qonundagi oshirilgan miqdordagi jarima",
+    "2 miqdorning o‘rtacha arifmetigiga teng jarima",
+    "Sud tanlovi bo‘yicha qonundagi istalgan miqdordagi jarima"
+   ],
+   "c": 0,
+   "e": "Qonunga orqaga qaytish kuchi qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan hollarda beriladi, ammo javobgarlikni joriy etuvchi yoki kuchaytiruvchi qoidalarga bunday kuch berishga yo‘l qo‘yilmaydi; shuning uchun qonundagi bu ko‘rsatma jarimaga tatbiq etilmaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 41-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-16",
+   "tur": "test",
+   "q": "Turkiya fuqarosi Yilmaz Mehmet Toshkentda yashab, tadbirkorlik bilan shug‘ullanadi. U «O‘zbekiston normativ-huquqiy hujjatlari faqat uning fuqarolariga taalluqli» deb soliq to‘lashdan bosh tortdi. Uning fikri qanday baholanadi?",
+   "o": [
+    "Asosli: hujjatlar shaxslar doirasi bo‘yicha fuqarolar bilan cheklangan",
+    "Asosli, agar u doimiy yashash guvohnomasini olmagan bo‘lsa",
+    "Asossiz, agar u O‘zbekistonda 183 kundan ortiq yashagan bo‘lsa",
+    "Asossiz: hujjatlar hududdagi chet el fuqarolariga ham tatbiq etiladi"
+   ],
+   "c": 3,
+   "e": "Normativ-huquqiy hujjatlar O‘zbekiston fuqarolari bilan bir qatorda uning hududidagi chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarga ham tatbiq etiladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 44-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-17",
+   "tur": "test",
+   "q": "Tuman hokimining ko‘chma savdo joylariga oid qarori imzolandi, ammo rasmiy manbalarda e’lon qilinmadi. Shu qarorga tayanib, tadbirkor Qosimova Gulnoraning savdo joyidan foydalanish huquqi bekor qilindi. Bu qanday baholanadi?",
+   "o": [
+    "Asossiz: e’lon qilinmagan qaror asosida huquqdan mahrum etib bo‘lmaydi",
+    "Asosli: qaror hokim imzolagan kundan boshlab kuchga kirgan",
+    "Asosli, agar qaror hokimlik binosida e’lon sifatida osib qo‘yilgan bo‘lsa",
+    "Asossiz, chunki bunday masalani tuman Kengashi hal qiladi"
+   ],
+   "c": 0,
+   "e": "Normativ-huquqiy hujjatlar, jumladan hokim qarorlari, rasmiy nashrlarda e’lon qilinishi kerak; hech kim rasmiy e’lon qilinmagan hujjat asosida biron-bir huquqidan mahrum qilinishi mumkin emas.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 1-qism, 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-18",
+   "tur": "test",
+   "q": "Mahalla fuqarolar yig‘ini raisi Turg‘unov Baxtiyor yig‘in qarorini «mahalla hududida umummajburiy normativ-huquqiy hujjat» deb e’lon qildi. «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra bu to‘g‘rimi?",
+   "o": [
+    "Ha: fuqarolar yig‘ini mahalliy davlat hokimiyati organi sanaladi",
+    "Ha, agar qarorni mahalla aholisining ko‘pchiligi qo‘llagan bo‘lsa",
+    "Yo‘q: yig‘in qarori kuchga kirishi uchun Senat tasdig‘i zarur",
+    "Yo‘q: fuqarolar yig‘ini normativ hujjat qabul qiluvchi organ emas"
+   ],
+   "c": 3,
+   "e": "Qonun normativ-huquqiy hujjat qabul qilishga haqli organlarni aniq ro‘yxat bilan belgilaydi va unda fuqarolarning o‘zini o‘zi boshqarish organlari yo‘q; Konstitutsiyaga ko‘ra ular davlat hokimiyati organlari tizimiga kirmaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 4-modda 1-qism; Konstitutsiya 127-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-19",
+   "tur": "test",
+   "q": "Viloyat hokimi 2 ta qaror imzoladi: biri bilan Rustamov Ilhom bo‘lim boshlig‘i etib tayinlandi, ikkinchisi bilan viloyatdagi barcha bozorlarning ish vaqti belgilandi. Qaysi biri normativ-huquqiy hujjat hisoblanadi?",
+   "o": [
+    "Ilhomni lavozimga tayinlash to‘g‘risidagi qaror",
+    "Ikkala qaror ham, chunki ular hokim tomonidan imzolangan",
+    "Viloyat bozorlarining ish vaqtini belgilagan qaror",
+    "Ikkala qaror ham, chunki ular viloyat hududida majburiy"
+   ],
+   "c": 2,
+   "e": "Normativ hujjat umummajburiy davlat ko‘rsatmasi sifatida noaniq doiradagi shaxslar uchun huquqiy norma belgilaydi; muayyan shaxsni lavozimga tayinlash esa bir marta qo‘llanadigan individual hujjatdir.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-20",
+   "tur": "test",
+   "q": "Qonunchilik palatasi bir necha marta Konstitutsiyaga zid qarorlar qabul qildi, mamlakatda favqulodda holat joriy etilmagan. Konstitutsiyaga ko‘ra Prezident palatani tarqatib yuborish haqidagi qarorni qanday tartibda qabul qiladi?",
+   "o": [
+    "Senatning 2/3 ovozi bilan roziligini olib qabul qiladi",
+    "Konstitutsiyaviy sud bilan bamaslahat qabul qiladi",
+    "Oliy sud Plenumining xulosasi asosida qabul qiladi",
+    "Referendum natijasiga ko‘ra bamaslahat qabul qiladi"
+   ],
+   "c": 1,
+   "e": "Palata bir necha marta Konstitutsiyaga zid qarorlar qabul qilgan taqdirda Prezident uni tarqatib yuborishga haqli, ammo bu qaror Konstitutsiyaviy sud bilan maslahatlashgan holda qabul qilinadi, bu Konstitutsiyaviy sudning ishtirokini nazarda tutuvchi kafolatdir.",
+   "asos": "Konstitutsiya 111-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-21",
+   "tur": "test",
+   "q": "Konstitutsiyaviy huquq nazariyasiga ko‘ra konstitutsiyaviy-huquqiy javobgarlik asosan qaysi subyektlarga nisbatan qo‘llanadi?",
+   "o": [
+    "Ma’muriy huquqbuzarlik sodir etgan har qanday fuqaroga",
+    "Mehnat shartnomasi shartlarini buzgan ish beruvchiga",
+    "Fuqarolik shartnomasini bajarmagan kontragentga",
+    "Davlat hokimiyati organlari va ularning mansabdor shaxslariga"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyaviy-huquqiy javobgarlik siyosiy-huquqiy xarakterga ega bo‘lib, asosan ommaviy hokimiyatni amalga oshiruvchi organlar va mansabdor shaxslarga nisbatan qo‘llanadi; qolgan holatlar ma’muriy, mehnat va fuqarolik javobgarligiga oid.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-22",
+   "tur": "test",
+   "q": "Qonunchilik palatasi qishloq xo‘jaligi vazirining hisobotini eshitib, uni qoniqarsiz deb topdi va «vazirni lavozimidan ozod etish to‘g‘risida» qaror qabul qildi. Konstitutsiyaga ko‘ra palata qanday harakat qilishga haqli edi?",
+   "o": [
+    "Vazirni o‘z qarori bilan lavozimidan ozod etishga",
+    "Ishonchsizlik votumini vazirning o‘ziga bildirishga",
+    "Iste’foga chiqarish taklifini Prezidentga kiritishga",
+    "Vazirni Senat orqali iste’foga chiqarishga"
+   ],
+   "c": 2,
+   "e": "Vazirlar Mahkamasi a’zosining hisoboti yakunlariga ko‘ra Qonunchilik palatasi uni iste’foga chiqarish haqidagi taklifni Prezidentga ko‘rib chiqish uchun kiritishi mumkin; vazirni lavozimidan ozod etish Prezident vakolatidir.",
+   "asos": "Konstitutsiya 118-modda 8-qism; Konstitutsiya 109-modda 1-qism 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-23",
+   "tur": "test",
+   "q": "Tuman hokimligi bo‘limi fermer Raximova Zarinaga yer ajratishda qonunni buzdi. Hokim Mirzayev Otabek: «Qarorni bo‘lim tayyorlagan, men javob bermayman», dedi. Konstitutsiyaga ko‘ra uning fikri qanday baholanadi?",
+   "o": [
+    "Asossiz: hokim o‘zi boshqaradigan organ qarorlari uchun shaxsan javobgar",
+    "Asosli: javobgarlik qarorni tayyorlagan bo‘lim boshlig‘ida",
+    "Asosli, agar hokim qarorni shaxsan imzolamagan bo‘lsa",
+    "Asossiz: javobgarlik hokim bilan bo‘lim boshlig‘i o‘rtasida teng taqsimlanadi"
+   ],
+   "c": 0,
+   "e": "Hokim o‘z vakolatlarini yakkaboshchilik asosida amalga oshiradi va o‘zi rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun shaxsan javobgar bo‘ladi.",
+   "asos": "Konstitutsiya 125-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-24",
+   "tur": "test",
+   "q": "Talaba Nurmatova Sevara constituteproject.org bazasi orqali Germaniya, Fransiya va O‘zbekiston konstitutsiyalaridagi parlament vakolatlarini solishtirib jadval tuzdi. U fanning qaysi tadqiqot usulidan foydalangan?",
+   "o": [
+    "Tarixiy-huquqiy usul",
+    "Qiyosiy-huquqiy usul",
+    "Statistik tahlil usuli",
+    "Sotsiologik so‘rov usuli"
+   ],
+   "c": 1,
+   "e": "Turli davlatlarning konstitutsiyaviy institutlarini o‘zaro solishtirib, umumiy va farqli jihatlarini aniqlash qiyosiy-huquqiy usulning mohiyatini tashkil etadi; dastur jahon konstitutsiyalari bazasi bilan ishlashni shu maqsadda nazarda tutadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-01-25",
+   "tur": "test",
+   "q": "Dasturga ko‘ra konstitutsiyaviy huquq huquq sohasi sifatida qanday tizimni tashkil etadi?",
+   "o": [
+    "Normalar va ular birlashgan institutlar tizimini",
+    "Sud qarorlari va sud amaliyoti tizimini",
+    "Konstitutsiya boblari va moddalari tizimini",
+    "Davlat organlari va mansabdorlar tizimini"
+   ],
+   "c": 0,
+   "e": "Soha tizimi bir turdagi munosabatlarni tartibga soluvchi normalar guruhlaridan, masalan fuqarolik yoki saylov huquqi institutlaridan tashkil topadi; Konstitutsiya esa sohaning manbai bo‘lib, uning tuzilishi soha tizimiga teng emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-26",
+   "tur": "test",
+   "q": "Toshkentlik Ismoilova Shahzoda 2026-yil 10-dekabrda 18 yoshga to‘ldi va saylash huquqiga ega bo‘ldi. Dasturga ko‘ra bu huquqni vujudga keltirgan yuridik fakt qaysi turga kiradi?",
+   "o": [
+    "Qonuniy harakat (shaxsning ixtiyoriy xatti-harakati)",
+    "Huquqbuzarlik (g‘ayriqonuniy xatti-harakat)",
+    "Hodisa (shaxs irodasiga bog‘liq bo‘lmagan holat)",
+    "Ma’muriy hujjat (davlat organining akti)"
+   ],
+   "c": 2,
+   "e": "Yoshga to‘lish shaxs xohish-irodasiga bog‘liq bo‘lmagan holda yuz beradi, shuning uchun hodisa hisoblanadi; Konstitutsiyaga ko‘ra 18 yoshga to‘lgan fuqarolar saylash huquqiga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-01-27",
+   "tur": "test",
+   "q": "Dasturga ko‘ra konstitutsiyaviy-huquqiy munosabatning mazmunini nima tashkil etadi?",
+   "o": [
+    "Munosabatda qatnashuvchi shaxslar doirasi",
+    "Subyektlarning huquqlari va yuridik majburiyatlari",
+    "Munosabat yo‘naltirilgan moddiy va nomoddiy ne’mat",
+    "Munosabat yuzaga kelishiga sabab bo‘lgan voqea"
+   ],
+   "c": 1,
+   "e": "Munosabat tarkibida subyekt, obyekt va mazmun ajratiladi; mazmun qatnashchilarning subyektiv huquqlari va ularga mos yuridik majburiyatlaridan iborat.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-28",
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning asosiy prinsiplari qatorida qaysi biri nazarda tutilgan?",
+   "o": [
+    "Hujjat loyihalari tayyorlanishining maxfiyligi",
+    "Hujjatlarga rioya etishning ixtiyoriyligi",
+    "Normativ tartibga solishning markazlashmaganligi",
+    "Ijtimoiy munosabatlarni tartibga solishning barqarorligi"
+   ],
+   "c": 3,
+   "e": "Qonunda konstitutsiyaviylik, qonuniylik, oshkoralik, ilmiylik, tartibga solishning tizimliligi, kompleksliligi va barqarorligi asosiy prinsiplar sifatida mustahkamlangan.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 5-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-29",
+   "tur": "test",
+   "q": "Yuridik klinika talabalari Adliya vazirligiga yangi qonun loyihasini tayyorlash haqida taklif yubormoqchi. Hamkasbi Oripov Sherzod «bunga davlat organlarigina haqli» dedi. Qonunga ko‘ra kim haq?",
+   "o": [
+    "Sherzod: taklif kiritish davlat organlariga tegishli",
+    "Talabalar: jismoniy shaxslar taklif kiritishga haqli",
+    "Sherzod: taklifni deputatlar orqali kiritish shart",
+    "Talabalar, agar taklifni notarius tasdiqlagan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Jismoniy va yuridik shaxslar tegishli davlat organlariga normativ-huquqiy hujjatlar loyihalarini tayyorlash to‘g‘risida takliflar kiritishga haqli.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 20-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-30",
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra normativ-huquqiy hujjat loyihasi qaysi ekspertizalardan o‘tkazilishi shart?",
+   "o": [
+    "Iqtisodiy va moliyaviy ekspertizalardan",
+    "Lingvistik va ilmiy ekspertizalardan",
+    "Huquqiy va korrupsiyaga qarshi ekspertizalardan",
+    "Ekologik va gender ekspertizalaridan"
+   ],
+   "c": 2,
+   "e": "Qonunda 2 turdagi ekspertiza majburiy qilib belgilangan; iqtisodiy, moliyaviy, ilmiy, lingvistik, ekologik va boshqa ekspertizalar ishlab chiquvchi yoki qabul qiluvchi organ qaroriga ko‘ra o‘tkaziladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 25-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-31",
+   "tur": "test",
+   "q": "Vazirlik qaror loyihasini lingvistik ekspertizaga yubordi. Ekspert Hamidova Feruza xulosasida 5 ta taklif berdi, vazirlik 2 tasini qabul qilmadi. Bu masala qonunga ko‘ra qanday hal etiladi?",
+   "o": [
+    "Inobatga olinmagan bandlar bo‘yicha tushuntirishli ma’lumotnoma tayyorlanadi",
+    "Ekspert xulosasi majburiy, loyiha uning takliflari asosida qayta ishlanadi",
+    "Xulosaning qabul qilinmagan qismi Adliya vazirligi tomonidan hal etiladi",
+    "Ekspert xulosasi tavsiyaviy, uni ko‘rib chiqish ham talab etilmaydi"
+   ],
+   "c": 0,
+   "e": "Ekspertlarning xulosalari tavsiya xususiyatiga ega, biroq ishlab chiquvchi ularni ko‘rib chiqishi lozim; xulosaning inobatga olinmagan bandlari yuzasidan tushuntirishlar bilan ma’lumotnoma tayyorlanadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 25-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-32",
+   "tur": "test",
+   "q": "Vazirlik bosh yuristi Karimova Nilufar Vazirlar Mahkamasi qarorlarining 4 ta loyihasini ko‘rib chiqmoqda. Qonunga ko‘ra ulardan qaysi biri tartibga solish ta’sirini baholashdan o‘tkazilishi kerak?",
+   "o": [
+    "Tadbirkorlar uchun yangi litsenziya talabini joriy etuvchi loyiha",
+    "Vazirlik markaziy apparati tuzilmasini o‘zgartiruvchi loyiha",
+    "Hukumat majlislari bayonnomasini yuritish tartibiga oid loyiha",
+    "Vazirlik bo‘limlari o‘rtasida vazifalarni taqsimlovchi loyiha"
+   ],
+   "c": 0,
+   "e": "Tadbirkorlik faoliyatiga, fuqarolarning huquqlari va qonuniy manfaatlariga hamda atrof-muhitga ta’sir ko‘rsatuvchi hujjatlar va ularning loyihalari tartibga solish ta’sirini baholashdan o‘tkaziladi; ichki tashkiliy masalalar bunga kirmaydi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 35-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-33",
+   "tur": "test",
+   "q": "Qozog‘iston fuqarosi Abenov Nurlan O‘zbekistonda vaqtincha ishlamoqda. Uning ijtimoiy ta’minoti masalasida O‘zbekiston qonuni va 2 davlat o‘rtasidagi xalqaro shartnoma turlicha qoida belgilagan. Konstitutsiyaga ko‘ra qaysi qoida qo‘llaniladi?",
+   "o": [
+    "O‘zbekiston qonunida belgilangan qoida",
+    "Ikkisidan keyinroq qabul qilinganining qoidasi",
+    "Xalqaro shartnomada belgilangan qoida",
+    "Konstitutsiyaviy sud tanlagan hujjat qoidasi"
+   ],
+   "c": 2,
+   "e": "Agar O‘zbekistonning xalqaro shartnomasida qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi.",
+   "asos": "Konstitutsiya 15-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-34",
+   "tur": "test",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra Konstitutsiya va qonunlarning mamlakat butun hududida ijrosini qaysi organ tashkil etadi va ta’minlaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Adliya vazirligi",
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Bosh prokuraturasi",
+    "Prezident Administratsiyasining Rahbari"
+   ],
+   "c": 1,
+   "e": "Vazirlar Mahkamasi ijro etuvchi hokimiyat organi sifatida Konstitutsiya va qonunlar ijrosini respublikaning butun hududida tashkil etadi va ta’minlaydi; vazirliklar va mahalliy organlar bu vazifani o‘z doirasida bajaradi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 48-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-35",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasining maktabgacha ta’lim tashkilotlariga qabul qilish haqidagi qarori qoidalari yangi qonunga to‘liq kiritildi. Huquqshunos Sattorov Bekzod qaror endi nima bo‘lishini so‘ramoqda. Qonunga ko‘ra qaror taqdiri qanday hal etiladi?",
+   "o": [
+    "Qonun bilan birga parallel amal qilaveradi",
+    "Qonundan ustun kuchga ega bo‘lib qoladi",
+    "O‘z kuchini yo‘qotgan deb topilishi lozim",
+    "Konstitutsiyaviy sud ruxsati bilan saqlanadi"
+   ],
+   "c": 2,
+   "e": "Qoidalari qonunda aks etgan qonunosti hujjatlari takroriy tartibga solishni bartaraf etish uchun o‘z kuchini yo‘qotgan deb topilishi lozim.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 33-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-36",
+   "tur": "tf",
+   "q": "Vazirlik o‘z buyrug‘ini rasmiy nashrda to‘liq matn o‘rniga qisqacha bayon tarzida e’lon qildi. Bunday e’lon qilish qonunga muvofiq.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Normativ-huquqiy hujjatni bayon tarzida rasmiy e’lon qilishga yo‘l qo‘yilmaydi, u barcha rekvizitlari ko‘rsatilgan holda to‘liq matnda e’lon qilinadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-37",
+   "tur": "tf",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra fuqarolar referendum yo‘li bilan normativ-huquqiy hujjatlar qabul qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun davlat organlari bilan bir qatorda fuqarolarning referendum orqali normativ-huquqiy hujjat qabul qilish imkoniyatini ham nazarda tutadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-38",
+   "tur": "tf",
+   "q": "Dasturga ko‘ra konstitutsiyaviy-huquqiy normalarning aksariyatida sanksiya normaning o‘zida bevosita ko‘rsatiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyaviy normalarning ko‘pchiligi sanksiyasiz tuziladi; ularni buzganlik uchun choralar boshqa moddalarda yoki boshqa soha qonunlarida belgilanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-39",
+   "tur": "tf",
+   "q": "Toshkent shahar hokimi o‘z qarorida uning faqat Chilonzor tumani hududida amal qilishini belgiladi. Hokim bunga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hujjatni qabul qilgan organ uning makon bo‘yicha amal qilish doirasini cheklab qo‘yishi mumkin.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 42-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-40",
+   "tur": "tf",
+   "q": "Normativ-huquqiy hujjatni rasmiy sharhlash jarayonida unga normani aniqlashtiruvchi qo‘shimchalar kiritilishiga yo‘l qo‘yiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Rasmiy sharhlash amaldagi normaning mazmunini tushuntiradi; bu jarayonda hujjatga tuzatish, o‘zgartish va qo‘shimchalar kiritish taqiqlanadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-41",
+   "tur": "yoz",
+   "q": "Dasturga ko‘ra huquqiy normaning uni qo‘llash uchun zarur shart-sharoitlarni ko‘rsatuvchi elementi qanday ataladi? (bitta so‘z)",
+   "w": "gipoteza",
+   "len": 8,
+   "e": "Norma tarkibida qo‘llanish shartlarini ko‘rsatuvchi qism, xulq-atvor qoidasining o‘zi va uni buzish oqibatlari ajratiladi; birinchisi gipoteza deb ataladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-01-42",
+   "tur": "yoz",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra normativ-huquqiy hujjat, agar uning matnida boshqacha izoh berilmagan bo‘lsa, qanday amal qiladi? (bitta so‘z)",
+   "w": "muddatsiz",
+   "len": 9,
+   "e": "Hujjat matnida boshqacha izoh bo‘lmasa, u muddatsiz amal qiladi; amal qilish muddati butun hujjat yoki uning bir qismi uchun alohida belgilanishi mumkin.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 43-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-43",
+   "tur": "yoz",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra normativ-huquqiy hujjatning makon bo‘yicha amal qilishi uni qabul qilgan organning ___ bilan belgilanadi. (bitta so‘z, bosh shaklda)",
+   "w": "yurisdiksiya",
+   "len": 12,
+   "e": "Hujjatning hududiy amal qilish doirasi uni qabul qilgan organning yurisdiksiyasi bilan belgilanadi: masalan, viloyat hokimining qarori o‘sha viloyat hududida amal qiladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 42-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-44",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra huquqiy prinsip va normalarni tizimlashtiruvchi, ijtimoiy munosabatlarning eng muhim sohasini kompleks tartibga soluvchi qonunlar qanday shaklda qabul qilinishi mumkin? (bitta so‘z, birlikda)",
+   "w": "kodeks",
+   "len": 6,
+   "e": "Qonunlar huquqiy prinsip va normalarni mustahkamlovchi, birlashtiruvchi va tizimlashtiruvchi kodekslar tarzida qabul qilinishi mumkin.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 9-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-45",
+   "tur": "sl",
+   "q": "Vazirlik qonun loyihasini 2027-yil 1-martda normativ-huquqiy hujjatlar loyihalari muhokamasi portaliga joylashtirdi. Loyihaning jamoatchilik muhokamasi muddati kamida necha kun bo‘lishi kerak?",
+   "v": 15,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Muhokama muddatini ishlab chiquvchi belgilaydi, ammo u loyiha portalga joylashtirilgan kundan e’tiboran 15 kundan kam bo‘lmasligi kerak; vazirlik va idoralar buyruqlari loyihalari uchun alohida muddat belgilangan.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 24-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-01-46",
+   "tur": "sl",
+   "q": "Vazirlik normativ-huquqiy hujjat qabul qilingan kundan e’tiboran necha kun ichida uni davlat ro‘yxatidan o‘tkazish uchun Adliya vazirligiga taqdim etadi?",
+   "v": 10,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Vazirliklar va idoralar normativ-huquqiy hujjatlarni qabul qilingan kundan e’tiboran 10 kun ichida davlat ro‘yxatidan o‘tkazish uchun Adliya vazirligiga taqdim etadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 37-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-47",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra Bosh vazir lavozimiga taqdim etilgan nomzod necha marta rad etilgan taqdirda Prezident Bosh vazirni tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli?",
+   "v": 3,
+   "mn": 1,
+   "mx": 5,
+   "tol": 0,
+   "e": "Nomzod 3 marta rad etilsa, Prezident Bosh vazirni o‘zi tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli bo‘ladi; bu parlament va ijro hokimiyati o‘rtasidagi o‘zaro tiyib turish vositasidir.",
+   "asos": "Konstitutsiya 118-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-48",
+   "tur": "tr",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunda sanab o‘tilgan normativ-huquqiy hujjatlar turlarini ro‘yxatdagi tartibda joylashtiring.",
+   "o": [
+    "O‘zbekiston Respublikasining Konstitutsiyasi",
+    "O‘zbekiston Respublikasining qonunlari",
+    "Prezidentning farmonlari va qarorlari",
+    "Vazirlar Mahkamasining qarorlari",
+    "Mahalliy davlat hokimiyati organlarining qarorlari"
+   ],
+   "e": "Qonun turlarni Konstitutsiyadan boshlab mahalliy davlat hokimiyati organlarining qarorlarigacha sanab o‘tadi; bu tartib ularning yuridik kuchi nisbatiga mos keladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 6-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-49",
+   "tur": "tr",
+   "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning maqsadi bayon qilingan moddada sanalgan normativ-huquqiy hujjat bilan ishlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Rejalashtirish",
+    "Tashabbus qilish",
+    "Tayyorlash",
+    "Ekspertizadan o‘tkazish",
+    "Kelishish",
+    "Qabul qilish",
+    "E’lon qilish"
+   ],
+   "e": "Qonun hujjatni rejalashtirishdan boshlab tashabbus qilish, tayyorlash, ekspertizadan o‘tkazish, kelishish, qabul qilish va e’lon qilishgacha bo‘lgan munosabatlarni izchil tartibga soladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 1-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-01-50",
+   "tur": "tr",
+   "q": "Normativ-huquqiy hujjat loyihasini jamoatchilik muhokamasidan o‘tkazish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ishlab chiquvchi loyihani muhokama portaliga joylashtiradi",
+    "Belgilangan muddat davomida jamoatchilik muhokamasi o‘tkaziladi",
+    "Kelib tushgan takliflar hisobga olinib, loyiha maromiga yetkaziladi",
+    "Muhokama natijalari Adliya vazirligiga va qabul qiluvchi organga kiritiladi"
+   ],
+   "e": "Loyiha qabul qiluvchi organga kiritilishidan oldin portalga joylashtiriladi, muhokama qilinadi, takliflar asosida takomillashtiriladi va natijalar huquqiy ekspertiza hamda ko‘rib chiqish uchun taqdim etiladi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 24-modda 1-qism, 3-qism, 5-qism, 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-01-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Oliy ta’lim vazirligi buyrug‘i bilan talabalar turar joylariga joylashtirish tartibi o‘zgartirilib, yangi talab — ota-onaning notarial tasdiqlangan roziligi joriy etildi. Buyruq vazirlikning rasmiy veb-saytida joylashtirildi, ammo Adliya vazirligida davlat ro‘yxatidan o‘tkazilmagan. Universitet talabalar turar joyi mudiri Abduraimov Shuhrat shu buyruqqa tayanib, 1-kurs talabasi Yusupova Mohinurni turar joyga joylashtirishni rad etdi. Mohinur buyruq ro‘yxatdan o‘tkazilmaganini bilib, universitet rektoriga shikoyat qildi. Vazirlik matbuot xizmati «buyruq saytda e’lon qilingan, demak u amal qiladi» degan izoh berdi.",
+   "savollar": [
+    "Davlat ro‘yxatidan o‘tkazilmagan vazirlik buyrug‘i huquqiy oqibat keltiradimi?",
+    "Mudirning rad etishi qanday baholanadi?",
+    "Buyruqni amalga kiritgan mansabdor shaxslarga qanday javobgarlik nazarda tutilgan?"
+   ],
+   "irac": {
+    "muammo": "Davlat ro‘yxatidan o‘tkazilmagan, lekin vazirlik saytida joylashtirilgan buyruq talabalarga nisbatan qo‘llanishi va rad etishga asos bo‘lishi mumkinmi?",
+    "norma": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning 37-moddasi 2-qismiga ko‘ra vazirliklar va idoralarning davlat ro‘yxatidan o‘tkazilmagan normativ-huquqiy hujjatlari tegishli munosabatlarni tartibga solish uchun asos bo‘la olmaydi va huquqiy oqibatlarga olib kelmaydi; 3-qismga ko‘ra bunday hujjatlarni amalga kiritgan mansabdor shaxslar qonunda belgilangan tartibda ma’muriy javobgarlikka tortiladi.",
+    "tahlil": "Buyruq vazirlikning normativ hujjati bo‘lib, Adliya vazirligida davlat ro‘yxatidan o‘tkazilmagan. Saytda joylashtirilishi ro‘yxatdan o‘tkazishning o‘rnini bosmaydi, shuning uchun matbuot xizmatining izohi asossiz. Mudir huquqiy oqibat keltirmaydigan hujjatga tayanib Mohinurga qo‘shimcha talab qo‘ygan. Buyruqni ro‘yxatdan o‘tkazmasdan amalga kiritgan vazirlik mansabdor shaxslari javobgarlik masalasi ochiq.",
+    "xulosa": "1) Yo‘q, ro‘yxatdan o‘tkazilmagan buyruq huquqiy oqibat keltirmaydi. 2) Rad etish asossiz, Mohinur avvalgi tartibda joylashtirilishi kerak. 3) Mansabdor shaxslar qonunda belgilangan tartibda ma’muriy javobgarlikka tortiladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ro‘yxatdan o‘tkazilmagan buyruqni qo‘llash mumkinligi masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "37-moddaning 2-qismi va 3-qismi to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Saytda joylashtirish, mudirning harakati va matbuot izohi norma bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 37-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-01-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Qonunchilik palatasi bilan Bosh vazir o‘rtasida Davlat budjeti ijrosi masalasida ziddiyatlar bir necha oy davomida doimiy tus oldi. 2027-yil fevralda 45 nafar deputat Bosh vazirga ishonchsizlik votumi bildirish haqidagi taklifni Prezident nomiga rasman kiritdi, ammo masala palata muhokamasiga kiritilmadi. Martda 56 nafar deputat imzolagan yangi taklif kiritildi va masala muhokamaga qo‘yildi. Ovoz berishda 96 nafar deputat votumni yoqlab ovoz berdi. Deputat Sobirov Akmal «ko‘pchilik yoqladi, endi Prezident Bosh vazirni ozod etishi shart» dedi. Bosh vazir esa «votum qabul qilinsa ham, men ketaman, vazirlar o‘z lavozimida qoladi» deb bayonot berdi.",
+   "savollar": [
+    "Fevraldagi taklif nima uchun muhokamaga kiritilmadi?",
+    "Martdagi ovoz berish natijasida votum qabul qilinganmi?",
+    "Votum qabul qilingan taqdirda qanday oqibat yuzaga keladi va Bosh vazirning bayonoti to‘g‘rimi?"
+   ],
+   "irac": {
+    "muammo": "Bosh vazirga nisbatan ishonchsizlik votumini muhokamaga kiritish va qabul qilish uchun Konstitutsiyada qanday miqdoriy shartlar belgilangan va votumning oqibati nimadan iborat?",
+    "norma": "Konstitutsiyaning 92-moddasiga ko‘ra Qonunchilik palatasi 150 deputatdan iborat. 119-moddaning 1-qismiga ko‘ra ziddiyatlar doimiy tus olganda deputatlar umumiy sonining kamida 1/3 qismi Prezident nomiga rasman kiritgan taklif bo‘yicha masala palata muhokamasiga kiritiladi; 2-qismga ko‘ra votum deputatlar umumiy sonining kamida 2/3 qismi ovoz bersa qabul qilinadi, Prezident Bosh vazirni lavozimidan ozod etish to‘g‘risida qaror qabul qiladi va Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga iste’foga chiqadi.",
+    "tahlil": "150 deputatning 1/3 qismi 50 nafarni tashkil etadi; fevraldagi taklifni 45 nafar deputat kiritgan, shuning uchun u muhokamaga kiritilmagan. Martdagi taklifni 56 nafar deputat kiritgan, bu talabga javob beradi. Votum uchun kamida 100 ovoz kerak, 96 ovoz yetarli emas; Akmalning «ko‘pchilik» haqidagi fikri oddiy ko‘pchilik bilan malakali ko‘pchilikni aralashtirgan. Bosh vazirning bayonoti ham noto‘g‘ri, chunki votum qabul qilinsa butun tarkib iste’foga chiqadi.",
+    "xulosa": "1) Taklif deputatlar umumiy sonining kamida 1/3 qismi (50 nafar) tomonidan kiritilmagani uchun. 2) Yo‘q, 100 ovoz o‘rniga 96 ovoz berilgan. 3) Prezident Bosh vazirni lavozimidan ozod etadi va Vazirlar Mahkamasining butun tarkibi iste’foga chiqadi; bayonot noto‘g‘ri."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Votumni kiritish va qabul qilish shartlari masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "92-modda va 119-moddaning 1-2-qismlari to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "45, 56 va 96 raqamlari 1/3 va 2/3 talablari bilan hisoblab solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 92-modda; Konstitutsiya 119-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-01-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Surxondaryo viloyati xalq deputatlari Kengashi qaror qabul qilib, viloyat dehqon bozorlarida faqat viloyatda davlat ro‘yxatidan o‘tgan tadbirkorlar savdo qilishini belgiladi. Shu qaror ijrosi yuzasidan Termiz tuman hokimi Eshonqulov Farhod o‘z qarori bilan boshqa viloyatlarda ro‘yxatdan o‘tgan tadbirkorlarning savdo joylarini yopdi, jumladan samarqandlik tadbirkor Jo‘rayeva Malikaning do‘koni yopildi. Malika Senat a’zosiga murojaat qildi va masala Senatda ko‘rildi. Prezident tuman hokimining qarorini bekor qildi va uni Konstitutsiyani buzgani uchun o‘z qarori bilan lavozimidan ozod etdi. Viloyat hokimi «tuman hokimini men tayinlayman va ozod etaman, Prezident bu masalaga aralasha olmaydi» dedi. Kengash raisi Berdiyeva Nodira esa «Kengash qarorini sud bekor qilmaguncha u amal qiladi» deb bayonot berdi.",
+   "savollar": [
+    "Viloyat Kengashining qarorini qaysi organ bekor qilishga haqli?",
+    "Prezidentning tuman hokimi qarorini bekor qilishi va uni lavozimidan ozod etishi qonuniymi?",
+    "Viloyat hokimi va Kengash raisining e’tirozlari asoslimi va bu choralar qanday javobgarlik turiga kiradi?"
+   ],
+   "dastlabki_xulosa": "Kengash qarori Konstitutsiyaga zid; uni Senat bekor qilishga haqli. Prezident tuman hokimi qarorini bekor qilishga va uni lavozimidan ozod etishga haqli, viloyat hokimi va Kengash raisining e’tirozlari asossiz.",
+   "irac": {
+    "muammo": "Konstitutsiya va qonunlarga zid mahalliy hujjatlar qaysi organlar tomonidan bekor qilinadi va tuman hokimini lavozimidan ozod etishda Prezident hamda viloyat hokimi vakolatlari qanday nisbatda?",
+    "norma": "Konstitutsiyaning 67-moddasiga ko‘ra hududda iqtisodiy makon birligi, tovarlar va xizmatlarning erkin harakatlanishi kafolatlanadi. 95-moddaning 1-qismi 12-bandiga ko‘ra Senat mahalliy davlat hokimiyati vakillik organlarining qonunchilik normalariga muvofiq bo‘lmagan qarorlarini bekor qiladi. 109-moddaning 1-qismi 16-bandiga ko‘ra Prezident hokimlarning hujjatlarini to‘xtatadi va bekor qiladi; 15-bandiga ko‘ra Konstitutsiyani, qonunlarni buzgan tuman va shahar hokimlarini o‘z qarori bilan lavozimidan ozod etishga haqli. 124-moddaning 2-qismiga ko‘ra tuman hokimlarini odatda viloyat hokimi tayinlaydi va ozod etadi.",
+    "tahlil": "Kengash qarori savdo huquqini tadbirkor qayerda ro‘yxatdan o‘tganiga bog‘lab, iqtisodiy makon birligini buzgan; bunday qarorni Senat bekor qilishga haqli, buning uchun sud qarori shart emas. Tuman hokimining qarori Konstitutsiyaga zid hujjat ijrosi uchun qabul qilingan va Malikaning huquqlarini buzgan; Prezident hokimlar hujjatlarini bekor qilish vakolatiga ega. Viloyat hokimining tuman hokimini tayinlash va ozod etish vakolati Prezidentning Konstitutsiyani buzgan tuman hokimini ozod etish huquqini istisno etmaydi. Bu choralar hokimiyat subyektlarining Konstitutsiyani buzgani uchun Konstitutsiyada belgilangan noqulay oqibatlardir.",
+    "xulosa": "1) Senat. 2) Ha, Prezident hokimlar hujjatlarini bekor qilishga va Konstitutsiyani buzgan tuman hokimini o‘z qarori bilan ozod etishga haqli. 3) Ikkala e’tiroz ham asossiz; choralar konstitutsiyaviy-huquqiy javobgarlik choralari hisoblanadi, Malikaning savdo joyi tiklanishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Javoblar qisqa va aniq taxmin qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Mahalliy hujjatlarni bekor qilish va hokimni ozod etish masalalari ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "67, 95, 109 va 124-moddalar to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir subyekt harakati va e’tirozi norma bilan birma-bir solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Yakuniy xulosa (C)",
+     "mezon": "Har 3 savolga asoslangan javob va javobgarlik turi ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 67-modda; Konstitutsiya 95-modda 1-qism 12-band; Konstitutsiya 109-modda 1-qism 15-band, 16-band; Konstitutsiya 124-modda 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Konstitutsiyaviy huquq (huquq sohasi)",
+   "tarif": "Milliy huquq tizimining yetakchi sohasi; jamiyat va davlat hayotining asosiy, fundamental munosabatlarini tartibga soluvchi huquqiy normalar majmui.",
+   "asos": ""
+  },
+  {
+   "atama": "Konstitutsiyaviy huquq fani",
+   "tarif": "Konstitutsiyaviy huquq sohasining normalari, ularni amalga oshirish amaliyoti va rivojlanish qonuniyatlarini o‘rganuvchi yuridik bilimlar tizimi.",
+   "asos": ""
+  },
+  {
+   "atama": "Konstitutsiyaviy-huquqiy munosabat",
+   "tarif": "Konstitutsiyaviy-huquqiy normalar bilan tartibga solinadigan, jamiyat va davlat hayotining asosiy jihatlariga oid ijtimoiy munosabat.",
+   "asos": ""
+  },
+  {
+   "atama": "Konstitutsiyaviy-huquqiy norma",
+   "tarif": "Konstitutsiyaviy huquq predmetiga kiruvchi munosabatlarni tartibga soluvchi, davlat tomonidan o‘rnatilgan va qo‘riqlanadigan umummajburiy xulq-atvor qoidasi.",
+   "asos": ""
+  },
+  {
+   "atama": "Konstitutsiyaviy huquq manbalari",
+   "tarif": "Konstitutsiyaviy-huquqiy normalar ifodalangan va mustahkamlangan huquqiy hujjatlar; ular orasida O‘zbekiston Respublikasi Konstitutsiyasi yetakchi o‘rin egallaydi.",
+   "asos": ""
+  },
+  {
+   "atama": "Konstitutsiyaviy-huquqiy javobgarlik",
+   "tarif": "Konstitutsiyaviy normalarni buzganlik uchun Konstitutsiyada nazarda tutilgan noqulay oqibatlar qo‘llanishidan iborat, siyosiy-huquqiy xarakterdagi yuridik javobgarlik turi.",
+   "asos": ""
+  },
+  {
+   "atama": "Qonunchilik",
+   "tarif": "Qonunchilik hujjatlari bo‘lgan normativ-huquqiy hujjatlar majmui; O‘zbekiston Respublikasining qonunchiligini tashkil etadi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 7-modda 1-qism"
+  },
+  {
+   "atama": "Rasmiy sharhlash",
+   "tarif": "Normativ-huquqiy hujjatda noaniqliklar topilgan, u amaliyotda noto‘g‘ri yoki ziddiyatli tarzda qo‘llanilgan taqdirda vakolatli organ tomonidan amalga oshiriladigan sharhlash.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 1-qism"
+  },
+  {
+   "atama": "Huquqiy eksperiment",
+   "tarif": "Hujjat yoki normaning samaradorligini muayyan hudud va (yoki) shaxslar doirasida, belgilangan vaqt oralig‘ida sinovdan o‘tkazishga oid chora-tadbirlar majmui.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 34-modda 1-qism"
+  },
+  {
+   "atama": "Tartibga solish ta’sirini baholash",
+   "tarif": "Loyiha qabul qilinishining ehtimoliy oqibatlarini va tartibga solish maqsadlariga erishilishini aniqlash va baholashga qaratilgan chora-tadbirlar majmui.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 35-modda 1-qism"
+  },
+  {
+   "atama": "Huquqiy ekspertiza",
+   "tarif": "Loyihaning Konstitutsiya, qonunlar, yuqoriroq yuridik kuchga ega hujjatlar va yuridik-texnik talablarga muvofiqligini tekshirish.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 26-modda 1-qism"
+  },
+  {
+   "atama": "Loyihalarni kelishish",
+   "tarif": "Loyihani qabul qiluvchi organga kiritilguniga qadar manfaatdor davlat organlari va tashkilotlar bilan majburiy tartibda muvofiqlashtirish.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 30-modda 1-qism"
+  },
+  {
+   "atama": "Jamoatchilik monitoringi",
+   "tarif": "Fuqarolar, o‘zini o‘zi boshqarish organlari, ro‘yxatga olingan NNTlar va OAVning normativ hujjatlar ijrosini qonunga muvofiq kuzatib borishi.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 53-modda 4-qism"
+  },
+  {
+   "atama": "Norma ijodkorligi ishining rejalari",
+   "tarif": "Tartibga solish talab qilinadigan muammolarni aniqlash va tahlil qilish yakunlariga ko‘ra tayyorlanadigan, loyihalar tayyorlashni rejalashtirish hujjatlari.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 19-modda 1-qism"
+  },
+  {
+   "atama": "Ekspert",
+   "tarif": "Loyihani tayyorlashda bevosita ishtirok etmagan, loyihaga baho berishda mustaqil bo‘lgan tashkilot yoki shaxs, shu jumladan xorijiy olim va mutaxassis.",
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 25-modda 3-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-01-s1",
+   "vaziyat": "Navoiy viloyati hokimi Karmana tuman hokimining tungi savdoni cheklovchi qarorining amal qilishini 2 oyga to‘xtatib turdi. Tuman hokimi Ahmedov Ravshan «qarorimni o‘zim to‘xtata olaman xolos, viloyat hokimi sudga murojaat qilishi kerak edi» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asosli: hujjatni uni qabul qilgan organgina to‘xtatib tura oladi",
+    "E’tiroz asossiz: yuqori turuvchi organ ham hujjatni muayyan muddatga to‘xtata oladi",
+    "E’tiroz asosli: hujjatni to‘xtatib turish sud qarori bilan amalga oshiriladi"
+   ],
+   "c": 1,
+   "izoh": "Hujjat yoki uning bir qismining amal qilishi uni qabul qilgan organ yoxud uning yuqori turuvchi organi tomonidan muayyan muddatga yoki muayyan hodisa yuz berguniga qadar to‘xtatib turilishi mumkin.",
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 45-modda 1-qism"
+  },
+  {
+   "id": "kh-01-s2",
+   "vaziyat": "Advokat Rahimova Dilfuza sudda Prezident farmoni matnini Telegram kanalidagi nusxadan keltirdi. Kanaldagi matnda farmonning 1 ta bandi tushib qolgan. Qarama-qarshi taraf vakili Tursunov Alisher bu matn dalil sifatida yaroqsiz, rasmiy manbadagi matnga tayanish kerak, deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asossiz: tarqatilgan har qanday matn teng kuchga ega",
+    "E’tiroz asossiz, agar kanal davlat organiga tegishli bo‘lsa",
+    "E’tiroz asosli: rasmiy manbada e’lon qilingan matnga tayaniladi"
+   ],
+   "c": 2,
+   "izoh": "Prezident farmonlari qonunchilik ma’lumotlari milliy bazasi va boshqa rasmiy manbalarda e’lon qilinadi; norasmiy nashrlar va elektron tizimlarda tarqatishda rasmiy matnning aniq takrorlanishi ta’minlanishi kerak, tafovut bo‘lsa rasmiy matnga tayaniladi.",
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 5-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 39-modda 1-qism"
+  },
+  {
+   "id": "kh-01-s3",
+   "vaziyat": "Samarqand viloyati hokimining qarorida viloyat bozorlari soat 07:00 da ochilishi, keyinroq qabul qilingan Urgut tuman hokimining qarorida esa 09:00 da ochilishi belgilangan. Tadbirkor Xudoyberdiyev Anvar savdoni soat 07:00 da boshlagani uchun tuman hokimligi undan tushuntirish xati talab qildi.",
+   "variantlar": [
+    "Tuman hokimi qarori qo‘llaniladi: u keyinroq qabul qilingan",
+    "Tuman hokimi qarori qo‘llaniladi: u mahalliy sharoitga yaqinroq",
+    "Viloyat hokimi qarori qo‘llaniladi: u yuqoriroq yuridik kuchga ega"
+   ],
+   "c": 2,
+   "izoh": "Tuman hokimining qarorlari yuqori turuvchi mahalliy organlar qarorlari asosida qabul qilinadi; hujjatlar o‘rtasida tafovut bo‘lsa, yuqoriroq yuridik kuchga ega hujjat qo‘llaniladi, qabul qilingan sana teng kuchli hujjatlar uchungina ahamiyatli.",
+   "daraja": 1,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 16-modda 3-qism; «Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 18-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-01-s4",
+   "vaziyat": "Tergovchi Qonunchilik palatasi deputati Nazarov Jamshidni firibgarlik ishi bo‘yicha ayblanuvchi sifatida jinoiy javobgarlikka tortish to‘g‘risida qaror chiqardi. Bosh prokuror Qonunchilik palatasiga taqdimnoma kiritmagan, palata bu masalani ko‘rmagan. Jamshidning himoyachisi qaror ustidan shikoyat qildi.",
+   "variantlar": [
+    "Qaror qonuniy: daxlsizlik deputatni ushlab turishdan himoya qiladi xolos",
+    "Qaror noqonuniy: palata roziligi Bosh prokuror taqdimiga binoan hal etiladi",
+    "Qaror qonuniy, agar tergov viloyat prokurori nazoratida olib borilsa"
+   ],
+   "c": 1,
+   "izoh": "Qonunchilik palatasi deputati palata roziligisiz jinoiy javobgarlikka tortilishi mumkin emas; deputatni daxlsizlik huquqidan mahrum etish masalasini palata Bosh prokurorning taqdimiga binoan hal etadi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 104-modda 3-qism; Konstitutsiya 94-modda 1-qism 9-band"
+  },
+  {
+   "id": "kh-01-s5",
+   "vaziyat": "Vazirlar Mahkamasi qarorining bir bandi sudlarda turlicha qo‘llanmoqda. Tadbirkorlar uyushmasi raisi Hasanova Dildora rasmiy sharh berishni so‘rab Konstitutsiyaviy sudga murojaat qildi.",
+   "variantlar": [
+    "Murojaat noto‘g‘ri yo‘naltirilgan: sharhni qarorni qabul qilgan organ beradi",
+    "Konstitutsiyaviy sud sharh beradi: u barcha hujjatlarni sharhlaydi",
+    "Sharhni Adliya vazirligi beradi: u loyihaga huquqiy ekspertiza o‘tkazgan"
+   ],
+   "c": 0,
+   "izoh": "Konstitutsiyaviy sud Konstitutsiya va qonunlar normalariga rasmiy sharh beradi, qonunosti hujjatlari normalariga esa ularni qabul qilgan organlar rasmiy sharh beradi.",
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 55-modda 2-qism, 4-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-01-m1",
+   "ko_rsatma": "Normativ-huquqiy hujjat bilan tasdiqlanadigan hujjatni u belgilaydigan masala bilan moslang",
+   "juftlar": [
+    [
+     "Nizom",
+     "Davlat organi yoki tashkilotning maqomi, vazifalari va funksiyalari"
+    ],
+    [
+     "Qoidalar",
+     "Biror-bir faoliyatni amalga oshirishga doir talablar"
+    ],
+    [
+     "Yo‘riqnoma",
+     "Normativ hujjatlarni qo‘llashning aniqlashtiruvchi jihatlari"
+    ],
+    [
+     "Reglament",
+     "Davlat organining ish tartibi va ma’muriy tartib-taomillar"
+    ],
+    [
+     "Doktrina",
+     "Muayyan sohadagi milliy manfaatlarni ta’minlash maqsadi va prinsiplari"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 17-modda 2-qism, 3-qism, 4-qism, 5-qism, 8-qism"
+  },
+  {
+   "id": "kh-01-m2",
+   "ko_rsatma": "Normativ-huquqiy hujjatni uning rasmiy matnini tasdiqlovchi mansabdor shaxs bilan moslang",
+   "juftlar": [
+    [
+     "O‘zbekiston Respublikasining qonuni",
+     "O‘zbekiston Respublikasining Prezidenti"
+    ],
+    [
+     "Qonunchilik palatasining qarori",
+     "Qonunchilik palatasining Spikeri"
+    ],
+    [
+     "Vazirlar Mahkamasining qarori",
+     "O‘zbekiston Respublikasining Bosh vaziri"
+    ],
+    [
+     "Vazirlikning buyrug‘i",
+     "Hujjatni qabul qilgan organ rahbari"
+    ],
+    [
+     "Xalq deputatlari Kengashining qarori",
+     "Tegishli xalq deputatlari Kengashining raisi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 36-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-01-b1",
+   "matn": "Normativ-huquqiy hujjat qonunchilikka muvofiq qabul qilingan, umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilashga, o‘zgartirishga yoki bekor qilishga qaratilgan ___ hujjatdir.",
+   "javob": [
+    "rasmiy"
+   ],
+   "daraja": 1,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "id": "kh-01-b2",
+   "matn": "O‘zbekiston Respublikasining xalqaro shartnomalari xalqaro huquqning umume’tirof etilgan prinsip va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining ___ qismidir.",
+   "javob": [
+    "tarkibiy"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 15-modda 3-qism"
+  },
+  {
+   "id": "kh-01-b3",
+   "matn": "Normativ-huquqiy hujjatlarning e’lon qilinishi ular qo‘llanilishining ___ shartidir.",
+   "javob": [
+    "majburiy"
+   ],
+   "daraja": 1,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 38-modda 6-qism"
+  },
+  {
+   "id": "kh-01-b4",
+   "matn": "Turli normativ-huquqiy hujjatlarning yuridik kuchi bo‘yicha o‘zaro nisbati O‘zbekiston Respublikasining Konstitutsiyasiga, normativ-huquqiy hujjatlarni qabul qilgan organlarning vakolatlariga va ___, ushbu hujjatlarning turlariga, shuningdek normativ-huquqiy hujjat qabul qilingan sanaga muvofiq belgilanadi.",
+   "javob": [
+    "maqomiga"
+   ],
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 18-modda 1-qism"
+  },
+  {
+   "id": "kh-01-b5",
+   "matn": "Normativ-huquqiy hujjatlar qabul qilish huquqiga ega bo‘lgan organlar normativ-huquqiy hujjatlar loyihalarini tayyorlashning joriy (yarim yillik va yillik) hamda ___ (1 yildan ortiq muddatga) mo‘ljallangan rejalarini (dasturlarini) ishlab chiqishi va tasdiqlashi mumkin.",
+   "javob": [
+    "istiqbolga"
+   ],
+   "daraja": 2,
+   "asos": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun 19-modda 2-qism"
+  }
+ ]
+}
