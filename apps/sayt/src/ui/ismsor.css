@@ -1,0 +1,60 @@
+/* 17.12 (Sultan): ism-familiya — to'liq ekran, markazda, katta (pastdagi kichik varaq emas) */
+.ism-ekran {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+  border: 0;
+  background: var(--fon, #fff);
+  color: var(--matn);
+  overflow-y: auto;
+}
+.ism-ekran:not([open]) {
+  display: none;
+}
+.ism-ekran[open] {
+  display: grid;
+  place-items: center;
+}
+.ism-ekran::backdrop {
+  background: var(--fon, #fff);
+}
+.ism-ekran__ichi {
+  width: min(100%, 440px);
+  display: grid;
+  gap: 18px;
+  text-align: center;
+}
+.ism-ekran__maskot {
+  display: flex;
+  justify-content: center;
+}
+.ism-ekran__nom {
+  margin: 0;
+  font: 800 clamp(26px, 6vw, 34px) / 1.15 var(--f-sarlavha, inherit);
+}
+.ism-ekran__izoh {
+  margin: 0;
+  color: var(--matn-2);
+  font-size: 16px;
+  line-height: 1.45;
+}
+.ism-ekran__m {
+  text-align: left;
+}
+.ism-ekran__m span {
+  font-weight: 700;
+  font-size: 15px;
+}
+.ism-ekran .kiritma {
+  min-height: 56px;
+  font-size: 18px;
+}
+.ism-ekran .btn {
+  min-height: 56px;
+  font-size: 17px;
+}
