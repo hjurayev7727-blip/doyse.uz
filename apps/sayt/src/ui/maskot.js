@@ -17,6 +17,17 @@ const D = 22;
 const MY = CY + 21;
 const chiziq = (d, w = 4.8) => s('path', { d, fill: 'none', stroke: QORA, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
 
+// 17.12 22:18 (Sultan: «kodda jonli, tabiiy chiqmadi»): Gemini eskizidagidek yumshoq hajm — gradient, yumshoq yonoq, til
+const TUS = () =>
+  s(
+    'defs',
+    {},
+    s('linearGradient', { id: 'dyM-old', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-color': '#FFD83A' }), s('stop', { offset: 0.55, 'stop-color': '#FFC800' }), s('stop', { offset: 1, 'stop-color': '#F7B500' })),
+    s('linearGradient', { id: 'dyM-orqa', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-color': '#F2B400' }), s('stop', { offset: 1, 'stop-color': '#D99800' })),
+    s('linearGradient', { id: 'dyM-varaq', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-color': '#FFF9E2' }), s('stop', { offset: 1, 'stop-color': '#FFE592' })),
+    s('radialGradient', { id: 'dyM-yonoq' }, s('stop', { offset: 0, 'stop-color': '#FF6F86', 'stop-opacity': 0.85 }), s('stop', { offset: 1, 'stop-color': '#FF6F86', 'stop-opacity': 0 })),
+  );
+
 function kozlar(kay) {
   const ko = x =>
     kay === 'quvonch' || kay === 'kuladi'
@@ -25,7 +36,7 @@ function kozlar(kay) {
         ? chiziq(`M${x - 8} ${CY}q8 7.5 16 0`, 4.8)
         : kay === 'qorqdi'
           ? s('g', { class: 'maskot__qorachiq' }, s('circle', { cx: x, cy: CY, r: 10.5, fill: '#fff', stroke: QORA, 'stroke-width': 4 }), s('circle', { cx: x, cy: CY + 1, r: 4.2, fill: QORA }))
-          : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx: x, cy: CY, rx: 7.5, ry: 9, fill: QORA }), s('circle', { cx: x + 2.6, cy: CY - 3.4, r: 2.6, fill: '#fff' })));
+          : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx: x, cy: CY, rx: 8.5, ry: 10, fill: QORA }), s('circle', { cx: x + 2.8, cy: CY - 3.8, r: 3, fill: '#fff' }), s('circle', { cx: x - 2.6, cy: CY + 4, r: 1.3, fill: '#fff', 'fill-opacity': 0.8 })));
   return [ko(CX - D), ko(CX + D)];
 }
 
@@ -37,7 +48,12 @@ function qosh(kay) {
 }
 
 function ogiz(kay) {
-  if (kay === 'kuladi' || kay === 'quvonch') return s('path', { class: 'maskot__ogiz', d: kay === 'kuladi' ? `M${CX - 13} ${MY - 3}h26q0 18-13 18t-13-18z` : `M${CX - 10} ${MY - 2}h20q0 12-10 12t-10-12z`, fill: QORA });
+  if (kay === 'kuladi' || kay === 'quvonch') {
+    const k = kay === 'kuladi' ? 1 : 0.78;
+    const w = 13 * k;
+    const hh = 18 * k;
+    return s('g', { class: 'maskot__ogiz' }, s('path', { d: `M${CX - w} ${MY - 3}h${2 * w}q0 ${hh}-${w} ${hh}t-${w}-${hh}z`, fill: '#3A1A12' }), s('path', { d: `M${CX - w * 0.62} ${MY - 3 + hh * 0.78}q${w * 0.62}-${hh * 0.42} ${w * 1.24} 0q-${w * 0.62} ${hh * 0.3}-${w * 1.24} 0z`, fill: '#FF7D8C' }));
+  }
   if (kay === 'xafa') return chiziq(`M${CX - 10} ${MY + 5}q10-9 20 0`);
   if (kay === 'oylayapti') return chiziq(`M${CX - 7} ${MY + 2}h14`, 4.5);
   if (kay === 'qorqdi') return chiziq(`M${CX - 13} ${MY + 3}l4.3-4 4.3 4 4.4-4 4.3 4 4.3-4 4.4 4`, 3.8);
@@ -81,19 +97,21 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cl
   const svg = s(
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
+    TUS(),
     qoshimcha(kay),
     !sodda && s('ellipse', { class: 'maskot__soya', cx: 110, cy: 198, rx: 74, ry: 6, fill: '#000', 'fill-opacity': 0.08 }),
     s(
       'g',
       { class: 'maskot__tana' },
       // orqa panel (quloqchali) — old paneldan har tomondan 6px tor, burchaklari chiqib turmaydi
-      s('path', { class: 'maskot__quloq', d: 'M28 62q0-16 16-16h34q8 0 12 6l6 8h74q16 0 16 16v90H28z', fill: '#E8A900' }),
-      s('rect', { class: 'maskot__varaq', x: 40, y: 62, width: 140, height: 50, rx: 6, fill: '#FFF0B8', transform: 'rotate(-2 110 87)' }),
+      s('path', { class: 'maskot__quloq', d: 'M28 62q0-16 16-16h34q8 0 12 6l6 8h74q16 0 16 16v90H28z', fill: 'url(#dyM-orqa)' }),
+      s('rect', { class: 'maskot__varaq', x: 40, y: 60, width: 140, height: 52, rx: 7, fill: 'url(#dyM-varaq)', transform: 'rotate(-2 110 87)' }),
       // old panel: tepasida yumshoq pog'ona (papka og'zi)
-      s('path', { class: 'maskot__badan', d: 'M22 98q0-12 12-12h58q7 0 11-5l5-6q4-5 11-5h67q12 0 12 12v86q0 24-24 24H46q-24 0-24-24z', fill: '#FFC800' }),
-      s('path', { d: 'M22 168q0 24 24 24h128q24 0 24-24v-6q0 18-24 18H46q-24 0-24-18z', fill: '#F2B800' }),
+      s('path', { class: 'maskot__badan', d: 'M20 98q0-12 12-12h60q7 0 11-5l5-6q4-5 11-5h69q12 0 12 12l-3 88q-1 22-23 22H47q-22 0-23-22z', fill: 'url(#dyM-old)' }),
+      s('path', { d: 'M34 90h56q6 0 9-4', fill: 'none', stroke: '#fff', 'stroke-opacity': 0.55, 'stroke-width': 3.5, 'stroke-linecap': 'round' }),
+      s('path', { d: 'M24 170q1 22 23 22h126q22 0 23-22l0.3-5q-2 17-23.3 17H47q-21 0-23-17z', fill: '#E9A800', 'fill-opacity': 0.55 }),
       // yonoqlar doim och pushti; kulganda va uyalganda qizaradi
-      s('g', { class: 'maskot__yonoq', fill: '#FF6B7A' }, s('ellipse', { cx: CX - D - 14, cy: MY - 6, rx: 9.5, ry: 5.8 }), s('ellipse', { cx: CX + D + 14, cy: MY - 6, rx: 9.5, ry: 5.8 })),
+      s('g', { class: 'maskot__yonoq', fill: 'url(#dyM-yonoq)' }, s('ellipse', { cx: CX - D - 15, cy: MY - 5, rx: 14, ry: 9 }), s('ellipse', { cx: CX + D + 15, cy: MY - 5, rx: 14, ry: 9 })),
       qosh(kay),
       kozlar(kay),
       ogiz(kay),
