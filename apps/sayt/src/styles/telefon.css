@@ -464,3 +464,27 @@
   }
 }
 .sert-yol__tugmalar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+/* 17.12 tuzatish (46A karta): ichki sahifada pastki tablar yo'q — tepada «‹ Orqaga» bor; pastki tugmalar tablar ustiga tushmaydi */
+@media (max-width: 1023px) {
+  body.ichkarida .tablar { display: none; }
+}
+/* 17.12 tuzatish: o'z pastki tugmalari bor sahifa (Studio «Yangi dars» konstruktori) — tablar yashiriladi, tugmalar ustma-ust tushmaydi */
+@media (max-width: 1023px) {
+  body:has(.sahna .kon-pastki) .tablar { display: none; }
+  body:has(.sahna .kon-pastki) .kon-pastki { bottom: env(safe-area-inset-bottom); }
+  /* ichki sahifada tepada «‹ Orqaga» turadi — kichik sarlavha uning ustiga yozilmaydi */
+  .ichkarida .yuqori__nom { display: none; }
+}
+/* 17.12 tuzatish: chat ichida ikkinchi «‹» takrorlanmaydi — tepadagi «‹ Chat» yetadi */
+@media (max-width: 1023px) { .ichkarida .chat-orqaga { display: none; } }
+/* 17.12 tuzatish: Kutubxona kartasi — «Creator: …» va «Shikoyat» bir joyga tushib, harflar ust-ust chiqardi */
+@media (max-width: 1023px) {
+  .ishlar .ish-creator { grid-column: 1 / 3; grid-row: 2; width: auto; align-self: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ishlar .ish-shk { grid-column: 3 / -1; grid-row: 2; width: auto; justify-self: end; }
+  .ishlar .ish-shk > span { display: none; }
+}
+/* 17.12 tuzatish: Studio ichki bo'limlarida «Studio» sarlavhasi + «‹ Studio» + bo'lim nomi uch qavat bo'lib turardi — faqat «‹ Studio» qoladi */
+@media (max-width: 1023px) {
+  .st-ish:has(> .st-orqaga) > :first-child { display: none; }
+  .st-ish > .st-orqaga { margin: 4px 0 -4px; font-weight: 700; }
+}

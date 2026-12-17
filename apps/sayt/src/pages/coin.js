@@ -467,7 +467,7 @@ const QISM = {
       'div',
       h('p.kichik.coin-qoida', 'Sotuvchiga narxning 90% i tushadi, 10% — platforma ulushi. Taqilgan bezak sotuvga qo‘yilsa yechiladi.'),
       (r.list || []).length
-        ? h('div.ruyxat', ...r.list.map(x => h('div.qator.shop-q', belgi(x.ic), h('span.qator__matn', h('span.qator__nom', x.n, x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])), h('span.qator__meta', h('span', 'Sotuvchi: ' + x.who))), narx(x.p), x.me ? tugma('Qaytarish', { kichik: true, tur: 'oq', onclick: e => ol_(x, e) }) : tugma('Sotib olish', { kichik: true, onclick: e => ol(x, e) }))))
+        ? h('div.ruyxat', ...r.list.map(x => h('div.qator.shop-q', belgi(x.ic), h('span.qator__matn', h('span.qator__nom', x.n, x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])), h('span.qator__meta', h('span', 'Sotuvchi: ' + (x.who || 'Doyse foydalanuvchisi')))), narx(x.p), x.me ? tugma('Qaytarish', { kichik: true, tur: 'oq', onclick: e => ol_(x, e) }) : tugma('Sotib olish', { kichik: true, onclick: e => ol(x, e) }))))
         : bosh({ ikonka: 'ulash', nom: 'Bozor hozircha bo‘sh', matn: 'Birinchi bo‘lib bezagingizni sotuvga qo‘ying.' }),
       sotiladigan.length > 0 && h('section.blok', h('h2.h2', 'Sotuvga qo‘yish'), h('form.karta.forma-qator', { onsubmit: qoy }, tanla, narxI, tugma('Qo‘yish', { type: 'submit' }))),
     );
@@ -488,7 +488,7 @@ const QISM = {
       return h(
         'div.lot.karta',
         { class: x.doyse ? 'lot--doyse' : '' },
-        h('div.lot__bosh', belgi(x.ic), h('div', h('strong', x.n), h('span.kichik', x.doyse ? 'Doyse auksioni' : 'Sotuvchi: ' + x.who)), x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])),
+        h('div.lot__bosh', belgi(x.ic), h('div', h('strong', x.n), h('span.kichik', x.doyse ? 'Doyse auksioni' : 'Sotuvchi: ' + (x.who || 'Doyse foydalanuvchisi'))), x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])),
         h('div.lot__son', h('div', h('span.kichik', x.c ? 'Joriy stavka' : 'Boshlang‘ich'), narx(x.p || x.start)), h('div', h('span.kichik', x.st === 'on' ? 'Tugashiga' : 'Holat'), h('strong', x.st === 'on' ? qoldi(x.ends_at) : 'Yakunlangan'))),
         x.lead && h('p.kichik', 'Oldinda: ' + x.lead + ' · ' + son(x.c) + ' stavka'),
         st && h('p.lot__holat', st),

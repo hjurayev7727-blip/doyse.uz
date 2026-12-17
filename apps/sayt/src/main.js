@@ -134,7 +134,7 @@ let sarlavhaKo;
 function sarlavhaKuzat() {
   sarlavhaKo?.disconnect();
   document.documentElement.classList.remove('sarlavha-kichik');
-  const h1 = asosiy.querySelector('h1');
+  const h1 = [...asosiy.querySelectorAll('h1')].find(e => e.getClientRects().length); // yashirin sarlavha hisobga olinmaydi
   const yuq = document.querySelector('.yuqori');
   if (!h1 || !yuq || !('IntersectionObserver' in window)) return;
   let nom = yuq.querySelector('.yuqori__nom');
@@ -157,6 +157,9 @@ function otishYon(r) {
 async function chiz(r) {
   const meniki = ++navbat;
   otishYon(r);
+  sarlavhaKo?.disconnect();
+  document.documentElement.classList.remove('sarlavha-kichik');
+  asosiy.style.transform = '';
   qobiqYangila(r.path);
   document.documentElement.classList.toggle('toliq-ekran', !!r.y?.toliq); // N4: test/o'yin — menyusiz
   orqagaTugma(ota(r.path), !!r.y?.toliq); // K3: Telegram «Orqaga» ham saytdagi strelka bilan bir xil ishlaydi
@@ -171,6 +174,7 @@ async function chiz(r) {
     void asosiy.offsetWidth;
     asosiy.classList.add('kirdi');
     document.title = esda.title;
+    sarlavhaKuzat(); // 17.12 tuzatish: eslangan sahifada eski sahifa nomi tepada qolmasin
     esdadan = true;
     tegdiEsda = false;
     addEventListener('touchstart', () => (tegdiEsda = true), { once: true, passive: true });
@@ -216,6 +220,7 @@ async function chiz(r) {
       const y = r.pop && history.state?.y != null && !tegdiEsda ? history.state.y : scrollY;
       mount(asosiy, node);
       holatPing(r.path);
+      sarlavhaKuzat();
       if (!tabJoyQayt()) requestAnimationFrame(() => scrollTo({ top: y }));
       return;
     }
@@ -326,14 +331,15 @@ if (matchMedia('(pointer: coarse)').matches) {
   let sy = 0;
   addEventListener('touchstart', e => {
     const t = e.touches[0];
-    sx = t.clientX < 22 && e.touches.length === 1 && ota(location.pathname) ? t.clientX : null;
+    // faqat Telegram ichida: Safari/Chrome'ning o'z «orqaga» imo-ishorasi bilan ikki marta orqaga ketmasin
+    sx = window.Telegram?.WebApp?.initData && t.clientX < 22 && e.touches.length === 1 && ota(location.pathname) ? t.clientX : null;
     sy = t.clientY;
   }, { passive: true });
   addEventListener('touchmove', e => {
     if (sx == null) return;
     const t = e.touches[0];
     const dx = t.clientX - sx;
-    if (Math.abs(t.clientY - sy) > 40) sx = null;
+    if (Math.abs(t.clientY - sy) > 40) ((sx = null), (asosiy.style.transform = ''));
     else asosiy.style.transform = dx > 0 ? `translateX(${Math.min(dx, innerWidth) * 0.6}px)` : '';
   }, { passive: true });
   addEventListener('touchend', e => {
@@ -343,4 +349,5 @@ if (matchMedia('(pointer: coarse)').matches) {
     asosiy.style.transform = '';
     if (dx > 90) history.back();
   });
+  addEventListener('touchcancel', () => ((sx = null), (asosiy.style.transform = '')), { passive: true });
 }

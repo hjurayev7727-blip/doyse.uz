@@ -34,6 +34,23 @@ function chiz(kay) {
 
 const TOSIQ = '.chat-qalam';
 
+// tugma, maydon, matn yoki rasm — pet ularni yopmaydi (bo'sh joyda turadi, aks holda chetdan mo'ralaydi)
+const BOSILADI = 'a[href], button, input, select, textarea, label, summary, [role="button"], [onclick], p, li, h1, h2, h3, h4, img, strong, small, td, th, .karta, .qator';
+function tugmaUstidami(x, y, o, kH) {
+  if (!document.elementsFromPoint) return false;
+  for (const [fx, fy] of [[0.2, 0.2], [0.8, 0.2], [0.5, 0.5], [0.2, 0.85], [0.8, 0.85]]) {
+    const px = x + o * fx, py = y + kH * fy;
+    if (px < 0 || py < 0 || px > innerWidth || py > innerHeight) continue;
+    for (const e of document.elementsFromPoint(px, py)) {
+      if (e === el || el.contains(e)) continue;
+      if (e.closest('.tablar, .yuqori')) break;
+      if (e.closest(BOSILADI)) return true;
+      break;
+    }
+  }
+  return false;
+}
+
 function joylash() {
   const o = holat.o;
   const kH = Math.round((o * 210) / 220);
@@ -44,7 +61,7 @@ function joylash() {
   }
   // yashirin: yarmi ekran chetidan tashqarida
   const chap = holat.x + o / 2 < innerWidth / 2;
-  const x = holat.yashirin ? (chap ? -o * 0.55 : innerWidth - o * 0.45) : chegara(holat.x, 4, innerWidth - o - 4);
+  let x = holat.yashirin ? (chap ? -o * 0.55 : innerWidth - o * 0.45) : chegara(holat.x, 4, innerWidth - o - 4);
   let y = chegara(holat.y, 60, innerHeight - kH - 8);
   holat.y = y;
   // 17.12: suzuvchi tugmalarni (chat qalami va h.k.) yopmaydi — ustiga ko'tariladi (saqlanmaydi)
@@ -52,8 +69,14 @@ function joylash() {
     const r = t.getBoundingClientRect();
     if (r.width && x < r.right && x + o > r.left && y < r.bottom && y + kH > r.top) y = Math.max(60, r.top - kH - 6);
   }
+  // 17.12 tuzatish (Sultan: «ust-ust tushgan»): pet tugma, havola yoki maydonni yopsa — o'sha paytda chetga yarim yashirinadi
+  let moral = false;
+  if (!holat.yashirin && tugmaUstidami(x, y, o, kH)) {
+    moral = true;
+    x = chap ? -o * 0.55 : innerWidth - o * 0.45;
+  }
   el.style.transform = `translate(${x}px, ${y}px)`;
-  el.classList.toggle('pet--yashirin', holat.yashirin);
+  el.classList.toggle('pet--yashirin', holat.yashirin || moral);
   el.classList.toggle('pet--chap', chap);
 }
 
@@ -385,7 +408,7 @@ function boshqaruv() {
 function korinish() {
   if (!el) return;
   el.hidden = !holat.ochiq || YASHIR.test(location.pathname) || !!document.querySelector('.imt-natija');
-  if (!el.hidden && !el.matches('.pet--suril, .pet--uchmoqda, .pet--otirgan') && document.querySelector(TOSIQ)) joylash();
+  if (!el.hidden && !el.matches('.pet--suril, .pet--uchmoqda, .pet--otirgan')) joylash();
 }
 
 /** Sozlamalar uchun: petni yoqish/o'chirish */
