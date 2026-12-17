@@ -1,5 +1,6 @@
-// Kirish (D10): Telegram bot orqali yoki Google bilan, parolsiz. Server amallari o'zgarmagan: web.login.start/poll, web.login.google.
+// Kirish (D10): parolsiz, FAQAT Telegram bot orqali (17.12, Sultan: Google olib tashlandi). Server amallari: web.login.start/poll/once.
 // Telegram mini app ichida kirish avtomatik (sessiya.js → web.login.init), bu sahifa kerak bo'lmaydi.
+// Bir marta tasdiqlangach token shu brauzerda «Chiqish» bosilmaguncha saqlanadi.
 import { h, mount } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { tokenQoy, yuklash, kirganmi } from '../core/sessiya.js';
@@ -27,8 +28,28 @@ async function muvaffaqiyat(token, manzil) {
   bor(manzil, { almashtir: true });
 }
 
-/** Telegram'dan qaytganda (sahifa qayta ochilgan bo'lsa) — boshlangan kirishni davom ettiradi. */
+/** Telegram'dan qaytganda — kirishni yakunlaydi:
+ *  1) botdagi «Brauzerda davom etish» havolasi: doyse.uz/#wo=<bir martalik kalit> (boshqa brauzerda ham ishlaydi);
+ *  2) botdagi «Saytga qaytish» (?wl=<kod>) yoki shu brauzerda boshlangan, sahifa qayta ochilgan kirish. */
 export async function kirishgaQaytish() {
+  const wo = /(?:^#|&)wo=([a-z0-9]{32})/.exec(location.hash)?.[1];
+  const wl = new URLSearchParams(location.search).get('wl');
+  if (wo || wl) {
+    const u = new URL(location.href);
+    u.hash = '';
+    u.searchParams.delete('wl');
+    history.replaceState(history.state, '', u.pathname + u.search);
+  }
+  if (wo) {
+    const r = await api('web.login.once', { t: wo });
+    if (r.token) {
+      tokenQoy(r.token);
+      try {
+        localStorage.removeItem(K_WL);
+      } catch {}
+      return;
+    }
+  }
   let x;
   try {
     x = (localStorage.getItem(K_WL) || '').split('|');
@@ -36,12 +57,10 @@ export async function kirishgaQaytish() {
     return;
   }
   const [code, t, k] = x;
-  if (!code || Date.now() - Number(t) > 5 * 60e3) return;
+  if (!code || Date.now() - Number(t) > 10 * 60e3) return;
   const r = await api('web.login.poll', { code, k });
-  if (r.token) {
-    tokenQoy(r.token);
-    localStorage.removeItem(K_WL);
-  }
+  if (r.token) tokenQoy(r.token);
+  if (r.token || (r.err && r.err !== 'slow' && r.err !== 'net')) localStorage.removeItem(K_WL);
 }
 
 export default function kirish({ query }) {
@@ -53,10 +72,8 @@ export default function kirish({ query }) {
   const holat = h('p.kirish__holat', { 'aria-live': 'polite' });
   const raqam = h('p.kirish__raqam', { hidden: true });
   const tgTugma = tugma('Telegram orqali kirish', { tur: 'kok', ikonka: 'telegram', keng: true });
-  const google = h('div.kirish__google');
 
   tgTugma.addEventListener('click', () => telegramBilan({ tgTugma, holat, raqam, manzil }));
-  googleTayyorla(google, manzil);
 
   return {
     title: 'Kirish',
@@ -64,12 +81,10 @@ export default function kirish({ query }) {
       'div.sahifa.kirish',
       h(
         'div.karta.kirish__karta',
-        sarlavha({ nom: "Doyse'ga kirish", izoh: "Parol kerak emas. Hisobingiz Telegram va Google bilan bog'langan — qaysi biri qulay bo'lsa." }),
+        sarlavha({ nom: "Doyse'ga kirish", izoh: 'Parol va ro‘yxat kerak emas: botda bir marta «Tasdiqlash» ni bosing — shu qurilma sizni eslab qoladi.' }),
         tgTugma,
         raqam,
         holat,
-        h('div.kirish__yoki', h('span', 'yoki')),
-        google,
         h('p.kichik', 'Kirish orqali siz ', h('a', { href: '/shartlar' }, 'foydalanish shartlari'), ' va ', h('a', { href: '/maxfiylik' }, 'maxfiylik siyosati'), 'ga rozilik bildirasiz.'),
       ),
     ),
@@ -119,30 +134,6 @@ async function telegramBilan({ tgTugma, holat, raqam, manzil }) {
   soroq = setInterval(tekshir, 2000);
   // telefonda Telegram'dan qaytganda darhol tekshirish (fon rejimida taymer to'xtaydi)
   document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && tekshir(), { once: true });
-}
-
-async function googleTayyorla(joy, manzil) {
-  const cfg = await api('web.google.cfg');
-  if (!cfg?.id) {
-    joy.append(h('p.kichik', "Google orqali kirish hozircha mavjud emas."));
-    return;
-  }
-  await new Promise(ok => {
-    if (window.google?.accounts?.id) return ok();
-    const s = h('script', { src: 'https://accounts.google.com/gsi/client', async: true });
-    s.onload = s.onerror = ok;
-    document.head.append(s);
-  });
-  if (!window.google?.accounts?.id) return joy.append(h('p.kichik', "Google xizmati yuklanmadi."));
-  window.google.accounts.id.initialize({
-    client_id: cfg.id,
-    callback: async res => {
-      const x = await api('web.login.google', { cred: res.credential });
-      if (x.token) muvaffaqiyat(x.token, manzil);
-      else xabarnoma("Google bilan kirib bo'lmadi. Qayta urinib ko'ring.", 'xato');
-    },
-  });
-  window.google.accounts.id.renderButton(joy, { theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', locale: 'uz', width: Math.max(200, Math.min(320, Math.floor(joy.clientWidth || 320))) }); // 13.12: tor telefonda karta chetidan chiqmasin
 }
 
 export { ikon };

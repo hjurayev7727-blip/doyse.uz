@@ -2,7 +2,7 @@
 // Telegrami yo'q foydalanuvchi — alohida veb-hisob: manfiy tg (-1e12 dan), Telegram ID lari bilan to'qnashmaydi.
 // Telegram bilan kirgan foydalanuvchi Profilda Google ulasa — keyingi Google kirishlar shu Telegram hisobiga olib boradi.
 // Kalit: env.GOOGLE_CLIENT_ID (ochiq qiymat). Bo'lmasa — Google kirish o'chiq, tugma ko'rinmaydi.
-import { session, who } from './sayt.mjs';
+import { who } from './sayt.mjs';
 import { now } from './util.mjs';
 
 const ISS = ['accounts.google.com', 'https://accounts.google.com'];
@@ -54,23 +54,14 @@ export async function verifyGoogle(tok, aud, keys, t = Math.floor(now() / 1000))
 }
 
 const cred = async (S, c) => verifyGoogle(c, S.env?.GOOGLE_CLIENT_ID, await jwks());
-const nameOf = p => String(p.name || p.given_name || p.email?.split('@')[0] || 'Foydalanuvchi').slice(0, 60);
 
 export const PUBLIC_GOOGLE = {
+  // 17.12 (Sultan, kirish 1-karta): kirish faqat Telegram orqali — Google bilan kirish o'chirildi
   'web.google.cfg'(S) {
-    return { ok: 1, id: S.env?.GOOGLE_CLIENT_ID || '' };
+    return { ok: 1, id: '' };
   },
-  async 'web.login.google'(S, b) {
-    if (!S.env?.GOOGLE_CLIENT_ID) return { err: 'off' };
-    const p = await cred(S, b.cred);
-    if (!p) return { err: 'sign' };
-    let tg = await S.get(`gg_${p.sub}`);
-    if (!tg) {
-      const r = crypto.getRandomValues(new Uint32Array(2));
-      tg = -(3e15 + (r[0] % 1e6) * 1e6 + (r[1] % 1e6));
-      await S.set(`gg_${p.sub}`, tg);
-    } // tasodifiy: KV hisoblagichi poygada ikki hisobni qo'shib yuborardi
-    return { ...(await session(S, tg, nameOf(p))), google: 1, web: tg < 0 ? 1 : 0 };
+  'web.login.google'() {
+    return { err: 'off' };
   },
   // Telegram hisobiga Google ulash: shundan keyin Google bilan kirish shu hisobga olib boradi
   async 'web.google.link'(S, b) {
