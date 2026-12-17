@@ -72,6 +72,18 @@ export const QOLIPLAR = {
   maruza: () => [sg('notes', 'Qoidalar', 10), sg('video', 'Video', 15), sg('sorov', 'Tekshiruv', 3), sg('kazus', 'Kazus', 12), sg('sorov', "Yakuniy savol", 3)],
   nazorat: () => [sg('sorov', "Kirish so'rovi", 3), sg('nazorat', 'Nazorat testi', 10), sg('kazus', 'Kazus', 12)],
   klassik: () => [sg('sem', 'Klassik seminar', 1), sg('uy', 'Seminar vazifasi', 10)],
+  // 17.12 (Sultan: «kamida 12 ta poll»): istalgan mavzuga ma'ruza — 4 ta so'rov bosqichi × 3 savol = 12 so'rov
+  maruza12: () => [
+    sg('sorov', "Kirish so'rovi", 3),
+    sg('taqdim', 'Ma’ruza: 1-qism', 15, { sl: [] }),
+    sg('sorov', 'Tekshiruv so‘rovi', 3),
+    sg('zanjir', 'Viktorina', 10, { k: 'quiz' }),
+    sg('taqdim', 'Ma’ruza: 2-qism', 15, { sl: [] }),
+    sg('sorov', 'Tekshiruv so‘rovi', 3),
+    sg('kazus', 'Kazus muhokamasi', 12),
+    sg('sorov', 'Yakuniy so‘rov', 3),
+    sg('uy', 'Uyga vazifa', 10),
+  ],
 };
 /** 15.12: doska va telefonda to'liq tekshirilgan o'yinlar. Qolganlari ham ko'rinadi, «Sinovda» belgisi bilan (Sultan qarori). */
 const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court', 'yol'];
@@ -206,7 +218,7 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   }
   const r = await apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}));
   const G = (r.list || []).filter(g => g.fan + '-' + g.t === set);
-  if (!G.length) return { err: 'mavzu' };
+  if (!G.length && !qs?.length) return { err: 'mavzu' }; // 17.12: ro'yxatda yo'q mavzu — faqat o'z (yoki AI) savollari bilan
   const quiz = G.find(g => g.type === 'quiz');
   const K = oyinlar.filter(k => OYINLAR.some(o => o[0] === k));
   const asos = (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
@@ -216,12 +228,12 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const [q, v, bz] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     !kon && !sgAI?.length && asos.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
-    qs?.length ? {} : apiGet('baza', { set, n: 40 }).catch(() => ({})),
+    qs?.length || !G.length ? {} : apiGet('baza', { set, n: 40 }).catch(() => ({})),
   ]);
   if (!qs?.length && bz?.qs?.length >= 10) qs = bz.qs.map(({ d, ...x }) => x);
   // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
   const jami = qs?.length || (q.items || []).length || 30;
-  const L = kon
+  const L = kon && tpl !== 'maruza12' // ma'ruza qolipi o'z tuzilmasi bilan (o'yin tanlansa — Viktorina o'rniga)
     ? [...konstruktorBosqich(oyinlar, jami), ...(uy ? [sg('uy', 'Uyga vazifa', 10)] : [])]
     : sgAI?.length
       ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s }))
@@ -232,8 +244,11 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const bzKazus = bz?.kz?.txt ? [bz.kz.txt, ...(bz.kz.sv || []).map((x, i) => i + 1 + ') ' + x)].join('\n').slice(0, 1500) : '';
   const matn = bzKazus || kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
   const yt = v?.v?.[set]?.yt;
-  const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
+  // maruza12: ma'ruza qismlari — slaydlar, birinchi slaydda mavzu nomi (ustoz «Mazmuni»da o'z slaydlarini qo'shadi)
+  const sarlavha = String(nom || G[0]?.title || 'Ma’ruza').slice(0, 120);
+  const sg2 = L.map(s => (s.t === 'taqdim' && Array.isArray(s.sl) && !s.sl.length ? { ...s, sl: [{ k: 't', no: s.name.split(': ')[1]?.toUpperCase() || '', h: sarlavha, txt: 'Slaydlaringizni shu yerga qo‘shing yoki PDF yuklang.' }] } : s))
+    .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
+  return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

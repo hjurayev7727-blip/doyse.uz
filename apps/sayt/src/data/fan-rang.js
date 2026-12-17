@@ -35,13 +35,8 @@ export const fanBelgi = id => belgi(FAN[id] || [4, 'fanlar']);
 
 /** Tayyor dars qoliplari (Studiya): rang, belgi, filtr turi va 2–3 ta qisqa chip. */
 export const QOLIPLAR = [
-  // 17.12: tayyor ma'ruzalar (Ma'ruza vositalari bilan) — hamma ustozga
-  { id: 'kazus13', nom: 'Kazus yechish san’ati: IRAC', tur: 'maruza', chip: ['2 video', '18 so‘rov', 'AI baho'], ...belgi([2, 'maqola']) },
-  { id: 'm13', nom: 'Javobgarlikdan ozod qilish · ma’ruza', tur: 'maruza', chip: ['4 video', '37 so‘rov', 'Duel turnir'], ...belgi([3, 'tarozi']) },
-  { id: 'm11', nom: 'Jazo tizimi · ma’ruza', tur: 'maruza', chip: ['8 video', '22 so‘rov', 'Duel turnir'], ...belgi([2, 'tarozi']) },
-  { id: 'm12', nom: 'Jazo tayinlash · ma’ruza', tur: 'maruza', chip: ['4 video', '24 so‘rov', 'Duel turnir'], ...belgi([5, 'tarozi']) },
-  { id: 'ozod', nom: 'Javobgarlikdan ozod qilish', tur: 'seminar', chip: ['67 savol', '3 kazus', '80 daqiqa'], ...belgi([6, 'tarozi']) },
-  { id: 'jazo', nom: 'Jazo tayinlash darsi', tur: 'seminar', chip: ['80 daq', '6 bo‘lim', 'Kazus'], ...belgi([1, 'tarozi']) },
+  // 17.12 (Sultan): qolip — faqat istalgan mavzuga mos format. Bitta mavzudan qilingan darslar (M11, M12, M13, IRAC, ozod, jazo) qolip emas.
+  { id: 'maruza12', nom: 'Ma’ruza: 12 so‘rov', tur: 'maruza', chip: ['12 so‘rov', '2 qism', 'Kazus'], ...belgi([3, 'dars']) },
   { id: 'tergov', nom: 'Tergov seminari', tur: 'seminar', chip: ['Dalillar', 'Ekspertiza', 'Verdikt'], ...belgi([2, 'qidiruv']) },
   { id: 'maruza-savol', nom: "Ma'ruza + savollar", tur: 'seminar', chip: ['Slaydlar', '5 savol', 'So‘z buluti'], ...belgi([5, 'dars']) },
   { id: 'oyinli', nom: "O'yinli dars", tur: 'oyin', chip: ['3 o‘yin', 'Jamoalar'], ...belgi([4, 'kubok']) },
