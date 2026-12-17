@@ -163,6 +163,8 @@ const POST = {
   // 17.12: SOXTA_ISM1=1 — ism-familiya hali tasdiqlanmagan (majburiy oyna); botdagi «Brauzerda davom etish» (#wo=) havolasi
   'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
   'web.fio': b => ((ISM1 = 0), { ok: 1, name: String(b.name || '') }),
+  'web.login.start': () => ({ ok: 1, code: 'abcdefgh23', k: 'k'.repeat(24), num: 482193, bot: 'doyse_uz_bot' }),
+  'web.login.poll': () => ({ ok: 1, wait: 1 }),
   'web.login.once': b => (/^[a-z0-9]{32}$/.test(String(b.t || '')) ? { ok: 1, token: 'w'.repeat(32), name: 'Sardor' } : { err: 'expired' }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz' || ROL === 'admin', staff: false, admin: ROL === 'admin', groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),

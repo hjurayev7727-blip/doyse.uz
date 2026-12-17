@@ -48,10 +48,12 @@ ok((await PUBLIC_GOOGLE['web.login.google'](S(), { cred: 'x' })).err === 'off', 
 ok(!(await PUBLIC_GOOGLE['web.google.cfg'](S())).id, 'Google tugmasi chiqmaydi');
 ok((await PUBLIC_SAYT['web.fans'](S(), { token: g.token })).err === 'auth', 'Google hisobi qayta Telegram bilan kiradi');
 
-// ism-familiya: ikki so'zli nik ham so'raladi, tasdiqlangach boshqa so'ralmaydi
-const s2 = await session(S(), 702, 'Super Talaba');
+// ism-familiya (6-karta B): faqat familiyasi yo'q yoki nikdan so'raladi, tasdiqlangach boshqa so'ralmaydi
+const s0 = await session(S(), 703, 'Vali Aliyev');
+ok((await PUBLIC_SAYT['web.fans'](S(), { token: s0.token })).ism1 === 0, 'to‘liq ism bo‘lsa so‘ralmaydi');
+const s2 = await session(S(), 702, 'Super 🔥');
 const f1 = await PUBLIC_SAYT['web.fans'](S(), { token: s2.token });
-ok(f1.ism1 === 1, 'nik bo‘lsa ham ism so‘raladi', f1);
+ok(f1.ism1 === 1, 'nik bo‘lsa ism so‘raladi', f1);
 const fio = await PUBLIC_SAYT['web.fio'](S(), { token: s2.token, name: 'Aliyev Vali' });
 ok(fio.ok, 'ism saqlandi', fio);
 const f2 = await PUBLIC_SAYT['web.fans'](S(), { token: s2.token });

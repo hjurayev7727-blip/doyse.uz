@@ -172,6 +172,18 @@ export function oyinGet(id, n = 10) {
 }
 
 /* ---------- kirish ---------- */
+// Haqiqiy ism-familiyaga o'xshaydimi: kamida 2 so'z, har biri faqat harflardan (lotin/kirill, o‘ g‘ apostroflari, chiziqcha), 2+ harf
+export const ismMi = n => {
+  const w = String(n || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  return (
+    w.length >= 2 &&
+    w.length <= 4 &&
+    w.every(x => /^[\p{L}][\p{L}'ʻʼ‘’`-]*[\p{L}'ʻʼ‘’]?$/u.test(x) && [...x.replace(/[^\p{L}]/gu, '')].length >= 2)
+  );
+};
 // 16.11 audit: sessiya bazada tokenning xeshi bilan (ws_<sha256>) — baza nusxasi sizsa ham sessiyani o'g'irlab bo'lmaydi.
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
@@ -392,15 +404,15 @@ export const PUBLIC_SAYT = {
       fio: (await fioUsed(S, s.tg)) ? 1 : 0,
     };
     // Q7 (12.12): ism bitta so'zdan iborat (Telegramda familiya yo'q) va hali tasdiqlanmagan — sayt bir marta so'raydi
-    // 17.12 (Sultan, kirish 6–7-karta): Telegram ismi ko'pincha nik — tasdiqlangan ism-familiya bo'lmasa HAMMADAN bir marta so'raladi
-    const ism1 = async () => ((await fioDone(S, s.tg)) ? 0 : 1); // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
+    // 17.12 (Sultan, kirish 6-karta B, 7-karta): faqat familiyasi yo'q yoki nik bo'lganlardan (bitta so'z, raqam, emoji, belgi) bir marta so'raladi
+    const ism1 = async n => (ismMi(n) || (await fioDone(S, s.tg)) ? 0 : 1); // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
     const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
     if (!u || (u.r === 's' && u.st !== 'ok')) {
       if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0; // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
       const name = await nameOfTg(S, s.tg, s.name),
         j = await webJoin(S, s.tg, name, await fan0());
-      if (j.err) return { ok: 1, noreg: 1, ...pro, name, ism1: await ism1() }; // ochiq fan yo'q (yoki yozilmadi) — eski holat
+      if (j.err) return { ok: 1, noreg: 1, ...pro, name, ism1: await ism1(name) }; // ochiq fan yo'q (yoki yozilmadi) — eski holat
       u = await getUser(S, s.tg);
     }
     let E = learner(u) ? await enrollments(S, u.tg) : [];
@@ -408,11 +420,12 @@ export const PUBLIC_SAYT = {
     const my = E.map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
     if (u.r !== 's') {
       const name = await nameOfTg(S, s.tg, (u.name !== 'Shtab' && u.name) || s.name);
-      return { ok: 1, staff: 1, ...pro, r: u.r, name, ism1: await ism1(), my };
+      return { ok: 1, staff: 1, ...pro, r: u.r, name, ism1: await ism1(name), my };
     } // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
-    return { ok: 1, ...pro, name: await nameOfTg(S, s.tg, u.name || s.name), ism1: await ism1(), last, my };
+    const name = await nameOfTg(S, s.tg, u.name || s.name);
+    return { ok: 1, ...pro, name, ism1: await ism1(name), last, my };
   },
   // Q7 (12.12): «Ism Familiya»ni bir marta so'rash — tasdiqlangan ism hamma joyga (fan profillari, tg_user, to'lovlar)
   async 'web.fio'(S, b) {
