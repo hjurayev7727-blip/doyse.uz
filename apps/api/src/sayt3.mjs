@@ -1196,7 +1196,7 @@ export const PUBLIC_SAYT3 = {
         if (v.t != null) Q.t = JS.vaqt(v.t);
         if ([0, 1, 2].includes(+v.p) && v.p != null) Q.p = +v.p;
       }
-    qs = qs.slice(0, o.mk === 'q' ? o.mv : b.code && !['dg', 'tx'].includes(o.rj) ? Math.max(10, oz.length) : 40); // N8: savollar soni maqsadi
+    qs = qs.slice(0, o.mk === 'q' ? o.mv : b.code && !['dg', 'tx'].includes(o.rj) ? Math.max(10, oz.length) : 40 + (b.faqatOz ? 0 : oz.length)); // N8 (17.12: ustozning o'z savoli 40 ta tavsiyadan tashqari saqlanadi): savollar soni maqsadi
     const tm = o.tm;
     const R0 = { tm, qs, o };
     const { n: bor, otgan } = qayta ? await reseedPlayers(S, code, false, R0) : { n: 0, otgan: [] };
