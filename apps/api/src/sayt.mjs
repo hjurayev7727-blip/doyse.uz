@@ -4,6 +4,7 @@
 import { arenaOfFan } from './arena.mjs';
 import { TOPICS } from './game.mjs';
 import { OYIN } from './oyin_data.mjs';
+import { BAZA, onBaza } from './baza.mjs';
 import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
@@ -33,8 +34,19 @@ const shuf = a => {
 };
 const short = (s, n) => String(s || '').length <= n;
 
+// 17.12: yangi savol bazasi (src/baza.mjs) bor mavzuda test va to'g'ri/noto'g'ri savollar o'shandan (eski uzun javobli savollar o'rniga),
+// kartochkalar eski juftlarga qo'shiladi, tasnif to'plamlari eskicha qoladi. Bazada yo'q mavzu — eskicha.
+const bazaUstiga = (fan, L) =>
+  L.map(T => {
+    const B = BAZA[fan]?.[T.t];
+    if (!B) return T;
+    return { ...T, mc: B.mc.length >= 4 ? B.mc : T.mc, tn: B.tn.length ? B.tn : T.tn, k: [...B.k, ...(T.k || [])] };
+  });
 // fan -> [{t, name, mc, tn, k}] (mavzular va ular bo'yicha material)
 export function topics(fan) {
+  return bazaUstiga(fan, eskiTopics(fan));
+}
+function eskiTopics(fan) {
   if (fan === 'jh')
     return Object.keys(OYIN).map(t => ({
       t,
@@ -63,6 +75,9 @@ const has = (T, type) =>
       : xoPairs(T).length >= 4;
 
 let LIST = null;
+onBaza(() => {
+  LIST = null; // baza R2 dan kech kelsa — katalog qayta tuziladi
+});
 export function oyinList() {
   if (LIST) return LIST;
   LIST = [];

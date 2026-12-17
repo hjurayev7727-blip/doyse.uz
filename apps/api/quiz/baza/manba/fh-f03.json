@@ -1,0 +1,1189 @@
+{
+ "fan": "Fuqarolik huquqi 1",
+ "fan_kodi": "fh1",
+ "mavzu": "Yuridik shaxslar va davlat fuqarolik huquqi subyekti sifatida",
+ "mavzu_id": "f03",
+ "dastur_mavzu_raqami": 3,
+ "manbalar": [
+  "Fuqarolik huquqi 1 o‘quv dasturi (2026–2027), M3/A3 «Yuridik shaxslar va davlat fuqarolik huquqi subyekti sifatida»",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 39–62, 64, 67–69, 73–80-moddalar — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/docs/-111189. Amaldagi tahrir 2025-yil 7-fevraldagi O‘RQ-1025-son Qonun (kuchga kirgan sana 2025-yil 8-may: 39, 40, 42, 43, 46, 48, 50, 55, 58-moddalarga o‘zgartishlar, 63, 70–72-moddalar kuchini yo‘qotgan) va 2025-yil 25-dekabrdagi O‘RQ-1104-son Qonun (53-moddaning 2-qismi 4-xatboshisi) bilan kiritilgan o‘zgartishlarni o‘z ichiga oladi",
+  "Darslik ishlatilmagan: barcha savollar FK 1-qismining amaldagi matniga tayanadi"
+ ],
+ "savollar": [
+  {
+   "id": "fh1-03-01",
+   "tur": "test",
+   "q": "Amaldagi FKga ko‘ra yuridik shaxs o‘zining alohida mol-mulkiga qanday huquq asosida ega bo‘lishi mumkin?",
+   "o": [
+    "Ijara yoki bepul foydalanish huquqi asosida",
+    "O‘z mulki yoki operativ boshqaruvi asosida",
+    "Ishonchli boshqaruv yoki garov huquqi asosida",
+    "Xo‘jalik yuritish yoki ijara huquqi asosida"
+   ],
+   "c": 1,
+   "e": "Kodeks yuridik shaxsning alohida mol-mulki uning o‘z mulkida yoki operativ boshqaruvida bo‘lishini talab qiladi; xo‘jalik yuritish huquqi 2025-yildagi tahrirda bu ta’rifdan chiqarilgan.",
+   "asos": "FK 39-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-02",
+   "tur": "test",
+   "q": "FKga ko‘ra yuridik shaxsning nomi uning qaysi xususiyatini bildirishi kerak?",
+   "o": [
+    "Tashkiliy-huquqiy shaklini",
+    "Muassislarining familiyasini",
+    "Joylashgan shahri nomini",
+    "Ro‘yxatdan o‘tgan yilini"
+   ],
+   "c": 0,
+   "e": "Har qanday yuridik shaxs nomi tashkiliy-huquqiy shaklni bildiradi; notijorat tashkilotlar va qonunda nazarda tutilgan hollarda tijorat tashkilotlari nomi faoliyat xususiyatini ham ko‘rsatadi.",
+   "asos": "FK 46-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-03",
+   "tur": "test",
+   "q": "«Mehr Nuri» jamoat fondi ustavida belgilangan maqsadlarga mos ravishda xayriya ko‘rgazmasiga chipta sotib daromad oldi. Soliq inspektori Qodirov Sherzod: «Notijorat tashkilot daromad keltiruvchi faoliyat yurita olmaydi», dedi. Bu fikrga qanday baho beriladi?",
+   "o": [
+    "To‘g‘ri: notijorat tashkilot daromad olish huquqiga ega emas",
+    "To‘g‘ri: buning uchun fond xo‘jalik jamiyatiga aylantirilishi kerak",
+    "Noto‘g‘ri: fond ustavidagi maqsadlarga mos tadbirkorlik qila oladi",
+    "Noto‘g‘ri: fond tijorat tashkilotlari bilan bir xil huquqqa ega"
+   ],
+   "c": 2,
+   "e": "Tijoratchi bo‘lmagan tashkilot, jumladan jamoat fondi, ustavidagi vazifalarga mos keladigan doirada tadbirkorlik faoliyati bilan shug‘ullanishi mumkin.",
+   "asos": "FK 40-modda 4-qism; FK 75-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-04",
+   "tur": "test",
+   "q": "«Oqtosh Mebel» MChJ ta’sis shartnomasi 3-martda imzolandi, ustav 5-martda tasdiqlandi, jamiyat 12-martda davlat ro‘yxatidan o‘tkazildi, bankda hisobvaraq 15-martda ochildi. Jamiyatning huquq layoqati qaysi kundan vujudga kelgan?",
+   "o": [
+    "3-martdan",
+    "5-martdan",
+    "15-martdan",
+    "12-martdan"
+   ],
+   "c": 3,
+   "e": "Yuridik shaxsning huquq layoqati u tuzilgan paytdan vujudga keladi, yuridik shaxs esa davlat ro‘yxatidan o‘tkazilgan paytdan tashkil etilgan hisoblanadi.",
+   "asos": "FK 41-modda 2-qism; FK 44-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-05",
+   "tur": "test",
+   "q": "Yuridik shaxsning huquq layoqati qaysi paytdan e’tiboran tugaydi?",
+   "o": [
+    "Tugatish haqidagi yozuv reyestrga kiritilgan paytdan",
+    "Muassislar tugatish to‘g‘risida qaror qabul qilgan paytdan",
+    "Tugatuvchi tayinlanib, unga vakolatlar o‘tgan paytdan",
+    "Tugatish balansi muassislar tomonidan tasdiqlangan paytdan"
+   ],
+   "c": 0,
+   "e": "Huquq layoqati tugatish yakunlangan paytda tugaydi; tugatish esa bu haqdagi yozuv yuridik shaxslarning yagona davlat reyestriga kiritilganidan so‘ng tamomlangan hisoblanadi.",
+   "asos": "FK 41-modda 2-qism; FK 55-modda 12-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-06",
+   "tur": "tf",
+   "q": "FKga ko‘ra muhrga ega bo‘lish yuridik shaxsning majburiy belgilaridan biri sifatida ko‘rsatilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Kodeks yuridik shaxs belgilari qatorida alohida mol-mulk, mustaqil javobgarlik, o‘z nomidan huquqlarni amalga oshirish va sudda ishtirok etishni ko‘rsatadi; muhr bu belgilar orasida yo‘q.",
+   "asos": "FK 39-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-07",
+   "tur": "test",
+   "q": "«Shifo Plus» MChJ ustavida tibbiy faoliyat nazarda tutilgan, lekin litsenziya olinmagan. Jamiyat klinika ochib, bemorlarni qabul qila boshladi. Qonunchilikda boshqacha qoida yo‘q. Bu holat jamiyat uchun qanday oqibatga olib kelishi mumkin?",
+   "o": [
+    "Ro‘yxatdan o‘tkazuvchi organ qarori bilan tugatilishi",
+    "Davlat soliq organi qarori bilan tugatilishi",
+    "Sud qaroriga ko‘ra yuridik shaxs tugatilishi",
+    "Jamiyat o‘z-o‘zidan tugatilgan deb hisoblanishi"
+   ],
+   "c": 2,
+   "e": "Faoliyat litsenziyasiz amalga oshirilgan bo‘lsa, agar qonunchilikda boshqacha qoida nazarda tutilmagan bo‘lsa, yuridik shaxs sud qaroriga ko‘ra tugatilishi mumkin.",
+   "asos": "FK 41-modda 4-qism; FK 53-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-08",
+   "tur": "test",
+   "q": "Usmonov Bahodir yakka o‘zi «Bahor Print» MChJni ta’sis etmoqda. Bu jamiyat FKga ko‘ra qaysi ta’sis hujjati asosida ish olib boradi?",
+   "o": [
+    "O‘zi imzolagan ta’sis shartnomasi asosida",
+    "Hokimlik tasdiqlagan namunaviy nizom asosida",
+    "Ta’sis shartnomasi va ustav birgalikda asosida",
+    "Bahodir tasdiqlagan ustav asosida"
+   ],
+   "c": 3,
+   "e": "Bir muassis tomonidan tashkil etilgan yuridik shaxs shu muassis tasdiqlagan ustav asosida ish olib boradi; ta’sis shartnomasi muassislar o‘rtasida tuziladi.",
+   "asos": "FK 43-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-09",
+   "tur": "test",
+   "q": "«Navro‘z Savdo» MChJ ishtirokchilari 10-aprelda ustavga o‘zgartish kiritishga qaror qildi, o‘zgartish 25-aprelda davlat ro‘yxatidan o‘tkazildi. Qonunda xabardor qilish tartibi nazarda tutilmagan. O‘zgartish uchinchi shaxslar uchun qaysi paytdan kuchga ega?",
+   "o": [
+    "Ishtirokchilar qaror qabul qilgan 10-apreldan",
+    "Uchinchi shaxslar yozma xabardor qilingan kundan",
+    "Davlat ro‘yxatidan o‘tkazilgan 25-apreldan",
+    "Qaror ommaviy axborot vositasida e’lon qilingandan"
+   ],
+   "c": 2,
+   "e": "Ta’sis hujjatlaridagi o‘zgartishlar uchinchi shaxslar uchun davlat ro‘yxatidan o‘tkazilgan paytdan, qonunda belgilangan hollardagina ro‘yxatdan o‘tkazuvchi organ xabardor qilingan paytdan kuchga ega bo‘ladi.",
+   "asos": "FK 43-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-10",
+   "tur": "test",
+   "q": "Ro‘yxatdan o‘tkazuvchi organ «Yangi Ufq» MChJni ro‘yxatdan o‘tkazishni «tumanda bunday korxonalar yetarli, yangisini tashkil etish maqsadga muvofiq emas» degan vaj bilan rad etdi. Ta’sis hujjatlari qonunga mos. Rad etish qonuniymi?",
+   "o": [
+    "Qonuniy: organ hududdagi bozor holatini baholashga haqli",
+    "Qonuniy emas: bunday vaj rad etish uchun asos bo‘la olmaydi",
+    "Qonuniy: lekin muassislar 1 yildan keyin qayta murojaat qiladi",
+    "Qonuniy emas: ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi"
+   ],
+   "c": 1,
+   "e": "Rad etishga tashkil etish tartibining buzilishi yoki ta’sis hujjatlarining qonunga mos kelmasligi asos bo‘ladi; tashkil etishning maqsadga muvofiq emasligi vaji bilan rad etishga yo‘l qo‘yilmaydi.",
+   "asos": "FK 44-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-11",
+   "tur": "test",
+   "q": "«Samarqand Non» MChJ direktori Rasulov Anvar jamiyat omborini bozor narxidan ancha arzon ijaraga berdi va jamiyat 80 mln so‘m zarar ko‘rdi. Ustav va shartnomada maxsus qoida yo‘q. Ishtirokchilar talabi bilan zararni kim to‘laydi?",
+   "o": [
+    "Direktor Anvar jamiyatga yetkazilgan zararni to‘laydi",
+    "Ishtirokchilar zararni ulushlariga mutanosib qoplaydi",
+    "Ijarachi zararni jamiyatga to‘lashi shart bo‘ladi",
+    "Zarar qoplanmaydi: direktor jamiyat nomidan ish ko‘rgan"
+   ],
+   "c": 0,
+   "e": "Yuridik shaxs nomidan ish ko‘radigan shaxs uning manfaatlari yo‘lida vijdonan ish olib borishi lozim va qonunda yoki shartnomada boshqacha tartib bo‘lmasa, muassislar talabi bilan yuridik shaxsga yetkazgan zararni to‘laydi.",
+   "asos": "FK 45-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-12",
+   "tur": "yoz",
+   "q": "FK 39-moddasining 2-qismiga ko‘ra yuridik shaxslar mustaqil balans yoki yana nimaga ega bo‘lishlari kerak? (1 so‘z)",
+   "w": "smeta",
+   "len": 5,
+   "e": "Mustaqil balans yoki smeta yuridik shaxs mol-mulkining alohidaligini buxgalteriya hisobida aks ettiradi.",
+   "asos": "FK 39-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-13",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ firma nomini «Baraka Savdo Group» MChJ g‘ayriqonuniy ravishda o‘z mahsulotlarida ishlatmoqda. «Baraka Savdo» MChJ qanday talab qo‘yishga haqli?",
+   "o": [
+    "Foydalanishni to‘xtatish va zararlarni to‘lashni",
+    "Nomdan foydalanganlik uchun litsenziya haqi to‘lashni",
+    "Raqib jamiyatni tugatish va mulkini musodara qilishni",
+    "Raqib jamiyat direktorini ma’muriy jazolashni"
+   ],
+   "c": 0,
+   "e": "O‘zga firma nomidan g‘ayriqonuniy foydalanayotgan shaxs firma nomiga huquqi bo‘lgan shaxsning talabi bilan undan foydalanishni to‘xtatishi va yetkazilgan zararlarni to‘lashi lozim.",
+   "asos": "FK 46-modda 8-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-14",
+   "tur": "test",
+   "q": "«Toshkent Qog‘oz» AJning Nukusdagi bo‘linmasi AJ manfaatlarini ifodalaydi va himoya qiladi, mahsulot sotmaydi. Andijondagi bo‘linmasi esa AJ vazifalarini bajarib, qog‘oz ishlab chiqaradi va sotadi. Bu bo‘linmalar qanday ataladi?",
+   "o": [
+    "Nukusdagisi filial, Andijondagisi vakolatxona",
+    "Ikkalasi ham AJning filiallari hisoblanadi",
+    "Ikkalasi ham AJning vakolatxonalari hisoblanadi",
+    "Nukusdagisi vakolatxona, Andijondagisi filial"
+   ],
+   "c": 3,
+   "e": "Yuridik shaxs manfaatlarini ifodalash va himoya qilish bilan cheklangan alohida bo‘linma vakolatxona, uning barcha yoki ayrim vazifalarini bajaradigan bo‘linma esa filial hisoblanadi.",
+   "asos": "FK 47-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-15",
+   "tur": "test",
+   "q": "«Sharq Kimyo» MChJ Qarshi filiali rahbari Jo‘rayev Ulug‘bek filial nomidan xomashyo yetkazib berish shartnomasini tuzdi. Yetkazib beruvchi to‘lov olmadi. Qonunda filialga yuridik shaxs maqomi berilmagan. Da’vo kimga qo‘yiladi?",
+   "o": [
+    "Qarshi filialiga mustaqil javobgar sifatida",
+    "Filial rahbari Ulug‘bekka shaxsan",
+    "«Sharq Kimyo» MChJning o‘ziga",
+    "Filial joylashgan tuman hokimligiga"
+   ],
+   "c": 2,
+   "e": "Filial yuridik shaxs hisoblanmaydi, mol-mulk bilan uni tashkil etgan yuridik shaxs ta’minlaydi; shu sababli filial faoliyatidan kelib chiqqan majburiyatlar bo‘yicha yuridik shaxsning o‘zi javob beradi.",
+   "asos": "FK 47-modda 3-qism; FK 48-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-16",
+   "tur": "test",
+   "q": "«Oltin Vodiy» MChJ yetkazib beruvchiga 300 mln so‘m qarz, jamiyat mol-mulki 120 mln so‘mga yetadi. Yagona ishtirokchi Nazarov Botir ulushini to‘liq to‘lagan va to‘lovga qobiliyatsizlikka sababchi emas. Kreditor qolgan qarzni Botirdan talab qila oladimi?",
+   "o": [
+    "Talab qila oladi: yagona ishtirokchi qarz bo‘yicha subsidiar javob beradi",
+    "Talab qila oladi: ishtirokchi jamiyat bilan solidar javob beradi",
+    "Talab qila olmaydi: ishtirokchi jamiyat qarzi bo‘yicha javob bermaydi",
+    "Talab qila oladi: qarzning yarmi ishtirokchi zimmasiga o‘tadi"
+   ],
+   "c": 2,
+   "e": "Ishtirokchi yuridik shaxsning majburiyatlari bo‘yicha javob bermaydi; MChJ ishtirokchisi jamiyat faoliyati bilan bog‘liq zarar uchun qo‘shgan hissasi qiymati doirasidagina tavakkal qiladi.",
+   "asos": "FK 48-modda 3-qism; FK 62-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-17",
+   "tur": "sl",
+   "q": "Yuridik shaxsning tugatilishi haqidagi e’londa kreditorlar talablarini bildirish muddati e’lon chiqqan paytdan e’tiboran kamida necha oy bo‘lishi kerak?",
+   "v": 2,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Kodeks kreditorlar talab bildirishi uchun e’lon chiqqan paytdan boshlab 2 oydan kam bo‘lmagan muddatni kafolatlaydi.",
+   "asos": "FK 55-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-18",
+   "tur": "test",
+   "q": "«Yulduz Trans» MChJ ustavida yagona ishtirokchi «Mega Holding» AJ majburiy ko‘rsatma berishi nazarda tutilgan. AJ jamiyat to‘lovga qobiliyatsiz bo‘lishini oldindan bilib, uning transportini arzon narxda o‘ziga sotishni buyurdi. Jamiyat mol-mulki qarzlarga yetmaydi. AJ kreditorlar oldida qanday javob beradi?",
+   "o": [
+    "Qonunga muvofiq subsidiar javobgarlikka tortilishi mumkin",
+    "Javob bermaydi: ishtirokchi jamiyatdan alohida shaxs",
+    "Ustav fondidagi ulushi qiymati doirasidagina javob beradi",
+    "Jamiyat bilan qarzni teng ulushlarda to‘lashi shart"
+   ],
+   "c": 0,
+   "e": "Majburiy ko‘rsatma berishga haqli ishtirokchi oqibatni oldindan bilib o‘z huquqidan foydalangan bo‘lsa, to‘lovga qobiliyatsizlik u tomonidan vujudga keltirilgan hisoblanadi va mol-mulk yetishmaganda unga qonunga muvofiq qo‘shimcha javobgarlik yuklatilishi mumkin.",
+   "asos": "FK 48-modda 4-qism, 6-qism; FK 67-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-19",
+   "tur": "test",
+   "q": "Tuman hokimligi tashkil etgan va to‘liq moliyalashtiradigan bolalar musiqa maktabi pudratchiga ta’mirlash uchun 90 mln so‘m qarz. Maktab hisobvarag‘ida 30 mln so‘m bor. Qolgan 60 mln so‘m qanday undiriladi?",
+   "o": [
+    "Maktab binosini kimoshdi savdosida sotish hisobidan",
+    "Maktab direktorining shaxsiy mol-mulki hisobidan",
+    "Undirilmaydi: maktab mablag‘i doirasida javob beradi",
+    "Mol-mulk egasidan subsidiar tartibda undiriladi"
+   ],
+   "c": 3,
+   "e": "Muassasa majburiyatlari bo‘yicha ixtiyoridagi pul mablag‘lari bilan javob beradi; ular yetarli bo‘lmasa, tegishli mol-mulkning egasi qo‘shimcha javobgar bo‘ladi.",
+   "asos": "FK 76-modda 1-qism, 3-qism; FK 48-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-20",
+   "tur": "test",
+   "q": "«Sirdaryo Don» MChJ va «Guliston Un» MChJ birlashtirilib, ularning o‘rniga yangi «Sirdaryo Agro» MChJ tashkil etildi, ikkala jamiyat faoliyati to‘xtadi. Bu qayta tashkil etishning qaysi shakli?",
+   "o": [
+    "Qo‘shib olish",
+    "Ajratib chiqarish",
+    "O‘zgartirish",
+    "Qo‘shib yuborish"
+   ],
+   "c": 3,
+   "e": "Bir necha yuridik shaxs faoliyati to‘xtab, ularning huquq va burchlari yangidan vujudga kelgan yuridik shaxsga o‘tsa, qo‘shib yuborish mavjud bo‘ladi; qo‘shib olishda yangi shaxs vujudga kelmaydi.",
+   "asos": "FK 49-modda 1-qism; FK 50-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-21",
+   "tur": "tf",
+   "q": "Qonun ayrim toifadagi fuqarolarning aksiyadorlik jamiyatlarida ishtirok etishini taqiqlab yoki cheklab qo‘yishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun ayrim toifadagi fuqarolarning xo‘jalik shirkatlari va jamiyatlarida ishtirokini taqiqlashi yoki cheklashi mumkin, lekin aksiyadorlik jamiyatlari bu qoidadan istisno qilingan.",
+   "asos": "FK 58-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-22",
+   "tur": "test",
+   "q": "«Bek Sut» AJ «Chorvador» MChJni qo‘shib olish shaklida qayta tashkil etildi. Qayta tashkil etish qaysi paytdan tugallangan hisoblanadi?",
+   "o": [
+    "Jamiyatlar qo‘shib olish shartnomasini imzolagan paytdan",
+    "Topshirish hujjati ishtirokchilar tomonidan tasdiqlangan paytdan",
+    "Qo‘shib olingan MChJ to‘xtagani reyestrda qayd etilgan paytdan",
+    "AJning yangi ustavi davlat ro‘yxatidan o‘tkazilgan paytdan"
+   ],
+   "c": 2,
+   "e": "Qo‘shib olishda yangi yuridik shaxs vujudga kelmaydi, shuning uchun qayta tashkil etish qo‘shib olingan shaxs faoliyati to‘xtatilgani haqidagi yozuv yagona davlat reyestriga kiritilgan paytdan tugallanadi.",
+   "asos": "FK 49-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-23",
+   "tur": "test",
+   "q": "«Buxoro Gilam» AJ bo‘linishi natijasida vujudga kelgan 2 ta jamiyatni ro‘yxatdan o‘tkazish uchun ta’sis hujjatlari topshirildi, ammo taqsimlash balansi taqdim etilmadi. Ro‘yxatdan o‘tkazuvchi organ qanday harakat qiladi?",
+   "o": [
+    "Ro‘yxatdan o‘tkazadi, balans 1 oy ichida topshiriladi",
+    "Yangi jamiyatlarni ro‘yxatdan o‘tkazishni rad etadi",
+    "Ro‘yxatdan o‘tkazadi, AJ qarzlari unda qoladi",
+    "Hujjatlarni tasdiqlash uchun sudga yuboradi"
+   ],
+   "c": 1,
+   "e": "Ta’sis hujjatlari bilan birga taqsimlash balansining taqdim etilmasligi yangidan vujudga kelgan yuridik shaxslarni davlat ro‘yxatidan o‘tkazish rad etilishiga olib keladi.",
+   "asos": "FK 51-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-24",
+   "tur": "test",
+   "q": "«Tez Yetkaz» MChJ aksiyadorlik jamiyatiga aylantirildi. Topshirish hujjatida MChJning sug‘urta kompaniyasiga 40 mln so‘m qarzi ko‘rsatilmay qolgan. Bu qarz kimga o‘tadi?",
+   "o": [
+    "Qarz o‘tmaydi, kreditor talabi bekor bo‘ladi",
+    "MChJning sobiq ishtirokchilariga ulushiga ko‘ra",
+    "Hujjatga qo‘shimcha kiritilgandan so‘ng AJga",
+    "Hujjatda ko‘rsatilmagan bo‘lsa ham yangi AJga"
+   ],
+   "c": 3,
+   "e": "Tashkiliy-huquqiy shakl o‘zgartirilganda qayta tashkil etilgan yuridik shaxsning huquq va burchlari topshirish hujjatida ko‘rsatilgan-ko‘rsatilmaganidan qat’i nazar yangidan vujudga kelgan shaxsga o‘tadi (2025-yildagi tahrir).",
+   "asos": "FK 50-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-25",
+   "tur": "test",
+   "q": "«Qo‘qon Shisha» AJ umumiy yig‘ilishi AJni ajratib chiqarish shaklida qayta tashkil etishga qaror qildi va yetkazib beruvchi «Silika» MChJni bu haqda yozma xabardor qildi. AJ hali shartnoma bo‘yicha qarzini to‘lamagan. «Silika» MChJ nimani talab qilishga haqli?",
+   "o": [
+    "Qayta tashkil etish haqidagi qarorni sud orqali bekor qilishni",
+    "Majburiyatni muddatidan oldin bajarish va zararni to‘lashni",
+    "Ajralib chiqayotgan jamiyatda ulush berilishini",
+    "AJ aksiyalarini nominal qiymatda sotib berishni"
+   ],
+   "c": 1,
+   "e": "Qayta tashkil etilayotgan yuridik shaxsning kreditori majburiyatlarni bekor qilishni yoki muddatidan oldin bajarishni hamda zararni to‘lashni talab qilishga haqli.",
+   "asos": "FK 52-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-26",
+   "tur": "yoz",
+   "q": "Tijorat tashkilotlari tadbirkorligini muvofiqlashtirish va mushtarak mulkiy manfaatlarini himoya qilish uchun tuziladigan notijorat birlashma qanday ataladi? (1 so‘z, sinonimi «ittifoq»)",
+   "w": "uyushma",
+   "len": 7,
+   "e": "Bunday birlashmalar notijorat tashkilot va yuridik shaxs hisoblanadi, a’zolari esa o‘z mustaqilligini saqlab qoladi.",
+   "asos": "FK 77-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-27",
+   "tur": "test",
+   "q": "«Ko‘k Saroy» MChJ moliya-xo‘jalik faoliyatini yuritmagani uchun soliq organi taqdimnomasiga asosan 2026-yil 1-martda harakatsiz rejimga o‘tkazildi va faoliyatini tiklamadi. Kim va qachondan uni tugatish to‘g‘risida qaror qabul qilishi mumkin?",
+   "o": [
+    "Davlat soliq organi, 2027-yil 1-martdan keyin",
+    "Ro‘yxatdan o‘tkazuvchi organ, 2027-yil 1-martdan keyin",
+    "Sud, soliq organi da’vosi bo‘yicha 2026-yil sentyabrdan",
+    "Ro‘yxatdan o‘tkazuvchi organ, 2028-yil 1-martdan keyin"
+   ],
+   "c": 1,
+   "e": "Harakatsiz rejimga o‘tkazilgan paytdan e’tiboran 1 yil ichida faoliyatini tiklamagan yuridik shaxs ro‘yxatdan o‘tkazuvchi organning qaroriga ko‘ra tugatilishi mumkin; nodavlat notijorat tashkilotlari bundan mustasno.",
+   "asos": "FK 53-modda 2-qism 4-xatboshi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-28",
+   "tur": "test",
+   "q": "«Nur Mebel» MChJ ishtirokchilari tugatish to‘g‘risida qaror qabul qilib, Salimova Nodirani tugatuvchi etib tayinladi. Shundan keyin direktor Ergashev Farrux jamiyat nomidan yangi yetkazib berish shartnomasini imzoladi. Farruxning vakolatiga qanday baho beriladi?",
+   "o": [
+    "Tugatish balansi tasdiqlanguncha Farrux vakolatli bo‘ladi",
+    "Tugatish e’loni chiqqunga qadar Farrux vakolatli bo‘ladi",
+    "Farrux va Nodira teng vakolatga ega deb hisoblanadi",
+    "Tugatuvchi tayinlangach, bu vakolat Farruxda bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Tugatuvchi tayinlangan paytdan boshlab yuridik shaxsning ishlarini boshqarish bo‘yicha vakolatlar unga o‘tadi va u yuridik shaxs nomidan sudda ham ishtirok etadi.",
+   "asos": "FK 54-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-29",
+   "tur": "test",
+   "q": "Tugatilayotgan «Mash Servis» MChJ kreditorlari: bank (kredit qarzi), ijara beruvchi (ijara haqi), sobiq ishchi Haydarov Sanjar (ish haqi qarzi) va xomashyo yetkazib beruvchi. Kimning talabi birinchi navbatda qanoatlantiriladi?",
+   "o": [
+    "Bankning kredit bo‘yicha talabi",
+    "Ijara beruvchining ijara haqi talabi",
+    "Yetkazib beruvchining to‘lov talabi",
+    "Sanjarning ish haqi bo‘yicha talabi"
+   ],
+   "c": 3,
+   "e": "Yuridik shaxs tugatilayotganda birinchi navbatda fuqarolarning mehnatga oid munosabatlardan kelib chiqadigan talablari qanoatlantiriladi; boshqa kreditorlar talablari qonunchilikdagi tartibda qondiriladi.",
+   "asos": "FK 56-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-30",
+   "tur": "tr",
+   "q": "Muassislar qaroriga ko‘ra yuridik shaxsni tugatish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Tugatuvchi tugatish haqida ommaviy axborot vositalarida e’lon beradi",
+    "Kreditorlar e’londa ko‘rsatilgan muddatda talablarini bildiradi",
+    "Tugatuvchi mol-mulk va talablar ro‘yxatini aks ettiruvchi balans tuzadi",
+    "Muassislar yoki tegishli organ bu balansni tasdiqlaydi",
+    "Kreditorlarga pul summalari navbat tartibida to‘lanadi",
+    "Kreditorlar bilan hisob-kitobdan keyin yakuniy balans tuziladi"
+   ],
+   "e": "Kodeks tugatish jarayonini e’lon berishdan boshlaydi, kreditorlar talab qo‘yish muddati tugagach balans tuzish va uni tasdiqlashni, so‘ng to‘lovlarni va oxirida hisob-kitob yakunlangach balans tuzishni belgilaydi.",
+   "asos": "FK 55-modda 1-qism, 2-qism, 4-qism, 5-qism, 7-qism, 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-03-31",
+   "tur": "test",
+   "q": "FKga ko‘ra quyidagi yuridik shaxslardan qaysi biri sud tomonidan to‘lovga qobiliyatsiz deb topilishi mumkin?",
+   "o": [
+    "Ijtimoiy fond shaklidagi yuridik shaxs",
+    "Mulkdor moliyalashtiradigan muassasa",
+    "Fuqarolarning o‘zini o‘zi boshqarish organi",
+    "Siyosiy partiya shaklidagi birlashma"
+   ],
+   "c": 0,
+   "e": "To‘lovga qobiliyatsiz deb topish tijoratchi tashkilotlarga hamda Kodeksda alohida ko‘rsatilgan ayrim notijorat shakllarga, jumladan ijtimoiy fondga nisbatan qo‘llanadi.",
+   "asos": "FK 57-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-32",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri amaldagi FKga ko‘ra xo‘jalik shirkatlari va jamiyatlari shakllaridan biri hisoblanadi?",
+   "o": [
+    "Fermer xo‘jaligi",
+    "Jamoat birlashmasi",
+    "Kommandit shirkat",
+    "Davlat unitar korxonasi"
+   ],
+   "c": 2,
+   "e": "Xo‘jalik shirkatlari va jamiyatlari to‘liq shirkat, kommandit shirkat, mas’uliyati cheklangan jamiyat va aksiyadorlik jamiyati shaklida tuziladi; unitar korxona haqidagi qoidalar 2025-yilda kuchini yo‘qotgan.",
+   "asos": "FK 58-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-33",
+   "tur": "test",
+   "q": "Viloyat hokimligi «Zomin Tur» MChJ ustav fondiga ulush qo‘shib, uning ishtirokchisi bo‘lmoqchi. Qonunda bu holat uchun boshqacha tartib belgilanmagan. Hokimlik MChJ ishtirokchisi bo‘la oladimi?",
+   "o": [
+    "Bo‘la olmaydi: hokimiyat organi xo‘jalik jamiyatiga kira olmaydi",
+    "Bo‘la oladi: davlat fuqarolik munosabatlarida teng qatnashadi",
+    "Bo‘la oladi: Vazirlar Mahkamasining roziligi olinsa kifoya",
+    "Bo‘la olmaydi: hokimlik kommandit shirkatga hissa qo‘shishi kerak"
+   ],
+   "c": 0,
+   "e": "Agar qonunda boshqacha tartib belgilanmagan bo‘lsa, davlat hokimiyati organlari xo‘jalik jamiyatlarining ishtirokchilari va kommandit shirkatlarga hissa qo‘shuvchilar bo‘lishga haqli emas.",
+   "asos": "FK 58-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-34",
+   "tur": "tf",
+   "q": "Ustav fondidagi ulushi 50 foizdan ortiq bo‘lgan ishtirokchi ta’sis hujjatlarida nazarda tutilmagan bo‘lsa ham jamiyatga majburiy ko‘rsatmalar berishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Muassis (ishtirokchi) yoki mulkdor majburiy ko‘rsatma berish huquqiga ulush miqdoriga qarab emas, balki bu huquq ta’sis hujjatlarida nazarda tutilgan taqdirdagina ega bo‘ladi.",
+   "asos": "FK 48-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-35",
+   "tur": "test",
+   "q": "Yakka tartibdagi tadbirkorlar Aliyev Rustam va Karimova Zarina «Aliyev va kompaniya, to‘liq shirkat» ishtirokchilari. Shirkat mol-mulki uning 400 mln so‘mlik qarzini qoplashga yetmaydi. Kreditor qolgan qarzni qanday undirishi mumkin?",
+   "o": [
+    "Ishtirokchilarning qo‘shgan hissalari doirasida",
+    "Ishtirokchilarga qarashli mol-mulk hisobidan",
+    "Shirkat qayta tashkil etilgandan keyingina",
+    "Qolgan qarzni undirish imkoni bo‘lmaydi"
+   ],
+   "c": 1,
+   "e": "To‘liq shirkat ishtirokchilari shirkat nomidan tadbirkorlik qiladi va uning majburiyatlari bo‘yicha o‘zlariga qarashli butun mol-mulk bilan javob beradi.",
+   "asos": "FK 60-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-36",
+   "tur": "test",
+   "q": "Yakka tartibdagi tadbirkor Raximov Doston «Raximov va kompaniya» to‘liq shirkatining ishtirokchisi. U «Tong» to‘liq shirkatiga ham ishtirokchi sifatida kirmoqchi, ikkala shirkat ishtirokchilari bunga rozi. Bu mumkinmi?",
+   "o": [
+    "Mumkin: ikkala shirkat ishtirokchilari rozi bo‘lgani uchun",
+    "Mumkin emas: shaxs bitta to‘liq shirkat ishtirokchisi bo‘la oladi",
+    "Mumkin emas: yakka tadbirkor to‘liq shirkat ishtirokchisi bo‘la olmaydi",
+    "Mumkin: agar u ikkinchi shirkatda hissa qo‘shuvchi bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Shaxs faqat bitta to‘liq shirkatning ishtirokchisi bo‘lishi mumkin; yakka tadbirkorlar va tijoratchi tashkilotlar esa to‘liq shirkat ishtirokchisi bo‘la oladi.",
+   "asos": "FK 60-modda 2-qism; FK 58-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-37",
+   "tur": "test",
+   "q": "«Yusupov, Hamidova va kompaniya» kommandit shirkati firma nomiga hissa qo‘shuvchi Hamidova Sevaraning familiyasi ham kiritilgan. Sevara tadbirkorlikda qatnashmaydi. Shirkat qarzlari bo‘yicha u qanday javob beradi?",
+   "o": [
+    "Qo‘shgan hissasi qiymati doirasida javob beradi",
+    "Hissasining 2 baravari doirasida javob beradi",
+    "To‘liq sherik sifatida butun mol-mulki bilan",
+    "Javob bermaydi: boshqaruvda qatnashmaydi"
+   ],
+   "c": 2,
+   "e": "Kommandit shirkatning firma nomiga hissa qo‘shuvchining nomi kiritilgan bo‘lsa, u to‘liq sherikka aylanadi va shirkat majburiyatlari bo‘yicha o‘zining butun mol-mulki bilan javob beradi.",
+   "asos": "FK 61-modda 1-qism, 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-38",
+   "tur": "yoz",
+   "q": "A’zolarning mulkiy ehtiyojlarini qondirish uchun pay badallarini qo‘shish yo‘li bilan tuzilgan, fuqarolarning a’zolikka asoslangan ixtiyoriy birlashmasi qanday ataladi? (1 so‘z: «... kooperativi»)",
+   "w": "matlubot",
+   "len": 8,
+   "e": "Bu kooperativ notijorat tashkilot hisoblanadi, lekin uning tijorat faoliyatiga tijoratchi tashkilotlar haqidagi qoidalar qo‘llanadi.",
+   "asos": "FK 73-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-39",
+   "tur": "test",
+   "q": "FKga ko‘ra fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarda davlat nomidan kimlar ishtirok etadi?",
+   "o": [
+    "Davlat hokimiyati va boshqaruvi organlari, ular maxsus vakil qilgan organlar",
+    "Davlat ulushi bo‘lgan aksiyadorlik jamiyatlari va ularning boshqaruv organlari",
+    "Davlat muassasalari va davlat tomonidan tuzilgan boshqa yuridik shaxslar",
+    "Vazirlar Mahkamasi hamda unga bo‘ysunuvchi davlat korxonalari va muassasalari"
+   ],
+   "c": 0,
+   "e": "Davlat nomidan uning hokimiyat va boshqaruv organlari hamda ular maxsus vakil qilgan boshqa organlar ishtirok etadi; davlat tuzgan yuridik shaxslar o‘z nomidan ish ko‘radi.",
+   "asos": "FK 79-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-40",
+   "tur": "test",
+   "q": "Davlat tomonidan tashkil etilgan «Respublika Don Resurslari» AJ bank oldidagi kredit qarzini qaytara olmadi. Davlat kafillik ham, kafolat ham bermagan, qonunda bunday javobgarlik nazarda tutilmagan. Bank qarzni davlatdan undira oladimi?",
+   "o": [
+    "Undira oladi: AJ davlat tomonidan tashkil etilgan",
+    "Undira olmaydi: davlat AJ majburiyatlari bo‘yicha javob bermaydi",
+    "Undira oladi: davlat ta’sischi sifatida subsidiar javobgar bo‘ladi",
+    "Undira olmaydi: bank avval AJni tugatishi kerak"
+   ],
+   "c": 1,
+   "e": "Qonunda nazarda tutilgan hollardan tashqari davlat o‘zi tuzgan yuridik shaxsning majburiyatlari bo‘yicha javob bermaydi, bunday yuridik shaxs ham davlat majburiyatlari bo‘yicha javob bermaydi.",
+   "asos": "FK 80-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-41",
+   "tur": "sl",
+   "q": "Xo‘jalik jamiyatida ishtirok etuvchi boshqa jamiyat unga qarashli ovoz beradigan aksiyalarning (ulushning) necha foizidan ko‘prog‘iga ega bo‘lsa, bu jamiyat qaram xo‘jalik jamiyati hisoblanadi?",
+   "v": 20,
+   "mn": 5,
+   "mx": 75,
+   "tol": 0,
+   "e": "Boshqa jamiyat ovoz beradigan aksiyalar (ulush)ning 20 foizidan ko‘prog‘iga ega bo‘lsa, xo‘jalik jamiyati qaram hisoblanadi, lekin yuridik shaxsligini saqlab qoladi.",
+   "asos": "FK 68-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-42",
+   "tur": "test",
+   "q": "Davlat «Navoiy Energo» AJ olgan kredit bo‘yicha bank bilan kafillik shartnomasi tuzgan. AJ kreditni qaytarmadi. Bank davlatdan kafillik shartnomasi bo‘yicha to‘lovni talab qila oladimi?",
+   "o": [
+    "Talab qila oladi: davlat shartnoma bo‘yicha zimmasiga majburiyat olgan",
+    "Talab qila olmaydi: avval AJ mol-mulkiga undiruv qaratilishi kerak",
+    "Talab qila olmaydi: davlat fuqarolik munosabatlarida kafil bo‘la olmaydi",
+    "Talab qila oladi, lekin AJ tugatilgandan keyingina"
+   ],
+   "c": 0,
+   "e": "Davlat va u tuzgan yuridik shaxs javobgarligini farqlash qoidasi davlat tuzgan shartnoma asosida yuridik shaxsning majburiyatlari bo‘yicha kafillik olgan yoki kafolat bergan hollarga taalluqli emas.",
+   "asos": "FK 80-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-43",
+   "tur": "test",
+   "q": "Ijara shartnomasi bo‘yicha nizoda tuman hokimligi vakili Tojiboyev Akmal: «Biz davlat nomidan ish ko‘ryapmiz, shuning uchun shartnoma shartlarini bir taraflama o‘zgartira olamiz», dedi. Bu fikr FKga mosmi?",
+   "o": [
+    "Mos: davlat organi ommaviy manfaatni ustun qo‘yishga haqli",
+    "Mos: agar ijaraga berilgan mulk davlat mulki bo‘lsa",
+    "Mos emas: davlat boshqalar bilan baravar asoslarda qatnashadi",
+    "Mos emas: hokimlik davlat nomidan ijara shartnomasi tuza olmaydi"
+   ],
+   "c": 2,
+   "e": "Davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarda ularning boshqa ishtirokchilari bilan baravar asoslarda ishtirok etadi va bu munosabatda hokimiyat vakolatlaridan foydalana olmaydi.",
+   "asos": "FK 79-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-44",
+   "tur": "tf",
+   "q": "Shu’ba xo‘jalik jamiyati o‘zining asosiy jamiyati (shirkati)ning qarzlari bo‘yicha javob bermaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shu’ba jamiyat alohida yuridik shaxs hisoblanadi va asosiy jamiyat (shirkat)ning qarzlari uchun javobgar emas.",
+   "asos": "FK 67-modda 2-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-45",
+   "tur": "test",
+   "q": "Yuridik shaxsni tugatishning qayta tashkil etishdan asosiy farqi nimada?",
+   "o": [
+    "Tugatish sud qarori bilangina amalga oshiriladi",
+    "Tugatishda kreditorlar xabardor qilinmaydi",
+    "Tugatishda mol-mulk davlat mulkiga o‘tadi",
+    "Huquq va burchlar vorislik tartibida o‘tmaydi"
+   ],
+   "c": 3,
+   "e": "Tugatish yuridik shaxs huquq va burchlarining boshqa shaxsga o‘tmasdan bekor bo‘lishiga olib keladi, qayta tashkil etishda esa ular huquqiy vorislik tartibida o‘tadi.",
+   "asos": "FK 53-modda 1-qism; FK 50-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-46",
+   "tur": "yoz",
+   "q": "Kreditorlar talab qo‘yish muddati tugagach tugatuvchi tuzadigan, mol-mulk tarkibi va talablar ro‘yxatini aks ettiruvchi balans qanday ataladi? (1 so‘z: «... tugatish balansi»)",
+   "w": "oraliq",
+   "len": 6,
+   "e": "Bu balans kreditorlar bilan hisob-kitobning asosi bo‘lib, uni tugatish to‘g‘risida qaror qabul qilgan muassislar yoki organ tasdiqlaydi.",
+   "asos": "FK 55-modda 4-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-47",
+   "tur": "tf",
+   "q": "Aksiyadorlik jamiyatidan boshqa xo‘jalik shirkatlari va jamiyatlari aksiyalar chiqarishga haqli emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Aksiya chiqarish huquqi faqat ustav fondi aksiyalarga bo‘lingan jamiyatga tegishli; boshqa xo‘jalik shirkatlari va jamiyatlarining ustav fondi ulushlarga bo‘linadi.",
+   "asos": "FK 58-modda 11-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-48",
+   "tur": "tf",
+   "q": "Kommandit shirkatga, agar bu Kodeks qoidalariga zid bo‘lmasa, to‘liq shirkat haqidagi qoidalar qo‘llaniladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kodeks kommandit shirkatga to‘liq shirkat haqidagi qoidalarni zid bo‘lmagan doirada tatbiq etadi, chunki unda to‘liq sheriklar ham qatnashadi.",
+   "asos": "FK 61-modda 8-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-49",
+   "tur": "sl",
+   "q": "FK 73-moddasiga ko‘ra kooperativ a’zolari ko‘rilgan zararni yillik balans tasdiqlanganidan keyin necha oy mobaynida qo‘shimcha badallar to‘lash yo‘li bilan qoplashlari shart?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "A’zolar zararni yillik balans tasdiqlanganidan keyin 3 oy ichida qo‘shimcha badallar bilan qoplaydi; bu burch bajarilmasa, kooperativ kreditorlar talabi bilan sud tomonidan tugatilishi mumkin.",
+   "asos": "FK 73-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-03-50",
+   "tur": "tr",
+   "q": "Vakolatli davlat organi qaroriga ko‘ra yuridik shaxs bo‘linishi kerak, ammo muassislar buni belgilangan muddatda bajarmadi. Keyingi bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Davlat organi qarorida belgilangan muddat o‘tib ketadi",
+    "Vakolatli davlat organi sudga da’vo bilan murojaat qiladi",
+    "Sud yuridik shaxsning boshqaruvchisini tayinlaydi",
+    "Boshqaruvchi taqsimlash balansini tuzib, sudga topshiradi",
+    "Sud taqsimlash balansi va ta’sis hujjatlarini tasdiqlaydi",
+    "Yangi yuridik shaxslar davlat ro‘yxatidan o‘tkaziladi"
+   ],
+   "e": "Muddat o‘tgach davlat organi da’vosi bo‘yicha sud boshqaruvchi tayinlaydi, boshqaruvchi taqsimlash balansini tuzib sudga topshiradi, sud tasdig‘i esa yangi shaxslarni ro‘yxatdan o‘tkazishga asos bo‘ladi.",
+   "asos": "FK 49-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "fh1-03-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Islomov Jahongir va Rahmonova Feruza «Ipak Yo‘li Dizayn» MChJ tashkil etish uchun ta’sis shartnomasi tuzib, ustavni tasdiqladi. Ustavda jamiyat nomi, ustav fondi miqdori va faoliyat turlari yozilgan. Biroq ta’sis hujjatlarida jamiyatning joylashgan yeri (pochta manzili) ham, jamiyat faoliyatini boshqarish tartibi ham ko‘rsatilmagan. Ro‘yxatdan o‘tkazuvchi organ ta’sis hujjatlari qonunga mos emasligini ko‘rsatib, ro‘yxatdan o‘tkazishni rad etdi. Muassislar «barcha hujjatlarni topshirdik, rad etish asossiz» deb hisoblaydi va nima qilishni bilmay turibdi.",
+   "savollar": [
+    "Ro‘yxatdan o‘tkazishni rad etish qonuniymi?",
+    "Muassislar o‘z huquqlarini qanday himoya qilishi va jamiyatni ro‘yxatdan o‘tkazishga qanday erishishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Joylashgan yeri (pochta manzili) va boshqaruv tartibi ko‘rsatilmagan ta’sis hujjatlari asosida MChJni ro‘yxatdan o‘tkazishni rad etish qonuniymi va muassislar qanday yo‘l tutishi mumkin?",
+    "norma": "FK 43-moddasining 4-qismiga ko‘ra yuridik shaxsning ustavi va boshqa ta’sis hujjatlarida uning nomi, joylashgan yeri (pochta manzili), faoliyatini boshqarish tartibi va qonunda nazarda tutilgan boshqa ma’lumotlar bo‘lishi kerak. FK 44-moddasining 2-qismiga ko‘ra ta’sis hujjatlarining qonunga mos kelmasligi ro‘yxatdan o‘tkazishning rad etilishiga sabab bo‘ladi. FK 44-moddasining 3-qismiga ko‘ra rad etish ustidan sudga shikoyat qilinishi mumkin.",
+    "tahlil": "Ta’sis hujjatlarida nom bor, lekin majburiy rekvizitlardan ikkitasi — joylashgan yer (pochta manzili) va boshqaruv tartibi — yo‘q. Demak, hujjatlar qonun talabiga mos emas va rad etish uchun qonuniy asos mavjud. Hujjatlarning to‘liq topshirilgani ularning mazmuni qonunga mosligini anglatmaydi. Muassislar kamchiliklarni bartaraf etib, hujjatlarni qayta topshirishi mumkin; agar rad etish asossiz deb hisoblasa, sudga shikoyat qilish huquqi ham saqlanadi.",
+    "xulosa": "Rad etish qonuniy. Muassislar ta’sis hujjatlariga joylashgan yer (pochta manzili) va boshqaruv tartibini kiritib, qayta topshirishi kerak; rad etish ustidan sudga shikoyat qilish huquqi ham bor."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ta’sis hujjatlari mazmuni va rad etish qonuniyligi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 43-modda 4-qism va 44-modda 2, 3-qismlari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Yetishmayotgan rekvizitlar aniqlanib, ularning oqibati baholangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 43-modda 4-qism; FK 44-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "fh1-03-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "«Yosh Kitobxonlar» jamoat birlashmasi ustavida nashriyot faoliyati nazarda tutilgan va birlashma bolalar kitoblarini chop etib sotadi. Birlashma a’zosi Po‘latov Akbar 3 yil davomida a’zolik badallarini to‘lagan, shuningdek birlashmaga noutbukini mulk qilib bergan. Akbar birlashmadan chiqib, to‘lagan badallari va noutbukni qaytarishni talab qildi. Shu vaqtda bosmaxona birlashmadan 50 mln so‘m qarzni undira olmagani uchun bu summani birlashma a’zosi Akbardan talab qilmoqda. Akbar esa «birlashma tijorat bilan shug‘ullangani noqonuniy, shuning uchun men javob bermayman» deydi.",
+   "savollar": [
+    "Birlashmaning nashriyot faoliyati qonuniymi?",
+    "Akbarning badallar va noutbukni qaytarish talabi asoslimi?",
+    "Bosmaxona birlashma qarzini Akbardan undira oladimi?"
+   ],
+   "irac": {
+    "muammo": "Jamoat birlashmasi ustavda nazarda tutilgan tadbirkorlik bilan shug‘ullana oladimi, a’zo birlashmaga bergan mol-mulkini qaytarib ola oladimi va u birlashma majburiyatlari bo‘yicha javob beradimi?",
+    "norma": "FK 74-moddasining 2-qismiga ko‘ra jamoat birlashmalari o‘z ustavlarida nazarda tutilgan ishlab chiqarish yoki o‘zga tadbirkorlik faoliyatini amalga oshirishga haqli. 3-qismiga ko‘ra ishtirokchilar (a’zolar) birlashmaga mulk qilib bergan mol-mulkiga, shu jumladan a’zolik badallariga bo‘lgan huquqlarini saqlab qolmaydi; ular birlashma majburiyatlari bo‘yicha, birlashma esa a’zolar majburiyatlari bo‘yicha javob bermaydi.",
+    "tahlil": "Nashriyot faoliyati ustavda nazarda tutilgan, shuning uchun u qonuniy va Akbarning e’tirozi asossiz. Badallar va noutbuk birlashmaga mulk qilib berilgan, binobarin ularga Akbarning huquqi saqlanmaydi va chiqib ketish ularni qaytarishga asos bo‘lmaydi. Bosmaxona birlashmaning kreditori; a’zo birlashma majburiyatlari bo‘yicha javob bermagani uchun qarz faqat birlashmaning o‘zidan undiriladi.",
+    "xulosa": "Nashriyot faoliyati qonuniy. Akbarning badallar va noutbukni qaytarish talabi asossiz. Bosmaxona 50 mln so‘mni Akbardan undira olmaydi; talab birlashmaning o‘ziga qo‘yilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Uchala huquqiy masala aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 74-modda 2 va 3-qismlari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Tadbirkorlik, a’zo mol-mulki va javobgarlik alohida tahlil qilingan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 74-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "fh1-03-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Andijon Avtodetal» AJ umumiy yig‘ilishi AJ tarkibidan «Detal Servis» MChJni ajratib chiqarish shaklida qayta tashkil etishga qaror qildi. AJ metall yetkazib beruvchi «Metall Invest» MChJga 600 mln so‘m qarz edi, ammo kreditorga qayta tashkil etish haqida yozma xabar yuborilmadi. Tasdiqlangan taqsimlash balansida bu qarz qaysi jamiyat zimmasida qolishi aniq ko‘rsatilmagan. «Detal Servis» MChJ davlat ro‘yxatidan o‘tkazildi va AJ ishlab chiqarish uskunalarining yarmi unga o‘tdi. To‘lov muddati kelganda AJ «qarz MChJga o‘tgan» deb, MChJ esa «balansda qarz bizga berilmagan» deb to‘lashdan bosh tortdi. «Metall Invest» MChJ qayta tashkil etish haqida keyinroq bilib qoldi.",
+   "savollar": [
+    "Kreditor 600 mln so‘mni kimdan va qanday tartibda talab qilishi mumkin?",
+    "AJning kreditorni xabardor qilmaganligi qanday huquqiy baholanadi?"
+   ],
+   "dastlabki_xulosa": "Taqsimlash balansi huquqiy vorisni aniqlash imkonini bermagani uchun AJ va «Detal Servis» MChJ kreditor oldida solidar javobgar; AJ kreditorni yozma xabardor qilish burchini buzgan.",
+   "irac": {
+    "muammo": "Ajratib chiqarishda taqsimlash balansi qarz kimga o‘tganini aniqlash imkonini bermasa, kreditor kimga talab qo‘yadi va kreditorni xabardor qilmaslik qanday baholanadi?",
+    "norma": "FK 50-moddasining 4-qismiga ko‘ra ajralib chiqishda qayta tashkil etilgan yuridik shaxsning huquq va burchlari taqsimlash balansiga muvofiq o‘tadi. FK 51-moddasining 1-qismiga ko‘ra taqsimlash balansi barcha kreditorlarga nisbatan barcha majburiyatlar bo‘yicha vorislik qoidalarini o‘z ichiga olishi kerak. FK 52-moddasining 1-qismiga ko‘ra qayta tashkil etish to‘g‘risida qaror qabul qilgan organ kreditorlarni yozma xabardor qilishi shart; 3-qismiga ko‘ra taqsimlash balansi huquqiy vorisni aniqlash imkonini bermasa, yangidan vujudga kelgan yuridik shaxslar qayta tashkil etilgan yuridik shaxsning majburiyatlari bo‘yicha solidar javobgar bo‘ladi.",
+    "tahlil": "Qayta tashkil etish ajratib chiqarish shaklida bo‘lgani uchun burchlar taqsimlash balansiga ko‘ra o‘tishi kerak edi. Biroq balansda 600 mln so‘mlik qarz bo‘yicha vorislik qoidasi yo‘q, ya’ni u 51-modda talabiga javob bermaydi va qarz kimga o‘tganini aniqlab bo‘lmaydi. Bunday holda AJ ham, undan ajralib chiqqan MChJ ham bir-birini ko‘rsatib to‘lashdan bosh torta olmaydi: ular kreditor oldida solidar javob beradi va kreditor qarzni ikkalasidan birgalikda yoki istalganidan to‘liq talab qilishi mumkin. AJ kreditorni yozma xabardor qilmagan, bu 52-moddaning 1-qismidagi majburiy burchning buzilishi bo‘lib, kreditor o‘z vaqtida himoya choralarini ko‘rish imkoniyatidan mahrum bo‘lgan; bu holat ham javobgarlikni kreditor foydasiga hal qilishni kuchaytiradi.",
+    "xulosa": "«Metall Invest» MChJ 600 mln so‘mni AJ va «Detal Servis» MChJdan solidar tartibda — ikkalasidan yoki istalganidan to‘liq — talab qilishi mumkin. AJ kreditorni yozma xabardor qilish burchini buzgan."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Solidar javobgarlik va xabardor qilish burchi bo‘yicha qisqa pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Vorisni aniqlab bo‘lmasligi va xabardor qilmaslik masalalari qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 50-modda 4-qism, 51-modda 1-qism, 52-modda 1 va 3-qismlari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Balans kamchiligi, solidar javobgarlik va xabardor qilmaslik oqibati izchil tahlil qilingan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Kreditor kimdan qanday talab qilishi aniq ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 50-modda 4-qism; FK 51-modda 1-qism; FK 52-modda 1-qism, 3-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Yuridik shaxs",
+   "tarif": "Alohida mol-mulkka ega bo‘lgan, o‘z nomidan huquqlarni amalga oshira oladigan, majburiyatlarni bajara oladigan va sudda ishtirok eta oladigan tashkilot.",
+   "asos": "FK 39-modda 1-qism"
+  },
+  {
+   "atama": "Tijoratchi tashkilot",
+   "tarif": "Foyda olishni o‘z faoliyatining asosiy maqsadi qilib olgan yuridik shaxs.",
+   "asos": "FK 40-modda 1-qism"
+  },
+  {
+   "atama": "Tijoratchi bo‘lmagan tashkilot",
+   "tarif": "Foyda olishni faoliyatining asosiy maqsadi qilib olmagan yuridik shaxs.",
+   "asos": "FK 40-modda 1-qism"
+  },
+  {
+   "atama": "Maxsus huquq layoqati",
+   "tarif": "Yuridik shaxsning ustavi, nizomi yoki qonunchilik bilan belgilanadigan huquq layoqati.",
+   "asos": "FK 41-modda 3-qism"
+  },
+  {
+   "atama": "Litsenziya",
+   "tarif": "Yuridik shaxs qonun hujjatida ro‘yxati belgilangan ayrim faoliyat turlari bilan shug‘ullanishi uchun zarur bo‘lgan maxsus ruxsatnoma.",
+   "asos": "FK 41-modda 4-qism"
+  },
+  {
+   "atama": "Ta’sis shartnomasi",
+   "tarif": "Muassislar yuridik shaxs tashkil etish majburiyatini oladigan, unga mol-mulk berish va uning faoliyatida ishtirok etish shartlarini belgilaydigan shartnoma.",
+   "asos": "FK 43-modda 5-qism"
+  },
+  {
+   "atama": "Yuridik shaxs organlari",
+   "tarif": "Qonunchilik va ta’sis hujjatlariga muvofiq ish olib boradigan, ular orqali yuridik shaxs huquqlarga ega bo‘ladigan va burchlarni zimmasiga oladigan organlar.",
+   "asos": "FK 45-modda 1-qism"
+  },
+  {
+   "atama": "Pochta manzili",
+   "tarif": "Yuridik shaxs bilan aloqa amalga oshiriladigan manzil; u o‘zgarganda vakolatli davlat organlari xabardor etilishi shart.",
+   "asos": "FK 46-modda 4-qism"
+  },
+  {
+   "atama": "Topshirish hujjati",
+   "tarif": "Qayta tashkil etilgan yuridik shaxsning barcha kreditorlari va qarzdorlariga nisbatan majburiyatlari bo‘yicha huquqiy vorislik qoidalarini o‘z ichiga olgan hujjat.",
+   "asos": "FK 51-modda 1-qism"
+  },
+  {
+   "atama": "Taqsimlash balansi",
+   "tarif": "Bo‘lish yoki ajratib chiqarishda huquq va burchlar yangidan vujudga kelgan yuridik shaxslarga qaysi tartibda o‘tishini belgilaydigan hujjat.",
+   "asos": "FK 50-modda 3-qism, 4-qism"
+  },
+  {
+   "atama": "Tugatuvchi",
+   "tarif": "Yuridik shaxsni tugatish to‘g‘risida qaror qabul qilgan muassislar yoki organ tayinlaydigan tugatish komissiyasi yoki jismoniy shaxs.",
+   "asos": "FK 54-modda 2-qism"
+  },
+  {
+   "atama": "Xo‘jalik shirkatlari va jamiyatlari",
+   "tarif": "Ulushlarga yoki aksiyalarga bo‘lingan ustav fondi (ustav kapitali)ga ega bo‘lgan tijoratchi tashkilotlar.",
+   "asos": "FK 58-modda 1-qism"
+  },
+  {
+   "atama": "Hissa",
+   "tarif": "Xo‘jalik shirkati yoki jamiyati mol-mulkiga qo‘shiladigan pul, qimmatli qog‘ozlar, pul bilan baholanadigan boshqa buyumlar, mulkiy yoki o‘zga huquqlar.",
+   "asos": "FK 58-modda 9-qism"
+  },
+  {
+   "atama": "Mas’uliyati cheklangan jamiyat",
+   "tarif": "Bir yoki bir necha shaxs ta’sis etgan, ustav fondi ta’sis hujjatlarida belgilangan miqdorlardagi ulushlarga bo‘lingan jamiyat.",
+   "asos": "FK 62-modda 1-qism"
+  },
+  {
+   "atama": "Aksiyadorlik jamiyati",
+   "tarif": "Ustav fondi muayyan aksiyalar soniga bo‘lingan xo‘jalik jamiyati.",
+   "asos": "FK 64-modda 1-qism"
+  },
+  {
+   "atama": "Shu’ba xo‘jalik jamiyati",
+   "tarif": "Asosiy jamiyat (shirkat) ustav fondidagi ustun ishtiroki, shartnoma yoki boshqacha tarzda qarorlarini belgilab bera oladigan xo‘jalik jamiyati.",
+   "asos": "FK 67-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "fh1-03-S1",
+   "vaziyat": "Vazirlik buyrug‘i bilan «Mohir Avto» MChJning yuk tashish faoliyati cheklab qo‘yildi; buyruqda qonunda nazarda tutilgan biror asos ko‘rsatilmagan. Jamiyat buyruq ustidan sudga shikoyat qildi. Vazirlik vakili «idoraviy buyruq ustidan sudga emas, yuqori turuvchi organga shikoyat qilinadi», deb e’tiroz bildirdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Ish yuritishni tugataman: shikoyat yuqori organga berilishi kerak",
+    "Shikoyatni ko‘rib chiqaman: cheklash qarori ustidan sudga shikoyat qilish mumkin",
+    "Shikoyatni rad etaman: vazirlik o‘z sohasida cheklash kiritishga haqli"
+   ],
+   "c": 1,
+   "izoh": "Yuridik shaxsning huquqlari qonunda nazarda tutilgan hollarda va tartibdagina cheklanishi mumkin, bunday cheklash haqidagi qaror ustidan esa sudga shikoyat qilinishi mumkin.",
+   "asos": "FK 41-modda 5-qism"
+  },
+  {
+   "id": "fh1-03-S2",
+   "vaziyat": "«Ziyo Print» MChJ ishtirokchilari ustavga direktor vakolatlarini o‘zgartiruvchi qo‘shimcha kiritdi, lekin uni davlat ro‘yxatidan o‘tkazmadi. «Qog‘oz Olami» MChJ bu o‘zgartishni bilib, unga muvofiq jamiyat bilan shartnoma tuzdi. Keyin «Ziyo Print» o‘zgartish ro‘yxatdan o‘tmaganini vaj qilib, shartnoma bo‘yicha majburiyatdan bosh tortmoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "«Ziyo Print»ning e’tirozini qabul qilaman: o‘zgartish ro‘yxatdan o‘tmagan",
+    "E’tirozni rad etaman: jamiyat bu vajni o‘zgartishni hisobga olgan shaxsga qarshi keltira olmaydi",
+    "Shartnomani haqiqiy emas deb topaman: ustav o‘zgartishi kuchga kirmagan"
+   ],
+   "c": 1,
+   "izoh": "Yuridik shaxslar va ularning muassislari ta’sis hujjatlaridagi o‘zgartishlarni hisobga olib ish yuritgan uchinchi shaxslar bilan munosabatlarda bu o‘zgartishlar ro‘yxatga olinmaganligini vaj qilib ko‘rsatishga haqli emas.",
+   "asos": "FK 43-modda 6-qism"
+  },
+  {
+   "id": "fh1-03-S3",
+   "vaziyat": "«Ezgu Niyat» jamoat fondi ijara haqi bo‘yicha 70 mln so‘m qarzdor bo‘lib qoldi. Ijara beruvchi fond mablag‘i yetarli emasligini aytib, qarzni fondning muassisi Mirzayeva Gulnoradan undirishni so‘ramoqda. Fond ustavida muassisning javobgarligi haqida hech qanday qoida yo‘q. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Da’voni rad etaman: muassis fond majburiyatlari bo‘yicha javob bermaydi",
+    "Qarzni Gulnoradan muassis sifatida to‘liq undiraman",
+    "Qarzning fond mablag‘idan ortiq qismini Gulnoradan undiraman"
+   ],
+   "c": 0,
+   "izoh": "Jamoat fondiga muassis o‘tkazgan mol-mulk fondning mulkidir; fond muassislari fond majburiyatlari bo‘yicha, fond esa muassislar majburiyatlari bo‘yicha javob bermaydi.",
+   "asos": "FK 75-modda 2-qism"
+  },
+  {
+   "id": "fh1-03-S4",
+   "vaziyat": "«Asia Textile» AJ «Pilla» MChJ ustav fondida ustun ulushga ega va uning asosiy jamiyati hisoblanadi. AJ ko‘rsatmasi bilan MChJ o‘z mahsulotini AJga tannarxidan past narxda sotdi va zarar ko‘rdi. MChJning ozchilik ishtirokchisi Ortiqov Shuhrat AJdan MChJga yetkazilgan zararni to‘lashni talab qildi; qonunda boshqacha tartib yo‘q. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Talabni rad etaman: zarar talabini MChJ direktori qo‘yishi kerak",
+    "Talabni rad etaman: asosiy jamiyat shu’ba jamiyat oldida javob bermaydi",
+    "Talabni qanoatlantiraman: asosiy jamiyat aybi bilan yetkazilgan zarar to‘lanadi"
+   ],
+   "c": 2,
+   "izoh": "Qonunda boshqacha tartib belgilanmagan bo‘lsa, shu’ba xo‘jalik jamiyatining ishtirokchilari asosiy jamiyatdan uning aybi bilan shu’ba jamiyatga yetkazilgan zararni to‘lashni talab qilishga haqli.",
+   "asos": "FK 67-modda 6-qism"
+  },
+  {
+   "id": "fh1-03-S5",
+   "vaziyat": "Ro‘yxatdan o‘tkazuvchi organ o‘zining ichki ko‘rsatmasiga tayanib, «Navbahor Agro» MChJdan har 3 yilda qayta ro‘yxatdan o‘tishni talab qildi va bu talab bajarilmagani uchun jamiyatni reyestrda «faol emas» deb belgiladi. Bunday majburiyat biror qonunda nazarda tutilmagan. Jamiyat sudga murojaat qildi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Organ harakatini qonunga xilof deb topaman: qayta ro‘yxatdan o‘tish qonunda belgilangan hollardagina talab qilinadi",
+    "Organ harakatini qonuniy deb topaman: u ro‘yxatdan o‘tkazish tartibini o‘zi belgilaydi",
+    "Jamiyatni qayta ro‘yxatdan o‘tishga majburlayman, ammo belgini olib tashlayman"
+   ],
+   "c": 0,
+   "izoh": "Yuridik shaxs qonunda belgilangan hollardagina qayta ro‘yxatdan o‘tkazilishi lozim; idoraviy ko‘rsatma bilan bunday majburiyat yuklash mumkin emas.",
+   "asos": "FK 44-modda 5-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "fh1-03-M1",
+   "topshiriq": "Tijoratchi bo‘lmagan va boshqa yuridik shaxsni FKdagi ta’rif belgisi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Jamoat birlashmasi",
+     "Ma’naviy yoki nomoddiy ehtiyojlarni qondirish uchun fuqarolarning ixtiyoriy birlashmasi"
+    ],
+    [
+     "Jamoat fondi",
+     "A’zoligi bo‘lmagan, ixtiyoriy mulkiy badallar asosida ijtimoiy foydali maqsadni ko‘zlovchi tashkilot"
+    ],
+    [
+     "Muassasa",
+     "Boshqaruv yoki ijtimoiy-madaniy vazifalar uchun mulkdor tashkil etgan va moliyalashtiradigan tashkilot"
+    ],
+    [
+     "Ishlab chiqarish kooperativi",
+     "Shaxsiy mehnat ishtiroki va pay badallari asosida birgalikda ishlab chiqarish uchun a’zolik birlashmasi"
+    ],
+    [
+     "Fuqarolarning o‘zini o‘zi boshqarish organi",
+     "Yaratgan yoki sotib olgan mol-mulki o‘z mulki bo‘lgan, yuridik shaxs sifatida qatnashuvchi organ"
+    ]
+   ],
+   "asos": "FK 74-modda 1-qism; FK 75-modda 1-qism; FK 76-modda 1-qism; FK 69-modda 1-qism; FK 78-modda"
+  },
+  {
+   "id": "fh1-03-M2",
+   "topshiriq": "Shaxsni uning yuridik shaxs majburiyatlari yoki zarari bo‘yicha javobgarligi hajmi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Aksiyalari haqini to‘liq to‘lagan aksiyador",
+     "O‘ziga qarashli aksiyalar qiymati doirasida zarar uchun"
+    ],
+    [
+     "Aksiyalari haqini to‘lamagan aksiyador",
+     "Aksiyalar qiymatining to‘lanmagan qismi doirasida solidar"
+    ],
+    [
+     "Kommandit shirkatdagi hissa qo‘shuvchi",
+     "O‘zi qo‘shgan hissa doirasida zarar uchun"
+    ],
+    [
+     "Ishlab chiqarish kooperativi a’zosi",
+     "Qonun va ustavdagi miqdor va tartibda subsidiar"
+    ]
+   ],
+   "asos": "FK 64-modda 1-qism, 2-qism; FK 61-modda 1-qism; FK 69-modda 2-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "fh1-03-B1",
+   "matn": "O‘z nomidan mulkiy yoki shaxsiy nomulkiy huquqlarga ega bo‘la oladigan ..., majburiyatlarni bajara oladigan, sudda ___ va javobgar bo‘la oladigan tashkilot yuridik shaxs hisoblanadi.",
+   "javob": [
+    "da’vogar"
+   ],
+   "asos": "FK 39-modda 1-qism"
+  },
+  {
+   "id": "fh1-03-B2",
+   "matn": "Yuridik shaxs o‘zining ta’sis hujjatlarida nazarda tutilgan faoliyati ___ muvofiq fuqarolik huquq layoqatiga ega bo‘ladi.",
+   "javob": [
+    "maqsadlariga"
+   ],
+   "asos": "FK 41-modda 1-qism"
+  },
+  {
+   "id": "fh1-03-B3",
+   "matn": "Yuridik shaxs nomidan ish olib boradigan shaxs o‘zi vakili bo‘lgan yuridik shaxs manfaatlari yo‘lida ___ va oqilona ish olib borishi kerak.",
+   "javob": [
+    "halol"
+   ],
+   "asos": "FK 45-modda 3-qism"
+  },
+  {
+   "id": "fh1-03-B4",
+   "matn": "Yuridik shaxs o‘z firmasining nomidan foydalanish ___ huquqiga egadir.",
+   "javob": [
+    "mutlaq"
+   ],
+   "asos": "FK 46-modda 7-qism"
+  },
+  {
+   "id": "fh1-03-B5",
+   "matn": "Davlat ro‘yxatidan o‘tkazish haqidagi ma’lumotlar barchaning tanishib chiqishi uchun ___ bo‘lgan yuridik shaxslarning yagona davlat reyestriga kiritiladi.",
+   "javob": [
+    "ochiq"
+   ],
+   "asos": "FK 44-modda 1-qism"
+  }
+ ]
+}

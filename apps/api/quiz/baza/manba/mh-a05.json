@@ -1,0 +1,1238 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy shikoyat va uni ko‘rib chiqish tartibi",
+ "mavzu_id": "a05",
+ "mavzu_id_izoh": "doyse.uz da Ma’muriy huquq fani «mah» kodli, a05 mavzusi «Ma’muriy shikoyat va uni ko‘rib chiqish tartibi» (saytda: «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun 40, 63, 64, 65, 67, 68, 69-moddalar). «Ma’muriy huquq 1» fan dasturida M14/S14 «Ma’muriy adliya» (ma’muriy-huquqiy nizolarni ma’muriy tartibda hal etish) ga mos, qisman M9/S9 (murojaat qilish va ishni ko‘rib chiqish tartibi); dastur_mavzu_raqami 14. Qonun 5-bobining saytda ko‘rsatilmagan 62, 66, 70-moddalari, bog‘liq 3, 4, 33, 39, 59-moddalar hamda MSIYuKning 186-moddasi ham qisman qamrab olingan. 40-moddaning 4-qismi (shikoyat uchun boj va yig‘im undirilmasligi) a06 da tf savol bo‘lgani uchun bu yerda faqat kazus va izohlarda, 40-moddaning 2-qismi (iltimosnoma bo‘yicha xarajat) a07 kazusida bo‘lgani uchun bu yerda 1-qism jihatidan olingan; 70-modda a09 dagi savoldan boshqa jihatdan (ta’sir mazmuni) so‘ralgan.",
+ "dastur_mavzu_raqami": 14,
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457, 5-bob (62–70-moddalar), shuningdek 3, 4, 9, 19, 33, 36, 37, 39, 40, 43, 59-moddalar (amaldagi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158 gacha kiritilgan o‘zgartishlar bilan; lex.uz dan 2026-yil 16-dekabrda tekshirilgan): https://lex.uz/docs/3492199 (lotin: https://lex.uz/docs/-3492199)",
+  "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 186-modda (2023-yil 15-martdagi O‘RQ-823 tahririda; lex.uz dan 2026-yil 16-dekabrda tekshirilgan): https://lex.uz/docs/-3527353",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 55-modda; Ma’muriy javobgarlik to‘g‘risidagi kodeks, 315-modda (/mnt/project-files/oyinlar/lex/)",
+  "Ma’muriy huquq darsligi (2-versiya), 14-bob (14.2–14.3, «Esda tuting»), 10-bob (10.1): manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M14 / S14 (qisman M9 / S9)"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-05-01",
+   "tur": "test",
+   "q": "Qonunda ma’muriy shikoyat qaysi organ orqali berilishi nazarda tutilgan?",
+   "o": [
+    "Shikoyatchi yashaydigan hududdagi hokimlik orqali",
+    "Hududiy adliya boshqarmasining qabulxonasi orqali",
+    "Shikoyat qilinayotgan hujjatni qabul qilgan organ orqali",
+    "Fuqarolarning o‘zini o‘zi boshqarish organi (mahalla) orqali"
+   ],
+   "c": 2,
+   "e": "Shikoyat uni ko‘rib chiqishga vakolatli yuqori turuvchi yoki boshqa vakolatli organga ustidan shikoyat qilinayotgan hujjatni qabul qilgan yoxud harakatni amalga oshirgan organ orqali beriladi. Bu organ shikoyatni ish materiallari bilan birga yuqoriga uzatadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-02",
+   "tur": "test",
+   "q": "Rahimov Bekzod qurilish ruxsatnomasini rad etgan tuman qurilish bo‘limi orqali viloyat boshqarmasiga ma’muriy shikoyat berdi. Bo‘lim shikoyatni yubormay, o‘zi ko‘rib chiqdi va rad etish qarorini o‘z kuchida qoldirdi. Bo‘limning harakatini baholang.",
+   "o": [
+    "Noqonuniy: bo‘lim shikoyatni ish bilan birga boshqarmaga yuborishi kerak edi",
+    "Qonuniy: shikoyat qilingan organ uni birinchi navbatda o‘zi ko‘rib chiqadi",
+    "Qonuniy: bo‘lim qaroridan norozi bo‘lsa, Bekzod sudga murojaat qiladi",
+    "Noqonuniy: bo‘lim shikoyatni ko‘rmasdan Bekzodga qaytarishi kerak edi"
+   ],
+   "c": 0,
+   "e": "Shikoyatni olgan organ uni ma’muriy ish bilan birga belgilangan muddatda yuqori turuvchi yoki boshqa vakolatli organga yuborishi shart. Shikoyat qilingan organning uni o‘zi ko‘rib, qarorini kuchda qoldirishi bu tartibni chetlab o‘tadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-03",
+   "tur": "test",
+   "q": "Tuman hokimligi 2-martda Nazarova Gulnoraning ruxsatnoma so‘rab bergan arizasini rad etdi va hujjatni 4-martda buyurtma xat bilan jo‘natdi. Gulnora xatni 11-martda olib, xabarnomaga imzo qo‘ydi. Shikoyat berish muddati qaysi kundan e’tiboran hisoblanadi?",
+   "o": [
+    "Hujjat qabul qilingan 2-martdan",
+    "Hujjat jo‘natilgan 4-martdan",
+    "Xabarnoma hokimlikka qaytib kelgan kundan",
+    "Xat Gulnoraga topshirilgan 11-martdan"
+   ],
+   "c": 3,
+   "e": "Hujjat ustidan shikoyat muddati manfaatdor shaxs tegishli tarzda xabardor qilingan paytdan hisoblanadi, buyurtma xat bilan yuborilganda esa bu xabarnoma olingan paytdir. Hujjat qabul qilingan yoki jo‘natilgan kun hisobga olinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 33-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-04",
+   "tur": "test",
+   "q": "Tuman hokimligi xodimlari hech qanday hujjat rasmiylashtirmay, fermer Sobirov Farruxning dalasiga suv keladigan ariqni to‘sib qo‘ydi. Bu 5-mayda sodir bo‘ldi, Farrux esa xizmat safaridan qaytib, 21-mayda bildi. Shikoyat berish muddati qaysi kundan hisoblanadi?",
+   "o": [
+    "Ariq to‘sib qo‘yilgan 5-may kunidan",
+    "Farrux bu haqda bilgan 21-may kunidan",
+    "Harakat hokimlik hujjatida qayd etilgan kundan",
+    "Hokimlik yozma xabar bergan kundan"
+   ],
+   "c": 1,
+   "e": "Ma’muriy harakat ustidan shikoyat muddati manfaatdor shaxsga bu harakat haqida ma’lum bo‘lgan paytdan e’tiboran o‘tadi. Hujjat rasmiylashtirilmagani yoki yozma xabar berilmagani muddat boshlanishini kechiktirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-05",
+   "tur": "test",
+   "q": "Qo‘qonlik Abdullayeva Sevara ma’muriy hujjatdan xabardor qilinganidan keyin otasi vafot etib, motam marosimlari sababli shikoyat berish muddatini o‘tkazib yubordi. Keyin u shikoyat bilan birga muddatni tiklash haqida iltimosnoma berdi. Iltimosnomani qaysi organ hal qiladi?",
+   "o": [
+    "Hujjatni qabul qilgan organning rahbari",
+    "Tumanlararo ma’muriy sud ajrim bilan",
+    "Shikoyatni ko‘rib chiquvchi ma’muriy organ",
+    "Hududiy prokuratura organi taqdimnoma bilan"
+   ],
+   "c": 2,
+   "e": "O‘tkazib yuborilgan shikoyat muddatini, sababni asosli deb topsa, shikoyatni ko‘rib chiquvchi ma’muriy organning o‘zi tiklashi mumkin. Buning uchun sud yoki prokuratura aralashuvi talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-06",
+   "tur": "test",
+   "q": "Qonunga ko‘ra protsessual hujjat ustidan ma’muriy shikoyat qaysi holatda berilishi mumkin?",
+   "o": [
+    "Hujjat ishni mazmunan hal etib qo‘ygan bo‘lsa",
+    "Yuqori turuvchi organ bunga rozilik bergan bo‘lsa",
+    "Bunday shikoyat Qonunda nazarda tutilgan bo‘lsa",
+    "Ish yuritish muddati uzaytirilgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Ma’muriy hujjatlar va harakatlar ustidan shikoyat umumiy tartibda berilsa, protsessual hujjat ustidan shikoyat Qonunda bunday imkoniyat nazarda tutilgan holdagina beriladi. Ishni mazmunan hal etgan hujjat esa protsessual emas, ma’muriy hujjat hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-07",
+   "tur": "test",
+   "q": "Mamatova Shahnoza tuman hokimligiga ruxsatnoma so‘rab ariza berdi. Qonunda belgilangan muddat o‘tdi, ammo hokimlik hech qanday hujjat qabul qilmadi. Shahnoza yuqori turuvchi organga ma’muriy shikoyat bera oladimi?",
+   "o": [
+    "Bera olmaydi: shikoyat qabul qilingan hujjat ustidangina beriladi",
+    "Bera oladi: hujjatni muddatida qabul qilmaslik shikoyat predmeti",
+    "Bera olmaydi: avval hokimlikka takroriy ariza berishi lozim",
+    "Bera oladi, lekin hokimlik rad javobini bergandan keyingina"
+   ],
+   "c": 1,
+   "e": "Ma’muriy harakatlar, shu jumladan ma’muriy hujjatni tegishli muddatda qabul qilmaslik ham shikoyat predmeti bo‘ladi. Shuning uchun rad javobini kutish yoki takroriy ariza berish talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-08",
+   "tur": "test",
+   "q": "Qaysi ma’lumot Qonunda ma’muriy shikoyatda ko‘rsatilishi kerak bo‘lgan ma’lumotlar qatorida sanab o‘tilgan?",
+   "o": [
+    "Hujjatni qabul qilgan ma’muriy organning nomi",
+    "Shikoyatchining telefon raqami va asosiy ish joyi",
+    "Hujjatni imzolagan mansabdor shaxsning ismi",
+    "Buzilgan deb hisoblangan qonun moddasi"
+   ],
+   "c": 0,
+   "e": "Qonunda sanab o‘tilgan ma’lumotlar qatorida hujjatni qabul qilgan organning nomi bor. Shikoyatchining telefon raqami, mansabdor shaxs ismi yoki buzilgan modda esa bu ro‘yxatga kiritilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-09",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi Ermatov Shuhratning ma’muriy shikoyatiga pasportning notarial tasdiqlangan nusxasini ilova qilishni talab qildi; bunday talab qonunchilikda nazarda tutilmagan. Boshqarma talabini baholang.",
+   "o": [
+    "Qonuniy: organ shikoyatchining shaxsini aniqlashi zarur",
+    "Qonuniy: shikoyatni ko‘ruvchi organ talablarni o‘zi belgilaydi",
+    "Noqonuniy: qonunchilikda yo‘q talabni qo‘yish mumkin emas",
+    "Noqonuniy: shikoyatga hech qanday hujjat ilova qilinmaydi"
+   ],
+   "c": 2,
+   "e": "Organ shikoyatga va unga ilova qilinadigan hujjatlarga qonunchilikda nazarda tutilmagan talablar qo‘yishga haqli emas. Ilovalarni umuman taqiqlovchi qoida yo‘q, lekin ularga talab faqat qonunchilik bilan belgilanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 4-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-10",
+   "tur": "test",
+   "q": "Qonunchilikda nazarda tutilgan hollarda boshqa shaxsning huquqlarini himoya qilish uchun berilgan ma’muriy shikoyatda qo‘shimcha ravishda nima ko‘rsatilishi kerak?",
+   "o": [
+    "Shikoyatchi va u shaxs o‘rtasidagi qarindoshlik",
+    "U shaxsning shikoyat berishga yozma roziligi",
+    "Shikoyatchining tashkilotdagi lavozimi va vakolati",
+    "Manfaatlari ko‘zlangan shaxsning ismi va manzili"
+   ],
+   "c": 3,
+   "e": "Bunday shikoyatda umumiy ma’lumotlardan tashqari manfaatlarini ko‘zlab shikoyat berilayotgan shaxsning familiyasi, ismi, otasining ismi va manzili hamda qonunchilikda nazarda tutilgan boshqa axborot ko‘rsatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-11",
+   "tur": "test",
+   "q": "Usmonova Nilufar viloyat boshqarmasi qabulxonasiga kelib, tuman bo‘limi qarori ustidan ma’muriy shikoyatini og‘zaki bayon qilmoqchi. Qonunga ko‘ra Nilufar nimani taqdim etishi kerak?",
+   "o": [
+    "Shikoyatning imzolangan yozma nusxasini",
+    "O‘z shaxsini tasdiqlovchi hujjatni",
+    "Davlat boji to‘langani haqidagi kvitansiyani",
+    "2 guvohning yozma tasdiqnomasini"
+   ],
+   "c": 1,
+   "e": "Og‘zaki shikoyat qilayotgan jismoniy shaxs o‘z shaxsini tasdiqlovchi hujjatni taqdim etadi. Shikoyatning yozma nusxasi talab qilinmaydi, ma’muriy shikoyat uchun davlat boji esa undirilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 1-qism, 6-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-12",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ yuristi Xolmirzayev Davron jamiyat nomidan og‘zaki ma’muriy shikoyat berish uchun kelib, pasportini ko‘rsatdi. Qonunga ko‘ra undan yana nima talab qilinadi?",
+   "o": [
+    "Jamiyat ta’sis hujjatlarining notarial nusxalari",
+    "Shikoyatning jamiyat muhri bosilgan yozma matni",
+    "Davronning jamiyat nomidan vakolatini tasdiqlovchi hujjat",
+    "Jamiyat direktorining shaxsan ishtirok etishi"
+   ],
+   "c": 2,
+   "e": "Yuridik shaxsning vakili og‘zaki shikoyat qilganda o‘z shaxsini tasdiqlovchi hujjat bilan birga o‘z vakolatlarini tasdiqlaydigan hujjatni ham taqdim etadi. Ta’sis hujjatlari, muhrli yozma matn yoki rahbarning shaxsan kelishi talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-13",
+   "tur": "test",
+   "q": "Elektron shaklda beriladigan ma’muriy shikoyatda, qonunchilikdagi maxsus hollarni hisobga olmaganda, arizachining qaysi ma’lumotlari ko‘rsatilishi kerak?",
+   "o": [
+    "Elektron raqamli imzosi va telefon raqami",
+    "Yagona identifikatori va pasport seriyasi",
+    "Elektron manzili va yagona identifikatori",
+    "Elektron manzili va ish joyining pochta manzili"
+   ],
+   "c": 2,
+   "e": "Elektron shikoyatda arizachining elektron manzili va yagona identifikatori ko‘rsatiladi. Elektron raqamli imzo va boshqa rekvizitlar esa qonunchilikda nazarda tutilgan hollardagina talab qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-14",
+   "tur": "test",
+   "q": "Sattorov Javlon subsidiya miqdorini kamaytirgan hujjat ustidan faqat «meni tinglashmadi» degan asos bilan shikoyat qildi. Yuqori turuvchi organ ishni o‘rganib, miqdor hisob-kitobida ham xato borligini aniqladi. Organ bu xatoni ham baholashga haqlimi?",
+   "o": [
+    "Haqli: shikoyat ko‘rilganda ish to‘liq hajmda tekshiriladi",
+    "Haqli emas: organ shikoyat dalillari doirasidan chiqa olmaydi",
+    "Haqli emas: hisob-kitob masalasini faqat sud tekshiradi",
+    "Haqli, lekin buning uchun Javlonning roziligi kerak"
+   ],
+   "c": 0,
+   "e": "Shikoyatni ko‘rib chiqishda yuqori turuvchi organ ma’muriy ishni to‘liq hajmda ko‘radi, ya’ni shikoyatda ko‘rsatilmagan kamchiliklarni ham baholaydi. Buning uchun shikoyatchining alohida roziligi talab qilinmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-15",
+   "tur": "test",
+   "q": "Tuman bo‘limi Po‘latov Diyorbekning ma’muriy shikoyatini ma’muriy ish bilan birga viloyat boshqarmasiga kuryer orqali yubordi va kuryer xizmati haqini to‘lashni Diyorbekdan talab qildi. Talab qanday baholanadi?",
+   "o": [
+    "Asosli: ish shikoyatchining tashabbusi bilan yuborilmoqda",
+    "Asosli: shikoyatlar uchun yig‘im shu xarajat doirasida olinadi",
+    "Asossiz: xarajat shikoyat rad etilgandagina undiriladi",
+    "Asossiz: ishni ko‘rish bilan bog‘liq xarajatlar organ zimmasida"
+   ],
+   "c": 3,
+   "e": "Ma’muriy ishni ko‘rib chiqish bilan bog‘liq xarajatlar ish yuritishni amalga oshiruvchi organ zimmasida bo‘ladi, ma’muriy shikoyat uchun esa davlat boji ham, yig‘im ham undirilmaydi. Shikoyatchi faqat o‘z iltimosnomasi bilan bajarilgan qo‘shimcha harakatlar haqini to‘laydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 1-qism, 2-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-16",
+   "tur": "test",
+   "q": "Qonunda boshqacha qoida bo‘lmasa, yuqori turuvchi organ ma’muriy shikoyat bo‘yicha qaysi muddatda qaror qabul qilishi shart?",
+   "o": [
+    "15 ish kuni ichida",
+    "30 kalendar kun ichida",
+    "30 ish kuni ichida",
+    "15 kalendar kun ichida"
+   ],
+   "c": 2,
+   "e": "Yuqori turuvchi yoki boshqa vakolatli organ shikoyat bo‘yicha qarorni 30 ish kuni ichida qabul qiladi. Bu muddat ish kunlarida hisoblanadi, dam olish va bayram kunlari unga kirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-17",
+   "tur": "test",
+   "q": "Toshmatov Akmalning ma’muriy shikoyati viloyat boshqarmasida ro‘yxatga olinganiga 2 oy bo‘ldi, ammo qaror qabul qilinmadi. Qonunda maxsus muddat yo‘q. Akmal endi qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Hujjat ustidan sud tartibida shikoyat qilishi mumkin",
+    "Shikoyat qanoatlantirilgan hisoblanib, hujjat bekor bo‘ladi",
+    "Yana 1 oy kutib, keyin sudga murojaat qilishi kerak",
+    "Avval Vazirlar Mahkamasiga shikoyat berishi kerak"
+   ],
+   "c": 0,
+   "e": "Shikoyat bo‘yicha belgilangan muddatda qaror qabul qilinmasa, manfaatdor shaxs hujjat yoki harakat ustidan sud tartibida shikoyat qilishga haqli. Qonun qaror chiqarilmaganini shikoyat qanoatlantirilgan deb hisoblashga asos qilmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-18",
+   "tur": "test",
+   "q": "Aliyeva Madina viloyat boshqarmasiga ma’muriy shikoyat berdi. Oradan 10 kun o‘tib, u boshqarma xodimiga telefon qilib, shikoyatini chaqirib olishini aytdi. Telefon orqali bildirilgan bu xohish yetarlimi?",
+   "o": [
+    "Yetarli: shikoyat og‘zaki berilgani kabi chaqirib olish ham og‘zaki",
+    "Yetarli emas: chaqirib olish yozma yoki elektron shaklda bo‘ladi",
+    "Yetarli emas: shikoyatni chaqirib olishga yo‘l qo‘yilmaydi",
+    "Yetarli: xodim qo‘ng‘iroqni bayonnomaga yozsa kifoya"
+   ],
+   "c": 1,
+   "e": "Shikoyat bergan shaxs uni chaqirib olishga haqli, ammo bu yozma yoki elektron shaklda rasmiylashtiriladi. Telefon orqali og‘zaki bildirilgan xohish bu talabga javob bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 68-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-19",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi 12-iyunda Hamidov Jahongirning ma’muriy shikoyati bo‘yicha qaror qabul qildi. 14-iyunda Jahongir belgilangan shaklda shikoyatini chaqirib olish haqida ariza berdi; qaror unga hali yetkazilmagan edi. Ariza qanday hal qilinadi?",
+   "o": [
+    "Qanoatlantiriladi: qaror Jahongirga hali yetkazilmagan",
+    "Qanoatlantiriladi: qaror hali sudda ko‘rib chiqilmagan",
+    "Qanoatlantirilmaydi: shikoyat bo‘yicha qaror qabul qilingan",
+    "Qanoatlantirilmaydi: shikoyat ro‘yxatga olingach chaqirilmaydi"
+   ],
+   "c": 2,
+   "e": "Shikoyatni chaqirib olish huquqi shikoyat bo‘yicha qaror qabul qilingunga qadar amal qiladi. Qaror qabul qilingach, uning shaxsga hali yetkazilmagani bu huquqni tiklamaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 68-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-20",
+   "tur": "test",
+   "q": "Qonunga ko‘ra yuqori turuvchi organ ma’muriy shikoyat bo‘yicha qaysi qarorni qabul qilishga haqli?",
+   "o": [
+    "Shikoyatni ko‘rmasdan, materiallarni sudga yuborish",
+    "Hujjatni bekor qilib, zarurat bo‘lsa yangisini qabul qilish",
+    "Hujjatni qabul qilgan xodimga intizomiy jazo berish",
+    "Shikoyatchiga hujjatni ixtiyoriy ijro etishni tavsiya qilish"
+   ],
+   "c": 1,
+   "e": "Qonunda sanab o‘tilgan qarorlar qatorida hujjatni bekor qilish va zarurat bo‘lganda yangi hujjat qabul qilish bor. Intizomiy jazo, materiallarni sudga yuborish yoki tavsiya berish bu qarorlar qatoriga kirmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-21",
+   "tur": "test",
+   "q": "Tuman hokimligi Rasulov Sardorning ruxsatnoma so‘rab bergan arizasini belgilangan muddatda ko‘rmadi. Sardor bu holat ustidan viloyat hokimligiga ma’muriy shikoyat berdi. Viloyat hokimligi shikoyatni asosli deb topsa, qanday qaror qabul qilishi mumkin?",
+   "o": [
+    "Tuman hokimligi o‘rniga Sardorga ruxsatnomani o‘zi berish",
+    "Tuman hokimligi zimmasiga hujjat qabul qilish majburiyatini yuklash",
+    "Shikoyatni ko‘rmay, Sardorni ma’muriy sudga yo‘naltirish",
+    "Arizani rad etilgan deb hisoblab, Sardorga xabar berish"
+   ],
+   "c": 1,
+   "e": "Ma’muriy harakatlar ustidan shikoyat qilinganda yuqori turuvchi organ ma’muriy organ zimmasiga muayyan hujjatni qabul qilish yoki harakatni amalga oshirish majburiyatini yuklashi mumkin. Shikoyatga oid qoidalar yuqori organ quyi organ o‘rniga ruxsatnoma berishini nazarda tutmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-22",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi Zokirova Feruzaning ma’muriy shikoyatini qanoatlantirmadi; qaror 3-oktabrda Feruzaga tilxat olib topshirildi. Feruza 20-noyabrda shu qaror ustidan sudga murojaat qildi. Soha qonunlarida boshqacha muddat belgilanmagan. Murojaat muddati o‘tganmi?",
+   "o": [
+    "O‘tgan: qaror ustidan 30 kalendar kun ichida murojaat qilinadi",
+    "O‘tmagan: qaror ustidan 6 oy ichida murojaat qilinadi",
+    "O‘tmagan: bunday qaror ustidan sudga muddatsiz murojaat qilinadi",
+    "O‘tgan: qaror ustidan 10 kun ichida murojaat qilinadi"
+   ],
+   "c": 0,
+   "e": "Shikoyat bo‘yicha qarorga rozi bo‘lmagan shaxs, qonunda boshqacha qoida bo‘lmasa, u ustidan 30 kalendar kun ichida sud tartibida shikoyat qiladi; sudga murojaatning 6 oylik umumiy muddati esa boshqa qonunda maxsus muddat belgilanmagan hollardagina qo‘llanadi. 3-oktabrdan 20-noyabrgacha 30 kundan ortiq vaqt o‘tgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 3-qism; Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 186-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-23",
+   "tur": "test",
+   "q": "Qonunda boshqacha qoida bo‘lmasa, ma’muriy hujjat ustidan shikoyat qilinganligi bu hujjatga qanday ta’sir qiladi?",
+   "o": [
+    "Hujjat ijrosini to‘xtatadi, amal qilishiga ta’sir qilmaydi",
+    "Hujjatning amal qilishini to‘xtatadi, ijrosiga ta’sir qilmaydi",
+    "Hujjatning amal qilishi va ijrosiga ta’sir qilmaydi",
+    "Hujjatning amal qilishi va ijrosini to‘xtatib turadi"
+   ],
+   "c": 3,
+   "e": "Shikoyat qilinganlik shikoyat ma’muriy organda ro‘yxatdan o‘tkazilgan paytdan e’tiboran hujjatning ham amal qilishini, ham ijro etilishini to‘xtatib turadi. Bu qoidadan istisnolar qonun bilan belgilanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 70-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-24",
+   "tur": "test",
+   "q": "Yo‘l harakati xavfsizligi inspektori Qurbonov Sherzodga tezlikni oshirgani uchun jarima soldi. Sherzod jarima to‘g‘risidagi qaror ustidan «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun bo‘yicha ma’muriy shikoyat bermoqchi. Bu Qonun qo‘llaniladimi?",
+   "o": [
+    "Qo‘llaniladi: jarima to‘g‘risidagi qaror ma’muriy hujjat hisoblanadi",
+    "Qo‘llaniladi: inspektor ma’muriy organ nomidan harakat qiladi",
+    "Qo‘llanilmaydi: jarima qarori ustidan faqat sudga shikoyat qilinadi",
+    "Qo‘llanilmaydi: huquqbuzarlik ishlari Qonun doirasidan tashqarida"
+   ],
+   "c": 3,
+   "e": "Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritish sohasidagi munosabatlarga bu Qonun tatbiq etilmaydi. Jarima qarori ustidan MJtKga ko‘ra yuqori turuvchi organga (mansabdor shaxsga) yoki sudga shikoyat beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism; MJtK 315-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-25",
+   "tur": "test",
+   "q": "Tuman hokimligi xodimlari hech qanday qaror rasmiylashtirmasdan Valiyev Jamshidning do‘koni oldidagi soyabonni buzib tashladi. Jamshid yuqori turuvchi organga shikoyat qilmoqchi. Qonunga ko‘ra shikoyat predmeti qaysi turga kiradi?",
+   "o": [
+    "Ma’muriy hujjat",
+    "Protsessual hujjat",
+    "Ma’muriy reglament",
+    "Ma’muriy harakat"
+   ],
+   "c": 3,
+   "e": "Ma’muriy yoki protsessual hujjat bo‘lmagan, lekin yuridik ahamiyatga ega bo‘lgan organ harakati ma’muriy harakat hisoblanadi va shikoyat predmeti bo‘ladi. Yozma qaror yo‘qligi sababli hujjat ustidan emas, harakat ustidan shikoyat qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-26",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri Qonunga ko‘ra protsessual hujjat hisoblanadi?",
+   "o": [
+    "Litsenziya berishni rad etish to‘g‘risidagi qaror",
+    "Ruxsatnomani bekor qilish haqidagi qaror",
+    "Subsidiya ajratish haqidagi qaror",
+    "Ish yuritishni to‘xtatib turish haqidagi xabar"
+   ],
+   "c": 3,
+   "e": "Protsessual hujjat ish yuritish davomida qabul qilinadi va ishni mazmunan hal etmaydi; ish yuritishni to‘xtatib turish haqidagi xabar Qonunda bevosita protsessual hujjat deb ataladi. Qolgan qarorlar ishni mazmunan hal etuvchi ma’muriy hujjatlardir.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-27",
+   "tur": "test",
+   "q": "Hokimlik ma’muriy hujjatni Ismoilov Behruzga 5-sentabrda tilxat olib topshirmoqchi bo‘ldi, Behruz olishdan bosh tortdi. Rad etish xabarnomada qayd etilib, fuqarolar yig‘ini raisining imzosi bilan tasdiqlandi. Behruz 30-oktabrda shikoyat berib, «hujjatni olmaganman, muddat boshlanmagan» dedi. Muddat masalasini baholang.",
+   "o": [
+    "O‘tmagan: hujjat olinmagani uchun muddat boshlanmagan",
+    "O‘tgan: Behruz 5-sentabrda xabardor qilingan hisoblanadi",
+    "O‘tmagan: rad etish 2 fuqaro imzosi bilan tasdiqlanmagan",
+    "O‘tgan: muddat hujjat qabul qilingan kundan hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Xabarnomani qabul qilishni rad etgan shaxs tegishli tarzda xabardor qilingan deb hisoblanadi; rad etish o‘zini o‘zi boshqarish organi, ish beruvchi yoki kamida 2 fuqaroning imzosi bilan tasdiqlanadi. Shu sababli muddat 5-sentabrdan boshlangan va 30-oktabrga kelib o‘tib ketgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 33-modda 5-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-28",
+   "tur": "test",
+   "q": "Nurmatov Ulug‘bek 1-fevralda tuman hokimligining ruxsatnoma berishni rad etgan qaroridan xabar topdi. U ma’muriy shikoyat bermay, 20-aprelda to‘g‘ridan-to‘g‘ri ma’muriy sudga murojaat qildi. Soha qonunlarida maxsus muddat ham, majburiy sudgacha shikoyat tartibi ham yo‘q. Murojaat qanday baholanadi?",
+   "o": [
+    "O‘z vaqtida: sudga 6 oy ichida murojaat qilish mumkin",
+    "Kechikkan: sudga 30 kun ichida murojaat qilinishi kerak edi",
+    "Qabul qilinmaydi: avval ma’muriy shikoyat berilishi shart",
+    "Kechikkan: sudga 2 oy ichida murojaat qilinishi kerak edi"
+   ],
+   "c": 0,
+   "e": "Ma’muriy shikoyat berish manfaatdor shaxsning huquqi bo‘lib, sudga murojaat uchun majburiy shart emas; boshqa muddat belgilanmagan bo‘lsa, organ qarori ustidan ariza (shikoyat) huquq buzilganligi ma’lum bo‘lgan paytdan 6 oy ichida sudga beriladi. 1-fevraldan 20-aprelgacha bu muddat o‘tmagan.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 186-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism; Konstitutsiya 55-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-29",
+   "tur": "test",
+   "q": "Qonunga ko‘ra yuqori turuvchi ma’muriy organ mavjud bo‘lmagan taqdirda manfaatdor shaxs ma’muriy hujjat ustidan qayerga shikoyat qilishga haqli?",
+   "o": [
+    "Sudga, sud tartibida",
+    "Vazirlar Mahkamasiga",
+    "Ombudsman devoniga",
+    "Prokuratura organlariga"
+   ],
+   "c": 0,
+   "e": "Yuqori turuvchi organ bo‘lmasa yoki shikoyatni ko‘rish natijasidan norozi bo‘lsa, manfaatdor shaxs hujjat ustidan sudga shikoyat qilishga haqli. Ombudsman yoki prokuraturaga murojaat ma’muriy shikoyat bo‘yicha ish yuritish o‘rnini bosmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-30",
+   "tur": "test",
+   "q": "Maxsus qonunda ayrim sohadagi ma’muriy shikoyatlar 15 ish kunida ko‘rib chiqilishi belgilangan. Ahmedova Zarinaning shu sohaga oid shikoyati bo‘yicha qaror shikoyat ro‘yxatga olinganidan 20 ish kuni o‘tib qabul qilindi. Ko‘rib chiqish muddati buzilganmi?",
+   "o": [
+    "Buzilmagan: Qonundagi umumiy muddat ustun turadi",
+    "Buzilmagan: shikoyat muddatiga ish kunlari kirmaydi",
+    "Buzilgan: shikoyat 10 ish kunida ko‘rilishi shart edi",
+    "Buzilgan: maxsus qonunda belgilangan muddat qo‘llaniladi"
+   ],
+   "c": 3,
+   "e": "Shikoyat bo‘yicha qaror qabul qilishning umumiy muddati qonunda boshqacha qoida bo‘lmagan hollardagina qo‘llanadi. Maxsus qonun 15 ish kunini belgilagani uchun 20-ish kunida qabul qilingan qaror kechiktirilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-31",
+   "tur": "test",
+   "q": "Hokimlik Jo‘rayev Sanjarga uyiga 2-qavat qurishga ruxsatnoma berdi. Qo‘shnisi Mirzayeva Gulchehra qurilish uning hovlisiga quyosh tushishini to‘sishini aytib, ruxsatnoma ustidan ma’muriy shikoyat bermoqchi. Gulchehra shikoyat bera oladimi?",
+   "o": [
+    "Bera oladi: hujjat uning manfaatlariga daxldor bo‘lishi mumkin",
+    "Bera olmaydi: hujjat Sanjarga qaratilgan, u adresat emas",
+    "Bera olmaydi: qo‘shnilar nizosi fuqarolik sudida ko‘riladi",
+    "Bera oladi, lekin Sanjarning yozma roziligi bilangina"
+   ],
+   "c": 0,
+   "e": "Manfaatdor shaxs nafaqat hujjat qaratilgan shaxs, balki huquqlari va qonuniy manfaatlariga hujjat daxldor bo‘lishi mumkin bo‘lgan shaxs hamdir. Shikoyat manfaatdor shaxs tomonidan beriladi, buning uchun hujjat adresatining roziligi kerak emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-32",
+   "tur": "test",
+   "q": "Qonundagi ta’rifga ko‘ra ma’muriy ish yuritish tarkibiga quyidagi jarayonlardan qaysi biri kiradi?",
+   "o": [
+    "Hujjat ustidan sudda nizolashish jarayoni",
+    "Hujjatni ma’muriy shikoyat bo‘yicha qayta ko‘rish",
+    "Normativ-huquqiy hujjat loyihasini tayyorlash jarayoni",
+    "Soliqlarni undirish bo‘yicha ish yuritish"
+   ],
+   "c": 1,
+   "e": "Ma’muriy ish yuritish ishni ko‘rib chiqish, hujjat qabul qilish, uni ma’muriy shikoyat bo‘yicha qayta ko‘rish va ijro etish jarayonidir. Sud ishini yuritish, normativ hujjat tayyorlash va soliq undirish bu Qonun doirasidan tashqarida.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-33",
+   "tur": "test",
+   "q": "Rahmonova Zuhra viloyat boshqarmasiga bergan ma’muriy shikoyatini qonunda belgilangan tartibda chaqirib oldi. Boshqarma shikoyat bo‘yicha ish yuritishni qanday yakunlashi kerak?",
+   "o": [
+    "Ish yuritishni to‘xtatib turib, shikoyatchining qaytishini kutadi",
+    "Ish yuritishni tugatib, bu haqda 1 ish kuni ichida xabar beradi",
+    "Shikoyatni baribir ko‘rib chiqib, mazmunan qaror qabul qiladi",
+    "Ish yuritishni tugatib, bu haqda 10 ish kuni ichida xabar beradi"
+   ],
+   "c": 1,
+   "e": "Ariza yoki shikoyat uni bergan shaxs tomonidan chaqirib olinsa, organ ish yuritishni tugatishi shart. Tugatish protsessual hujjat bilan rasmiylashtiriladi va xabar manfaatdor shaxslarga 1 ish kuni ichida yuboriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism, 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-34",
+   "tur": "test",
+   "q": "Viloyat boshqarmasiga kelib tushgan Odilov Anvarning ma’muriy shikoyatini qabulxona xodimi «shikoyat berish muddati o‘tib ketgan» deb ro‘yxatga olmay qaytardi. Anvar shikoyatda muddatni tiklashni ham so‘ragan edi. Xodimning harakatini baholang.",
+   "o": [
+    "Qonuniy: muddati o‘tgan shikoyat ro‘yxatga olinmaydi",
+    "Qonuniy: muddatni tiklash masalasini faqat sud hal qiladi",
+    "Noqonuniy: shikoyatni ro‘yxatga olishni rad etish mumkin emas",
+    "Noqonuniy: xodim shikoyatni sudga yuborishi kerak edi"
+   ],
+   "c": 2,
+   "e": "Shikoyat ma’muriy ish yuritish qoidalari bo‘yicha ko‘rib chiqiladi, bu qoidalarga ko‘ra kelib tushgan ariza o‘sha kuni ro‘yxatdan o‘tkaziladi va uni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi. Muddat masalasi shikoyat ro‘yxatga olingach, mazmunan hal qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 43-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-35",
+   "tur": "test",
+   "q": "Qonunga ko‘ra yozma ma’muriy shikoyat kim tomonidan imzolanadi?",
+   "o": [
+    "Manfaatdor shaxs yoki uning vakili",
+    "Manfaatdor shaxs va uning advokati birgalikda",
+    "Manfaatdor shaxs va 2 nafar guvoh",
+    "Vakilning o‘zi, manfaatdor shaxs emas"
+   ],
+   "c": 0,
+   "e": "Shikoyatni manfaatdor shaxsning o‘zi yoki uning vakili imzolaydi. Vakil imzolaganda unga ishonchnoma yoki vakolatni tasdiqlovchi boshqa hujjat nusxasi ilova qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-05-36",
+   "tur": "tf",
+   "q": "Qonunda ma’muriy shikoyat berishning umumiy muddatidan boshqacha muddat belgilanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shikoyat berish muddati to‘g‘risidagi umumiy qoida qonunda boshqacha qoida nazarda tutilmagan hollarda qo‘llanadi, ya’ni maxsus qonun boshqa muddat belgilashi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-37",
+   "tur": "tf",
+   "q": "Qonunchilikda ma’muriy hujjat ustidan ma’muriy shikoyat beriladigan, yuqori turuvchi organdan boshqa organ ham belgilanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Odatda shikoyatni yuqori turuvchi organ ko‘radi, ammo qonunchilikda hujjat ustidan shikoyat berilishi mumkin bo‘lgan boshqa organ ham belgilanishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-38",
+   "tur": "tf",
+   "q": "Ma’muriy shikoyat «Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonunda belgilangan tartibda ko‘rib chiqiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Murojaatlar to‘g‘risidagi qonunchilik ma’muriy tartib-taomillar sohasidagi munosabatlarga tatbiq etilmaydi. Ma’muriy shikoyat ma’muriy ish yuritish qoidalari bo‘yicha ko‘rib chiqiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-39",
+   "tur": "tf",
+   "q": "Yuqori turuvchi organ ma’muriy shikoyatni ko‘rib chiqish muddatini, qonunda bunday imkoniyat bo‘lmasa ham, o‘z xohishiga ko‘ra uzaytirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ma’muriy ish yuritish muddati faqat qonunda nazarda tutilgan hollarda uzaytirilishi mumkin. Shikoyat bo‘yicha qayta ko‘rish ham ma’muriy ish yuritish tarkibiga kirgani uchun bu qoida unga ham tatbiq etiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 3-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-40",
+   "tur": "tf",
+   "q": "Ma’muriy hujjat manfaatdor shaxsning ma’muriy shikoyatiga ko‘ra uni qabul qilgan organning o‘zi tomonidan ham bekor qilinishi yoki o‘zgartirilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hujjat manfaatdor shaxsning arizasi yoki shikoyatiga ko‘ra uni qabul qilgan organ, yuqori turuvchi organ, qonunchilikda nazarda tutilgan hollarda esa boshqa organlar tomonidan ham bekor qilinishi yoki o‘zgartirilishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-41",
+   "tur": "tf",
+   "q": "Ma’muriy organning ma’muriy hujjat qabul qilishni rad etishi ma’muriy harakat sifatida shikoyat qilinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shikoyat predmeti bo‘lgan ma’muriy harakatlar qatoriga ma’muriy hujjatni qabul qilishni rad etish ham bevosita kiritilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-42",
+   "tur": "tf",
+   "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun saylovlar o‘tkazish sohasidagi munosabatlarga ham tatbiq etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Referendumlar va saylovlar o‘tkazish sohasidagi munosabatlar Qonun tatbiq etilmaydigan sohalar qatoriga kiradi. Bu sohadagi qarorlar ustidan shikoyat o‘z maxsus qonunchiligi bo‘yicha beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-43",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra jismoniy shaxs bergan ma’muriy shikoyatda uning otasining ismi ko‘rsatilishi talab qilinmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shikoyatda arizachining (vakilining) familiyasi, ismi, otasining ismi va yashash joyi, yuridik shaxsning esa nomi va joylashgan yeri ko‘rsatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-44",
+   "tur": "yoz",
+   "q": "Yuqori turuvchi organ shikoyat qilingan hujjatni qonuniy va asosli deb topsa, Qonunga ko‘ra uni qanday qoldiradi? (bitta so‘z)",
+   "w": "o‘zgarishsiz",
+   "len": 12,
+   "e": "Shikoyat bo‘yicha qarorlardan biri shikoyat qilingan hujjatni o‘zgarishsiz qoldirishdir. Boshqa qarorlar hujjatga o‘zgartirish kiritish yoki uni bekor qilishdir.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-45",
+   "tur": "yoz",
+   "q": "Ma’muriy shikoyat berish muddati qanday sababga ko‘ra o‘tkazib yuborilgan bo‘lsa, u tiklanishi mumkin? (bitta so‘z)",
+   "w": "uzrli",
+   "len": 5,
+   "e": "Shikoyat berish muddati uzrli sababga ko‘ra o‘tkazib yuborilgan bo‘lsa, shikoyatni ko‘rib chiquvchi ma’muriy organ uni tiklashi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-46",
+   "tur": "yoz",
+   "q": "Shikoyatda elektron manzil ko‘rsatilganligi Qonunga ko‘ra arizachining xabarnomalarni elektron shaklda qabul qilishga bo‘lgan ___ hisoblanadi. Tushib qolgan so‘zni yozing. (bitta so‘z)",
+   "w": "roziligi",
+   "len": 8,
+   "e": "Elektron manzilning ko‘rsatilishi arizachining xabarnomalarni axborot tizimi orqali elektron shaklda qabul qilishga bo‘lgan roziligidir.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-47",
+   "tur": "sl",
+   "q": "Ma’muriy shikoyatni olgan ma’muriy organ uni ma’muriy ish bilan birga yuqori turuvchi organga necha ish kuni ichida yuborishi kerak?",
+   "v": 3,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Shikoyat kelib tushgan paytdan e’tiboran 3 ish kuni ichida ma’muriy ish bilan birga yuqori turuvchi yoki boshqa vakolatli organga yuboriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-48",
+   "tur": "sl",
+   "q": "Qonunda boshqacha qoida bo‘lmasa, ma’muriy hujjatdan tegishli tarzda xabardor qilingan shaxs ma’muriy shikoyatni ko‘pi bilan necha kun ichida berishi mumkin?",
+   "v": 30,
+   "mn": 5,
+   "mx": 90,
+   "tol": 0,
+   "e": "Shikoyat hujjatdan tegishli tarzda xabardor qilingan paytdan e’tiboran 30 kundan kechiktirmay beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-49",
+   "tur": "tr",
+   "q": "Ma’muriy hujjat ustidan nizoni hal etish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Hujjat manfaatdor shaxsga tegishli tarzda yetkaziladi",
+    "Manfaatdor shaxs ma’muriy shikoyat beradi",
+    "Shikoyat yuqori turuvchi organga yetib keladi",
+    "Yuqori turuvchi organ shikoyat bo‘yicha qaror qabul qiladi",
+    "Qarordan norozi shaxs sudga murojaat qiladi"
+   ],
+   "e": "Shikoyat muddati hujjatdan xabardor qilingandan boshlanadi; shikoyat hujjatni qabul qilgan organ orqali yuqori organga yetkaziladi va u qaror qabul qiladi. Qarorga rozi bo‘lmagan shaxs uning ustidan sud tartibida shikoyat qiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-05-50",
+   "tur": "tr",
+   "q": "Xabarnomani manfaatdor shaxsga topshirish imkoniyatlarini Qonunda belgilangan navbat tartibida joylashtiring.",
+   "o": [
+    "Manfaatdor shaxsning o‘ziga tilxat olib topshirish",
+    "U bilan birga yashovchi voyaga yetgan oila a’zosiga topshirish",
+    "Fuqarolarning o‘zini o‘zi boshqarish organiga yoki ish beruvchisiga topshirish"
+   ],
+   "e": "Xabarnoma avvalo manfaatdor shaxsning o‘ziga tilxat olib topshiriladi; buning imkoni bo‘lmasa, u bilan birga yashovchi voyaga yetgan oila a’zosiga, bunday shaxslar bo‘lmasa, o‘zini o‘zi boshqarish organiga yoki ish beruvchiga topshiriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 33-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-05-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Surxondaryo viloyati Sherobod tumanidagi fermer Normatov Elbekka tuman suv xo‘jaligi bo‘limining suv olish limitini kamaytirish to‘g‘risidagi hujjati 2-iyunda buyurtma xat bilan jo‘natildi. Elbek xatni 9-iyunda olib, xabarnomaga imzo qo‘ydi. 25-iyunda u yo‘l-transport hodisasida jarohatlanib, 12-iyulgacha shifoxonada statsionar davolandi; buni tasdiqlovchi tibbiy ma’lumotnoma bor. 16-iyulda Elbek bo‘lim orqali viloyat boshqarmasiga ma’muriy shikoyat berib, unda muddatni tiklashni so‘radi. Bo‘lim boshlig‘i «muddat o‘tgan, uni faqat sud tiklay oladi» deb shikoyatni boshqarmaga yubormadi. Qonunda boshqacha muddat belgilanmagan.",
+   "savollar": [
+    "Shikoyat berish muddati qaysi kundan boshlangan va Elbek uni o‘tkazib yuborganmi?",
+    "Muddatni tiklash masalasini kim hal qiladi va bo‘limning harakati qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Buyurtma xat bilan yuborilgan hujjat ustidan shikoyat berish muddati qachondan boshlanadi, uzrli sabab bilan o‘tkazib yuborilgan muddatni kim tiklaydi va shikoyat qilingan organ muddat o‘tganini ro‘kach qilib shikoyatni yuqoriga yubormasligi mumkinmi?",
+    "norma": "Qonunda boshqacha qoida bo‘lmasa, shikoyat hujjat to‘g‘risida tegishli tarzda xabardor qilingan paytdan e’tiboran 30 kundan kechiktirmay beriladi (64-modda 1-qism); buyurtma xat bilan xabardor qilinganda xabarnoma manfaatdor shaxs tomonidan olingan payt xabardor qilish vaqtidir (33-modda 1-qism). Uzrli sababga ko‘ra o‘tkazib yuborilgan muddat shikoyatni ko‘rib chiquvchi ma’muriy organ tomonidan tiklanishi mumkin (64-modda 2-qism). Shikoyatni olgan organ uni 3 ish kuni ichida ma’muriy ish bilan birga yuqori turuvchi organga yuboradi (63-modda 2-qism).",
+    "tahlil": "Elbek xatni 9-iyunda olgan, demak muddat 2-iyundan emas, 9-iyundan boshlangan va 30 kun o‘tib, 9-iyulda tugagan. Shikoyat 16-iyulda berilgan, ya’ni muddat o‘tkazib yuborilgan. Biroq muddatning oxirgi qismida Elbek shifoxonada statsionar davolangan va bu tibbiy hujjat bilan tasdiqlangan; u shifoxonadan chiqqach 4 kun ichida shikoyat bergan, bu sababni uzrli deb baholashga asos bo‘ladi. Muddatni tiklash vakolati sudga emas, shikoyatni ko‘rib chiquvchi viloyat boshqarmasiga tegishli. Bo‘lim shikoyatni o‘zi baholab, yuqoriga yubormagan; bu 3 ish kunlik yuborish majburiyatini buzadi va boshqarmani tiklash masalasini hal qilish imkonidan mahrum qiladi.",
+    "xulosa": "1) Muddat 9-iyundan boshlangan va 16-iyulga kelib o‘tgan, ammo u uzrli sabab bilan o‘tkazib yuborilgan. 2) Muddatni viloyat boshqarmasi tiklashi mumkin; bo‘lim shikoyatni ma’muriy ish bilan birga 3 ish kuni ichida boshqarmaga yuborishi shart edi, uning harakati noqonuniy."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq va asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 33-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 2-qism"
+  },
+  {
+   "id": "mah1-05-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Andijon shahrida yashovchi Qosimova Barno 1-fevralda shahar hokimligiga umumiy ovqatlanish shoxobchasi uchun ruxsatnoma so‘rab ariza berdi; ariza o‘sha kuni ro‘yxatga olindi. Maxsus qonunchilikda ko‘rib chiqish muddati belgilanmagan, Qonundagi umumiy muddat 15-martda tugadi, ammo hokimlik hech qanday hujjat qabul qilmadi. Barno 3-aprelda hokimlik orqali viloyat hokimligiga ma’muriy shikoyat berdi, hokimlik uni ertasi kuni ma’muriy ish bilan birga yubordi. Viloyat hokimligi qabulxonasi shikoyatni ko‘rish uchun yig‘im to‘lashni talab qildi va Barno uni to‘ladi. Viloyat hokimligi 20 ish kunidan so‘ng shikoyatni asosli deb topib, shahar hokimligi zimmasiga 10 ish kuni ichida arizani mazmunan hal qiluvchi hujjat qabul qilish majburiyatini yukladi.",
+   "savollar": [
+    "Hokimlikning harakatsizligi ustidan ma’muriy shikoyat berish mumkinmi va Barno shikoyatni muddatida berganmi?",
+    "Shikoyat uchun yig‘im talab qilish qonuniymi?",
+    "Viloyat hokimligining qarori Qonunga mosmi?"
+   ],
+   "irac": {
+    "muammo": "Ariza muddatida ko‘rilmagani ustidan ma’muriy shikoyat berish mumkinmi va uning muddati qachondan hisoblanadi; shikoyat uchun yig‘im undirilishi mumkinmi; yuqori turuvchi organ quyi organ zimmasiga hujjat qabul qilish majburiyatini yuklashga haqlimi?",
+    "norma": "Ma’muriy harakatlar, shu jumladan ma’muriy hujjatni tegishli muddatda qabul qilmaganlik ustidan shikoyat qilinishi mumkin (62-modda). Harakat ustidan shikoyat manfaatdor shaxsga u haqda ma’lum bo‘lgan paytdan 30 kun ichida beriladi (64-modda 1-qism). Shikoyatni olgan organ uni 3 ish kuni ichida ma’muriy ish bilan birga yuboradi (63-modda 2-qism). Ma’muriy shikoyatlar uchun davlat boji va yig‘im undirilmaydi (40-modda 4-qism). Shikoyat bo‘yicha qaror 30 ish kuni ichida qabul qilinadi (67-modda 1-qism); harakatlar ustidan shikoyat qilinganda yuqori turuvchi organ ma’muriy organ zimmasiga muayyan hujjatni qabul qilish majburiyatini yuklashi mumkin (69-modda 2-qism).",
+    "tahlil": "Hokimlik umumiy muddat o‘tgach ham hujjat qabul qilmagan, bu shikoyat predmeti bo‘ladigan harakatsizlikdir. Muddat 15-martda tugagani sababli Barno harakatsizlik haqida eng erta shu kuni bilishi mumkin edi; 3-aprelgacha 30 kun o‘tmagan, demak shikoyat muddatida berilgan. Hokimlik shikoyatni ertasi kuni ish bilan birga yuborgan, ya’ni 3 ish kunlik muddatga rioya qilingan. Shikoyat uchun yig‘im talab qilish Qonundagi to‘g‘ridan-to‘g‘ri taqiqqa zid, Barnodan olingan summa asossiz undirilgan. Viloyat hokimligi qarorni 20 ish kunida, ya’ni 30 ish kunlik muddat ichida qabul qilgan. Shikoyat harakatsizlik ustidan bo‘lgani uchun bekor qilinadigan hujjat yo‘q, shu sababli quyi organ zimmasiga hujjat qabul qilish majburiyatini yuklash Qonunda nazarda tutilgan to‘g‘ri qarordir.",
+    "xulosa": "1) Harakatsizlik ustidan shikoyat berish mumkin va Barno uni muddatida bergan. 2) Yig‘im talab qilish noqonuniy, undirilgan summa asossiz olingan. 3) Viloyat hokimligining qarori muddatida va Qonunda nazarda tutilgan shaklda qabul qilingan, u qonuniy."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qo‘llanadigan norma va uning belgilari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Fabuladagi har bir fakt norma belgilari bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq va asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 2-qism"
+  },
+  {
+   "id": "mah1-05-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Samarqand shahar hokimligi 3-martda «Zarafshon Reklama» MChJga berilgan tashqi reklama ruxsatnomasini bekor qilish to‘g‘risida qaror qabul qildi; qaror 6-martda jamiyat direktori Yo‘ldosheva Kamolaga tilxat olib topshirildi. 30-martda jamiyat shahar hokimligi orqali viloyat hokimligiga ma’muriy shikoyat berdi. Shahar hokimligi shikoyatni o‘sha kuni ro‘yxatga oldi, ammo «jamiyat ustavining notarial nusxasi ilova qilinmagan» deb uni 14-aprelgacha yubormay turdi; bunday talab qonunchilikda nazarda tutilmagan. Viloyat hokimligi ishni o‘rganib, shahar hokimligi qarorida ko‘rsatilmagan yangi asos — konstruksiya yo‘l harakati xavfsizligiga tahdid solishini aniqladi va jamiyatga bu haqda fikr bildirish imkonini bermasdan qarorni o‘zgarishsiz qoldirdi. Qaror shikoyat viloyat hokimligiga kelib tushganidan 35 ish kuni o‘tib qabul qilindi. Qonunlarda boshqacha muddatlar belgilanmagan.",
+   "savollar": [
+    "Shikoyat muddatida berilganmi va shahar hokimligining talabi hamda shikoyatni yubormay turishi qonuniymi?",
+    "Viloyat hokimligi yangi asosni baholashga haqli edimi va buni qanday tartibda qilishi kerak edi?",
+    "Qarorning kechikishi qanday oqibatga olib keladi va jamiyat qanday himoya yo‘lidan foydalanishi mumkin?"
+   ],
+   "dastlabki_xulosa": "Shikoyat muddatida berilgan; shahar hokimligi qonunchilikda yo‘q talab qo‘yib, shikoyatni yuborish muddatini buzgan. Viloyat hokimligi ishni to‘liq hajmda ko‘rib, yangi asosni baholashga haqli edi, ammo jamiyatni bu asos yuzasidan tinglashi kerak edi; qaror 30 ish kunlik muddatdan kechiktirilgan va jamiyat sud tartibida himoyalanishi mumkin.",
+   "irac": {
+    "muammo": "Shikoyat muddatida berilganmi; shikoyat qilingan organ qonunchilikda yo‘q talab qo‘yib, shikoyatni yuborishni kechiktira oladimi; yuqori turuvchi organ hujjatda ko‘rsatilmagan yangi asosni manfaatdor shaxsni tinglamasdan qo‘llay oladimi va qarorni 30 ish kunidan kech qabul qilish qanday oqibatga olib keladi?",
+    "norma": "Shikoyat hujjatdan tegishli tarzda xabardor qilingan paytdan 30 kun ichida beriladi (64-modda 1-qism). Shikoyat hujjatni qabul qilgan organ orqali beriladi, u shikoyatni 3 ish kuni ichida ma’muriy ish bilan birga yuqori turuvchi organga yuboradi (63-modda 1-qism, 2-qism); organ shikoyatga qonunchilikda nazarda tutilmagan talablar qo‘yishga haqli emas (65-modda 5-qism). Shikoyat ma’muriy ish yuritish qoidalari bo‘yicha ko‘riladi va yuqori turuvchi organ ishni to‘liq hajmda ko‘radi (66-modda); organ manfaatdor shaxsga hujjat qabul qilish uchun ahamiyatli barcha holatlar yuzasidan fikr bildirish imkonini berishi shart (9-modda), prinsiplarga nomuvofiqlik hujjatni bekor qilishga yoki qayta ko‘rishga olib keladi (19-modda 2-qism). Qaror 30 ish kuni ichida qabul qilinadi, aks holda manfaatdor shaxs sud tartibida shikoyat qilishga haqli (67-modda); qarorga rozi bo‘lmagan shaxs u ustidan 30 kalendar kun ichida sudga shikoyat qilishi mumkin (69-modda 3-qism).",
+    "tahlil": "Qaror 6-martda tilxat bilan topshirilgan, shikoyat 30-martda, ya’ni 24 kun o‘tib berilgan, demak muddat o‘tmagan. Ustav nusxasini talab qilish qonunchilikda nazarda tutilmagan, shuning uchun bu talab va unga asoslanib shikoyatni 14-aprelgacha ushlab turish 3 ish kunlik yuborish majburiyatini buzgan. Viloyat hokimligi ishni to‘liq hajmda ko‘rgani sababli shahar hokimligi ko‘rsatmagan holatni ham baholashga haqli edi; ammo bu holat qaror uchun hal qiluvchi bo‘lgani bois jamiyatga u yuzasidan fikr bildirish imkoni berilishi lozim edi, aks holda tinglanish imkoniyati prinsipi buziladi. Qaror shikoyat kelib tushganidan 35 ish kuni o‘tib qabul qilingan, bu 30 ish kunlik muddatdan ortiq; muddat o‘tgan paytdan boshlab jamiyat qarorni kutmasdan ham sudga murojaat qila olardi. Qaror qabul qilingach, jamiyat undan norozi bo‘lsa, 30 kalendar kun ichida sudga shikoyat qilishi mumkin; tinglanish imkoniyati prinsipiga nomuvofiqlik ham qarorni bekor qilish yoki qayta ko‘rish uchun asos bo‘ladi.",
+    "xulosa": "Dastlabki xulosa tasdiqlanadi: 1) shikoyat muddatida berilgan, shahar hokimligining talabi va shikoyatni ushlab turishi noqonuniy; 2) viloyat hokimligi yangi asosni baholashga haqli edi, lekin jamiyatni tinglamasdan uni qo‘llashi tinglanish imkoniyati prinsipini buzgan; 3) 30 ish kunlik muddat buzilgan, jamiyat bu muddat o‘tgach yoki qaror ustidan 30 kalendar kun ichida sud tartibida shikoyat qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Asosiy savolga dastlabki javob aniq bayon etilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Barcha huquqiy masalalar savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Har bir masalaga tegishli normalar to‘g‘ri tanlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Faktlar normalar bilan solishtirilgan, normalar o‘zaro nisbati ko‘rsatilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Yakuniy xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan yoki aniqlashtirilgan, barcha savollarga javob berilgan",
+     "ball": 1
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 5-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 9-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 19-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 3-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ma’muriy shikoyat predmeti",
+   "tarif": "Ma’muriy hujjatlar, Qonunda nazarda tutilgan hollarda protsessual hujjatlar va ma’muriy harakatlar, shu jumladan hujjat qabul qilishni rad etish yoki uni muddatida qabul qilmaslik.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda"
+  },
+  {
+   "atama": "Ma’muriy harakatlar",
+   "tarif": "Organning jismoniy va yuridik shaxslarga nisbatan amalga oshirgan, ma’muriy yoki protsessual hujjat bo‘lmagan, yuridik ahamiyatga ega harakatlari (harakatsizligi).",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Protsessual hujjat",
+   "tarif": "Ma’muriy organ tomonidan ish yuritish davomida qabul qilinadigan, ma’muriy ishni mazmunan hal etmaydigan hujjat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Shikoyat berish tartibi",
+   "tarif": "Shikoyat vakolatli yuqori turuvchi yoki boshqa vakolatli organga ustidan shikoyat qilinayotgan hujjatni qabul qilgan (harakatni amalga oshirgan) organ orqali beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 1-qism"
+  },
+  {
+   "atama": "Shikoyatni yuborish",
+   "tarif": "Shikoyatni olgan organ uni kelib tushgan paytdan 3 ish kuni ichida ma’muriy ish bilan birga yuqori turuvchi yoki boshqa vakolatli organga yuboradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 2-qism"
+  },
+  {
+   "atama": "Sudga shikoyat qilish (63-modda)",
+   "tarif": "Shikoyatni ko‘rish natijalaridan norozi bo‘lgan yoki yuqori turuvchi organ mavjud bo‘lmagan taqdirda manfaatdor shaxs hujjat ustidan sudga shikoyat qilishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 3-qism"
+  },
+  {
+   "atama": "Shikoyat berish muddati",
+   "tarif": "Qonunda boshqacha qoida bo‘lmasa, hujjatdan tegishli tarzda xabardor qilingan yoki harakat haqida ma’lum bo‘lgan paytdan 30 kundan kechiktirmay.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 1-qism"
+  },
+  {
+   "atama": "Muddatni tiklash",
+   "tarif": "Uzrli sababga ko‘ra o‘tkazib yuborilgan shikoyat berish muddati shikoyatni ko‘rib chiquvchi ma’muriy organ tomonidan tiklanishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 2-qism"
+  },
+  {
+   "atama": "Shikoyat shakli",
+   "tarif": "Ma’muriy shikoyat yozma, og‘zaki yoki elektron shaklda beriladi; uni manfaatdor shaxs yoki uning vakili imzolaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Og‘zaki shikoyat",
+   "tarif": "Jismoniy shaxs shaxsini tasdiqlovchi hujjatni, yuridik shaxs vakili esa vakolatini va shaxsini tasdiqlovchi hujjatni taqdim etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 6-qism"
+  },
+  {
+   "atama": "Elektron shikoyat",
+   "tarif": "Arizachining elektron manzili va yagona identifikatori, qonunchilikda nazarda tutilgan hollarda ERI ko‘rsatiladi; elektron manzil xabarnomalarni elektron olishga rozilikdir.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 7-qism, 8-qism"
+  },
+  {
+   "atama": "Ortiqcha talablar taqiqi",
+   "tarif": "Organ shikoyatga va unga ilova qilinadigan hujjatlarga qonunchilikda nazarda tutilmagan talablar qo‘yishga haqli emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 5-qism"
+  },
+  {
+   "atama": "Shikoyatni ko‘rib chiqish",
+   "tarif": "Shikoyat Qonunning 3-bobidagi ma’muriy ish yuritish qoidalari bo‘yicha ko‘riladi; yuqori turuvchi organ ishni to‘liq hajmda ko‘radi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda"
+  },
+  {
+   "atama": "Ko‘rib chiqish muddati",
+   "tarif": "Qonunda boshqacha qoida bo‘lmasa, 30 ish kuni; muddatda qaror qabul qilinmasa, manfaatdor shaxs sud tartibida shikoyat qilishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda"
+  },
+  {
+   "atama": "Shikoyatni chaqirib olish",
+   "tarif": "Shikoyat bergan shaxs qaror qabul qilingunga qadar uni yozma yoki elektron shaklda chaqirib olishi mumkin; bunda ish yuritish tugatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 68-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism"
+  },
+  {
+   "atama": "Shikoyat bo‘yicha qarorlar",
+   "tarif": "Hujjatni o‘zgarishsiz qoldirish; unga o‘zgartirishlar kiritish; uni bekor qilish va zarurat bo‘lganda yangi hujjat qabul qilish.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism"
+  },
+  {
+   "atama": "Majburiyat yuklash",
+   "tarif": "Harakatlar ustidan shikoyat qilinganda va boshqa hollarda yuqori organ ma’muriy organ zimmasiga muayyan hujjat qabul qilish yoki harakatni amalga oshirish majburiyatini yuklashi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 2-qism"
+  },
+  {
+   "atama": "Qarorga norozilik",
+   "tarif": "Shikoyat bo‘yicha qarorga rozi bo‘lmagan shaxs, qonunda boshqacha qoida bo‘lmasa, uning ustidan 30 kalendar kun ichida sudga shikoyat qilishga haqli.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 3-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-05-S1",
+   "vaziyat": "Xudoyqulov Bahrom tuman bo‘limining ruxsatnoma berishni rad etgan qarori ustidan yuqori turuvchi boshqarmaga ma’muriy shikoyat berdi. Boshqarma shikoyatni fuqarolar murojaati sifatida ro‘yxatga olib, Bahromga qonunchilikni tushuntiruvchi xat yubordi, hujjat bo‘yicha esa hech qanday qaror qabul qilmadi. Bahrom sudga murojaat qildi.",
+   "variantlar": [
+    "Boshqarma shikoyatni lozim tartibda ko‘rmagan: Qonundagi qarorlardan biri qabul qilinishi kerak edi",
+    "Boshqarma to‘g‘ri ish tutgan: tushuntirish xati shikoyatga berilgan javob hisoblanadi",
+    "Boshqarma to‘g‘ri ish tutgan: shikoyatni qaysi tartibda ko‘rishni organ o‘zi tanlaydi"
+   ],
+   "c": 0,
+   "izoh": "Murojaatlar to‘g‘risidagi qonunchilik ma’muriy tartib-taomillar sohasiga tatbiq etilmaydi. Ma’muriy shikoyat ma’muriy ish yuritish qoidalari bo‘yicha ko‘rilib, hujjatni o‘zgarishsiz qoldirish, o‘zgartirish yoki bekor qilish to‘g‘risida qaror qabul qilinishi kerak.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism"
+  },
+  {
+   "id": "mah1-05-S2",
+   "vaziyat": "Qoraqalpog‘istonlik Bekmuratov Azamat hujjatdan xabardor qilingach, yashash hududida sel oqibatida yo‘llar va aloqa 3 hafta uzilib qoldi va u shikoyat muddatini o‘tkazib yubordi. Shikoyat bilan birga muddatni tiklash ham so‘raldi. Yuqori turuvchi organ «Qonunda muddatni tiklash nazarda tutilmagan» deb shikoyatni ko‘rmasdan qoldirdi.",
+   "variantlar": [
+    "Organ to‘g‘ri ish tutgan: shikoyat muddati qat’iy, u tiklanmaydi",
+    "Organ noto‘g‘ri ish tutgan: tiklash Qonunda bor, iltimos mazmunan ko‘rilishi kerak edi",
+    "Organ to‘g‘ri ish tutgan: shikoyat muddatini faqat sud tiklay oladi"
+   ],
+   "c": 1,
+   "izoh": "Uzrli sababga ko‘ra o‘tkazib yuborilgan shikoyat muddatini shikoyatni ko‘rib chiquvchi organ tiklashi mumkin, shuning uchun organ iltimosni mazmunan baholashi lozim edi. Tabiiy ofat tufayli aloqaning uzilishi uzrli sabab sifatida baholanishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 64-modda 2-qism"
+  },
+  {
+   "id": "mah1-05-S3",
+   "vaziyat": "Viloyat boshqarmasi Haydarova Nodiraning ma’muriy shikoyatini ko‘rib chiqishda o‘z tashabbusi bilan mustaqil baholovchini jalb qildi. Shikoyat qanoatlantirilmagach, boshqarma baholovchi xizmati haqini to‘lash uchun Nodiraga hisob-varaq yubordi. Nodira bu talab ustidan sudga murojaat qildi.",
+   "variantlar": [
+    "Talab asosli: shikoyat rad etilgani uchun xarajat shikoyatchiga yuklanadi",
+    "Talab asosli: baholovchi aynan shikoyat sababli jalb qilingan",
+    "Talab asossiz: organ o‘z tashabbusi bilan qilgan xarajatni o‘zi qoplaydi"
+   ],
+   "c": 2,
+   "izoh": "Ma’muriy ishni ko‘rib chiqish bilan bog‘liq xarajatlar ish yuritishni amalga oshiruvchi organ zimmasida bo‘ladi. Qo‘shimcha harakat xarajati faqat u ishtirokchining iltimosnomasi bilan bajarilgan bo‘lsa, o‘sha ishtirokchiga yuklanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "mah1-05-S4",
+   "vaziyat": "Tadbirkor G‘aniyev Otabek ma’muriy shikoyatni elektron shaklda, elektron manzili va yagona identifikatorini ko‘rsatib yubordi. Organ «shikoyat elektron raqamli imzo bilan tasdiqlanmagan» deb uni ko‘rmadi; qonunchilikda bu turdagi shikoyat uchun elektron raqamli imzo talab qilinmagan. Otabek sudga murojaat qildi.",
+   "variantlar": [
+    "Organ noto‘g‘ri: elektron raqamli imzo faqat qonunchilikda nazarda tutilgan hollarda talab qilinadi",
+    "Organ to‘g‘ri: har qanday elektron shikoyat elektron raqamli imzo bilan tasdiqlanadi",
+    "Organ to‘g‘ri: imzolanmagan elektron shikoyatni ko‘rish organ ixtiyorida"
+   ],
+   "c": 0,
+   "izoh": "Elektron shikoyatda elektron manzil va yagona identifikator ko‘rsatiladi, elektron raqamli imzo esa qonunchilikda nazarda tutilgan hollardagina talab qilinadi. Organ qonunchilikda yo‘q talab qo‘yishga haqli emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 5-qism, 7-qism"
+  },
+  {
+   "id": "mah1-05-S5",
+   "vaziyat": "Davlat soliq inspeksiyasi «Oltin Vodiy» MChJ hisobidan soliq qarzini undirdi. Jamiyat sudda inspeksiya «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi shikoyat qoidalarini buzgan deb da’vo qildi va faqat shu Qonunga tayandi.",
+   "variantlar": [
+    "Da’vo vaji asosli: soliq inspeksiyasi ma’muriy organ, Qonun unga to‘liq tatbiq etiladi",
+    "Da’vo vaji asosli: Qonun barcha ommaviy-huquqiy munosabatlarga tatbiq etiladi",
+    "Da’vo vaji asossiz: soliqlarni undirish munosabatlariga bu Qonun tatbiq etilmaydi"
+   ],
+   "c": 2,
+   "izoh": "Qonun soliqlar va boshqa majburiy to‘lovlarni undirish sohasidagi munosabatlarga tatbiq etilmaydi. Bunday nizolar soliq qonunchiligi va protsessual qonunchilik asosida hal qilinadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-05-M1",
+   "topshiriq": "Yuqori turuvchi organ shikoyatni ko‘rib aniqlagan holatni Qonunda nazarda tutilgan qaror bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Hujjat qonuniy va asosli, shikoyat dalillari tasdiqlanmadi",
+     "Hujjatni o‘zgarishsiz qoldirish"
+    ],
+    [
+     "Ruxsatnomadagi amal qilish muddati xato hisoblangan, qolgani to‘g‘ri",
+     "Hujjatga o‘zgartirish kiritish"
+    ],
+    [
+     "Hujjat butunlay noqonuniy, masalani qaytadan hal qilish kerak",
+     "Hujjatni bekor qilish va zarur bo‘lsa yangisini qabul qilish"
+    ],
+    [
+     "Quyi organ arizani belgilangan muddatda ko‘rmagan",
+     "Quyi organ zimmasiga hujjat qabul qilish majburiyatini yuklash"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "mah1-05-M2",
+   "topshiriq": "Harakatni Qonunda (sudga murojaat uchun MSIYuKda) belgilangan umumiy muddat bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Shikoyatni ma’muriy ish bilan yuqori organga yuborish",
+     "3 ish kuni"
+    ],
+    [
+     "Shikoyat chaqirib olinganda tugatish haqida xabar yuborish",
+     "1 ish kuni"
+    ],
+    [
+     "Shikoyat bo‘yicha qaror qabul qilish",
+     "30 ish kuni"
+    ],
+    [
+     "Shikoyat bo‘yicha qarordan norozi bo‘lib sudga murojaat qilish",
+     "30 kalendar kun"
+    ],
+    [
+     "Shikoyat bermay, organ qarori ustidan sudga murojaat qilish",
+     "6 oy"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 63-modda 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 4-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 67-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 3-qism; Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 186-modda 1-qism"
+  },
+  {
+   "id": "mah1-05-M3",
+   "topshiriq": "Shikoyat berish holatini Qonunda nazarda tutilgan qo‘shimcha talab bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Jismoniy shaxs og‘zaki shikoyat qilmoqda",
+     "Shaxsini tasdiqlovchi hujjat"
+    ],
+    [
+     "Yuridik shaxs vakili og‘zaki shikoyat qilmoqda",
+     "Vakolatini va shaxsini tasdiqlovchi hujjatlar"
+    ],
+    [
+     "Shikoyat elektron shaklda berilmoqda",
+     "Elektron manzil va yagona identifikator"
+    ],
+    [
+     "Shikoyatni vakil yozma shaklda bermoqda",
+     "Ishonchnoma yoki boshqa vakolat hujjati nusxasi"
+    ],
+    [
+     "Qonunchilikka ko‘ra boshqa shaxs manfaatini ko‘zlab shikoyat berilmoqda",
+     "Manfaati ko‘zlangan shaxsning ismi va manzili"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 2-qism, 3-qism, 6-qism, 7-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-05-B1",
+   "matn": "Ma’muriy shikoyatni ko‘rib chiqish chog‘ida yuqori turuvchi ma’muriy organ ma’muriy ishni ___ hajmda ko‘rib chiqadi.",
+   "javob": [
+    "to‘liq"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 66-modda 2-qism"
+  },
+  {
+   "id": "mah1-05-B2",
+   "matn": "Ma’muriy shikoyat bergan shaxs shikoyat bo‘yicha qaror qabul qilinguniga qadar uni ___ olishga haqli.",
+   "javob": [
+    "chaqirib"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 68-modda"
+  },
+  {
+   "id": "mah1-05-B3",
+   "matn": "Agar qonunda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy hujjat ustidan shikoyat qilinganligi ma’muriy shikoyat ma’muriy organda ___ paytdan e’tiboran uning amal qilishini va ijro etilishini to‘xtatib turadi.",
+   "javob": [
+    "ro‘yxatdan o‘tkazilgan"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 70-modda"
+  },
+  {
+   "id": "mah1-05-B4",
+   "matn": "Ma’muriy organ ma’muriy shikoyatga va unga ilova qilinadigan hujjatlarga nisbatan qonunchilikda ___ talablar qo‘yishga haqli emas.",
+   "javob": [
+    "nazarda tutilmagan"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 65-modda 5-qism"
+  },
+  {
+   "id": "mah1-05-B5",
+   "matn": "Protsessual hujjat — ma’muriy organ tomonidan ma’muriy ish yuritish davomida qabul qilinadigan, ma’muriy ishni ___ hal etmaydigan hujjat.",
+   "javob": [
+    "mazmunan"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  }
+ ]
+}

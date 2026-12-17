@@ -1,0 +1,1196 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy huquq tushunchasi, predmeti va manbalari",
+ "mavzu_id": "a01",
+ "mavzu_id_izoh": "doyse.uz da Ma’muriy huquq fani «mah» kodli, a01 mavzusi «Ma’muriy huquq tushunchasi, predmeti va manbalari». «Ma’muriy huquq 1» fan dasturida M1/S1 (ma’muriy huquq va ommaviy boshqaruvga kirish: tushunchasi, predmeti, metodi, tarixi, konstitutsiyaviy asoslari, umumiy va maxsus ma’muriy huquq, tutash sohalar, qiyosiy ma’muriy huquq, manbalar, normalar va munosabatlar, raqamlashtirish) ga mos. Ma’muriy tartib-taomillar prinsiplari, 3-moddadagi istisnolarning asosiy qismi va 4-moddadagi tushunchalar a02, a03, a05 da so‘ralgani uchun bu yerda Qonunning 1, 2-moddalari, 3-moddaning yangi istisnolari (jamoat xavfsizligi, davlat xizmatini o‘tash) va darslikning 1-bobi asos qilib olingan; normativ-huquqiy hujjatlar ierarxiyasi DHN (d12, d13) da qamralgani uchun faqat manba turlarini belgilovchi qonun nuqtai nazaridan olingan.",
+ "dastur_mavzu_raqami": 1,
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457 (kuchga kirgan sana 10.01.2019), 1, 2, 3, 4, 5, 9, 54, 62-moddalar (amaldagi tahrir, 2021-yil O‘RQ-683, 2025-yil O‘RQ-1070, 2026-yil 13-iyuldagi O‘RQ-1158 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-3492199",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023, amaldagi tahrir), 11, 15, 20, 34, 55-moddalar: https://lex.uz/docs/-6445145",
+  "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 20.04.2021, O‘RQ-682 (amaldagi tahrir), 6, 8, 18-moddalar: https://lex.uz/docs/-5378966",
+  "Ma’muriy huquq darsligi (2-versiya), so‘zboshi, 1.1–1.6: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M1/S1"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-01-01",
+   "tur": "test",
+   "q": "Tuman hokimligi tadbirkor Nazarova Dilnozaga bozor yonida savdo shoxobchasi ochishga ruxsatnoma berishni rad etdi. Darslikka ko‘ra bu munosabat ma’muriy huquq predmetining qaysi guruhiga kiradi?",
+   "o": [
+    "Konstitutsiyaviy munosabatlar: davlat tuzilishiga oid",
+    "Ichki tashkiliy munosabatlar: organlar o‘rtasida",
+    "Mulkiy munosabatlar: tomonlarning tengligiga asoslangan",
+    "Tashqi munosabatlar: organ va xususiy shaxs o‘rtasida"
+   ],
+   "c": 3,
+   "e": "Ruxsat berish, ro‘yxatga olish, nazorat va davlat xizmatlari organning jismoniy va yuridik shaxslar bilan munosabatlariga misol bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-02",
+   "tur": "test",
+   "q": "Qishloq xo‘jaligi vazirligi o‘zining viloyat boshqarmasiga paxta hosilini hisobga olish bo‘yicha topshiriq yubordi va bajarilishi haqida hisobot talab qildi. Bu munosabat predmetning qaysi guruhiga kiradi?",
+   "o": [
+    "Ichki tashkiliy (vertikal) munosabatlarga",
+    "Tashqi munosabatlarga (organ va fuqaro)",
+    "Fuqarolik-huquqiy topshiriq munosabatlariga",
+    "Ma’muriy huquq predmetiga umuman kirmaydi"
+   ],
+   "c": 0,
+   "e": "Organlar o‘rtasidagi bo‘ysunish aloqalari ham ma’muriy huquq predmetiga kiradi, garchi unda xususiy shaxs qatnashmasa ham.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-03",
+   "tur": "test",
+   "q": "Fuqaro Ergashev Sardor tuman hokimligining ruxsatnoma bermaslik haqidagi qarori ustidan viloyat hokimligiga ma’muriy shikoyat berdi. Bu munosabat predmetning qaysi guruhiga kiradi?",
+   "o": [
+    "Ichki tashkiliy munosabatlarga",
+    "Himoya bilan bog‘liq munosabatlarga",
+    "Jinoyat-protsessual munosabatlarga",
+    "Ma’muriy huquq predmetiga umuman kirmaydi"
+   ],
+   "c": 1,
+   "e": "Ma’muriy shikoyat, ma’muriy sud nazorati va davlat yetkazgan zararni qoplash bilan bog‘liq munosabatlar predmetning alohida guruhini tashkil etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-04",
+   "tur": "test",
+   "q": "Darslikka ko‘ra o‘zbek o‘quv adabiyotida ma’muriy huquqning asosiy metodi sifatida qaysi usul ko‘rsatiladi?",
+   "o": [
+    "Jinoiy jazo bilan tahdid qilish usuli",
+    "Tomonlar tengligi va erkin kelishuv usuli",
+    "Davlat-hokimiyat ko‘rsatmalari usuli",
+    "Ixtiyoriy tavsiyalar berish usuli"
+   ],
+   "c": 2,
+   "e": "Bu usulda xulq-atvor buyruq, taqiq va ruxsat orqali belgilanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-05",
+   "tur": "test",
+   "q": "Samarqand viloyati hokimligining moliya bo‘limi va qurilish bo‘limi maktab qurish dasturini birgalikda ishlab chiqdi; ular bir-biriga bo‘ysunmaydi. Bu qanday aloqa hisoblanadi?",
+   "o": [
+    "Fuqarolik-huquqiy pudrat munosabati",
+    "Vertikal (bo‘ysunish) aloqasi",
+    "Organ va fuqaro o‘rtasidagi tashqi aloqa",
+    "Gorizontal (hamkorlik) aloqasi"
+   ],
+   "c": 3,
+   "e": "Bir-biriga bo‘ysunmaydigan bo‘linmalar o‘rtasidagi hamkorlik ichki tashkiliy munosabatlarning bir ko‘rinishi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-06",
+   "tur": "test",
+   "q": "Fuqaro Qodirova Malika biometrik pasportni Yagona interaktiv davlat xizmatlari portali orqali yoki davlat xizmatlari markaziga borib olishni o‘zi tanladi. Bu ma’muriy huquq metodining qaysi unsuriga misol?",
+   "o": [
+    "Ma’muriy majburlov chorasiga",
+    "Sof imperativ buyruq usuliga",
+    "Metodning dispozitiv unsuriga",
+    "Fuqarolik-huquqiy mulkiy usulga"
+   ],
+   "c": 2,
+   "e": "Xizmatni olish usulini tanlash imkoniyati shaxsning o‘z irodasiga yo‘l qo‘yadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-07",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriyatni salbiy (ayirish) yo‘li bilan ta’riflash yondashuvi uni qanday faoliyat deb biladi?",
+   "o": [
+    "Qonun chiqarish va odil sudlovdan tashqaridagi faoliyat",
+    "Fuqarolarga hayotiy zarur ne’matlarni yetkazuvchi faoliyat",
+    "Faqat jamoat tartibini saqlashga oid faoliyat",
+    "Hukumat va vazirliklarning siyosiy faoliyati"
+   ],
+   "c": 0,
+   "e": "Bu yondashuv davlat faoliyatidan qonunchilik va sud faoliyatini ayirib, qolganini ma’muriyat deb hisoblaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-08",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Ernst Forsthoffning ijobiy (funksional) yondashuvida ma’muriyat qanday tuzilma sifatida ko‘riladi?",
+   "o": [
+    "Faqat soliq va bojlarni undiruvchi fiskal apparat",
+    "Qonun chiqaruvchiga to‘liq bo‘ysunuvchi buyruq apparati",
+    "Suv, energiya, transport kabi ne’matlarni yetkazuvchi",
+    "Sud qarorlarini ijro etuvchi yordamchi tuzilma"
+   ],
+   "c": 2,
+   "e": "Bu yondashuv ma’muriyatning fuqarolarga g‘amxo‘rlik ko‘rsatish vazifasini birinchi o‘ringa qo‘yadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-09",
+   "tur": "test",
+   "q": "Sog‘liqni saqlash vazirligi va boshqa bir vazirlikning teng yuridik kuchga ega buyruqlari sanitariya talablari bo‘yicha bir-biriga zid. Sanitariya sohasida maxsus vakolat Sog‘liqni saqlash vazirligiga berilgan. Qonunchilikka ko‘ra qaysi buyruq qo‘llaniladi?",
+   "o": [
+    "Maxsus vakolatga ega Sog‘liqni saqlash vazirligining buyrug‘i",
+    "Keyinroq qabul qilingan buyruq, qaysi vazirlikniki bo‘lishidan qat’i nazar",
+    "Ikkalasi ham qo‘llanilmaydi, masalani faqat sud hal qiladi",
+    "Oldinroq qabul qilingan buyruq, u avval kuchga kirgani uchun"
+   ],
+   "c": 0,
+   "e": "Muayyan sohada maxsus vakolatga ega vazirlik yoki idoraning hujjati boshqa vazirlik yoki idoraning bir xil maqomdagi hujjatidan ustun turadi; bu teng kuchli hujjatlar ziddiyatidagi umumiy qoidadan istisno.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 18-modda 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-10",
+   "tur": "test",
+   "q": "Talaba Yusupov Bekzod seminarda «Ma’muriy huquq normalari Fuqarolik kodeksi kabi bitta yagona kodeksda jamlangan» dedi. Darslikka ko‘ra bu fikr qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: barcha normalar Ma’muriy javobgarlik to‘g‘risidagi kodeksda",
+    "Noto‘g‘ri: normalar ko‘plab turli hujjatlarga tarqalgan",
+    "To‘g‘ri: normalar Ma’muriy sud ishlarini yuritish kodeksida",
+    "Noto‘g‘ri: ma’muriy huquq faqat odat normalaridan iborat"
+   ],
+   "c": 1,
+   "e": "Manbalar orasida Konstitutsiya, konstitutsiyaviy qonunlar, kodekslar, qonunlar, Prezident va Vazirlar Mahkamasi hujjatlari hamda idoraviy hujjatlar bor.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-11",
+   "tur": "test",
+   "q": "Tuman hokimligi Oliy sud Plenumi qarorining bir bandiga tayanib, qonunda nazarda tutilmagan yangi hujjat talab qildi va «Plenum qarori ham ma’muriy huquq manbai» deb javob berdi. Darslikka ko‘ra bu qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: Plenum qarorlari idoraviy hujjat sifatida majburiy",
+    "To‘g‘ri: Plenum qarori qonundan yuqori kuchga ega manba",
+    "Noto‘g‘ri: Plenum qarori manba emas, amaliyotni bir xillashtiradi",
+    "Noto‘g‘ri: Plenum qarorlari faqat jinoyat va fuqarolik ishlariga tegishli"
+   ],
+   "c": 2,
+   "e": "Darslik bunday qarorlarni ma’muriy organlar uchun amaliy yo‘riqnoma sifatida baholaydi, ammo ular yangi majburiyat belgilovchi manba emas.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-12",
+   "tur": "test",
+   "q": "Adliya bo‘limi yuristi Sharipov Akmal ma’muriy huquq manbalari ro‘yxatini tuzib, ularning yuridik kuchini solishtirmoqchi. Darslikka ko‘ra manbalarning turlari va yuridik kuchi qaysi hujjat bilan belgilanadi?",
+   "o": [
+    "Ma’muriy javobgarlik to‘g‘risidagi kodeks",
+    "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun",
+    "Vazirlar Mahkamasining maxsus qarori (reglamenti)",
+    "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun"
+   ],
+   "c": 3,
+   "e": "Bu qonun normativ-huquqiy hujjatlar turlarini va ularning o‘zaro nisbatini belgilaydi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 6-modda; Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 18-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-13",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy-huquqiy norma qanday qoida hisoblanadi?",
+   "o": [
+    "Faqat tomonlar kelishuvi bilan majburiy bo‘ladigan qoida",
+    "Ommaviy boshqaruvni tartibga soluvchi umummajburiy qoida",
+    "Faqat sudlar uchun majburiy bo‘lgan rasmiy talqin qoidasi",
+    "Davlat xizmatchilari uchun odob-axloq tavsiyasi"
+   ],
+   "c": 1,
+   "e": "Norma muayyan shaxsga emas, cheksiz doiradagi holatlarga qaratiladi va hamma uchun majburiy.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-14",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi qarorida «savdo shoxobchasida tovar narxi ko‘rsatilishi shart» degan qoida bor, uni buzganlik uchun jarima esa Ma’muriy javobgarlik to‘g‘risidagi kodeksda belgilangan. Bu holat nimani ko‘rsatadi?",
+   "o": [
+    "Kodeksdagi jarima bu qarorga nisbatan qo‘llanmaydi",
+    "Bu qoida norma emas, chunki sanksiyasi yo‘q",
+    "Qaror qonunga zid, chunki u jarima belgilamagan",
+    "Sanksiya boshqa hujjatda joylashishi mumkinligini"
+   ],
+   "c": 3,
+   "e": "Ma’muriy huquqda xulq-atvor qoidasi bir hujjatda, uni buzish oqibati esa ko‘pincha boshqa hujjatda bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-15",
+   "tur": "test",
+   "q": "Normada shunday deyilgan: «Ariza ro‘yxatdan o‘tgan kundan e’tiboran belgilangan muddatda ko‘rib chiqiladi va arizachiga natija yuboriladi». Mazmuniga ko‘ra bu qanday norma?",
+   "o": [
+    "Rag‘batlantiruvchi norma",
+    "Moddiy-huquqiy norma",
+    "Protsessual norma",
+    "Taqiqlovchi norma"
+   ],
+   "c": 2,
+   "e": "Ish yuritish tartibi va muddatini belgilovchi qoidalar mazmuniga ko‘ra moddiy normalardan farqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-16",
+   "tur": "test",
+   "q": "Sanitariya inspektori Rasulov Jahongir kafeda jiddiy qoidabuzarlik aniqladi, lekin «egasi tanishim, chora ko‘rmayman» dedi. Darslikka ko‘ra inspektorning pozitsiyasi qanday baholanadi?",
+   "o": [
+    "To‘g‘ri, agar kafe egasi qoidabuzarlikni o‘zi tuzatsa",
+    "To‘g‘ri: vakolat organning huquqi, uni ishlatish ixtiyoriy",
+    "Noto‘g‘ri: vakolatni ishlatish organning burchi ham",
+    "Noto‘g‘ri, chunki bu masalani faqat sud hal qila oladi"
+   ],
+   "c": 2,
+   "e": "Ma’muriy-huquqiy munosabatda organ vakolati xususiy huquqdan farq qiladi: uni amalga oshirish majburiyat ham hisoblanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-17",
+   "tur": "test",
+   "q": "Darslikka ko‘ra quyidagilardan qaysi biri ma’muriy-huquqiy munosabatning belgisi hisoblanadi?",
+   "o": [
+    "Nizolar faqat hakamlik sudida hal etiladi",
+    "Tomonlar har doim teng huquqli bo‘ladi",
+    "U faqat yuridik shaxslar o‘rtasida vujudga keladi",
+    "Nizolar ma’muriy yoki sud tartibida hal etiladi"
+   ],
+   "c": 3,
+   "e": "Darslik bu belgini ommaviy vakolat, bir tomonlama iroda va vakolatdan voz kechib bo‘lmasligi bilan birga sanaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-18",
+   "tur": "test",
+   "q": "Quyidagi munosabatlardan qaysi biri ma’muriy-huquqiy munosabat hisoblanadi?",
+   "o": [
+    "Ikki qo‘shni uy-joyni ijaraga berish shartnomasini tuzdi",
+    "Hokimlik fuqaroga uy qurishga ruxsatnoma berdi",
+    "Xususiy firma xodimi bilan mehnat shartnomasi tuzdi",
+    "Fuqaro do‘kondan maishiy texnika sotib oldi"
+   ],
+   "c": 1,
+   "e": "Munosabatda ommaviy vakolat amalga oshirilayotgani uni ma’muriy-huquqiy deb baholashga asos bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-19",
+   "tur": "test",
+   "q": "Talaba Qurbonova Sevinch kurs ishi uchun umumiy ma’muriy huquqqa oid mavzu tanlashi kerak. Darslikka ko‘ra quyidagilardan qaysi biri shu qismga tegishli?",
+   "o": [
+    "Yer qa’ridan foydalanishni boshqarish",
+    "Ma’muriy aktning haqiqiy emasligi",
+    "Energetika sohasini tartibga solish",
+    "Transport sohasini boshqarish"
+   ],
+   "c": 1,
+   "e": "Umumiy qism barcha sohalar uchun umumiy bo‘lgan subyektlar, shakllar, akt, shartnoma, protseduralar kabi institutlarni o‘rganadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-20",
+   "tur": "test",
+   "q": "O‘qituvchi Xoliqov Bahrom «Ma’muriy huquq 2» fanida maxsus ma’muriy huquqni o‘qitadi. Darslikka ko‘ra bu qism nimani o‘rganadi?",
+   "o": [
+    "Faqat ma’muriy javobgarlik va ma’muriy jazo turlarini",
+    "Barcha sohalar uchun umumiy bo‘lgan ma’muriy aktni",
+    "Iqtisodiyot, qurilish kabi tarmoqlarni boshqarishni",
+    "Faqat xorijiy davlatlarning ma’muriy huquqini"
+   ],
+   "c": 2,
+   "e": "Darslikning II qismi aynan shu yo‘nalishga bag‘ishlangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-21",
+   "tur": "test",
+   "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning maqsadi nimadan iborat?",
+   "o": [
+    "Ma’muriy tartib-taomillar sohasidagi munosabatlarni tartibga solish",
+    "Ma’muriy huquqbuzarlik uchun javobgarlik choralarini belgilash",
+    "Ma’muriy sudlarning tuzilishi va vakolatini belgilash",
+    "Davlat xizmatchilarining mehnat va xizmat munosabatlarini tartibga solish"
+   ],
+   "c": 0,
+   "e": "Qonun maqsadini bitta jumla bilan belgilaydi, vazifalarini esa alohida qismda ko‘rsatadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-22",
+   "tur": "test",
+   "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning asosiy vazifalari qaysi javobda to‘g‘ri ko‘rsatilgan?",
+   "o": [
+    "Davlat budjeti daromadlarini oshirish va xarajatlarni qisqartirish",
+    "Qonun ustuvorligini, shaxslarning huquq va manfaatlarini ta’minlash",
+    "Ma’muriy organlar tuzilmasini va shtatlar sonini belgilash",
+    "Ma’muriy huquqbuzarliklar uchun jazo turlari va ularning miqdorini belgilash"
+   ],
+   "c": 1,
+   "e": "Vazifalar jismoniy va yuridik shaxslarning huquqlari hamda qonuniy manfaatlarini ta’minlashga qaratilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 1-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-23",
+   "tur": "test",
+   "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunga ko‘ra ma’muriy tartib-taomillar to‘g‘risidagi qonunchilik nimadan iborat?",
+   "o": [
+    "Faqat Vazirlar Mahkamasi qarorlaridan",
+    "Faqat ushbu Qonundan, boshqa hujjatlar qo‘llanmaydi",
+    "Ushbu Qonun va boshqa qonunchilik hujjatlaridan",
+    "Ushbu Qonun va Oliy sud Plenumi qarorlaridan"
+   ],
+   "c": 2,
+   "e": "Qonun umumiy hujjat bo‘lib, u bilan birga boshqa qonunchilik hujjatlari ham bu sohani tartibga soladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-24",
+   "tur": "test",
+   "q": "Ichki ishlar organi ommaviy tadbir vaqtida jamoat tartibini saqlash uchun ko‘chalarda harakatni cheklash choralarini ko‘rdi. Tadbirkor Sobirov Alisher bunga «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi kafolatlarni tatbiq etishni talab qildi. Talab asoslimi?",
+   "o": [
+    "Yo‘q, chunki tadbirkor manfaatdor shaxs bo‘la olmaydi",
+    "Ha: harakatni cheklash chorasi ma’muriy hujjat hisoblanadi",
+    "Ha, agar harakatni cheklash 1 kundan ortiq davom etsa",
+    "Yo‘q: Qonun jamoat xavfsizligi sohasiga tatbiq etilmaydi"
+   ],
+   "c": 3,
+   "e": "Qonun qo‘llanilish sohasidan bir qator sohalarni, jumladan mudofaa, jamoat xavfsizligi va huquq-tartibotni chiqarib qo‘ygan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-25",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Otto Mayer nemis ma’muriy huquqining umumiy qismini ishlab chiqib, qaysi institutni uning asosiga qo‘ygan?",
+   "o": [
+    "Elektron hukumat tizimi",
+    "Davlat-xususiy sheriklik",
+    "Ma’muriy akt instituti",
+    "Ta’sirni baholash tartibi"
+   ],
+   "c": 2,
+   "e": "U avval fransuz ma’muriy huquqini tizimli o‘rganib chiqqan, so‘ng nemis doktrinasining umumiy qismini yaratgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-26",
+   "tur": "test",
+   "q": "Viloyat hokimining qarori bilan Vazirlar Mahkamasining qarori bir masalani turlicha tartibga soladi; hokim qarori keyinroq qabul qilingan. Qonunchilikka ko‘ra qaysi qaror qo‘llaniladi?",
+   "o": [
+    "Hokim qarori, chunki u keyinroq qabul qilingan",
+    "Hokim qarori, chunki u hududiy xususiyatni hisobga oladi",
+    "Ikkalasi ham, fuqaro o‘zi uchun qulayini tanlaydi",
+    "Vazirlar Mahkamasi qarori: u yuqoriroq yuridik kuchga ega"
+   ],
+   "c": 3,
+   "e": "Normativ-huquqiy hujjatlar o‘rtasida ziddiyat bo‘lsa, yuridik kuchi yuqoriroq hujjat amal qiladi; qabul qilingan sana faqat teng kuchli hujjatlar o‘rtasidagi ziddiyatda ahamiyatga ega.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 18-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-27",
+   "tur": "test",
+   "q": "Darslikdagi ta’rifga ko‘ra ma’muriy huquq qanday huquq sohasi hisoblanadi?",
+   "o": [
+    "Ommaviy huquq sohasi",
+    "Xususiy huquq sohasi",
+    "Xalqaro xususiy huquq sohasi",
+    "Tijorat huquqining bo‘limi"
+   ],
+   "c": 0,
+   "e": "U davlat hokimiyatini amalga oshirish va shaxs bilan davlat munosabatlarini tartibga soladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-28",
+   "tur": "test",
+   "q": "Oliy sud apparatida xodimlarni ishga qabul qilish va hujjat aylanishini tashkil etish bo‘yicha ichki tartib o‘rnatildi. Darslikka ko‘ra bu munosabatlar ma’muriy huquq predmetiga kiradimi?",
+   "o": [
+    "Ha, lekin faqat Vazirlar Mahkamasi ruxsat bergan bo‘lsa",
+    "Yo‘q: sud hokimiyati faoliyati ma’muriy huquqqa begona",
+    "Yo‘q: bu faqat mehnat huquqi predmeti hisoblanadi",
+    "Ha: davlat organlari apparatidagi boshqaruv ham kiradi"
+   ],
+   "c": 3,
+   "e": "Ijro etuvchi hokimiyat organi bo‘lmagan davlat organida ham apparatni boshqarish ma’muriy faoliyat xususiyatiga ega.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-29",
+   "tur": "test",
+   "q": "Qonunchilikka ko‘ra O‘zbekiston Respublikasida qaysi hujjatlarning so‘zsiz ustuvorligi tan olinadi?",
+   "o": [
+    "Konstitutsiya va Respublika qonunlarining",
+    "Konstitutsiya va Prezident farmonlarining",
+    "Qonunlar va parlament palatalari qarorlarining",
+    "Konstitutsiya va hukumat qarorlarining"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya butun hudud bo‘ylab oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi; qonunlar va boshqa hujjatlar unga zid bo‘lishi mumkin emas.",
+   "asos": "Konstitutsiya 15-modda 1-qism; Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 8-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-30",
+   "tur": "test",
+   "q": "Qonunchilikka ko‘ra quyidagilardan qaysi biri normativ-huquqiy hujjatlar turlari ro‘yxatiga kiritilgan?",
+   "o": [
+    "Siyosiy partiya qurultoyining qarori",
+    "Mahalliy davlat hokimiyati organlarining qarorlari",
+    "Davlat unitar korxonasi rahbarining ichki buyrug‘i",
+    "Fuqarolar yig‘inining umumiy majlisi qarori"
+   ],
+   "c": 1,
+   "e": "Ro‘yxatda Konstitutsiya, qonunlar, Oliy Majlis palatalarining qarorlari, Prezident farmon va qarorlari, Vazirlar Mahkamasi qarorlari, vazirlik va idoralarning buyruq va qarorlari ham bor.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 6-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-31",
+   "tur": "test",
+   "q": "Darslikka ko‘ra «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 5-moddasidagi prinsiplar qanday vazifani bajaradi?",
+   "o": [
+    "Konstitutsiya normalarini bekor qilib, ularning o‘rnini egallaydi",
+    "Konstitutsiyaviy g‘oyalarni protsedura darajasida aniqlashtiradi",
+    "Faqat ma’muriy sudlar uchun majburiy talqin qoidalarini beradi",
+    "Faqat xalqaro shartnomalarni amalga oshirish tartibini belgilaydi"
+   ],
+   "c": 1,
+   "e": "Masalan, mutanosiblik va ishonchning himoya qilinishi prinsiplari konstitutsiyaviy qoidalarni ma’muriy ish yuritishga ko‘chiradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-32",
+   "tur": "test",
+   "q": "Magistrant Tursunova Nigora dissertatsiyasida Fransiya, Germaniya va O‘zbekistonda ma’muriy akt ustidan shikoyat qilish modellarini solishtirdi. Bu qanday yo‘nalishdagi tadqiqot?",
+   "o": [
+    "Qiyosiy ma’muriy huquq",
+    "Maxsus ma’muriy huquq",
+    "Xalqaro ommaviy huquq",
+    "Ma’muriy huquq tarixi fani"
+   ],
+   "c": 0,
+   "e": "Milliy institutlarni xorijiy modellar bilan solishtirish alohida tadqiqot yo‘nalishini tashkil etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-33",
+   "tur": "test",
+   "q": "Tuman hokimligi 1 kunning o‘zida kafe faoliyatini to‘xtatish to‘g‘risida qaror chiqardi va kam ta’minlangan oilalarga ijtimoiy nafaqa tayinladi. Darslikka ko‘ra zamonaviy ma’muriy huquq bu ikki faoliyatni qanday izohlaydi?",
+   "o": [
+    "Ma’muriyat hokimiyat vakolatini ham, xizmatni ham bajaradi",
+    "Faqat birinchisi ma’muriy faoliyat, nafaqa fuqarolik munosabati",
+    "Faqat ikkinchisi ma’muriy faoliyat, birinchisi sud vakolati",
+    "Ikkalasi ham ma’muriy emas, konstitutsiyaviy huquqqa oid"
+   ],
+   "c": 0,
+   "e": "Zamonaviy ma’muriy huquq salbiy va funksional yondashuvlarni birlashtiradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-34",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qonunda Vazirlar Mahkamasi maqomini belgilovchi ta’rifning mohiyati nimada?",
+   "o": [
+    "Nazorat: hukumat parlament faoliyatini tekshiradi",
+    "Qonun chiqarish: hukumat mustaqil qonunlar qabul qiladi",
+    "Odil sudlov: hukumat nizolarni yakuniy hal qiladi",
+    "Ijroni ta’minlash: ma’muriyat qonundan kelib chiqadi"
+   ],
+   "c": 3,
+   "e": "Hukumat Konstitutsiya, qonunlar, parlament qarorlari va Prezident hujjatlari ijrosini ta’minlaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-35",
+   "tur": "test",
+   "q": "Quyidagi vaziyatlardan qaysi biri ma’muriy huquq metodining imperativ unsuriga misol bo‘ladi?",
+   "o": [
+    "Vazirlik xususiy kompaniya bilan davlat-xususiy sheriklik bitimini tuzdi",
+    "Inspeksiya sanitariya talabini buzgan oshxonani yopishni buyurdi",
+    "Hokimlik qaror loyihasi bo‘yicha arizachining tushuntirishini tingladi",
+    "Fuqaro xizmatni onlayn yoki markazda olishni o‘zi tanladi"
+   ],
+   "c": 1,
+   "e": "Bir tomonlama buyruq, taqiq yoki ruxsat orqali xulq-atvorni belgilash metodning imperativ asosini tashkil etadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-36",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra davlat tomonidan zararni qoplash bilan bog‘liq munosabatlar ham ma’muriy huquq predmetiga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu munosabatlar ma’muriy shikoyat va ma’muriy sud nazorati bilan bir guruhda qaraladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-37",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriy-huquqiy munosabat ko‘pincha ma’muriy organning bir tomonlama irodasi bilan vujudga keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xususiy huquqdan farqli ravishda, bu munosabatning vujudga kelishi uchun odatda ikkinchi tomonning roziligi talab qilinmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-38",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriy huquq mustaqil soha sifatida XX asr o‘rtalarida, ijtimoiy davlat g‘oyasi bilan birga shakllangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Soha ancha oldin, konstitutsiyaviy davlat va hokimiyatlar bo‘linishi g‘oyasi qaror topgan davrda shakllangan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-39",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra «Elektron hukumat to‘g‘risida»gi Qonun elektron hukumatning asosiy prinsiplari qatorida «bir darcha» prinsipini ham belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Darslik bu qonundagi prinsiplar qatorida faoliyatning ochiqligi va elektron xizmatlardan teng foydalanishni ham sanaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-40",
+   "tur": "tf",
+   "q": "O‘zbekistonning xorijiy davlat bilan investitsiya bitimida ruxsatnoma berish tartibi ma’muriy tartib-taomillar to‘g‘risidagi qonunchilikdagidan boshqacha belgilangan. Hokimlik «ichki qonunchilik ustun» deb ichki qoidani qo‘lladi. Hokimlikning yondashuvi to‘g‘ri.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday ziddiyatda xalqaro shartnoma qoidalari qo‘llaniladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-41",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra insonning huquq va erkinliklari fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatining ham mohiyati va mazmunini belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu qoida qonunlar, davlat organlari va ularning mansabdor shaxslari faoliyatiga ham taalluqli.",
+   "asos": "Konstitutsiya 20-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-42",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriyatning qonunga bo‘ysunishini (qonun ustuvorligini) tizim markaziga qo‘ygan olim Ernst Forsthoff hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Forsthoff ma’muriyatning xizmat ko‘rsatish vazifasiga urg‘u bergan; qonun ustuvorligini markazga qo‘ygan boshqa olim.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-43",
+   "tur": "yoz",
+   "q": "Ernst Forsthoff ma’muriyatning fuqarolarga hayotiy zarur ne’matlarni yetkazish vazifasini qaysi nemischa atama bilan ifodalagan? (bitta so‘z)",
+   "w": "Daseinsvorsorge",
+   "len": 15,
+   "e": "Bu atama «hayotni ta’minlash g‘amxo‘rligi» deb tarjima qilinadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-44",
+   "tur": "yoz",
+   "q": "Ma’muriy-huquqiy normaning qo‘llanish shartlarini ifodalovchi elementi qanday ataladi? (bitta so‘z)",
+   "w": "gipoteza",
+   "len": 8,
+   "e": "Normada bu elementdan tashqari xulq-atvor qoidasi va javobgarlik oqibati ham ajratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-45",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra imperativ asosga ega, dispozitiv unsurlar bilan boyitilgan ma’muriy huquq metodi qanday metod deb ta’riflanadi? (bitta so‘z)",
+   "w": "aralash",
+   "len": 7,
+   "e": "Darslik bu baholashni ma’muriy-huquqiy shartnoma, davlat-xususiy sheriklik va tinglanish huquqining kengayishi bilan asoslaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-46",
+   "tur": "sl",
+   "q": "Darslikda ma’muriy huquq predmetiga kiruvchi munosabatlar nechta guruhga ajratilgan?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Guruhlar munosabat ishtirokchilari va maqsadiga qarab ajratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-47",
+   "tur": "sl",
+   "q": "Konstitutsiyaning 20-moddasining nechanchi qismiga ko‘ra inson bilan davlat organlarining o‘zaro munosabatlaridagi qonunchilik ziddiyatlari va noaniqliklari inson foydasiga talqin etiladi?",
+   "v": 5,
+   "mn": 1,
+   "mx": 6,
+   "tol": 0,
+   "e": "Bu konstitutsiyaviy qoida ma’muriy ish yuritishda manfaatdor shaxslar huquqlarining ustunligi prinsipida aks etgan.",
+   "asos": "Konstitutsiya 20-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-48",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra avtomatlashtirilgan ma’muriy qarorlar masalasini kun tartibiga qo‘ygan o‘zgartishlarni kiritgan O‘RQ-1115-son Qonun qaysi yilda qabul qilingan?",
+   "v": 2026,
+   "mn": 2020,
+   "mx": 2030,
+   "tol": 0,
+   "e": "Darslik bu qonunni sun’iy intellekt texnologiyalarini rivojlantirish strategiyasi bilan birga tilga oladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-49",
+   "tur": "tr",
+   "q": "Ma’muriy huquq taraqqiyotidagi quyidagi voqealarni xronologik tartibda joylashtiring.",
+   "o": [
+    "Otto Mayer nemis ma’muriy huquqining umumiy qismini ishlab chiqdi",
+    "Ernst Forsthoffning funksional yondashuvi paydo bo‘ldi",
+    "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun qabul qilindi",
+    "Konstitutsiyaning yangi tahriri qabul qilindi",
+    "O‘RQ-1115-son Qonun bilan avtomatlashtirilgan qarorlarga oid o‘zgartishlar kiritildi"
+   ],
+   "e": "Avval nemis klassik doktrinasi, so‘ng funksional yondashuv shakllandi; O‘zbekistondagi islohotlar esa 2017-yildan keyin amalga oshdi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-50",
+   "tur": "tr",
+   "q": "Ma’muriy-huquqiy normaning amalga oshish zanjirini mantiqiy tartibda joylashtiring.",
+   "o": [
+    "Ma’muriy-huquqiy norma qabul qilinadi",
+    "Normada ko‘zda tutilgan yuridik fakt yuzaga keladi",
+    "Organ va shaxs o‘rtasida ma’muriy-huquqiy munosabat vujudga keladi",
+    "Organ munosabat doirasida ma’muriy hujjat qabul qiladi",
+    "Manfaatdor shaxs hujjatdan norozi bo‘lib shikoyat beradi"
+   ],
+   "e": "Norma o‘z-o‘zidan munosabat yaratmaydi: unga hayotdagi muayyan holat sabab bo‘ladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-01-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Vazirlar Mahkamasi qarori bilan tasdiqlangan nizomda ma’lum turdagi ruxsatnoma berishning maxsus tartibi belgilangan. Nizomga ko‘ra arizachi, «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundan farqli o‘laroq, arizaga notarial tasdiqlangan 5 ta qo‘shimcha hujjat ilova qilishi va ariza faqat qog‘oz shaklida, shaxsan topshirilishi kerak. Tadbirkor Yo‘ldosheva Kamola arizani elektron shaklda, qo‘shimcha hujjatlarsiz yubordi. Organ arizani «nizom talabi bajarilmagan» deb qabul qilmadi.",
+   "savollar": [
+    "Maxsus tartib-taomilni belgilovchi nizom arizachiga Qonunda nazarda tutilmagan og‘irroq talablar qo‘ya oladimi?",
+    "Organning arizani qabul qilmasligi qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Ma’muriy tartib-taomillar to‘g‘risidagi qonunchilik doirasidagi maxsus hujjat arizachining holatini umumiy qoidaga nisbatan og‘irlashtirishi mumkinmi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 2-moddasi 2-qismiga ko‘ra maxsus ma’muriy tartib-taomillarni belgilovchi qonunchilik jismoniy va yuridik shaxslarning holatini yomonlashtirmasligi kerak.",
+    "tahlil": "Nizom maxsus tartib-taomilni belgilaydi, ya’ni 2-moddaning 2-qismi unga to‘g‘ridan-to‘g‘ri tatbiq etiladi. Qo‘shimcha notarial hujjatlar va faqat shaxsan, qog‘oz shaklida topshirish talabi arizachiga umumiy tartibda bo‘lmagan yuk yuklaydi, demak uning holatini yomonlashtiradi. Bunday talab Qonun bilan belgilangan cheklovga zid bo‘lgani uchun Kamolaga nisbatan qo‘llanishi mumkin emas.",
+    "xulosa": "Nizom arizachining holatini yomonlashtiruvchi talab qo‘ya olmaydi; organ arizani umumiy tartibda qabul qilib, ko‘rib chiqishi shart, rad etish noqonuniy."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Maxsus tartib va umumiy qonun nisbati masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "2-moddaning 2-qismi to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Nizom talablari umumiy tartib bilan solishtirilib, holatni yomonlashtirishi asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 2-qism"
+  },
+  {
+   "id": "mah1-01-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Tuman hokimligi o‘z balansidagi bo‘sh binoni «Baraka Servis» MChJga 3 yil muddatga ijaraga berish shartnomasini tuzdi. MChJ 2 oy ijara haqini to‘lamadi. Shundan so‘ng tuman hokimi qaror chiqarib, MChJga «ma’muriy jarima» soldi, qarzni MChJ hisobvarag‘idan so‘zsiz tartibda undirishni moliya bo‘limiga topshirdi va shartnomani bir tomonlama bekor qilingan deb e’lon qildi. MChJ direktori Hamroyev Sherzod hokimning bunday qaror chiqarishga haqli emasligini aytmoqda.",
+   "savollar": [
+    "Hokimlik va MChJ o‘rtasidagi ijara munosabati ma’muriy-huquqiy munosabatmi?",
+    "Hokim bu nizoni o‘z qarori bilan bir tomonlama hal qila oladimi?"
+   ],
+   "irac": {
+    "muammo": "Ma’muriy organ fuqarolik-huquqiy shartnoma tarafi sifatida kontragentga nisbatan hokimiyat vakolatini qo‘llab, jarima solishi va qarzni so‘zsiz undirishi mumkinmi?",
+    "norma": "Darslikka ko‘ra ma’muriy huquqni tutash sohalardan chegaralash mezoni — munosabatda ommaviy vakolat amalga oshirilayotgani; ma’muriy organ fuqarolik-huquqiy shartnoma tarafi bo‘lganda u hokimiyat vakolatini emas, mulkiy huquqni amalga oshiradi. Konstitutsiyaning 55-moddasi 2-qismiga ko‘ra davlat organlarining qonunga xilof qarorlari ustidan sudga shikoyat qilish huquqi kafolatlanadi.",
+    "tahlil": "Bino ijarasi tomonlarning kelishuviga asoslangan mulkiy munosabat; unda hokimlik ijaraga beruvchi sifatida MChJ bilan teng tarafdir. Ijara haqini to‘lamaslik shartnomaviy nizo bo‘lib, uning oqibatlari (qarzni undirish, shartnomani bekor qilish) fuqarolik qonunchiligi asosida, zarurat bo‘lsa sudga murojaat qilish yo‘li bilan hal qilinadi. «Ma’muriy jarima» esa hokimiyat vakolatining ko‘rinishi bo‘lib, uni shartnomaviy nizoga qo‘llash munosabat tabiatini noto‘g‘ri baholashdir. Hokim qarori MChJ huquqlarini buzgani uchun u sudda nizolashtirilishi mumkin.",
+    "xulosa": "Ijara munosabati ma’muriy emas, fuqarolik-huquqiy munosabatdir. Hokim jarima sola olmaydi va qarzni so‘zsiz undira olmaydi; hokimlik qarzni undirish yoki shartnomani bekor qilish uchun sudga murojaat qilishi kerak, MChJ esa hokim qarorini sudda nizolashishga haqli."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Munosabat tabiati va hokim vakolati masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Darslikdagi chegaralash mezoni va Konstitutsiya 55-moddasi 2-qismi ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ijara mulkiy munosabat ekani va jarima hokimiyat vakolati ekani farqlangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har ikki savolga aniq javob va himoya yo‘li ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 55-modda 2-qism"
+  },
+  {
+   "id": "mah1-01-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Tuman hokimligining ijtimoiy himoya bo‘limi kam ta’minlangan oilalarni «Ijtimoiy himoya yagona reyestri»ga kiritishda axborot tizimi algoritmidan foydalanadi. Algoritm Rahimova Sevaraning oilasini avtomatik ravishda reyestrga kiritmadi; tizim xabarnomasida faqat «Mezonlarga mos emas» deb yozilgan. Sevara bo‘limga murojaat qilib, qaysi ma’lumot sabab bo‘lganini bilmoqchi va o‘z tushuntirishini bermoqchi bo‘ldi. Bo‘lim boshlig‘i «qarorni biz emas, dastur chiqardi, bu ma’muriy hujjat emas, shikoyat qilib bo‘lmaydi» deb javob berdi.",
+   "savollar": [
+    "Algoritm chiqargan natija ma’muriy hujjat hisoblanadimi?",
+    "Sevaraning o‘z tushuntirishini berish va natija ustidan shikoyat qilish huquqi bormi?",
+    "Bo‘limning pozitsiyasini baholang."
+   ],
+   "dastlabki_xulosa": "Algoritm natijasi organ nomidan qabul qilingan ta’sir chorasi sifatida ma’muriy hujjatdir; Sevaraning tinglanish va shikoyat qilish huquqlari saqlanadi, bo‘lim pozitsiyasi asossiz.",
+   "irac": {
+    "muammo": "Ma’muriy organ axborot tizimi yordamida avtomatik chiqargan natija ma’muriy hujjat sifatida qaraladimi va unga ma’muriy tartib-taomillar kafolatlari tatbiq etiladimi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 4-moddasiga ko‘ra ma’muriy hujjat — ma’muriy organning ommaviy huquqiy munosabatlarni yuzaga keltirishga, o‘zgartirishga yoki tugatishga qaratilgan va ayrim shaxslar uchun muayyan huquqiy oqibatlar keltirib chiqaruvchi ta’sir chorasi. 9-moddada tinglanish imkoniyatining mavjudligi prinsipi mustahkamlangan. Konstitutsiyaning 55-moddasi 2-qismi davlat organlarining qonunga xilof qarorlari ustidan sudga shikoyat qilish huquqini kafolatlaydi. Darslik algoritm natijasiga tinglanish, asoslash va shikoyat kafolatlarining tatbiq etilishini ma’muriy huquqning dolzarb masalasi sifatida ko‘rsatadi.",
+    "tahlil": "Reyestrga kiritmaslik Sevaraning oilasi uchun aniq huquqiy oqibat — ijtimoiy yordam olish imkoniyatining yo‘qligini keltirib chiqaradi va organ vakolati doirasida qabul qilingan. Qarorni texnik vosita shakllantirgani uning muallifini o‘zgartirmaydi: tizimdan foydalanayotgan va natijani qo‘llayotgan organ javobgar. Demak natija ma’muriy hujjat belgilariga ega. Qonun hujjatni qabul qilishning texnik usuliga qarab kafolatlarni istisno qilmaydi, shuning uchun Sevara o‘ziga taalluqli holatlar bo‘yicha tushuntirish berishga va natijani nizolashishga haqli. «Mezonlarga mos emas» degan umumiy yozuv qaysi holat hal qiluvchi bo‘lganini ko‘rsatmaydi va shaxsni himoya imkoniyatidan mahrum qiladi.",
+    "xulosa": "1) Algoritm natijasi organning ma’muriy hujjati hisoblanadi. 2) Sevara o‘z tushuntirishini berish, ma’muriy shikoyat berish va sudga murojaat qilish huquqiga ega. 3) Bo‘lim pozitsiyasi qonunga zid; natija qayta ko‘rib chiqilib, Sevaraga uning asoslari tushuntirilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Avtomatik natijaning huquqiy tabiati masalasi aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 4, 9-moddalari va Konstitutsiya 55-moddasi 2-qismi ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Huquqiy oqibat, organ javobgarligi va kafolatlar tatbiqi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; 9-modda; Konstitutsiya 55-modda 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ommaviy boshqaruv",
+   "tarif": "Ruxsat berish, ro‘yxatga olish, nazorat, ijtimoiy to‘lov tayinlash va jamoat tartibini ta’minlash kabi kundalik davlat faoliyati (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Umumiy ma’muriy huquq",
+   "tarif": "Ma’muriy huquqning barcha boshqaruv sohalari uchun umumiy bo‘lgan institutlarini qamrab oluvchi qismi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy huquq manbalari",
+   "tarif": "Ma’muriy-huquqiy normalar ifodalangan rasmiy hujjatlar (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Dispozitsiya",
+   "tarif": "Ma’muriy-huquqiy normaning xulq-atvor qoidasini belgilovchi elementi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Sanksiya",
+   "tarif": "Normaning talabi buzilganda qo‘llanadigan salbiy oqibatni belgilovchi elementi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy-huquqiy munosabat",
+   "tarif": "Ma’muriy-huquqiy norma bilan tartibga solingan, ommaviy boshqaruv sohasida vujudga keladigan ijtimoiy munosabat (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ommaviy vakolat",
+   "tarif": "Ommaviy vazifalarni bajarish uchun qonun bilan organga berilgan hokimiyat vakolatlari majmui (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Avtomatlashtirilgan ma’muriy qaror",
+   "tarif": "Axborot tizimi algoritmi asosida inson ishtirokisiz chiqariladigan ma’muriy qaror natijasi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Elektron hukumat",
+   "tarif": "Davlat organlari faoliyati va davlat xizmatlarini axborot-kommunikatsiya texnologiyalari orqali ta’minlash tizimi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy-huquqiy shartnoma",
+   "tarif": "Ommaviy vazifani bajarish maqsadida ma’muriy organ va boshqa shaxs o‘rtasida tuziladigan kelishuv (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Davlat-xususiy sheriklik",
+   "tarif": "Ommaviy loyihani amalga oshirish uchun davlat va xususiy sherik resurslarini birlashtirishga asoslangan hamkorlik (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy shikoyat",
+   "tarif": "Ma’muriy hujjat yoki ma’muriy harakat ustidan sudgacha bo‘lgan tartibda beriladigan shikoyat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda"
+  },
+  {
+   "atama": "Ma’muriy sud",
+   "tarif": "Ommaviy-huquqiy nizolarni, jumladan ma’muriy organlar qarorlari ustidan shikoyatlarni ko‘rib chiquvchi ixtisoslashgan sud (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Idoraviy normativ-huquqiy hujjat",
+   "tarif": "Vazirlik, qo‘mita yoki agentlik o‘z vakolati doirasida qabul qiladigan normativ hujjat (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy tartib-taomillar prinsiplari",
+   "tarif": "Ma’muriy organlar faoliyati asoslanadigan, Qonunda sanab o‘tilgan va alohida moddalarda ochib berilgan asosiy qoidalar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 5-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-01-S1",
+   "vaziyat": "Vazirlar Mahkamasi nizomi bilan belgilangan maxsus tartibda tadbirkor Ahmedov Ulug‘bekka ruxsatnoma berish rad etildi. Rad javobida hech qanday sabab ko‘rsatilmagan. Organ «nizomda asoslash talabi yo‘q, demak sabab yozmaymiz» deydi. Ulug‘bek rad javobini nizolamoqda.",
+   "variantlar": [
+    "Rad javobini kuchda qoldirish: maxsus nizom asoslashni talab qilmaydi",
+    "Rad javobini bekor qilish: nizomda hal etilmagan masalaga umumiy Qonun qo‘llanadi",
+    "Rad javobini kuchda qoldirish: ruxsatnoma berish organning mutlaq ixtiyorida"
+   ],
+   "c": 1,
+   "izoh": "Maxsus hujjat tartibga solmagan masalada umumiy Qonun normalari qo‘llanadi, Qonun esa ma’muriy hujjatda barcha haqiqiy va yuridik asoslar keltirilishini talab qiladi. Sababsiz rad javobi bu talabga javob bermaydi.",
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 3-qism; 54-modda 1-qism"
+  },
+  {
+   "id": "mah1-01-S2",
+   "vaziyat": "Vazirlik xodimi Karimov Nodir attestatsiyadan o‘ta olmadi. U «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi kafolatlarga tayanib, attestatsiya komissiyasi xulosasini shu Qonun asosida bekor qilishni so‘rab murojaat qildi.",
+   "variantlar": [
+    "Talabni shu Qonun asosida qanoatlantirish: komissiya ma’muriy organ",
+    "Talabni shu Qonun asosida ko‘rib chiqmaslik: davlat xizmatini o‘tash Qonun doirasidan tashqarida",
+    "Talabni qanoatlantirish: Qonun barcha davlat organlari ishiga istisnosiz tatbiq etiladi"
+   ],
+   "c": 1,
+   "izoh": "Qonun davlat xizmatini o‘tash sohasida yuzaga keladigan munosabatlarga tatbiq etilmaydi; Nodirning huquqlari davlat xizmatiga oid maxsus qonunchilik va sud tartibida himoya qilinadi.",
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 3-modda 3-qism"
+  },
+  {
+   "id": "mah1-01-S3",
+   "vaziyat": "Tuman hokimligining keyinchalik sud tomonidan qonunga xilof deb topilgan qarori asosida Nazarov Botirning savdo do‘koni buzib tashlandi. Botir zararni qoplashni so‘radi. Hokimlik «qarorni imzolagan sobiq hokim javob bersin, davlat to‘lamaydi» dedi.",
+   "variantlar": [
+    "Zarar davlat tomonidan qoplanadi",
+    "Zararni faqat sobiq hokim shaxsan qoplaydi",
+    "Zarar qoplanmaydi, chunki qaror allaqachon bekor qilingan"
+   ],
+   "c": 0,
+   "izoh": "Konstitutsiya davlat organlari va mansabdor shaxslarning qonunga xilof qarorlari tufayli yetkazilgan zararning o‘rnini davlat qoplashini kafolatlaydi; davlat keyinchalik aybdor shaxsga regress talab qo‘yishi mumkin.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 55-modda 5-qism"
+  },
+  {
+   "id": "mah1-01-S4",
+   "vaziyat": "Tadbirkor Jo‘rayeva Shahnoza do‘konida 1 ta mahsulotning narx yorlig‘i ko‘rsatilmagani aniqlandi. Shu sabab hokimlik do‘kon faoliyatini 1 yilga to‘xtatish to‘g‘risida qaror qabul qildi. Shahnoza qarorni nizolamoqda.",
+   "variantlar": [
+    "Qarorni kuchda qoldirish: har qanday qoidabuzarlik qat’iy choralarni talab qiladi",
+    "Qarorni bekor qilish: qo‘llangan chora qoidabuzarlik og‘irligiga nomutanosib",
+    "Qarorni kuchda qoldirish: hokimlik chora turini o‘z ixtiyoricha tanlaydi"
+   ],
+   "c": 1,
+   "izoh": "Davlat organlari insonga nisbatan qo‘llaydigan huquqiy ta’sir choralari mutanosiblik prinsipiga asoslanishi kerak; arzimas kamchilik uchun faoliyatni uzoq muddatga to‘xtatish bu talabga javob bermaydi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  },
+  {
+   "id": "mah1-01-S5",
+   "vaziyat": "Tuman hokimi qarorida «ushbu qaror yakuniy bo‘lib, ustidan sudga shikoyat qilinmaydi» degan band bor. Qaror bilan fermer Hasanov Jasurning yer uchastkasidan foydalanish huquqi cheklandi. Jasur sudga shikoyat berdi, hokimlik esa ishni ko‘rmaslikni so‘radi.",
+   "variantlar": [
+    "Shikoyatni ko‘rmaslik: hokim qaroridagi band sud uchun majburiy",
+    "Shikoyatni ko‘rib chiqish: sudga shikoyat qilish huquqi Konstitutsiyada kafolatlangan",
+    "Shikoyatni ko‘rmaslik: hokim qarorlari faqat viloyat hokimiga shikoyat qilinadi"
+   ],
+   "c": 1,
+   "izoh": "Davlat organlari va mansabdor shaxslarning qarorlari ustidan sudga shikoyat qilish huquqi konstitutsiyaviy kafolat bo‘lib, uni organning o‘z hujjati bilan cheklab bo‘lmaydi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 55-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-01-M1",
+   "topshiriq": "Ma’muriy-huquqiy norma namunasini dispozitsiya xususiyatiga ko‘ra uning turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Yashash joyini o‘zgartirgan fuqaro belgilangan muddatda ro‘yxatdan o‘tishi shart",
+     "Majburlovchi norma"
+    ],
+    [
+     "Qo‘riqxona hududida ov qilish man etiladi",
+     "Taqiqlovchi norma"
+    ],
+    [
+     "Inspeksiya rejadan tashqari tekshiruv o‘tkazishga haqli",
+     "Vakolat beruvchi norma"
+    ],
+    [
+     "Namunali xizmat qilgan xizmatchi mukofotlanishi mumkin",
+     "Rag‘batlantiruvchi norma"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-01-M2",
+   "topshiriq": "Tutash huquq sohasini uning ma’muriy huquq bilan kesishadigan nuqtasi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Konstitutsiyaviy huquq",
+     "Davlat organlari tizimi va shaxs huquqlarining asoslari"
+    ],
+    [
+     "Fuqarolik huquqi",
+     "Mulk, shartnoma va zararni qoplash masalalari"
+    ],
+    [
+     "Moliya huquqi",
+     "Soliq va budjet ma’muriyatchiligi"
+    ],
+    [
+     "Mehnat huquqi",
+     "Davlat xizmatchilarining xizmat munosabatlari"
+    ]
+   ],
+   "daraja": 1,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-01-B1",
+   "matn": "Insonning huquq va erkinliklari ___ amal qiladi.",
+   "javob": [
+    "bevosita"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 20-modda 3-qism"
+  },
+  {
+   "id": "mah1-01-B2",
+   "matn": "Ma’muriy huquq — davlat va shaxs eng ko‘p ___ huquq sohasi.",
+   "javob": [
+    "uchrashadigan"
+   ],
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-01-B3",
+   "matn": "O‘zbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning qonun chiqaruvchi, ijro etuvchi va ___ hokimiyatiga bo‘linishi prinsipiga asoslanadi.",
+   "javob": [
+    "sud"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 11-modda"
+  },
+  {
+   "id": "mah1-01-B4",
+   "matn": "Ma’muriy organ manfaatdor shaxsga ma’muriy hujjatni qabul qilish uchun ahamiyatga ega bo‘lgan barcha holatlar yuzasidan o‘z ___ bildirish imkoniyatini berishi shart.",
+   "javob": [
+    "fikrini"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 9-modda"
+  },
+  {
+   "id": "mah1-01-B5",
+   "matn": "Davlat organlari va tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ularning mansabdor shaxslari har kimga o‘z huquqlari hamda qonuniy manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar va boshqa materiallar bilan ___ imkoniyatini ta’minlashi shart.",
+   "javob": [
+    "tanishish"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 34-modda"
+  }
+ ]
+}

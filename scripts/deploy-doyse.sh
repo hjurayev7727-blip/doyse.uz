@@ -74,6 +74,7 @@ if [ "$M" = sinov ]; then
   # 14.11 polli: sinov bazasi har chiqarishda prod nusxasi bilan yangilanadi (o'tkazib yuborish: MALUMOTSIZ=1)
   [ -n "$MALUMOTSIZ" ] || sh "$ROOT/scripts/sinov-malumot.sh"
   FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object put "doyse-video-sinov/data/$FOK" --file data/fanoyin.json --remote > /dev/null || { echo "❌ FO R2 ga (sinov) yuklanmadi"; exit 1; }   # 19.11: src/fo.mjs
+  BZK=$(sed -n "s/.*BAZA_KEY = '\(.*\)'.*/\1/p" src/baza_key.mjs); wrangler r2 object put "doyse-video-sinov/data/$BZK" --file data/baza.json --remote > /dev/null || { echo "❌ BAZA R2 ga (sinov) yuklanmadi"; exit 1; }   # 17.12: src/baza.mjs
   wrangler deploy -c .wrangler.sinov.toml
   wrangler pages deploy "$SITE" --project-name dosye --branch sinov --commit-dirty=true
   git tag -f sinov HEAD
@@ -90,6 +91,7 @@ if [ -z "$ZAXIRASIZ" ]; then
 fi
 ask "Worker (server) va saytni PRODga (doyse.uz) chiqaraymi?"
 FOK=$(sed -n "s/.*FO_KEY = '\(.*\)'.*/\1/p" src/fo_key.mjs); wrangler r2 object put "doyse-video/data/$FOK" --file data/fanoyin.json --remote > /dev/null || { echo "❌ FO R2 ga (prod) yuklanmadi"; exit 1; }   # 19.11: XOH/KH/FH o'yin kontenti (src/fo.mjs) — Worker'dan oldin
+BZK=$(sed -n "s/.*BAZA_KEY = '\(.*\)'.*/\1/p" src/baza_key.mjs); wrangler r2 object put "doyse-video/data/$BZK" --file data/baza.json --remote > /dev/null || { echo "❌ BAZA R2 ga (prod) yuklanmadi"; exit 1; }   # 17.12: yangi savol bazasi (src/baza.mjs) — Worker'dan oldin
 # admin paneli (docs/ADMIN-SINOV.md f): Access qiymatlari gitda yo'q, har prod deployda --var bilan beriladi (bermasa keyingi deploy ularni o'chiradi)
 . "$ROOT/scripts/access-prod.sh"
 if [ -n "$ACC" ]; then wrangler deploy --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$PROD_ACCESS_AUD" --var "ADMIN_EMAILS:$PROD_ADMIN_EMAILS"

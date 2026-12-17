@@ -1,0 +1,1196 @@
+{
+ "fan": "Jinoyat huquqi 1 (Umumiy qism)",
+ "fan_kodi": "jh1",
+ "mavzu": "Jinoyatning subyektiv tomoni",
+ "mavzu_id": "m05",
+ "dastur_mavzu_raqami": 5,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 4, 9, 15, 16, 18, 20–25, 55, 56, 97, 98, 102, 104–106, 111, 139, 169, 266-moddalar (lex.uz/docs/-111453, amaldagi matn, 2026-dekabr)",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 24.09.2004 yildagi 13-son «Qasddan odam o‘ldirishga oid ishlar bo‘yicha sud amaliyoti to‘g‘risida»gi qarori, amaldagi tahrir (lex.uz/docs/-1455961), 1, 2, 4, 5, 7, 8, 14, 19-bandlar",
+  "S.M. Jo‘rayev. Ma’ruza matni M05: Jinoyatning subyektiv tomoni (Cyber University, 2026)",
+  "M.X. Rustambayev, G.B. Nurmuhammedova. Jinoyat huquqi. Umumiy va Maxsus qism: darslik (2026), VII bob: Jinoyatning subyektiv tomoni",
+  "Jinoyat huquqi 1 fan dasturi, 5-mavzu: Jinoyatning subyektiv tomoni"
+ ],
+ "savollar": [
+  {
+   "id": "jh1-05-01",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, subyektiv tomonning har bir jinoyat tarkibida bo‘lishi shart bo‘lgan yagona belgisi qaysi?",
+   "o": [
+    "Shaxsning aybi",
+    "Jinoyat sababi",
+    "Jinoyat maqsadi",
+    "Hissiy holat"
+   ],
+   "c": 0,
+   "e": "Ayb qasd yoki ehtiyotsizlik shaklida istisnosiz har bir tarkibda bo‘ladi; sabab, maqsad va hissiy holat esa qonun ularni ko‘rsatgan tarkiblardagina zaruriy belgi hisoblanadi.",
+   "asos": "JK 20-modda; JK 9-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-02",
+   "tur": "test",
+   "q": "Jinoyat qilmishning o‘zi sodir etilgan paytda tamom bo‘ladigan tarkiblarda Jinoyat kodeksi qasdning qaysi belgilarini talab qiladi?",
+   "o": [
+    "Oqibatga ko‘zi yetish va uni istash",
+    "Xavflilikni anglash va qilmishni istash",
+    "Oqibatga ko‘zi yetish va unga yo‘l qo‘yish",
+    "Xavflilikni anglash va yo‘l qo‘yish"
+   ],
+   "c": 1,
+   "e": "Bunday tarkiblarda oqibat zaruriy belgi emas, shu bois qasd qilmishning ijtimoiy xavfli xususiyatini anglash va uni sodir etishni xohlash bilan cheklanadi.",
+   "asos": "JK 21-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-03",
+   "tur": "test",
+   "q": "Murodov Sherzod qo‘shnisining uyini yoqish uchun tunda eshikka benzin sepib o‘t qo‘ydi. U uyda keksa qo‘shni uxlayotganini, u qochib ulgurmasligi mumkinligini tushunsa-da, buni o‘ziga muhim deb bilmadi. Qo‘shni yong‘inda halok bo‘ldi. Sherzodning o‘limga nisbatan aybi qanday?",
+   "o": [
+    "To‘g‘ri qasd shaklidagi ayb",
+    "O‘z-o‘ziga ishonish shaklidagi ayb",
+    "Egri qasd shaklidagi ayb",
+    "Beparvolik shaklidagi ayb"
+   ],
+   "c": 2,
+   "e": "Sherzod o‘lim real yuz berishi mumkinligini oldindan ko‘rgan, uni maqsad qilmagan, lekin oldini olishga hech narsa qilmay, oqibatga befarq qaragan.",
+   "asos": "JK 21-modda 4-qism; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-04",
+   "tur": "test",
+   "q": "Qo‘chqorov Bahodir sug‘urta pulini olish uchun yuk samolyotiga portlovchi qurilma qo‘ydi. U parvozda uchuvchining halok bo‘lishi muqarrarligini bilardi, lekin uning o‘limini maqsad qilmagan edi. Samolyot portlab, uchuvchi halok bo‘ldi. Ma’ruzaga ko‘ra uchuvchining o‘limiga nisbatan aybi qanday?",
+   "o": [
+    "Egri qasd, chunki o‘lim maqsad emas edi",
+    "O‘z-o‘ziga ishonish, chunki o‘limni istamagan",
+    "Murakkab ayb, chunki asosiy maqsad mulkiy edi",
+    "To‘g‘ri qasd, chunki o‘lim muqarrar edi"
+   ],
+   "c": 3,
+   "e": "Oqibatning muqarrarligini oldindan ko‘rgan shaxs uni istamagan deb hisoblanmaydi: bunday hamroh natija ham istalgan oqibat sanaladi.",
+   "asos": "JK 21-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-05",
+   "tur": "test",
+   "q": "Tursunov Akbar shahar ko‘chasida ruxsat etilgan tezlikni 2 baravar oshirib, «tajribam katta, kerak bo‘lsa to‘xtay olaman» deb o‘yladi. Piyodalar o‘tish joyida yo‘lni kesib o‘tayotgan ayolni to‘xtay olmay urib yubordi, u halok bo‘ldi. Akbarning o‘limga nisbatan aybi qaysi turga kiradi?",
+   "o": [
+    "O‘z-o‘ziga ishonish orqali ehtiyotsizlik",
+    "Beparvolik orqali sodir etilgan ehtiyotsizlik",
+    "Oqibatga ongli yo‘l qo‘yilgan egri qasd",
+    "Oqibatni istagan holdagi to‘g‘ri qasd"
+   ],
+   "c": 0,
+   "e": "Akbar xavfli oqibat bo‘lishi mumkinligini oldindan ko‘rgan, ammo o‘z mahoratiga tayanib, uning oldini ola olishiga yetarli asossiz ishongan.",
+   "asos": "JK 22-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-06",
+   "tur": "test",
+   "q": "Hamroyeva Gulnoza 2 yoshli o‘g‘lini 5-qavatdagi kvartirada yolg‘iz qoldirib, ochiq deraza oldida stul turgani holda do‘konga chiqib ketdi. Bola stulga chiqib, derazadan yiqildi va halok bo‘ldi. Gulnoza bunday oqibatni o‘ylab ham ko‘rmagan edi. Uning aybi qaysi turga kiradi?",
+   "o": [
+    "O‘z-o‘ziga ishonish turidagi ehtiyotsizlik",
+    "Beparvolik orqali ehtiyotsizlik",
+    "Oqibatga ongli yo‘l qo‘yilgan egri qasd",
+    "Ayb yo‘q, bu tasodifiy hodisa sanaladi"
+   ],
+   "c": 1,
+   "e": "Ona oqibatni oldindan ko‘rmagan, biroq kichik bolani bunday sharoitda qoldirishning xavfini ko‘rishi shart edi va bunga imkoni ham bor edi.",
+   "asos": "JK 22-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-07",
+   "tur": "test",
+   "q": "Bog‘bon Ortiqov Jasur baland devor bilan o‘ralgan o‘z hovlisida daraxt kesayotgan edi. Shu payt devordan sakrab kirgan qo‘shni bola yiqilayotgan shox ostida qolib, og‘ir shikast oldi. Jasur bolani ko‘rmagan, uning hovliga kirishini kutish uchun asos ham yo‘q edi. Qilmish qanday baholanadi?",
+   "o": [
+    "Beparvolik, ehtiyotsizlik jinoyati",
+    "O‘z-o‘ziga ishonish, ehtiyotsizlik jinoyati",
+    "Aybsiz zarar yetkazish, javobgarlik yo‘q",
+    "Egri qasd, qasddan sodir etilgan jinoyat"
+   ],
+   "c": 2,
+   "e": "Jasur oqibatni oldindan ko‘rmagan va ish holatlariga ko‘ra uni ko‘rishi shart ham, mumkin ham bo‘lmagan, demak qilmishda ayb mavjud emas.",
+   "asos": "JK 24-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-08",
+   "tur": "test",
+   "q": "Ovchi Berdiyev Rustam qamishzorda odamlar borligini bilib turib, «balki tegmas» deb o‘ljaga qarata o‘q uzdi; uning umidi hech qanday aniq omilga asoslanmagan edi. O‘q cho‘pon Azimov Nurlanga tegib, og‘ir shikast yetkazdi. Ma’ruzadagi mezonlarga ko‘ra Rustamning aybi qanday?",
+   "o": [
+    "O‘z-o‘ziga ishonish, chunki oqibatni istamagan",
+    "Beparvolik, chunki odamni aniq ko‘rmagan",
+    "To‘g‘ri qasd, chunki odamlarni bilib turgan",
+    "Egri qasd, chunki umidi tasodifga tayangan"
+   ],
+   "c": 3,
+   "e": "O‘z-o‘ziga ishonishda umid real omillarga (tajriba, texnika, vaziyat) tayanadi; omadga umid qilib oqibatga befarq qaragan shaxs qasd bilan harakat qilgan hisoblanadi.",
+   "asos": "JK 21-modda 4-qism; JK 22-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-09",
+   "tur": "test",
+   "q": "Plenum tushuntirishiga ko‘ra, qasddan odam o‘ldirishni o‘limga sabab bo‘lgan qasddan og‘ir shikastdan farqlashda hal qiluvchi mezon nima?",
+   "o": [
+    "Aybdorning o‘limga subyektiv munosabati",
+    "Jabrlanuvchi vafot etgan vaqt oralig‘i",
+    "Yetkazilgan shikastlarning umumiy soni",
+    "Jinoyat quroli ishlatilgan-ishlatilmaganligi"
+   ],
+   "c": 0,
+   "e": "Qotillikda aybdor hayotdan mahrum qilishni ko‘zlaydi, og‘ir shikast o‘limga olib kelgan holda esa o‘limga nisbatan aybi ehtiyotsizlik shaklida bo‘ladi; boshqa holatlar shu munosabatni aniqlash vositasidir.",
+   "asos": "Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 4-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-10",
+   "tur": "test",
+   "q": "Oliy sud Plenumi tushuntirishiga ko‘ra, qasddan odam o‘ldirish qanday ayb bilan sodir etilishi mumkin?",
+   "o": [
+    "To‘g‘ri qasd yoki o‘z-o‘ziga ishonish bilan",
+    "To‘g‘ri qasd yoki egri qasd bilan",
+    "Egri qasd yoki o‘z-o‘ziga ishonish bilan",
+    "To‘g‘ri qasd yoki beparvolik bilan"
+   ],
+   "c": 1,
+   "e": "Aybdor o‘lim yuz berishini istashi ham, unga ongli ravishda yo‘l qo‘yishi ham mumkin; ehtiyotsizlik shakli esa alohida tarkib bilan qamrab olingan.",
+   "asos": "JK 21-modda 2-qism; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 2-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-11",
+   "tur": "test",
+   "q": "Jabrlanuvchining o‘limiga sabab bo‘lgan qasddan badanga og‘ir shikast yetkazish uchun 8 yildan 10 yilgacha ozodlikdan mahrum qilish nazarda tutilgan. Bu jinoyat tasnifda qaysi toifaga kiradi?",
+   "o": [
+    "O‘ta og‘ir jinoyatlar qatoriga",
+    "Uncha og‘ir bo‘lmaganlar qatoriga",
+    "Og‘ir jinoyatlar qatoriga",
+    "Xavfi katta bo‘lmaganlar qatoriga"
+   ],
+   "c": 2,
+   "e": "Murakkab aybli jinoyat yaxlit qasddan sodir etilgan deb topilgani uchun toifa qasddan jinoyatlar mezoni bo‘yicha aniqlanadi: 5 yildan ortiq, 10 yildan oshmaydigan jazo og‘ir toifaga mos.",
+   "asos": "JK 23-modda; JK 15-modda 4-qism; JK 104-modda 3-qism «d» band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-12",
+   "tur": "test",
+   "q": "Ovchi Jo‘raqulov Asror butalar ortida 2 kishi borligini ko‘rmay o‘q uzib, ikkalasini halok qildi. Qilmish ehtiyotsizlik orqasida 2 kishini o‘ldirish deb baholandi (3 yildan 5 yilgacha ozodlikdan mahrum qilish). Bu jinoyat qaysi toifaga kiradi?",
+   "o": [
+    "Uncha og‘ir bo‘lmaganlar toifasiga",
+    "Og‘ir jinoyatlar toifasiga",
+    "O‘ta og‘ir jinoyatlar toifasiga",
+    "Ijtimoiy xavfi katta bo‘lmaganlarga"
+   ],
+   "c": 3,
+   "e": "Ehtiyotsizlik oqibatida sodir etilgan jinoyatlar uchun chegara boshqacha: ozodlikdan mahrum qilish 5 yildan oshmasa, ular eng yengil toifaga kiradi.",
+   "asos": "JK 15-modda 2-qism; JK 102-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-13",
+   "tur": "test",
+   "q": "Do‘konchi Yusupov Davron xaridor Qurbonov Javlonning onasini ko‘pchilik oldida og‘ir so‘zlar bilan haqorat qildi. Javlon shu zahoti tarozi toshi bilan Davronning boshiga urib, uni o‘ldirdi; ekspertiza u birdan yuz bergan kuchli hissiy portlash holatida bo‘lganini tasdiqladi. Qilmish qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "Kuchli ruhiy hayajonlanishda qasddan o‘ldirish",
+    "Bezorilik oqibatida sodir etilgan qasddan o‘ldirish",
+    "Ehtiyotsizlikdan odam o‘limiga sabab bo‘lish",
+    "Zaruriy mudofaa chegarasidan chiqib o‘ldirish"
+   ],
+   "c": 0,
+   "e": "Jabrlanuvchining og‘ir haqoratiga javoban birdan yuzaga kelgan hissiy holat qasddan o‘ldirishni imtiyozli tarkibga o‘tkazadi; tajovuz bo‘lmagani uchun mudofaa haqida gap bo‘lmaydi.",
+   "asos": "JK 98-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-14",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, Maxsus qism moddasida muayyan maqsad tarkib belgisi sifatida ko‘rsatilgan bo‘lsa, bu jinoyat qanday ayb bilan sodir etilishi mumkin?",
+   "o": [
+    "Egri qasd bilan ham",
+    "To‘g‘ri qasd bilan",
+    "Qasdning 2 turi bilan",
+    "Ehtiyotsizlik bilan ham"
+   ],
+   "c": 1,
+   "e": "Oqibatni istamagan shaxs unga erishishni o‘z oldiga vazifa qilib qo‘ya olmaydi, shu sababli maqsad belgisi qasdning faqat bir turiga mos keladi.",
+   "asos": "JK 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-15",
+   "tur": "test",
+   "q": "Xolmatov Islom yolg‘iz yashovchi keksa qo‘shnisi Nurmatova Hojarning uy-joyini soxta vasiyatnoma orqali egallab olish uchun uni o‘ldirdi. Qilmish qasddan odam o‘ldirishning qaysi turi sifatida kvalifikatsiya qilinadi?",
+   "o": [
+    "Bezorilik oqibatida qasddan odam o‘ldirish",
+    "Diniy taassublar zamirida odam o‘ldirish",
+    "Tamagirlik niyatida qasddan odam o‘ldirish",
+    "Og‘irlashtiruvchi holatsiz qasddan o‘ldirish"
+   ],
+   "c": 2,
+   "e": "Turar joyga yoki boshqa mulkiy huquqqa ega bo‘lish uchun moddiy naf ko‘rishni ko‘zlab sodir etilgan qotillik g‘arazli sabab bilan og‘irlashtirilgan hisoblanadi.",
+   "asos": "JK 97-modda 2-qism «i» band; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 14-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-16",
+   "tur": "test",
+   "q": "Mushtlashuv chog‘ida Po‘latov Anvar raqibining qanday shikast olishini aniq o‘ylamay, uning boshi va tanasiga bir necha marta urdi. Ekspertiza o‘rtacha og‘ir shikast deb topdi. Ma’ruzadagi qoidaga ko‘ra qilmish qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "Og‘ir shikastga suiqasd sifatida",
+    "Eng yengil mumkin oqibat bo‘yicha",
+    "Odam o‘ldirishga suiqasd sifatida",
+    "Amalda yuz bergan oqibat bo‘yicha"
+   ],
+   "c": 3,
+   "e": "Oqibatning og‘irligi oldindan aniq tasavvur qilinmagan qasdda shaxs qasdi har qanday shikastni qamrab olgan bo‘ladi, shuning uchun javobgarlik real natijaga qarab belgilanadi.",
+   "asos": "JK 21-modda 3-qism; JK 105-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-17",
+   "tur": "test",
+   "q": "Ma’ruzadagi tasnifga ko‘ra, shaxs jabrlanuvchining o‘limi yoki og‘ir shikast olishiga bir xilda rozi bo‘lgan qasd qanday ataladi?",
+   "o": [
+    "Muqobil qasd",
+    "Aniqlangan qasd",
+    "Affektli qasd",
+    "Murakkab ayb"
+   ],
+   "c": 0,
+   "e": "Bunda shaxs bir nechta aniq oqibatdan istalgan birining yuz berishini bir xilda qabul qiladi; bu oqibat aniq tasavvur qilinmagan qasdning bir ko‘rinishidir.",
+   "asos": "JK 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-18",
+   "tur": "test",
+   "q": "Bekmurodov Elyor tunda qo‘shnisining uyiga ruxsatsiz kirib, pul o‘g‘irladi. U uy-joyga kirib qilingan o‘g‘irlik oddiy o‘g‘irlikdan og‘irroq jazolanishini bilmagan edi. Ma’ruzaga ko‘ra bu yanglishish kvalifikatsiyaga qanday ta’sir qiladi?",
+   "o": [
+    "Ta’sir qiladi: og‘irlashtiruvchi belgi aybga kirmaydi",
+    "Ta’sir qilmaydi: huquqiy baho qonundan kelib chiqadi",
+    "Ta’sir qiladi: qilmish oddiy o‘g‘irlik deb baholanadi",
+    "Ta’sir qilmaydi, lekin jazo eng kam miqdorda bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Elyor uyga ruxsatsiz kirayotganini, ya’ni faktik holatni anglagan; shu holatning qonunda qanday baholanishi haqidagi yanglishish aybni ham, kvalifikatsiyani ham o‘zgartirmaydi.",
+   "asos": "JK 169-modda 2-qism «g» band; JK 21-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-19",
+   "tur": "test",
+   "q": "Qodirov Jamshid Mirzayev Ilhomga qarata o‘q uzdi, ammo qo‘li titrab, o‘q yonida turgan Sodiqova Nargizaga tegdi va u halok bo‘ldi; Ilhom jarohat olmadi. Nargizaning o‘limiga nisbatan Jamshidning ehtiyotsizligi aniqlangan. Ma’ruzaga ko‘ra qilmish qanday baholanadi?",
+   "o": [
+    "Nargizani qasddan o‘ldirish, tamom bo‘lgan jinoyat",
+    "Ilhomga suiqasd, Nargiza o‘limi uchun javob yo‘q",
+    "Ilhomga suiqasd va Nargizani ehtiyotsiz o‘ldirish",
+    "2 shaxsni qasddan o‘ldirishga suiqasd qilish"
+   ],
+   "c": 2,
+   "e": "Bunda aybdor adashmaydi, uning harakati tashqi sabab bilan nishondan og‘adi: ko‘zlangan shaxsga nisbatan qasd ro‘yobga chiqmagan, tasodifiy jabrlanuvchiga esa zarar ehtiyotsizlik bilan yetkazilgan.",
+   "asos": "JK 25-modda 2-qism; JK 97-modda 1-qism; JK 102-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-20",
+   "tur": "test",
+   "q": "Tadbirkor Aliyev Temur o‘z qilmishini ma’muriy huquqbuzarlik deb hisoblagan, aslida esa u Jinoyat kodeksida jinoyat sifatida nazarda tutilgan. Temurning bu yanglishishi javobgarlikka qanday ta’sir qiladi?",
+   "o": [
+    "Javob bermaydi: qasd mavjud emas",
+    "Ehtiyotsizlik uchun javob beradi",
+    "Javob bermaydi: qilmish xavfi anglanmagan",
+    "Javob beradi: qonunni bilmaslik uzr emas"
+   ],
+   "c": 3,
+   "e": "Qasdning anglash unsuri qilmishning jamiyat uchun xavfli ekanini tushunishni talab qiladi, uning qaysi qonunda taqiqlanganini bilishni emas; huquqiy baholashdagi yanglishish aybni istisno etmaydi.",
+   "asos": "JK 21-modda 1-qism; JK 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-21",
+   "tur": "test",
+   "q": "Gaz ta’minoti chilangari Tojiyev Alisher xonadonga isitish qozonini yo‘riqnomaga to‘liq amal qilib o‘rnatdi. Qozondagi zavod nuqsoni tufayli gaz sizib, uy egasi zaharlandi; nuqsonni o‘rnatish vaqtida aniqlashning imkoni yo‘q edi. Ma’ruzaga ko‘ra beparvolikning qaysi mezoni mavjud emas?",
+   "o": [
+    "Oqibatga ko‘zi yetish imkoniyati",
+    "Oqibatga ko‘zi yetish majburiyati",
+    "Qilmishni sodir etish istagi",
+    "Oqibatning oldini olish maqsadi"
+   ],
+   "c": 0,
+   "e": "Chilangar kasbiy vazifasi bo‘yicha xavfsizlikni ta’minlashi shart edi, biroq yashirin nuqson tufayli oqibatni oldindan ko‘ra olmasdi; subyektiv mezon bo‘lmasa, ayb ham bo‘lmaydi.",
+   "asos": "JK 22-modda 3-qism; JK 24-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-22",
+   "tur": "test",
+   "q": "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirgan shaxsga jazo tayinlashda shu holat yengillashtiruvchi holat sifatida yana hisobga olinadimi?",
+   "o": [
+    "Ha, qonunda u yengillashtiruvchi deb sanalgan",
+    "Yo‘q, u tarkibning zaruriy belgisi bo‘lgani uchun",
+    "Ha, agar sud buni hukmda alohida asoslasa",
+    "Yo‘q, u jazoni og‘irlashtiruvchi holat hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Imtiyozli tarkibni hosil qilgan holat jazo tayinlashda ikkinchi marta hisobga olinmaydi, aks holda bir holat uchun 2 marta yengillik berilgan bo‘lardi.",
+   "asos": "JK 55-modda 1-qism «d» band, 3-qism; JK 98-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-23",
+   "tur": "test",
+   "q": "Jinoyat kodeksiga ko‘ra, qasdning to‘g‘ri va egri turlarga bo‘linishi qanday tarkibli jinoyatlarga xos?",
+   "o": [
+    "Qilmish sodir etilgan paytda tamom bo‘ladigan jinoyatlarga",
+    "Ikki shaklli ayb bilan sodir etiladigan jinoyatlarga",
+    "Oqibat yuz bergan paytda tamom bo‘ladigan jinoyatlarga",
+    "Ehtiyotsizlik orqasida sodir etiladigan jinoyatlarga"
+   ],
+   "c": 2,
+   "e": "Qasd turlari aybdorning oqibatlarga munosabatiga qarab farqlanadi, shu bois bu bo‘linish oqibat zaruriy belgi bo‘lgan tarkiblardagina ma’noga ega.",
+   "asos": "JK 21-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-24",
+   "tur": "test",
+   "q": "Hasanov Farhod do‘kondan o‘g‘irlik qilayotganida uni ko‘rib qolgan o‘tkinchi politsiyaga xabar berishidan qo‘rqib, uni pichoq bilan o‘ldirdi. Qilmish qasddan odam o‘ldirishning qaysi turi sifatida kvalifikatsiya qilinadi?",
+   "o": [
+    "Ta’magirlik niyatida qasddan odam o‘ldirish",
+    "Bezorilik oqibatida qasddan odam o‘ldirish",
+    "Og‘irlashtiruvchi holatsiz qasddan o‘ldirish",
+    "Boshqa jinoyatni yashirish uchun o‘ldirish"
+   ],
+   "c": 3,
+   "e": "Farhod o‘g‘irlikni fosh bo‘lishdan saqlash uchun guvohni o‘ldirgan; bu maqsad qotillikni og‘irlashtiradi, o‘g‘irlik esa alohida jinoyat sifatida qo‘shimcha baholanadi.",
+   "asos": "JK 97-modda 2-qism «o» band; JK 169-modda; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 19-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-25",
+   "tur": "test",
+   "q": "Jinoyat kodeksiga ko‘ra ehtiyotsizlik qanday turlarga bo‘linadi?",
+   "o": [
+    "O‘z-o‘ziga ishonish va beparvolik",
+    "Egri qasd va o‘z-o‘ziga ishonish",
+    "Beparvolik va aybsiz zarar yetkazish",
+    "To‘g‘ri va egri ehtiyotsizlik"
+   ],
+   "c": 0,
+   "e": "Ehtiyotsizlikning bir turida shaxs oqibatni oldindan ko‘radi, lekin uning oldini olishga asossiz ishonadi, ikkinchisida esa oqibatni umuman ko‘rmaydi.",
+   "asos": "JK 22-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-26",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagilardan qaysi biri aybning irodaviy unsuriga kiradi?",
+   "o": [
+    "Qilmish xavfliligini anglash",
+    "Oqibatlarga ongli yo‘l qo‘yish",
+    "Oqibatlarga ko‘zi yetishi",
+    "Oqibatlarni oldindan ko‘ra bilish"
+   ],
+   "c": 1,
+   "e": "Irodaviy unsur shaxsning istak-xohishi yo‘nalishini ko‘rsatadi; anglash va oldindan ko‘rish esa ongga, ya’ni boshqa unsurga tegishli.",
+   "asos": "JK 21-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-27",
+   "tur": "test",
+   "q": "Mahmudova Laylo 9-qavatdagi balkon panjarasiga og‘ir gul tuvagini mahkamlamay qo‘ydi. Kuchli shamolda tuvak tushib, yo‘lakdan o‘tayotgan Rajabov Sarvarning boshiga tegdi va u halok bo‘ldi. Laylo bunday oqibat haqida o‘ylamagan edi. Qilmish qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "Egri qasd bilan sodir etilgan odam o‘ldirish",
+    "Aybsiz zarar yetkazish, javob yo‘q",
+    "Ehtiyotsizlik orqasida odam o‘ldirish",
+    "Qasddan odam o‘ldirishga suiqasd"
+   ],
+   "c": 2,
+   "e": "Laylo oqibatni ko‘rmagan, ammo baland qavatda mahkamlanmagan og‘ir buyum odamlarga xavf solishini oldindan ko‘rishi shart va mumkin edi.",
+   "asos": "JK 102-modda 1-qism; JK 22-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-28",
+   "tur": "test",
+   "q": "Ibodullayev Shavkat Sattorova Ra’noni homilador deb yanglish taxmin qilib, uni qasddan o‘ldirdi; aslida Ra’no homilador emas edi. Boshqa og‘irlashtiruvchi holatlar yo‘q. Oliy sud Plenumi tushuntirishiga ko‘ra qilmish qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "Homilador ayolni qasddan o‘ldirish",
+    "Homilador ayolni o‘ldirishga suiqasd",
+    "Ojiz ahvoldagi shaxsni qasddan o‘ldirish",
+    "Qasddan odam o‘ldirish, 1-qism bo‘yicha"
+   ],
+   "c": 3,
+   "e": "Homiladorlik faktik mavjud bo‘lmagani uchun malakalovchi belgi obyektiv jihatdan yo‘q; Plenum bunday xatoda qilmishni oddiy qasddan odam o‘ldirish deb baholashni ko‘rsatgan.",
+   "asos": "JK 97-modda 1-qism; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 7-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-29",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, egri qasdda shaxs oqibatlarning yuz berishini qanday darajada oldindan ko‘radi?",
+   "o": [
+    "Real imkoniyat sifatida",
+    "Muqarrar natija sifatida",
+    "Mavhum ehtimol sifatida",
+    "Umuman oldindan ko‘rmaydi"
+   ],
+   "c": 0,
+   "e": "Muqarrar oqibatni ko‘rgan shaxs uni istamadi deyish mumkin emas, mavhum ko‘rish esa ehtiyotsizlikka xos; bu qasd turi aniq vaziyatdagi haqiqiy xavfni ko‘rishni nazarda tutadi.",
+   "asos": "JK 21-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-30",
+   "tur": "test",
+   "q": "Shukurov Elbek raqibini o‘ldirish niyatida uning ko‘kragiga pichoq bilan 2 marta urdi. Jabrlanuvchi og‘ir shikastdan 5 kundan so‘ng kasalxonada vafot etdi. Qilmish qanday baholanadi?",
+   "o": [
+    "Og‘ir shikast: o‘lim ehtiyotsizlikdan kelgan",
+    "Odam o‘ldirish: qasd o‘limga qaratilgan",
+    "Ehtiyotsizlik: o‘lim kasalxonada yuz bergan",
+    "Og‘ir shikast va o‘ldirishga suiqasd majmui"
+   ],
+   "c": 1,
+   "e": "Elbekning qasdi bevosita hayotdan mahrum qilishga yo‘naltirilgan; o‘limning keyinroq yuz berishi va shikastning og‘ir deb topilishi bu qasdni o‘zgartirmaydi.",
+   "asos": "JK 97-modda 1-qism; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 4-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-31",
+   "tur": "test",
+   "q": "Xudoyberdiyev Oybek do‘sti Ne’matov Ravshan uni to‘yda haqorat qilganidan 1 hafta o‘tib, puxta reja tuzdi va pistirmada kutib turib uni o‘ldirdi. Qilmishga JK 98-moddasi qo‘llanadimi?",
+   "o": [
+    "Qo‘llanadi: qilmishga haqorat sabab bo‘lgan",
+    "Qo‘llanadi: haqorat juda og‘ir bo‘lgan",
+    "Qo‘llanmaydi: hayajon to‘satdan yuzaga kelmagan",
+    "Qo‘llanmaydi: haqorat g‘ayriqonuniy harakat emas"
+   ],
+   "c": 2,
+   "e": "Imtiyozli tarkib jabrlanuvchining harakati keltirib chiqargan va birdan paydo bo‘lgan hissiy holatni talab qiladi; oldindan o‘ylangan qasd bilan sodir etilgan qotillik umumiy qoidalar bo‘yicha baholanadi.",
+   "asos": "JK 98-modda; JK 97-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-32",
+   "tur": "test",
+   "q": "Abdurahmonov Ulug‘bek Karimov Doniyorni daryoda cho‘ktirib o‘ldirish uchun ko‘prikdan itarib yubordi. Doniyor suvga yetmasdan ko‘prik ustuniga urilib, shu zahoti halok bo‘ldi. Ma’ruzaga ko‘ra qilmish qanday baholanadi?",
+   "o": [
+    "O‘ldirishga suiqasd va ehtiyotsiz o‘lim",
+    "Ehtiyotsizlikdan o‘lim, chunki usul o‘zgargan",
+    "Qasddan odam o‘ldirishga suiqasd",
+    "Qasddan odam o‘ldirish (tamom bo‘lgan)"
+   ],
+   "c": 3,
+   "e": "O‘lim aybdor tasavvur qilganidan boshqacha yo‘l bilan kelgan, ammo u qasd qamrab olgan natijadir; sababiy bog‘lanishdagi bunday yanglishish kvalifikatsiyaga ta’sir qilmaydi.",
+   "asos": "JK 97-modda 1-qism; JK 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-33",
+   "tur": "test",
+   "q": "Tergovda Ibragimov Nodir Xalilov Sanjarni o‘ldirmoqchi bo‘lmaganini aytdi. U Sanjarning bo‘yniga pichoq bilan 3 marta urgan va yordam ko‘rsatmay ketgan. Plenumga ko‘ra ayb shaklini aniqlashda nimaga tayaniladi?",
+   "o": [
+    "Usul, qurol, jarohat joyi va keyingi xulqiga",
+    "Ayblanuvchining niyati haqidagi o‘z bayonotiga",
+    "Jabrlanuvchi vafot etgunga qadar o‘tgan vaqtga",
+    "Jabrlanuvchi qarindoshlarining tushuntirishiga"
+   ],
+   "c": 0,
+   "e": "Ayb shakli qilmishning barcha holatlari majmuidan aniqlanadi; ayblanuvchining bayonoti boshqa dalillar bilan solishtirilmasdan hal qiluvchi bo‘la olmaydi.",
+   "asos": "Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 4-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-34",
+   "tur": "test",
+   "q": "Fermer Mo‘minov Otabek chekka dalaga zaharli kimyoviy dori sepdi va «bu yerga hech kim kelmaydi» deb, yo‘riqnomada talab etilgan ogohlantirish belgilarini qo‘ymadi. Dala chetida qo‘y boqqan cho‘pon Eshmatov Qahramon zaharlanib, og‘ir shikast oldi. Ma’ruzaga ko‘ra Otabekning aybi qanday?",
+   "o": [
+    "Egri qasd, chunki belgilarni ongli qo‘ymagan",
+    "O‘z-o‘ziga ishonish shaklidagi ehtiyotsizlik",
+    "Beparvolik, chunki odamni ko‘rmagan",
+    "Aybsiz zarar, chunki dala chekka bo‘lgan"
+   ],
+   "c": 1,
+   "e": "Otabek xavfni bilgan, ehtiyot choralarini ongli ravishda ko‘rmagan, lekin oqibat bo‘lmasligiga dalaning chekkaligi kabi real, biroq yetarli bo‘lmagan omilga tayanib umid qilgan.",
+   "asos": "JK 22-modda 2-qism; JK 111-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-35",
+   "tur": "test",
+   "q": "Oliy sud Plenumiga ko‘ra, qasddan odam o‘ldirishga oid har bir ish bo‘yicha qaysi holatlar albatta aniqlanishi kerak?",
+   "o": [
+    "Aybdorning sudlanganligi va oilaviy ahvoli",
+    "Jabrlanuvchining kasbi va ijtimoiy mavqei",
+    "Ayb shakli, sababi, maqsadi va usuli",
+    "Hodisa sodir bo‘lgan joy va guvohlar soni"
+   ],
+   "c": 2,
+   "e": "Bu holatlar qilmishni to‘g‘ri huquqiy baholash va adolatli jazo tayinlash uchun zarur, ular subyektiv tomonning ham majburiy, ham qo‘shimcha belgilarini qamrab oladi.",
+   "asos": "Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-36",
+   "tur": "tf",
+   "q": "Plenum tushuntirishiga ko‘ra, tamagirlik niyatida sodir etilgan qasddan odam o‘ldirish bir vaqtning o‘zida boshqa jinoyatni yashirish maqsadidagi qotillik bandi bilan ham kvalifikatsiya qilinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Yashirish maqsadidagi band boshqa sabab va maqsadni nazarda tutuvchi bandlar bilan birga qo‘llanmaydi: qotillikning yetakchi sababi bitta deb baholanadi.",
+   "asos": "JK 97-modda 2-qism «i», «o» bandlar; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 19-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-37",
+   "tur": "tf",
+   "q": "Ehtiyotsizlik orqasida sodir etilgan jinoyat og‘ir jinoyat deb topilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Og‘ir va o‘ta og‘ir toifalar qonunda qasddan sodir etilgan qilmishlar uchungina belgilangan; ehtiyotsizlik jinoyati ko‘pi bilan uncha og‘ir bo‘lmagan toifaga kiradi.",
+   "asos": "JK 15-modda 2–5-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-38",
+   "tur": "tf",
+   "q": "Jinoyat kodeksiga ko‘ra ijtimoiy xavfli qilmishni ehtiyotsizlik orqasida sodir etgan shaxs ham jinoyat sodir etilishida aybdor deb topilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun aybning 2 shaklini tan oladi va ulardan har biri jinoiy javobgarlik uchun asos bo‘la oladi.",
+   "asos": "JK 20-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-39",
+   "tur": "tf",
+   "q": "Jinoyat kodeksiga ko‘ra ehtiyotsizlik orqasida sodir etiladigan jinoyatga suiqasd qilish mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tayyorgarlik va suiqasd tushunchalari qonunda qasddan qilinadigan jinoyatga nisbatan berilgan: oqibatni ko‘zlamagan shaxs unga erishish yo‘lida harakatni boshlay olmaydi.",
+   "asos": "JK 25-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-40",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, jinoyatning sababi (motiv) ehtiyotsizlik orqasida sodir etilgan jinoyatlarda ham uchraydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ehtiyotsizlik jinoyatlarida ham xulq-atvor muayyan turtkilar (shoshilish, ishni tezroq tugatish istagi) bilan belgilanadi, faqat ular oqibatga emas, qilmishning o‘ziga qaratilgan bo‘ladi.",
+   "asos": "JK 22-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-41",
+   "tur": "yoz",
+   "q": "Jinoyat huquqi nazariyasida aybsiz holda zarar yetkazish lotincha «tasodif» ma’nosidagi qaysi atama bilan ataladi? Bitta so‘z yozing.",
+   "w": "kazus",
+   "len": 5,
+   "e": "Atama shaxsda na qasd, na ehtiyotsizlik bo‘lmagan, shu sababli jinoiy javobgarlik istisno etiladigan holatni bildiradi.",
+   "asos": "JK 24-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-42",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, javobgarlikni istisno qilmaydigan kuchli ruhiy hayajonlanish fiziologik ___ deb ham ataladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "affekt",
+   "len": 6,
+   "e": "Bu qisqa muddatli, portlash xarakteridagi hissiy holat bo‘lib, uning patologik turi aqli norasolikka olib keladi va javobgarlikni istisno etadi.",
+   "asos": "JK 98-modda; JK 18-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-43",
+   "tur": "yoz",
+   "q": "Shaxs o‘z qilmishini jinoyat deb hisoblasa-yu, aslida u Jinoyat kodeksida nazarda tutilmagan bo‘lsa, bunday holat ma’ruzada ___ jinoyat deyiladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "xayoliy",
+   "len": 7,
+   "e": "Qilmishning jinoiyligi faqat qonun bilan belgilanadi, shu bois shaxsning noto‘g‘ri tasavvuri tarkib yo‘q joyda javobgarlik keltirib chiqarmaydi.",
+   "asos": "JK 4-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-44",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, motiv, maqsad va emotsional holat subyektiv tomonning ___ belgilari hisoblanadi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "fakultativ",
+   "len": 10,
+   "e": "Bu belgilar har bir tarkibda talab etilmaydi, ammo qonun ko‘rsatgan joyda zaruriy yoki malakalovchi belgiga aylanadi va jazo tayinlashda hisobga olinadi.",
+   "asos": "JK 55-modda; JK 56-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-45",
+   "tur": "sl",
+   "q": "Ehtiyotsizlik orqasida 1 kishini o‘ldirish uchun ozodlikdan mahrum qilishning eng ko‘p muddati necha yil?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Sanksiyada axloq tuzatish ishlari va ozodlikni cheklash ham bor; eng og‘ir jazo 3 yillik chegara bilan cheklangan.",
+   "asos": "JK 102-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-46",
+   "tur": "sl",
+   "q": "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish uchun ozodlikdan mahrum qilishning eng ko‘p muddati necha yil?",
+   "v": 5,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Imtiyozli tarkib uchun sanksiya oddiy qasddan odam o‘ldirishdagidan bir necha baravar yengil belgilangan.",
+   "asos": "JK 98-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-47",
+   "tur": "sl",
+   "q": "Qasddan sodir etilgan jinoyat ijtimoiy xavfi katta bo‘lmagan toifaga kirishi uchun ozodlikdan mahrum qilish ko‘pi bilan necha yil bo‘lishi kerak?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Qasddan sodir etilgan jinoyatlar uchun eng yengil toifa chegarasi ehtiyotsizlik jinoyatlarinikidan kichikroq qo‘yilgan.",
+   "asos": "JK 15-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-48",
+   "tur": "tr",
+   "q": "Qasddan sodir etilgan jinoyatlar toifalarini qonunda nazarda tutilgan jazo og‘irligi ortib borish tartibida joylashtiring.",
+   "o": [
+    "Ijtimoiy xavfi katta bo‘lmagan jinoyatlar",
+    "Uncha og‘ir bo‘lmagan jinoyatlar",
+    "Og‘ir jinoyatlar",
+    "O‘ta og‘ir jinoyatlar"
+   ],
+   "e": "Toifalar ozodlikdan mahrum qilish muddatining yuqori chegarasi oshib borishiga qarab ajratiladi.",
+   "asos": "JK 15-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-05-49",
+   "tur": "tr",
+   "q": "Ayb turlarini shaxsning oqibatni oldindan ko‘ra bilish darajasi kamayib borish tartibida joylashtiring.",
+   "o": [
+    "To‘g‘ri qasd",
+    "Egri qasd",
+    "O‘z-o‘ziga ishonish",
+    "Beparvolik"
+   ],
+   "e": "Oldindan ko‘ra bilish qasddan ehtiyotsizlik tomon susayib boradi: birinchi turda u eng to‘liq, oxirgisida esa umuman mavjud bo‘lmaydi.",
+   "asos": "JK 21-modda 3-qism, 4-qism; JK 22-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-05-50",
+   "tur": "tr",
+   "q": "Murakkab aybli jinoyatning tuzilishini voqealar ketma-ketligi bo‘yicha joylashtiring.",
+   "o": [
+    "Shaxs qasddan jinoiy qilmish sodir etadi",
+    "Qasd qamrab olgan asosiy oqibat yuz beradi",
+    "Ehtiyotsizlik bilan qo‘shimcha og‘ir oqibat yuz beradi",
+    "Qilmish Maxsus qismning bitta moddasi bilan baholanadi"
+   ],
+   "e": "Asosiy qilmish va unga nisbatan qasd birlamchi, qo‘shimcha oqibat esa undan kelib chiqadi; qonun ularni yagona tarkibga birlashtirgani uchun jinoyatlar majmui yuzaga kelmaydi.",
+   "asos": "JK 23-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "jh1-05-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Yuk avtomobili haydovchisi Choriyev Bobur tunda qishloq yo‘lida ruxsat etilgan tezlikda, chiroqlari yoqilgan holda ketayotgan edi. Yo‘l chetidagi ariq bo‘yida qorong‘ida yotgan, qattiq mast holdagi Toshpo‘latov Ikrom kutilmaganda g‘ildirak ostiga dumalab tushdi. Bobur tormoz berdi, ammo Ikrom olgan jarohatlardan voqea joyida vafot etdi. Avtotexnik ekspertiza avtomobil soz bo‘lganini va haydovchida to‘qnashuvning oldini olish texnik imkoniyati bo‘lmaganini aniqladi. Bobur yo‘l harakati qoidalarining birortasini buzmagan, alkogol ham iste’mol qilmagan.",
+   "savollar": [
+    "Boburning qilmishida ayb mavjudmi?",
+    "Bobur jinoiy javobgarlikka tortiladimi?"
+   ],
+   "irac": {
+    "muammo": "Haydovchi qoidalarni buzmagan va oqibatni oldini olish imkoni bo‘lmagan holda yuz bergan o‘lim uchun uning qilmishida qasd yoki ehtiyotsizlik bormi?",
+    "norma": "JK 20-moddasiga ko‘ra shaxs qasddan yoki ehtiyotsizlik orqasida sodir etgan qilmishi uchungina aybdor deb topiladi. JK 22-moddasining 3-qismiga ko‘ra beparvolik shaxs oqibatga ko‘zi yetmagan, lekin ko‘zi yetishi lozim va mumkin bo‘lgan holatdir. JK 24-moddasiga ko‘ra shaxs oqibatga ko‘zi yetmagan va ishning holatlariga ko‘ra ko‘zi yetishi mumkin va lozim ham bo‘lmagan bo‘lsa, qilmish aybsiz holda sodir etilgan deb topiladi.",
+    "tahlil": "Bobur o‘limni istamagan va unga yo‘l qo‘ymagan, demak qasd yo‘q. U jabrlanuvchini oldindan ko‘rmagan; tezlik, chiroqlar va texnik holat bo‘yicha barcha talablarni bajargani sababli undan bunday holatni oldindan ko‘rish talab qilinmagan, ekspertiza esa to‘qnashuvni oldini olish imkoni bo‘lmaganini tasdiqlagan. Shu tufayli beparvolikning ham majburiyat, ham imkoniyat sharti mavjud emas. Jabrlanuvchining mast holda yo‘lga dumalab tushishi haydovchi irodasidan tashqaridagi kutilmagan holatdir.",
+    "xulosa": "Boburning qilmishida ayb yo‘q: u JK 24-moddasiga ko‘ra aybsiz holda sodir etilgan, JK 266-moddasining 2-qismidagi tarkib ham mavjud emas. Bobur jinoiy javobgarlikka tortilmaydi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ayb mavjudligi masalasi to‘g‘ri qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "JK 20, 22 va 24-moddalar ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Qasd va beparvolik shartlari faktlar bilan birma-bir tekshirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "JK 20-modda; JK 22-modda 3-qism; JK 24-modda; JK 266-modda 2-qism"
+  },
+  {
+   "id": "jh1-05-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Xolmirzayev Botir qo‘shni qishloqdagi raqibi Nazarov Shohruhdan yer bo‘yicha nizo tufayli o‘ch olishga ahd qildi. U tunda Shohruhning hovlisiga kirib, avtomobilning tormoz shlangini kesib qo‘ydi. Botir Shohruh har kuni ertalab shu mashinada yolg‘iz o‘zi tik tog‘ yo‘li orqali ishga tushishini yaxshi bilardi. Keyin do‘stlariga «o‘ldirish niyatim yo‘q, bir qo‘rqib qolsin, nima bo‘lsa ham o‘zidan ko‘rsin» degan. Ertasi kuni tormozi ishlamagan mashina qiyalikda jarlikka qulab tushdi va Shohruh halok bo‘ldi. Tergovda Botir o‘limni istamaganini ta’kidladi.",
+   "savollar": [
+    "Botirning Shohruh o‘limiga nisbatan aybi qaysi shaklda?",
+    "Qilmish qanday kvalifikatsiya qilinadi?"
+   ],
+   "irac": {
+    "muammo": "O‘limni maqsad qilmagan, lekin tormozni ishdan chiqargan shaxsning jabrlanuvchi o‘limiga munosabati qasdmi yoki ehtiyotsizlikmi va qilmish qaysi modda bilan baholanadi?",
+    "norma": "JK 21-moddasining 4-qismiga ko‘ra shaxs qilmishining ijtimoiy xavfli xususiyatini anglagan, oqibatlariga ko‘zi yetgan va ularning yuz berishiga ongli ravishda yo‘l qo‘ygan bo‘lsa, jinoyat egri qasddan sodir etilgan deb topiladi. JK 22-moddasining 2-qismiga ko‘ra o‘z-o‘ziga ishonishda shaxs oqibatlar kelib chiqmasligiga asossiz umid qiladi. Plenumning 13-son qarori 2-bandiga ko‘ra qasddan odam o‘ldirish egri qasd bilan ham sodir etilishi mumkin; 4-bandga ko‘ra qasd yo‘nalishi qilmishning barcha holatlaridan aniqlanadi.",
+    "tahlil": "Botir tormoz tizimini ataylab ishdan chiqargan, haydovchi yolg‘iz o‘zi tik tog‘ yo‘lidan yurishini bilgan, shu sababli halokat va o‘lim real yuz berishini oldindan ko‘rgan. U o‘limni maqsad qilmagan, ammo uning oldini olish uchun hech qanday chora ko‘rmagan va «nima bo‘lsa ham o‘zidan ko‘rsin» degan so‘zlari oqibatga befarq munosabatni ko‘rsatadi. Uning umidi biror real omilga tayanmagan, demak o‘z-o‘ziga ishonish haqida gap bo‘lishi mumkin emas. Ayblanuvchining o‘limni istamagani haqidagi bayonoti obyektiv holatlar bilan rad etiladi.",
+    "xulosa": "Botirning o‘limga nisbatan aybi egri qasd shaklida. Qilmish og‘irlashtiruvchi holatlarsiz qasddan odam o‘ldirish sifatida JK 97-moddasining 1-qismi bilan kvalifikatsiya qilinadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Egri qasd va o‘z-o‘ziga ishonishni chegaralash masalasi ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "JK 21, 22-moddalar va Plenum talqini ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Anglash, oldindan ko‘rish va irodaviy munosabat faktlar bilan asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ayb shakli va kvalifikatsiya aniq ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "JK 21-modda 4-qism; JK 22-modda 2-qism; JK 97-modda 1-qism; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 2, 4-bandlar"
+  },
+  {
+   "id": "jh1-05-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Sattorov Abror qarzini qaytarmagan Umarov Zafarni «jazolash» uchun uni bog‘ga chaqirdi. U Zafarning oyoqlari va beliga beysbol tayog‘i bilan 6 marta urdi, boshiga urmaslikka harakat qildi. Zafar yiqilganidan so‘ng Abror «endi qarzni unutmaysan» deb, tez yordam chaqirdi va voqea joyidan ketdi. Sud-tibbiy ekspertiza buyrak shikastlanishini hayot uchun xavfli og‘ir shikast deb topdi; Zafar 3 kundan so‘ng shu shikastning asorati tufayli vafot etdi. Abror tergovda o‘lim haqida o‘ylamaganini aytdi. Prokuror qilmishni qasddan odam o‘ldirish deb hisoblamoqda, himoyachi esa o‘lim ehtiyotsizlik oqibati, deb JK 102-moddasini qo‘llashni so‘ramoqda.",
+   "savollar": [
+    "Abrorning qasdi nimaga qaratilgan va o‘limga munosabati qanday?",
+    "Qilmish qanday kvalifikatsiya qilinadi?",
+    "Prokuror va himoyachining pozitsiyalari asoslimi?"
+   ],
+   "dastlabki_xulosa": "Abrorning qasdi og‘ir shikast yetkazishga qaratilgan, o‘limga nisbatan aybi ehtiyotsizlik shaklida; qilmish murakkab aybli jinoyat sifatida bitta modda bilan baholanadi, har 2 tomonning pozitsiyasi ham asossiz.",
+   "irac": {
+    "muammo": "Og‘ir shikast yetkazish niyatida urilgan va keyin vafot etgan jabrlanuvchi uchun aybdor qasddan odam o‘ldirish, ehtiyotsizlikdan o‘lim keltirish yoki o‘limga sabab bo‘lgan og‘ir shikast uchun javob beradimi?",
+    "norma": "JK 23-moddasiga ko‘ra qasddan jinoyat natijasida ehtiyotsizlik orqasida boshqa ijtimoiy xavfli oqibatlar yuz bergan va qonun bunday qilmish uchun kuchaytirilgan javobgarlik belgilagan bo‘lsa, jinoyat qasddan sodir etilgan deb topiladi. JK 104-moddasining 3-qismi «d» bandi jabrlanuvchining o‘limiga sabab bo‘lgan qasddan og‘ir shikastni nazarda tutadi. Plenumning 13-son qarori 4-bandi bu tarkibni qasddan odam o‘ldirishdan farqlash qoidalarini belgilaydi: qotillikda aybdor hayotdan mahrum qilishni ko‘zlaydi, og‘ir shikast o‘limga olib kelgan holda esa o‘limga nisbatan ayb ehtiyotsizlik shaklida bo‘ladi. JK 22-moddasining 3-qismi beparvolikni ta’riflaydi.",
+    "tahlil": "Abror tayoq bilan hayot uchun muhim bo‘lmagan sohalarga urgan, boshga urmaslikka harakat qilgan, zarbalarni o‘zi to‘xtatgan va tez yordam chaqirgan: bu holatlar o‘limga qaratilgan qasdni istisno qiladi, shu bois prokurorning pozitsiyasi asossiz. Shu bilan birga, tayoq bilan bir necha marta kuchli urish badanga og‘ir shikast yetishiga ongli ravishda yo‘l qo‘yishni ko‘rsatadi, demak sog‘liqqa zarar yetkazish qasdi mavjud va himoyachi talqinidagi faqat ehtiyotsizlik bilan cheklanib bo‘lmaydi. O‘limni Abror oldindan ko‘rmagan, lekin bunday zarbalar ichki a’zolarni shikastlab, o‘limga olib kelishi mumkinligini ko‘rishi shart va mumkin edi; demak, o‘limga nisbatan beparvolik bor. Ikkala oqibat qonunda yagona tarkibga birlashtirilgani uchun jinoyatlar majmui yuzaga kelmaydi.",
+    "xulosa": "Qilmish jabrlanuvchining o‘limiga sabab bo‘lgan qasddan badanga og‘ir shikast yetkazish sifatida JK 104-moddasining 3-qismi «d» bandi bilan kvalifikatsiya qilinadi va JK 23-moddasiga ko‘ra qasddan sodir etilgan jinoyat hisoblanadi. JK 97 va 102-moddalari qo‘llanmaydi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Qisqa dastlabki javob berilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "3 ta mumkin bo‘lgan kvalifikatsiya o‘rtasidagi tanlov ajratilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "JK 23, 104-moddalar va Plenumning 4-bandi ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Qasd yo‘nalishi, o‘limga munosabat va 2 pozitsiya faktlar bilan baholangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "3 savolga yakuniy javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "JK 23-modda; JK 22-modda 3-qism; JK 104-modda 3-qism «d» band; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 4-band"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Jinoyatning subyektiv tomoni",
+   "tarif": "Shaxsning o‘zi sodir etayotgan ijtimoiy xavfli qilmish va uning oqibatlariga ichki, psixik munosabatini ifodalovchi jinoyat tarkibi unsuri.",
+   "asos": "JK 20-modda"
+  },
+  {
+   "atama": "Ayb",
+   "tarif": "Shaxsning o‘z ijtimoiy xavfli qilmishi va uning oqibatlariga bo‘lgan, qonunda belgilangan shakllardan birida ifodalangan psixik munosabati.",
+   "asos": "JK 20-modda"
+  },
+  {
+   "atama": "To‘g‘ri qasd",
+   "tarif": "Shaxs qilmish xavfliligini anglab, ijtimoiy xavfli oqibatlarga ko‘zi yetib, ularning yuz berishini istagan qasd turi.",
+   "asos": "JK 21-modda 3-qism"
+  },
+  {
+   "atama": "Egri qasd",
+   "tarif": "Shaxs qilmish xavfliligini anglab, oqibatlarga ko‘zi yetib, ularni istamasa-da, yuz berishiga ongli ravishda yo‘l qo‘ygan qasd turi.",
+   "asos": "JK 21-modda 4-qism"
+  },
+  {
+   "atama": "O‘z-o‘ziga ishonish",
+   "tarif": "Shaxs xulq-atvori xavfli oqibat keltirishi mumkinligini oldindan ko‘ra turib, ehtiyot choralarini ko‘rmay, oqibat bo‘lmasligiga asossiz umid qilgan ehtiyotsizlik turi.",
+   "asos": "JK 22-modda 2-qism"
+  },
+  {
+   "atama": "Beparvolik",
+   "tarif": "Shaxs xavfli oqibatlarga ko‘zi yetmagan, ammo ularni oldindan ko‘rishi shart bo‘lgan va bunga imkoni bor bo‘lgan ehtiyotsizlik turi.",
+   "asos": "JK 22-modda 3-qism"
+  },
+  {
+   "atama": "Murakkab aybli jinoyat",
+   "tarif": "Qasddan sodir etilgan jinoyat natijasida ehtiyotsizlik orqasida qo‘shimcha, og‘irroq oqibat kelib chiqqan jinoyat.",
+   "asos": "JK 23-modda"
+  },
+  {
+   "atama": "Aybsiz holda zarar yetkazish",
+   "tarif": "Shaxs qilmish xavfliligini yoki oqibatini anglamagan va ish holatlariga ko‘ra anglashi shart ham, mumkin ham bo‘lmagan holat; jinoiy javobgarlik yo‘q.",
+   "asos": "JK 24-modda"
+  },
+  {
+   "atama": "Irodaviy unsur",
+   "tarif": "Aybning shaxs ongidagi tasavvurga faol munosabatini, ya’ni uning istak-xohishi yo‘nalishini ifodalovchi qirrasi.",
+   "asos": "JK 21-modda; JK 22-modda"
+  },
+  {
+   "atama": "Aniqlanmagan qasd",
+   "tarif": "Shaxs zarar yetishini anglaydi, lekin uning aniq og‘irlik darajasini oldindan tasavvur qilmaydi.",
+   "asos": "JK 21-modda 3-qism"
+  },
+  {
+   "atama": "Oldindan o‘ylangan qasd",
+   "tarif": "Niyat paydo bo‘lishi va amalga oshirilishi orasida vaqt o‘tib, shaxs reja tuzgan, vosita va sherik tayyorlagan qasd.",
+   "asos": "JK 21-modda"
+  },
+  {
+   "atama": "Jinoyatning sababi",
+   "tarif": "Shaxsni jinoyat sodir etishga undagan, ongi tomonidan anglangan ichki turtki, ehtiyoj yoki qiziqish.",
+   "asos": "JK 56-modda 1-qism «k» band"
+  },
+  {
+   "atama": "Jinoyatning maqsadi",
+   "tarif": "Shaxs jinoyat sodir etish orqali erishmoqchi bo‘lgan natijaning ongidagi oldindan tasavvur qilingan obrazi.",
+   "asos": "JK 97-modda 2-qism «n», «o» bandlar"
+  },
+  {
+   "atama": "Kuchli ruhiy hayajonlanish",
+   "tarif": "Ong torayishi va o‘z harakatlarini nazorat qilish qobiliyatining keskin pasayishi bilan kechadigan qisqa muddatli, portlash xarakteridagi hissiy holat.",
+   "asos": "JK 98-modda; JK 106-modda"
+  },
+  {
+   "atama": "Yuridik xato",
+   "tarif": "Shaxsning o‘z qilmishining jinoiyligi, kvalifikatsiyasi yoki jazosi haqidagi noto‘g‘ri tasavvuri.",
+   "asos": "JK 4-modda"
+  },
+  {
+   "atama": "Faktik xato",
+   "tarif": "Shaxsning qilmishning obyektiv belgilari: obyekt, predmet, vosita, oqibat yoki sababiy bog‘lanish haqidagi noto‘g‘ri tasavvuri.",
+   "asos": "JK 21-modda"
+  },
+  {
+   "atama": "Jabrlanuvchi shaxsidagi xato",
+   "tarif": "Aybdor tajovuz qilmoqchi bo‘lgan odamni boshqa shaxs bilan adashtirib, unga zarar yetkazishi.",
+   "asos": "JK 97-modda"
+  },
+  {
+   "atama": "Harakatning chetga og‘ishi",
+   "tarif": "Aybdor adashmagan holda, uning harakati tashqi sabab bilan ko‘zlangan nishondan og‘ib, boshqa shaxsga zarar yetkazishi.",
+   "asos": "JK 25-modda; JK 102-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "jh1-05-s1",
+   "vaziyat": "Siz sirk artisti Yo‘lchiyev Sardorning ishini ko‘ryapsiz. U pichoq otish nomerida assistent Ibrohimova Nilufarning atrofiga pichoqlar otdi; bu safar charchaganini sezsa-da, «ko‘p yillik tajribam bor» deb nomerni to‘xtatmadi. Pichoqlardan biri Nilufarning yelkasiga tegib, ekspertiza og‘ir shikast deb topdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Sardorni egri qasd bilan og‘ir shikast yetkazgan deb sudlayman",
+    "Sardorni ehtiyotsizlik orqasida og‘ir shikast uchun sudlayman",
+    "Qilmish aybsiz sodir etilgan deb Sardorni oqlayman"
+   ],
+   "c": 1,
+   "izoh": "Artist xavfni oldindan ko‘rgan, uni istamagan va o‘z mahoratiga tayanib oqibat bo‘lmasligiga asossiz umid qilgan; bu ehtiyotsizlikning o‘z-o‘ziga ishonish turidir.",
+   "asos": "JK 22-modda 2-qism; JK 111-modda 2-qism"
+  },
+  {
+   "id": "jh1-05-s2",
+   "vaziyat": "Siz Ahmedov Behruzning ishini ko‘ryapsiz. U qo‘shnisi bilan kelishib, o‘z hovlisidagi qurigan daraxtni kesgan va buni og‘ir jinoyat deb o‘ylab, prokuraturaga o‘zi kelib arz qilgan. Tekshiruvda bu harakat Jinoyat kodeksida jinoyat sifatida nazarda tutilmagani aniqlandi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Aybiga iqror bo‘lgani uchun Behruzni jinoyat uchun sudlayman",
+    "Jinoyat tarkibi yo‘qligi sababli Behruzni oqlayman",
+    "Qilmishni jinoyatga suiqasd deb baholab jazo tayinlayman"
+   ],
+   "c": 1,
+   "izoh": "Qilmishning jinoiyligi faqat qonun bilan belgilanadi; shaxsning o‘z harakatini jinoyat deb noto‘g‘ri baholashi tarkib yo‘q joyda javobgarlik keltirib chiqarmaydi.",
+   "asos": "JK 4-modda; JK 16-modda"
+  },
+  {
+   "id": "jh1-05-s3",
+   "vaziyat": "Siz jurnalist Ro‘ziyeva Malikaning ishini ko‘ryapsiz. U rasmiy idora matbuot xizmati tarqatgan xabarga tayanib, tadbirkor haqida maqola e’lon qildi; keyin xabar xato ekani ma’lum bo‘ldi. Malika ma’lumotning yolg‘onligini bilmagani tasdiqlangan. Tadbirkor tuhmat uchun jazo talab qilmoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Tadbirkorga zarar yetgani uchun tuhmat deb sudlayman",
+    "Ehtiyotsizlik orqasida tuhmat qilgan deb jazo tayinlayman",
+    "Qilmishda tuhmat tarkibi yo‘q deb Malikani oqlayman"
+   ],
+   "c": 2,
+   "izoh": "Tuhmat, shu jumladan ommaviy axborot vositasida tarqatilganda ham, uydirmani bila turib tarqatishni, ya’ni qasdni talab qiladi; qonun bu qilmishni ehtiyotsizlik shaklida jinoyat deb belgilamagan.",
+   "asos": "JK 139-modda 2-qism; JK 20-modda; JK 21-modda 1-qism"
+  },
+  {
+   "id": "jh1-05-s4",
+   "vaziyat": "Siz Norboyev Akmalning ishini ko‘ryapsiz. U janjallashgan qo‘shnisini o‘ldirish uchun tunda uning eshigi ortidan o‘q uzdi va xonada uxlab yotgan Tursunova Oydinni o‘ldirdi. Akmal Oydinning uyqudaligini bilmagani tergovda aniqlangan. Prokuror ojiz ahvoldagi shaxsni o‘ldirish bandini qo‘llashni so‘ramoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Ojiz ahvoldagi shaxsni o‘ldirish bandi bilan sudlayman",
+    "Qasddan odam o‘ldirishning 1-qismi bilan sudlayman",
+    "Ehtiyotsizlikdan o‘lim keltirgan deb sudlayman"
+   ],
+   "c": 1,
+   "izoh": "Ojiz ahvol malakalovchi belgi bo‘lishi uchun aybdor uni anglagan bo‘lishi shart; Akmal buni bilmagani sababli bu belgi uning aybiga kiritilmaydi, qasd esa o‘limga qaratilgan.",
+   "asos": "JK 97-modda 1-qism, 2-qism «v» band; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 8-band"
+  },
+  {
+   "id": "jh1-05-s5",
+   "vaziyat": "Siz Soliyev Ozodning ishini ko‘ryapsiz. Bazmda Hakimov Dilmurod Ozodni og‘ir haqorat qildi. G‘azabdan o‘zini yo‘qotgan Ozod shu zahoti yonida turgan, Dilmurodni himoya qilmoqchi bo‘lgan Mamatov G‘ayratni pichoq bilan urib o‘ldirdi; G‘ayrat Ozodga hech narsa qilmagan edi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Ozodni hayajon holatidagi qotillik moddasi bilan sudlayman",
+    "Ozodni qasddan odam o‘ldirishning 1-qismi bilan sudlayman",
+    "Ozodni ehtiyotsizlikdan o‘lim keltirgani uchun sudlayman"
+   ],
+   "c": 1,
+   "izoh": "Imtiyozli tarkib hayajon holatini aynan jabrlanuvchining g‘ayriqonuniy harakati keltirib chiqargan bo‘lishini talab qiladi; G‘ayrat hech qanday g‘ayriqonuniy harakat qilmagan.",
+   "asos": "JK 98-modda; JK 97-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "jh1-05-m1",
+   "juftlar": [
+    [
+     "Rashk tuyg‘usi",
+     "Jinoyatning sababi"
+    ],
+    [
+     "Inson a’zolarini olishni ko‘zlash",
+     "Jinoyatning maqsadi"
+    ],
+    [
+     "Haqoratdan keskin hayajonga tushish",
+     "Emotsional holat"
+    ],
+    [
+     "Qasd yoki ehtiyotsizlik",
+     "Ayb"
+    ]
+   ],
+   "asos": "JK 20-modda; JK 97-modda 2-qism «n» band; JK 98-modda; Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 5-band"
+  },
+  {
+   "id": "jh1-05-m2",
+   "juftlar": [
+    [
+     "Ayb shakllarini belgilaydi",
+     "JK 20-modda"
+    ],
+    [
+     "Formal va moddiy tarkiblarda qasdni ta’riflaydi",
+     "JK 21-modda"
+    ],
+    [
+     "Ehtiyotsizlik turlarini ta’riflaydi",
+     "JK 22-modda"
+    ],
+    [
+     "2 xil ayb birikkan jinoyatni tartibga soladi",
+     "JK 23-modda"
+    ],
+    [
+     "Ayb mavjud bo‘lmagan zarar yetkazishni belgilaydi",
+     "JK 24-modda"
+    ]
+   ],
+   "asos": "JK 20–24-moddalar"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "jh1-05-b1",
+   "matn": "Shaxs qonunda belgilangan tartibda aybi ___ ijtimoiy xavfli qilmishlari uchungina javobgar bo‘ladi.",
+   "javob": [
+    "isbotlangan"
+   ],
+   "asos": "JK 9-modda"
+  },
+  {
+   "id": "jh1-05-b2",
+   "matn": "Ushbu Kodeks moddasida jinoyat tamom bo‘lgan payt ijtimoiy xavfli qilmish ___ vaqt deb hisoblangan bo‘lib, uni sodir etgan shaxs o‘z qilmishining ijtimoiy xavflilik xususiyatini anglagan va shunday qilmishni sodir etishni istagan bo‘lsa, bunday jinoyat qasddan sodir etilgan deb topiladi.",
+   "javob": [
+    "bajarilgan"
+   ],
+   "asos": "JK 21-modda 1-qism"
+  },
+  {
+   "id": "jh1-05-b3",
+   "matn": "Agar jinoyatni sodir etgan shaxs o‘z xulq-atvori qonunda nazarda tutilgan ijtimoiy xavfli oqibatlar keltirib chiqarishi mumkinligiga ko‘zi yeta turib, ehtiyotkorlik chora-tadbirlariga ongli ravishda ___ etmagan holda bunday oqibatlar kelib chiqmasligiga asossiz ravishda umid qilgan bo‘lsa, bunday jinoyat o‘z-o‘ziga ishonish oqibatida sodir etilgan deb topiladi.",
+   "javob": [
+    "rioya"
+   ],
+   "asos": "JK 22-modda 2-qism"
+  },
+  {
+   "id": "jh1-05-b4",
+   "matn": "Agar shaxsning qasddan jinoyat sodir etishi natijasida ehtiyotsizlik orqasida boshqa ijtimoiy xavfli oqibatlar yuz bergan va shunday qilmishni qonun ___ javobgarlik bilan bog‘lagan bo‘lsa, bunday jinoyat qasddan sodir etilgan deb topiladi.",
+   "javob": [
+    "qattiqroq"
+   ],
+   "asos": "JK 23-modda"
+  },
+  {
+   "id": "jh1-05-b5",
+   "matn": "G‘arazli yoki boshqacha ___ niyatlarda jinoyat sodir etish jazoni og‘irlashtiruvchi holat deb topiladi.",
+   "javob": [
+    "past"
+   ],
+   "asos": "JK 56-modda 1-qism «k» band"
+  }
+ ]
+}

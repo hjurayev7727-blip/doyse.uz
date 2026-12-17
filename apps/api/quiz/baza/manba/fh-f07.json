@@ -1,0 +1,1237 @@
+{
+ "fan": "Fuqarolik huquqi 1",
+ "fan_kodi": "fh1",
+ "mavzu": "Fuqarolik huquqidagi muddatlar. Da’vo muddati",
+ "mavzu_id": "f07",
+ "dastur_mavzu_raqami": 7,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 116, 145-163, 187, 229, 254, 343, 344-moddalar — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/uz/docs/111189 (shuningdek oyinlar/lex/fk1.txt, rus tilida)",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 724, 999, 1001, 1030-moddalar — https://lex.uz/docs/180552 (oyinlar/lex/fk2.txt, o‘zbek kirill)",
+  "O‘zbekiston Respublikasi Oliy xo‘jalik sudi Plenumining 2015-yil 19-iyundagi 282-son \"Iqtisodiy sudlar tomonidan da’vo muddati to‘g‘risidagi fuqarolik qonunchiligi normalarini qo‘llashning ayrim masalalari to‘g‘risida\"gi qarori (Oliy sud Plenumining 2018-yil 19-maydagi 17-son, 2023-yil 20-noyabrdagi 33-son va 2024-yil 16-dekabrdagi 39-son qarorlari bilan kiritilgan o‘zgarishlar bilan) — https://lex.uz/docs/2712570. Qaror iqtisodiy sudlar uchun; umumiy sudlar uchun da’vo muddati bo‘yicha alohida Plenum qarori topilmadi, shu sababli fuqarolar ishtirokidagi savollar bevosita FK normalariga tayanadi",
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M7/A7 mavzusi; mustaqil ta’lim 7-topshirig‘i"
+ ],
+ "savollar": [
+  {
+   "id": "fh1-07-01",
+   "tur": "test",
+   "q": "FKga ko‘ra da’vo muddati deganda qanday muddat tushuniladi?",
+   "o": [
+    "Buzilgan huquqni da’vo qo‘zg‘atib himoya qilish mumkin bo‘lgan muddat",
+    "Kreditor da’vodan oldin qarzdorga pretenziya qo‘yishi lozim bo‘lgan muddat",
+    "Sud da’voni ish yuritishga olib, hal qilishi lozim bo‘lgan muddat",
+    "Qarzdor da’vo talabini ixtiyoriy bajarishi mumkin bo‘lgan muddat"
+   ],
+   "c": 0,
+   "e": "Da’vo muddati shaxs o‘zining buzilgan huquqini da’vo qo‘zg‘atish yo‘li bilan himoya qilishi mumkin bo‘lgan muddatdir. Boshqa variantlardagi muddatlar sud tartibida himoya qilish imkoniyatini emas, boshqa harakatlarni o‘lchaydi.",
+   "asos": "FK 149-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-02",
+   "tur": "test",
+   "q": "FKga ko‘ra maxsus da’vo muddatlari umumiy da’vo muddatiga nisbatan qanday bo‘lishi mumkin?",
+   "o": [
+    "Qisqartirilgan bo‘la oladi, uzaytirilgan bo‘la olmaydi",
+    "Uzaytirilgan bo‘la oladi, qisqartirilgan bo‘la olmaydi",
+    "Qisqartirilgan ham, uzaytirilgan ham bo‘la oladi",
+    "Taraflar kelishuviga ko‘ra har qanday bo‘la oladi"
+   ],
+   "c": 2,
+   "e": "Ayrim turdagi talablar uchun qonunchilikda umumiy muddatga qaraganda qisqartirilgan yoki uzaytirilgan maxsus da’vo muddatlari belgilanishi mumkin. Maxsus muddat manbai faqat qonunchilik hisoblanadi.",
+   "asos": "FK 151-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-03",
+   "tur": "test",
+   "q": "«Agro Trade» MChJ «Sharq Don» AJga mahsulotni shartnoma tuzilgan 2026-yil 10-martdan e’tiboran 10 kun ichida yetkazib berishi kerak. Yetkazib berish muddatining oxirgi kuni qaysi sana?",
+   "o": [
+    "19-mart",
+    "20-mart",
+    "21-mart",
+    "22-mart"
+   ],
+   "c": 1,
+   "e": "Vaqt davri bilan belgilangan muddat boshlanish sanasidan keyingi kundan o‘ta boshlaydi: 11-mart birinchi kun bo‘lib, 10 kunlik muddat 20-martda tugaydi.",
+   "asos": "FK 146-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-04",
+   "tur": "yoz",
+   "q": "Hukumat tomonidan majburiyatlarni bajarishni kechiktirish da’vo muddati o‘tishini to‘xtatish asoslaridan biri. FKda bu kechiktirish qanday ataladi? (bitta so‘z)",
+   "w": "moratoriy",
+   "len": 9,
+   "e": "O‘zbekiston Respublikasi Hukumati majburiyatlarni bajarishni kechiktirgani (moratoriy) da’vo muddati o‘tishini to‘xtatadi; bu holat muddatning oxirgi 6 oyida vujudga kelgan yoki davom etgan bo‘lishi kerak.",
+   "asos": "FK 156-modda 1-qism 2-band, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-05",
+   "tur": "test",
+   "q": "Ergasheva Dildora va Saidov Otabek 2026-yil 4-martda (chorshanba) shartnoma tuzib, to‘lov 2 hafta ichida amalga oshirilishini kelishdi. To‘lov muddati qaysi kuni tugaydi?",
+   "o": [
+    "17-mart",
+    "19-mart",
+    "15-mart",
+    "18-mart"
+   ],
+   "c": 3,
+   "e": "Haftalar bilan o‘lchanadigan muddat shu muddatning oxirgi haftasidagi tegishli kunda tugaydi: 4-martdan 2 hafta o‘tib, chorshanbaga to‘g‘ri keladigan 18-mart muddatning oxirgi kuni bo‘ladi.",
+   "asos": "FK 146-modda; FK 147-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-06",
+   "tur": "test",
+   "q": "Ijara shartnomasiga ko‘ra Mirzayeva Gulchehra ijara haqini «2026-yilning 2-choragi davomida» to‘lashi kerak. To‘lov muddatining oxirgi kuni qaysi sana?",
+   "o": [
+    "1-iyul",
+    "31-mart",
+    "30-iyun",
+    "30-sentabr"
+   ],
+   "c": 2,
+   "e": "Yil choragi 3 oyga teng hisoblanadi va choraklar yil boshidan sanaladi; demak 2-chorak aprel–iyun oylarini qamrab oladi va 30-iyunda tugaydi.",
+   "asos": "FK 147-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-07",
+   "tur": "test",
+   "q": "FKga ko‘ra yarim yil va yarim oy deb belgilangan muddatlarga qaysi hisoblash qoidalari qo‘llanadi?",
+   "o": [
+    "Yarim yilga oylar, yarim oyga kunlar qoidasi",
+    "Yarim yilga kunlar, yarim oyga oylar qoidasi",
+    "Ikkalasiga ham oylar bilan hisoblash qoidasi",
+    "Ikkalasiga ham kunlar bilan hisoblash qoidasi"
+   ],
+   "c": 0,
+   "e": "Yarim yil deb belgilangan muddatga oylar bilan hisoblanadigan muddat qoidalari qo‘llanadi, yarim oy esa kunlar bilan hisoblanadigan muddat deb qaraladi.",
+   "asos": "FK 147-modda 2-qism, 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-08",
+   "tur": "yoz",
+   "q": "FKga ko‘ra muddat kalendar sana yoki vaqt davri bilan, shuningdek muqarrar yuz berishi kerak bo‘lgan qanday holatni ko‘rsatish bilan ham belgilanishi mumkin? (bitta so‘z)",
+   "w": "voqea",
+   "len": 5,
+   "e": "Muddat kalendar sana, yillar, oylar, haftalar, kunlar yoki soatlar bilan o‘lchanadigan vaqt davri bilan, shuningdek muqarrar yuz berishi kerak bo‘lgan voqeani ko‘rsatish bilan belgilanadi.",
+   "asos": "FK 145-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-09",
+   "tur": "test",
+   "q": "Ijara shartnomasini uzaytirish haqidagi xabarnoma muddatning oxirgi kuni soat 23:30 da Jo‘rayev Farrux tomonidan elektron pochta orqali yuborildi. Ijaraga beruvchi uni ertasi kuni o‘qidi. Xabarnoma muddatida qilinganmi?",
+   "o": [
+    "Yo‘q: xabar oluvchi uni o‘qigan kun hisobga olinadi",
+    "Yo‘q: muddat oxirgi kuni ish vaqti tugashi bilan tamom bo‘ladi",
+    "Ha: xabarnomalar uchun muddat keyingi ish kunida tugaydi",
+    "Ha: oxirgi kun soat 24:00 gacha yuborilgan xabar muddatida"
+   ],
+   "c": 3,
+   "e": "Muddatning oxirgi kunida soat 24 ga qadar boshqa aloqa vositalari bilan yuborilgan yozma xabarlar muddatida qilingan hisoblanadi; xabarning qachon o‘qilgani ahamiyatga ega emas.",
+   "asos": "FK 148-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-10",
+   "tur": "test",
+   "q": "«Mega Stroy» MChJ va «Temir Beton» AJ pudrat shartnomasida o‘zaro talablar bo‘yicha da’vo muddati 1 yil deb kelishilgan. Nizo ko‘rilayotganda sud bu shartni qanday baholaydi?",
+   "o": [
+    "Nizoli deb, javobgar talabi bilan haqiqiy emas topadi",
+    "O‘z-o‘zidan haqiqiy emas deb, uni inobatga olmaydi",
+    "Haqiqiy deb, kelishilgan 1 yillik muddatni qo‘llaydi",
+    "Haqiqiy deb, uni tadbirkorlar o‘rtasida qo‘llaydi"
+   ],
+   "c": 1,
+   "e": "Da’vo muddatlari va ularni hisoblash tartibi taraflar kelishuvi bilan o‘zgartirilmaydi. Plenum tushuntirishiga ko‘ra bunday kelishuv o‘z-o‘zidan haqiqiy emas va sud uni inobatga olmaydi.",
+   "asos": "FK 152-modda 1-qism; FK 116-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 6-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-11",
+   "tur": "test",
+   "q": "Da’vo muddati o‘tganidan keyin berilgan da’vo arizasi bilan iqtisodiy sud qanday harakat qiladi?",
+   "o": [
+    "Uni ish yuritishga qabul qilishni rad etadi",
+    "Uni umumiy tartibda ko‘rib chiqishga qabul qiladi",
+    "Da’vo arizasini da’vogarga qaytarib beradi",
+    "Da’voni ko‘rmasdan qoldirish haqida ajrim chiqaradi"
+   ],
+   "c": 1,
+   "e": "Buzilgan huquqni himoya qilish talabi da’vo muddati o‘tganligidan qat’i nazar sudda ko‘rib chiqish uchun qabul qilinadi. Plenumga ko‘ra muddat o‘tgani arizani qabul qilishni rad etish yoki qaytarishga asos bo‘lmaydi.",
+   "asos": "FK 153-modda 1-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 7-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-12",
+   "tur": "yoz",
+   "q": "Taraflar nizoni hal qilishning qaysi tartib-taomilini amalga oshirish to‘g‘risida kelishuv tuzsa, da’vo muddatining o‘tishi to‘xtatiladi? (bitta so‘z)",
+   "w": "mediatsiya",
+   "len": 10,
+   "e": "Mediatsiya tartib-taomilini amalga oshirish to‘g‘risida kelishuv tuzilishi da’vo muddati o‘tishini to‘xtatish asoslaridan biri bo‘lib, u muddatni uzmaydi.",
+   "asos": "FK 156-modda 1-qism 6-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-13",
+   "tur": "test",
+   "q": "Iqtisodiy sudda «Sirdaryo Agro» MChJ qarz undirishni so‘radi. Javobgar «Guliston Paxta» AJ vakili da’vo muddati haqida yozma ariza bermadi, sud majlisida esa uni og‘zaki so‘radi, bu bayonnomaga yozildi. Muddat 1 yil oldin o‘tgan, uzrli sabab yo‘q. Sud qanday yo‘l tutadi?",
+   "o": [
+    "Og‘zaki so‘rovni hisobga olmay, da’voni mazmunan hal qiladi",
+    "Javobgarga yozma ariza berish uchun ishni keyinga qoldiradi",
+    "Da’vogar rozi bo‘lsagina da’vo muddatini qo‘llab, da’voni rad etadi",
+    "So‘rovni muhokama qilib, muddat o‘tgani uchun da’voni rad etadi"
+   ],
+   "c": 3,
+   "e": "Kodeksda da’vo muddatini qo‘llash haqidagi arizaning shakli belgilanmagan, Plenumga ko‘ra u og‘zaki ham berilishi mumkin va muhokama qilinib, bayonnomada aks ettiriladi. Muddat o‘tgani va uzrli sabab yo‘qligi sababli bu ariza da’voni rad etishga asos bo‘ladi.",
+   "asos": "FK 153-modda 2-qism, 3-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 8-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-14",
+   "tur": "test",
+   "q": "Iqtisodiy sudda «Oq Oltin» AJning qarz undirish haqidagi da’vosida javobgar da’vo muddati haqida ariza bermadi, ishda uchinchi shaxs sifatida ishtirok etgan bank esa muddatni qo‘llashni so‘radi. Sud qanday yo‘l tutadi?",
+   "o": [
+    "Bank arizasini hisobga olmay, da’voni mazmunan ko‘radi",
+    "Bank arizasi asosida muddat o‘tgani uchun da’voni rad etadi",
+    "Javobgardan rozilik olib, bank arizasini qanoatlantiradi",
+    "Javobgar fikri olinguncha ish yuritishni to‘xtatib turadi"
+   ],
+   "c": 0,
+   "e": "Plenumga ko‘ra da’vo muddatini qo‘llash haqida javobgar arz qilishga haqli; ishda ishtirok etuvchi boshqa shaxslar bergan bunday ariza hisobga olinmaydi.",
+   "asos": "FK 153-modda 2-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 8.2-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-15",
+   "tur": "test",
+   "q": "Birinchi instansiya sudi «Ipak Yo‘li» MChJdan qarzni undirdi. MChJ apellyatsiya shikoyatida birinchi marta da’vo muddati o‘tganini aytib, uni qo‘llashni so‘radi. Apellyatsiya sudi ishni apellyatsiya tartibida ko‘rmoqda. Ariza qanday hal qilinadi?",
+   "o": [
+    "Qanoatlantiriladi: ariza sud qaror chiqargunicha berilgan",
+    "Qanoatlantiriladi: muddat o‘tgani hujjatlar bilan tasdiqlangan",
+    "Qanoatlantirilmaydi: ariza birinchi instansiyada berilishi kerak edi",
+    "Ish birinchi instansiyaga yangidan ko‘rish uchun qaytariladi"
+   ],
+   "c": 2,
+   "e": "Plenumga ko‘ra da’vo muddatini qo‘llash haqida faqat birinchi instansiya sudi ishni yakunlovchi sud hujjatini qabul qilgunga qadar arz qilish mumkin. Apellyatsiya instansiyasida berilgan ariza qanoatlantirilmaydi, ish birinchi instansiya qoidalari bo‘yicha ko‘rilayotgan hol bundan mustasno.",
+   "asos": "FK 153-modda 2-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-16",
+   "tur": "sl",
+   "q": "FKga ko‘ra yarim oy deb belgilangan muddat necha kunga teng?",
+   "v": 15,
+   "mn": 7,
+   "mx": 31,
+   "tol": 0,
+   "e": "Yarim oy deb belgilangan muddat kunlar bilan hisoblanadigan muddat deb qaraladi va u 15 kunga teng bo‘ladi.",
+   "asos": "FK 147-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-17",
+   "tur": "test",
+   "q": "Qarz shartnomasiga ko‘ra Karimova Sevara Rahmonov Elyordan olgan qarzini 2025-yil 1-iyunda qaytarishi kerak edi, biroq qaytarmadi. Elyorning talabi bo‘yicha da’vo muddati qachondan o‘ta boshlaydi?",
+   "o": [
+    "Qarz shartnomasi imzolangan kundan keyin",
+    "Elyor Sevaraga yozma talab yuborgan kundan keyin",
+    "Qarz pullari Sevaraga topshirilgan kundan keyin",
+    "Qarzni qaytarish muddati tamom bo‘lganidan keyin"
+   ],
+   "c": 3,
+   "e": "Muayyan ijro muddatiga ega bo‘lgan majburiyatlar bo‘yicha da’vo muddati ijro muddati tamom bo‘lganidan keyin o‘ta boshlaydi. Yozma talab yuborish bu majburiyat uchun boshlanish paytini o‘zgartirmaydi.",
+   "asos": "FK 154-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-18",
+   "tur": "test",
+   "q": "Qarz «talab qilinganda» qaytarilishi shartlangan, qarzdorga talabni bajarish uchun talab olingan kundan 10 kun berilishi kelishilgan. Po‘latova Zulfiya qarzdorga talabni 1-martda topshirdi. Da’vo muddati qachondan hisoblanadi?",
+   "o": [
+    "Talab qarzdorga topshirilgan kundan keyin",
+    "10 kunlik muddat tamom bo‘lganidan keyin",
+    "Qarz shartnomasi tuzilgan kundan keyin",
+    "Qarz pullari topshirilgan kundan keyin"
+   ],
+   "c": 1,
+   "e": "Ijro muddati talab qilish payti bilan belgilangan majburiyatlarda qarzdorga talabni bajarish uchun imtiyozli muddat berilsa, da’vo muddati shu muddat tamom bo‘lganidan keyin hisoblana boshlaydi.",
+   "asos": "FK 154-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-19",
+   "tur": "test",
+   "q": "Solidar qarzdorlardan biri Usmonov Bekzod kreditorga butun qarzni to‘ladi va endi ikkinchi qarzdordan uning ulushini talab qilmoqda. Bekzodning bu talabi bo‘yicha da’vo muddati qachondan o‘ta boshlaydi?",
+   "o": [
+    "Solidar qarz bo‘yicha ijro muddati tugagan paytdan",
+    "Solidar majburiyat vujudga kelgan paytdan",
+    "Bekzod kreditorga qarzni to‘liq to‘lagan paytdan",
+    "Bekzod ikkinchi qarzdorga talab yuborgan paytdan"
+   ],
+   "c": 2,
+   "e": "Bekzodning ikkinchi qarzdorga talabi regress majburiyatdir. Regress majburiyatlar bo‘yicha da’vo muddati asosiy majburiyat bajarilgan paytdan o‘ta boshlaydi.",
+   "asos": "FK 154-modda 4-qism; FK 254-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-20",
+   "tur": "sl",
+   "q": "Muddat biror harakatni amalga oshirish uchun tayinlangan bo‘lsa, bu harakat muddatning oxirgi kunida soat nechaga qadar bajarilishi mumkin (tashkilotda bajariladigan harakatlardan tashqari)?",
+   "v": 24,
+   "mn": 12,
+   "mx": 36,
+   "tol": 0,
+   "e": "Harakat muddatning oxirgi kunidagi soat 24 ga qadar bajarilishi mumkin; agar u tashkilotda bajarilishi kerak bo‘lsa, muddat o‘sha tashkilotda tegishli operatsiyalar to‘xtatiladigan soatda tamom bo‘ladi.",
+   "asos": "FK 148-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-21",
+   "tur": "test",
+   "q": "Quyidagi holatlardan qaysi biri FKga ko‘ra da’vo muddati o‘tishini to‘xtatish asosi hisoblanadi?",
+   "o": [
+    "Da’vogarning harbiy holatdagi Qurolli Kuchlar tarkibida bo‘lishi",
+    "Da’vogarning xorijga uzoq muddatli xizmat safariga ketgan bo‘lishi",
+    "Da’vogarning kasalxonada uzoq muddat davolangan bo‘lishi",
+    "Javobgarning yashash joyi da’vogarga noma’lum bo‘lishi"
+   ],
+   "c": 0,
+   "e": "To‘xtatish asoslari Kodeksda tugal ro‘yxat bilan berilgan, unda da’vogar yoki javobgarning harbiy holatga o‘tkazilgan Qurolli Kuchlar tarkibida bo‘lishi nazarda tutilgan. Plenumga ko‘ra bu ro‘yxat kengaytirib talqin qilinmaydi, shuning uchun qolgan holatlar muddatni to‘xtatmaydi.",
+   "asos": "FK 156-modda 1-qism 3-band; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 12-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-22",
+   "tur": "test",
+   "q": "Saidova Kamolaning talabi bo‘yicha da’vo muddati 2026-yil 1-dekabrda tugaydi. 2025-yil martida yengib bo‘lmas kuch deb topilgan suv toshqini 1 oy davomida da’vo qo‘zg‘atishga to‘sqinlik qildi. Bu holat muddatga qanday ta’sir qiladi?",
+   "o": [
+    "To‘xtatilmaydi: holat muddatning oxirgi 6 oyida bo‘lmagan",
+    "To‘xtatiladi: muddat toshqin davom etgan 1 oyga uzayadi",
+    "Uziladi: muddat toshqin tugagan kundan yangidan boshlanadi",
+    "To‘xtatiladi: qolgan qism toshqindan keyin 6 oygacha uzayadi"
+   ],
+   "c": 0,
+   "e": "Yengib bo‘lmas kuch da’vo muddati o‘tishini faqat muddatning oxirgi 6 oyida vujudga kelgan yoki davom etgan bo‘lsa to‘xtatadi. Toshqin muddat tugashidan qariyb 20 oy oldin bo‘lgani uchun muddat o‘zgarmaydi.",
+   "asos": "FK 156-modda 1-qism 1-band, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-23",
+   "tur": "test",
+   "q": "Boboyev Sherzodning da’vo muddati tugashiga 2 oy qolganda kuchli zilzila 1 oy davomida da’vo qo‘zg‘atishga to‘sqinlik qildi (yengib bo‘lmas kuch). Zilzila oqibatlari barham topgach muddat qanday davom etadi?",
+   "o": [
+    "Qolgan 2 oy o‘zgarmasdan, o‘tishda davom etadi",
+    "Muddat yangidan, 3 yil qilib hisoblana boshlaydi",
+    "Qolgan 2 oy 6 oygacha uzaytirilib, o‘tishda davom etadi",
+    "Qolgan 2 oyga zilzila davri qo‘shilib, 3 oy bo‘ladi"
+   ],
+   "c": 2,
+   "e": "To‘xtatishga asos bo‘lgan holat barham topgan kundan da’vo muddati o‘tishda davom etadi va uning qolgan qismi 6 oygacha uzaytiriladi. Yangidan hisoblash uzilishga xos oqibat.",
+   "asos": "FK 156-modda 1-qism 1-band, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-24",
+   "tur": "sl",
+   "q": "Jo‘rayeva Madina 2026-yil 30-yanvarda qarz berdi, qarz 1 oydan so‘ng qaytarilishi kerak. Qaytarish muddati 2026-yil fevralining nechanchi kunida tugaydi?",
+   "v": 28,
+   "mn": 1,
+   "mx": 31,
+   "tol": 0,
+   "e": "Oylar bilan hisoblanadigan muddat oxirgi oyning tegishli kunida tugaydi; 2026-yil fevralida 30-kun bo‘lmagani uchun muddat shu oyning oxirgi kuni — 28-fevralda tugaydi.",
+   "asos": "FK 147-modda 4-qism, 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-25",
+   "tur": "test",
+   "q": "Quyidagi holatlardan qaysi biri da’vo muddati o‘tishining uzilishiga olib keladi?",
+   "o": [
+    "Kreditorning qarzdorga yozma pretenziya yuborishi",
+    "Qarzdorning qarzni tan olganini ko‘rsatuvchi harakati",
+    "Majburiyatda kreditorning boshqa shaxsga almashishi",
+    "Kreditorning yengib bo‘lmas kuch tufayli da’vo bera olmasligi"
+   ],
+   "c": 1,
+   "e": "Da’vo muddatining o‘tishi belgilangan tartibda da’vo qo‘zg‘atilishi va majbur shaxsning qarzni tan olganligini ko‘rsatuvchi harakatlari bilan uziladi. Yengib bo‘lmas kuch esa muddatni uzmaydi, balki to‘xtatadi.",
+   "asos": "FK 157-modda 1-qism; FK 156-modda 1-qism 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-26",
+   "tur": "test",
+   "q": "«Normat Savdo» MChJning qarzdori «Chinoz Don» AJ 3 yillik da’vo muddati tugashiga 1 yil qolganda qarzning bir qismini to‘ladi. Qolgan qarz bo‘yicha da’vo muddati qanday hisoblanadi?",
+   "o": [
+    "O‘tgan 2 yil saqlanib, qolgan 1 yil o‘tishda davom etadi",
+    "To‘lov summasiga mutanosib ravishda uzaytirilib davom etadi",
+    "To‘xtatilib, qolgan qismi 6 oygacha uzaytirilib davom etadi",
+    "Qisman to‘lov kunidan keyin yangidan hisoblana boshlaydi"
+   ],
+   "c": 3,
+   "e": "Qarzning bir qismini to‘lash qarzni tan olishni ko‘rsatuvchi harakat bo‘lib, da’vo muddatini uzadi. Uzilishdan keyin muddat yangidan boshlanadi, uzilishgacha o‘tgan vaqt yangi muddatga qo‘shilmaydi.",
+   "asos": "FK 157-modda 1-qism, 2-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-27",
+   "tur": "test",
+   "q": "«Barakali Don» MChJ da’vo muddati o‘tganidan 5 oy keyin direktori orqali kreditor bilan qarz bo‘yicha solishtirma dalolatnomani imzoladi. Sudda MChJ da’vo muddatini qo‘llashni so‘radi. Da’vo qanday hal qilinadi?",
+   "o": [
+    "Qanoatlantiriladi: dalolatnoma muddatni yangidan boshlagan",
+    "Qanoatlantiriladi: dalolatnoma o‘tgan muddatni tiklagan",
+    "Rad etiladi: tan olish muddat o‘tganidan keyin qilingan",
+    "Rad etiladi: dalolatnoma qarzni tan olish hisoblanmaydi"
+   ],
+   "c": 2,
+   "e": "Plenumga ko‘ra qarzni tan olishni ko‘rsatuvchi harakatlar da’vo muddati ichida qilinishi kerak. Ular muddat o‘tganidan keyin qilingan va javobgar muddatni qo‘llashni so‘ragan bo‘lsa, sud da’vo muddatini qo‘llaydi.",
+   "asos": "FK 157-modda 1-qism; FK 153-modda 3-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-28",
+   "tur": "tr",
+   "q": "Da’vo muddati yengib bo‘lmas kuch tufayli to‘xtatilgan holatdagi voqealarni xronologik tartibda joylashtiring.",
+   "o": [
+    "Shaxs huquqi buzilganini bilib, da’vo muddati o‘ta boshlaydi",
+    "Muddatning oxirgi 6 oyida yengib bo‘lmas kuch yuz beradi",
+    "Da’vo muddatining o‘tishi to‘xtatiladi",
+    "Da’vo qo‘zg‘atishga to‘sqinlik qilgan holat barham topadi",
+    "Muddatning qolgan qismi 6 oygacha uzaytirilib o‘tishda davom etadi"
+   ],
+   "e": "Muddat huquq buzilganini bilgan kundan boshlanadi, oxirgi 6 oyda yuz bergan yengib bo‘lmas kuch uni to‘xtatadi, holat barham topgach muddat davom etadi va qolgan qismi 6 oygacha uzaytiriladi.",
+   "asos": "FK 154-modda 1-qism; FK 156-modda 1-qism 1-band, 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-29",
+   "tur": "test",
+   "q": "Da’vo arizasi iqtisodiy sudga pochta orqali yuborilgan va sud uni ish yuritishga qabul qilgan. Da’vo muddatining o‘tishi qaysi kundan uzilgan hisoblanadi?",
+   "o": [
+    "Ariza aloqa tashkilotiga topshirilgan kundan",
+    "Ariza sud devonxonasiga kelib tushgan kundan",
+    "Ish sud majlisiga tayinlangan kundan",
+    "Javobgar ariza nusxasini olgan kundan"
+   ],
+   "c": 0,
+   "e": "Plenumga ko‘ra da’vo arizasini sudga berish, aloqa tashkilotiga topshirish yoki elektron shaklda yuborish kuni da’vo qo‘zg‘atilgan kun hisoblanadi va shu kundan muddat o‘tishi uziladi.",
+   "asos": "FK 157-modda 1-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-30",
+   "tur": "test",
+   "q": "Iqtisodiy sud «Zarafshon Agro» MChJning da’vo arizasini qaytarish haqida ajrim chiqardi. MChJ kamchiliklarni bartaraf etib, arizani 2 oydan keyin qayta berdi. Birinchi ariza da’vo muddatiga qanday ta’sir qilgan?",
+   "o": [
+    "Uzgan: muddat birinchi ariza topshirilgan kundan uzilgan",
+    "Uzmagan, lekin ariza sudda bo‘lgan davrda muddat to‘xtagan",
+    "Uzgan: muddat ariza qaytarilgan kundan uzilgan",
+    "Uzmagan va to‘xtatmagan: muddat umumiy tartibda o‘tgan"
+   ],
+   "c": 3,
+   "e": "Plenumga ko‘ra da’vo arizasi qaytarilganda da’vo muddatining o‘tishi uzilmaydi; muddat qonunchilikda nazarda tutilgan tartibda berilgan va sud qabul qilgan ariza bilan uziladi. Arizaning qaytarilishi to‘xtatish asoslari qatorida ham yo‘q.",
+   "asos": "FK 157-modda 1-qism; FK 156-modda 1-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 14-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-31",
+   "tur": "test",
+   "q": "Sud Mirzayev Alisherning da’vosini ko‘rmasdan qoldirdi. Da’vo qo‘zg‘atilgunga qadar boshlangan da’vo muddati qanday o‘tadi?",
+   "o": [
+    "Da’vo berilgan kundan uzilgan hisoblanadi",
+    "Umumiy tartibda uzilmasdan davom etadi",
+    "Da’vo ko‘rilgan davr uchun to‘xtatiladi",
+    "Ajrim kuchga kirgan kundan yangidan boshlanadi"
+   ],
+   "c": 1,
+   "e": "Da’vo ko‘rmasdan qoldirilsa, da’vo qo‘zg‘atilgunga qadar o‘ta boshlagan muddat umumiy tartibda davom etadi, ya’ni bunday da’vo muddatni uzmaydi va to‘xtatmaydi.",
+   "asos": "FK 158-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-32",
+   "tur": "tr",
+   "q": "Quyidagi muddatlarni davomiyligi bo‘yicha qisqasidan uzuniga qarab joylashtiring.",
+   "o": [
+    "Yarim oy deb belgilangan muddat",
+    "Yil choragi",
+    "Yarim yil deb belgilangan muddat",
+    "Umumiy da’vo muddati"
+   ],
+   "e": "Yarim oy 15 kunga, yil choragi 3 oyga, yarim yil 6 oyga teng; umumiy da’vo muddati 3 yil.",
+   "asos": "FK 147-modda 2-qism, 3-qism, 5-qism; FK 150-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-33",
+   "tur": "test",
+   "q": "Jinoyat ishi bo‘yicha qo‘zg‘atilgan fuqaroviy da’vo sud tomonidan ko‘rilmasdan qoldirilsa, da’vo qo‘zg‘atilgunga qadar boshlangan da’vo muddati qanday o‘tadi?",
+   "o": [
+    "Umumiy tartibda to‘xtovsiz davom etadi",
+    "Hukm qonuniy kuchga kirgunicha to‘xtatib turiladi",
+    "Da’vo qo‘zg‘atilgan kundan uzilgan hisoblanadi",
+    "Hukm e’lon qilingan kundan yangidan boshlanadi"
+   ],
+   "c": 1,
+   "e": "Jinoyat ishida qo‘zg‘atilgan da’vo ko‘rilmasdan qoldirilsa, muddat da’voni ko‘rmasdan qoldirgan hukm qonuniy kuchga kirgunicha to‘xtatib turiladi, bu vaqt muddatga qo‘shilmaydi. Muddatning qolgan qismi 6 oydan kam bo‘lsa, 6 oygacha uzaytiriladi.",
+   "asos": "FK 158-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-34",
+   "tur": "test",
+   "q": "Iqtisodiy sudda da’vogar «Olmaliq Metall» MChJ muddatni tiklash haqida ariza bermagan, javobgar esa da’vo muddatini qo‘llashni so‘radi. Plenum tushuntirishiga ko‘ra sud qanday yo‘l tutishi kerak?",
+   "o": [
+    "Tiklash haqida ariza yo‘qligi uchun da’voni rad etishi kerak",
+    "Ishni ko‘rmasdan qoldirib, ariza berishni tushuntirishi kerak",
+    "Javobgar arizasini e’tiborsiz qoldirib, ishni ko‘rishi kerak",
+    "Muddat o‘tkazib yuborilish sabablarini aniqlashi kerak"
+   ],
+   "c": 3,
+   "e": "FKda muddatni tiklash haqida ariza berish majburiyligi nazarda tutilmagan. Plenumga ko‘ra javobgar muddatni qo‘llashni so‘raganda sud muddat o‘tkazib yuborilish sabablarini aniqlashi va tasdiqlovchi hujjatlarni talab qilishi kerak.",
+   "asos": "FK 159-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 16-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-35",
+   "tur": "test",
+   "q": "Qodirova Nilufarning talabi bo‘yicha da’vo muddati 2026-yil 20-mayda tugadi. U 2024-yil yanvar–fevral oylarida kasal bo‘lgan, boshqa sabab yo‘q. 2026-yil iyulda da’vo qilib, muddatni tiklashni so‘radi. Muddat tiklanadimi?",
+   "o": [
+    "Yo‘q: sabab muddatning oxirgi 6 oyida bo‘lmagan",
+    "Ha: kasallik uzrli sabab deb topilishi mumkin",
+    "Ha: muddat kasallik davriga uzaytiriladi",
+    "Yo‘q: kasallik uzrli sabablar qatorida yo‘q"
+   ],
+   "c": 0,
+   "e": "Da’vo muddatini o‘tkazib yuborish sabablari muddatning oxirgi 6 oyida yuz bergan bo‘lsagina uzrli deb hisoblanishi mumkin. Kasallik bu davrdan ancha oldin bo‘lgani uchun muddat tiklanmaydi.",
+   "asos": "FK 159-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-36",
+   "tur": "tr",
+   "q": "Iqtisodiy sudda da’vo muddati masalasi hal qilinishining to‘g‘ri ketma-ketligini tiklang.",
+   "o": [
+    "Sud da’vo arizasini ish yuritishga qabul qiladi",
+    "Javobgar birinchi instansiyada da’vo muddatini qo‘llashni so‘raydi",
+    "Sud muddat o‘tkazib yuborilish sabablarini aniqlaydi",
+    "Sabab uzrsiz deb topilsa, sud da’voni rad etish haqida qaror chiqaradi"
+   ],
+   "e": "Muddat o‘tgani da’voni qabul qilishga to‘sqinlik qilmaydi; javobgar arizasidan keyin sud sabablarni aniqlaydi va ular uzrsiz bo‘lsa, da’vo muddati o‘tgani da’voni rad etishga asos bo‘ladi.",
+   "asos": "FK 153-modda; FK 159-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 7-band, 9-band, 16-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-37",
+   "tur": "test",
+   "q": "Da’vo muddatining to‘xtatilishi, uzilishi va tiklanishi haqidagi qoidalar maxsus da’vo muddatlariga nisbatan qo‘llanadimi?",
+   "o": [
+    "Qo‘llanmaydi: maxsus muddatlar qat’iy hisoblanadi",
+    "To‘xtatish qo‘llanadi, uzilish va tiklash qo‘llanmaydi",
+    "Qonunda boshqacha tartib bo‘lmasa, qo‘llanadi",
+    "Taraflar shartnomada nazarda tutsa, qo‘llanadi"
+   ],
+   "c": 2,
+   "e": "Da’vo muddatining to‘xtatilishi, uzilishi va tiklanishi haqidagi qoidalar, agar qonunda boshqacha tartib belgilanmagan bo‘lsa, maxsus da’vo muddatlariga nisbatan ham qo‘llanadi.",
+   "asos": "FK 160-modda; FK 151-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-38",
+   "tur": "test",
+   "q": "Hamidov Rustam da’vo muddati o‘tganini bilmay, kreditorga 20 mln so‘m qarzni to‘ladi. Keyin muddat o‘tganini bilib, pulni qaytarishni talab qildi. Talab qanday hal qilinadi?",
+   "o": [
+    "Qanoatlantiriladi: u muddat o‘tganini bilmagan",
+    "Qanoatlantiriladi: bu asossiz orttirilgan boylik",
+    "Rad etiladi: to‘langan summa hadya hisoblanadi",
+    "Rad etiladi: muddat o‘tgach bajarilgani qaytarilmaydi"
+   ],
+   "c": 3,
+   "e": "Da’vo muddati o‘tganidan keyin majburiyatini bajargan shaxs bajarganini qaytarishni talab qilishga haqli emas, u muddat o‘tganini bilgan yoki bilmaganligi ahamiyatsiz. Bunday mol-mulk asossiz orttirilgan boylik sifatida ham qaytarilmaydi.",
+   "asos": "FK 161-modda; FK 1030-modda 3-xatboshi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-39",
+   "tur": "test",
+   "q": "«Sharq Mebel» MChJning asosiy qarz bo‘yicha da’vo muddati o‘tgan. MChJ endi faqat shartnomadagi neustoykani undirmoqchi. Neustoyka talabi bo‘yicha da’vo muddati qanday baholanadi?",
+   "o": [
+    "Asosiy talabdan alohida 3 yil hisoblanadi",
+    "Asosiy talab bilan birga o‘tgan hisoblanadi",
+    "Neustoyka talabiga muddat joriy qilinmaydi",
+    "Neustoyka to‘lash kunidan yangidan boshlanadi"
+   ],
+   "c": 1,
+   "e": "Asosiy talab bo‘yicha da’vo muddati o‘tishi bilan qo‘shimcha talablar, jumladan neustoyka bo‘yicha da’vo muddati ham o‘tgan hisoblanadi.",
+   "asos": "FK 162-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 17.1-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-40",
+   "tur": "tf",
+   "q": "«Nur Invest» MChJ qarzini kreditor roziligi bilan «Barq Energiya» MChJga o‘tkazdi. Kreditorning «Barq Energiya»ga talabi bo‘yicha da’vo muddati qarz o‘tkazilgan kundan yangidan hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Majburiyatdagi shaxslarning almashinishi da’vo muddati va uni hisoblash tartibining o‘zgarishiga olib kelmaydi; muddat avvalgi tartibda davom etadi.",
+   "asos": "FK 155-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 11.2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-41",
+   "tur": "test",
+   "q": "Quyidagi talablardan qaysi biriga da’vo muddati joriy qilinadi?",
+   "o": [
+    "Egalikdan mahrum etish bilan bog‘liq bo‘lmagan buzishni bartaraf etish",
+    "Omonatchining bankka omonatini berish haqidagi talabi",
+    "Mulkni birovning noqonuniy egaligidan talab qilib olish",
+    "Shaxsiy nomulkiy huquqlarni himoya qilish haqidagi talab"
+   ],
+   "c": 2,
+   "e": "Plenumga ko‘ra vindikatsiya da’vosiga umumiy da’vo muddati qo‘llanadi. Negator talablarga, omonatchilarning bankka talablariga va shaxsiy nomulkiy huquqlarni himoya qilish talablariga da’vo muddati joriy qilinmaydi.",
+   "asos": "FK 163-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 18.1-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-42",
+   "tur": "test",
+   "q": "Firibgarlik bo‘yicha qonuniy kuchga kirgan hukm bilan Yo‘ldosheva Nargizaga 80 mln so‘m zarar yetkazilgani tasdiqlangan. Nargiza zararni undirish haqida hukmdan 5 yil o‘tib da’vo qildi, javobgar muddatni qo‘llashni so‘radi. Da’vo qanday hal qilinadi?",
+   "o": [
+    "Undiriladi: jinoyat zarariga da’vo muddati joriy qilinmaydi",
+    "Rad etiladi: umumiy 3 yillik da’vo muddati o‘tib ketgan",
+    "Zararning oxirgi 3 yilga to‘g‘ri keladigan qismi undiriladi",
+    "Rad etiladi: da’vo hukmdan keyin 1 yil ichida berilishi kerak"
+   ],
+   "c": 0,
+   "e": "Jinoyat tufayli yetkazilgan zararni to‘lash talablariga da’vo muddati joriy qilinmaydi. Zarar qonuniy kuchga kirgan hukm bilan tasdiqlangani uchun javobgarning arizasi da’voni rad etishga asos bo‘lmaydi.",
+   "asos": "FK 163-modda 5-xatboshi; FK 153-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-43",
+   "tur": "test",
+   "q": "Ishlab chiqarishda jarohat olgan Rahimov Shuhrat sog‘lig‘iga yetkazilgan zarar uchun oylik to‘lovlarni 2019-yildan olmagan. U 2026-yilda ish beruvchiga da’vo qildi. Qaysi davr uchun to‘lovlar undiriladi?",
+   "o": [
+    "Da’vodan oldingi ko‘pi bilan 3 yil uchun",
+    "2019-yildan boshlab barcha davr uchun",
+    "Muddat o‘tgani uchun hech qaysi davr uchun",
+    "Da’vodan oldingi ko‘pi bilan 1 yil uchun"
+   ],
+   "c": 0,
+   "e": "Fuqaroning hayoti yoki sog‘lig‘iga yetkazilgan zararni to‘lash talablariga da’vo muddati joriy qilinmaydi, biroq muddat o‘tganidan keyin qo‘zg‘atilgan talablar da’vodan oldingi ko‘pi bilan 3 yil bo‘yicha qondiriladi.",
+   "asos": "FK 163-modda 4-xatboshi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-44",
+   "tur": "tf",
+   "q": "Qonunchilikda yoki shartnomada belgilangan pretenziya qo‘yish muddati da’vo muddati hisoblanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Plenumga ko‘ra pretenziya qo‘yish muddati nizoni sudgacha hal qilish tartibi bo‘lib, da’vo muddati hisoblanmaydi.",
+   "asos": "FK 149-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 3-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-45",
+   "tur": "test",
+   "q": "«Tez Yuk» MChJ yukni shikastlab yetkazdi. Yuk oluvchi «Ravon Savdo» AJ shikastni yukni olgan kuni aniqladi, tashuvchi uning pretenziyasini rad etdi. AJ yuk olingan kundan 2 yil o‘tib da’vo qildi, tashuvchi da’vo muddatini qo‘llashni so‘radi. Da’vo qanday hal qilinadi?",
+   "o": [
+    "Qanoatlantiriladi: umumiy 3 yillik muddat o‘tmagan",
+    "Qanoatlantiriladi: tashuvchiga talablarga muddat yo‘q",
+    "Rad etiladi: yuk tashish talablari bo‘yicha muddat 1 yil",
+    "Rad etiladi: yuk tashish talablari bo‘yicha muddat 6 oy"
+   ],
+   "c": 2,
+   "e": "Yuk tashishdan kelib chiqadigan talablar bo‘yicha da’vo qo‘zg‘atish muddati FKda 1 yil qilib belgilangan maxsus muddatdir. Javobgar uni qo‘llashni so‘ragani uchun da’vo rad etiladi.",
+   "asos": "FK 724-modda 3-qism; FK 151-modda 1-qism; FK 153-modda 3-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 5-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-46",
+   "tur": "test",
+   "q": "Qurbonov Nodir o‘g‘irlangan gilamni uning kelib chiqishini bilmay, halol niyatda sotib oldi va o‘ziniki kabi egalik qilmoqda. Gilamga egalik qilish huquqini vujudga keltiruvchi muddat qachondan o‘ta boshlaydi?",
+   "o": [
+    "Gilamni halol niyatda sotib olib, egalik qila boshlagan kundan",
+    "Mulkdorning vindikatsiya talabi bo‘yicha da’vo muddati tugagach",
+    "Mulkdor gilam kimda ekanini bilgan yoki bilishi lozim bo‘lgan kundan",
+    "Gilamni o‘g‘irlagan shaxsga nisbatan hukm kuchga kirgan kundan"
+   ],
+   "c": 1,
+   "e": "Egasining egaligidan talab qilib olinishi mumkin bo‘lgan ashyolarga doir egalik qilish huquqini vujudga keltiruvchi muddat tegishli talab bo‘yicha da’vo muddati tamom bo‘lganidan keyin o‘ta boshlaydi. O‘g‘irlangan ashyo halol egallovchidan ham talab qilib olinishi mumkin.",
+   "asos": "FK 187-modda 1-qism, 5-qism; FK 229-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-47",
+   "tur": "test",
+   "q": "«Alfa Servis» MChJ «Beta Qurilish» MChJga 50 mln so‘m qarzdor. Alfa bu qarzni Betaning o‘ziga bo‘lgan, da’vo muddati o‘tgan 50 mln so‘mlik qarzi bilan bir taraflama ariza orqali hisobga o‘tkazmoqchi. Bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Ha: hisobga o‘tkazishga bir tarafning arizasi yetarli",
+    "Ha: muddati o‘tgan qarzni ixtiyoriy bajarish mumkin",
+    "Yo‘q: hisobga o‘tkazish uchun taraflarning o‘zaro roziligi kerak",
+    "Yo‘q: muddati o‘tgan talab hisobga o‘tkazilmaydi"
+   ],
+   "c": 3,
+   "e": "Da’vo muddati o‘tgan talablarni hisobga o‘tkazishga yo‘l qo‘yilmaydi. Boshqa hollarda hisobga o‘tkazish uchun bir tarafning arizasi yetarli bo‘ladi.",
+   "asos": "FK 344-modda 2-xatboshi; FK 343-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-07-48",
+   "tur": "tf",
+   "q": "Muomalaga layoqatsiz deb topilgan Xolmatov Sanjarning vasiysi vafot etdi, yangi vasiy 4 oydan keyin tayinlandi. Bu davr da’vo muddatining oxirgi 6 oyiga to‘g‘ri keldi. Bu holat da’vo muddati o‘tishini uzadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Muomalaga layoqatsiz shaxsning qonuniy vakili bo‘lmasligi muddatni uzmaydi, balki to‘xtatadi: holat barham topgach muddat davom etadi va qolgan qismi 6 oygacha uzaytiriladi.",
+   "asos": "FK 156-modda 1-qism 4-band, 2-qism, 3-qism; FK 157-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-49",
+   "tur": "tf",
+   "q": "Iqtisodiy sudda bir nechta javobgar ishtirok etgan ishda da’vo muddati uni qo‘llash haqida ariza bergan javobgarga nisbatangina qo‘llanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Plenumga ko‘ra ishda bir nechta javobgar ishtirok etsa, da’vo muddati faqat uni qo‘llash haqida arz qilgan shaxsga nisbatan qo‘llanadi.",
+   "asos": "FK 153-modda 2-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 8.3-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-07-50",
+   "tur": "tf",
+   "q": "«Chorvador» MChJ tugatilmoqda. Tugatish komissiyasining qarzdorlarga talablari bo‘yicha da’vo muddati komissiya tayinlangan kundan boshlab hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Plenumga ko‘ra tugatish komissiyasining talablari bo‘yicha da’vo muddati komissiya tayinlangan kundan emas, balki tugatilayotgan yuridik shaxs huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlanadi.",
+   "asos": "FK 154-modda 1-qism; FK 155-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 11.2-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "fh1-07-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Ro‘ziyev Sardor 2022-yil 10-fevralda Abdullayeva Mohiraga 30 mln so‘m qarz berdi, yozma shartnomaga ko‘ra qarz 2022-yil 10-avgustda qaytarilishi kerak edi. Mohira qarzni qaytarmadi va Sardorning eslatmalariga javob bermadi, qarzni tan olgani haqida hech qanday hujjat yo‘q. Sardor 2025-yil 20-avgustda sudga da’vo arizasi berdi, unga muddatni tiklash haqida ariza ilova qilmagan. Sud arizani ish yuritishga qabul qildi. Sud majlisida Mohira da’vo muddati o‘tganini aytib, uni qo‘llashni so‘radi. Sud so‘raganda Sardor da’vo qo‘zg‘atishga hech qanday to‘siq bo‘lmaganini, shunchaki Mohiraning o‘zi qaytarishini kutganini aytdi.",
+   "savollar": [
+    "Da’vo muddati qachon boshlangan va qachon tugagan?",
+    "Sud da’vo arizasini qabul qilishga haqli edimi va tiklash haqida ariza yo‘qligi ahamiyatga egami?",
+    "Mohiraning arizasi qanday oqibatga olib keladi?"
+   ],
+   "irac": {
+    "muammo": "Ijro muddati belgilangan qarz majburiyati bo‘yicha da’vo muddati qachon boshlanib, qachon tugagan, muddat o‘tgach berilgan da’vo qanday ko‘riladi va javobgarning arizasi qanday oqibat keltirib chiqaradi?",
+    "norma": "FK 150-moddasiga ko‘ra umumiy da’vo muddati 3 yil. FK 154-moddasi 2-qismiga ko‘ra muayyan ijro muddatiga ega majburiyatlar bo‘yicha da’vo muddati ijro muddati tamom bo‘lganidan keyin o‘ta boshlaydi; FK 146-moddasi va 147-moddasi 1-qismiga ko‘ra muddat keyingi kundan boshlanib, oxirgi yilning tegishli oy va kunida tamom bo‘ladi. FK 157-moddasiga ko‘ra muddatni da’vo qo‘zg‘atish yoki majbur shaxsning qarzni tan olish harakatlari uzadi. FK 153-moddasiga ko‘ra talab muddat o‘tganidan qat’i nazar qabul qilinadi, muddat faqat nizodagi tarafning arizasi bilan qo‘llanadi va uning o‘tishi da’voni rad etishga asos bo‘ladi. FK 159-moddasiga ko‘ra muddat o‘tkazib yuborish sababi uzrli deb topilsa va u muddatning oxirgi 6 oyida yuz bergan bo‘lsa, huquq himoya qilinadi; Kodeks buni da’vogarning alohida arizasiga bog‘lamaydi.",
+    "tahlil": "Qarzni qaytarish muddati 2022-yil 10-avgustda tamom bo‘lgan, demak da’vo muddati 11-avgustdan o‘ta boshlab, 2025-yil 10-avgustda tugagan. Sardorning eslatmalari kreditorning harakati bo‘lib, muddatni uzmaydi; Mohiraning qarzni tan olish harakatlari yo‘q, to‘xtatish asoslari ham mavjud emas. Da’vo 2025-yil 20-avgustda, ya’ni muddat o‘tganidan 10 kun keyin berilgan. Sud arizani to‘g‘ri qabul qilgan, chunki muddat o‘tgani qabul qilishni rad etishga asos emas. Tiklash haqida ariza yo‘qligi o‘z-o‘zicha ahamiyatsiz: sud sabablarni so‘ragan, biroq Sardor oxirgi 6 oyda yuz bergan biror uzrli sabab keltirmagan. Javobgar arizasini sud qaror chiqargunga qadar bergan.",
+    "xulosa": "1) Da’vo muddati 2022-yil 11-avgustdan o‘ta boshlab, 2025-yil 10-avgustda tugagan (FK 150-moddasi, 154-moddasi 2-qismi). 2) Sud arizani qabul qilishga haqli edi; tiklash haqida ariza berish shart emas, ammo uzrli sabab bo‘lmagani uchun muddat tiklanmaydi (FK 153-moddasi 1-qismi, 159-moddasi). 3) Mohiraning arizasi asosida sud da’voni rad etish haqida qaror chiqaradi (FK 153-moddasi 3-qismi)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida to‘g‘ri aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Muddat boshlanishi, hisoblanishi va qo‘llanishi normalari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Sanalar to‘g‘ri hisoblangan, har bir fakt norma belgilari bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 146-modda; FK 147-modda 1-qism; FK 150-modda; FK 153-modda; FK 154-modda 2-qism; FK 157-modda 1-qism; FK 159-modda"
+  },
+  {
+   "id": "fh1-07-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "«Navro‘z Qurilish» MChJ «Samarqand Beton» AJdan beton sotib oldi, shartnomaga ko‘ra 400 mln so‘m 2022-yil 1-martda to‘lanishi kerak edi, ammo to‘lanmadi. 2023-yil 15-mayda MChJ direktori Rasulov Jamshid AJ bilan o‘zaro hisob-kitoblarni solishtirish dalolatnomasini imzolab, 400 mln so‘m qarzni tasdiqladi. 2024-yilda MChJ bosh buxgalteri ishonchnomasiz qarzni tan oluvchi xat yubordi. 2026-yil 2-fevralda taraflar mediatsiya tartib-taomilini amalga oshirish to‘g‘risida kelishuv tuzdi, mediatsiya 2026-yil 2-aprelda natijasiz tugadi. AJ 2026-yil 1-sentabrda da’vo qo‘zg‘atdi. MChJ da’vo muddati 2025-yil 1-martda tugagan, mediatsiya esa muddatni uzmaydi, deb muddatni qo‘llashni so‘radi.",
+   "savollar": [
+    "Solishtirish dalolatnomasi va bosh buxgalterning xati da’vo muddatiga qanday ta’sir qilgan?",
+    "Mediatsiya kelishuvi muddatga qanday ta’sir qilgan?",
+    "Da’vo muddati o‘tganmi, MChJning arizasi qanday hal qilinadi?"
+   ],
+   "irac": {
+    "muammo": "Vakolatli shaxs imzolagan solishtirish dalolatnomasi va vakolatsiz shaxs xati da’vo muddatini uzadimi, muddatning oxirgi 6 oyida tuzilgan mediatsiya kelishuvi muddatni qanday o‘zgartiradi va natijada da’vo muddatida qo‘zg‘atilganmi?",
+    "norma": "FK 154-moddasi 2-qismiga ko‘ra ijro muddati belgilangan majburiyat bo‘yicha da’vo muddati shu muddat tamom bo‘lgach o‘ta boshlaydi, FK 150-moddasiga ko‘ra u 3 yil. FK 157-moddasiga ko‘ra muddat majbur shaxsning qarzni tan olganligini ko‘rsatuvchi harakatlari bilan uziladi va yangidan boshlanadi. Oliy xo‘jalik sudi Plenumining 282-son qarori 13.3-bandiga ko‘ra solishtirish dalolatnomasi tuzish qarzni tan olish harakati bo‘lishi mumkin, ammo u vakolatli vakil tomonidan qilinishi kerak. FK 156-moddasi 1-qismi 6-bandi, 2 va 3-qismlariga ko‘ra muddatning oxirgi 6 oyida tuzilgan mediatsiya kelishuvi muddatni to‘xtatadi, holat barham topgach qolgan qism 6 oygacha uzaytiriladi.",
+    "tahlil": "Dastlabki muddat 2022-yil 2-martdan o‘ta boshlagan. Dalolatnoma muddat ichida, MChJ nomidan ishonchnomasiz ish ko‘rishga haqli direktor tomonidan imzolangan, demak muddat 2023-yil 15-mayda uzilgan va yangidan boshlanib, 2026-yil 15-mayda tugashi kerak edi. Bosh buxgalterning xati vakolatsiz shaxs harakati bo‘lib, muddatni uzmaydi. Mediatsiya kelishuvi 2026-yil 2-fevralda, ya’ni yangi muddatning oxirgi 6 oyida tuzilgan, shuning uchun muddat to‘xtatilgan. Mediatsiya 2-aprelda tugagach muddat davom etgan, qolgan qismi (3 oy 13 kun) 6 oygacha uzaytirilib, 2026-yil 2-oktabrgacha davom etadi. MChJning mediatsiya muddatni uzmasligi haqidagi fikri to‘g‘ri, biroq u muddatni to‘xtatadi.",
+    "xulosa": "1) Direktor imzolagan dalolatnoma muddatni 2023-yil 15-mayda uzgan, muddat yangidan boshlangan; bosh buxgalter xati ta’sir qilmagan (FK 157-moddasi; Plenumning 282-son qarori 13.3-bandi). 2) Mediatsiya kelishuvi muddatni to‘xtatgan va qolgan qism 6 oygacha uzaytirilgan (FK 156-moddasi 1-qismi 6-bandi, 3-qismi). 3) 2026-yil 1-sentabrda qo‘zg‘atilgan da’vo muddat ichida, MChJning arizasi rad etilib, nizo mazmunan ko‘riladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Uzilish va to‘xtatish masalalari alohida savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Uzilish, to‘xtatish normalari va Plenum tushuntirishi to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir harakatning ta’siri baholangan, muddat sanalari ketma-ket hisoblangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Barcha savollarga asoslangan aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 150-modda; FK 154-modda 2-qism; FK 156-modda 1-qism 6-band, 2-qism, 3-qism; FK 157-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band"
+  },
+  {
+   "id": "fh1-07-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Islomova Feruzani 2020-yil 10-yanvarda «Polimer Plast» AJga qarashli yuk avtomobili urib yubordi. Tekshiruvda haydovchi yo‘l harakati qoidalarini buzmagani aniqlanib, jinoyat ishi qo‘zg‘atilmadi. Feruzaning sog‘lig‘iga shikast yetib, u mehnat qobiliyatini qisman yo‘qotdi, kiyimi va telefoni ham yaroqsiz holga keldi. AJ oshiqcha xavf manbai egasi sifatida unga 2021-yil dekabrgacha oylik to‘lovlarni to‘lab keldi, so‘ng to‘xtatdi. 2023-yil martida AJ Feruzaga yaroqsiz bo‘lgan mol-mulk uchun 4 mln so‘m to‘ladi. Feruza 2026-yil 1-martda da’vo qo‘zg‘atib, 2022-yil yanvaridan beri to‘lanmagan oylik to‘lovlarni va mol-mulk zararining qolgan 6 mln so‘mini undirishni so‘radi. AJ barcha talablar bo‘yicha da’vo muddatini qo‘llashni so‘radi va qarshi da’vo bilan 4 mln so‘mni qaytarishni talab qildi, chunki u to‘langan paytda da’vo muddati o‘tgan edi.",
+   "savollar": [
+    "Oylik to‘lovlar talabiga da’vo muddati qo‘llanadimi va qaysi davr uchun undiriladi?",
+    "Mol-mulk zararining qolgan qismi bo‘yicha talab qanday hal qilinadi?",
+    "AJning 4 mln so‘mni qaytarish haqidagi qarshi da’vosi asoslimi?"
+   ],
+   "dastlabki_xulosa": "Sog‘liqqa yetkazilgan zarar uchun oylik to‘lovlarga da’vo muddati joriy qilinmaydi, ammo ular da’vodan oldingi 3 yil uchungina undiriladi; mol-mulk zararining qolgan qismi bo‘yicha da’vo muddati o‘tgani uchun talab rad etiladi; AJ muddat o‘tgach to‘laganini qaytarib ololmaydi.",
+   "irac": {
+    "muammo": "Sog‘liqqa yetkazilgan zararni to‘lash talabi, xuddi shu hodisadan kelib chiqqan mol-mulk zarari talabi va da’vo muddati o‘tganidan keyin ixtiyoriy to‘langan summani qaytarish talabi da’vo muddati qoidalari bo‘yicha qanday hal qilinadi?",
+    "norma": "FK 163-moddasi 4-xatboshisiga ko‘ra fuqaroning hayoti yoki sog‘lig‘iga yetkazilgan zararni to‘lash talablariga da’vo muddati joriy qilinmaydi, biroq muddat o‘tgach qo‘zg‘atilgan talablar da’vodan oldingi ko‘pi bilan 3 yil bo‘yicha qondiriladi. Mol-mulk zararini to‘lash talabiga FK 150-moddasidagi 3 yillik umumiy muddat qo‘llanadi, u FK 154-moddasi 1-qismiga ko‘ra huquq buzilganini bilgan kundan boshlanadi; FK 153-moddasi 3-qismiga ko‘ra arz qilingan muddatning o‘tishi da’voni rad etishga asos. FK 157-moddasiga ko‘ra faqat o‘tib turgan muddat uziladi, shuning uchun qarzni tan olish harakatlari muddat ichida qilinishi kerak (bu yondashuv Oliy xo‘jalik sudi Plenumining 282-son qarori 13.3-bandida ham bayon etilgan). FK 161-moddasiga ko‘ra muddat o‘tganidan keyin majburiyatni bajargan shaxs bilgan-bilmaganidan qat’i nazar bajarganini qaytarishni talab qila olmaydi, FK 1030-moddasiga ko‘ra bunday mol-mulk asossiz orttirilgan boylik sifatida ham qaytarilmaydi. Plenumning 18-bandiga ko‘ra jinoyat bilan yetkazilgan zarar hukm yoki tergov organi qarori bilan tasdiqlangan bo‘lishi kerak.",
+    "tahlil": "Oylik to‘lovlar sog‘liqqa yetkazilgan zararni qoplashga qaratilgan, shuning uchun AJning arizasi bu talabga ta’sir qilmaydi (zarar jinoyat bilan yetkazilmagan, hukm yo‘q, shu sababli 5-xatboshi emas, 4-xatboshi qo‘llanadi), biroq 2026-yil 1-martdan oldingi 3 yil, ya’ni 2023-yil 1-martdan keyingi to‘lovlargina undiriladi; 2022-yil yanvar–2023-yil fevral davri undirilmaydi. Kiyim va telefon zarari mulkiy talab bo‘lib, Feruza bu haqda 2020-yil 10-yanvarda bilgan, muddat 2023-yil 10-yanvarda tugagan. 2023-yil martidagi to‘lov muddat o‘tganidan keyin qilingani uchun uni uzmaydi, AJ arz qilgani sababli 6 mln so‘m undirilmaydi. AJ 4 mln so‘mni ixtiyoriy to‘lagan, uning muddat o‘tganini bilmagani ahamiyatsiz, shuning uchun qarshi da’vo asossiz.",
+    "xulosa": "1) Oylik to‘lovlar talabiga da’vo muddati joriy qilinmaydi, ular 2023-yil 1-martdan da’vo qo‘zg‘atilgan kungacha bo‘lgan davr uchun undiriladi (FK 163-moddasi 4-xatboshisi). 2) Mol-mulk zararining qolgan 6 mln so‘mi bo‘yicha muddat 2023-yil 10-yanvarda o‘tgan, da’vo bu qismda rad etiladi (FK 150-moddasi, 153-moddasi 3-qismi, 154-moddasi 1-qismi). 3) Qarshi da’vo rad etiladi, AJ to‘lagan 4 mln so‘mni qaytarib ololmaydi (FK 161-moddasi, 1030-moddasi)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Uchala talab bo‘yicha yakuniy javob boshida qisqa bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Har bir talab bo‘yicha huquqiy masala savol shaklida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Muddat joriy qilinmaydigan talablar, umumiy muddat va 161-modda farqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir talab faktlari norma bilan solishtirilgan, sanalar to‘g‘ri hisoblangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 150-modda; FK 153-modda 3-qism; FK 154-modda 1-qism; FK 157-modda; FK 161-modda; FK 163-modda 4-xatboshi, 5-xatboshi; FK 999-modda; FK 1030-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band, 18-band"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Muddat",
+   "tarif": "Qonunchilikda, bitimda yoki sud tomonidan belgilanadigan, kalendar sana, vaqt davri yoki muqarrar yuz berishi kerak bo‘lgan voqea bilan aniqlanadigan vaqt.",
+   "asos": "FK 145-modda"
+  },
+  {
+   "atama": "Vaqt davri bilan belgilangan muddatning boshlanishi",
+   "tarif": "Muddat kalendar sanadan yoki uning boshlanishi deb belgilangan voqea yuz berganidan keyingi kundan o‘ta boshlaydi.",
+   "asos": "FK 146-modda"
+  },
+  {
+   "atama": "Yarim oy",
+   "tarif": "Kunlar bilan hisoblanadigan muddat deb qaraladigan va 15 kunga teng bo‘lgan muddat.",
+   "asos": "FK 147-modda 5-qism"
+  },
+  {
+   "atama": "Yil choragi",
+   "tarif": "3 oyga teng muddat; unga oylar bilan hisoblanadigan muddat qoidalari qo‘llanadi, choraklar yil boshidan hisoblanadi.",
+   "asos": "FK 147-modda 3-qism"
+  },
+  {
+   "atama": "Muddatning oxirgi kuni",
+   "tarif": "Harakat oxirgi kun soat 24 ga qadar bajarilishi mumkin; tashkilotda esa u yerda tegishli operatsiyalar to‘xtatiladigan soatda muddat tugaydi.",
+   "asos": "FK 148-modda"
+  },
+  {
+   "atama": "Da’vo muddati",
+   "tarif": "Shaxs o‘zining buzilgan huquqini da’vo qo‘zg‘atish yo‘li bilan himoya qilishi mumkin bo‘lgan muddat.",
+   "asos": "FK 149-modda"
+  },
+  {
+   "atama": "Umumiy da’vo muddati",
+   "tarif": "Qonunchilikda boshqa muddat belgilanmagan barcha fuqarolik-huquqiy talablarga qo‘llanadigan 3 yillik muddat.",
+   "asos": "FK 150-modda"
+  },
+  {
+   "atama": "Maxsus da’vo muddati",
+   "tarif": "Ayrim turdagi talablar uchun qonunchilikda belgilangan, umumiy muddatga nisbatan qisqartirilgan yoki uzaytirilgan muddat.",
+   "asos": "FK 151-modda 1-qism"
+  },
+  {
+   "atama": "Da’vo muddatining o‘ta boshlashi",
+   "tarif": "Shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kun; istisnolar Kodeks va boshqa qonunlarda belgilanadi.",
+   "asos": "FK 154-modda 1-qism"
+  },
+  {
+   "atama": "Da’vo muddatining to‘xtatilishi",
+   "tarif": "Muddatning oxirgi 6 oyida qonunda ko‘rsatilgan holat yuz berganda muddat o‘tishining to‘xtab turishi; holat barham topgach qolgan qism 6 oygacha uzaytiriladi.",
+   "asos": "FK 156-modda"
+  },
+  {
+   "atama": "Yengib bo‘lmas kuch",
+   "tarif": "Muayyan sharoitlarda oldini olib bo‘lmaydigan favqulodda hodisa; u da’vo qo‘zg‘atishga to‘sqinlik qilsa, da’vo muddati to‘xtatiladi.",
+   "asos": "FK 156-modda 1-qism 1-band"
+  },
+  {
+   "atama": "Moratoriy",
+   "tarif": "O‘zbekiston Respublikasi Hukumati tomonidan majburiyatlarni bajarishning kechiktirilishi; da’vo muddatini to‘xtatish asosi.",
+   "asos": "FK 156-modda 1-qism 2-band"
+  },
+  {
+   "atama": "Da’vo muddatining uzilishi",
+   "tarif": "Da’vo qo‘zg‘atilishi yoki majbur shaxs qarzni tan olganini ko‘rsatuvchi harakat natijasida muddatning yangidan boshlanishi; o‘tgan vaqt hisobga olinmaydi.",
+   "asos": "FK 157-modda"
+  },
+  {
+   "atama": "Qarzni tan olish harakatlari",
+   "tarif": "Qarzning bir qismini to‘lash, solishtirish dalolatnomasi tuzish, to‘lov talabnomasini aksept qilish kabi vakolatli vakil tomonidan qilingan harakatlar.",
+   "asos": "Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band"
+  },
+  {
+   "atama": "Da’vo muddatini tiklash",
+   "tarif": "Muddatni o‘tkazib yuborish sababi uzrli deb topilganda buzilgan huquqning sud tomonidan himoya qilinishi; sabab oxirgi 6 oyda yuz bergan bo‘lishi kerak.",
+   "asos": "FK 159-modda"
+  },
+  {
+   "atama": "Qo‘shimcha talablar",
+   "tarif": "Neustoyka, garov, kafolat kabi talablar; asosiy talab bo‘yicha da’vo muddati o‘tishi bilan ular bo‘yicha ham muddat o‘tgan hisoblanadi.",
+   "asos": "FK 162-modda"
+  },
+  {
+   "atama": "Da’vo muddati joriy qilinmaydigan talablar",
+   "tarif": "Shaxsiy nomulkiy huquqlarni himoya qilish, omonatlarni berish, hayot va sog‘liqqa yoki jinoyat bilan yetkazilgan zararni to‘lash, negator talablar va boshqalar.",
+   "asos": "FK 163-modda"
+  },
+  {
+   "atama": "Pretenziya muddati",
+   "tarif": "Nizoni sudgacha hal qilish tartibi doirasida talab qo‘yish uchun qonunchilikda yoki shartnomada belgilangan muddat; da’vo muddati hisoblanmaydi.",
+   "asos": "Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 3-band"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "fh1-07-S1",
+   "vaziyat": "«Vodiy Don» MChJ «Farg‘ona Tekstil» AJga qarshi bitta da’vo arizasida 2 ta mustaqil talab qo‘ydi: 2021-yil martida to‘lanishi kerak bo‘lgan mahsulot qarzini va 2024-yil aprelida to‘lanishi kerak bo‘lgan mahsulot qarzini undirish. Da’vo 2026-yil mayida berilgan. AJ da’vo muddati o‘tganini aytib, da’voni to‘liq rad etishni so‘radi.",
+   "variantlar": [
+    "Da’vo to‘liq rad etiladi: arizadagi talablardan biri bo‘yicha muddat o‘tgan, bu butun da’voga ta’sir qiladi",
+    "2021-yilgi qarz bo‘yicha da’vo rad etiladi, 2024-yilgi qarz bo‘yicha da’vo mazmunan ko‘rib chiqiladi",
+    "Da’vo to‘liq ko‘rib chiqiladi: talablar bitta arizada berilgani uchun muddat umumiy hisoblanadi"
+   ],
+   "c": 1,
+   "izoh": "Plenumga ko‘ra bitta arizada bir nechta mustaqil talab qo‘yilib, ularning ayrimlari bo‘yicha da’vo muddati o‘tgan bo‘lsa, muddati o‘tmagan talablar bo‘yicha da’voni muddat o‘tgani asosida rad etish mumkin emas. 2021-yilgi qarz bo‘yicha 3 yillik muddat o‘tgan, 2024-yilgi qarz bo‘yicha esa o‘tmagan.",
+   "asos": "FK 150-modda; FK 153-modda 3-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 8.4-band"
+  },
+  {
+   "id": "fh1-07-S2",
+   "vaziyat": "Birinchi instansiya sudi javobgarning arizasi bo‘yicha «Shohida Tekstil» MChJning da’vosini da’vo muddati o‘tgani uchun rad etdi; sud so‘raganda MChJ vakili muddatni o‘tkazib yuborish sabablarini ko‘rsatmagan edi. Apellyatsiya shikoyatida MChJ ilk bor sabablarni bayon qilib, muddatni tiklashni so‘radi. Apellyatsiya sudi ishni apellyatsiya tartibida ko‘rmoqda.",
+   "variantlar": [
+    "Muddat tiklanadi: uzrli sabablarni har qanday instansiyada ko‘rsatish mumkin",
+    "Ish birinchi instansiyaga yangidan ko‘rish uchun yuboriladi, chunki tiklash masalasi hal qilinmagan",
+    "Tiklash so‘rovi qanoatlantirilmaydi: muddatni faqat birinchi instansiya sudi tiklashi mumkin"
+   ],
+   "c": 2,
+   "izoh": "Plenumga ko‘ra muddat o‘tkazib yuborilish sababini uzrli deb topish va muddatni tiklash faqat birinchi instansiya sudi tomonidan amalga oshiriladi; apellyatsiya instansiyasida berilgan bunday ariza, ish birinchi instansiya qoidalari bo‘yicha ko‘rilayotgan hol bundan mustasno, muddatni tiklashga asos bo‘lmaydi.",
+   "asos": "FK 159-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 16.1-band"
+  },
+  {
+   "id": "fh1-07-S3",
+   "vaziyat": "«Ko‘kcha Savdo» MChJ va «Navbahor» AJ yetkazib berish shartnomasida «taraflar muzokara olib borayotgan davrda da’vo muddati to‘xtatiladi» degan shartni kelishgan. Sudda AJ muddat o‘tganini aytib, uni qo‘llashni so‘radi. MChJ esa muzokaralar 8 oy davom etgani, shu davr hisobga olinsa muddat o‘tmaganini aytmoqda.",
+   "variantlar": [
+    "Shart hisobga olinmaydi: to‘xtatish asoslari faqat Kodeks bilan belgilanadi, kelishuv o‘z-o‘zidan haqiqiy emas",
+    "Shart hisobga olinadi: taraflar muddatni qisqartirishga emas, uni uzaytirishga kelishgan",
+    "Shart qisman hisobga olinadi: muzokaralarning oxirgi 6 oyga to‘g‘ri kelgan qismi chiqarib tashlanadi"
+   ],
+   "c": 0,
+   "izoh": "Da’vo muddati o‘tishini to‘xtatish va uzilish asoslari FK bilan belgilanadi, to‘xtatish asoslari ro‘yxati tugal. Plenumga ko‘ra kelishuvda nazarda tutilgan boshqa to‘xtatish asoslari o‘z-o‘zidan haqiqiy emas va sud ularni hisobga olmaydi.",
+   "asos": "FK 152-modda; FK 156-modda 1-qism; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 6-band, 12-band"
+  },
+  {
+   "id": "fh1-07-S4",
+   "vaziyat": "«Qashqa Gaz» AJ «Shirin Non» MChJga to‘lov talabnomasini bankdagi hisob raqami orqali yubordi. MChJ da’vo muddati tugashiga 3 oy qolganda talabnomani aksept qildi, biroq pul yetarli bo‘lmagani uchun to‘lov amalga oshmadi. AJ aksept kunidan 2 yil o‘tib da’vo qildi. MChJ asl muddat allaqachon o‘tganini aytmoqda.",
+   "variantlar": [
+    "Da’vo rad etiladi: aksept to‘lov bilan yakunlanmagani uchun qarzni tan olish hisoblanmaydi",
+    "Da’vo muddatida berilgan: talabnomani aksept qilish qarzni tan olish sifatida muddatni uzgan",
+    "Da’vo rad etiladi: aksept muddatni uzmagan, balki to‘xtatgan, qolgan qism 6 oyda tugagan"
+   ],
+   "c": 1,
+   "izoh": "Majbur shaxsning qarzni tan olganligini ko‘rsatuvchi harakatlari da’vo muddatini uzadi va u yangidan boshlanadi. Plenumga ko‘ra bankdagi hisob raqamiga qo‘yilgan to‘lov talabnomasini aksept qilish shunday harakatlardan biri; aksept muddat ichida qilingani uchun yangi 3 yillik muddat hali o‘tmagan.",
+   "asos": "FK 157-modda; Oliy xo‘jalik sudi Plenumining 19.06.2015 yildagi 282-son qarori, 13.3-band"
+  },
+  {
+   "id": "fh1-07-S5",
+   "vaziyat": "Po‘latov Abror 2012-yilda bankka talab qilib olinguncha omonat qo‘ygan va 2026-yilda uni qaytarishni talab qildi. Bank omonatni berishdan bosh tortdi. Sudda bank 3 yillik da’vo muddati allaqachon o‘tganini aytib, uni qo‘llashni so‘radi.",
+   "variantlar": [
+    "Bank arizasi rad etiladi: omonatchining bankka omonatni berish haqidagi talabiga da’vo muddati joriy qilinmaydi",
+    "Bank arizasi qanoatlantiriladi: muddat omonat qo‘yilgan kundan o‘tib, 2015-yilda tugagan",
+    "Bank arizasi qisman qanoatlantiriladi: omonat da’vodan oldingi 3 yil uchun undiriladi"
+   ],
+   "c": 0,
+   "izoh": "Omonatchilarning o‘z omonatlarini berish to‘g‘risida bankka qo‘yadigan talablariga da’vo muddati joriy qilinmaydi. Shu sababli bankning muddatni qo‘llash haqidagi arizasi rad etiladi va omonat to‘liq qaytarilishi kerak.",
+   "asos": "FK 163-modda 3-xatboshi; FK 153-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "fh1-07-M1",
+   "topshiriq": "Har bir holatni uning da’vo muddatiga ta’siri bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Qarzdor qarzning bir qismini muddat ichida to‘ladi",
+     "Muddat uziladi va yangidan boshlanadi"
+    ],
+    [
+     "Muddatning oxirgi 6 oyida mediatsiya kelishuvi tuzildi",
+     "Muddat o‘tishi to‘xtab turadi"
+    ],
+    [
+     "Sud da’voni ko‘rmasdan qoldirdi",
+     "Muddat umumiy tartibda davom etadi"
+    ],
+    [
+     "Sud o‘tkazib yuborish sababini uzrli deb topdi",
+     "Buzilgan huquq himoya qilinadi"
+    ],
+    [
+     "Omonatchi bankdan omonatini talab qildi",
+     "Da’vo muddati joriy qilinmaydi"
+    ]
+   ],
+   "asos": "FK 157-modda; FK 156-modda 1-qism 6-band; FK 158-modda 1-qism; FK 159-modda; FK 163-modda 3-xatboshi"
+  },
+  {
+   "id": "fh1-07-M2",
+   "topshiriq": "Har bir shartnoma muddatini uning tugash sanasi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Shartnoma 2026-yil 31-mayda tuzilgan, muddat 1 oy",
+     "2026-yil 30-iyun"
+    ],
+    [
+     "Shartnoma 2026-yil 6-aprelda (dushanba) tuzilgan, muddat 3 hafta",
+     "2026-yil 27-aprel"
+    ],
+    [
+     "Shartnoma 2026-yil 10-aprelda tuzilgan, muddat yarim oy",
+     "2026-yil 25-aprel"
+    ],
+    [
+     "Majburiyat 2026-yilning 3-choragi davomida bajariladi",
+     "2026-yil 30-sentabr"
+    ],
+    [
+     "Shartnoma 2025-yil 5-mayda tuzilgan, muddat 1 yil",
+     "2026-yil 5-may"
+    ]
+   ],
+   "asos": "FK 146-modda; FK 147-modda"
+  },
+  {
+   "id": "fh1-07-M3",
+   "topshiriq": "Har bir holatni da’vo muddati o‘ta boshlaydigan payt bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Tovar haqi shartnomada ko‘rsatilgan sanada to‘lanmadi",
+     "Ijro muddati tamom bo‘lganidan keyin"
+    ],
+    [
+     "Qarz qaytarish payti kelishilmasdan berildi",
+     "Kreditorda talab qo‘yish huquqi paydo bo‘lgan vaqtdan"
+    ],
+    [
+     "Ish beruvchi xodimi yetkazgan zararni jabrlanuvchiga to‘lab, xodimdan talab qilmoqda",
+     "Asosiy majburiyat bajarilgan paytdan"
+    ],
+    [
+     "Qarz talab qilinganda qaytariladi, talabni bajarish uchun 7 kun beriladi",
+     "Imtiyozli muddat tamom bo‘lganidan keyin"
+    ],
+    [
+     "Fuqaroning avtomobili shikastlantirildi",
+     "Huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan"
+    ]
+   ],
+   "asos": "FK 154-modda 1-qism, 2-qism, 3-qism, 4-qism; FK 1001-modda 1-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "fh1-07-B1",
+   "matn": "Da’vo muddati — shaxs o‘zining buzilgan huquqini ___ yo‘li bilan himoya qilishi mumkin bo‘lgan muddatdir.",
+   "javob": [
+    "da’vo qo‘zg‘atish"
+   ],
+   "asos": "FK 149-modda"
+  },
+  {
+   "id": "fh1-07-B2",
+   "matn": "Da’vo muddatlari va ularni hisoblash tartibi taraflarning ___ bilan o‘zgartirilishi mumkin emas.",
+   "javob": [
+    "kelishuvi"
+   ],
+   "asos": "FK 152-modda 1-qism"
+  },
+  {
+   "id": "fh1-07-B3",
+   "matn": "Qo‘llanish to‘g‘risida nizodagi taraf bayon qilgan da’vo muddatining o‘tishi sudning ___ haqida qaror chiqarishi uchun asos bo‘ladi.",
+   "javob": [
+    "da’voni rad etish"
+   ],
+   "asos": "FK 153-modda 3-qism"
+  },
+  {
+   "id": "fh1-07-B4",
+   "matn": "Da’vo muddatining o‘tishi belgilangan tartibda ___ bilan, shuningdek majbur shaxs qarzni ___ ko‘rsatuvchi harakatlarni qilishi bilan uziladi.",
+   "javob": [
+    "da’vo qo‘zg‘atilishi",
+    "tan olganligini"
+   ],
+   "asos": "FK 157-modda 1-qism"
+  },
+  {
+   "id": "fh1-07-B5",
+   "matn": "Asosiy talab bo‘yicha da’vo muddati o‘tishi bilan ___ talablar (neustoyka, garov, kafolat va shu kabilar) bo‘yicha da’vo muddati ham o‘tgan hisoblanadi.",
+   "javob": [
+    "qo‘shimcha"
+   ],
+   "asos": "FK 162-modda"
+  }
+ ]
+}

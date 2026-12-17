@@ -211,10 +211,14 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const K = oyinlar.filter(k => OYINLAR.some(o => o[0] === k));
   const asos = (QOLIPLAR[tpl] || QOLIPLAR.toliq)();
   // AI yashirin o'yinni taklif qilsa — o'rniga viktorina
-  const [q, v] = await Promise.all([
+  // 17.12: yangi savol bazasi bor mavzuda (api: action=baza) — dars savollari barcha turlarda (test, to'g'ri/noto'g'ri, yozma, shkala, tartib),
+  // kazus bosqichi bazadagi IRAC kazusidan. Ustoz o'z savollarini bergan bo'lsa — o'shalar.
+  const [q, v, bz] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     !kon && !sgAI?.length && asos.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
+    qs?.length ? {} : apiGet('baza', { set, n: 40 }).catch(() => ({})),
   ]);
+  if (!qs?.length && bz?.qs?.length >= 10) qs = bz.qs.map(({ d, ...x }) => x);
   // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
   const jami = qs?.length || (q.items || []).length || 30;
   const L = kon
@@ -225,7 +229,8 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
         ? oyinQoy(asos, K)
         : asos;
   // konstruktorda ustoz kazusni o'zi tanlagan — mavzu bankida uzun holat bo'lmasa ham bosqich qoladi (o'z savollaridan yoki efirda o'zi yozadi)
-  const matn = kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
+  const bzKazus = bz?.kz?.txt ? [bz.kz.txt, ...(bz.kz.sv || []).map((x, i) => i + 1 + ') ' + x)].join('\n').slice(0, 1500) : '';
+  const matn = bzKazus || kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
   const yt = v?.v?.[set]?.yt;
   const sg2 = L.map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
   return { nm: String(nom || G[0].title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };

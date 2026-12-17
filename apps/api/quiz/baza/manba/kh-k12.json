@@ -1,0 +1,1253 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Sun’iy intellekt va raqamli texnologiyalarning inson huquq va erkinliklarini ta’minlashdagi o‘rni",
+ "mavzu_id": "k12",
+ "mavzu_id_izoh": "Saytda k12 = sun’iy intellekt mavzusi (dastur M9).",
+ "dastur_mavzu_raqami": 9,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil 30-aprel referendumida qabul qilingan yangi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 13, 19, 20, 26, 31, 55-moddalar",
+  "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun (02.07.2019, O‘RQ-547; 2026-yil 26-martdagi O‘RQ-1125-son Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-4396419",
+  "«Axborotlashtirish to‘g‘risida»gi Qonun (11.12.2003, 560-II; sun’iy intellektga oid 3, 4, 6, 7-1, 12-1-moddalardagi normalar 2026-yil 21-yanvardagi O‘RQ-1115-son Qonun tahririda), rasmiy lotin matni: https://lex.uz/docs/-83472",
+  "«Kiberxavfsizlik to‘g‘risida»gi Qonun (15.04.2022, O‘RQ-764), rasmiy lotin matni: https://lex.uz/docs/-5960604 — 3, 4, 6, 8, 10, 11-moddalar",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU, 2026/2027), M9/A9 «Sun’iy intellekt va raqamli texnologiyalarning inson huquq va erkinliklarini ta’minlashdagi o‘rni»",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni ochiq manbada topilmadi; savollar Konstitutsiya va yuqoridagi qonunlar matniga asoslangan"
+ ],
+ "savollar": [
+  {
+   "id": "kh-12-01",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra shaxs o‘zi to‘g‘risida qonunga xilof yo‘l bilan to‘plangan ma’lumotlarga nisbatan nimani talab qilishga haqli?",
+   "o": [
+    "Ularning arxivga o‘tkazilishini",
+    "Ularning yo‘q qilinishini",
+    "Ularning egasizlantirilishini",
+    "Ularning maxfiy deb belgilanishini"
+   ],
+   "c": 1,
+   "e": "Har kim o‘zi haqida qonunga xilof yo‘l bilan to‘plangan yoki huquqiy asoslarga ega bo‘lmay qolgan ma’lumotlarning yo‘q qilinishini talab qilishga haqli. Arxivlash, egasizlantirish yoki maxfiylik rejimi bu ma’lumotlarning mavjudligini saqlab qoladi.",
+   "asos": "Konstitutsiya 31-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-02",
+   "tur": "test",
+   "q": "Bank mobil ilovasi algoritm yordamida Tursunova Madinaning kredit arizasini rad etdi, arizani birorta xodim ko‘rmadi. Madina bunga yozma rozilik bermagan, bank bilan shartnomasi yo‘q, qonunchilikda bunday hol nazarda tutilmagan. Bu qaror qanday baholanadi?",
+   "o": [
+    "Qonunga xilof: Madina bunday qarorga duchor etilmaslik huquqiga ega",
+    "Qonuniy: qaror bankning o‘z axborot tizimi tomonidan qabul qilingan",
+    "Qonuniy: kredit berish yoki bermaslik bankning ixtiyoridagi masala",
+    "Qonunga xilof: rad etish uchun vakolatli davlat organining roziligi kerak"
+   ],
+   "c": 0,
+   "e": "Subyekt yuridik oqibat keltirib chiqaradigan, faqat avtomatlashtirilgan ishlov berishga asoslangan qarorga duchor etilmaslik huquqiga ega. Bunday qarorga faqat yozma rozilik, mavjud shartnomani ijro etish yoki qonunchilikda nazarda tutilgan hollarda yo‘l qo‘yiladi, Madinaning holatida esa bularning birortasi yo‘q.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-03",
+   "tur": "test",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunga ko‘ra sun’iy intellekt deganda nima tushuniladi?",
+   "o": [
+    "Axborotni to‘plash, saqlash va tarqatish uchun qo‘llaniladigan usullar majmui",
+    "Axborot resurslari, axborot texnologiyalari va aloqa vositalari majmui",
+    "Kibermakonda tahdidlarni aniqlashga mo‘ljallangan dasturiy vositalar majmui",
+    "Inson bilim va ko‘nikmalariga taqlid qiluvchi texnologik yechimlar majmui"
+   ],
+   "c": 3,
+   "e": "Sun’iy intellekt inson bilim va ko‘nikmalariga taqlid qilib, mustaqil o‘rganish va yechim izlash orqali inson aqliy faoliyati natijalariga taqqoslanadigan natijalarni beradigan texnologik yechimlar majmuidir. Qolgan ta’riflar axborot texnologiyasi va axborot tizimi tushunchalariga yaqin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-04",
+   "tur": "test",
+   "q": "Hokimlik xodimi Rahmonov Ulug‘bek fuqaroning uy-joy navbatiga qo‘yish haqidagi arizasini sun’iy intellekt tizimi bergan xulosaga tayanib rad etdi va boshqa hech narsani tekshirmadi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Qonunga muvofiq: tizim davlat organining rasmiy axborot tizimi hisoblanadi",
+    "Qonunga zid: davlat organlariga sun’iy intellektdan foydalanish taqiqlangan",
+    "Qonunga muvofiq: xulosani xodim imzolagani yetarli asos hisoblanadi",
+    "Qonunga zid: bunday qarorda yagona asos mashina xulosasi bo‘lishi mumkin emas"
+   ],
+   "c": 3,
+   "e": "Inson huquq va erkinligiga aloqador yuridik ahamiyatga ega qaror qabul qilishda faqat sun’iy intellekt xulosalariga tayanish mumkin emas. Sun’iy intellektdan foydalanishning o‘zi taqiqlanmagan, xodimning imzosi esa mustaqil tekshiruv o‘rnini bosmaydi.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 7-1-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-05",
+   "tur": "test",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunda sun’iy intellekt asosida ishlaydigan axborot tizimlariga nisbatan qanday umumiy talab belgilangan?",
+   "o": [
+    "Davlat organi ruxsati bilan ishga tushirilishi va har yili qayta tekshirilishi",
+    "Ishlab chiquvchisi O‘zbekiston rezidenti bo‘lishi va serveri hududda joylashishi",
+    "Inson hayoti, sog‘lig‘i, sha’ni va boshqa huquqlariga putur yetkazmaslik",
+    "Har bir chiqargan xulosasi bo‘yicha foydalanuvchiga yozma hisobot berib borishi"
+   ],
+   "c": 2,
+   "e": "Sun’iy intellekt yordamida yaratilgan axborot resurslari va shunday texnologiyalar asosidagi tizimlar insonga, uning hayoti, sog‘lig‘i, erkinligi, sha’ni, qadr-qimmatiga putur yetkazmasligi va boshqa ajralmas huquqlarini buzmasligi shart. Ruxsat, rezidentlik yoki hisobot talablari bu moddada belgilanmagan.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 7-1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-06",
+   "tur": "test",
+   "q": "Toshkentdagi «Smart Ko‘z» MChJ savdo markaziga kirayotganlarni tanib olish uchun ularning yuz tasvirlarini yig‘ib, bazaga kiritmoqda; kiruvchilardan bu haqda hech narsa so‘ralmaydi. Qonunchilikda bunday hol nazarda tutilmagan. Bu faoliyat qanday baholanadi?",
+   "o": [
+    "Joiz: yuz tasviri jamoat joyida hamma ko‘ra oladigan ochiq ma’lumot hisoblanadi",
+    "Joiz: tijorat tashkiloti o‘z hududida xavfsizlikni ta’minlashga haqli",
+    "Joiz emas: tijorat tashkilotlariga bunday ma’lumot yig‘ish taqiqlangan",
+    "Joiz emas: identifikatsiya uchun bunday ma’lumotga subyekt roziligi kerak"
+   ],
+   "c": 3,
+   "e": "Shaxsni aniqlash uchun foydalaniladigan biometrik ma’lumotlarga subyektning roziligi bilan, xalqaro shartnoma, odil sudlov, ijro ishi va qonunchilikda nazarda tutilgan boshqa hollardagina ishlov berilishi mumkin. Rozilik bo‘lsa, tijorat tashkiloti ham bunday ma’lumotga ishlov berishi mumkin, shu sababli mutlaq taqiq haqidagi variant ham noto‘g‘ri.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 26-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-07",
+   "tur": "test",
+   "q": "«Global Travel» MChJ mijoz Qodirova Shahnozaning pasport ma’lumotlarini shaxsga doir ma’lumotlar bir xilda himoya qilinishini ta’minlamaydigan davlatdagi hamkoriga yubormoqchi. Xalqaro shartnoma yo‘q. Qaysi holda yuborish mumkin?",
+   "o": [
+    "Firma vakolatli organga oldindan xabar berganda",
+    "Hamkor davlatda turizm faoliyati litsenziyalanganda",
+    "Shahnoza bunday uzatishga rozilik berganda",
+    "Ma’lumotlar uzatishdan oldin shifrlab qo‘yilganda"
+   ],
+   "c": 2,
+   "e": "Himoya darajasi bir xil bo‘lmagan davlatga ma’lumotlarni uzatish subyekt roziligi bilan, konstitutsiyaviy tuzum, jamoat tartibi, fuqarolar huquqlari va aholi sog‘lig‘ini himoya qilish zarur bo‘lganda yoki xalqaro shartnomada nazarda tutilgan hollarda mumkin. Xabarnoma, litsenziya yoki shifrlash qonunda asos sifatida ko‘rsatilmagan.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 15-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-08",
+   "tur": "test",
+   "q": "Qonunchilikka ko‘ra quyidagilardan qaysi biri shaxsga doir maxsus ma’lumotlar jumlasiga kiradi?",
+   "o": [
+    "Yashash manzili to‘g‘risidagi ma’lumotlar",
+    "Bank hisobvarag‘i to‘g‘risidagi ma’lumotlar",
+    "Sudlanganlik to‘g‘risidagi ma’lumotlar",
+    "Telefon raqami to‘g‘risidagi ma’lumotlar"
+   ],
+   "c": 2,
+   "e": "Maxsus ma’lumotlarga irqiy yoki ijtimoiy kelib chiqish, siyosiy, diniy yoki dunyoqarashga oid e’tiqodlar, partiya va kasaba uyushmasiga a’zolik, salomatlik, shaxsiy hayot va sudlanganlik haqidagi ma’lumotlar kiradi. Manzil, hisobvaraq va telefon raqami oddiy shaxsga doir ma’lumot hisoblanadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-09",
+   "tur": "test",
+   "q": "«Faol Yoshlar» mobil ilovasi foydalanuvchilarning diniy e’tiqodi haqida so‘rovnoma o‘tkazib, javoblarni bazaga yozmoqda. Foydalanuvchi Sobirov Kamol bunga rozilikni ilovadagi ovozli xabar orqali bildirdi. Bu rozilik yetarlimi?",
+   "o": [
+    "Yetarli emas: bunday ma’lumot uchun yozma yoki elektron hujjat shaklidagi rozilik kerak",
+    "Yetarli: rozilik uning olinganini tasdiqlash imkonini beruvchi har qanday shaklda beriladi",
+    "Yetarli emas: bunday ma’lumotga ishlov berish uchun rozilik notarial tasdiqlanadi",
+    "Yetarli: ovozli xabar qonunchilikda elektron hujjatga tenglashtirilgan"
+   ],
+   "c": 0,
+   "e": "Diniy e’tiqodga oid ma’lumot maxsus ma’lumot bo‘lib, unga ishlov berish uchun subyektning yozma shakldagi, shu jumladan elektron hujjat tarzidagi roziligi talab etiladi. Har qanday shakldagi rozilik haqidagi umumiy qoida faqat oddiy ma’lumotlarga taalluqli.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 1-qism, 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 25-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-10",
+   "tur": "test",
+   "q": "Ilmiy xodim Yo‘ldosheva Feruza sotsiologik tadqiqot uchun 500 nafar respondentning shaxsga doir ma’lumotlarini to‘pladi. Qonunga ko‘ra u bu ma’lumotlarga qanday ishlov berishi shart?",
+   "o": [
+    "Ma’lumotlarni shifrlab saqlagan holda ishlov berishi",
+    "Vakolatli organga xabar berib, so‘ng ishlov berishi",
+    "Ilmiy kengash qarori asosida ishlov berishi",
+    "Ma’lumotlarni egasizlantirgan holda ishlov berishi"
+   ],
+   "c": 3,
+   "e": "Tarixiy, statistik, sotsiologik va ilmiy tadqiqotlar uchun ishlov berilayotganda mulkdor, operator va uchinchi shaxs ma’lumotlarni egasizlantirishi shart. Shifrlash, xabarnoma yoki ichki qaror bu talabning o‘rnini bosmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 16-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-11",
+   "tur": "test",
+   "q": "Fitnes-klub ma’muri Saidov Jahongir klub mijozlarining ismi va telefon raqamlari ro‘yxatini ochiq Telegram kanalida hammaga e’lon qildi. Qonunga ko‘ra bu harakat ishlov berishning qaysi turiga kiradi?",
+   "o": [
+    "Shaxsga doir ma’lumotlarni tarqatish",
+    "Shaxsga doir ma’lumotlarni berish",
+    "Shaxsga doir ma’lumotlardan foydalanish",
+    "Shaxsga doir ma’lumotlarni egasizlantirish"
+   ],
+   "c": 0,
+   "e": "Ma’lumotlarni nomuayyan doiradagi shaxslarga oshkor etish, jumladan Internetga joylashtirish tarqatish hisoblanadi. Berish esa ma’lumotlarni muayyan shaxsga oshkor etishdir, shu sababli ochiq kanalda e’lon qilish berish emas.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 13-modda 1-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 14-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-12",
+   "tur": "test",
+   "q": "Karimov Sherzod onlayn do‘konga faqat aksiyalar haqida xabar olish uchun bergan rozilikni yozma ravishda chaqirib oldi. Do‘kon uning ma’lumotlariga boshqa maqsadda ishlov bermaydi. Do‘kon ularga nisbatan qanday yo‘l tutishi lozim?",
+   "o": [
+    "Ularni yo‘q qilish choralarini ko‘rishi lozim",
+    "Ularni egasizlantirib saqlab qolishi lozim",
+    "Ularni 1 yil saqlab, so‘ng o‘chirishi lozim",
+    "Ularni arxivga o‘tkazib qo‘yishi lozim"
+   ],
+   "c": 0,
+   "e": "Subyektning ishlov berishga roziligi chaqirib olinganda mulkdor, operator va uchinchi shaxs ma’lumotlarni yo‘q qilishi lozim. Boshqa qonuniy asos yo‘qligi sababli ularni saqlab qolish uchun asos qolmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 31-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-13",
+   "tur": "test",
+   "q": "«Tez Kuryer» MChJ rahbari xodimlarning shaxsiy messenjerdagi yozishmalarini ularga bildirmasdan maxsus dastur orqali o‘qib bormoqda. Sud qarori yo‘q. Bu holat Konstitutsiyaga ko‘ra qanday baholanadi?",
+   "o": [
+    "Muvofiq: ish beruvchi xodimlarning mehnat intizomini nazorat qilishga haqli",
+    "Muvofiq: yozishmalar ish vaqtida olib borilgan bo‘lsa, nazorat joiz",
+    "Zid: xodimlar yozishmalarini faqat prokuror tekshirishga haqli",
+    "Zid: xabarlar sirini cheklash qonun va sud qarori asosidagina mumkin"
+   ],
+   "c": 3,
+   "e": "Har kim yozishmalari, telefon so‘zlashuvlari, pochta, elektron va boshqa xabarlari sir saqlanishi huquqiga ega, uni cheklashga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi. Ish beruvchining intizomiy nazorati yoki prokurorning o‘zi bu talabni almashtirmaydi.",
+   "asos": "Konstitutsiya 31-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-14",
+   "tur": "test",
+   "q": "Telegram kanali egasi Mamatov Sanjar sun’iy intellekt yordamida tanishi Qosimova Zulfiyaning yuz tasvirini boshqa videoga joylab, kanalida tarqatdi. Zulfiya buzilgan huquqlarini himoya qilish uchun qaysi yo‘ldan foydalanishga haqli?",
+   "o": [
+    "Avval vakolatli organga shikoyat qilib, sudga rad javobi olingach murojaat qilish",
+    "Sanjardan tasviridan foydalanganlik uchun litsenziya haqini undirish",
+    "Sudga zararni qoplash va ma’naviy ziyon kompensatsiyasi haqida da’vo berish",
+    "Mahalla fuqarolar yig‘ini orqali Sanjarga jarima qo‘llashni so‘rash"
+   ],
+   "c": 2,
+   "e": "Sun’iy intellekt yordamida shaxsga doir ma’lumotlarga qonunga xilof ishlov berish va ularni Internetda tarqatish axborot resursi egasi uchun taqiqlangan. Huquqlari buzilgan shaxs zararni qoplash va ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi da’vo bilan bevosita sudga murojaat qilishi mumkin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 1-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-15",
+   "tur": "test",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra kiberxavfsizlik deganda nima tushuniladi?",
+   "o": [
+    "Kibermakonda shaxs, jamiyat va davlat manfaatlariga tahdid soluvchi omillar majmui",
+    "Kibermakonda shaxs, jamiyat va davlat manfaatlarini himoya qilish chora-tadbirlari majmui",
+    "Kibermakonda shaxs, jamiyat va davlat manfaatlarining himoyalanganlik holati",
+    "Kibermakonda shaxs, jamiyat va davlat manfaatlariga qasddan qilingan harakat"
+   ],
+   "c": 2,
+   "e": "Kiberxavfsizlik deganda chora-tadbirlar yoki harakat emas, balki kibermakonda shaxs, jamiyat va davlat manfaatlarining tashqi va ichki tahdidlardan himoyalanganlik holati tushuniladi. Tahdid omillari majmui kibertahdidni, chora-tadbirlar majmui kiberhimoyani, qasddan qilingan harakat esa kiberhujumni bildiradi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-16",
+   "tur": "test",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri kiberxavfsizlikni ta’minlashning asosiy prinsiplari qatoriga kiradi?",
+   "o": [
+    "Kiberxavfsizlik tizimini yaratishda xorijiy ishlab chiqaruvchilar ustuvorligi",
+    "Kibermakonda shaxs, jamiyat va davlat manfaatlarini himoya qilish ustuvorligi",
+    "Kiberxavfsizlik hodisalari to‘g‘risidagi axborotning to‘liq maxfiyligi",
+    "Kibermakonda davlat manfaatlarining shaxs manfaatlaridan ustuvorligi"
+   ],
+   "c": 1,
+   "e": "Asosiy prinsiplar qatorida qonuniylik, kibermakonda shaxs, jamiyat va davlat manfaatlarini himoya qilish ustuvorligi, yagona yondashuv, mahalliy ishlab chiqaruvchilar ustuvorligi va xalqaro hamkorlikka ochiqlik ko‘rsatilgan. Qonun davlat manfaatini shaxs manfaatidan ustun qo‘ymaydi, balki ularni birgalikda himoya qiladi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 4-modda; «Kiberxavfsizlik to‘g‘risida»gi Qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-17",
+   "tur": "test",
+   "q": "«Ishonch Bank» ATB mobil ilovasi serveriga kiberhujum uyushtirilib, mijozlarning shaxsga doir ma’lumotlari o‘g‘irlangani aniqlandi. «Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra bank qanday yo‘l tutishi shart?",
+   "o": [
+    "Hujum izlarini o‘chirib, tizimni darhol yangidan o‘rnatishi shart",
+    "Vakolatli organni xabardor qilib, raqamli izlarni saqlab qolishi shart",
+    "Hodisa haqidagi axborotni darhol ommaviy axborot vositalarida e’lon qilishi shart",
+    "Hodisani o‘zi tekshirib, natijasini hech kimga ma’lum qilmasligi shart"
+   ],
+   "c": 1,
+   "e": "Kiberxavfsizlik subyekti ma’lumotlarning o‘g‘irlanishi va qonunga xilof tarqatilishining oldini olishi, sodir bo‘lgan hodisa to‘g‘risida vakolatli davlat organini xabardor qilishi va hodisani fosh etish uchun raqamli izlar yo‘qolishiga yo‘l qo‘ymasligi kerak. Hodisani mustaqil tekshirgan egasi ham natijalar haqida vakolatli organni xabardor qiladi, zaifliklar haqidagi axborot esa himoya choralari ko‘rilgach oshkor qilinadi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 16-modda 2-qism; «Kiberxavfsizlik to‘g‘risida»gi Qonun 22-modda 2-qism; «Kiberxavfsizlik to‘g‘risida»gi Qonun 24-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-18",
+   "tur": "test",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra mulkdor va operator ko‘radigan huquqiy, tashkiliy va texnik himoya choralari quyidagilardan qaysi birini ta’minlashi kerak?",
+   "o": [
+    "Operator tijorat sirining uchinchi shaxslarga oshkor etilmasligini",
+    "Subyektning shaxsiy hayotiga aralashuvdan himoya qilinish huquqini",
+    "Ma’lumotlar bazasining davlat reyestriga o‘z vaqtida kiritilishini",
+    "Ma’lumotlarning chet davlatlarga to‘siqsiz uzatilishi imkoniyatini"
+   ],
+   "c": 1,
+   "e": "Himoya choralari subyektning shaxsiy hayotiga aralashuvdan himoya qilinish huquqi amalga oshirilishini, ma’lumotlarning yaxlitligi, maxfiyligi va qonunga xilof ishlov berishning oldi olinishini ta’minlashi kerak. Tijorat siri, reyestrga kiritish va transchegaraviy uzatish bu kafolatlar qatoriga kirmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 27-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-19",
+   "tur": "test",
+   "q": "Tuman hokimligi imtiyozli ijara uchun arizalarni sun’iy intellekt tizimi orqali saralaydi. Tizim familiyasi ayrim millatlarga xos bo‘lgan ariza beruvchilarga avtomatik ravishda pastroq ball qo‘ymoqda. Konstitutsiyaga ko‘ra bu amaliyot qanday baholanadi?",
+   "o": [
+    "Zid: fuqarolar millatidan qat’i nazar bir xil huquqqa ega va qonun oldida teng",
+    "Muvofiq: saralashni mansabdor shaxs emas, avtomatlashtirilgan tizim bajaradi",
+    "Muvofiq: imtiyozli ijarani kimga berishni hokimlik o‘z ixtiyori bilan hal qiladi",
+    "Zid: ijara imtiyozlari faqat Oliy Majlis palatalarining qarori bilan beriladi"
+   ],
+   "c": 0,
+   "e": "Barcha fuqarolar millati, tili, ijtimoiy kelib chiqishi va boshqa belgilaridan qat’i nazar bir xil huquq va erkinliklarga ega bo‘lib, qonun oldida tengdir, davlat organining tizimi orqali millatga ko‘ra farqlash shu kafolatni buzadi. Qarorning algoritm vositasida chiqarilgani hokimlikni javobgarlikdan ozod qilmaydi, imtiyozlar esa qonunga muvofiq belgilanadi.",
+   "asos": "Konstitutsiya 19-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-20",
+   "tur": "test",
+   "q": "Murodov Sardorning familiyasi, tug‘ilgan yili va kasbi universitetning hamma foydalanishi mumkin bo‘lgan bitiruvchilar elektron katalogiga kiritilgan. Endi u bu ma’lumotlar ochiq turishini istamaydi. Qonunga ko‘ra ular katalogdan qaysi asosda chiqarib tashlanishi mumkin?",
+   "o": [
+    "Katalog yuritiladigan muddat tugaganidan keyin",
+    "Sardorning o‘zi shu haqda murojaat qilganda",
+    "Katalog egasi bunga o‘z roziligini berganda",
+    "Bitiruvchilar uyushmasi qaror qabul qilganda"
+   ],
+   "c": 1,
+   "e": "Subyekt haqidagi ma’lumotlar hamma foydalanishi mumkin bo‘lgan manbalardan uning murojaatiga ko‘ra, shuningdek vakolatli davlat organi yoki sud qaroriga ko‘ra chiqarib tashlanishi mumkin. Manba egasining roziligi, muddat yoki jamoat birlashmasining qarori bunday asos sifatida ko‘rsatilmagan.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 29-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-21",
+   "tur": "test",
+   "q": "Soliq organining avtomatlashtirilgan tizimi tadbirkor Nazarov Bekzodni «xavfli soliq to‘lovchi» toifasiga kiritdi, bu uning faoliyatiga qo‘shimcha tekshiruvlar keltirib chiqaradi. Konstitutsiyaga ko‘ra Bekzod qanday himoyalanishi mumkin?",
+   "o": [
+    "Uning ustidan davlat organi qarori sifatida sudga shikoyat qilishi mumkin",
+    "Shikoyat qila olmaydi, chunki qarorni xodim emas, dastur qabul qilgan",
+    "Dasturni ishlab chiqqan kompaniyaga da’vo bilan murojaat qilishi kerak",
+    "Avval inson huquqlari bo‘yicha xalqaro organlarga murojaat qilishi kerak"
+   ],
+   "c": 0,
+   "e": "Har kimga davlat organlari va ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlanadi. Qaror avtomatlashtirilgan tizim orqali chiqarilgani uni davlat organi qarori bo‘lishdan to‘xtatmaydi, xalqaro organlarga esa ichki vositalar tugagach murojaat qilinadi.",
+   "asos": "Konstitutsiya 55-modda 2-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-22",
+   "tur": "test",
+   "q": "Klinika registratori Ergasheva Lola bazada bemor Aliyev Rustamning qon guruhi noto‘g‘ri kiritilganini tasodifan aniqladi; Rustam bu haqda hali murojaat qilmagan. Qonunga ko‘ra ma’lumot qachon tuzatilishi kerak?",
+   "o": [
+    "Rustam yozma murojaat qilganidan so‘ng 1 oy ichida",
+    "Nomuvofiqlik aniqlangan paytdan e’tiboran darhol",
+    "Navbatdagi rejali inventarizatsiya o‘tkazilganda",
+    "Bosh shifokor buyrug‘i chiqqanidan so‘ng 5 kun ichida"
+   ],
+   "c": 1,
+   "e": "Haqiqatga to‘g‘ri kelmaydigan ma’lumotlar nomuvofiqlik aniqlangan paytdan e’tiboran darhol o‘zgartiriladi va to‘ldiriladi. Bu holatda subyektning murojaatini kutish talab etilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 11-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-23",
+   "tur": "test",
+   "q": "«Toza Suv» MChJ suv ta’minoti shartnomasini bajarish uchun abonent Yusupova Kamolaning manzili va hisob raqamiga ishlov bermoqda; Kamola alohida rozilik hujjati imzolamagan. Bu ishlov berish qanday baholanadi?",
+   "o": [
+    "Qonunga xilof: har qanday ishlov berish uchun yozma rozilik kerak",
+    "Qonuniy: abonent ma’lumotlari hamma foydalanishi mumkin bo‘lgan ma’lumot",
+    "Qonuniy: subyekt taraf bo‘lgan shartnomani bajarish uchun zarur",
+    "Qonunga xilof: manzil shaxsga doir maxsus ma’lumot hisoblanadi"
+   ],
+   "c": 2,
+   "e": "Ishlov berish subyekt taraf bo‘lgan shartnomani bajarish uchun zarur bo‘lganda rozilikdan tashqari mustaqil asos hisoblanadi. Manzil maxsus ma’lumot emas, yozma rozilik esa maxsus ma’lumotlar uchun talab qilinadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 18-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-24",
+   "tur": "test",
+   "q": "Mobil aloqa operatori abonent Hasanov Azizning joylashuv ma’lumotlarini xizmat ko‘rsatish uchun to‘plagan. Endi u bu ma’lumotlardan Azizga mos reklama yuborish uchun hamkor kompaniya bilan birga foydalanmoqchi. Qonunga ko‘ra operator nima qilishi kerak?",
+   "o": [
+    "Hech narsa: ma’lumotlar operatorning bazasida turibdi",
+    "Vakolatli davlat organini xabardor qilishning o‘zi yetarli",
+    "Maqsad o‘zgargani uchun Azizdan yangi rozilik olishi kerak",
+    "Ma’lumotlarni 1 yil saqlagach, erkin foydalanishi mumkin"
+   ],
+   "c": 2,
+   "e": "Ma’lumotlardan faqat ularni yig‘ishda ilgari bildirilgan maqsadlarda foydalaniladi; ishlov berish maqsadi o‘zgarsa, operator subyektning yangi maqsad uchun roziligini olishi kerak. Bazaga egalik yoki saqlash muddati bu talabni bekor qilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 12-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 19-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-25",
+   "tur": "test",
+   "q": "Qonunga ko‘ra subyekt o‘z shaxsga doir ma’lumotlariga ishlov berilishi haqidagi quyidagi ma’lumotlardan qaysi birini olish huquqiga ega?",
+   "o": [
+    "Operator xodimlarining ish haqi miqdori to‘g‘risidagi axborotni",
+    "Operator foydalanadigan dasturning manba kodi to‘g‘risidagi axborotni",
+    "Boshqa subyektlar ma’lumotlarining tarkibi to‘g‘risidagi axborotni",
+    "Ma’lumotlarga ishlov berish va ularni saqlash muddatlarini"
+   ],
+   "c": 3,
+   "e": "Subyekt ishlov berish fakti, asoslari, maqsadlari, usullari, operator haqidagi ma’lumotlar, ishlov berish va saqlash muddatlari hamda transchegaraviy uzatish haqida axborot olishga haqli. Boshqa shaxslar ma’lumotlari yoki operatorning ichki tijorat axboroti bunga kirmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 22-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-26",
+   "tur": "test",
+   "q": "Shahar telefon ma’lumotnomasini tuzuvchi «Info Shahar» MChJ Sobirova Nigoraning ismi, manzili va telefon raqamini ommaviy ma’lumotnomaga kiritmoqchi. Bu qanday tartibda mumkin?",
+   "o": [
+    "Roziliksiz kiritishi mumkin: ma’lumotlar maxsus emas",
+    "Kiritishi mumkin emas: manzil ma’lumotnomaga kiritilmaydi",
+    "Nigoraning yozma roziligi bilan kiritishi mumkin",
+    "Kiritishi mumkin emas: bunday ma’lumotnomani davlat yuritadi"
+   ],
+   "c": 2,
+   "e": "Hamma foydalanishi mumkin bo‘lgan manbalarga subyektning yozma roziligi bilan familiyasi, ismi, otasining ismi, tug‘ilgan yili va joyi, manzili, abonent raqami va kasbi kiritilishi mumkin. Ma’lumotning maxsus emasligi rozilik talabini bekor qilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 29-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-27",
+   "tur": "test",
+   "q": "Sug‘urta kompaniyasi Abdullayev Doston bilan tuzilgan shartnomani bajarish doirasida unga to‘lanadigan sug‘urta tovonini faqat algoritm yordamida hisoblab chiqdi. Doston natijaga e’tiroz bildirdi. Kompaniya qanday yo‘l tutishi shart?",
+   "o": [
+    "E’tirozni ko‘rib chiqib, natijasi haqida Dostonga yozma xabar berishi",
+    "E’tirozni rad etishi: shartnomaga asoslangan qarorga e’tiroz qilinmaydi",
+    "Ishni ko‘rib chiqish uchun vakolatli davlat organiga yuborib qo‘yishi",
+    "Qarorni bekor qilib, tovonni Doston so‘ragan miqdorda to‘lashi"
+   ],
+   "c": 0,
+   "e": "Shartnoma ijrosi uchun avtomatlashtirilgan qaror qabul qilishga yo‘l qo‘yiladi, ammo operator subyektga e’tiroz bildirish imkonini berishi, e’tirozni ko‘rib chiqishi va natijasi haqida uni yozma xabardor qilishi shart. E’tirozning o‘zi talab qilingan summani to‘lash majburiyatini keltirib chiqarmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 2-qism, 3-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-28",
+   "tur": "test",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunning asosiy prinsiplari qatorida quyidagilardan qaysi biri nazarda tutilgan?",
+   "o": [
+    "Operator manfaatlarining subyekt manfaatlaridan ustuvorligi",
+    "Ma’lumotlarga ishlov berishning to‘liq ochiqligi va oshkoraligi",
+    "Subyektlar, mulkdorlar va operatorlar huquqlarining tengligi",
+    "Ma’lumotlarni yig‘ish sohasida davlat monopoliyasining mavjudligi"
+   ],
+   "c": 2,
+   "e": "Qonun prinsiplari qatorida konstitutsiyaviy huquqlarga rioya etish, maqsad va usullarning qonuniyligi, aniqlik va ishonchlilik, maxfiylik va himoyalanganlik, ishtirokchilar huquqlarining tengligi hamda xavfsizlik ko‘rsatilgan. To‘liq oshkoralik maxfiylik prinsipiga zid.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 5-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-29",
+   "tur": "test",
+   "q": "Bank xodimi Toshmatov Farrux xizmat vazifasini bajarish chog‘ida bilib olgan mijoz Ahmedova Gulnoraning hisobvarag‘i haqidagi ma’lumotni do‘stiga aytib berdi. Farrux qaysi majburiyatni buzgan?",
+   "o": [
+    "Ishonib topshirilgan ma’lumotni oshkor etmaslik majburiyatini",
+    "Ma’lumotlar bazasini davlat ro‘yxatidan o‘tkazish majburiyatini",
+    "Ma’lumotlarni o‘z vaqtida o‘zgartirish va to‘ldirish majburiyatini",
+    "Tadqiqotlarda ma’lumotlarni egasizlantirish majburiyatini"
+   ],
+   "c": 0,
+   "e": "Operator xodimlari o‘ziga ishonib topshirilgan yoki xizmat majburiyatlari tufayli ma’lum bo‘lib qolgan shaxsga doir ma’lumotlarning oshkor etilishiga yo‘l qo‘ymasligi shart. Ro‘yxatdan o‘tkazish, tuzatish va egasizlantirish majburiyatlari bu holatga daxldor emas.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 12-modda 4-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 28-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-30",
+   "tur": "test",
+   "q": "Xorijiy mobil aloqa operatorining O‘zbekistondagi sho‘ba korxonasi abonentlar ma’lumotlarini xarajatni kamaytirish uchun faqat chet eldagi serverda saqlamoqchi. Abonentlar shartnomada bunga rozilik bildirgan. Bu mumkinmi?",
+   "o": [
+    "Mumkin: abonentlarning roziligi xorijda saqlash uchun yetarli asos",
+    "Mumkin emas: bunday ma’lumotlar O‘zbekiston hududida saqlanishi shart",
+    "Mumkin: standart shartnomaviy shartlar qabul qilinsa, xorijda saqlash joiz",
+    "Mumkin emas: xorijda saqlash uchun Vazirlar Mahkamasining ruxsati kerak"
+   ],
+   "c": 1,
+   "e": "Mamlakatda faoliyat yuritayotgan telekommunikatsiyalar operatorlari xizmatidan foydalanuvchilar ma’lumotlari biometrik va genetik ma’lumotlar bilan birga O‘zbekiston hududida saqlanishi shart. Standart shartnomaviy shartlar kabi asoslar faqat bu ro‘yxatga kirmaydigan ma’lumotlarni xorijda saqlashga imkon beradi, abonentlar roziligi esa bu majburiy talabni bekor qilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 27-1-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-31",
+   "tur": "test",
+   "q": "Ish qidiruv portalida Usmonov Islomning eski ish joyi va bekor qilingan malaka sertifikati haqidagi eskirgan ma’lumotlar ko‘rsatilmoqda, bu unga ishga kirishda xalaqit bermoqda. Islom portal operatoridan nimani talab qilishga haqli?",
+   "o": [
+    "Portal faoliyatini to‘xtatish uchun litsenziyani bekor qilishni",
+    "Portalga e’lon joylagan ish beruvchilarni jazolashni",
+    "Ma’lumotlar bazasini davlat reyestridan chiqarishni",
+    "Ma’lumotlarga ishlov berishni vaqtincha to‘xtatib turishni"
+   ],
+   "c": 3,
+   "e": "Ma’lumotlar to‘liq bo‘lmasa, eskirgan, noaniq, qonunga xilof olingan yoki ishlov berish maqsadlari uchun zarur bo‘lmasa, subyekt operatordan ularga ishlov berishni vaqtincha to‘xtatib turishni talab qilishga haqli. Litsenziya yoki reyestr masalalari subyekt talabi doirasiga kirmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 30-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-32",
+   "tur": "test",
+   "q": "«Yangiliklar24» sayti egasi izohlar bo‘limida foydalanuvchi sun’iy intellekt yordamida yasalgan, boshqa shaxsning shaxsiy hayotiga oid soxta videoni joylaganini aniqladi. Sayt egasi qanday yo‘l tutishi kerak?",
+   "o": [
+    "Videoni joylagan foydalanuvchining roziligini olib o‘chirishi mumkin",
+    "Sud qarori chiqqunga qadar axborotni saqlab turishi shart",
+    "Jabrlanuvchi murojaat qilgan taqdirdagina o‘chirishi mumkin",
+    "Darhol bu axborotni o‘chirib tashlash choralarini ko‘rishi shart"
+   ],
+   "c": 3,
+   "e": "Veb-sayt egasi saytda taqiqlangan axborot, jumladan sun’iy intellekt yordamida shaxsga doir ma’lumotlarga qonunga xilof ishlov berish natijalari aniqlansa, uni darhol o‘chirib tashlash choralarini ko‘rishi shart. Bu majburiyat jabrlanuvchining murojaati yoki sud qaroriga bog‘liq emas.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-33",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekistonda demokratiya umuminsoniy prinsiplarga asoslanib, quyidagilardan qaysi biri oliy qadriyat hisoblanadi?",
+   "o": [
+    "Inson, uning hayoti, erkinligi, sha’ni va qadr-qimmati",
+    "Davlat suvereniteti va hududiy yaxlitligi",
+    "Jamiyatning iqtisodiy va ma’naviy farovonligi",
+    "Qonun ustuvorligi va konstitutsiyaviy tuzum"
+   ],
+   "c": 0,
+   "e": "Demokratiya umuminsoniy prinsiplarga asoslanadi, ularga ko‘ra inson, uning hayoti, erkinligi, sha’ni, qadr-qimmati va boshqa ajralmas huquqlari oliy qadriyatdir. Suverenitet, farovonlik va qonun ustuvorligi Konstitutsiyaning boshqa qoidalarida mustahkamlangan, biroq bu moddada oliy qadriyat sifatida ko‘rsatilmagan.",
+   "asos": "Konstitutsiya 13-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-34",
+   "tur": "test",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra shaxsga doir ma’lumotlarni saqlash muddati nima bilan belgilanadi?",
+   "o": [
+    "Vakolatli davlat organi belgilagan yagona 5 yillik muddat bilan",
+    "Ularni yig‘ish va ishlov berish maqsadiga erishish sanasi bilan",
+    "Operatorning ichki buyrug‘ida ko‘rsatilgan istalgan muddat bilan",
+    "Subyektning hayoti davomida amal qiladigan muddat bilan"
+   ],
+   "c": 1,
+   "e": "Saqlash muddati ma’lumotlarni yig‘ish va ularga ishlov berish maqsadiga erishish sanasi bilan belgilanadi. Qonunda yagona muddat belgilanmagan, operator esa muddatni maqsaddan uzib, o‘zboshimcha belgilay olmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 10-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-35",
+   "tur": "test",
+   "q": "Marhum yozuvchi Nurmatov Abdulla hayotligida rozilik bermagan edi. Nashriyot uning shaxsiy xatlari va tibbiy ma’lumotlarini kitobga kiritmoqchi. Qonunga ko‘ra bunga kimning roziligi talab etiladi?",
+   "o": [
+    "Yozuvchilar uyushmasining roziligi",
+    "Vasiylik va homiylik organining roziligi",
+    "Tahririyat kengashining roziligi",
+    "Merosxo‘rlarining yozma roziligi"
+   ],
+   "c": 3,
+   "e": "Subyekt vafot etgan va hayotligida rozilik bermagan bo‘lsa, uning ma’lumotlariga ishlov berish uchun merosxo‘rlari yozma shaklda, shu jumladan elektron hujjat tarzida rozilik beradi. Vasiylik organi voyaga yetmaganlar bo‘yicha ota-ona yo‘qligida rozilik beradi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 4-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-36",
+   "tur": "test",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunga ko‘ra jismoniy shaxs o‘zi to‘g‘risidagi ma’lumotlar bo‘lgan axborot resurslaridan qaysi maqsadda erkin foydalanishga haqli?",
+   "o": [
+    "Ma’lumotlarni boshqa operatorlarga sotish va tijorat maqsadida ishlatish",
+    "Ma’lumotlarning to‘liqligi va to‘g‘riligini ta’minlash uchun aniqlik kiritish",
+    "Boshqa shaxslar ma’lumotlari bilan solishtirib, ularni tahlil qilish",
+    "Resurs egasining ichki hujjatlari va xarajatlari ustidan nazoratni amalga oshirish"
+   ],
+   "c": 1,
+   "e": "Yuridik va jismoniy shaxslar o‘zlari to‘g‘risidagi ma’lumotlar bo‘lgan axborot resurslaridan erkin foydalanish, ularning to‘liqligi va to‘g‘riligini ta’minlash uchun aniqliklar kiritish huquqiga ega. Bunday foydalanishni rad etish ustidan sudga shikoyat qilinishi mumkin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 14-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-37",
+   "tur": "tf",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra subyekt o‘z shaxsga doir ma’lumotlarini berishdan bosh tortsa, buning sabablarini ko‘rsatmaslikka haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Subyekt o‘z ma’lumotlarini berishni rad qilgan taqdirda, rad qilish sabablarini ko‘rsatmaslik huquqiga ega, ya’ni sabab ko‘rsatish uning majburiyati emas.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 13-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-38",
+   "tur": "tf",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunga ko‘ra veb-sayt sahifasi egasi hamma erkin foydalanishi mumkin bo‘lgan axborotni joylashtirgunga qadar uning to‘g‘riligini tekshirishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Veb-sayt va sahifa egasi axborotni joylashtirgunga qadar uning to‘g‘riligini tekshirishi, noto‘g‘riligi aniqlansa, uni darhol o‘chirib tashlashi shart.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-39",
+   "tur": "tf",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonun jismoniy shaxslarning shaxsiga taalluqli ma’lumotlar to‘g‘risidagi axborotni ochiq axborot toifasiga kiritadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu Qonun jismoniy shaxslarning shaxsiga taalluqli ma’lumotlar to‘g‘risidagi axborotni ochiq emas, maxfiy axborot toifasiga kiritadi. Bunday ma’lumotlarning bir qismi faqat subyekt roziligi bilan hamma foydalanishi mumkin bo‘lgan ma’lumotga aylanadi.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 13-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 29-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-40",
+   "tur": "tf",
+   "q": "Talaba Ro‘ziyev Akbar telefonidagi kontaktlar ro‘yxatida do‘stlarining ismi va raqamlarini faqat shaxsiy muloqot uchun saqlaydi. «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun bu munosabatga tatbiq etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun jismoniy shaxs tomonidan shaxsga doir ma’lumotlarga shaxsiy va maishiy maqsadlarda ishlov berishga nisbatan tatbiq etilmaydi. Akbar ma’lumotlarni faqat shaxsiy muloqot uchun saqlamoqda.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 3-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-12-41",
+   "tur": "tf",
+   "q": "15 yoshli Valiyeva Sabina onlayn ta’lim platformasida ro‘yxatdan o‘tib, o‘z ma’lumotlariga ishlov berishga o‘zi rozilik berdi, ota-onasi bundan bexabar. Qonunga ko‘ra bu rozilik yetarli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Voyaga yetmagan subyektlarning ma’lumotlariga ishlov berish uchun ularning ota-onalari (vasiylari, homiylari), ular yo‘qligida vasiylik va homiylik organlari yozma shaklda, shu jumladan elektron hujjat tarzida rozilik beradi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-12-42",
+   "tur": "yoz",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra subyektning anatomik va fiziologik o‘ziga xos xususiyatlarini tavsiflovchi ma’lumotlar qanday ma’lumotlar deb ataladi? (bitta so‘z)",
+   "w": "biometrik",
+   "len": 9,
+   "e": "Subyektning anatomik va fiziologik o‘ziga xos xususiyatlarini tavsiflovchi shaxsga doir ma’lumotlar biometrik ma’lumotlardir, masalan, barmoq izi yoki yuz tasviri.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 26-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-43",
+   "tur": "yoz",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunga ko‘ra Internetdagi o‘z sahifasiga hamma erkin foydalanishi mumkin bo‘lgan ijtimoiy-siyosiy va boshqa axborotni joylashtiruvchi jismoniy shaxs qanday ataladi? (bitta so‘z)",
+   "w": "bloger",
+   "len": 6,
+   "e": "Bloger Internetdagi o‘z veb-saytiga yoki sahifasiga ijtimoiy-siyosiy, ijtimoiy-iqtisodiy va boshqa xususiyatdagi ochiq axborotni joylashtiruvchi jismoniy shaxsdir.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-44",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari qaysi prinsipga asoslanishi kerak? (bitta so‘z)",
+   "w": "mutanosiblik",
+   "len": 12,
+   "e": "Huquqiy ta’sir choralari mutanosiblik prinsipiga asoslanishi va qonunlarda nazarda tutilgan maqsadlarga erishish uchun yetarli bo‘lishi kerak, ya’ni cheklov ko‘zlangan maqsaddan ortiq bo‘lmasligi lozim.",
+   "asos": "Konstitutsiya 20-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-45",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra shaxsga doir ma’lumotlarni mulkdor yoki operator tomonidan O‘zbekiston hududidan tashqariga uzatish qanday uzatish deb ataladi? (bitta so‘z)",
+   "w": "transchegaraviy",
+   "len": 15,
+   "e": "Mulkdor yoki operator tomonidan ma’lumotlarni O‘zbekiston Respublikasi hududidan tashqariga uzatish transchegaraviy uzatish hisoblanadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 15-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-46",
+   "tur": "sl",
+   "q": "Faqat avtomatlashtirilgan tarzda ishlov berish asosida qabul qilingan qarorga subyekt e’tiroz bildirsa, operator e’tirozni ko‘rib chiqish natijalari haqida uni necha kun ichida yozma xabardor qilishi shart?",
+   "v": 10,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Operator e’tirozni ko‘rib chiqishi va natijalari haqida subyektni 10 kun ichida yozma shaklda xabardor qilishi shart.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-47",
+   "tur": "sl",
+   "q": "Shaxsga doir ma’lumotlar uchinchi shaxsga berilgan taqdirda, mulkdor yoki operator bu haqda subyektni necha kun ichida yozma shaklda xabardor qiladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Ma’lumotlar uchinchi shaxsga berilganda mulkdor yoki operator subyektni 3 kun ichida yozma xabardor qiladi; davlat organlari vakolatini amalga oshirgan hollar bundan mustasno.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 23-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-48",
+   "tur": "tr",
+   "q": "Operator subyektga uning ma’lumotlariga ishlov berish haqidagi axborotni berishni rad etgan holatdagi harakatlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Subyekt ishlov berish haqida axborot so‘rab operatorga murojaat qiladi",
+    "Operator axborot berishni rad etish to‘g‘risida qaror qabul qiladi",
+    "Rad etish haqidagi yozma xabarnoma subyektga yuboriladi",
+    "Subyekt rad etish ustidan vakolatli organ yoki sudga shikoyat qiladi"
+   ],
+   "e": "Subyekt avval axborot so‘raydi; rad etilsa, operator bu haqda yozma xabarnoma yuboradi, so‘ng subyekt rad etish qarori ustidan vakolatli davlat organiga yoki sudga shikoyat qilishi mumkin.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 22-modda 1-qism, 6-qism, 7-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-49",
+   "tur": "tr",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonundagi kiberhimoya ta’rifiga ko‘ra uning yo‘nalishlarini kiberhodisa rivoji mantiqiy tartibida joylashtiring.",
+   "o": [
+    "Kiberxavfsizlik hodisalarining oldini olish",
+    "Kiberhujumlarni aniqlash va ulardan himoya qilish",
+    "Kiberhujumlar oqibatlarini bartaraf etish",
+    "Tarmoq va tizimlar faoliyati barqarorligini tiklash"
+   ],
+   "e": "Kiberhimoya hodisalarning oldini olishdan boshlanib, hujumni aniqlash va himoya qilish, uning oqibatlarini bartaraf etish va nihoyat tarmoq, tizim va resurslar faoliyatining barqarorligi va ishonchliligini tiklash bilan yakunlanadi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-50",
+   "tur": "tr",
+   "q": "Shaxsga doir ma’lumotlarga ishlov berishning quyidagi bosqichlarini ma’lumotlar «hayot yo‘li»ning mantiqiy tartibida joylashtiring.",
+   "o": [
+    "Ma’lumotlarni yig‘ish",
+    "Ma’lumotlarni tizimlashtirish",
+    "Ma’lumotlarni saqlash",
+    "Ma’lumotlarni yo‘q qilish"
+   ],
+   "e": "Ma’lumotlar avval yig‘iladi, so‘ng tizimlashtiriladi va saqlanadi; ishlov berish maqsadiga erishilgach yoki rozilik chaqirib olingach, ular yo‘q qilinadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 10-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-12-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Toshkent shahridagi «Shifo Med» xususiy klinikasi bemor Rasulova Munisaning tashxisi va davolanish tarixi haqidagi ma’lumotlarni sug‘urta kompaniyasining so‘roviga binoan unga yubordi. Munisa bu kompaniya bilan hech qanday shartnoma tuzmagan va klinikaga ma’lumotlarini boshqa shaxslarga berish uchun rozilik bermagan. Klinika bilan sug‘urta kompaniyasi o‘rtasida hamkorlik shartnomasi mavjud. Sug‘urta kompaniyasi olingan ma’lumotlardan Munisaga tibbiy sug‘urta xizmatlarini taklif qilish uchun foydalandi. Klinika ma’lumotlar berilgani haqida Munisani xabardor qilmadi. Munisa buni sug‘urta agentining qo‘ng‘irog‘idan tasodifan bilib qoldi.",
+   "savollar": [
+    "Klinikaning harakatlari qonunchilik talablariga mos keladimi?",
+    "Munisa o‘z huquqlarini qanday himoya qilishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Xususiy klinika bemorning salomatligiga oid ma’lumotlarni uning roziligisiz va uni xabardor qilmasdan uchinchi shaxsga berishga haqlimi?",
+    "norma": "Konstitutsiyaning 31-moddasi 1-qismi har bir insonning shaxsiy hayoti daxlsizligi, shaxsiy va oilaviy sirga ega bo‘lish huquqini, 3-qismi shaxsga doir ma’lumotlarning himoya qilinishi huquqini kafolatlaydi. «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunning 25-moddasiga ko‘ra jismoniy salomatlikka taalluqli ma’lumotlar maxsus ma’lumotlar bo‘lib, ularga ishlov berish qonunda sanab o‘tilgan istisnolardan tashqari taqiqlanadi, subyektning roziligi esa yozma shaklda bo‘lishi kerak. 28-moddaning 2-qismiga ko‘ra mulkdor va operator subyektning roziligisiz ma’lumotlarni uchinchi shaxslarga oshkor etmasligi shart; 23-moddaning 2-qismiga ko‘ra ma’lumotlar uchinchi shaxsga berilsa, subyekt 3 kun ichida yozma xabardor qilinadi; 30-moddaga ko‘ra subyekt vakolatli davlat organiga yoki sudga murojaat etishga haqli.",
+    "tahlil": "Tashxis va davolanish tarixi salomatlikka oid maxsus ma’lumotdir. Ma’lumot davolash yoki tibbiy-ijtimoiy xizmat ko‘rsatish uchun emas, sug‘urta xizmatini sotish uchun berilgan, shu sababli tibbiyotga oid istisno qo‘llanilmaydi. Munisa yozma rozilik bermagan, klinika va sug‘urta kompaniyasi o‘rtasidagi hamkorlik shartnomasi esa Munisa taraf bo‘lmagan shartnoma bo‘lib, uning roziligi o‘rnini bosmaydi. Bundan tashqari, klinika ma’lumot berilgani haqida Munisani yozma xabardor qilish majburiyatini ham bajarmagan.",
+    "xulosa": "Klinikaning harakatlari qonunga xilof: maxsus ma’lumotlar yozma roziliksiz uchinchi shaxsga berilgan va subyekt xabardor qilinmagan. Munisa vakolatli davlat organiga yoki sudga murojaat qilib, buzilgan huquqini tiklashni, sug‘urta kompaniyasidagi ma’lumotlarining yo‘q qilinishini talab qilishi mumkin; aybdor shaxslar belgilangan tartibda javobgar bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Maxsus ma’lumotni roziliksiz uchinchi shaxsga berish masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya va qonundagi maxsus ma’lumot, rozilik shakli, maxfiylik va xabardor qilish normalari ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ma’lumot turi, maqsad, rozilik yo‘qligi va hamkorlik shartnomasi fakti normalar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Qonunga xiloflik va himoya vositalari aniq ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 31-modda 1-qism, 3-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 23-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 25-modda 1-qism, 2-qism, 3-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 28-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 30-modda 1-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 33-modda"
+  },
+  {
+   "id": "kh-12-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Samarqand viloyatidagi tuman hokimligi kam ta’minlangan oilalarga moddiy yordam tayinlash uchun sun’iy intellekt asosida ishlaydigan axborot tizimini joriy etdi. Tizim Abdurahmonova Ozodaning arizasini «xavf darajasi yuqori» degan xulosa bilan rad etishni tavsiya qildi. Mas’ul xodim ariza va unga ilova qilingan hujjatlarni ko‘rib chiqmasdan, shu xulosa asosida rad javobini imzoladi. Qonunchilikda bunday yordamni faqat avtomatlashtirilgan tarzda tayinlash nazarda tutilmagan, Ozoda esa bunga yozma rozilik bermagan. Rad javobida qaror qanday tartibda qabul qilingani va unga qanday e’tiroz bildirish mumkinligi ko‘rsatilmagan. Ozoda hokimlikdan o‘z ma’lumotlariga qanday usullar bilan ishlov berilganini so‘rab yozma murojaat qildi.",
+   "savollar": [
+    "Rad javobi qonun talablariga mos keladimi?",
+    "Ozoda qanday huquqlarga ega va ularni qanday himoya qilishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Davlat organi fuqaroning huquqiga daxldor qarorni sun’iy intellekt tizimining xulosasiga yagona asos sifatida tayanib qabul qilishi mumkinmi va bunda fuqaro qanday huquqlarga ega?",
+    "norma": "«Axborotlashtirish to‘g‘risida»gi Qonunning 7-1-moddasiga ko‘ra sun’iy intellekt asosidagi tizimlar inson huquqlarini buzmasligi shart, inson huquq va erkinligiga aloqador yuridik ahamiyatga ega qarorlarni qabul qilishda faqat sun’iy intellekt xulosalariga tayanish mumkin emas. «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunning 24-moddasiga ko‘ra subyekt faqat avtomatlashtirilgan ishlov berishga asoslangan qarorga duchor etilmaslik huquqiga ega (yozma rozilik, shartnoma ijrosi va qonunda nazarda tutilgan hollar bundan mustasno), operator esa bunday qaror tartibi va oqibatlarini tushuntirishi, e’tiroz bildirish imkonini berishi shart. 22-moddaga ko‘ra subyekt ishlov berish usullari haqida axborot olishga haqli. Konstitutsiyaning 55-moddasi 2-qismi davlat organlarining qarorlari ustidan sudga shikoyat qilish huquqini kafolatlaydi.",
+    "tahlil": "Moddiy yordam berish yoki bermaslik Ozodaning huquqiga daxldor, yuridik ahamiyatga ega qarordir. Xodim hujjatlarni ko‘rmasdan imzolagani sababli qarorning yagona asosi tizim xulosasi bo‘lib qolgan, imzoning o‘zi inson tomonidan mustaqil ko‘rib chiqishni anglatmaydi. Ozodaning yozma roziligi ham, qonunchilikdagi maxsus asos ham, u bilan tuzilgan shartnoma ham yo‘q, demak avtomatlashtirilgan qaror qabul qilish istisnolari qo‘llanilmaydi. Rad javobida qaror tartibi va e’tiroz imkoniyati tushuntirilmagan, bu operator majburiyatining buzilishidir. Ozodaning ishlov berish usullari haqidagi so‘rovi qonuniy bo‘lib, unga javob berilishi kerak.",
+    "xulosa": "Rad javobi qonunga zid: qaror faqat sun’iy intellekt xulosasiga tayangan va Ozodaga e’tiroz bildirish imkoni berilmagan. Ozoda ishlov berish usullari haqida axborot olishga, qarorga e’tiroz bildirishga haqli, qaror ustidan sudga shikoyat qilib, arizasining mazmunan qayta ko‘rib chiqilishini talab qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Sun’iy intellekt xulosasiga yagona asos sifatida tayanish masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Axborotlashtirish qonuni, shaxsga doir ma’lumotlar qonuni va Konstitutsiya normalari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Xodim imzosi, rozilik va qonuniy asos yo‘qligi, tushuntirish berilmagani faktlari tahlil qilingan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Qarorning qonunga ziddigi va himoya yo‘llari aniq ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 7-1-modda 1-qism, 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 22-modda 1-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 1-qism, 2-qism, 3-qism; Konstitutsiya 55-modda 2-qism"
+  },
+  {
+   "id": "kh-12-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Smart Savdo» MChJ do‘konlarida xaridorlar yuzini tanib to‘lov qilish tizimini joriy etdi; Islomova Kamola bu xizmatdan foydalanish uchun yozma rozilik berdi. Xarajatlarni kamaytirish maqsadida jamiyat xaridorlarning yuz tasvirlari bazasini chet eldagi bulutli serverda saqladi; tasvirlar shifrlanmagan, ma’lumotlarni himoya qilish uchun mas’ul bo‘linma yoki mansabdor shaxs belgilanmagan. Kiberhujum natijasida baza ruxsatsiz shaxslar qo‘liga o‘tdi. Noma’lum shaxs Kamolaning yuz tasviri asosida sun’iy intellekt yordamida uning kazino reklamasida «ishtirok etayotgani» tasvirlangan soxta video yaratdi va u «Tez Xabar» Telegram kanalida joylandi. Kamola kanal egasiga yozma murojaat qilib videoni o‘chirishni so‘radi, biroq kanal egasi 2 hafta davomida hech qanday chora ko‘rmadi. Jamiyat esa «Kamola rozilik bergan, demak bizda javobgarlik yo‘q» deb hisoblaydi.",
+   "savollar": [
+    "Jamiyat yuz tasvirlarini saqlash va himoya qilish bo‘yicha qonun talablariga rioya qilganmi?",
+    "Kamolaning roziligi jamiyatni javobgarlikdan ozod qiladimi?",
+    "Kamola kanal egasiga nisbatan qanday huquqiy vositalardan foydalanishi mumkin?"
+   ],
+   "dastlabki_xulosa": "Jamiyat biometrik ma’lumotlarni xorijda saqlab va ularni himoya qilish choralarini ko‘rmay qonunni buzgan; Kamolaning roziligi faqat identifikatsiya uchun ishlov berishni qonuniylashtiradi va jamiyatni javobgarlikdan ozod qilmaydi. Kamola kanal egasidan zararni qoplash va ma’naviy ziyon kompensatsiyasini sud orqali talab qilishi mumkin.",
+   "irac": {
+    "muammo": "Rozilik asosida yig‘ilgan biometrik ma’lumotlarni xorijda va himoyasiz saqlash qonuniymi, rozilik operatorni javobgarlikdan ozod qiladimi va sun’iy intellekt yordamida yaratilgan soxta videoni o‘chirmagan kanal egasi qanday javobgar?",
+    "norma": "Konstitutsiyaning 31-moddasi shaxsiy hayot daxlsizligi va shaxsga doir ma’lumotlarning himoya qilinishi huquqini kafolatlaydi. «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunning 26-moddasi 3-qismiga ko‘ra shaxsni aniqlash uchun biometrik ma’lumotlarga subyekt roziligi bilan ishlov berilishi mumkin; 27-1-moddaning 2-qismiga ko‘ra jismoniy shaxslarning biometrik ma’lumotlari O‘zbekiston hududida saqlanishi shart; 27-modda va 31-moddaga ko‘ra operator ma’lumotlarni himoya qilish bo‘yicha huquqiy, tashkiliy va texnik choralarni ko‘rishi, mas’ul bo‘linma yoki mansabdor shaxsni belgilashi shart; 33-moddaga ko‘ra aybdorlar javobgar bo‘ladi. «Axborotlashtirish to‘g‘risida»gi Qonunning 12-1-moddasiga ko‘ra axborot resursi egasi, shu jumladan tezkor xabar almashish tizimlaridagi resurs egasi o‘z resursidan sun’iy intellekt yordamida shaxsga doir ma’lumotlarga qonunga xilof ishlov berish va ularni tarqatish uchun foydalanilishiga yo‘l qo‘ymasligi, bunday axborot aniqlansa uni darhol o‘chirishi shart; huquqi buzilgan shaxs zararni qoplash va ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi da’vo bilan sudga murojaat qilishga haqli.",
+    "tahlil": "Kamolaning yozma roziligi uning yuz tasviriga to‘lov paytida shaxsni aniqlash uchun ishlov berishni qonuniy qiladi, biroq u saqlash joyi va himoya talablarini bekor qilmaydi: biometrik ma’lumotlarni O‘zbekiston hududida saqlash talabi imperativ bo‘lib, rozilik bilan chetlab o‘tilmaydi. Tasvirlarning shifrlanmagani va mas’ul shaxs belgilanmagani operator himoya choralarini ko‘rmaganini ko‘rsatadi; ma’lumotlarning sizib chiqishi aynan shu kamchiliklar sharoitida yuz bergan. Kiberhujum uchinchi shaxs tomonidan sodir etilgani jamiyatning o‘z majburiyatlarini buzganligi uchun javobgarligini istisno etmaydi. Soxta video sun’iy intellekt yordamida shaxsga doir ma’lumotlarga qonunga xilof ishlov berish natijasidir; kanal egasi videoni o‘zi joylamagan bo‘lsa ham, Kamolaning murojaatidan keyin uni darhol o‘chirish majburiyatini 2 hafta bajarmagan.",
+    "xulosa": "Dastlabki xulosa tasdiqlandi. 1) Jamiyat biometrik ma’lumotlarni xorijda saqlab, ularni himoya qilish choralarini ko‘rmay va mas’ul shaxs belgilamay qonunni buzgan. 2) Kamolaning roziligi faqat identifikatsiya maqsadidagi ishlov berishga taalluqli bo‘lib, jamiyatni belgilangan tartibdagi javobgarlikdan ozod qilmaydi. 3) Kamola vakolatli davlat organiga yoki sudga murojaat qilishi, kanal egasidan sud orqali zararni qoplash va ma’naviy ziyonni kompensatsiya qilishni talab qilishi mumkin; majburiyat bajarilmagani sababli kanalga kirish maxsus vakolatli organ tomonidan cheklanishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "3 masala bo‘yicha yakuniy javob boshida qisqa bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Saqlash joyi va himoya, rozilikning chegarasi, kanal egasi javobgarligi alohida aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya, shaxsga doir ma’lumotlar va axborotlashtirish qonunlarining tegishli normalari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Rozilik, xorijiy server, shifrlanmaganlik, kiberhujum, murojaat va 2 haftalik harakatsizlik faktlari normalar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 31-modda 1-qism, 3-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 26-modda 3-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 27-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 27-1-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 31-modda 2-qism, 5-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 33-modda; «Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 1-qism, 2-qism, 3-qism, 6-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Sun’iy intellekt",
+   "tarif": "Inson bilim va ko‘nikmalariga taqlid qilib, mustaqil o‘rganish va yechim izlash orqali inson aqliy faoliyati natijalariga taqqoslanadigan natija beradigan texnologik yechimlar majmui.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Shaxsga doir ma’lumotlar",
+   "tarif": "Muayyan jismoniy shaxsga taalluqli bo‘lgan yoki uni identifikatsiya qilish imkonini beradigan, elektron tarzda, qog‘ozda yoki boshqa moddiy jismda qayd etilgan axborot.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda"
+  },
+  {
+   "atama": "Shaxsga doir ma’lumotlar subyekti",
+   "tarif": "Shaxsga doir ma’lumotlar o‘ziga taalluqli bo‘lgan jismoniy shaxs.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda"
+  },
+  {
+   "atama": "Operator",
+   "tarif": "Shaxsga doir ma’lumotlarga ishlov berishni amalga oshiruvchi davlat organi, jismoniy va (yoki) yuridik shaxs.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda"
+  },
+  {
+   "atama": "Shaxsga doir ma’lumotlarga ishlov berish",
+   "tarif": "Ma’lumotlarni yig‘ish, tizimlashtirish, saqlash, o‘zgartirish, to‘ldirish, foydalanish, berish, tarqatish, uzatish, egasizlantirish va yo‘q qilish bo‘yicha harakat yoki harakatlar majmui.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda"
+  },
+  {
+   "atama": "Ma’lumotlarni berish",
+   "tarif": "Shaxsga doir ma’lumotlarni muayyan shaxsga oshkor etishga qaratilgan harakatlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 13-modda 1-qism"
+  },
+  {
+   "atama": "Ma’lumotlarni tarqatish",
+   "tarif": "Shaxsga doir ma’lumotlarni nomuayyan doiradagi shaxslarga oshkor etish, jumladan ommaviy axborot vositalarida e’lon qilish yoki Internetga joylashtirish.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 14-modda 1-qism"
+  },
+  {
+   "atama": "Transchegaraviy uzatish",
+   "tarif": "Shaxsga doir ma’lumotlarni mulkdor yoki operator tomonidan O‘zbekiston Respublikasi hududidan tashqariga uzatish.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 15-modda 1-qism"
+  },
+  {
+   "atama": "Egasizlantirish",
+   "tarif": "Natijasida shaxsga doir ma’lumotlarning muayyan subyektga tegishliligini aniqlash imkoni bo‘lmay qoladigan harakatlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 16-modda 1-qism"
+  },
+  {
+   "atama": "Ma’lumotlarni yo‘q qilish",
+   "tarif": "Natijasida shaxsga doir ma’lumotlarni tiklash imkoni bo‘lmay qoladigan harakatlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda 1-qism"
+  },
+  {
+   "atama": "Shaxsga doir maxsus ma’lumotlar",
+   "tarif": "Irqiy yoki ijtimoiy kelib chiqish, siyosiy, diniy e’tiqod, partiya va kasaba uyushmasiga a’zolik, salomatlik, shaxsiy hayot va sudlanganlik to‘g‘risidagi ma’lumotlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 25-modda 1-qism"
+  },
+  {
+   "atama": "Biometrik ma’lumotlar",
+   "tarif": "Subyektning anatomik va fiziologik o‘ziga xos xususiyatlarini tavsiflovchi shaxsga doir ma’lumotlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 26-modda 1-qism"
+  },
+  {
+   "atama": "Genetik ma’lumotlar",
+   "tarif": "Subyektning nasldan-naslga o‘tgan yoki orttirilgan xususiyatlariga taalluqli, uning biologik qiyofasini tahlil qilish natijasida olingan shaxsga doir ma’lumotlar.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 26-modda 2-qism"
+  },
+  {
+   "atama": "Ma’lumotlarning maxfiyligi",
+   "tarif": "Subyektning roziligisiz yoki boshqa qonuniy asossiz ma’lumotlarni oshkor etish va tarqatishga yo‘l qo‘ymaslik to‘g‘risidagi majburiy talab.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 28-modda 1-qism"
+  },
+  {
+   "atama": "Kiberxavfsizlik",
+   "tarif": "Kibermakonda shaxs, jamiyat va davlat manfaatlarining tashqi va ichki tahdidlardan himoyalanganlik holati.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Kibermakon",
+   "tarif": "Axborot texnologiyalari yordamida yaratilgan virtual muhit.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Kiberhujum",
+   "tarif": "Kibermakonda apparat, apparat-dasturiy va dasturiy vositalardan foydalangan holda qasddan amalga oshiriladigan, kiberxavfsizlikka tahdid soladigan harakat.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Bloger",
+   "tarif": "Internetdagi o‘z veb-saytiga yoki sahifasiga hamma erkin foydalanishi mumkin bo‘lgan ijtimoiy-siyosiy, ijtimoiy-iqtisodiy va boshqa axborotni joylashtiruvchi jismoniy shaxs.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Mutanosiblik prinsipi",
+   "tarif": "Davlat organlari qo‘llaydigan huquqiy ta’sir choralari qonunlarda nazarda tutilgan maqsadga erishish uchun yetarli bo‘lishi va undan ortiq bo‘lmasligi talabi.",
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  },
+  {
+   "atama": "Xabarlar siri",
+   "tarif": "Yozishmalar, telefon so‘zlashuvlari, pochta, elektron va boshqa xabarlar sirini saqlash huquqi; uni cheklash faqat qonunga muvofiq va sud qarori asosida mumkin.",
+   "asos": "Konstitutsiya 31-modda 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-12-s1",
+   "vaziyat": "Onlayn qarz beruvchi «Tez Pul» MChJ mobil ilovasi Tojiboyev Akmalning telefonidagi kontaktlar ro‘yxatini uning roziligisiz yig‘ib oldi. Akmal ma’lumotlar qonunga xilof yo‘l bilan to‘planganini aytib, ularni yo‘q qilishni talab qilib sudga murojaat qildi. Jamiyat ma’lumotlar o‘z serverida turgani uchun ularni o‘zi tasarruf etishini da’vo qilmoqda.",
+   "variantlar": [
+    "Da’voni qanoatlantirish: qonunga xilof to‘plangan ma’lumotlar yo‘q qilinsin",
+    "Da’voni rad etish: ma’lumotlar jamiyat serverida turgani uchun uning mulki",
+    "Da’voni qisman qanoatlantirish: ma’lumotlar faqat tuzatilsin"
+   ],
+   "c": 0,
+   "izoh": "Har kim o‘zi to‘g‘risida qonunga xilof yo‘l bilan to‘plangan ma’lumotlarning yo‘q qilinishini talab qilishga haqli, sud qarori qonuniy kuchga kirganda operator ularni yo‘q qilishi lozim. Server jamiyatga tegishli bo‘lishi Akmalning bu huquqini cheklamaydi.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 31-modda 3-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda 2-qism"
+  },
+  {
+   "id": "kh-12-s2",
+   "vaziyat": "Tadqiqot markazi foydalanuvchilar o‘zlari hammaga ochiq qilib qo‘ygan ijtimoiy tarmoq profillaridan ma’lumot yig‘ib, ularni egasizlantirgan holda yoshlar bandligi bo‘yicha statistik tahlil o‘tkazdi. Jo‘rayev Bahrom o‘zidan rozilik olinmaganini aytib, markazning faoliyatini qonunga xilof deb topishni so‘radi. Markaz tahlil natijasida hech kimning ismi oshkor etilmaganini ta’kidlamoqda.",
+   "variantlar": [
+    "Da’voni qanoatlantirish: har qanday ishlov berish uchun yozma rozilik kerak",
+    "Da’voni qanoatlantirish: ijtimoiy tarmoq ma’lumotlari maxsus ma’lumot",
+    "Da’voni rad etish: ishlov berish qonunda nazarda tutilgan asosga ega"
+   ],
+   "c": 2,
+   "izoh": "Ma’lumotlar hamma foydalanishi mumkin bo‘lgan manbalardan olingan bo‘lsa yoki statistik maqsadda majburiy egasizlantirish sharti bilan ishlov berilsa, rozilik talab etilmaydi. Markaz ikkala shartga ham rioya qilgan.",
+   "daraja": 2,
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 18-modda 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 16-modda 2-qism"
+  },
+  {
+   "id": "kh-12-s3",
+   "vaziyat": "Qodirova Shahnoza turoperator bilan shartnoma tuzishda pasport ma’lumotlarini xorijdagi mehmonxonaga uzatishga yozma rozilik bergan. Mehmonxona joylashgan davlat shaxsga doir ma’lumotlarning bir xil himoya qilinishini ta’minlovchi davlatlar ro‘yxatiga kirmaydi. Shahnoza safardan qaytgach, ma’lumotlari qonunga xilof uzatilganini aytib, turoperatordan ma’naviy ziyon undirishni so‘radi.",
+   "variantlar": [
+    "Da’voni qanoatlantirish: bunday davlatga ma’lumot uzatish taqiqlangan",
+    "Da’voni rad etish: uzatish subyektning roziligi asosida amalga oshirilgan",
+    "Ishni vakolatli organga yuborish: bunday nizo sudga taalluqli emas"
+   ],
+   "c": 1,
+   "izoh": "Ma’lumotlarning bir xil himoyasini ta’minlamaydigan davlatga transchegaraviy uzatish subyektning roziligi mavjud bo‘lganda amalga oshirilishi mumkin. Shahnoza yozma rozilik bergan, shu sababli turoperator qonunni buzmagan.",
+   "daraja": 2,
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 15-modda 3-qism"
+  },
+  {
+   "id": "kh-12-s4",
+   "vaziyat": "«Shahar Gaplari» Telegram kanaliga obunachi sun’iy intellekt yordamida yasalgan, Mirzayeva Nodiraning shaxsiy hayotiga oid soxta suratlarni joyladi. Nodira kanal egasiga yozma murojaat qilib, suratlarni o‘chirishni so‘radi, kanal egasi 3 hafta davomida ularni o‘chirmadi. Nodira kanal egasidan ma’naviy ziyon kompensatsiyasini undirishni so‘rab sudga murojaat qildi.",
+   "variantlar": [
+    "Da’voni mazmunan ko‘rib chiqish: kanal egasi o‘chirish majburiyatini bajarmagan",
+    "Da’voni rad etish: suratlarni kanal egasi emas, obunachi joylagan",
+    "Da’voni rad etish: ma’naviy ziyon faqat jinoyat ishi doirasida undiriladi"
+   ],
+   "c": 0,
+   "izoh": "Axborot resursi egasi taqiqlangan axborot aniqlanganda uni darhol o‘chirishi shart, bu majburiyatni bajarmaslik natijasida huquqi buzilgan shaxs zararni qoplash va ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi da’vo bilan sudga murojaat qilishga haqli. Kontentni boshqa shaxs joylagani egasining o‘chirish majburiyatini bekor qilmaydi.",
+   "daraja": 3,
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 1-qism, 2-qism, 6-qism"
+  },
+  {
+   "id": "kh-12-s5",
+   "vaziyat": "«Kadr Plus» MChJ ishga nomzodlarni saralashda video-intervyuni faqat algoritm yordamida baholadi va nomzod Sattorov Ravshanni rad etdi. Ravshan bunday tartibga yozma rozilik bermagan, u bilan hech qanday shartnoma tuzilmagan, qonunchilikda bunday hol nazarda tutilmagan. Ravshan qarorni qonunga xilof deb topishni so‘radi, jamiyat esa ish beruvchi nomzod tanlashda erkin ekanini aytmoqda.",
+   "variantlar": [
+    "Da’voni rad etish: ish beruvchi nomzod tanlash usulini erkin belgilaydi",
+    "Ishni vakolatli organga yuborish: algoritm faoliyati sudda baholanmaydi",
+    "Da’voni qanoatlantirish: qaror qonuniy asossiz avtomatik tarzda qabul qilingan"
+   ],
+   "c": 2,
+   "izoh": "Subyekt huquqlariga daxldor, yuridik oqibat keltiruvchi qarorni faqat avtomatlashtirilgan ishlov berish asosida qabul qilishga yozma rozilik, shartnoma ijrosi yoki qonunda nazarda tutilgan hollardagina yo‘l qo‘yiladi. Ravshanning holatida bu asoslarning birortasi yo‘q.",
+   "daraja": 2,
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 1-qism, 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-12-m1",
+   "ko_rsatma": "Holatni shaxsga doir ma’lumotlarga ishlov berish turi bilan moslang",
+   "juftlar": [
+    [
+     "Operator mijozlar bazasini so‘rovga ko‘ra soliq organiga yubordi",
+     "Berish (13-m.)"
+    ],
+    [
+     "Klub a’zolari ro‘yxati ochiq veb-saytga joylandi",
+     "Tarqatish (14-m.)"
+    ],
+    [
+     "Ma’lumotlar Germaniyadagi serverga ko‘chirildi",
+     "Transchegaraviy uzatish (15-m.)"
+    ],
+    [
+     "So‘rovnoma javoblaridan ism va raqamlar olib tashlandi",
+     "Egasizlantirish (16-m.)"
+    ],
+    [
+     "Maqsadga erishilgach, bazadagi yozuvlar qayta tiklanmaydigan qilib o‘chirildi",
+     "Yo‘q qilish (17-m.)"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 13-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 14-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 15-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 16-modda; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda"
+  },
+  {
+   "id": "kh-12-m2",
+   "ko_rsatma": "Vaziyatni unga daxldor norma bilan moslang",
+   "juftlar": [
+    [
+     "Tibbiy dastur bemorga sog‘lig‘iga xavfli tavsiya berdi",
+     "Sun’iy intellekt tizimlari inson hayoti va sog‘lig‘iga putur yetkazmasligi"
+    ],
+    [
+     "Sudya hukmni faqat dastur xulosasiga tayanib chiqardi",
+     "Huquqqa daxldor qarorda faqat sun’iy intellekt xulosasiga tayanish taqiqi"
+    ],
+    [
+     "Bank krediti algoritm bilan avtomatik rad etildi",
+     "Faqat avtomatlashtirilgan ishlov berish asosida qarorga duchor etilmaslik"
+    ],
+    [
+     "Yangi davolash algoritmi bemorlarda bildirmasdan sinaldi",
+     "Roziliksiz tibbiy va ilmiy tajriba o‘tkazish taqiqi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 7-1-modda 1-qism, 2-qism; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 24-modda 1-qism; Konstitutsiya 26-modda 3-qism"
+  },
+  {
+   "id": "kh-12-m3",
+   "ko_rsatma": "Kiberxavfsizlik tushunchasini uning ta’rifi bilan moslang",
+   "juftlar": [
+    [
+     "Kibermakon",
+     "Axborot texnologiyalari yordamida yaratilgan virtual muhit"
+    ],
+    [
+     "Kibertahdid",
+     "Kibermakonda shaxs, jamiyat va davlat manfaatlariga tahdid soluvchi shart-sharoitlar va omillar majmui"
+    ],
+    [
+     "Kiberhujum",
+     "Apparat va dasturiy vositalardan foydalangan holda qasddan amalga oshiriladigan, kiberxavfsizlikka tahdid soladigan harakat"
+    ],
+    [
+     "Kiberxavfsizlik hodisasi",
+     "Axborot tizimlari ishlashida uzilishga yoki axborot ochiqligi, yaxlitligi buzilishiga olib kelgan hodisa"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-12-b1",
+   "matn": "Har kim o‘z shaxsiga doir ma’lumotlarning himoya qilinishi huquqiga, shuningdek noto‘g‘ri ma’lumotlarning ___, o‘zi to‘g‘risida qonunga xilof yo‘l bilan to‘plangan yoki huquqiy asoslarga ega bo‘lmay qolgan ma’lumotlarning ___ talab qilish huquqiga ega.",
+   "javob": [
+    "tuzatilishini",
+    "yo‘q qilinishini"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 31-modda 3-qism"
+  },
+  {
+   "id": "kh-12-b2",
+   "matn": "Insonning huquqi va erkinligiga aloqador bo‘lgan yuridik ahamiyatga ega qarorlarni qabul qilish chog‘ida ___ sun’iy intellektdan foydalangan holda yaratilgan axborot resurslari va sun’iy intellekt texnologiyalari asosida ishlaydigan axborot tizimlarining ___ tayanish mumkin emas.",
+   "javob": [
+    "faqat",
+    "xulosalariga"
+   ],
+   "daraja": 2,
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 7-1-modda 2-qism"
+  },
+  {
+   "id": "kh-12-b3",
+   "matn": "Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari ___ prinsipiga asoslanishi va qonunlarda nazarda tutilgan maqsadlarga erishish uchun ___ bo‘lishi kerak.",
+   "javob": [
+    "mutanosiblik",
+    "yetarli"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  },
+  {
+   "id": "kh-12-b4",
+   "matn": "Shaxsga doir maxsus ma’lumotlarga ishlov berish uchun subyektning ___ shakldagi, shu jumladan ___ hujjat tarzidagi roziligi talab etiladi.",
+   "javob": [
+    "yozma",
+    "elektron"
+   ],
+   "daraja": 1,
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 2-qism"
+  },
+  {
+   "id": "kh-12-b5",
+   "matn": "Kiberxavfsizlik — kibermakonda shaxs, jamiyat va davlat manfaatlarining tashqi va ichki ___ himoyalanganlik holati.",
+   "javob": [
+    "tahdidlardan"
+   ],
+   "daraja": 1,
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda"
+  }
+ ]
+}

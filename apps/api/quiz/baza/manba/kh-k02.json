@@ -1,0 +1,1209 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "O‘zbekiston Respublikasining Konstitutsiyasi va konstitutsiyaviy huquq",
+ "mavzu_id": "k02",
+ "mavzu_id_izoh": "Saytda k02 = «O‘zbekiston Respublikasining Konstitutsiyasi» (dastur M2/A2: Konstitutsiya tushunchasi, yuridik xususiyatlari, 1992-yilgi va yangi tahrirdagi Konstitutsiyaning qabul qilinishi tarixi, tuzilishi). Konstitutsiyaning ustunligi, konstitutsiyaviy nazorat va o‘zgartirish tartibi k05 da, suverenitet k03 da, fanga kirish k01 da. Darslik yo‘qligi sababli doktrinal savollar tuzilmagan, barcha savollar normativ matnlarga asoslangan.",
+ "dastur_mavzu_raqami": 2,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — Muqaddima, 1–21, 47, 81–96, 120–121, 128–155-moddalar va bo‘lim/bob tuzilishi",
+  "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun (01.05.2023, O‘RQ-837), rasmiy matn: https://lex.uz/uz/docs/-6449033",
+  "Markaziy saylov komissiyasining «2023-yil 30-aprelda o‘tkazilgan O‘zbekiston Respublikasi referendumining yakunlari to‘g‘risida»gi 01.05.2023 yildagi 1245-son qarori: https://lex.uz/uz/docs/-6449095",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (1992-yil 8-dekabr, 2023-yilgacha amalda bo‘lgan tahrir), rasmiy lotin matni: https://lex.uz/uz/docs/-20596",
+  "Mehnat kodeksi (28.10.2022), 208-modda",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU, 2026/2027), M2/A2 «O‘zbekiston Respublikasining Konstitutsiyasi. Konstitutsiya va qonunning ustunligi»",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni ochiq manbada topilmadi; savollar normativ hujjatlar matniga asoslangan"
+ ],
+ "savollar": [
+  {
+   "id": "kh-02-01",
+   "tur": "test",
+   "q": "Talaba Normatova Zilola amaldagi Konstitutsiyaning mundarijasini sanab chiqdi. U qaysi natijaga kelishi kerak?",
+   "o": [
+    "6 bo‘lim, 27 bob va 155 moddadan iborat",
+    "6 bo‘lim, 26 bob va 128 moddadan iborat",
+    "7 bo‘lim, 27 bob va 128 moddadan iborat",
+    "7 bo‘lim, 26 bob va 155 moddadan iborat"
+   ],
+   "c": 0,
+   "e": "Amaldagi Konstitutsiya Muqaddima va 6 bo‘limdan iborat bo‘lib, ularga 27 bob va 155 modda kiradi; 26 bob va 128 modda 1992-yilgi matnga xos edi.",
+   "asos": "Konstitutsiya 1-modda – 155-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-02",
+   "tur": "test",
+   "q": "Talaba Yusupov Sardor 1992-yilgi va amaldagi Konstitutsiyaning boblarini solishtirmoqda. Quyidagi boblardan qaysi birini u 1992-yilgi matnda topa olmaydi?",
+   "o": [
+    "Fuqarolik",
+    "Sud hokimiyati",
+    "Advokatura",
+    "Saylov tizimi"
+   ],
+   "c": 2,
+   "e": "Advokatura alohida bob sifatida Konstitutsiyaga 2023-yilda kiritilgan; fuqarolik, sud hokimiyati va saylov tizimi boblari 1992-yilgi matnda ham mavjud edi.",
+   "asos": "Konstitutsiya 141-modda, 142-modda; O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir)",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-03",
+   "tur": "test",
+   "q": "O‘zbekiston Respublikasining 1992-yilgi Konstitutsiyasi qanday qabul qilingan?",
+   "o": [
+    "Xalq deputatlari Kengashlarining qo‘shma sessiyasida",
+    "1-chaqiriq Oliy Majlisining 1-sessiyasida",
+    "Ta’sis majlisining maxsus chaqirilgan sessiyasida",
+    "12-chaqiriq Oliy Kengashining 11-sessiyasida"
+   ],
+   "c": 3,
+   "e": "Birinchi Konstitutsiya 12-chaqiriq O‘zbekiston Respublikasi Oliy Kengashining 11-sessiyasida qabul qilingan; Oliy Majlis keyinroq, shu Konstitutsiya asosida tuzilgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 1-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-04",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ direktori Olimov Bahrom ichki buyruq bilan 8-dekabrni barcha xodimlar uchun oddiy ish kuni deb belgiladi. Mehnat qonunchiligiga ko‘ra bu sana qanday maqomga ega?",
+   "o": [
+    "Ishlanmaydigan bayram kuni — Mustaqillik kuni",
+    "Ishlanmaydigan bayram kuni — Konstitutsiya kuni",
+    "Kasb bayrami bo‘lib, ish kuni sifatida saqlanib qoladi",
+    "Juma kuniga to‘g‘ri kelsagina dam olish kuni"
+   ],
+   "c": 1,
+   "e": "8-dekabr — O‘zbekiston Respublikasi Konstitutsiyasi kuni qonunda ishlanmaydigan bayram kunlari qatoriga kiritilgan; ish beruvchi uni ichki buyruq bilan ish kuniga aylantira olmaydi.",
+   "asos": "Mehnat kodeksi 208-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-05",
+   "tur": "test",
+   "q": "Konstitutsiyani yangilash bo‘yicha O‘zbekiston Respublikasi referendumi qachon o‘tkazilgan?",
+   "o": [
+    "2023-yil 1-mayda",
+    "2023-yil 14-martda",
+    "2023-yil 30-aprelda",
+    "2022-yil 8-dekabrda"
+   ],
+   "c": 2,
+   "e": "Referendum 2023-yil 30-aprelda o‘tkazilgan va unda Konstitutsiyaning yangilangan matni umumxalq ovoz berishi orqali qabul qilingan.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, 4-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-06",
+   "tur": "test",
+   "q": "2023-yilgi referendumda ovozga qanday masala qo‘yilgan?",
+   "o": [
+    "«Konstitutsiya to‘g‘risida»gi Konstitutsiyaviy Qonunni qabul qilish",
+    "Konstitutsiyaga kiritiladigan har bir tuzatishni alohida ma’qullash",
+    "Oliy Majlis avval qabul qilgan yangi Konstitutsiyani tasdiqlash",
+    "Konstitutsiyaviy komissiya taklif etgan konsepsiyani ma’qullash"
+   ],
+   "c": 0,
+   "e": "Fuqarolarga «Siz «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonunini qabul qilasizmi?» degan masala qo‘yilgan, ya’ni butun matn bitta qonun sifatida ovozga qo‘yilgan.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, 3-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-07",
+   "tur": "test",
+   "q": "Bahs chog‘ida Karimova Madina: «2023-yilgi referendumda ro‘yxatdagi fuqarolarning juda oz qismi qatnashgan» dedi. Rasmiy yakunlarga ko‘ra qaysi ma’lumot to‘g‘ri?",
+   "o": [
+    "Ro‘yxatdagilarning 84,51 foizi qatnashgan, ishtirokchilarning 65,30 foizi «Ha» degan",
+    "Ro‘yxatdagilarning 76,40 foizi qatnashgan, ishtirokchilarning 90,21 foizi «Ha» degan",
+    "Ro‘yxatdagilarning 76,40 foizi qatnashgan, ishtirokchilarning 65,30 foizi «Ha» degan",
+    "Ro‘yxatdagilarning 84,51 foizi qatnashgan, ishtirokchilarning 90,21 foizi «Ha» degan"
+   ],
+   "c": 3,
+   "e": "Ovoz beruvchilar ro‘yxatiga kiritilganlarning 84,51 foizi qatnashgan, ishtirokchilarning 90,21 foizi masalani «Ha» deb yoqlagan; shu bois referendum bo‘lib o‘tgan va masala qabul qilingan deb topilgan.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, 1-band, 2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-08",
+   "tur": "test",
+   "q": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun qachondan kuchga kirgan?",
+   "o": [
+    "Referendum o‘tkazilgan kunning ertasidan e’tiboran",
+    "Referendum yakunlari rasmiy e’lon qilingan kundan boshlab",
+    "Prezident imzolab, rasmiy e’lon qilgan kundan e’tiboran",
+    "Rasmiy e’lon qilinganidan 3 oy o‘tgan kundan e’tiboran"
+   ],
+   "c": 1,
+   "e": "Qonun referendum yakunlari rasmiy e’lon qilingan kundan kuchga kiradi; u umumxalq ovozi bilan qabul qilingani uchun Prezident imzosi talab etilmagan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-09",
+   "tur": "test",
+   "q": "Ergashev Otabek 2023-yil iyunda Konstitutsiyada yangi mustahkamlangan huquqiga tayanib, tashkilotga murojaat qildi. Tashkilot «bu huquqni amalga oshirish tartibi haqida qonun hali qabul qilinmagan» deb rad etdi. Rad etish asoslimi?",
+   "o": [
+    "Asosli: norma tegishli qonun qabul qilinganidan keyin amalga kiradi",
+    "Asosli: norma hukumat amalga oshirish tartibini belgilagach qo‘llanadi",
+    "Asossiz: Konstitutsiya normalari qonun bo‘lmasa ham bevosita amal qiladi",
+    "Asossiz, agar Otabek Konstitutsiyaviy sud xulosasini ilova qilgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Yangi tahrirdagi Konstitutsiya normalari tegishli qonunlar qabul qilinishi yoki mavjudligidan qat’i nazar, to‘g‘ridan-to‘g‘ri amal qiladi; huquqni amalga oshirishni qonun yo‘qligi bilan rad etish mumkin emas.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 4-modda; Konstitutsiya 15-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-10",
+   "tur": "test",
+   "q": "Tuman sudi sudyasi Mahmudova Dilfuza sudlar Konstitutsiya normalarini qo‘llashda yagona amaliyotga tayanishi kerakligini ta’kidladi. Konstitutsiyaviy Qonunda bu maqsadda qanday chora belgilangan?",
+   "o": [
+    "Oliy sud Plenumi 6 oylik muddatda qaror qabul qiladi",
+    "Konstitutsiyaviy sud 3 oylik muddatda rasmiy sharh beradi",
+    "Konstitutsiyaviy sud 6 oylik muddatda rasmiy sharh beradi",
+    "Oliy sud Plenumi 3 oylik muddatda qaror qabul qiladi"
+   ],
+   "c": 3,
+   "e": "Oliy sudga barcha instansiya sudlari ishlarni ko‘rishda Konstitutsiya normalarini qo‘llash yuzasidan yagona sud amaliyoti to‘g‘risidagi Plenum qarorini 3 oylik muddatda qabul qilish topshirilgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 11-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-11",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi apparati xodimi Qodirov Ulug‘bek Konstitutsiyaviy Qonun ijrosi rejasini tuzmoqda. Davlatning Konstitutsiyadagi ijtimoiy-iqtisodiy majburiyatlari bajarilishini ta’minlash dasturi qanday qabul qilinishi kerak edi?",
+   "o": [
+    "3 oylik muddatda ishlab chiqilib, Vazirlar Mahkamasining o‘zi tasdiqlaydi",
+    "3 oylik muddatda ishlab chiqilib, Oliy Majlis palatalari tasdiqlaydi",
+    "6 oylik muddatda ishlab chiqilib, Vazirlar Mahkamasining o‘zi tasdiqlaydi",
+    "6 oylik muddatda ishlab chiqilib, Oliy Majlis palatalari tasdiqlaydi"
+   ],
+   "c": 0,
+   "e": "Bu dasturni Vazirlar Mahkamasi ma’muriy islohotlar doirasida organlar funksiyalari qayta ko‘rib chiqilishini inobatga olgan holda 3 oylik muddatda ishlab chiqishi va o‘zi tasdiqlashi kerak edi.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 9-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-12",
+   "tur": "test",
+   "q": "Senat apparati xodimi Abdurahmonova Kamola ijro muddatlarini tekshirmoqda. Palatalar Konstitutsiyaning mohiyati va ahamiyatini keng jamoatchilikka, ayniqsa, yoshlarga yetkazish choralarini qancha muddatda ishlab chiqishi kerak edi?",
+   "o": [
+    "1 oylik muddatda",
+    "2 oylik muddatda",
+    "3 oylik muddatda",
+    "6 oylik muddatda"
+   ],
+   "c": 1,
+   "e": "Oliy Majlis palatalariga Konstitutsiyaning mohiyati va ahamiyatini, ayniqsa, yoshlarga tushuntirish bo‘yicha kompleks choralarni 2 oylik muddatda ishlab chiqish va amalga oshirilishini ta’minlash topshirilgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-13",
+   "tur": "test",
+   "q": "Konstitutsiyaning Senatning saylanadigan (tayinlanadigan) a’zolari sonini belgilovchi yangi qoidalari qachondan amalga kiritilgan?",
+   "o": [
+    "Konstitutsiyaviy Qonun kuchga kirgan kundan, amaldagi Senatga nisbatan",
+    "2025-yil 1-yanvardan, Senat a’zolarining vakolat muddatidan qat’i nazar",
+    "2024-yilda navbatdagi chaqiriq Senati shakllantirila boshlanganidan",
+    "2025-yilda Senat a’zolarining yarmi yangilanganidan keyin"
+   ],
+   "c": 2,
+   "e": "Senatning saylanadigan (tayinlanadigan) a’zolari sonini belgilovchi qoidalar Senat tarkibini o‘rtada o‘zgartirmaslik uchun 2024-yilda navbatdagi chaqiriq Senati shakllantirila boshlanganidan amalga kiritilgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 5-modda 2-qism; Konstitutsiya 92-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-14",
+   "tur": "test",
+   "q": "Qonunchilik palatasi deputati Rahmonov Ilhom 2023-yil mayda: «Amaldagi palatalar eski vakolatlar bilan ishlayveradi, yangi vakolatlar keyingi saylovdan so‘ng amal qiladi» dedi. Fikr to‘g‘rimi?",
+   "o": [
+    "Ha: yangi vakolatlar navbatdagi saylovda shakllangan palatalarga tegishli",
+    "Yo‘q: amaldagi palatalarning vakolati Qonun kuchga kirgan kuni tugagan",
+    "Ha: palatalar yangi vakolatlarni Konstitutsiyaviy sud ruxsati bilan oladi",
+    "Yo‘q: palatalar Qonun kuchga kirgan paytdan yangi vakolatlarda ishlaydi"
+   ],
+   "c": 3,
+   "e": "Amaldagi chaqiriq Qonunchilik palatasi va Senati Konstitutsiyaviy Qonun kuchga kirgan paytdan o‘z faoliyatini yangi tahrirdagi Konstitutsiyada belgilangan vakolatlarga muvofiq amalga oshiradi.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 5-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-15",
+   "tur": "test",
+   "q": "Tarix o‘qituvchisi Sobirova Nilufar 1992-yilgi Konstitutsiya Muqaddimasidan iqtibos keltirmoqchi. Quyidagi ifodalardan qaysi biri o‘sha Muqaddimada bo‘lgan?",
+   "o": [
+    "fuqarolar tinchligi va milliy totuvligini ta’minlash maqsadida",
+    "Mustaqil Davlatlar Hamdo‘stligiga sodiqligini e’lon qilib",
+    "davlat mafkurasini kelajak avlodlarga yetkazishni ko‘zlab",
+    "Prezidentning cheklanmagan vakolatlarini tan olib"
+   ],
+   "c": 0,
+   "e": "1992-yilgi Muqaddimada Konstitutsiya fuqarolar tinchligi va milliy totuvligini ta’minlash maqsadida qabul qilingani qayd etilgan; boshqa ifodalar Muqaddimada bo‘lmagan.",
+   "asos": "O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), Muqaddima",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-02-16",
+   "tur": "test",
+   "q": "Amaldagi Konstitutsiya Muqaddimasida xalq qaysi majburiyatni zimmasiga olgani qayd etilgan?",
+   "o": [
+    "Davlat tilini xalqaro muloqot tiliga aylantirishga erishish",
+    "Tabiiy boyliklarni asrash va atrof-muhit musaffoligini saqlash",
+    "Jahon hamjamiyatida harbiy-siyosiy yetakchilikka erishish",
+    "Iqtisodiyotni to‘liq davlat tasarrufida saqlab qolishga erishish"
+   ],
+   "c": 1,
+   "e": "Muqaddimada mamlakatning bebaho tabiiy boyliklarini ko‘paytirish, kelajak avlodlar uchun asrab-avaylash va atrof-muhit musaffoligini saqlashga ahd qilingani qayd etilgan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-17",
+   "tur": "test",
+   "q": "Amaldagi Konstitutsiya Muqaddimasiga ko‘ra Konstitutsiya xalqaro huquqqa nisbatan qanday asosda qabul qilingan?",
+   "o": [
+    "Xalqaro shartnomalarning Konstitutsiyadan ustunligini tan olgan holda",
+    "Xalqaro tashkilotlar tavsiyalarini majburiy deb e’lon qilgan holda",
+    "Xalqaro huquqning umume’tirof etilgan prinsip va normalariga asoslanib",
+    "Xalqaro huquqni milliy qonunchilikdan alohida deb belgilagan holda"
+   ],
+   "c": 2,
+   "e": "Muqaddimada Konstitutsiya xalqaro huquqning umume’tirof etilgan prinsip va normalariga asoslangan holda qabul qilingani ko‘rsatilgan; Konstitutsiyaning xalqaro hujjatlardan pastda turishi nazarda tutilmagan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-18",
+   "tur": "test",
+   "q": "Siyosatshunos Aliyev Sherzod ko‘rsatuvda Konstitutsiya Muqaddimasida qanday jamiyat barpo etish maqsad qilinganini aytib o‘tdi. Muqaddimaga ko‘ra bu qanday jamiyat?",
+   "o": [
+    "Fuqarolik va huquqiy jamiyat",
+    "Ijtimoiy va dunyoviy jamiyat",
+    "Erkin va tinch jamiyat",
+    "Ochiq va adolatli jamiyat"
+   ],
+   "c": 3,
+   "e": "Muqaddimada insonparvar demokratik davlat bilan birga ochiq va adolatli jamiyatni barpo etish yuzasidan hozirgi va kelajak avlodlar oldidagi mas’uliyat qayd etilgan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-19",
+   "tur": "test",
+   "q": "Konstitutsiyaning «Qoraqalpog‘iston Respublikasi» bobi qaysi bo‘limga kiradi?",
+   "o": [
+    "4-bo‘limga",
+    "1-bo‘limga",
+    "5-bo‘limga",
+    "3-bo‘limga"
+   ],
+   "c": 0,
+   "e": "Qoraqalpog‘iston Respublikasi bobi (XVII bob) ma’muriy-hududiy tuzilish to‘g‘risidagi XVI bob bilan birga 4-bo‘limni tashkil etadi.",
+   "asos": "Konstitutsiya 85-modda – 90-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-20",
+   "tur": "test",
+   "q": "Talaba Hasanov Doston 1992-yilgi va amaldagi Konstitutsiyaning 5-bo‘limini solishtirdi. «Saylov tizimi» bobining joylashuvi bo‘yicha qaysi xulosa to‘g‘ri?",
+   "o": [
+    "1992-yilda u sud hokimiyati bobidan oldin, endi undan keyin joylashgan",
+    "1992-yilda u sud hokimiyati bobidan keyin, endi undan oldin joylashgan",
+    "Ikkala matnda ham u sud hokimiyati bobidan keyin joylashgan",
+    "Ikkala matnda ham u sud hokimiyati bobidan oldin joylashgan"
+   ],
+   "c": 1,
+   "e": "1992-yilgi matnda «Saylov tizimi» XXIII bob bo‘lib, sud hokimiyati bobidan keyin kelgan; amaldagi Konstitutsiyada u XXII bob sifatida «Sud hokimiyati» (XXIII bob)dan oldin joylashgan.",
+   "asos": "Konstitutsiya 128-modda, 130-modda; O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), 117-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-02-21",
+   "tur": "test",
+   "q": "Vazirlik xodimi To‘xtayev Jamshid alohida hududda maxsus huquqiy rejimni Vazirlar Mahkamasi qarori bilan joriy etish loyihasini tayyorladi. Konstitutsiyaga ko‘ra bunday rejim qanday hujjat bilan o‘rnatilishi mumkin?",
+   "o": [
+    "Vazirlar Mahkamasining alohida qarori bilan",
+    "O‘zbekiston Respublikasi Prezidentining farmoni bilan",
+    "O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan",
+    "Hududiy Kengashning qarori va Senatning ma’qullashi asosida"
+   ],
+   "c": 2,
+   "e": "Alohida hududlarda maxsus huquqiy rejim Konstitutsiyaviy Qonun bilan o‘rnatilishi mumkin; hukumat qarori yoki farmon bunday asos bo‘la olmaydi.",
+   "asos": "Konstitutsiya 15-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-22",
+   "tur": "test",
+   "q": "Jo‘qorg‘i Kenges deputati Qalliyeva Gulnoza Qoraqalpog‘iston Respublikasi Konstitutsiyasiga O‘zbekiston Respublikasi Konstitutsiyasi qoidalariga mos kelmaydigan normani kiritishni taklif qildi. Bu mumkinmi?",
+   "o": [
+    "Ha: suveren respublika o‘z Konstitutsiyasining mazmunini mustaqil belgilaydi",
+    "Ha, agar norma Qoraqalpog‘iston Respublikasi referendumida ma’qullansa",
+    "Yo‘q: Qoraqalpog‘iston Respublikasi alohida Konstitutsiyaga ega emas",
+    "Yo‘q: uning Konstitutsiyasi O‘zbekiston Konstitutsiyasiga zid bo‘la olmaydi"
+   ],
+   "c": 3,
+   "e": "Qoraqalpog‘iston Respublikasi o‘z Konstitutsiyasiga ega, biroq u O‘zbekiston Respublikasi Konstitutsiyasiga zid bo‘lishi mumkin emas; mahalliy referendum ham bu talabni chetlab o‘tolmaydi.",
+   "asos": "Konstitutsiya 86-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-23",
+   "tur": "test",
+   "q": "Nukusdagi «Orol Tekstil» MChJ rahbari Seytmuratov Ajiniyaz «O‘zbekiston Respublikasi qonunlari bizning hududda Jo‘qorg‘i Kenges tasdiqlagandan keyin majburiy bo‘ladi» deb hisoblaydi. Bu fikr Konstitutsiyaga mosmi?",
+   "o": [
+    "Yo‘q: O‘zbekiston qonunlari Qoraqalpog‘iston hududida ham majburiy",
+    "Ha: respublika qonunlari Jo‘qorg‘i Kenges tasdig‘idan keyin amal qiladi",
+    "Ha, agar qonunda Qoraqalpog‘istonga oid maxsus qoida bo‘lsa",
+    "Yo‘q: bunday qonunlar Qoraqalpog‘istonda umuman qo‘llanmaydi"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston Respublikasi qonunlari Qoraqalpog‘iston Respublikasi hududida ham majburiy bo‘lib, ularning amal qilishi Jo‘qorg‘i Kenges tasdig‘iga bog‘liq emas.",
+   "asos": "Konstitutsiya 87-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-24",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Konstitutsiyani qabul qilish, unga o‘zgartish va qo‘shimchalar kiritish Oliy Majlisning qaysi vakolatlari qatoriga kiradi?",
+   "o": [
+    "Qonunchilik palatasining mutlaq vakolatlari",
+    "Palatalarning birgalikdagi vakolatlari",
+    "Oliy Majlis Senatining mutlaq vakolatlari",
+    "Palatalar Kengashlarining vakolatlari"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyani qabul qilish, unga o‘zgartish va qo‘shimchalar kiritish Qonunchilik palatasi va Senatning birgalikdagi vakolatlari ro‘yxatida birinchi bo‘lib ko‘rsatilgan.",
+   "asos": "Konstitutsiya 93-modda 1-qism 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-25",
+   "tur": "test",
+   "q": "Qonunchilik palatasida konstitutsiyaviy qonun loyihasi ko‘rilmoqda. Palata 150 deputatdan iborat, majlisda 96 nafar deputat ishtirok etmoqda. Raislik qiluvchi loyihani ovozga qo‘ymoqchi. Bu mumkinmi?",
+   "o": [
+    "Ha: deputatlar umumiy sonining yarmidan ko‘pi ishtirok etmoqda",
+    "Ha, agar loyihani hozir bo‘lgan 96 nafarning 2/3 qismi yoqlasa",
+    "Yo‘q: majlisda kamida 100 nafar deputat ishtirok etishi shart",
+    "Yo‘q: majlisda kamida 113 nafar deputat ishtirok etishi shart"
+   ],
+   "c": 2,
+   "e": "Konstitutsiyaviy qonunlarni qabul qilishda deputatlar umumiy sonining kamida 2/3 qismi, ya’ni 150 nafardan kamida 100 nafari ishtirok etishi shart; oddiy kvorum yetarli emas.",
+   "asos": "Konstitutsiya 96-modda 6-qism; Konstitutsiya 92-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-26",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Konstitutsiyada belgilangan tartibda tarqatib yuborildi. Shu davrda senator Xudoyberdiyev Anvar konstitutsiyaviy qonun loyihasini Senatning o‘zida qabul qilishni taklif qildi. Taklif qonuniymi?",
+   "o": [
+    "Ha: palata tarqatilgan davrda Senat Oliy Majlisning qonunchilik vakolatlarini bajaradi",
+    "Ha, agar loyihani senatorlar umumiy sonining 2/3 qismi yoqlasa",
+    "Yo‘q: bu davrda Senatning faoliyati ham to‘xtatib turiladi",
+    "Yo‘q: bu davrda Senat konstitutsiyaviy qonunlarni qabul qilish vakolatiga ega emas"
+   ],
+   "c": 3,
+   "e": "Qonunchilik palatasi tarqatib yuborilgan davrda Senat Oliy Majlisning qonunlarni qabul qilishga doir vakolatlarini bajaradi, biroq Konstitutsiya va konstitutsiyaviy qonunlar bundan mustasno.",
+   "asos": "Konstitutsiya 95-modda 1-qism 17-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-27",
+   "tur": "test",
+   "q": "2023-yilgi referendum yakunlari qaysi organning hujjati bilan rasman tasdiqlangan?",
+   "o": [
+    "Markaziy saylov komissiyasining qarori bilan",
+    "Konstitutsiyaviy sudning xulosasi bilan",
+    "Oliy Majlis palatalarining qo‘shma qarori bilan",
+    "O‘zbekiston Respublikasi Prezidentining farmoni bilan"
+   ],
+   "c": 0,
+   "e": "Markaziy saylov komissiyasi okrug komissiyalarining bayonnomalari asosida referendum yakunlari to‘g‘risida qaror qabul qilib, natijalarni tasdiqlagan.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, 2-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-28",
+   "tur": "test",
+   "q": "Amaldagi Konstitutsiyaning qaysi bo‘limi eng ko‘p bobni o‘z ichiga oladi?",
+   "o": [
+    "2-bo‘lim",
+    "5-bo‘lim",
+    "4-bo‘lim",
+    "1-bo‘lim"
+   ],
+   "c": 1,
+   "e": "5-bo‘lim Oliy Majlis bobidan mudofaa va xavfsizlik bobigacha bo‘lgan 10 bobni (XVIII–XXVII) qamrab oladi.",
+   "asos": "Konstitutsiya 91-modda – 153-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-29",
+   "tur": "test",
+   "q": "«Ommaviy axborot vositalari» bobi Konstitutsiyaning qaysi bo‘limiga kiradi?",
+   "o": [
+    "2-bo‘limga",
+    "1-bo‘limga",
+    "3-bo‘limga",
+    "5-bo‘limga"
+   ],
+   "c": 2,
+   "e": "Ommaviy axborot vositalari bobi (XV bob) jamiyatning iqtisodiy negizlari bobi va yana 2 bob bilan birga 3-bo‘limni tashkil etadi.",
+   "asos": "Konstitutsiya 81-modda, 82-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-30",
+   "tur": "test",
+   "q": "Amaldagi Konstitutsiyaning 2-bo‘limi nechta bobdan iborat?",
+   "o": [
+    "6 ta bobdan",
+    "5 ta bobdan",
+    "8 ta bobdan",
+    "7 ta bobdan"
+   ],
+   "c": 3,
+   "e": "2-bo‘lim V–XI boblarni, ya’ni 7 bobni o‘z ichiga oladi.",
+   "asos": "Konstitutsiya 19-modda – 64-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-31",
+   "tur": "test",
+   "q": "Konstitutsiyaning qaysi bo‘limi boblarga bo‘linmagan va bevosita moddalardan iborat?",
+   "o": [
+    "6-bo‘lim",
+    "1-bo‘lim",
+    "4-bo‘lim",
+    "3-bo‘lim"
+   ],
+   "c": 0,
+   "e": "6-bo‘lim boblarsiz, bevosita 2 moddadan iborat; shu sababli boblar raqamlanishi 5-bo‘lim bilan tugaydi.",
+   "asos": "Konstitutsiya 154-modda, 155-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-32",
+   "tur": "test",
+   "q": "Qonunchilik palatasi apparati xodimi Ortiqov Behzod Konstitutsiya matnini qayta nashr etish topshirig‘i muddatini aniqlamoqda. Konstitutsiyaviy Qonunga ko‘ra palatalar buni qancha muddatda ta’minlashi kerak edi?",
+   "o": [
+    "2 oylik muddatda",
+    "1 oylik muddatda",
+    "3 oylik muddatda",
+    "6 oylik muddatda"
+   ],
+   "c": 1,
+   "e": "Oliy Majlis palatalariga yangi tahrirdagi Konstitutsiya matni 1 oylik muddatda qayta nashr etilishi va ko‘p nusxada bosilishini ta’minlash topshirilgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-33",
+   "tur": "test",
+   "q": "Erkin iqtisodiy zona ma’muriyati xodimi Saidova Mohira: «Zona hududida Konstitutsiya emas, zona nizomi ustun turadi» dedi. Konstitutsiyaga ko‘ra bu fikr qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: zona nizomi maxsus hujjat sifatida Konstitutsiyadan ustuvor turadi",
+    "To‘g‘ri, agar zona Prezident farmoni bilan tashkil etilgan bo‘lsa",
+    "Noto‘g‘ri: Konstitutsiya butun mamlakat hududida oliy yuridik kuchga ega",
+    "Noto‘g‘ri: zona hududida xalqaro shartnomalar ustun turadi"
+   ],
+   "c": 2,
+   "e": "Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega; har qanday zona nizomi Konstitutsiya asosida va unga muvofiq amal qiladi.",
+   "asos": "Konstitutsiya 15-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-34",
+   "tur": "test",
+   "q": "Talaba Qurbonov Javlon 1992-yilgi «Mahalliy davlat hokimiyati asoslari» bobi nomi keyinchalik kengaytirilganini aniqladi. Amaldagi Konstitutsiyada bob nomiga nima qo‘shilgan?",
+   "o": [
+    "Xalq deputatlari Kengashlarining tuzilishi va tizimi",
+    "Hokimlarning saylanishi va javobgarligi",
+    "Mahalliy budjetlar va soliqlar tizimi",
+    "Fuqarolarning o‘zini o‘zi boshqarish organlari"
+   ],
+   "c": 3,
+   "e": "XXI bob «Mahalliy davlat hokimiyati asoslari. Fuqarolarning o‘zini o‘zi boshqarish organlari» deb nomlangan, ya’ni mahalla institutining konstitutsiyaviy maqomi bob nomida ham aks etgan.",
+   "asos": "Konstitutsiya 120-modda – 127-modda; O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), XXI bob",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-02-35",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra «Konstitutsiya va qonunning ustunligi» bobida quyidagi qoidalardan qaysi biri mustahkamlangan?",
+   "o": [
+    "Xalqaro shartnoma qonundan farq qilsa, shartnoma qoidalari qo‘llanadi",
+    "Qonun xalqaro shartnomadan farq qilsa, milliy qonun qoidalari qo‘llanadi",
+    "Xalqaro shartnoma Senat ma’qullagach Konstitutsiyadan ustun turadi",
+    "Xalqaro shartnomalar huquqiy tizimga kirmaydi, ular tavsiyaviy"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston Respublikasining xalqaro shartnomalari huquqiy tizimning tarkibiy qismi bo‘lib, shartnomada qonundagidan boshqacha qoida belgilangan bo‘lsa, shartnoma qoidalari qo‘llaniladi.",
+   "asos": "Konstitutsiya 15-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-36",
+   "tur": "tf",
+   "q": "1992-yilgi Konstitutsiyaning Muqaddimasi ham «Biz» so‘zi bilan boshlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "1992-yilgi Muqaddima «O‘zbekiston xalqi:» deb boshlanib, uchinchi shaxsda bayon etilgan; birinchi shaxsdagi bayon amaldagi Muqaddimaga xos.",
+   "asos": "O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), Muqaddima",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-37",
+   "tur": "tf",
+   "q": "Amaldagi Konstitutsiyada «Tashqi siyosat» bobi 1992-yilgi matndagi kabi 1 moddadan iborat.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "1992-yilgi matnda bu bob 1 moddadan iborat bo‘lgan bo‘lsa, amaldagi Konstitutsiyada u 2 moddani (17, 18-moddalar) o‘z ichiga oladi.",
+   "asos": "Konstitutsiya 17-modda, 18-modda; O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), 17-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-38",
+   "tur": "tf",
+   "q": "Oliy Majlis palatalari qonunchilikni yangi tahrirdagi Konstitutsiyaga muvofiqlashtirish dasturi ijrosini har chorakda ko‘rib borishi belgilangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyaviy Qonun palatalarga muvofiqlashtirish bo‘yicha chora-tadbirlar dasturi ijrosini har chorakda ko‘rib borishni topshirgan.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-02-39",
+   "tur": "tf",
+   "q": "Huquqshunos Sobirov Islom: «2023-yilda qabul qilingan Konstitutsiyaga 2026-yilda Konstitutsiyaviy Qonun bilan o‘zgartish kiritilgan» dedi. Bu fikr to‘g‘ri.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun bilan Konstitutsiyaning bir qator moddalariga o‘zgartish va qo‘shimchalar kiritilgan, ular 2026-yil 25-iyuldan kuchga kirgan.",
+   "asos": "O‘zbekiston Respublikasining 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy Qonuni",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-40",
+   "tur": "tf",
+   "q": "Moliya vazirligi xodimi Rahimova Dilnoza: «Konstitutsiyaviy ijtimoiy-iqtisodiy majburiyatlar uchun mablag‘ Davlat budjeti loyihasida har 3 yilda 1 marta nazarda tutiladi» dedi. Bu fikr to‘g‘ri.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vazirlar Mahkamasi bunday mablag‘lar yo‘naltirilishini har yili navbatdagi yil uchun Davlat budjeti to‘g‘risidagi qonun loyihasini tayyorlashda nazarda tutishi kerak.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 9-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-02-41",
+   "tur": "yoz",
+   "q": "Amaldagi Konstitutsiyaning Muqaddimasi «Biz, O‘zbekistonning ___ xalqi» degan so‘zlar bilan boshlanadi. (bitta so‘z)",
+   "w": "yagona",
+   "len": 6,
+   "e": "Muqaddima xalq nomidan birinchi shaxsda bayon etilgan bo‘lib, O‘zbekistonning yagona xalqi Konstitutsiyani qabul qiluvchi sifatida ko‘rsatilgan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-42",
+   "tur": "yoz",
+   "q": "Muqaddimada fuqarolarning munosib hayot kechirishini, millatlararo va ___ totuvlikni ta’minlash maqsad qilingan. (bitta so‘z)",
+   "w": "konfessiyalararo",
+   "len": 16,
+   "e": "Muqaddimada millatlararo totuvlik bilan birga turli diniy konfessiyalar o‘rtasidagi totuvlik ham Konstitutsiyaning maqsadlari qatorida ko‘rsatilgan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-43",
+   "tur": "yoz",
+   "q": "Muqaddimada xalq demokratiya, erkinlik va tenglik, ijtimoiy adolat va ___ g‘oyalariga sadoqatini namoyon qilgan. (bitta so‘z)",
+   "w": "birdamlik",
+   "len": 9,
+   "e": "Bu g‘oyalar davlat faoliyatining qonuniylik va ijtimoiy adolat bilan bir qatordagi prinsiplarida ham takrorlanadi.",
+   "asos": "Konstitutsiya Muqaddima; Konstitutsiya 14-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-44",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra Konstitutsiya mamlakatdagi yagona huquqiy ___ asosini tashkil etadi. (bitta so‘z)",
+   "w": "makonning",
+   "len": 9,
+   "e": "Konstitutsiya butun huquq tizimining yaxlitligini ta’minlaydi: barcha qonun va boshqa hujjatlar u bilan muvofiqlashtiriladi.",
+   "asos": "Konstitutsiya 15-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-45",
+   "tur": "sl",
+   "q": "Rasmiy yakunlarga ko‘ra 2023-yilgi referendumda ovoz beruvchilar ro‘yxatiga necha million fuqaro kiritilgan? (butun songa yaxlitlang)",
+   "v": 20,
+   "mn": 5,
+   "mx": 40,
+   "tol": 1,
+   "e": "Ro‘yxatga 19 722 809 nafar fuqaro kiritilgan, bu yaxlitlanganda 20 millionga teng.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, 2-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-46",
+   "tur": "sl",
+   "q": "Amaldagi Konstitutsiya Muqaddimasiga ko‘ra davlatchiligimiz rivojining tarixiy tajribasi necha yildan ziyod deb ko‘rsatilgan?",
+   "v": 3000,
+   "mn": 1000,
+   "mx": 5000,
+   "tol": 0,
+   "e": "Muqaddimada davlatchiligimiz rivojining 3000 yildan ziyod tarixiy tajribasiga, shuningdek buyuk ajdodlarimizning ilmiy, madaniy va ma’naviy merosiga tayanilgani qayd etilgan.",
+   "asos": "Konstitutsiya Muqaddima",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-47",
+   "tur": "sl",
+   "q": "Amaldagi Konstitutsiyaning 1-bo‘limi jami nechta moddadan iborat?",
+   "v": 18,
+   "mn": 5,
+   "mx": 40,
+   "tol": 0,
+   "e": "1-bo‘lim 4 bobni qamrab oladi va 1-moddadan 18-moddagacha bo‘lgan 18 moddadan iborat.",
+   "asos": "Konstitutsiya 1-modda – 18-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-48",
+   "tur": "tr",
+   "q": "Amaldagi Konstitutsiyaning bo‘limlarini joylashish tartibida joylashtiring.",
+   "o": [
+    "Asosiy prinsiplar",
+    "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+    "Jamiyat va shaxs",
+    "Ma’muriy-hududiy va davlat tuzilishi",
+    "Davlat hokimiyatining tashkil etilishi",
+    "Konstitutsiyani o‘zgartirish tartibi"
+   ],
+   "e": "Konstitutsiya asosiy prinsiplardan boshlanib, shaxs maqomi, jamiyat, davlat tuzilishi va hokimiyat tashkiloti orqali o‘zgartirish tartibi bilan yakunlanadi.",
+   "asos": "Konstitutsiya 1-modda – 155-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-49",
+   "tur": "tr",
+   "q": "Konstitutsiyaning yangi tahriri qabul qilinishi bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qonunchilik palatasi referendum o‘tkazish haqida qaror qabul qildi",
+    "Senat referendum o‘tkazish haqida qaror qabul qildi",
+    "Fuqarolar referendumda ovoz berdi",
+    "Referendum yakunlari to‘g‘risidagi qaror qabul qilindi"
+   ],
+   "e": "Qonunchilik palatasining qarori 2023-yil 10-martda, Senatniki 14-martda qabul qilingan, ovoz berishdan keyin esa yakunlar rasmiylashtirilgan.",
+   "asos": "Markaziy saylov komissiyasining 01.05.2023 yildagi 1245-son qarori, preambula",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-02-50",
+   "tur": "tr",
+   "q": "Amaldagi Konstitutsiyaning 5-bo‘limi yakunidagi boblarni joylashish tartibida joylashtiring.",
+   "o": [
+    "Sud hokimiyati",
+    "Advokatura",
+    "Prokuratura",
+    "Moliya, pul va bank tizimi",
+    "Mudofaa va xavfsizlik"
+   ],
+   "e": "5-bo‘lim XXIII «Sud hokimiyati» bobidan keyin XXIV «Advokatura», XXV «Prokuratura», XXVI «Moliya, pul va bank tizimi» va XXVII «Mudofaa va xavfsizlik» boblari bilan yakunlanadi.",
+   "asos": "Konstitutsiya 130-modda – 153-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-02-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Toshkent viloyati hokimligining 2020-yilda qabul qilingan normativ qaroriga ko‘ra, jamoat ehtiyojlari uchun buziladigan uy-joylar egalariga kompensatsiya uy buzib bo‘linganidan keyin 6 oy ichida to‘lanadi. 2023-yil sentabrda hokimlik yo‘l kengaytirish loyihasi doirasida Sultonova Mavludaning uyini buzishni rejalashtirdi. Uyni olib qo‘yish to‘g‘risida sud qarori bor, uyning bozor qiymati mustaqil baholovchi tomonidan aniqlangan. Hokimlik vakili Mirzayev Akmal kompensatsiyani 2020-yilgi qarorga ko‘ra uy buzilgach to‘lashni ma’lum qildi. Mavluda bunga e’tiroz bildirib, avval kompensatsiya to‘lanishini talab qildi.",
+   "savollar": [
+    "2020-yilgi hokimlik qarori 2023-yil sentabrda qay darajada qo‘llanishi mumkin?",
+    "Kompensatsiya qachon va qanday hajmda to‘lanishi kerak?",
+    "Mavludaning talabi asoslimi?"
+   ],
+   "irac": {
+    "muammo": "Yangi tahrirdagi Konstitutsiya kuchga kirguniga qadar qabul qilingan va kompensatsiyani uy buzilgandan keyin to‘lashni nazarda tutuvchi hokimlik qarori Konstitutsiyadagi oldindan to‘lash talabiga zid qismida qo‘llanishi mumkinmi?",
+    "norma": "Konstitutsiyaviy Qonunning 3-moddasiga ko‘ra u kuchga kirguniga qadar amalda bo‘lgan qonunlar va boshqa normativ-huquqiy hujjatlar yangi tahrirdagi Konstitutsiyaga zid bo‘lmagan qismida qo‘llaniladi. Konstitutsiyaning 47-moddasi 2-qismiga ko‘ra hech kim sud qarorisiz va qonunga zid tarzda uy-joyidan mahrum etilishi mumkin emas, uy-joyidan mahrum etilgan mulkdorga uy-joy qiymati va zararlar qonunda nazarda tutilgan hollarda va tartibda oldindan hamda teng qiymatda qoplanadi.",
+    "tahlil": "Hokimlik qarori normativ hujjat bo‘lib, 2020-yilda, ya’ni yangi tahrir kuchga kirguniga qadar qabul qilingan. Uyni olib qo‘yish uchun sud qarori mavjud, demak, mahrum etish asosi bo‘yicha qoidabuzarlik yo‘q. Biroq qarordagi «uy buzilgach 6 oy ichida to‘lash» qoidasi Konstitutsiyadagi «oldindan» to‘lash talabiga zid, shuning uchun aynan shu qismida qo‘llanilmaydi, qolgan qismlari esa qo‘llanishda davom etadi. Mustaqil baholovchi aniqlagan bozor qiymati teng qiymatda qoplash uchun asos bo‘la oladi. Mavludaning e’tirozi Konstitutsiya talabiga mos.",
+    "xulosa": "1) Qaror Konstitutsiyaga zid bo‘lmagan qismida qo‘llanadi, kompensatsiyani keyin to‘lash haqidagi qoidasi qo‘llanmaydi. 2) Kompensatsiya uy buzilishidan oldin, uy-joy qiymati va zararlarga teng miqdorda to‘lanishi kerak. 3) Talab asosli."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Eski normativ hujjatning yangi Konstitutsiyaga zid qismini qo‘llash masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiyaviy Qonunning 3-moddasi va Konstitutsiyaning 47-moddasi 2-qismi to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Sud qarori, to‘lov vaqti va qiymat faktlari norma bilan birma-bir solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda; Konstitutsiya 47-modda 2-qism"
+  },
+  {
+   "id": "kh-02-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Samarqand viloyati hokimi Normurodov Shuhrat 2024-yil 27-oktabrdagi xalq deputatlari viloyat Kengashi saylovlaridan keyin ham viloyat Kengashi raisi lavozimida qoldi va 2024-yil dekabrda Kengash sessiyasini raislik qilib o‘tkazdi. Shu viloyatdagi Urgut tumani hokimi Qosimov Elyor 2025-yil noyabrda tuman Kengashi raisi sifatida Kengash sessiyasini o‘tkazdi. Elyor 2026-yil fevralda ham tuman Kengashi raisi lavozimini egallab turibdi. Deputat Yo‘ldosheva Nodira har ikki hokimning raislik qilishi Konstitutsiyaga zid ekanini ta’kidlab, prokuraturaga murojaat qildi. Hokimlar esa Konstitutsiyaning tegishli qoidasi hali amalga kiritilmaganini aytmoqda.",
+   "savollar": [
+    "Shuhratning 2024-yil dekabrdagi raisligi Konstitutsiyaga muvofiqmi?",
+    "Elyorning 2025-yil noyabr va 2026-yil fevraldagi holati qanday baholanadi?",
+    "Nodiraning murojaati qay darajada asosli?"
+   ],
+   "irac": {
+    "muammo": "Hokim lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi bo‘lishini taqiqlovchi konstitutsiyaviy qoida viloyat va tuman darajasida qaysi paytdan qo‘llanadi?",
+    "norma": "Konstitutsiyaning 120-moddasi 3-qismiga ko‘ra viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi lavozimini egallashi mumkin emas. Konstitutsiyaviy Qonunning 6-moddasiga ko‘ra bu qoida viloyatlar va Toshkent shahar organlariga nisbatan 2024-yilda viloyatlar va Toshkent shahar Kengashlari deputatlarining navbatdagi saylovlari yakunlari bo‘yicha, tuman va shahar organlariga nisbatan 2026-yil 1-yanvardan amalga kiritiladi.",
+    "tahlil": "Viloyat Kengashiga navbatdagi saylov 2024-yil oktabrda o‘tgan, ya’ni viloyat darajasida taqiq saylov yakunlari bo‘yicha amalga kirgan. Shuhrat dekabrda ham raislikni davom ettirgan, bu 120-moddaning 3-qismiga zid. Tuman darajasida taqiq 2026-yil 1-yanvardan amalga kiradi: Elyorning 2025-yil noyabrdagi raisligi o‘tish qoidasiga ko‘ra qonuniy, 2026-yil fevralda esa u raislik lavozimini egallab turishi mumkin emas. Hokimlarning «qoida hali amalga kirmagan» degan dalili viloyat uchun ham, 2026-yil uchun tuman bo‘yicha ham asossiz.",
+    "xulosa": "1) Muvofiq emas: viloyat darajasida taqiq 2024-yilgi saylov yakunlari bo‘yicha amal qila boshlagan. 2) 2025-yil noyabrdagi raislik qonuniy, 2026-yil fevraldagi holat Konstitutsiyaga zid. 3) Murojaat Shuhrat bo‘yicha va Elyorning 2026-yildagi holati bo‘yicha asosli, Elyorning 2025-yildagi raisligi bo‘yicha asossiz."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Taqiqning amalga kiritilish vaqti masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiyaning 120-moddasi 3-qismi va Konstitutsiyaviy Qonunning 6-moddasi to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Viloyat va tuman darajasidagi har bir sana o‘tish qoidasi bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq, farqlangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 120-modda 3-qism; «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda"
+  },
+  {
+   "id": "kh-02-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Konstitutsiyaviy Qonun kuchga kirgan paytda Jizzax viloyatidagi Zomin tumani hokimi lavozimini Rasulov Nodir egallab turgan edi; u ilgari shu tumanga surunkasiga 2 marta hokim etib tayinlangan. Yangi tahrirdagi Konstitutsiya ayni bir shaxs surunkasiga 2 muddatdan ortiq ayni bir tuman hokimi etib tayinlanishi mumkin emasligini belgiladi. Shu paytda Konstitutsiyaviy sud sudyasi Mirzayeva Lola eski tartibda saylangan bo‘lib, uning vakolat muddati 2025-yilda tugashi kerak edi. Konstitutsiyaviy sudda yana 1 sudyalik o‘rni bo‘sh turgan edi. Jamoatchilik vakili Toshmatov G‘ayrat «Nodirni qayta tayinlab bo‘lmaydi, Lolaning vakolati esa yangi Konstitutsiyadagi muddatgacha avtomatik uzayadi» degan fikrni bildirdi. Bo‘sh o‘rinni eski tartibda to‘ldirish taklifi ham ilgari surildi.",
+   "savollar": [
+    "Nodir yana shu tuman hokimi etib tayinlanishi mumkinmi?",
+    "Lolaning vakolatlari qachongacha davom etadi?",
+    "Konstitutsiyaviy suddagi bo‘sh o‘rin qanday tartibda to‘ldiriladi?"
+   ],
+   "dastlabki_xulosa": "G‘ayratning ikkala fikri ham noto‘g‘ri: o‘tish qoidalari Nodirga boshqa fuqarolar bilan teng sharoitda tayinlanish imkonini beradi, Lola esa saylangan muddati tugaguniga qadar ishlaydi; bo‘sh o‘rin yangi tartibda to‘ldiriladi.",
+   "irac": {
+    "muammo": "Yangi tahrirdagi Konstitutsiyaning lavozimlarga tayinlash va saylanish shartlarini o‘zgartiruvchi qoidalari Konstitutsiyaviy Qonun kuchga kirgan paytda lavozimda bo‘lgan shaxslarga va Konstitutsiyaviy sudning amaldagi sudyalariga qanday qo‘llanadi?",
+    "norma": "Konstitutsiyaning 121-moddasiga ko‘ra ayni bir shaxs surunkasiga 2 muddatdan ortiq ayni bir viloyat, tuman, shaharning hokimi etib tayinlanishi mumkin emas. Konstitutsiyaviy Qonunning 7-moddasi 1-qismiga ko‘ra mansabdor shaxslarning vakolat muddatlari, saylanish (tayinlanish) tartibi va shartlarini o‘zgartiruvchi qoidalar Qonun kuchga kirgan paytda lavozimda bo‘lgan shaxslarga nisbatan qo‘llaniladi va ular avval egallagan surunkali muddatlar sonidan qat’i nazar, boshqa fuqarolar bilan teng ravishda bu lavozimlarga tayinlanishga haqli. 7-moddaning 2-qismiga ko‘ra Konstitutsiyaviy sudning amaldagi sudyalari o‘z vakolatlarini saylangan muddat tugaguniga qadar davom ettiradi, vakant o‘rinlar yangi tahrirdagi Konstitutsiyada belgilangan tartibda to‘ldiriladi.",
+    "tahlil": "Nodir Qonun kuchga kirgan paytda hokim lavozimida bo‘lgan, shu sababli unga 7-moddaning 1-qismi tatbiq etiladi: avvalgi 2 marta surunkasiga tayinlangani hisobga olinmaydi va u umumiy talablar asosida tayinlanishi mumkin. Biroq bundan keyin hisob yangi qoida bo‘yicha boshlanadi va 121-moddadagi cheklov kelgusida amal qiladi. Lola eski tartibda saylangan amaldagi sudya bo‘lib, 7-moddaning 2-qismiga ko‘ra uning vakolatlari 2025-yilda, saylangan muddati tugaganda tugaydi; avtomatik uzaytirish nazarda tutilmagan. Bo‘sh o‘rinni eski tartibda to‘ldirish taklifi qonunga zid, chunki vakant lavozimlar yangi tahrirdagi Konstitutsiya tartibida to‘ldiriladi. G‘ayratning ikkala fikri ham normaga mos emas.",
+    "xulosa": "1) Mumkin: Nodir avvalgi surunkali muddatlar sonidan qat’i nazar, boshqa fuqarolar bilan teng ravishda tayinlanishi mumkin. 2) Lolaning vakolatlari u saylangan muddat tugaguniga qadar, ya’ni 2025-yilgacha davom etadi. 3) Bo‘sh o‘rin yangi tahrirdagi Konstitutsiyada belgilangan tartibda to‘ldiriladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "O‘tish qoidalarining lavozimdagi shaxslarga qo‘llanishi masalasi aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiyaning 121-moddasi va Konstitutsiyaviy Qonun 7-moddasining 1, 2-qismlari to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Hokim, amaldagi sudya va bo‘sh o‘rin holatlari alohida-alohida norma bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 1-qism, 2-qism; Konstitutsiya 121-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Muqaddima",
+   "tarif": "Konstitutsiyaning moddalardan oldingi kirish qismi; unda xalq Konstitutsiyani qabul qilishdan ko‘zlagan maqsadlar va tayangan qadriyatlar bayon etiladi.",
+   "asos": "Konstitutsiya Muqaddima"
+  },
+  {
+   "atama": "Davlat hokimiyatining birdan-bir manbai",
+   "tarif": "Xalq; davlat hokimiyati xalq manfaatlarini ko‘zlab, Konstitutsiya va uning asosidagi qonunlar vakolat bergan organlar tomonidangina amalga oshiriladi.",
+   "asos": "Konstitutsiya 7-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "O‘zbekiston xalqi",
+   "tarif": "Millatidan qat’i nazar, O‘zbekiston Respublikasining fuqarolari.",
+   "asos": "Konstitutsiya 8-modda"
+  },
+  {
+   "atama": "Konstitutsiyaga xilof harakatlar",
+   "tarif": "Konstitutsiyada nazarda tutilmagan tartibda hokimiyat vakolatlarini o‘zlashtirish, organlar faoliyatini to‘xtatish yoki tugatish, hokimiyatning muvoziy tarkiblarini tuzish.",
+   "asos": "Konstitutsiya 7-modda 3-qism"
+  },
+  {
+   "atama": "Hokimiyatlar bo‘linishi prinsipi",
+   "tarif": "Davlat hokimiyati tizimining qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishiga asoslanishi.",
+   "asos": "Konstitutsiya 11-modda"
+  },
+  {
+   "atama": "Fikrlar xilma-xilligi",
+   "tarif": "Ijtimoiy hayotning siyosiy institutlar, mafkuralar va fikrlar xilma-xilligi asosida rivojlanishi; hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas.",
+   "asos": "Konstitutsiya 12-modda"
+  },
+  {
+   "atama": "Referendum",
+   "tarif": "Jamiyat va davlat hayotining eng muhim masalalari qo‘yiladigan umumxalq ovozi; uni o‘tkazish tartibi qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 9-modda"
+  },
+  {
+   "atama": "Xalq nomidan ish olib borish",
+   "tarif": "Faqat xalq saylagan Oliy Majlis va Prezidentga tegishli huquq; jamiyatning biror qismi, partiya yoki alohida shaxs bunga haqli emas.",
+   "asos": "Konstitutsiya 10-modda"
+  },
+  {
+   "atama": "Inson huquq va erkinliklarining tegishliligi",
+   "tarif": "Inson huquq va erkinliklari xalqaro huquq normalari va Konstitutsiyaga muvofiq e’tirof etiladi va har kimga tug‘ilganidan boshlab tegishli bo‘ladi.",
+   "asos": "Konstitutsiya 19-modda 1-qism"
+  },
+  {
+   "atama": "Fuqaro va davlatning o‘zaro bog‘liqligi",
+   "tarif": "O‘zbekiston Respublikasi fuqarosi va davlatning bir-biriga nisbatan o‘zaro huquq va majburiyatlar bilan bog‘liqligi.",
+   "asos": "Konstitutsiya 20-modda 1-qism"
+  },
+  {
+   "atama": "Mutanosiblik prinsipi",
+   "tarif": "Davlat organlari insonga nisbatan qo‘llaydigan huquqiy ta’sir choralari qonundagi maqsadlarga erishish uchun yetarli va ularga mutanosib bo‘lishi talabi.",
+   "asos": "Konstitutsiya 20-modda 4-qism"
+  },
+  {
+   "atama": "Noaniqliklarning inson foydasiga talqini",
+   "tarif": "Inson bilan davlat organlari munosabatlarida qonunchilikdagi barcha ziddiyat va noaniqliklarning inson foydasiga talqin etilishi.",
+   "asos": "Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "atama": "Uy-joydan mahrum etishda kompensatsiya",
+   "tarif": "Uy-joyidan mahrum etilgan mulkdorga uy-joy qiymati va zararlarning qonunda nazarda tutilgan hollarda va tartibda oldindan hamda teng qiymatda qoplanishi.",
+   "asos": "Konstitutsiya 47-modda 2-qism"
+  },
+  {
+   "atama": "Hokim va Kengash raisi lavozimlarining nomuvofiqligi",
+   "tarif": "Viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxsning bir vaqtning o‘zida xalq deputatlari Kengashi raisi bo‘la olmasligi.",
+   "asos": "Konstitutsiya 120-modda 3-qism"
+  },
+  {
+   "atama": "Surunkali muddatlar bo‘yicha o‘tish qoidasi",
+   "tarif": "Qonun kuchga kirgan paytda lavozimda bo‘lgan shaxslarning avvalgi surunkali muddatlar sonidan qat’i nazar, boshqalar bilan teng ravishda lavozimga saylanish (tayinlanish) huquqi.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 1-qism"
+  },
+  {
+   "atama": "Qonunchilikni muvofiqlashtirish dasturi",
+   "tarif": "Qonunchilikni yangi tahrirdagi Konstitutsiyaga muvofiqlashtirish uchun Vazirlar Mahkamasi manfaatdor organlar bilan ishlab chiqib, Oliy Majlis palatalariga kiritadigan chora-tadbirlar dasturi.",
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 9-modda"
+  },
+  {
+   "atama": "Qoraqalpog‘iston Respublikasining suvereniteti",
+   "tarif": "O‘zbekiston Respublikasi tarkibiga kiruvchi suveren Qoraqalpog‘iston Respublikasining suvereniteti O‘zbekiston Respublikasi tomonidan muhofaza etiladi.",
+   "asos": "Konstitutsiya 85-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-02-s1",
+   "vaziyat": "Iqtisodiy sud 2024-yil martda tadbirkor Haydarov Sanjarning davlat organi ustidan shikoyatini ko‘rmoqda. Davlat organi 2018-yilda tasdiqlangan idoraviy nizomga tayanadi: unda nizom qoidalari noaniq bo‘lsa, ular davlat organi foydasiga talqin qilinishi belgilangan. Ishda qo‘llanadigan qoida haqiqatan ham ikki xil tushunilishi mumkin.",
+   "variantlar": [
+    "Nizomning bu bandi qo‘llanilmaydi, noaniqlik Sanjar foydasiga talqin etiladi, qolgan bandlar qo‘llanadi",
+    "Nizom to‘liq qo‘llanadi, chunki u yangi Konstitutsiya kuchga kirgunga qadar qabul qilingan",
+    "Nizom butunlay qo‘llanilmaydi, chunki eski hujjatlar 2023-yil 1-maydan kuchini yo‘qotgan"
+   ],
+   "c": 0,
+   "izoh": "Avval qabul qilingan normativ hujjatlar Konstitutsiyaga zid bo‘lmagan qismida qo‘llanadi; inson bilan davlat organlarining munosabatlaridagi qonunchilikdagi barcha noaniqliklar inson foydasiga talqin etiladi, shuning uchun aynan shu band chetga suriladi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda; Konstitutsiya 20-modda 5-qism"
+  },
+  {
+   "id": "kh-02-s2",
+   "vaziyat": "2026-yil fevralda Namangan viloyatidagi Chust tumani hokimi Abdullayev Rustam hali ham tuman Kengashi raisi lavozimini egallab turibdi. Tuman Kengashi deputati Ismoilova Zarina uning raislik qilib imzolagan Kengash qarorini haqiqiy emas deb topishni so‘rab sudga murojaat qildi. Rustam «tumanlarda bu taqiq hali amalga kiritilmagan» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz rad etiladi: tumanlarda taqiq 2026-yil 1-yanvardan amalga kiritilgan",
+    "E’tiroz qabul qilinadi: tumanlarda taqiq navbatdagi saylovdan keyin amal qiladi",
+    "E’tiroz qabul qilinadi: taqiq viloyat va Toshkent shahar hokimlariga tegishli"
+   ],
+   "c": 0,
+   "izoh": "Hokim bir vaqtda Kengash raisi bo‘lishi mumkin emasligi haqidagi qoida tuman va shahar organlariga nisbatan 2026-yil 1-yanvardan amalga kiritilgan, shuning uchun fevral holatida Rustamning e’tirozi asossiz.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 120-modda 3-qism; «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda"
+  },
+  {
+   "id": "kh-02-s3",
+   "vaziyat": "2023-yil iyunda Konstitutsiyaviy sud sudyasi Nazarova Gulnora eski tartibda saylangan, vakolat muddati tugashiga hali vaqt bor. Senator Tursunov Baxrom «yangi tahrir sudyalar uchun boshqa saylanish shartlarini joriy etdi, demak, Gulnora darhol qayta saylanishi kerak» degan fikrni bildirdi. Masala bo‘yicha huquqiy baho so‘raldi.",
+   "variantlar": [
+    "Gulnora qayta saylanishi talab etilmaydi: u saylangan muddat tugaguniga qadar ishlaydi",
+    "Gulnora 3 oy ichida yangi tartibda qayta saylanishi kerak",
+    "Gulnoraning vakolatlari Konstitutsiyaviy Qonun kuchga kirgan kundan tugagan"
+   ],
+   "c": 0,
+   "izoh": "Konstitutsiyaviy sudning yangi saylanish shartlari va vakolat muddati joriy etilayotgan amaldagi sudyalari o‘z vakolatlarini saylangan muddat tugaguniga qadar davom ettiradi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 2-qism"
+  },
+  {
+   "id": "kh-02-s4",
+   "vaziyat": "Konstitutsiyaviy Qonun kuchga kirgan paytda Buxoro viloyatidagi G‘ijduvon tumani hokimi bo‘lib ishlayotgan Sharipov Jasur ilgari shu tumanga surunkasiga 2 marta hokim etib tayinlangan. Uni yana tayinlash to‘g‘risidagi qaror ustidan fuqaro Hamroyeva Dilbar «Konstitutsiya surunkasiga 2 muddatdan ortiq tayinlashni taqiqlaydi» deb shikoyat qildi.",
+   "variantlar": [
+    "Shikoyat rad etiladi: avvalgi surunkali muddatlar hisobga olinmaydi",
+    "Shikoyat qanoatlantiriladi: avvalgi 2 muddat yangi cheklovga kiradi",
+    "Shikoyat qanoatlantiriladi, agar Jasurning yoshi 65 dan oshgan bo‘lsa"
+   ],
+   "c": 0,
+   "izoh": "Konstitutsiyaviy Qonun kuchga kirgan paytda lavozimda bo‘lgan shaxslar avval egallagan surunkali muddatlar sonidan qat’i nazar, boshqa fuqarolar bilan teng ravishda lavozimga tayinlanishga haqli.",
+   "daraja": 3,
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 1-qism; Konstitutsiya 121-modda"
+  },
+  {
+   "id": "kh-02-s5",
+   "vaziyat": "2025-yil sentabrda Qashqadaryo viloyatidagi Shahrisabz shahri hokimi Yo‘ldoshev Farrux shahar Kengashi sessiyasini rais sifatida o‘tkazdi. Kengash deputati Karimova Sevinch bu sessiyada qabul qilingan qarorlarni hokim raislik qilgani sababli haqiqiy emas deb hisoblab, sudga murojaat qildi.",
+   "variantlar": [
+    "Ariza rad etiladi: shaharlarda taqiq 2026-yil 1-yanvardan amalga kiritilgan",
+    "Ariza qanoatlantiriladi: taqiq Konstitutsiya kuchga kirgan kundan barcha hokimlarga tatbiq etiladi",
+    "Ariza qanoatlantiriladi: shaharlarda taqiq 2024-yilgi saylovlar yakunlari bo‘yicha amal qiladi"
+   ],
+   "c": 0,
+   "izoh": "Tuman va shahar organlariga nisbatan hokim bir vaqtda Kengash raisi bo‘lishi mumkin emasligi haqidagi qoida 2026-yil 1-yanvardan amalga kiritilgan; 2025-yil sentabrdagi raislik o‘tish qoidasiga mos.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 120-modda 3-qism; «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-02-m1",
+   "ko_rsatma": "1992-yilgi Konstitutsiyadagi bob nomini amaldagi Konstitutsiyadagi nomi bilan moslang",
+   "juftlar": [
+    [
+     "Jamoat birlashmalari",
+     "Fuqarolik jamiyati institutlari"
+    ],
+    [
+     "Oila",
+     "Oila, bolalar va yoshlar"
+    ],
+    [
+     "Moliya va kredit",
+     "Moliya, pul va bank tizimi"
+    ],
+    [
+     "Iqtisodiy va ijtimoiy huquqlar",
+     "Iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya IX, XIII, XIV, XXVI boblar; O‘zbekiston Respublikasi Konstitutsiyasi (1992-yilgi tahrir), IX, XIII, XIV, XXV boblar"
+  },
+  {
+   "id": "kh-02-m2",
+   "ko_rsatma": "Konstitutsiyaviy Qonunning o‘tish qoidasini u tegishli bo‘lgan holat bilan moslang",
+   "juftlar": [
+    [
+     "Viloyat hokimi Kengash raisi bo‘la olmaydi",
+     "2024-yilgi viloyat Kengashlari saylovlari yakunlari bo‘yicha"
+    ],
+    [
+     "Tuman hokimi Kengash raisi bo‘la olmaydi",
+     "2026-yil 1-yanvardan"
+    ],
+    [
+     "Konstitutsiyaviy sudning amaldagi sudyalari",
+     "Saylangan muddat tugaguniga qadar vakolatlarni davom ettiradi"
+    ],
+    [
+     "Avval qabul qilingan normativ-huquqiy hujjatlar",
+     "Konstitutsiyaga zid bo‘lmagan qismida qo‘llaniladi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda; «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda; «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 7-modda 2-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-02-b1",
+   "matn": "… inson huquq va erkinliklariga, milliy va umuminsoniy qadriyatlarga, davlat ___ prinsiplariga sodiqligimizni …",
+   "javob": [
+    "suvereniteti"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya Muqaddima"
+  },
+  {
+   "id": "kh-02-b2",
+   "matn": "inson, uning hayoti, erkinligi, sha’ni va qadr-qimmati ___ qadriyat hisoblanadigan insonparvar demokratik davlatni …",
+   "javob": [
+    "oliy"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya Muqaddima"
+  },
+  {
+   "id": "kh-02-b3",
+   "matn": "O‘zbekistonning jahon hamjamiyati, eng avvalo, ___ davlatlar bilan do‘stona munosabatlarini hamkorlik, o‘zaro qo‘llab-quvvatlash, tinchlik va totuvlik asosida mustahkamlash hamda rivojlantirishga intilib,",
+   "javob": [
+    "qo‘shni"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya Muqaddima"
+  },
+  {
+   "id": "kh-02-b4",
+   "matn": "… shuningdek jahon sivilizatsiyasiga beqiyos hissa qo‘shgan buyuk ___ ilmiy, madaniy va ma’naviy merosiga tayanib,",
+   "javob": [
+    "ajdodlarimizning"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya Muqaddima"
+  },
+  {
+   "id": "kh-02-b5",
+   "matn": "Ushbu Konstitutsiyaviy Qonun kuchga kirguniga qadar O‘zbekiston Respublikasi hududida amalda bo‘lgan qonunlar va boshqa normativ-huquqiy hujjatlar ushbu Konstitutsiyaviy Qonun tahriridagi O‘zbekiston Respublikasi Konstitutsiyasiga ___ bo‘lmagan qismida qo‘llaniladi.",
+   "javob": [
+    "zid"
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy Qonun 3-modda"
+  }
+ ]
+}

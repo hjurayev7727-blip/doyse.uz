@@ -3,6 +3,7 @@
 // Fayl: apps/api/data/fanoyin.json (node quiz/fanoyin/build.mjs); deploy-doyse.sh uni R2 ga qo'yadi, gate.sh — lokal R2 ga.
 // FO ga bog'liq modullar onFO(f) bilan ro'yxatdan o'tadi: yuklangach (yoki darhol, agar allaqachon yuklangan bo'lsa) f() chaqiriladi.
 import { FO_KEY } from './fo_key.mjs';
+import { bazaReady } from './baza.mjs';
 
 export const FO = {};
 const HOOKS = [];
@@ -20,7 +21,13 @@ export const onFO = f => {
 export const foSet = apply; // testlar uchun
 
 // Har kirish nuqtasida (fetch, scheduled, DO): await foReady(env). Xato bo'lsa — so'rov FO siz davom etadi (XOH/KH/FH o'yinlari vaqtincha kamroq), keyingi so'rov qayta urinadi.
+// 17.12: yangi savol bazasi (src/baza.mjs) ham shu yerda — barcha kirish nuqtalari foReady ni kutadi
 export function foReady(env) {
+  const b = bazaReady(env),
+    f = foYukla(env);
+  return b || f ? Promise.all([b, f]) : undefined;
+}
+function foYukla(env) {
   if (st === 2 || !env?.VID) return;
   if (!pr)
     pr = (async () => {

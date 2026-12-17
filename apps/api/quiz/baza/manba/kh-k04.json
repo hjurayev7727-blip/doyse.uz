@@ -1,0 +1,1208 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Xalq hokimiyatchiligining konstitutsiyaviy asoslari",
+ "mavzu_id": "k04",
+ "mavzu_id_izoh": "Saytda k04 = «Xalq hokimiyatchiligining konstitutsiyaviy asoslari» (dastur M4/A4 mavzusining xalq hokimiyatchiligi, referendum va saylov tizimi asoslari qismi). Saylov huquqi prinsiplari, saylovchilar ro‘yxati va jamoatchilik nazorati to‘g‘risidagi qonun kh-k09 da, referendum masalasi bo‘yicha Konstitutsiyaviy sud vakolati kh-k05 da qamralgani uchun bu fayl Konstitutsiyaning 2, 7–12, 89, 98, 128, 129, 148-moddalari, Referendum to‘g‘risidagi qonun va Saylov kodeksining komissiyalar, natijalarni aniqlash va nomzodlarga oid normalariga tayanadi.",
+ "dastur_mavzu_raqami": 4,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy matn: https://lex.uz/docs/-6445145 — 2, 7, 8, 9, 10, 11, 12, 89, 91, 98, 105, 114, 128, 129, 130, 148-moddalar",
+  "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun (30.08.2001, 265-II-son bilan tasdiqlangan yangi tahrir; 2019-yil O‘RQ-563, 2021-yil O‘RQ-683, 2022-yil O‘RQ-759, O‘RQ-779, O‘RQ-796, 2023-yil O‘RQ-883 o‘zgartishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-81253",
+  "O‘zbekiston Respublikasining Saylov kodeksi (25.06.2019, O‘RQ-544; keyingi o‘zgartish va qo‘shimchalar bilan), rasmiy lotin matni: https://lex.uz/docs/-4386848",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU, 2026/2027), M4/A4 «Xalq hokimiyatchiligining konstitutsiyaviy asoslari. O‘zbekiston Respublikasining saylov tizimi»",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni ochiq manbada topilmadi; savollar Konstitutsiya va qonunlar matniga asoslangan"
+ ],
+ "savollar": [
+  {
+   "id": "kh-04-01",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston xalqini kimlar tashkil etadi?",
+   "o": [
+    "Millatidan qat’i nazar, O‘zbekiston fuqarolari",
+    "Hududda doimiy yashovchi va ro‘yxatda turgan shaxslar",
+    "Fuqarolar va fuqaroligi bo‘lmagan shaxslar",
+    "Davlat tilida erkin so‘zlashuvchi fuqarolar"
+   ],
+   "c": 0,
+   "e": "Xalq tarkibi fuqarolik mezoni orqali belgilanadi: milliy mansublik ahamiyatga ega emas, chet elliklar va fuqaroligi bo‘lmagan shaxslar esa xalq tarkibiga kirmaydi.",
+   "asos": "Konstitutsiya 8-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-02",
+   "tur": "test",
+   "q": "«Yangi avlod» ijtimoiy harakati yetakchisi Xolmatov Sardor mitingda «biz O‘zbekiston xalqi nomidan qo‘shni davlatga talab qo‘yamiz» degan bayonot e’lon qildi. Konstitutsiyaga ko‘ra bunday bayonot qanday baholanadi?",
+   "o": [
+    "Mumkin, agar harakat Adliya vazirligida rasman ro‘yxatdan o‘tgan bo‘lsa",
+    "Mumkin emas: xalq nomidan u saylagan organlar ish olib boradi",
+    "Mumkin, agar bayonotni miting qatnashchilari ma’qullagan bo‘lsa",
+    "Mumkin emas: tashqi siyosat masalalari Senat vakolatida"
+   ],
+   "c": 1,
+   "e": "Jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs xalq nomidan ish olib borishga haqli emas; bu huquq faqat Oliy Majlis va Prezidentga tegishli.",
+   "asos": "Konstitutsiya 10-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-03",
+   "tur": "test",
+   "q": "Qonunchilik palatasiga «Milliy g‘oya to‘g‘risida»gi qonun loyihasi kiritildi. Unda bir partiya dasturidagi g‘oyalar «davlat mafkurasi» deb e’lon qilinib, barcha davlat xizmatchilari uchun majburiy qilinmoqda. Loyiha Konstitutsiyaga mosmi?",
+   "o": [
+    "Mos: qonun bilan belgilansa, mafkura davlat xizmatchilari uchun majburiy",
+    "Mos emas: bunday masala referendum orqali hal qilinishi kerak",
+    "Mos emas: hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilmaydi",
+    "Mos: partiya parlamentda ko‘pchilikka ega bo‘lsa, bunga yo‘l qo‘yiladi"
+   ],
+   "c": 2,
+   "e": "Muayyan mafkurani davlat mafkurasi sifatida o‘rnatish qat’iy taqiqlangan; bu taqiqni qonun, referendum yoki parlament ko‘pchiligi bilan chetlab o‘tib bo‘lmaydi.",
+   "asos": "Konstitutsiya 12-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-04",
+   "tur": "test",
+   "q": "Tuman hokimining qarori bilan mahallada «jamoat kengashi» tuzilib, unga fuqarolarga jarima solish vakolati berildi. Bunday vakolat hech bir qonunda nazarda tutilmagan. Konstitutsiyaga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Mos: hokim hududidagi jamoat tuzilmalariga vakolat bera oladi",
+    "Mos, agar kengash tarkibini fuqarolar yig‘ini ma’qullagan bo‘lsa",
+    "Zid: jarima solish prokuratura vakolatiga kiradi",
+    "Zid: hokimiyatni qonun vakolat bergan organlar amalga oshiradi"
+   ],
+   "c": 3,
+   "e": "Davlat hokimiyati faqat Konstitutsiya va qonunlar vakolat bergan organlar tomonidan amalga oshiriladi; hokim qarori bilan qonunda nazarda tutilmagan hokimiyat vakolatini berish mumkin emas.",
+   "asos": "Konstitutsiya 7-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-05",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat organlari va mansabdor shaxslar kimlar oldida mas’uldirlar?",
+   "o": [
+    "Jamiyat va fuqarolar oldida",
+    "Yuqori turuvchi davlat organi oldida",
+    "Prezident va Oliy Majlis oldida",
+    "Sud va prokuratura organlari oldida"
+   ],
+   "c": 0,
+   "e": "Davlat organlari va mansabdor shaxslarning mas’uliyati Konstitutsiyaning asosiy prinsiplari qatorida jamiyat va fuqarolarga nisbatan belgilangan.",
+   "asos": "Konstitutsiya 2-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-06",
+   "tur": "test",
+   "q": "MSK a’zoligiga nomzodlar ko‘rib chiqilmoqda. Saylov kodeksiga ko‘ra ulardan qaysi biri MSK a’zosi bo‘lishi mumkin emas?",
+   "o": [
+    "Qasddan bo‘lmagan jinoyat uchun ilgari sudlangan fuqaro",
+    "Qurolli Kuchlarning harbiy xizmatchisi",
+    "Oliy ma’lumotga ega bo‘lmagan, tajribali fuqaro",
+    "Oxirgi 5 yil O‘zbekistonda yashagan 30 yoshli fuqaro"
+   ],
+   "c": 1,
+   "e": "Qurolli Kuchlar harbiy xizmatchilari MSK a’zosi bo‘la olmaydi; sudlanganlik faqat og‘ir yoki o‘ta og‘ir jinoyat uchun va tugallanmagan bo‘lsa to‘siq bo‘ladi, oliy ma’lumot esa qoida tariqasida talab qilinadi.",
+   "asos": "Saylov kodeksi 13-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-07",
+   "tur": "test",
+   "q": "«Toza havo» fuqarolar harakati saylov huquqiga ega 120 ming fuqaroning imzosini to‘plab, ekologiya sohasida yangi qonun qabul qilish taklifini tayyorladi. Konstitutsiyaga ko‘ra fuqarolar bu taklifni qanday ilgari surishi mumkin?",
+   "o": [
+    "Taklifni to‘g‘ridan-to‘g‘ri umumxalq referendumiga qo‘yishni talab qiladi",
+    "Taklifni Senatga kiritib, uni qonun sifatida qabul qildiradi",
+    "Qonunchilik tashabbusi tartibida Qonunchilik palatasiga kiritadi",
+    "Taklifni Vazirlar Mahkamasi orqali parlamentga kiritadi"
+   ],
+   "c": 2,
+   "e": "Saylov huquqiga ega, qonunda belgilangan miqdordagi fuqarolar qonunchilik takliflarini qonunchilik tashabbusi tartibida Qonunchilik palatasiga kiritishga haqli; referendum tashabbusi uchun esa alohida, ancha ko‘p imzo talab etiladi.",
+   "asos": "Konstitutsiya 98-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-08",
+   "tur": "test",
+   "q": "2027-yilda referendumda qonun qabul qilindi; uning matnida o‘zgartirish tartibi haqida hech narsa aytilmagan. 2029-yilda Qonunchilik palatasi shu qonunning bir moddasini oddiy qonun bilan o‘zgartirmoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin: o‘zgartirish qonunini ikkala palata 2/3 ovoz bilan qabul qilsa yetarli",
+    "Mumkin: referendumdan keyin 2 yil o‘tgani yetarli asos bo‘ladi",
+    "Mumkin, agar Konstitutsiyaviy sud bunga ijobiy xulosa bersa",
+    "Mumkin emas: bunday qaror referendum yo‘li bilan o‘zgartiriladi"
+   ],
+   "c": 3,
+   "e": "Referendumda qabul qilingan qarorlar oliy yuridik kuchga ega; agar qarorning o‘zida boshqacha tartib nazarda tutilmagan bo‘lsa, ular faqat referendum yo‘li bilan bekor qilinadi yoki o‘zgartiriladi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 1-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-09",
+   "tur": "test",
+   "q": "Tashabbuskor guruh referendumga quyidagi masalalardan birini qo‘ymoqchi. Qonunga ko‘ra ulardan qaysi biri referendum predmeti bo‘lishi mumkin?",
+   "o": [
+    "Mahalliy o‘zini o‘zi boshqarish tizimini isloh qilish",
+    "Qo‘shilgan qiymat solig‘i stavkasini kamaytirish",
+    "Viloyat hokimini egallab turgan lavozimidan ozod etish",
+    "Davlat budjeti xarajatlarini qayta taqsimlash"
+   ],
+   "c": 0,
+   "e": "Soliqlar, Davlat budjeti hamda mansabdor shaxslarni tayinlash va vazifasidan ozod etish referendum predmeti bo‘la olmaydi; boshqaruv tizimini isloh qilish bu ro‘yxatga kirmaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 2-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-10",
+   "tur": "test",
+   "q": "Mamlakatning butun hududida joriy etilgan favqulodda holat 1-martda bekor qilindi. Oliy Majlis palatalari referendumni shu yilning 15-apreliga tayinlamoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin: favqulodda holat bekor qilingani yetarli asos bo‘ladi",
+    "Mumkin emas: holat bekor qilingach 3 oy davomida referendum o‘tkazilmaydi",
+    "Mumkin emas: holat bekor qilingach 6 oy davomida o‘tkazilmaydi",
+    "Mumkin, agar Konstitutsiyaviy sud bunga ijobiy xulosa bersa"
+   ],
+   "c": 1,
+   "e": "Butun hududda joriy etilgan harbiy vaqt yoki favqulodda holat sharoitida, shuningdek ular tugaganidan keyin 3 oy davomida referendum o‘tkazilmaydi; 15-aprel bu muddat ichiga tushadi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 3-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-11",
+   "tur": "test",
+   "q": "2026-yil 1-iyunda referendum natijalari rasman e’lon qilindi: taklif rad etildi. Tashabbuskorlar 2026-yil dekabrda mazmunan xuddi shu savol bo‘yicha yangi referendum o‘tkazishni talab qilmoqda. Talab qanday hal qilinadi?",
+   "o": [
+    "Qondiriladi: 6 oylik cheklov muddati o‘tib bo‘lgan",
+    "Natijalar e’lon qilinganidan 2 yil o‘tmaguncha o‘tkazilmaydi",
+    "Natijalar e’lon qilinganidan 1 yil o‘tmaguncha o‘tkazilmaydi",
+    "Qondiriladi, agar imzolar qaytadan to‘plangan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Natijalar rasman e’lon qilingandan keyin 1 yil davomida mazmun yoki ma’nosiga ko‘ra xuddi shunday savol qo‘yilgan referendum o‘tkazilmaydi; dekabr bu muddat ichida.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 3-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-12",
+   "tur": "test",
+   "q": "Kollej direktori Tursunov Azamat referendum arafasida talabalarga «ovoz berganingiz haqida ma’lumotnoma olib kelmaganlar stipendiyadan mahrum qilinadi» dedi. Bu referendumning qaysi prinsipiga zid?",
+   "o": [
+    "Referendum tayyorgarligining oshkoraligi",
+    "Fuqarolarning teng asoslarda ishtiroki",
+    "Fuqarolarning bevosita ishtirok etishi",
+    "Referendumda ishtirokning ixtiyoriyligi va erkinligi"
+   ],
+   "c": 3,
+   "e": "Fuqarolarning referendumda ishtirok etishi ixtiyoriy va erkin; hech kim ularni ishtirok etishga yoki ishtirok etmaslikka majbur qilishga haqli emas.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 5-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-13",
+   "tur": "test",
+   "q": "Ergasheva Nilufar 3 yildan beri Koreyada ishlaydi va O‘zbekiston fuqaroligini saqlab qolgan. U O‘zbekiston referendumida ishtirok eta oladimi?",
+   "o": [
+    "Ha, chet elda turgan fuqaro ishtirok etishga to‘la haqli",
+    "Yo‘q, oxirgi 5 yil O‘zbekistonda yashamagani sababli",
+    "Ha, lekin O‘zbekistonga kelib, yashash joyida ovoz bersa",
+    "Yo‘q, chet elda ishlovchilar ro‘yxatga kiritilmaydi"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston hududidan tashqarida istiqomat qilayotgan yoki turgan fuqaro referendumda ishtirok etishga to‘la haqli; bunda yashash muddati bo‘yicha talab yo‘q.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 6-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-14",
+   "tur": "test",
+   "q": "«Adolat» partiyasi o‘z kuzatuvchilari haqida hududiy komissiyaga referendumga 6 kun qolganida ma’lum qildi. Komissiya ularga mandat berishni rad etdi. Rad etish asoslimi?",
+   "o": [
+    "Asossiz: kuzatuvchilar haqida 3 kun oldin xabar berish yetarli",
+    "Asosli: xabar kechi bilan 10 kun qolganida berilishi kerak edi",
+    "Asosli: partiya kuzatuvchilariga mandatni MSK beradi",
+    "Asossiz: partiyalar kuzatuvchilar haqida xabar berishi shart emas"
+   ],
+   "c": 1,
+   "e": "Manfaatdor tashkilotlar o‘z kuzatuvchilari haqida hududiy komissiyalarga referendumga kechi bilan 10 kun qolganida ma’lum qiladi; 6 kun qolganda berilgan xabar kechikkan.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 8-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-15",
+   "tur": "test",
+   "q": "Viloyat moliya boshqarmasi «Ochiq budjet» NNTsi so‘roviga «budjet ijrosi ustidan nazorat faqat davlat organlarining ishi, jamoatchilik aralashmasin» deb javob berdi. Konstitutsiyaga ko‘ra bu javob qanday baholanadi?",
+   "o": [
+    "Asosli: budjet ijrosini Hisob palatasi nazorat qiladi",
+    "Asosli: jamoatchilik nazorati budjet ijrosi bosqichiga tatbiq etilmaydi",
+    "Asossiz: fuqarolik jamiyati institutlari budjet ijrosini nazorat qiladi",
+    "Asossiz: so‘rov Senat orqali yuborilishi kerak edi"
+   ],
+   "c": 2,
+   "e": "Fuqarolar va fuqarolik jamiyati institutlari Davlat budjetining shakllantirilishi hamda ijro etilishi ustidan jamoatchilik nazoratini amalga oshiradi.",
+   "asos": "Konstitutsiya 148-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-16",
+   "tur": "test",
+   "q": "Mahalla faollari referendumga qo‘yilgan qonun loyihasiga qarshi tashviqot varaqalarini tarqatmoqda. Tuman hokimligi «referendum davlat tashabbusi, unga qarshi chiqib bo‘lmaydi» deb varaqalarni olib qo‘ydi. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Qonuniy: qarshi tashviqot hokimlik ruxsatini talab qiladi",
+    "Qonuniy: davlat tashabbusidagi referendumga qarshi tashviqot taqiqlanadi",
+    "Noqonuniy: lekin varaqalar ovoz berish kuni tarqatilishi kerak edi",
+    "Noqonuniy: masalani yoqlab ham, unga qarshi ham tashviqot qilish mumkin"
+   ],
+   "c": 3,
+   "e": "Fuqarolar, jamoat birlashmalari va o‘zini o‘zi boshqarish organlari referendumga qo‘yilgan masalani yoqlab yoki unga qarshi moneliksiz tashviqot olib borishga haqli; ovoz berish kuni esa tashviqot taqiqlanadi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 10-modda 1-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-17",
+   "tur": "test",
+   "q": "Referendum to‘g‘risidagi qonunga ko‘ra quyidagilardan qaysi biri referendum o‘tkazish tashabbusi bilan chiqishi mumkin?",
+   "o": [
+    "O‘zbekiston Respublikasi Prezidenti",
+    "O‘zbekiston Respublikasi Bosh vaziri",
+    "Konstitutsiyaviy sud majlisi",
+    "Markaziy saylov komissiyasi"
+   ],
+   "c": 0,
+   "e": "Referendum tashabbusi subyektlari doirasi yopiq: fuqarolar, Oliy Majlis palatalari va Prezident; hukumat rahbari, sudlar va saylov organi bu ro‘yxatga kirmaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-18",
+   "tur": "test",
+   "q": "Referendum tashabbuskor guruhi a’zosi Ismoilov Doniyor imzo varaqalarini chop etish va imzo to‘plovchilarning yo‘l xarajatlarini MSK hisobidan qoplashni so‘radi. Talab qanoatlantiriladimi?",
+   "o": [
+    "Ha: referendumga oid xarajatlar MSK orqali Davlat budjetidan qoplanadi",
+    "Yo‘q: imzo to‘plash xarajatlarini tashabbuskor guruh qiladi",
+    "Ha, agar imzolar yetarli miqdorda to‘plangan bo‘lsa",
+    "Yo‘q: bu xarajatlarni tuman hokimligi qoplab beradi"
+   ],
+   "c": 1,
+   "e": "Referendumni tayyorlash va o‘tkazish xarajatlari Davlat budjetidan qoplansa-da, imzolar to‘plash bosqichidagi xarajatlarni qonun to‘g‘ridan-to‘g‘ri fuqarolar tashabbuskor guruhi zimmasiga yuklaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 12-modda 7-qism; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 42-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-19",
+   "tur": "test",
+   "q": "Prezident Konstitutsiyada berilgan huquqdan foydalanib, muddatidan ilgari Prezident saylovini tayinladi. Saylov kodeksiga ko‘ra saylov qancha muddat ichida o‘tkaziladi?",
+   "o": [
+    "3 oy ichida",
+    "6 oy ichida",
+    "2 oy ichida",
+    "1 oy ichida"
+   ],
+   "c": 2,
+   "e": "Prezident muddatidan ilgari saylov tayinlagan taqdirda saylov Kodeksga to‘liq muvofiq holda 2 oy ichida o‘tkaziladi, tadbirlar muddatlarini esa MSK belgilaydi.",
+   "asos": "Konstitutsiya 128-modda 3-qism; Saylov kodeksi 66-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-20",
+   "tur": "test",
+   "q": "Fuqarolar tashabbusi bilan «Hayvonlarga shafqatli munosabat to‘g‘risida»gi qonun loyihasini referendumga qo‘yish materiallari Qonunchilik palatasiga kelib tushdi. Deputatlar loyihani ma’qul deb topdi. Palata qaysi qarorni qabul qilishga haqli?",
+   "o": [
+    "Loyihani referendum tayinlash uchun Prezidentga yuborishga",
+    "Loyihani majburiy xulosa uchun Konstitutsiyaviy sudga yuborishga",
+    "Ovoz berish sanasini belgilash uchun loyihani MSKga yuborishga",
+    "Loyihani referendum o‘tkazmasdan qonun sifatida qabul qilishga"
+   ],
+   "c": 3,
+   "e": "Qonunchilik palatasi tashabbus materiallarini ko‘rib chiqib, referendumni tayinlash, tashabbusni rad etish yoki taklif qilingan qonunni referendumsiz qabul qilish to‘g‘risida qaror chiqarishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 14-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-21",
+   "tur": "test",
+   "q": "Oliy Majlis palatalarining referendum o‘tkazish va uning sanasini tayinlash to‘g‘risidagi qarorlari 1-fevralda e’lon qilindi. Ovoz berish kuni sifatida quyidagi sanalardan qaysi birini belgilash mumkin?",
+   "o": [
+    "25-mart",
+    "20-fevral",
+    "10-may",
+    "15-iyun"
+   ],
+   "c": 0,
+   "e": "Ovoz berish palatalar qarorlari e’lon qilingan kundan e’tiboran 1,5 oydan 3 oygacha bo‘lgan davrdagi istalgan kunga tayinlanadi: 20-fevral 1,5 oy o‘tmasdan, 10-may va 15-iyun esa 3 oy (1-may) o‘tgandan keyin keladi; 25-mart shu davr ichida.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 14-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-22",
+   "tur": "test",
+   "q": "Viloyat Kengashiga saylovda bir okrugda saylovchilar ro‘yxatiga kiritilganlarning 30 foizi ovoz berishda qatnashdi. Saylov kodeksiga ko‘ra okrugdagi saylov qanday baholanadi?",
+   "o": [
+    "O‘tgan deb topiladi: ishtirok foizi ahamiyatsiz",
+    "O‘tmagan deb topiladi: ishtirok 33 foizdan kam",
+    "O‘tmagan deb topiladi: ishtirok 50 foizdan kam",
+    "O‘tgan deb topiladi: ishtirok 25 foizdan ko‘p"
+   ],
+   "c": 1,
+   "e": "Saylovchilar ro‘yxatiga kiritilganlarning 33 foizidan kami qatnashgan saylov o‘tmagan deb topiladi; 30 foiz bu chegaradan past.",
+   "asos": "Saylov kodeksi 96-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-23",
+   "tur": "test",
+   "q": "Fuqaro Nurmatova Zuhra referendum o‘tkazuvchi uchastka komissiyasining qarori ustidan shikoyat qilmoqchi. Qonunga ko‘ra u qayerga va qancha muddatda murojaat qiladi?",
+   "o": [
+    "Qaror qabul qilinganidan keyin 10 kun ichida MSKga",
+    "Referendum yakunlari e’lon qilingach 1 oy ichida sudga",
+    "Qaror qabul qilinganidan keyin 5 kun ichida sudga",
+    "Qaror qabul qilinganidan keyin 3 kun ichida prokuraturaga"
+   ],
+   "c": 2,
+   "e": "Fuqarolar va kuzatuvchilar referendum o‘tkazuvchi komissiyalarning qarorlari ustidan qaror qabul qilinganidan keyin 5 kun ichida sudga shikoyat qilishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 25-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-24",
+   "tur": "test",
+   "q": "Referendumda ovoz berish byulletenida ovoz beruvchi xohish-irodasining variantlari qanday ko‘rsatiladi?",
+   "o": [
+    "«Yoqlayman», «qarshiman» yoki «betarafman»",
+    "Masala matnini o‘chirish yoki o‘chirmaslik orqali",
+    "Muqobil variantlar ro‘yxati va «boshqa» bandi",
+    "«Ha» yoki «yo‘q» yoxud «rozi» yoki «qarshi»"
+   ],
+   "c": 3,
+   "e": "Byulletenda masala matni aniq aks ettiriladi va variantlar 2 juft shaklda beriladi; matnni o‘chirish usuli amaldagi tahrirda nazarda tutilmagan.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 29-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-25",
+   "tur": "test",
+   "q": "Hamroyeva Gulchehra referendum kuni xizmat safarida bo‘ladi. U referendumga 12 kun qolganida muddatidan oldin ovoz berish uchun uchastkaga keldi. Komissiya qanday yo‘l tutadi?",
+   "o": [
+    "Rad etadi: muddatidan oldin ovoz berish 10 kun qolganda boshlanadi",
+    "Byulleten beradi: muddatidan oldin ovoz berish istalgan kunda mumkin",
+    "Rad etadi: muddatidan oldin chet elda turganlar ovoz beradi",
+    "Byulleten beradi, agar safar buyrug‘ining nusxasi ilova qilinsa"
+   ],
+   "c": 0,
+   "e": "Muddatidan oldin ovoz berish referendumga 10 kun qolganida boshlanib, 3 kun qolganida tugaydi; 12 kun qolganda bu davr hali boshlanmagan.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 35-1-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-26",
+   "tur": "test",
+   "q": "Referendumda ro‘yxatga 20 mln fuqaro kiritilgan. Ovoz berishda 11 mln kishi qatnashdi, ulardan 5,8 mln nafari masalani yoqlab ovoz berdi. Qonunga ko‘ra natija qanday?",
+   "o": [
+    "Qaror rad etilgan: ro‘yxatdagilarning yarmidan ko‘pi uni yoqlamagan",
+    "Qaror qabul qilingan: ishtirokchilarning yarmidan ko‘pi yoqlagan",
+    "Referendum o‘tmagan: ishtirok 2/3 qismdan kam bo‘lgan",
+    "Takroriy ovoz berish: yoqlovchilar 60 foizga yetmagan"
+   ],
+   "c": 1,
+   "e": "Ro‘yxatdagilarning yarmidan ko‘pi qatnashgani uchun referendum o‘tgan; qaror ovoz berishda ishtirok etganlarning yarmidan ko‘pi (5,8 mln > 5,5 mln) yoqlaganda qabul qilinadi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 38-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-27",
+   "tur": "test",
+   "q": "Agar qarorning o‘zidan boshqacha qoida kelib chiqmasa, referendumda qabul qilingan qonun qachon kuchga kiradi?",
+   "o": [
+    "Prezident qonunni imzolagan kundan boshlab",
+    "Senat referendum natijalarini ma’qullagan kundan",
+    "MSK yakunlarni rasmiy e’lon qilgan kundan",
+    "Rasmiy e’lon qilinganidan 10 kun o‘tgach"
+   ],
+   "c": 2,
+   "e": "Referendum qarori davlat organlarining tasdig‘ini talab qilmaydi va MSK yakunlarni rasmiy e’lon qilgan kundan kuchga kiradi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 40-modda 1-qism; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 41-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-28",
+   "tur": "test",
+   "q": "Viloyat hokimi hududiy saylov komissiyasiga saylov uchastkalari sonini qisqartirish to‘g‘risida yozma ko‘rsatma yubordi. Ko‘rsatma komissiya uchun majburiymi?",
+   "o": [
+    "Ha: hokim viloyat hududidagi tuzilmalar faoliyatini muvofiqlashtiradi",
+    "Ha, agar ko‘rsatma viloyat Kengashi bilan kelishilgan bo‘lsa",
+    "Yo‘q: bunday ko‘rsatmani MSK raisi orqali berish mumkin",
+    "Yo‘q: saylov komissiyalari har qanday davlat organidan mustaqil"
+   ],
+   "c": 3,
+   "e": "Saylov komissiyalari va ularning a’zolari har qanday davlat organlari va mansabdor shaxslardan mustaqil ishlaydi, ularning faoliyatiga aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi.",
+   "asos": "Saylov kodeksi 11-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-29",
+   "tur": "test",
+   "q": "MSK Raisi Mirzayev Ulug‘bek ketma-ket 2 muddat rais bo‘lib ishladi. Muddati tugagach, Prezident uni yana MSK Raisi lavozimiga taqdim etmoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin emas: bir shaxs surunkasiga 2 muddatdan ortiq rais bo‘la olmaydi",
+    "Mumkin: rais 5 yilga saylanadi, muddatlar soni cheklanmagan",
+    "Mumkin, agar MSK a’zolarining ko‘pchiligi uni majlisda qo‘llab-quvvatlasa",
+    "Mumkin emas: MSK Raisini Prezident emas, Senat taqdim etadi"
+   ],
+   "c": 0,
+   "e": "MSK Raisi Prezident taqdimiga binoan komissiya a’zolari orasidan 5 yillik muddatga saylanadi, biroq ayni bir shaxs surunkasiga 2 muddatdan ortiq rais etib saylanishi mumkin emas.",
+   "asos": "Konstitutsiya 129-modda 4-qism; Saylov kodeksi 12-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-30",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Markaziy saylov komissiyasining a’zolarini kim saylaydi?",
+   "o": [
+    "Prezident, Qonunchilik palatasi bilan maslahatlashgan holda",
+    "Qonunchilik palatasi va Senat, hududiy Kengashlar tavsiyasiga ko‘ra",
+    "Viloyat Kengashlari, MSK Raisining taqdimnomasiga ko‘ra",
+    "Senat, Oliy sud Raisining taqdimnomasiga binoan"
+   ],
+   "c": 1,
+   "e": "MSK a’zolari Qoraqalpog‘iston Jo‘qorg‘i Kengesi, viloyatlar va Toshkent shahar Kengashlarining tavsiyasiga ko‘ra Oliy Majlisning har ikki palatasi tomonidan saylanadi.",
+   "asos": "Konstitutsiya 129-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-31",
+   "tur": "test",
+   "q": "MSK a’zosi Tojiboyeva Mohira siyosiy partiya tomonidan Qonunchilik palatasi deputatligiga nomzod etib ko‘rsatildi va ro‘yxatga olindi. Uning MSKdagi maqomi qanday bo‘ladi?",
+   "o": [
+    "Saylov kunigacha vakolatlari to‘xtatib turiladi",
+    "MSK qarori bilan vakolatlari tugatilishi mumkin",
+    "Komissiya tarkibidan chiqib ketgan deb hisoblanadi",
+    "A’zoligi saqlanadi, ammo ovoz berishda qatnashmaydi"
+   ],
+   "c": 2,
+   "e": "Nomzod, ishonchli vakil yoki Senat a’zoligiga nomzod etib ro‘yxatga olingan MSK a’zosi hech qanday qo‘shimcha qarorsiz komissiya tarkibidan chiqib ketgan deb hisoblanadi.",
+   "asos": "Saylov kodeksi 13-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-32",
+   "tur": "test",
+   "q": "Prezident saylovida 4 nomzod qatnashdi. Ovoz berishda ishtirok etganlarning birinchi nomzodga 44, ikkinchisiga 31, uchinchisiga 15, to‘rtinchisiga 10 foizi ovoz berdi. Saylov kodeksiga ko‘ra qanday oqibat yuzaga keladi?",
+   "o": [
+    "44 foiz ovoz olgan nomzod saylangan deb hisoblanadi",
+    "Barcha 4 nomzod ishtirokida takroriy saylov qayta tayinlanadi",
+    "Saylov o‘tmagan deb topilib, yangi nomzodlar ko‘rsatiladi",
+    "Eng ko‘p ovoz olgan 2 nomzod o‘rtasida takroriy ovoz beriladi"
+   ],
+   "c": 3,
+   "e": "2 nafardan ortiq nomzod qatnashib, hech biri ishtirokchilarning yarmidan ko‘pi ovozini olmasa, eng ko‘p ovoz to‘plagan 2 nomzod o‘rtasida takroriy ovoz berish o‘tkaziladi.",
+   "asos": "Saylov kodeksi 59-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-33",
+   "tur": "test",
+   "q": "Saylov kodeksiga ko‘ra Qonunchilik palatasining 150 deputati qanday tartibda saylanadi?",
+   "o": [
+    "75 nafari bir mandatli okruglardan, 75 nafari partiya ro‘yxati bo‘yicha",
+    "100 nafari bir mandatli okruglardan, 50 nafari partiya ro‘yxati bo‘yicha",
+    "50 nafari bir mandatli okruglardan, 100 nafari partiya ro‘yxati bo‘yicha",
+    "90 nafari bir mandatli okruglardan, 60 nafari partiya ro‘yxati bo‘yicha"
+   ],
+   "c": 0,
+   "e": "Qonunchilik palatasi aralash tizimda shakllanadi: deputatlarning yarmi hududiy okruglardan, qolgan yarmi yagona saylov okrugi bo‘yicha partiyalarga berilgan ovozlarga mutanosib ravishda saylanadi.",
+   "asos": "Saylov kodeksi 67-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-34",
+   "tur": "test",
+   "q": "Qonunchilik palatasiga bir mandatli okrugda 3 nomzod qatnashdi: Jumaniyozov Ravshan ishtirokchilar ovozining 41 foizini, raqiblari 35 va 24 foizini oldi. Saylov kodeksiga ko‘ra natija qanday?",
+   "o": [
+    "Okrugda yangi nomzodlar bilan qayta saylov o‘tkaziladi",
+    "Ravshan saylangan: u boshqalarga nisbatan ko‘proq ovoz olgan",
+    "Saylov o‘tmagan: hech kim 50 foizdan ko‘p ovoz olmagan",
+    "Ravshan saylanmagan: g‘olib kamida 45 foiz olishi kerak"
+   ],
+   "c": 1,
+   "e": "Bir mandatli okruglarda ishtirok etgan saylovchilarning boshqa nomzodlarga nisbatan ko‘proq ovozini olgan nomzod saylangan hisoblanadi; mutlaq ko‘pchilik talab qilinmaydi.",
+   "asos": "Saylov kodeksi 96-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-35",
+   "tur": "test",
+   "q": "Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda faqat «Taraqqiyot» partiyasi 7 foizdan ko‘p ovoz to‘pladi; «Yuksalish» partiyasi 6,2 foiz bilan ikkinchi o‘rinda. Partiya ro‘yxati bo‘yicha mandatlar qanday taqsimlanadi?",
+   "o": [
+    "Barchasi yagona g‘olib «Taraqqiyot» partiyasiga beriladi",
+    "Saylov o‘tmagan deb topilib, takroriy saylov o‘tkaziladi",
+    "«Taraqqiyot» va ikkinchi o‘rindagi «Yuksalish» partiyasi o‘rtasida",
+    "Ovoz olgan partiyalar o‘rtasida mutanosib ravishda"
+   ],
+   "c": 2,
+   "e": "Agar belgilangan chegarani faqat bitta partiya bosib o‘tgan bo‘lsa, deputatlik o‘rinlari eng ko‘p ovoz to‘plagan ikkinchi partiyaga ham taqsimlanadi.",
+   "asos": "Saylov kodeksi 96-1-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-04-36",
+   "tur": "tf",
+   "q": "Referendum qarorini amalga oshirish uchun normativ-huquqiy hujjat zarur bo‘lsa, davlat organi qaror kuchga kirgan kundan 10 kun ichida hujjatlar ro‘yxati va ularni tayyorlash muddatini belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu qoida referendumda qabul qilingan qarorning majburiyligini ta’minlash va uning ijrosini kechiktirmaslikka qaratilgan.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 41-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-37",
+   "tur": "tf",
+   "q": "Referendum xarajatlari faqat Davlat budjetidan qoplanadi: fuqarolar va tashkilotlar bu maqsadga o‘z mablag‘ini bera olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Asosiy xarajatlar budjetdan qoplansa-da, jamoat birlashmalari, tashkilotlar va fuqarolar o‘z mablag‘larini ixtiyoriy ravishda berishi mumkin, ularni MSK qabul qilib oladi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 42-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-38",
+   "tur": "tf",
+   "q": "MSK a’zosi bir vaqtning o‘zida siyosiy partiya a’zosi bo‘lishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Saylov organining siyosiy betarafligini ta’minlash uchun MSK a’zosi boshqa saylov komissiyasi yoki siyosiy partiya a’zosi bo‘la olmaydi.",
+   "asos": "Saylov kodeksi 13-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-39",
+   "tur": "tf",
+   "q": "Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan Qoraqalpog‘iston Respublikasi xalqining umumiy referendumi asosida ajralib chiqish huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu huquq bevosita mustahkamlangan, uni amalga oshirish shakli sifatida esa Qoraqalpog‘iston xalqining umumiy referendumi belgilangan.",
+   "asos": "Konstitutsiya 89-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-40",
+   "tur": "tf",
+   "q": "Amnistiya va afv etish masalalari O‘zbekiston Respublikasi referendumining predmeti bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Amnistiya va afv etish referendum predmeti bo‘lishi mumkin bo‘lmagan masalalar ro‘yxatiga kiritilgan.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 2-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-41",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra xalq davlat hokimiyatining birdan-bir ___idir. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "manba",
+   "len": 5,
+   "e": "Bu qoida «Xalq hokimiyatchiligi» bobini ochadi va davlat hokimiyatining kelib chiqishi xalq bilan bog‘liqligini ifodalaydi.",
+   "asos": "Konstitutsiya 7-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-42",
+   "tur": "yoz",
+   "q": "Saylov kodeksiga ko‘ra yagona saylov okrugida mandat oladigan partiyalarga berilgan ovozlar yig‘indisini taqsimlanadigan o‘rinlar soniga bo‘lishdan olingan natija saylov ___ deb ataladi.",
+   "w": "koeffitsiyenti",
+   "len": 14,
+   "e": "Har bir partiyaga berilgan ovozlar shu ko‘rsatkichga bo‘linadi va olingan sonning butun qismi partiyaga beriladigan o‘rinlar soniga teng bo‘ladi.",
+   "asos": "Saylov kodeksi 96-1-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-43",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra MSK faoliyatining asosiy prinsiplari: mustaqillik, qonuniylik, ___, oshkoralik va adolatlilik. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "kollegiallik",
+   "len": 12,
+   "e": "Bu prinsip masalalar komissiya tomonidan yakka tartibda emas, birgalikda ko‘rib chiqilib, ovoz berish orqali hal etilishini anglatadi.",
+   "asos": "Konstitutsiya 129-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-44",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekistonda ijtimoiy hayot siyosiy institutlar, mafkuralar va fikrlarning ___ asosida rivojlanadi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "xilma-xilligi",
+   "len": 13,
+   "e": "Bu qoida siyosiy plyuralizmni ifodalaydi va keyingi qismdagi davlat mafkurasini o‘rnatish taqiqi bilan uzviy bog‘liq.",
+   "asos": "Konstitutsiya 12-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-45",
+   "tur": "sl",
+   "q": "Referendum to‘g‘risidagi qonunga ko‘ra referendum tashabbusini qo‘llab-quvvatlovchi imzolarni to‘plash uchun tuziladigan fuqarolar tashabbuskor guruhi kamida necha kishidan iborat bo‘ladi?",
+   "v": 100,
+   "mn": 10,
+   "mx": 1000,
+   "tol": 0,
+   "e": "Referendumda ishtirok etish huquqiga ega har bir fuqaro yoki fuqarolar guruhi shunday tarkibdagi guruhni tuzib, MSKda ro‘yxatdan o‘tkazishi mumkin.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 12-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-46",
+   "tur": "sl",
+   "q": "Referendum o‘tkazuvchi uchastka komissiyasi ovozlarni sanab chiqish natijalari bo‘yicha bayonnomaning ko‘chirma nusxasini hamma tanishishi uchun komissiya binosiga kamida necha soatga osib qo‘yadi?",
+   "v": 48,
+   "mn": 6,
+   "mx": 120,
+   "tol": 0,
+   "e": "Ko‘chirma nusxa bayonnoma o‘qib eshittirilgandan keyin darhol osib qo‘yiladi, bu ovoz berish natijalarining oshkoraligini ta’minlaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 36-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-47",
+   "tur": "sl",
+   "q": "Saylov kodeksiga ko‘ra Markaziy saylov komissiyasi Oliy Majlis palatalari tomonidan necha nafar a’zodan iborat tarkibda tuziladi?",
+   "v": 9,
+   "mn": 3,
+   "mx": 25,
+   "tol": 0,
+   "e": "Komissiya tarkibida 1 nafar a’zo Qoraqalpog‘iston Respublikasining vakili bo‘ladi.",
+   "asos": "Saylov kodeksi 12-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-04-48",
+   "tur": "tr",
+   "q": "Fuqarolar tashabbusi bo‘yicha referendum materiallari Oliy Majlisga kelib tushgandan keyingi bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qonunchilik palatasi materiallar va mas’ul qo‘mita xulosasini ko‘rib chiqadi",
+    "Palata qarori Senatga va tashabbuskorlarga yuboriladi",
+    "Senat materiallar va palata qarorini ko‘rib chiqadi",
+    "Palatalarning qarorlari matbuotda e’lon qilinadi",
+    "Ovoz berish qarorda belgilangan kunda o‘tkaziladi"
+   ],
+   "e": "Qonunchilik palatasi va Senat har biri materiallarni 2 hafta ichida ko‘rib chiqadi; qarorlar e’lon qilingach, ovoz berish belgilangan sanada o‘tkaziladi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 14-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-04-49",
+   "tur": "tr",
+   "q": "Referendum uchastkasida ovoz berish tugagandan keyingi bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Foydalanilmagan byulletenlar sanab chiqilib, bekor qilinadi",
+    "Ko‘chma ovoz berish qutilari ochiladi",
+    "Statsionar ovoz berish qutilari ochiladi",
+    "Ovozlar komissiya a’zolari tomonidan sanab chiqiladi",
+    "Natijalar majlisda ko‘rib chiqilib, bayonnomaga kiritiladi"
+   ],
+   "e": "Qutilarni ochishdan oldin ortiqcha byulletenlar bekor qilinadi, qutilar navbatma-navbat ochiladi, so‘ng ovozlar sanalib, natijalar bayonnomada rasmiylashtiriladi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 36-modda 1-qism, 2-qism, 3-qism, 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-04-50",
+   "tur": "tr",
+   "q": "Siyosiy partiyaning Prezident saylovida nomzod ko‘rsatishgacha bo‘lgan bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Partiya Adliya vazirligida ro‘yxatdan o‘tadi",
+    "Partiya saylovda ishtirok etish hujjatlarini MSKga topshiradi",
+    "MSK partiyaning saylovda ishtirok etishiga ijozat beradi",
+    "Partiyaning yuqori organi nomzod ko‘rsatadi",
+    "Partiya rahbari nomzodni ro‘yxatga olish uchun MSKga ariza beradi"
+   ],
+   "e": "Hujjatlar saylovga kamida 70 kun qolganda topshiriladi va MSK 5 kun ichida ijozat beradi; nomzod ko‘rsatish saylovga 65 kun qolganida boshlanib, 45 kun qolganida tugaydi.",
+   "asos": "Saylov kodeksi 62-modda; Saylov kodeksi 63-modda 1-qism, 2-qism; Saylov kodeksi 64-modda 1-qism, 2-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-04-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Referendum tayinlangach, tumandagi 245-referendum uchastkasi bo‘yicha 11 a’zodan iborat referendum o‘tkazuvchi uchastka komissiyasi tuzildi. Uning tarkibiga «Navro‘z Tekstil» AJning 7 nafar xodimi, tuman hokimining o‘rinbosari Qodirov Bahodir hamda 20 yoshli talaba Rahimova Dilnoza kiritildi. Mahalla faoli Usmonov Jamshid komissiya tarkibi qonunga zid ekanini aytib, e’tiroz bildirdi.",
+   "savollar": [
+    "Komissiya tarkibi qonun talablariga mosmi?",
+    "Qaysi shaxslar va qanday asos bilan komissiya tarkibiga kiritilishi mumkin emas edi?"
+   ],
+   "irac": {
+    "muammo": "Referendum o‘tkazuvchi uchastka komissiyasi a’zolarining yoshi, egallab turgan lavozimi va ish joyi bo‘yicha qonun talablari bajarilganmi?",
+    "norma": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonunning 23-moddasi 1-qismiga ko‘ra komissiya a’zosi 21 yoshga to‘lgan, o‘rta yoki oliy ma’lumotli, obro‘-e’tiborli fuqaro bo‘lishi mumkin; 2-qismiga ko‘ra hokimlar va ularning o‘rinbosarlari komissiya a’zosi bo‘la olmaydi; 3-qismiga ko‘ra a’zolarning yarmidan ko‘pini bir tashkilotda ishlaydigan shaxslar tashkil etsa, ular komissiya tarkibiga tavsiya etilishi mumkin emas.",
+    "tahlil": "11 a’zodan 7 nafari bitta aktsiyadorlik jamiyatida ishlaydi, bu a’zolarning yarmidan ko‘pi; uchastka diplomatik vakolatxona, harbiy qism yoki davolash muassasasida tuzilmagani uchun istisno qo‘llanmaydi. Tuman hokimining o‘rinbosari bevosita taqiqlangan toifaga kiradi. Rahimova Dilnoza 20 yoshda bo‘lgani uchun yosh talabiga javob bermaydi. Shu sababli Usmonov Jamshidning e’tirozi asosli.",
+    "xulosa": "Komissiya tarkibi qonunga mos emas: hokim o‘rinbosari va 21 yoshga to‘lmagan talaba a’zo bo‘la olmaydi, bir tashkilot xodimlarining ulushi esa yarmidan oshmaydigan qilib qayta shakllantirilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Komissiya a’zoligiga qo‘yiladigan talablar masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 23-moddasi 1, 2, 3-qismlari keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Uchala holat faktlar bilan alohida solishtirilgan, istisno tekshirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har ikki savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 23-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-04-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "«Ona tili» tashabbuskor guruhining vakolatli vakili MSKdan ro‘yxatdan o‘tganlik guvohnomasini 2026-yil 10-yanvarda oldi. Guruh a’zolari imzo to‘plashni 2025-yil dekabrda boshlagan edi: dekabrda 300 ming, 10-yanvardan 10-aprelgacha 1,1 mln, 20–25-aprel kunlari yana 200 ming imzo to‘plandi. Imzo varaqalari MSKga topshirilgach, tekshiruvda bir viloyat jildida 15 ming imzo bir xil qo‘l bilan qo‘yilgani aniqlandi.",
+   "savollar": [
+    "To‘plangan imzolardan qaysilari hisobga olinishi mumkin?",
+    "Aniqlangan holat MSK qaroriga qanday ta’sir qiladi?"
+   ],
+   "irac": {
+    "muammo": "Guvohnoma olinishidan oldin va uning amal qilish muddati tugaganidan keyin to‘plangan imzolar haqiqiymi, qalbaki imzolar aniqlanganda MSK qanday qaror qabul qiladi?",
+    "norma": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonunning 12-moddasi 1-qismiga ko‘ra tashabbus uchun referendumda ishtirok etish huquqiga ega fuqarolarning kamida 5 foizi imzosi hududlar bo‘yicha bir tekis va mutanosib taqsimlangan holda to‘planishi kerak; 7-qismiga ko‘ra imzolar faqat guvohnoma olingandan keyin to‘planadi, ilgari to‘plangan imzolar hisobga olinmaydi, guvohnoma 3 oy mobaynida haqiqiy; 16-qismiga ko‘ra imzolarni qalbakilashtirish hollari aniqlansa, MSK tashabbus haqiqiy emasligi haqida qaror chiqaradi.",
+    "tahlil": "Dekabrda to‘plangan 300 ming imzo guvohnomadan oldin to‘plangani uchun hisobga olinmaydi. Guvohnoma 10-yanvardan 10-aprelgacha amal qilgan, shu sababli 20–25-aprel kunlari to‘plangan 200 ming imzo ham haqiqiy emas. Faqat 1,1 mln imzo e’tiborga olinishi mumkin va u 5 foiz hamda bir tekis taqsimlash talablariga muvofiqligi bo‘yicha tekshiriladi. Biroq bir xil qo‘l bilan qo‘yilgan 15 ming imzo qalbakilashtirish holatidir va qonun bu holda tashabbusni umuman haqiqiy emas deb topishni nazarda tutadi.",
+    "xulosa": "Faqat guvohnoma amal qilgan davrda to‘plangan 1,1 mln imzo hisobga olinishi mumkin edi, lekin qalbakilashtirish aniqlangani uchun MSK referendum o‘tkazish tashabbusi haqiqiy emasligi haqida qaror chiqaradi va uning nusxasini guruhga yuboradi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Imzolarning haqiqiyligi va qalbakilashtirish oqibati masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 12-moddasi 1, 7, 16-qismlari keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Imzolar 3 davr bo‘yicha ajratilib, qalbakilashtirish oqibati baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har ikki savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 12-modda 1-qism, 7-qism, 16-qism"
+  },
+  {
+   "id": "kh-04-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Prezident saylovida 3 nomzod ro‘yxatga olindi: Karimova Shahnoza, Yusupov Jasur va Abdullayev Botir. Saylovga 5 kun qolganida Abdullayev Botir MSKga nomzodlikdan voz kechish to‘g‘risida ariza berdi; shu paytgacha muddatidan oldin ovoz berishda unga 120 ming ovoz berilgan edi. Saylovda ishtirokchilarning 49,6 foizi Karimova Shahnozaga, 46,1 foizi Yusupov Jasurga ovoz berdi, qolgan byulletenlar haqiqiy emas deb topildi. MSK 2 uchastkada ovoz berish yakunlariga ta’sir qilgan qoidabuzarlik sababli saylovni haqiqiy emas deb topdi. Yusupov Jasur saylov natijasiga e’tiroz bildirdi.",
+   "savollar": [
+    "Nomzodlikdan voz kechish qonuniymi va unga muddatidan oldin berilgan ovozlar qanday hisoblanadi?",
+    "Karimova Shahnoza saylangan deb hisoblanadimi?",
+    "2 uchastkadagi ovoz berish natijalari bilan qanday yo‘l tutiladi?"
+   ],
+   "dastlabki_xulosa": "Voz kechish qonuniy, unga berilgan ovozlar haqiqiy emas; saylovda amalda 2 nomzod qatnashgani uchun ko‘proq ovoz olgan Karimova Shahnoza saylangan, haqiqiy emas deb topilgan uchastkalar natijalari umumiy natijadan chiqariladi.",
+   "irac": {
+    "muammo": "Saylov arafasida bir nomzod voz kechganida g‘olib qaysi qoida bo‘yicha aniqlanadi va ayrim uchastkalardagi saylovning haqiqiy emasligi umumiy natijaga qanday ta’sir qiladi?",
+    "norma": "Saylov kodeksining 42-moddasi 3-qismiga ko‘ra nomzod saylovga qadar istalgan vaqtda nomzodlikdan voz kechishi mumkin; 4-qismiga ko‘ra uning nomi byulletenlardan o‘chiriladi, muddatidan oldin unga berilgan ovozlar haqiqiy emas deb topiladi. 96-moddaning 2-qismida umumiy qoida — ishtirokchilar yarmidan ko‘pining ovozi, 3-qismida esa 2 nomzod ishtirok etganda boshqa nomzodga nisbatan ko‘pchilik ovoz olgan nomzod saylanishi belgilangan. 96-moddaning 9-qismiga ko‘ra ayrim uchastkalar natijalari, agar ularsiz ham saylov bo‘lib o‘tgan deb topilsa, komissiya qarori bilan umumiy natijadan chiqarib tashlanadi.",
+    "tahlil": "Abdullayev Botir voz kechish huquqidan saylovga qadar, ariza berish orqali foydalangan, shuning uchun voz kechish qonuniy va unga berilgan 120 ming ovoz sanashda haqiqiy emas deb topiladi. Ovoz berish kuni byulletenda 2 nomzod qolgan, demak, maxsus qoida — 2 nomzod o‘rtasidagi ko‘pchilik qo‘llanadi. Bu yondashuv 96-moddaning 4-qismidagi mantiqqa ham mos: nomzod chiqib ketgach ishtirok etayotgan nomzodlar soni hisobga olinadi; 59-moddadagi takroriy ovoz berish esa 2 nafardan ortiq nomzod ishtirok etgandagina o‘tkaziladi. Karimova Shahnoza raqibidan ko‘p ovoz olgan; uning 50 foizga yetmagani haqiqiy emas byulletenlar hisobidan bo‘lib, bu holda ahamiyatga ega emas. 2 uchastkadagi qoidabuzarlik butun saylovni haqiqiy emas qilmaydi: bu natijalarsiz ham saylov bo‘lib o‘tgan deb topilishi mumkin bo‘lsa, ular MSK qarori bilan umumiy natijadan chiqariladi.",
+    "xulosa": "Voz kechish qonuniy, unga muddatidan oldin berilgan ovozlar haqiqiy emas. Karimova Shahnoza 2 nomzod o‘rtasida ko‘pchilik ovoz olgani uchun saylangan deb hisoblanadi, Yusupov Jasurning e’tirozi asossiz. 2 uchastka natijalari umumiy natijalardan chiqarib tashlanadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Uchala masala bo‘yicha dastlabki pozitsiya aniq",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Voz kechish, g‘olibni aniqlash qoidasi va uchastkalar masalasi qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Kodeksning 42 va 96-moddalari tegishli qismlari keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Umumiy va maxsus qoida farqlangan, foizlar va uchastkalar faktlar bilan tahlil qilingan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga asoslangan yakuniy javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Saylov kodeksi 42-modda 3-qism, 4-qism; Saylov kodeksi 96-modda 2-qism, 3-qism, 9-qism; Saylov kodeksi 59-modda 1-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Bevosita demokratiya",
+   "tarif": "Xalq hokimiyatini fuqarolar vositachilarsiz — referendum va saylovlarda shaxsan ovoz berish, muhim masalalarni muhokama qilish orqali amalga oshirish shakli.",
+   "asos": "Konstitutsiya 9-modda; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 1-modda 2-qism"
+  },
+  {
+   "atama": "Vakillik demokratiyasi",
+   "tarif": "Xalq hokimiyatini fuqarolar saylab qo‘ygan deputatlar va boshqa vakillar orqali amalga oshirish shakli; uning asosiy instituti — vakillik organlari.",
+   "asos": "Konstitutsiya 128-modda 1-qism"
+  },
+  {
+   "atama": "Referendum",
+   "tarif": "Qonunlar va boshqa qarorlarni qabul qilish maqsadida jamiyat va davlat hayotining eng muhim masalalari yuzasidan fuqarolarning umumxalq ovoz berishi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 1-modda 1-qism"
+  },
+  {
+   "atama": "Xalq muhokamasi",
+   "tarif": "Jamiyat va davlat hayotining eng muhim masalalarini fuqarolar fikrini bilish uchun ularning muhokamasiga taqdim etish shakli.",
+   "asos": "Konstitutsiya 9-modda"
+  },
+  {
+   "atama": "Saylov huquqi",
+   "tarif": "Fuqarolarning davlat hokimiyati vakillik organlariga saylash va saylanish huquqi.",
+   "asos": "Konstitutsiya 128-modda 1-qism"
+  },
+  {
+   "atama": "Hokimiyatlar bo‘linishi prinsipi",
+   "tarif": "Davlat hokimiyati tizimining qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishiga asoslanishi.",
+   "asos": "Konstitutsiya 11-modda"
+  },
+  {
+   "atama": "Fuqarolar tashabbuskor guruhi",
+   "tarif": "Referendum o‘tkazish tashabbusini qo‘llab-quvvatlovchi imzolarni to‘plash uchun fuqarolar tuzadigan va ro‘yxatdan o‘tgach faoliyat boshlaydigan guruh.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 12-modda 2-qism"
+  },
+  {
+   "atama": "Imzo varaqasi",
+   "tarif": "Referendumga qo‘yilayotgan masalaning ta’rifi yozilgan, fuqarolar shaxsiy ma’lumotlari va sanani ko‘rsatib imzo qo‘yadigan hujjat.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 12-modda 8-qism, 9-qism"
+  },
+  {
+   "atama": "Kuzatuvchi",
+   "tarif": "Partiyalar, o‘zini o‘zi boshqarish organlari, tashabbuskor guruhlar, boshqa davlatlar yoki xalqaro tashkilotlardan referendum tadbirlarida qatnashuvchi, vakolati hujjat bilan tasdiqlangan shaxs.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 8-modda 1-qism"
+  },
+  {
+   "atama": "Muddatidan oldin ovoz berish",
+   "tarif": "Referendum kuni yashash joyida bo‘la olmaydigan fuqaroning ariza asosida byulletenni belgilangan davrda oldindan olib, to‘ldirishi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 35-1-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Hududiy komissiya",
+   "tarif": "Referendumni tashkil etuvchi, viloyatlar va Toshkent shahar hududiy saylov komissiyalaridan iborat komissiya; Qoraqalpog‘istonda bu vakolatni uning Markaziy saylov komissiyasi bajaradi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 17-modda"
+  },
+  {
+   "atama": "Referendum o‘tkazuvchi uchastka komissiyasi",
+   "tarif": "Referendum tayinlangach tuziladigan, rais, rais o‘rinbosari va kotibni ham o‘z ichiga olgan 5 nafardan 19 nafargacha a’zodan iborat komissiya.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 21-modda 1-qism"
+  },
+  {
+   "atama": "Saylov komissiyalari tizimi",
+   "tarif": "MSK, hududiy, tuman va shahar, okrug hamda uchastka saylov komissiyalaridan iborat saylovni tashkil etuvchi organlar tizimi.",
+   "asos": "Saylov kodeksi 11-modda 1-qism"
+  },
+  {
+   "atama": "Saylov uchastkasi",
+   "tarif": "Ovoz berish va ovozlarni sanab chiqish uchun 5 yil muddatga, qoida tariqasida, 20 nafardan 3000 nafargacha saylovchi bilan tuziladigan hudud.",
+   "asos": "Saylov kodeksi 10-modda 1-qism, 6-qism"
+  },
+  {
+   "atama": "Bir mandatli saylov okrugi",
+   "tarif": "Har biridan bitta deputat saylanadigan, saylovchilar soni qoida tariqasida teng holda belgilanadigan hududiy saylov okrugi.",
+   "asos": "Saylov kodeksi 9-modda 2-qism, 5-qism, 7-qism"
+  },
+  {
+   "atama": "Yagona saylov okrugi",
+   "tarif": "Prezident saylovida hamda siyosiy partiyalar ko‘rsatgan nomzodlar ro‘yxati asosidagi saylovda butun mamlakat hududi hisoblanadigan saylov okrugi.",
+   "asos": "Saylov kodeksi 9-modda 1-qism, 4-qism"
+  },
+  {
+   "atama": "Partiya ro‘yxati",
+   "tarif": "Qonunchilik palatasi deputatligiga siyosiy partiya tomonidan ko‘rsatilgan, MSK ro‘yxatga oladigan nomzodlar ro‘yxati.",
+   "asos": "Saylov kodeksi 9-modda 4-qism; Saylov kodeksi 40-1-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-04-s1",
+   "vaziyat": "Allayarova Sevara referendumga 2 kun qolganida ovoz beruvchilar ro‘yxatida familiyasi xato yozilganini aniqlab, uchastka komissiyasiga ariza berdi. Komissiya «ro‘yxat yopilgan, xato referendumdan keyin tuzatiladi» deb javob berdi.",
+   "variantlar": [
+    "Komissiya arizani 24 soat ichida tekshirib, xatoni tuzatishi yoki asosli rad javobi berishi shart",
+    "Komissiya to‘g‘ri yo‘l tutgan: ro‘yxat referendum o‘tgandan keyin tuzatiladi",
+    "Arizani uchastka komissiyasi emas, faqat sud ko‘rib chiqishga vakolatli"
+   ],
+   "c": 0,
+   "izoh": "Har bir fuqaro ro‘yxatdagi xato haqida arz qilishi mumkin; komissiya arizani 24 soat ichida tekshirib, xatoni tuzatishi yoki rad etish asoslari ko‘rsatilgan ma’lumotnoma berishi shart.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 28-modda 1-qism"
+  },
+  {
+   "id": "kh-04-s2",
+   "vaziyat": "Referendum kuni uchastka joylashgan maktabning majlislar zalida bir partiya o‘z konferensiyasini o‘tkazmoqchi. Maktab direktori rozi bo‘ldi, uchastka komissiyasi raisi ham ruxsat berdi.",
+   "variantlar": [
+    "Ruxsat qonuniy, agar tadbir referendum masalasiga daxldor bo‘lmasa",
+    "Ruxsat qonuniy: bino egasi rozilik bergani yetarli",
+    "Ruxsat noqonuniy: ovoz berish binosida boshqa siyosiy tadbirlarga yo‘l qo‘yilmaydi"
+   ],
+   "c": 2,
+   "izoh": "Binoni jihozlash va unda tartib saqlash uchastka komissiyasi zimmasida, ovoz berish binosida boshqa hech qanday siyosiy tadbir o‘tkazishga ruxsat etilmaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 31-modda 4-qism"
+  },
+  {
+   "id": "kh-04-s3",
+   "vaziyat": "MSK a’zosi Sobirov Akmal universitetda haftasiga 6 soat dars beradi, bundan tashqari xususiy bankda haq evaziga yuridik maslahatchi bo‘lib ishlaydi. Kuzatuvchi bu holat qonunga zid deb shikoyat qildi.",
+   "variantlar": [
+    "Ikkalasi ham mumkin, agar komissiyadagi ishga xalal bermasa",
+    "Dars berish mumkin, bankdagi haq to‘lanadigan maslahatchilik esa mumkin emas",
+    "Ikkalasi ham mumkin emas: MSK a’zosi faqat komissiyada ishlaydi"
+   ],
+   "c": 1,
+   "izoh": "MSK a’zolari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullana olmaydi.",
+   "asos": "Saylov kodeksi 13-modda 7-qism"
+  },
+  {
+   "id": "kh-04-s4",
+   "vaziyat": "Ovozlarni sanashda qutidan o‘ng yuqori burchagida uchastka komissiyasi a’zolarining imzosi va muhri bo‘lmagan 37 ta byulleten chiqdi. Kuzatuvchi «belgi aniq qo‘yilgan, ularni hisobga olish kerak» deb talab qildi.",
+   "variantlar": [
+    "Hisobga olinadi, lekin bayonnomada alohida ko‘rsatiladi",
+    "Hisobga olinadi, agar belgi aniq qo‘yilgan bo‘lsa",
+    "Hisobga olinmaydi: komissiya tasdiqlamagan byulletenlar sanalmaydi"
+   ],
+   "c": 2,
+   "izoh": "Byulletenning o‘ng yuqori burchagiga komissiyaning 2 a’zosi imzo qo‘yib, muhr bilan tasdiqlanadi; uchastka komissiyasi tasdiqlamagan byulletenlar ovozlarni sanashda hisobga olinmaydi.",
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 30-modda 2-qism"
+  },
+  {
+   "id": "kh-04-s5",
+   "vaziyat": "«Mehnat» partiyasi Qonunchilik palatasi deputatligiga ko‘rsatgan nomzodi haqidagi qarorini saylovga 10 kun qolganida bekor qilib, uni nomzodlik maqomidan mahrum etishni so‘radi.",
+   "variantlar": [
+    "Talab qondiriladi, agar nomzodning o‘zi bunga rozi bo‘lsa",
+    "Talab qondirilmaydi: partiya qarorini kechi bilan saylovga 15 kun qolganida bekor qila oladi",
+    "Talab qondiriladi: partiya qarorini istalgan vaqtda bekor qila oladi"
+   ],
+   "c": 1,
+   "izoh": "Partiya nomzod ko‘rsatish to‘g‘risidagi qarorini saylovga kechi bilan 15 kun qolganida bekor qilishi mumkin; 10 kun qolganida bu muddat o‘tib ketgan.",
+   "asos": "Saylov kodeksi 42-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-04-m1",
+   "ko_rsatma": "Organni uning referendumni tayyorlash va o‘tkazishdagi vakolati bilan moslang",
+   "juftlar": [
+    [
+     "Markaziy saylov komissiyasi",
+     "Chet davlatlar va xalqaro tashkilotlar kuzatuvchilariga mandat beradi"
+    ],
+    [
+     "Hududiy komissiya",
+     "Referendum uchastkalarini tuzib, ularning ro‘yxatini e’lon qiladi"
+    ],
+    [
+     "Referendum o‘tkazuvchi uchastka komissiyasi",
+     "Aholini ovoz berish kuni va joyi to‘g‘risida xabardor etadi"
+    ],
+    [
+     "Tuman, shahar hokimligi",
+     "Har bir uchastkani ovoz berish uchun bino bilan ta’minlaydi"
+    ],
+    [
+     "Tashqi ishlar vazirligi",
+     "Chet eldagi uchastkalarda ovoz beruvchilar soni haqida ma’lumot beradi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 18-modda; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 20-modda; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 22-modda 1-qism 4-band; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 31-modda 3-qism; «O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 30-modda 3-qism"
+  },
+  {
+   "id": "kh-04-m2",
+   "ko_rsatma": "Davlat organini Konstitutsiyada belgilangan asosiy vazifasi bilan moslang",
+   "juftlar": [
+    [
+     "Oliy Majlis",
+     "Qonun chiqaruvchi hokimiyatni amalga oshiradi"
+    ],
+    [
+     "Vazirlar Mahkamasi",
+     "Ijro etuvchi hokimiyatni amalga oshiradi"
+    ],
+    [
+     "Sud",
+     "Odil sudlovni amalga oshiradi"
+    ],
+    [
+     "Prezident",
+     "Davlat boshlig‘i sifatida hokimiyat organlarining kelishilgan faoliyatini ta’minlaydi"
+    ],
+    [
+     "Markaziy saylov komissiyasi",
+     "Saylovlar va referendumni tashkil etadi hamda o‘tkazadi"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 91-modda 1-qism; Konstitutsiya 114-modda 1-qism; Konstitutsiya 130-modda 1-qism; Konstitutsiya 105-modda; Konstitutsiya 129-modda 1-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-04-b1",
+   "matn": "Markaziy saylov komissiyasi saylov komissiyalari tizimiga boshchilik qiladi, o‘z faoliyatini ___ asosda amalga oshiradi.",
+   "javob": [
+    "doimiy"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 129-modda 2-qism"
+  },
+  {
+   "id": "kh-04-b2",
+   "matn": "Referendum fuqarolarning o‘z xohish-irodasini umumiy, teng va to‘g‘ridan-to‘g‘ri bildirishi asosida ___ ovoz berish yo‘li bilan o‘tkaziladi.",
+   "javob": [
+    "yashirin"
+   ],
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun 5-modda 1-qism"
+  },
+  {
+   "id": "kh-04-b3",
+   "matn": "Har bir saylovchi bir ___ ega.",
+   "javob": [
+    "ovozga"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 128-modda 1-qism"
+  },
+  {
+   "id": "kh-04-b4",
+   "matn": "Saylov ___ va oshkora o‘tkaziladi.",
+   "javob": [
+    "ochiq"
+   ],
+   "daraja": 2,
+   "asos": "Saylov kodeksi 3-modda 2-qism"
+  },
+  {
+   "id": "kh-04-b5",
+   "matn": "Davlat xalq ___ ifoda etib, uning manfaatlariga xizmat qiladi.",
+   "javob": [
+    "irodasini"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 2-modda"
+  }
+ ]
+}

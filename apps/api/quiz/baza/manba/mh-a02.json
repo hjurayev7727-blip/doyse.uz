@@ -1,0 +1,1226 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy huquq subyektlari: ma’muriy organ va manfaatdor shaxs",
+ "mavzu_id": "a02",
+ "mavzu_id_izoh": "doyse.uz da Ma’muriy huquq fani «mah» kodli, a02 mavzusi «Ma’muriy huquq subyektlari: ma’muriy organ va manfaatdor shaxs». «Ma’muriy huquq 1» fan dasturida M2/S2 (ma’muriy huquq subyektlari, jismoniy shaxslar layoqati, chet elliklar, NNT) va M3/S3 (ijro etuvchi hokimiyat organlari: tushunchasi, belgilari, turlari, Vazirlar Mahkamasi, mahalliy hokimiyat, ierarxiya, markazlashtirish va markazsizlashtirish) ga mos. Ma’muriy ish yuritish ishtirokchilari, rad qilish, vakillik va ko‘maklashuvchi shaxslar a07 da, ma’muriy organ va manfaatdor shaxs ta’riflarining asosiy jihatlari (mahalla yig‘ini ro‘yxatda borligi, qo‘shni manfaatdor shaxs ekani, maxsus komissiya) a03 da so‘ralgani uchun bu yerda ularning boshqa jihatlari olingan: organ mansabdor shaxsining o‘zi manfaatdor bo‘lishi, organ vorisligi, shaxsan ishtirok, NNT, VM va respublika organlari maqomi, hokim maqomi. Ma’muriy rejimlar va diskretsiya (M2 ning qolgan qismi) a03 da qamralgan.",
+ "dastur_mavzu_raqami": [
+  2,
+  3
+ ],
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457, 4, 23, 24, 26, 31, 32-moddalar (amaldagi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-3492199",
+  "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun, 25.10.2024, O‘RQ-982, 3–7, 20, 33, 35–38, 44-moddalar (lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-7172667",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023, amaldagi tahrir), 119–127-moddalar: https://lex.uz/docs/-6445145",
+  "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun, 14.04.1999, 763-I, 2-modda",
+  "Ma’muriy huquq darsligi (2-versiya), 2.1–2.4, 3.1–3.5, 9.4: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M2/S2, M3/S3"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-02-01",
+   "tur": "test",
+   "q": "Toshkent viloyatidagi mahalla fuqarolar yig‘ini Ergasheva Nilufarga moddiy yordam tayinlashni rad etdi. Yig‘in raisi «biz davlat organi emasmiz, ma’muriy tartib-taomillar to‘g‘risidagi qonun bizga taalluqli emas» dedi. Bu fikr qanday baholanadi?",
+   "o": [
+    "Noto‘g‘ri: qonun yig‘inni ma’muriy organlar qatoriga kiritgan",
+    "To‘g‘ri: yig‘in qarorlari ma’muriy hujjat sifatida qaralmaydi",
+    "To‘g‘ri: yig‘in jamoatchilik nazorati organi hisoblanadi",
+    "Noto‘g‘ri: yig‘in hokimlik nomidan qaror qabul qiladi"
+   ],
+   "c": 0,
+   "e": "Fuqarolarning o‘zini o‘zi boshqarish organlari davlat organi bo‘lmasa-da, qonun ularni ma’muriy organlar qatoriga kiritgan. Shu sababli yig‘inning moddiy yordam bo‘yicha qarori ma’muriy tartib-taomillar talablariga bo‘ysunadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Konstitutsiya 127-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-02",
+   "tur": "test",
+   "q": "Qonunga ko‘ra tuzilmani ma’muriy organ deb hisoblash uchun qaysi belgi hal qiluvchi ahamiyatga ega?",
+   "o": [
+    "Davlat budjetidan moliyalashtirilishi va yuridik shaxs maqomi",
+    "Ma’muriy-huquqiy faoliyat sohasida boshqaruv vakolati berilgani",
+    "Davlat organi maqomiga ega bo‘lishi va yuqori organga bo‘ysunishi",
+    "Faoliyatini doimiy asosda va kollegial tarzda amalga oshirishi"
+   ],
+   "c": 1,
+   "e": "Qonundagi ta’rifga ko‘ra ma’muriy organlarni birlashtiruvchi belgi — ma’muriy-huquqiy faoliyat sohasida ma’muriy boshqaruv vakolatining berilganligi. Moliyalashtirish manbai yoki tashkiliy shakl bu masalada hal qiluvchi emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-03",
+   "tur": "test",
+   "q": "Samarqand shahar hokimligi «Navro‘z Savdo» MChJga do‘konni kengaytirishga ruxsat berish masalasini ko‘rmoqda. Boshqa viloyatda yashovchi bloger Sobirov Ulug‘bek ishda ishtirok etishni talab qildi. Qaror Ulug‘bekning mol-mulki, faoliyati va boshqa manfaatlariga ta’sir qilmaydi. U manfaatdor shaxsmi?",
+   "o": [
+    "Ha: ish ochiq yuritilgani uchun har kim ishtirok eta oladi",
+    "Ha: u jamoatchilik vakili sifatida ishtirok etishga haqli",
+    "Yo‘q: hujjat unga qaratilmagan va huquqlariga daxl qilmaydi",
+    "Yo‘q: manfaatdor shaxs bo‘lish uchun yuridik shaxs bo‘lish kerak"
+   ],
+   "c": 2,
+   "e": "Manfaatdor shaxs — hujjat qaratilgan shaxs yoki huquq va qonuniy manfaatlariga hujjat daxldor bo‘lgan yoxud bo‘lishi mumkin bo‘lgan shaxs. Ulug‘bek bu belgilarning hech biriga mos kelmaydi, ishning ochiqligi esa unga ishtirokchi maqomini bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-04",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra viloyat, tuman va shahar hududidagi ijro etuvchi hokimiyatga kim boshchilik qiladi?",
+   "o": [
+    "Xalq deputatlari tegishli Kengashining raisi",
+    "Vazirlar Mahkamasining hududiy vakili",
+    "Hududiy prokuratura organining rahbari",
+    "Tegishli viloyat, tuman va shahar hokimi"
+   ],
+   "c": 3,
+   "e": "Tegishli hududdagi ijro etuvchi hokimiyatga hokim boshchilik qiladi. Xalq deputatlari Kengashi esa davlat hokimiyatining vakillik organi bo‘lib, unga deputatlar orasidan saylangan rais boshchilik qiladi.",
+   "asos": "Konstitutsiya 121-modda 1-qism; Konstitutsiya 120-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-05",
+   "tur": "test",
+   "q": "Qaysi biri qonunda Vazirlar Mahkamasi faoliyatining asosiy prinsiplari qatorida sanalmagan?",
+   "o": [
+    "Markazlashtirish prinsipi",
+    "Kollegiallik prinsipi",
+    "Ochiqlik va shaffoflik prinsipi",
+    "Qonunlar ustunligi prinsipi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya va qonunlar ustunligi, inson va fuqaro huquqlarini ta’minlash, kollegiallik, hokimiyat tarmoqlarining bo‘linishi va hamkorligi, ochiqlik va shaffoflik hukumat faoliyatining asosiy prinsiplaridir. Markazlashtirish bu ro‘yxatda yo‘q.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 5-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-06",
+   "tur": "test",
+   "q": "Hukumat yig‘ilishida Sodiqov Ravshan yangi vazirlikni Vazirlar Mahkamasi qarori bilan tuzishni taklif qildi. Qonunga ko‘ra vazirliklarni tuzish va tugatish qanday hujjat asosida amalga oshiriladi?",
+   "o": [
+    "Vazirlar Mahkamasining qaroriga asosan",
+    "Prezidentning farmoniga asosan",
+    "Qonunchilik palatasining qaroriga asosan",
+    "Oliy Majlis Senatining qaroriga asosan"
+   ],
+   "c": 1,
+   "e": "Vazirliklar va boshqa respublika ijro etuvchi hokimiyat organlarini tuzish hamda tugatish Prezident farmoniga asosan amalga oshiriladi. Vazirlar Mahkamasining roli bu borada Prezidentga taklif kiritish bilan cheklanadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 8-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-07",
+   "tur": "test",
+   "q": "Viloyat hokimining qarori asosida «Oqtepa Agro» MChJning yer uchastkasiga bo‘lgan huquqi vujudga kelgan. Keyinroq Vazirlar Mahkamasi bu qarorni qonunchilikka zid deb hisobladi. Vazirlar Mahkamasi qarorni o‘zi bekor qila oladimi?",
+   "o": [
+    "Ha: hokimlarning qonunchilikka zid qarorlarini bekor qilishga haqli",
+    "Ha, lekin viloyat Kengashi bilan kelishilgan taqdirdagina",
+    "Yo‘q: hokim qarorlarining bunday turi bu vakolatdan istisno etilgan",
+    "Yo‘q: viloyat hokimi qarorlarini Prezident bekor qiladi"
+   ],
+   "c": 2,
+   "e": "Vazirlar Mahkamasi viloyatlar va Toshkent shahar hokimlarining qonunchilikka zid qarorlari ijrosini to‘xtatib turishi va ularni bekor qilishi mumkin. Biroq xususiy mulk huquqining yoki yer uchastkasiga bo‘lgan huquqning vujudga kelishi uchun asos bo‘lgan qarorlar bundan mustasno.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 44-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-08",
+   "tur": "test",
+   "q": "Xususiy korxona direktori Usmonov Bahodir Vazirlar Mahkamasining normativ qarorini bajarmadi va «hukumat qarorlari davlat organlari uchun majburiy, tadbirkorlar uchun emas» dedi. Bu fikr qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: tadbirkorlar uchun qonun va shartnoma majburiy",
+    "To‘g‘ri: korxona hukumatga bo‘ysunmagani uchun majburiy emas",
+    "Noto‘g‘ri, agar qaror korxonaga alohida yuborilgan bo‘lsa",
+    "Noto‘g‘ri: qaror korxonalar va fuqarolar uchun ham majburiy"
+   ],
+   "c": 3,
+   "e": "Vazirlar Mahkamasi hujjatlari respublikaning butun hududidagi barcha organlar, korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 36-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-09",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasi o‘z faoliyatida kimlar oldida javobgar?",
+   "o": [
+    "Oliy Majlis va Prezident oldida",
+    "Prezident Administratsiyasi oldida",
+    "Qonunchilik palatasi va Oliy sud oldida",
+    "Senat va Konstitutsiyaviy sud oldida"
+   ],
+   "c": 0,
+   "e": "Vazirlar Mahkamasi o‘z faoliyatida Oliy Majlis va Prezident oldida javobgar. U ijro etuvchi hokimiyat faoliyatining Prezident belgilagan asosiy yo‘nalishlari doirasida ishlaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 3-modda 3-qism, 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-10",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i Vazirlar Mahkamasi tarkibiga qanday asosda kiradi?",
+   "o": [
+    "Palata ma’qullaganidan keyin kiradi",
+    "Egallab turgan lavozimi bo‘yicha kiradi",
+    "Prezident tayinlaganidan keyin kiradi",
+    "Jo‘qorg‘i Kenges tavsiyasiga ko‘ra kiradi"
+   ],
+   "c": 1,
+   "e": "Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i Vazirlar Mahkamasi tarkibiga o‘z lavozimi bo‘yicha kiradi, ya’ni uning a’zoligi uchun alohida ma’qullash va tayinlash talab etilmaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 6-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-11",
+   "tur": "test",
+   "q": "Vazir Tojiyev Alisher vazirlik hay’atining yangi a’zolarini o‘z buyrug‘i bilan tasdiqladi. Qonunga ko‘ra respublika ijro etuvchi hokimiyat organi hay’ati a’zolarini kim tasdiqlaydi?",
+   "o": [
+    "Respublika Prezidenti",
+    "Vazirlik rahbari",
+    "Vazirlar Mahkamasi",
+    "Qonunchilik palatasi"
+   ],
+   "c": 2,
+   "e": "Respublika ijro etuvchi hokimiyat organlari hay’atlarining a’zolari Vazirlar Mahkamasi tomonidan tasdiqlanadi. Shu sababli vazir buyrug‘i bilan tasdiqlash qonunga mos emas.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 10-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-12",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi o‘z vakolatiga kiruvchi, lekin qonunchilikda hukumatning mutlaq vakolatlariga kiritilmagan masalani hal etishni vazirlikka berdi. Bu qanday baholanadi?",
+   "o": [
+    "Noqonuniy: hukumat vakolatini boshqa organga bera olmaydi",
+    "Qonuniy, agar Qonunchilik palatasi bunga rozilik bersa",
+    "Noqonuniy: buning uchun Prezident farmoni talab qilinadi",
+    "Qonuniy: bunday masalani vazirlikka berish mumkin"
+   ],
+   "c": 3,
+   "e": "Vazirlar Mahkamasi zarur bo‘lganda o‘z vakolatiga kiruvchi ayrim masalalarni, agar ular qonunchilikda hukumatning mutlaq vakolatlariga kiritilmagan bo‘lsa, vazirliklar va boshqa respublika organlariga hal etish uchun berishi mumkin.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 13-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-13",
+   "tur": "test",
+   "q": "Jizzax viloyati Zomin tumani hokimi Ismoilov Farhod bir vaqtning o‘zida tuman xalq deputatlari Kengashiga ham rahbarlik qilishni istamoqda. Konstitutsiyaga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin emas: hokim Kengash raisi bo‘la olmaydi",
+    "Mumkin: agar deputatlar uni rais etib saylasa",
+    "Mumkin: agar viloyat hokimi bunga rozilik bersa",
+    "Mumkin emas: tuman Kengashida rais lavozimi yo‘q"
+   ],
+   "c": 0,
+   "e": "Viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi lavozimini egallashi mumkin emas. Bu qoida vakillik va ijro funksiyalarini ajratishga xizmat qiladi.",
+   "asos": "Konstitutsiya 120-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-14",
+   "tur": "test",
+   "q": "Namangan viloyati Chust tumani hokimi lavozimiga Rahmonov Sherzod nomzodi ko‘rib chiqilmoqda. Konstitutsiyaga ko‘ra tuman hokimi qanday tartibda lavozimga tayinlanadi?",
+   "o": [
+    "Prezident tayinlaydi, Oliy Majlis Senati tasdiqlaydi",
+    "Viloyat hokimi tayinlaydi, tuman Kengashi tasdiqlaydi",
+    "Tuman Kengashi saylaydi, viloyat hokimi tasdiqlaydi",
+    "Vazirlar Mahkamasi tayinlaydi, viloyat Kengashi tasdiqlaydi"
+   ],
+   "c": 1,
+   "e": "Tuman va shahar hokimlari viloyat hokimi tomonidan tayinlanadi va lavozimidan ozod etiladi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.",
+   "asos": "Konstitutsiya 124-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-15",
+   "tur": "test",
+   "q": "Tuman hokimi Karimov Akbar qaror bilan tumandagi xususiy klinikalarga xizmat narxlarini 20 foizga pasaytirishni buyurdi. Qonunlarda narxlarni bunday tartibga solish hokimga yuklatilmagan. Klinikalar qarorni bajarishi shartmi?",
+   "o": [
+    "Shart: hokim qarori hududdagi barcha tashkilotlar uchun majburiy",
+    "Shart: tumandagi xususiy klinikalar hokimlikka bo‘ysunadi",
+    "Shart emas: hokim qarori o‘z vakolati doirasida majburiy",
+    "Shart emas: xususiy tashkilotlarga hokim qarori tatbiq etilmaydi"
+   ],
+   "c": 2,
+   "e": "Kengash va hokim o‘z vakolatlari doirasida qabul qilgan qarorlar hududdagi barcha tashkilotlar, mansabdor shaxslar va fuqarolar uchun majburiy. Vakolat doirasidan tashqarida chiqarilgan qaror bunday majburiylikka ega emas va sudda haqiqiy emas deb topilishi mumkin.",
+   "asos": "Konstitutsiya 126-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-16",
+   "tur": "test",
+   "q": "Qarshi shahar hokimligi qurilish bo‘limi boshlig‘i Tursunov Jahongir qo‘shnisining uyiga 3-qavat qurishga ruxsat so‘ralgan arizani ko‘rmoqda. Qurilish Jahongirning hovlisini soyada qoldirishi mumkin. Jahongir bu ishni ko‘rishda davom eta oladimi?",
+   "o": [
+    "Ha: arizachi bilan qarindoshlik munosabati yo‘q",
+    "Ha: hech kim rad qilish haqida ariza bermagan",
+    "Yo‘q: buning uchun hokimning alohida ruxsati kerak",
+    "Yo‘q: u bu ishda o‘zi manfaatdor shaxs hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Mansabdor shaxs o‘zi manfaatdor shaxs bo‘lgan ishda organ nomidan ishtirok eta olmaydi. Huquqlariga qaror daxl qilishi mumkin bo‘lgan qo‘shni sifatida Jahongir aynan shunday shaxs va u o‘zini o‘zi rad qilish haqida darhol arz qilishi shart.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 31-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 32-modda 9-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-17",
+   "tur": "test",
+   "q": "Andijon shahar hokimligi yuristi Nazarova Kamola davlat xizmatiga kirishdan oldin advokat sifatida aynan shu ma’muriy ishda arizachining vakili bo‘lgan. Endi ishni ko‘rish Kamolaga topshirildi. U ishda organ nomidan ishtirok eta oladimi?",
+   "o": [
+    "Yo‘q: bu holat uning ishtirokini istisno qiladi",
+    "Ha: advokatlik faoliyati to‘xtatilgani uchun mumkin",
+    "Ha, agar arizachi bunga yozma rozilik bildirsa",
+    "Yo‘q: advokatlar davlat xizmatiga qabul qilinmaydi"
+   ],
+   "c": 0,
+   "e": "Mansabdor shaxs manfaatdor shaxslardan birining vakili bo‘lsa yoki ilgari ayni shu ishda uning vakili sifatida ishtirok etgan bo‘lsa, organ nomidan ishtirok etishga haqli emas. Qonun bu asosni arizachining roziligi bilan bartaraf etishni nazarda tutmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 31-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-18",
+   "tur": "test",
+   "q": "Qonunchilikda muayyan turdagi ma’muriy ishda jismoniy shaxsning shaxsan ishtirok etishi zarurligi belgilangan. Surxondaryolik Murodov Anvar bu ishga o‘zi bormay, ishonchnoma bilan akasini yubordi. Akasi Anvarning o‘rnida ishtirok eta oladimi?",
+   "o": [
+    "Ha: notarial ishonchnoma bo‘lsa vakil qatnasha oladi",
+    "Yo‘q: bu ishda Anvarning o‘zi qatnashishi zarur",
+    "Ha: ma’muriy organ rozi bo‘lsa vakil qatnasha oladi",
+    "Yo‘q: vakil sifatida qarindosh qatnasha olmaydi"
+   ],
+   "c": 1,
+   "e": "Jismoniy shaxslar ma’muriy ish yuritishda bevosita yoki vakillari orqali ishtirok etadi, ammo qonunchilikda ularning shaxsan ishtirok etishi zarurligi nazarda tutilgan hollar bundan mustasno.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 23-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-19",
+   "tur": "test",
+   "q": "Ma’muriy ishda manfaatdor shaxs sifatida ishtirok etayotgan Qosimova Dildora ish materiallari bilan tanishib, ulardan telefoniga nusxa olmoqchi bo‘ldi. Mansabdor shaxs «o‘qishingiz mumkin, nusxa olish taqiqlanadi» dedi. Bu talab qanday baholanadi?",
+   "o": [
+    "Qonuniy: bu masala mansabdor shaxs ixtiyoriga bog‘liq",
+    "Qonuniy: materiallar ma’muriy organning ichki hujjatidir",
+    "Noqonuniy: bu manfaatdor shaxsning qonunda sanalgan huquqi",
+    "Noqonuniy, agar Dildora davlat bojini to‘lagan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Manfaatdor shaxslar ma’muriy ish materiallari bilan tanishish, ulardan ko‘chirmalar olish va nusxa ko‘chirish huquqiga ega. Mansabdor shaxs bu huquqni o‘z xohishiga ko‘ra cheklay olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 24-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-20",
+   "tur": "test",
+   "q": "Buxorolik Hamroyev Sanjarning arizasi bo‘yicha ish yuritish davomida tuman bo‘limi qayta tashkil etilib, uning vazifalari yangi tuzilgan inspeksiyaga o‘tkazildi. Sanjarning ishi qanday davom etadi?",
+   "o": [
+    "Ish yuritish tugatiladi, Sanjar yangidan ariza berishi kerak",
+    "Ish to‘xtatib turiladi va sud vakolatli organni belgilaydi",
+    "Ishni yuqori turuvchi organ o‘ziga olib, boshidan ko‘radi",
+    "Ishni qonunchilikka muvofiq huquqiy voris organ davom ettiradi"
+   ],
+   "c": 3,
+   "e": "Ma’muriy organ o‘zgartirilgan, tugatilgan yoki nomi o‘zgartirilgan taqdirda qonunchilikka muvofiq huquqiy vorislikka yo‘l qo‘yiladi. Shu sababli arizachi qayta ariza berishga majbur emas.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 26-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-21",
+   "tur": "test",
+   "q": "Yangi tashkil etilgan respublika agentligi direktori lavozimiga Xoliqov Jasurbek nomzodi ko‘rilmoqda. Qonunga ko‘ra respublika ijro etuvchi hokimiyat organi rahbari kim tomonidan lavozimga tayinlanadi?",
+   "o": [
+    "Respublika Prezidenti tomonidan",
+    "Vazirlar Mahkamasi tomonidan",
+    "Tegishli vazirlik rahbari tomonidan",
+    "Qonunchilik palatasi tomonidan"
+   ],
+   "c": 0,
+   "e": "Respublika ijro etuvchi hokimiyat organlarining rahbarlari Prezident tomonidan lavozimga tayinlanadi va lavozimidan ozod etiladi. Agentlikning vazirlik tashkiliy bo‘ysunuvida bo‘lishi bu qoidani o‘zgartirmaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 7-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-22",
+   "tur": "test",
+   "q": "Darslikka ko‘ra tarkibi mezoni bo‘yicha ma’muriy huquq subyektlari qanday turlarga bo‘linadi?",
+   "o": [
+    "Davlat va nodavlat",
+    "Individual va jamoaviy",
+    "Hokimiyat va xususiy",
+    "Respublika va mahalliy"
+   ],
+   "c": 1,
+   "e": "Darslikda subyektlar ommaviy vakolat mavjudligi bo‘yicha (hokimiyat subyektlari va vakolatga ega bo‘lmaganlar), tarkibi bo‘yicha (individual va jamoaviy) hamda tashkiliy shakli bo‘yicha (davlat va nodavlat tuzilmalari) tasniflanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-23",
+   "tur": "test",
+   "q": "Darslikka ko‘ra jismoniy shaxsning ma’muriy huquq layoqati qachon vujudga keladi?",
+   "o": [
+    "16 yoshga to‘lgan paytdan",
+    "18 yoshga to‘lgan paytdan",
+    "Tug‘ilgan paytdan boshlab",
+    "Pasport olgan paytdan boshlab"
+   ],
+   "c": 2,
+   "e": "Ma’muriy huquq layoqati tug‘ilishdan boshlanadi va vafot bilan tugaydi: masalan, tug‘ilishni qayd etish munosabatida chaqaloq ham subyekt bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-24",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy muomala layoqatining fuqarolik huquqidagi muomala layoqatidan asosiy farqi nimada?",
+   "o": [
+    "18 yoshga to‘lganda to‘liq hajmda birdaniga vujudga keladi",
+    "Sud qarori bilan belgilanadigan paytdan vujudga keladi",
+    "Ma’muriy organ ruxsati bilan alohida vujudga keladi",
+    "Munosabat turiga qarab bosqichma-bosqich vujudga keladi"
+   ],
+   "c": 3,
+   "e": "Ma’muriy muomala layoqati yagona yosh chegarasiga ega emas: javobgarlik, transport vositasini boshqarish, davlat xizmatiga kirish kabi har bir munosabat uchun o‘z yoshi va shartlari belgilanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-25",
+   "tur": "test",
+   "q": "10 yoshli Olimova Sevaraga ijtimoiy nafaqa tayinlash bo‘yicha ma’muriy ish yuritilmoqda. Darslikka ko‘ra bu ishda Sevara nomidan kim ishtirok etadi?",
+   "o": [
+    "Sevaraning qonuniy vakili",
+    "Sevaraning o‘zi mustaqil",
+    "Mahalla yig‘ini raisi",
+    "Tuman prokuratura xodimi"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmaganlar va muomalaga layoqatsiz shaxslar nomidan ma’muriy ishlarda qonuniy vakillar ishtirok etadi, chunki ularning muomala layoqati yetarli emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-26",
+   "tur": "test",
+   "q": "Darslikda keltirilgan qonuniy ta’riflarga ko‘ra fuqaroligi bo‘lmagan shaxsni chet davlat fuqarosidan ajratib turadigan belgi qaysi?",
+   "o": [
+    "O‘zbekiston hududiga vaqtincha kelib turganligi",
+    "Chet davlat fuqaroligiga mansublik dalilining yo‘qligi",
+    "Respublikada 5 yildan kam muddat yashaganligi",
+    "Boshqa davlat fuqaroligidan voz kechganligi"
+   ],
+   "c": 1,
+   "e": "Chet davlat fuqarosi boshqa davlat fuqaroligiga mansubligiga doir dalilga ega bo‘ladi. Fuqaroligi bo‘lmagan shaxs esa O‘zbekistonda doimiy yashaydi va bunday dalilga ega bo‘lmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-27",
+   "tur": "test",
+   "q": "Qonunga ko‘ra nodavlat notijorat tashkilotining belgisi qaysi?",
+   "o": [
+    "Daromad olishni faoliyatining asosiy maqsadi qilib oladi",
+    "Davlat organi qarori bilan majburiy tartibda tashkil etiladi",
+    "Olingan daromadni qatnashchilari o‘rtasida taqsimlamaydi",
+    "Davlat hokimiyati vakolatlariga ega bo‘lgan tashkilot"
+   ],
+   "c": 2,
+   "e": "NNT jismoniy va (yoki) yuridik shaxslar tomonidan ixtiyoriylik asosida tashkil etilgan, daromad olishni asosiy maqsad qilmagan va olingan daromadni qatnashchilari o‘rtasida taqsimlamaydigan o‘zini o‘zi boshqarish tashkilotidir.",
+   "asos": "Nodavlat notijorat tashkilotlari to‘g‘risidagi qonun 2-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-28",
+   "tur": "test",
+   "q": "«Toza Zamin» ekologik NNT adliya organida ro‘yxatdan o‘tgan va unga har yili faoliyati haqida hisobot topshiradi. Darslikka ko‘ra bu munosabatda NNT qanday sifatda namoyon bo‘ladi?",
+   "o": [
+    "Boshqaruv hamkori sifatida",
+    "Ma’muriy organ sifatida",
+    "Hokimiyat subyekti sifatida",
+    "Boshqaruv obyekti sifatida"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra NNT boshqaruv obyekti sifatida davlat ro‘yxatidan o‘tadi, hisobot beradi va faoliyati nazorat qilinadi. Jamoatchilik nazorati va hujjat loyihalari muhokamasida esa u boshqaruv hamkori sifatida qatnashadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-29",
+   "tur": "test",
+   "q": "Tadbirkor Eshonqulov Bekzod ruxsatnoma berishni rad etgan qaror ustidan sudga shikoyat qildi va yetkazilgan zararni davlatdan qoplashni talab qildi. Darslikka ko‘ra Bekzod qaysi guruhdagi kafolatlardan foydalanmoqda?",
+   "o": [
+    "Himoya kafolatlaridan",
+    "Protsessual kafolatlardan",
+    "Moddiy kafolatlardan",
+    "Tashkiliy kafolatlardan"
+   ],
+   "c": 0,
+   "e": "Darslik xususiy shaxslar kafolatlarini moddiy, protsessual va himoya kafolatlariga ajratadi. Sudga shikoyat qilish va davlat tomonidan zararni qoplash himoya kafolatlariga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-30",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qaysi biri ijro etuvchi hokimiyat organining belgilari qatoriga kirmaydi?",
+   "o": [
+    "Davlat-hokimiyat vakolatlariga ega bo‘lishi",
+    "Qonun chiqarish vakolatiga ega bo‘lishi",
+    "Tashkiliy jihatdan alohidalanganligi",
+    "Ierarxik tizimga mansub bo‘lishi"
+   ],
+   "c": 1,
+   "e": "Darslik organ belgilari qatorida davlat-hokimiyat vakolatlari, qonunga bo‘ysunish, tashkiliy alohidalik va ierarxik tizimga mansublikni ko‘rsatadi. Organ qonunni chiqarmaydi, balki ijro etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-31",
+   "tur": "test",
+   "q": "Viloyat ekologiya boshqarmasi boshlig‘i Xolmirzayev Davron qonun bilan boshqarmaga berilgan ruxsatnoma berish vakolatini asossiz ravishda tuman bo‘limiga «uzatdi» va arizani o‘zi ko‘rmadi. Darslikka ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Rahbarning ichki tashkiliy qarori, shikoyat qilinmaydi",
+    "Boshliq ixtiyoriga kiruvchi qonuniy qaror hisoblanadi",
+    "Harakatsizlik sifatida baholanib, shikoyat qilinishi mumkin",
+    "Arizachi rozi bo‘lsa, qonuniy qaror hisoblanadi"
+   ],
+   "c": 2,
+   "e": "Darslikka ko‘ra vakolat organ uchun huquq bilan birga burch hamdir. Undan o‘zboshimchalik bilan voz kechish yoki uni qonunsiz boshqa organga uzatish harakatsizlik sifatida baholanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-32",
+   "tur": "test",
+   "q": "Davlat muassasasi qonun asosida Mahmudova Gulnozaga kommunal imtiyoz berishni rad etish haqida bir tomonlama majburiy qaror chiqardi. Muassasa «biz organ emas, muassasamiz» deb tinglash va asoslash talablariga rioya qilmadi. Darslikka ko‘ra bu yondashuv to‘g‘rimi?",
+   "o": [
+    "Ha: davlat muassasalari hokimiyat vakolatiga ega bo‘lmaydi",
+    "Ha: ma’muriy organ maqomi tashkiliy shakl bilan belgilanadi",
+    "Yo‘q: muassasa davlat boshqaruvi organining bo‘linmasi",
+    "Yo‘q: shu qaror bo‘yicha muassasa ma’muriy organ hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra hal qiluvchi mezon shakl emas, funksiya: tuzilma qonun asosida shaxsga nisbatan bir tomonlama majburiy qaror qabul qilsa, shu qism bo‘yicha ma’muriy tartib-taomillar talablariga bo‘ysunadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-33",
+   "tur": "test",
+   "q": "Darslikka ko‘ra viloyat, tuman, shahar hokimining maqomi nima sababdan ikki yoqlama deb tavsiflanadi?",
+   "o": [
+    "Davlat ijro hokimiyati vakili va hududiy boshqaruv rahbari",
+    "Ham vakillik organining, ham ijro organining rahbari",
+    "Ham Prezidentga, ham Oliy sudga hisobdor mansabdor shaxs",
+    "Ham davlat organi, ham o‘zini o‘zi boshqarish organi"
+   ],
+   "c": 0,
+   "e": "Hokim, bir tomondan, respublika qonunlari, Prezident va hukumat qarorlari ijrosini ta’minlovchi davlat ijro hokimiyatining hududdagi vakili, ikkinchi tomondan, mahalliy budjet va kommunal xo‘jalikni boshqaruvchi hududiy boshqaruv rahbaridir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-34",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi qonun bilan tuman bo‘limi vakolatiga kiritilgan Sharipov Ilyosning arizasini «muhim ish» deb o‘ziga olib, o‘zi hal qildi. Darslikka ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Noqonuniy: ishni Vazirlar Mahkamasi ko‘rishi kerak edi",
+    "Noqonuniy: ierarxiya bunday aralashuvga yo‘l qo‘ymaydi",
+    "Qonuniy: yuqori organ ierarxiya bo‘yicha bunga haqli",
+    "Qonuniy, agar Ilyos bunga yozma rozilik bergan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra ierarxiya cheksiz emas: yuqori organ qonun bilan quyi organ vakolatiga kiritilgan ishni o‘z zimmasiga ololmaydi. U quyi organ qarorini qonunda nazarda tutilgan tartibda tekshirishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-35",
+   "tur": "test",
+   "q": "Darslikka ko‘ra vazirlik hududiy boshqarmasining ikki tomonlama bo‘ysunishi nimani anglatadi?",
+   "o": [
+    "Tarmoq masalasida hokimga, hududiy masalada vazirlikka",
+    "Barcha masalalarda vazirlik va Kengashga teng bo‘ysunish",
+    "Tarmoq masalasida o‘z tizimiga, hududiy masalada hokimga",
+    "Barcha masalalarda hokim va prokuraturaga hisobdorlik"
+   ],
+   "c": 2,
+   "e": "Hududiy boshqarmalar tarmoq masalalarida o‘z tizimidagi yuqori organga, hududni kompleks rivojlantirish masalalarida esa hokimga bog‘liq bo‘ladi. Vakolatlar aniq ajratilmasa, javobgarlik xiralashadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-36",
+   "tur": "tf",
+   "q": "Vazirlar Mahkamasining normativ-huquqiy tusga ega qarorlari, agar ularning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa, imzolangan kundan e’tiboran kuchga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday qarorlar, agar ularning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa, rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 37-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-37",
+   "tur": "tf",
+   "q": "Manfaatdor shaxslar Qonunda sanab o‘tilgan huquqlardan tashqari qonunchilikka muvofiq boshqa huquqlarga ham ega bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun manfaatdor shaxslar huquqlarining ro‘yxatini yopiq qilmagan: ular qonunchilikka muvofiq boshqa huquqlarga ham ega bo‘lishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 24-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-38",
+   "tur": "tf",
+   "q": "Soliq inspektori Qurbonova Zarina inspeksiya nomidan qonunga xilof qaror chiqardi. Darslikka ko‘ra Zarina organ nomidan harakat qilgani sababli bu qaror uchun shaxsan javobgar bo‘lmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra mansabdor shaxs o‘z nomidan emas, organ nomidan harakat qiladi, ammo qonunga xilof qarori uchun shaxsan intizomiy, moddiy, ma’muriy yoki jinoiy javobgar bo‘lishi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-39",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra Bosh vazir maslahatchisi Vazirlar Mahkamasining a’zosi hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vazirlar Mahkamasi Hukumat a’zolari — Bosh vazir, uning o‘rinbosarlari va vazirlardan iborat; Bosh vazir maslahatchisi bu ro‘yxatga kirmaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-40",
+   "tur": "tf",
+   "q": "Prezident Vazirlar Mahkamasining qarorlarini to‘xtatib turishga va bekor qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyaviy qonunga ko‘ra Prezident Vazirlar Mahkamasi qabul qilgan hujjatlarni to‘xtatib turish va bekor qilish huquqiga ega.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 36-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-41",
+   "tur": "tf",
+   "q": "Qonunchilikka muvofiq alohida maqomga ega bo‘lgan va bevosita Prezidentga bo‘ysunadigan agentlik tashkil etilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun vazirlik bo‘ysunuvidagi organlar bilan bir qatorda Prezidentga va (yoki) Vazirlar Mahkamasiga bo‘ysunadigan alohida maqomli organlarni tashkil etishga yo‘l qo‘yadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-42",
+   "tur": "yoz",
+   "q": "Vazirlar Mahkamasining tezkor va boshqa joriy masalalar bo‘yicha hujjatlari qanday shaklda qabul qilinadi? (bitta so‘z, birlikda)",
+   "w": "farmoyish",
+   "len": 9,
+   "e": "Hukumatning normativ-huquqiy tusdagi hujjatlari qarorlar, tezkor va joriy masalalar bo‘yicha hujjatlari esa farmoyishlar shaklida qabul qilinadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 38-modda 1-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 37-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-43",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra bir tomonda hokimiyat vakolati, ikkinchi tomonda huquqlar va kafolatlar turishi ma’muriy huquq subyektlari maqomlarining qanday xususiyati? (bitta so‘z)",
+   "w": "nosimmetriklik",
+   "len": 14,
+   "e": "Darslikka ko‘ra subyektlar maqomlarining asosiy xususiyati — nosimmetriklik: bir tomonda hokimiyat vakolati va qonuniylik majburiyati, ikkinchi tomonda huquqlar va ularning kafolatlari.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-44",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasining doimiy faoliyat ko‘rsatuvchi organi qanday ataladi? (bitta so‘z)",
+   "w": "Rayosat",
+   "len": 7,
+   "e": "Rayosat Vazirlar Mahkamasining doimiy faoliyat ko‘rsatuvchi organi bo‘lib, uning majlislari har haftada o‘tkaziladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 33-modda 1-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 35-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-45",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra organning barcha vakolatlari, vazifalari va mas’uliyat sohasining majmui qanday ataladi? (bitta so‘z)",
+   "w": "kompetensiya",
+   "len": 12,
+   "e": "Darslikka ko‘ra kompetensiya organning barcha vakolatlari, vazifalari va mas’uliyat sohasini qamrab oluvchi kengroq tushuncha; undan tashqaridagi harakat qonunga xilof.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-02-46",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra viloyat, tuman va shahar hokimlarining vakolat muddati necha yil?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Hokimlarning vakolat muddati 5 yil; xalq deputatlari Kengashlarining vakolat muddati ham shuncha.",
+   "asos": "Konstitutsiya 121-modda 2-qism; Konstitutsiya 120-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-47",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra ayni bir shaxs surunkasiga nechta muddatdan ortiq ayni bir viloyat, tuman yoki shaharning hokimi etib tayinlanishi mumkin emas?",
+   "v": 2,
+   "mn": 1,
+   "mx": 6,
+   "tol": 0,
+   "e": "Ayni bir shaxs surunkasiga 2 muddatdan ortiq ayni bir viloyat, tuman yoki shaharning hokimi etib tayinlanishi mumkin emas.",
+   "asos": "Konstitutsiya 121-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-48",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra Bosh vazirni lavozimga tayinlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident siyosiy partiyalar fraksiyalari bilan maslahatlashadi",
+    "Prezident nomzodni Qonunchilik palatasiga taqdim etadi",
+    "Qonunchilik palatasi nomzodni ko‘rib chiqib, ma’qullaydi",
+    "Prezident Bosh vazirni lavozimga tayinlaydi"
+   ],
+   "e": "Nomzod Prezident barcha siyosiy partiyalar fraksiyalari bilan maslahatlashganidan so‘ng palataga taqdim etiladi va 10 kun ichida ko‘rib chiqiladi. Deputatlar umumiy sonining yarmidan ko‘pi ovoz bersa, nomzod ma’qullangan hisoblanadi va Prezident uni tayinlaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-49",
+   "tur": "tr",
+   "q": "Konstitutsiyaga ko‘ra Bosh vazirga ishonchsizlik votumi bildirish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Deputatlarning kamida 1/3 qismi Prezident nomiga taklif kiritadi",
+    "Masala Qonunchilik palatasi muhokamasiga kiritiladi",
+    "Deputatlarning kamida 2/3 qismi votum uchun ovoz beradi",
+    "Prezident Bosh vazirni lavozimidan ozod etadi"
+   ],
+   "e": "Ziddiyatlar doimiy tus olganda deputatlar umumiy sonining kamida 1/3 qismi rasman kiritgan taklif bo‘yicha masala palata muhokamasiga kiritiladi. Kamida 2/3 qism ovoz bersa, Prezident Bosh vazirni ozod etadi va hukumatning butun tarkibi iste’foga chiqadi.",
+   "asos": "Konstitutsiya 119-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-02-50",
+   "tur": "tr",
+   "q": "Qonunda respublika ijro etuvchi hokimiyat organlarining yaxlit tizimiga kiruvchi organlar qanday tartibda sanab o‘tilgan?",
+   "o": [
+    "Vazirliklar",
+    "Qo‘mitalar",
+    "Agentliklar",
+    "Inspeksiyalar"
+   ],
+   "e": "Qonunda yaxlit tizim vazirliklar, qo‘mitalar, agentliklar va inspeksiyalar ketma-ketligida sanaladi; keyingi qismlarda har biriga shu tartibda ta’rif beriladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-02-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Farg‘ona viloyati hokimi qaror qabul qilib, viloyatdagi barcha dehqon bozorlarida soat 18:00 dan keyin savdo qilishni taqiqladi. Bunday cheklov qonunlarda nazarda tutilmagan. Tadbirkor Abdurahimova Nodira boshchiligidagi tadbirkorlar guruhi Vazirlar Mahkamasiga murojaat qildi. Hukumat apparati o‘rganish natijasida qarorning qonunchilikka zidligini aniqladi. Viloyat hokimligi esa «hokim qarorini sud bekor qilishi mumkin, hukumat emas» degan pozitsiyada turibdi.",
+   "savollar": [
+    "Vazirlar Mahkamasi viloyat hokimining bu qarori ijrosini to‘xtatib turishga va uni bekor qilishga haqlimi?",
+    "Hokimlikning pozitsiyasi qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Vazirlar Mahkamasi viloyat hokimining qonunchilikka zid qarorini sudga murojaat qilmasdan o‘zi to‘xtatib turishi va bekor qilishi mumkinmi?",
+    "norma": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonunning 44-moddasiga ko‘ra Vazirlar Mahkamasi viloyatlar va Toshkent shahar hokimlarining qonunchilikka zid bo‘lgan qarorlari ijrosini to‘xtatib turishga hamda ularni bekor qilishga haqli, bundan shu moddada nazarda tutilgan istisno mustasno. Konstitutsiyaning 126-moddasiga ko‘ra hokim qarorlari o‘z vakolatlari doirasida majburiy.",
+    "tahlil": "Qaror viloyat hokimi tomonidan qabul qilingan, ya’ni 44-moddada ko‘rsatilgan hokimlar doirasiga kiradi. U qonunlarda nazarda tutilmagan cheklov belgilagani uchun qonunchilikka zid. Qaror faqat savdo vaqtini cheklaydi va hech kimga yangi huquq bermaydi, demak 44-moddadagi istisno bu holatga taalluqli emas. Sudga murojaat qilish imkoniyati hukumatning o‘z vakolatini istisno qilmaydi: ikkala himoya yo‘li parallel mavjud.",
+    "xulosa": "1) Ha, Vazirlar Mahkamasi qaror ijrosini to‘xtatib turishga va uni bekor qilishga haqli (44-modda). 2) Hokimlikning pozitsiyasi noto‘g‘ri: hokim qarorini sud ham, qonunda belgilangan hollarda Vazirlar Mahkamasi ham bekor qila oladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala savol shaklida aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "44-modda va uning istisnosi to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Qaror turi istisno bilan solishtirilgan, sud yo‘li bilan nisbati izohlangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 44-modda; Konstitutsiya 126-modda"
+  },
+  {
+   "id": "mah1-02-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Buxoro shahridagi «Sharq Mebel» MChJ ishlab chiqarish sexi uchun ekologik ruxsatnoma olish maqsadida tuman ekologiya bo‘limiga ariza berdi. Sex devoriga tutash uyda yashovchi Hamidova Muattar sexdan chiqadigan chang va shovqin oilasiga ta’sir qilishini aytib, ishda ishtirok etish va o‘z fikrini bildirishni so‘radi. Bo‘lim «siz arizachi emassiz» deb uning iltimosini rad etdi. Jamiyat nomidan kelgan bosh hisobchi Qodirov Elyorda ishonchnoma yo‘q, ustavda ham unga bunday vakolat berilmagan, shu sababli bo‘lim uni ishga qo‘ymadi.",
+   "savollar": [
+    "Muattar bu ishda manfaatdor shaxsmi va bo‘limning rad etish sababi to‘g‘rimi?",
+    "Bosh hisobchini ishga qo‘ymaslik qonuniymi?"
+   ],
+   "irac": {
+    "muammo": "Arizachi bo‘lmagan qo‘shni manfaatdor shaxs hisoblanadimi va vakolatsiz xodim yuridik shaxs nomidan ishtirok eta oladimi?",
+    "norma": "Qonunning 4-moddasiga ko‘ra manfaatdor shaxs — hujjat qaratilgan shaxs, shuningdek huquqlari va qonuniy manfaatlari hujjatga daxldor bo‘lgan yoxud daxldor bo‘lishi mumkin bo‘lgan shaxs; 22-moddaga ko‘ra organ uchinchi shaxsni o‘z tashabbusi yoki manfaatdor shaxsning iltimosnomasiga ko‘ra jalb qilishi mumkin; 9-moddaga ko‘ra organ manfaatdor shaxsga ahamiyatli holatlar yuzasidan fikr bildirish imkonini berishi shart. 23-moddaning 1-qismiga ko‘ra yuridik shaxs qonunchilikda, ta’sis hujjatlarida yoki ishonchnomada belgilangan vakolatlar doirasida harakat qiluvchi vakillar orqali ishtirok etadi.",
+    "tahlil": "Ruxsatnoma jamiyatga qaratilgan, ammo sexning chang va shovqini Muattarning huquq va qonuniy manfaatlariga daxl qilishi mumkin; demak u uchinchi shaxs sifatida manfaatdor shaxs. Manfaatdor shaxs tushunchasi arizachi bilan cheklanmaydi, shuning uchun «siz arizachi emassiz» degan sabab qonunga mos emas; Muattarning iltimosiga ko‘ra uni jalb qilish va fikrini eshitish 9-modda talabiga javob beradi. Elyorning vakolati qonunda, ustavda yoki ishonchnomada belgilanmagan, shu sababli uni jamiyat vakili sifatida qabul qilmaslik qonuniy; jamiyat vakolatli vakil yuborishi mumkin.",
+    "xulosa": "1) Ha, Muattar manfaatdor shaxs (uchinchi shaxs), rad etish sababi noto‘g‘ri; uni iltimosiga ko‘ra jalb qilib, fikrini eshitish lozim (4, 9, 22-moddalar). 2) Ha, vakolati tasdiqlanmagan bosh hisobchini qo‘ymaslik qonuniy (23-modda 1-qism)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "2 ta huquqiy masala aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "4, 9, 22, 23-moddalar mazmuni to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Muattar va Elyor holatlari normalar bilan alohida solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 9-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 22-modda 1-qism, 2-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 23-modda 1-qism"
+  },
+  {
+   "id": "mah1-02-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Qozog‘iston fuqarosi Seytqaliyev Nurlan doimiy yashash guvohnomasi asosida Chirchiq shahrida yashaydi va shahar hokimligiga tadbirkorlik faoliyatiga oid ruxsatnoma olish uchun ariza berdi. Qonunchilikda bu ruxsatnomani chet davlat fuqarosiga berish cheklanmagan va arizachining shaxsan ishtirok etishi talab qilinmaydi. Hokimlik bo‘limi ichki yo‘riqnomasiga tayanib, «chet elliklarning arizasi O‘zbekiston fuqarosi bo‘lgan vakil orqali qabul qilinadi» deb arizani qabul qilmadi. Bu yo‘riqnoma davlat ro‘yxatidan o‘tmagan va rasmiy e’lon qilinmagan. Bundan 1 hafta oldin xuddi shunday holatdagi O‘zbekiston fuqarosi Usmonov Rahimning arizasi uning o‘zidan qabul qilinib, ruxsatnoma berilgan. Nurlan hokimlik harakati ustidan shikoyat qilmoqchi.",
+   "savollar": [
+    "Nurlan manfaatdor shaxs sifatida arizani o‘zi berishga haqlimi?",
+    "Ichki yo‘riqnomadagi talab qanday baholanadi?",
+    "Teng huquqlilik prinsipi nuqtai nazaridan hokimlik harakatini baholang."
+   ],
+   "dastlabki_xulosa": "Hokimlik harakati noqonuniy: Nurlan arizani o‘zi bera oladi, ro‘yxatdan o‘tmagan ichki yo‘riqnoma unga yangi majburiyat yuklay olmaydi, bir xil holatdagi arizalarga turlicha yondashilgan.",
+   "irac": {
+    "muammo": "Ma’muriy organ chet davlat fuqarosining arizasini ichki yo‘riqnoma asosida faqat O‘zbekiston fuqarosi bo‘lgan vakil orqali qabul qilishni talab qila oladimi?",
+    "norma": "Qonunning 4-moddasiga ko‘ra manfaatdor shaxs tushunchasi fuqarolik bilan bog‘lanmagan. 23-moddaning 2-qismiga ko‘ra jismoniy shaxslar ma’muriy ish yuritishda bevosita yoki o‘z vakillari orqali ishtirok etishi mumkin, shaxsan ishtirok qonunchilikda belgilangan hollarda talab qilinadi. 15-moddaning 1-qismiga ko‘ra organlarga bir xildagi haqiqiy holatlarga ega ishlarni hal etishda teng bo‘lmagan yondashuvni namoyon etish taqiqlanadi. Konstitutsiyaning 24-moddasiga ko‘ra chet el fuqarolarining huquq va erkinliklari xalqaro huquq normalariga muvofiq ta’minlanadi. Darslikka ko‘ra fuqarolar uchun majburiy qoida belgilovchi ichki hujjat mazmunan normativ-huquqiy hujjat bo‘lib, davlat ro‘yxatidan o‘tkazish va e’lon qilish talablariga javob berishi kerak.",
+    "tahlil": "Nurlan ruxsatnoma so‘ragan shaxs, hujjat aynan unga qaratiladi, demak u manfaatdor shaxs; chet el fuqaroligi bu maqomni istisno qilmaydi. Qonunchilikda ushbu ruxsatnoma uchun chet elliklarga cheklov ham, vakil orqali ishtirok qilish majburiyati ham yo‘q; 23-modda vakildan foydalanishni shaxsning tanloviga qoldiradi. Ichki yo‘riqnoma arizachilarga yangi majburiyat yuklamoqda, ammo u ro‘yxatdan o‘tmagan va e’lon qilinmagan, shuning uchun tashqi shaxslarga nisbatan qo‘llanishi mumkin emas. Rahim va Nurlanning holatlari faqat fuqarolik bilan farq qiladi; qonunchilik bu farqni ahamiyatli deb belgilamagan, shuning uchun turlicha yondashuv 15-modda 1-qismiga zid.",
+    "xulosa": "1) Ha, Nurlan manfaatdor shaxs sifatida arizani o‘zi bera oladi (4-modda, 23-modda 2-qism). 2) Ichki yo‘riqnoma talabi qonunga zid va unga majburiy kuch berib bo‘lmaydi. 3) Fuqarolikka qarab turlicha yondashuv teng huquqlilik prinsipini buzadi (15-modda 1-qism); Nurlanning shikoyati qanoatlantirilib, ariza ko‘rib chiqilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Huquqiy masala aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "4, 15, 23-moddalar va Konstitutsiya 24-moddasi to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Manfaatdor shaxs maqomi, vakillik, ichki yo‘riqnoma va teng yondashuv faktlar bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har bir savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 15-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 23-modda 2-qism; Konstitutsiya 24-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ma’muriy huquq subyekti",
+   "tarif": "Ommaviy boshqaruv munosabatlarida ishtirok eta oladigan, ma’muriy-huquqiy normalar bilan maqom berilgan shaxs yoki tuzilma (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy-huquqiy maqom",
+   "tarif": "Subyektning huquqlari, majburiyatlari, kafolatlari va javobgarligi majmui (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy organ",
+   "tarif": "Ma’muriy tartib-taomillar to‘g‘risidagi qonunda turlari sanab o‘tilgan, ma’muriy hujjatlar qabul qiluvchi va ma’muriy harakatlarni amalga oshiruvchi tuzilmalarning umumiy nomi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Manfaatdor shaxs",
+   "tarif": "Ma’muriy ish yuritishda o‘z huquq va qonuniy manfaatlari yuzasidan ishtirok etuvchi shaxs; qonunda uning 2 toifasi (adresat va uchinchi shaxs) ajratiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; 22-modda 1-qism"
+  },
+  {
+   "atama": "Ma’muriy huquq layoqati",
+   "tarif": "Ma’muriy-huquqiy normalarda nazarda tutilgan huquqiy imkoniyatlar va burchlar sohibi bo‘lish qobiliyati (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy muomala layoqati",
+   "tarif": "O‘z harakatlari bilan huquqlarni amalga oshirish, majburiyatlarni bajarish va javobgar bo‘lish qobiliyati (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Nodavlat notijorat tashkiloti",
+   "tarif": "Jismoniy va (yoki) yuridik shaxslar tomonidan ixtiyoriylik asosida tashkil etilgan, notijorat tabiatiga ega o‘zini o‘zi boshqarish tashkiloti; ma’muriy huquqda ikki sifatda namoyon bo‘ladi.",
+   "asos": "Nodavlat notijorat tashkilotlari to‘g‘risidagi qonun 2-modda"
+  },
+  {
+   "atama": "Ijro etuvchi hokimiyat organi",
+   "tarif": "Davlat nomidan, qonun asosida va uni ijro etish uchun boshqaruv faoliyatini amalga oshiruvchi, o‘z vakolatlari, tuzilmasi va hududiga ega davlat apparati qismi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Vakolat",
+   "tarif": "Organning muayyan harakatni bajarish huquqi va ayni paytda burchi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ierarxiya",
+   "tarif": "Ijro etuvchi hokimiyat organlarining yuqori turuvchi organga bo‘ysunish va hisobdorlik tizimi; uning huquqiy ifodasi — hujjatlar bo‘ysunuvi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Vazirlar Mahkamasi",
+   "tarif": "O‘zbekiston Respublikasi Hukumati; Bosh vazir, uning o‘rinbosarlari va vazirlardan iborat kollegial organ.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 3-modda; 6-modda"
+  },
+  {
+   "atama": "Agentlik",
+   "tarif": "Sohada davlat xizmatlari ko‘rsatilishini va boshqa huquqni qo‘llash vazifalarini asosiy vazifa sifatida bajaradigan, vazirlik bo‘ysunuvidagi respublika organi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda"
+  },
+  {
+   "atama": "Vazirlik",
+   "tarif": "Tegishli sohalarda davlat siyosatini ishlab chiqadigan va amalga oshiradigan, muayyan yo‘nalishda ijro organlari faoliyatini muvofiqlashtiradigan respublika organi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda"
+  },
+  {
+   "atama": "Inspeksiya",
+   "tarif": "Soha va tarmoqlarda davlat nazorati va tekshiruvini asosiy vazifa sifatida amalga oshiradigan, vazirlik bo‘ysunuvidagi respublika ijro etuvchi hokimiyat organi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda"
+  },
+  {
+   "atama": "Qo‘mita",
+   "tarif": "Tarmoq ichidagi faoliyatni muvofiqlashtiradigan va tartibga soladigan, rahbarlikni kollegiallik asosida tashkil etadigan, vazirlik bo‘ysunuvidagi respublika organi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda"
+  },
+  {
+   "atama": "Bosh vazir maslahatchisi",
+   "tarif": "Vazifalar taqsimotiga muvofiq yo‘nalishlar bo‘yicha takliflar tayyorlanishini ta’minlovchi va Prezident tomonidan lavozimga tayinlanadigan mansabdor shaxs.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 24-modda"
+  },
+  {
+   "atama": "Hokim",
+   "tarif": "Viloyat, tuman yoki shaharning mahalliy ijro hokimiyati tizimidagi rahbar mansabdor shaxsi; Kengashga ijtimoiy-iqtisodiy rivojlantirish masalalari yuzasidan hisobotlar taqdim etadi.",
+   "asos": "Konstitutsiya 125-modda 2-qism"
+  },
+  {
+   "atama": "Dekonsentratsiya",
+   "tarif": "Markaziy organning o‘z vakolatini o‘zining hududiy bo‘linmasiga berishi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Devolyutsiya",
+   "tarif": "Vakolatning qonun bilan mahalliy hokimiyatga o‘tkazilishi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Delegatsiya",
+   "tarif": "Vakolatning muddat va shartlar bilan boshqa subyektga topshirilishi (darslik).",
+   "asos": ""
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-02-S1",
+   "vaziyat": "Fuqaro Ortiqov Sanjar ma’muriy ishda ishtirok etish uchun ishonchnoma bilan o‘g‘lini yubordi. Qonunchilikda bu turdagi ishda shaxsan ishtirok etish talab qilinmaydi. Organ «o‘zingiz keling» deb vakilni qabul qilmadi va ishni Sanjar ishtirokisiz unga noqulay tarzda hal qildi. Sanjar qarorni nizolamoqda.",
+   "variantlar": [
+    "Qarorni o‘z kuchida qoldirish: jismoniy shaxs ishda o‘zi qatnashishi kerak",
+    "Qarorni bekor qilish: jismoniy shaxs vakil orqali ishtirok etishga haqli",
+    "Qarorni o‘z kuchida qoldirish: ishonchnoma notarial tasdiqlanmagan"
+   ],
+   "c": 1,
+   "izoh": "Jismoniy shaxs ma’muriy ish yuritishda bevosita yoki vakili orqali ishtirok etishi mumkin; shaxsan ishtirok qonunchilikda belgilangan hollardagina talab qilinadi. Vakilni asossiz qabul qilmaslik Sanjarning ishtirok huquqini buzgan.",
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 23-modda 2-qism"
+  },
+  {
+   "id": "mah1-02-S2",
+   "vaziyat": "«Ipak Yo‘li Trans» MChJ Vazirlar Mahkamasi mansabdor shaxsining harakatsizligi ustidan qonunda belgilangan tartibda shikoyat qildi. Javobgar «hukumat va uning mansabdor shaxslari harakatlari ustidan shikoyat qilinmaydi» degan e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tirozni qabul qilish: hukumat hujjatlari nizolashilmaydi",
+    "E’tirozni qabul qilish: shikoyat Prezident Administratsiyasiga beriladi",
+    "E’tirozni rad etish: bunday shikoyat qonunda belgilangan tartibda mumkin"
+   ],
+   "c": 2,
+   "izoh": "Vazirlar Mahkamasining hujjatlari va uning mansabdor shaxslarining harakatlari (harakatsizligi) ustidan qonunda belgilangan tartibda shikoyat qilinishi mumkin.",
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 51-modda"
+  },
+  {
+   "id": "mah1-02-S3",
+   "vaziyat": "Hokimlik ko‘p qavatli uy hovlisida avtoturargoh qurishga ruxsat berdi. Uy aholisidan Valiyeva Zulfiya ruxsatnomani nizolab murojaat qildi. Organ vakili «Zulfiya ma’muriy ishda ishtirok etmagan, hujjat unga qaratilmagan, demak u manfaatdor shaxs emas» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "Zulfiyani manfaatdor shaxs deb topish: hujjat uning huquqlariga daxl qilishi mumkin",
+    "Murojaatni rad etish: hujjat qaratilgan shaxsgina manfaatdor hisoblanadi",
+    "Murojaatni rad etish: Zulfiya ishda ishtirok etmagan"
+   ],
+   "c": 0,
+   "izoh": "Manfaatdor shaxs tushunchasi hujjat qaratilgan shaxs bilan cheklanmaydi: huquqlari va qonuniy manfaatlariga hujjat daxldor bo‘lgan yoki bo‘lishi mumkin bo‘lgan shaxs ham manfaatdor. Ishda ishtirok etmaganlik bu maqomni yo‘qotmaydi.",
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "id": "mah1-02-S4",
+   "vaziyat": "Litsenziya bo‘limi boshlig‘i Rasulov Bobur «Nur Farm» MChJning litsenziya arizasini rad etdi. Keyin Bobur arizachi bilan raqobatlashuvchi dorixona tarmog‘ining ta’sischisi ekani ma’lum bo‘ldi. U arizachi bilan qarindosh emas, hech kim uni rad qilish haqida ariza bermagan.",
+   "variantlar": [
+    "Qarorni o‘z kuchida qoldirish: Bobur arizachi bilan qarindosh emas",
+    "Qarorni o‘z kuchida qoldirish: rad qilish haqida ariza berilmagan",
+    "Qarorni bekor qilish: Bobur ishda ishtirok etishga haqli emas edi"
+   ],
+   "c": 2,
+   "izoh": "Mansabdor shaxs ishni hal etish natijasidan shaxsan, bevosita yoki bilvosita manfaatdor bo‘lsa yoki xolisligiga shubha tug‘diruvchi holat mavjud bo‘lsa, organ nomidan ishtirok eta olmaydi va o‘zini o‘zi rad qilishi shart edi. Rad qilish arizasining yo‘qligi bu majburiyatni bekor qilmaydi.",
+   "daraja": 3,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 31-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 32-modda 9-qism"
+  },
+  {
+   "id": "mah1-02-S5",
+   "vaziyat": "Qo‘shni korxonaning ruxsatnoma arizasi bo‘yicha ishga uchinchi shaxs sifatida jalb qilingan Mirzayeva Feruza o‘z hovlisidagi zararni tasdiqlovchi dalil taqdim etmoqchi bo‘ldi. Organ «dalilni arizachi taqdim etadi» deb uni qabul qilmadi va Feruzaga noqulay qaror chiqardi. Feruza qarorni nizolamoqda.",
+   "variantlar": [
+    "Qarorni o‘z kuchida qoldirish: uchinchi shaxs dalil taqdim etmaydi",
+    "Qarorni bekor qilish: Feruza manfaatdor shaxs sifatida dalil taqdim etishga haqli",
+    "Qarorni o‘z kuchida qoldirish: Feruza dalilni sudga taqdim etishi mumkin"
+   ],
+   "c": 1,
+   "izoh": "Uchinchi shaxs ham manfaatdor shaxs hisoblanadi, manfaatdor shaxslar esa dalillar taqdim etish va ularni tekshirishda ishtirok etish huquqiga ega. Dalilni asossiz qabul qilmaslik ishning to‘g‘ri hal etilishiga ta’sir qilgan.",
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 22-modda 1-qism; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 24-modda 1-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-02-M1",
+   "topshiriq": "Respublika ijro etuvchi hokimiyat organi turini uning qonundagi asosiy vazifasi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Agentlik",
+     "Davlat xizmatlari ko‘rsatilishini ta’minlaydi"
+    ],
+    [
+     "Vazirlik",
+     "Sohada davlat siyosatini ishlab chiqadi va amalga oshiradi"
+    ],
+    [
+     "Inspeksiya",
+     "Davlat nazorati va tekshiruvini amalga oshiradi"
+    ],
+    [
+     "Qo‘mita",
+     "Tarmoq ichidagi faoliyatni muvofiqlashtiradi va tartibga soladi"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda"
+  },
+  {
+   "id": "mah1-02-M2",
+   "topshiriq": "Darslikdagi tushunchani uning mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Dekonsentratsiya",
+     "Markaziy organ vakolatini o‘z hududiy bo‘linmasiga beradi"
+    ],
+    [
+     "Devolyutsiya",
+     "Vakolat qonun bilan mahalliy hokimiyatga o‘tkaziladi"
+    ],
+    [
+     "Delegatsiya",
+     "Vakolat muddat va shartlar bilan boshqa subyektga topshiriladi"
+    ],
+    [
+     "Gorizontal munosabat",
+     "Bir-biriga bo‘ysunmaydigan organlar kelishadi va axborot almashadi"
+    ],
+    [
+     "Diagonal munosabat",
+     "Tarmoqlararo organ boshqa tizimdagi tashkilotga majburiy talab qo‘yadi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-02-B1",
+   "matn": "Vazirlar Mahkamasi O‘zbekiston Respublikasida ijro etuvchi hokimiyatning ___ tizimiga rahbarlik qiladigan kollegial organdir.",
+   "javob": [
+    "yagona"
+   ],
+   "daraja": 1,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 3-modda 2-qism"
+  },
+  {
+   "id": "mah1-02-B2",
+   "matn": "Vazirlar Mahkamasi — O‘zbekiston Respublikasi Hukumati ijro etuvchi hokimiyatning ___ organi bo‘lib, iqtisodiyotning, ijtimoiy va ma’naviy sohalarning samarali faoliyat ko‘rsatishiga rahbarlik qilishni ... ta’minlaydi.",
+   "javob": [
+    "oliy"
+   ],
+   "daraja": 1,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 3-modda 1-qism"
+  },
+  {
+   "id": "mah1-02-B3",
+   "matn": "Viloyat, tuman va shahar hokimi o‘z vakolatlarini ___ asosida amalga oshiradi hamda o‘zi rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun shaxsan javobgar bo‘ladi.",
+   "javob": [
+    "yakkaboshchilik"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 125-modda 1-qism"
+  },
+  {
+   "id": "mah1-02-B4",
+   "matn": "Fuqarolarning o‘zini o‘zi boshqarish organlari davlat hokimiyati organlari ___ kirmaydi.",
+   "javob": [
+    "tizimiga"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 127-modda 2-qism"
+  },
+  {
+   "id": "mah1-02-B5",
+   "matn": "Ma’muriy huquq subyekti — ma’muriy-huquqiy normalar bilan huquq va ___ ega bo‘lgan va ommaviy boshqaruv munosabatlarida ishtirok eta oladigan shaxs yoki tuzilma.",
+   "javob": [
+    "majburiyatlarga"
+   ],
+   "daraja": 1,
+   "asos": ""
+  }
+ ]
+}

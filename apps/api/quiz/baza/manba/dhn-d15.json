@@ -1,0 +1,1264 @@
+{
+ "fan": "Davlat va huquq nazariyasi 1",
+ "fan_kodi": "dhn1",
+ "mavzu": "Huquqiy munosabatlar",
+ "mavzu_id": "d15",
+ "dastur_mavzu_raqami": 15,
+ "manbalar": [
+  "Fan dasturi 2026-2027: M15/S15 «Huquqiy munosabatlar. Huquqiy munosabatlar tushunchasi va belgilari. Huquqiy munosabatlarning subyekti, obyekti va mazmuni. Yuridik faktlar va ularning tasnifi»",
+  "Ma’ruza M15, S.M. Jo‘rayev (Cyber university, 2026)",
+  "DHN darslik, 15-bob «Huquqiy munosabatlar»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
+  "Fuqarolik kodeksi, 1-qism (lex.uz, 2026-dekabr, rasmiy o‘zbekcha matn), https://lex.uz/docs/111189",
+  "Fuqarolik kodeksi, 2-qism (lex.uz, 2026-dekabr), https://lex.uz/docs/180552",
+  "Oila kodeksi (lex.uz, 2026-dekabr, rasmiy o‘zbekcha matn), https://lex.uz/docs/104720",
+  "Jinoyat kodeksi (lex.uz, 2026-dekabr), https://lex.uz/docs/111453",
+  "Ma’muriy javobgarlik to‘g‘risidagi kodeks (lex.uz, 2026-dekabr), https://lex.uz/docs/97664"
+ ],
+ "savollar": [
+  {
+   "id": "dhn1-15-01",
+   "tur": "test",
+   "q": "Ergashev Otabek hamkasbi bilan har shanba kuni birga yugurishga kelishdi. Otabek 3 marta kelmadi va hamkasbi uni sudga bermoqchi. Bu kelishuv nima sababdan huquqiy munosabat hisoblanmaydi?",
+   "o": [
+    "u 2 jismoniy shaxs o‘rtasida og‘zaki shaklda tuzilgan",
+    "unda ishtirokchilar nomma-nom aniq belgilanmagan",
+    "uni huquq normasi nazarda tutmaydi va davlat uni qo‘riqlamaydi",
+    "u mulkiy xususiyatga ega emas va pulda baholanmaydi"
+   ],
+   "c": 2,
+   "e": "Huquqiy munosabat huquq normasi asosida vujudga keladi va davlat tomonidan qo‘riqlanadi. Birga sport bilan shug‘ullanish haqidagi kelishuv axloq va odob qoidalari doirasida qoladi, uning bajarilishini davlat majburlovi bilan ta’minlab bo‘lmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-02",
+   "tur": "test",
+   "q": "Huquqiy munosabatning mazmunini nima tashkil etadi?",
+   "o": [
+    "taraflarning subyektiv huquqlari va yuridik burchlari",
+    "ishtirokchilarning huquq layoqati va muomala layoqati",
+    "munosabatni vujudga keltirgan yuridik faktlar majmui",
+    "munosabat qaratilgan moddiy va nomoddiy ne’matlar"
+   ],
+   "c": 0,
+   "e": "Huquqiy munosabat mazmunini ishtirokchilarni o‘zaro bog‘lovchi subyektiv huquqlar va ularga muqobil yuridik burchlar tashkil etadi. Huquq subyektligi subyekt unsuriga, ne’matlar obyektga tegishli, yuridik fakt esa munosabatni vujudga keltiruvchi shartdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-03",
+   "tur": "test",
+   "q": "Sobirova Nilufar Samarqanddagi uyining mulkdori, uy hech kimga ijaraga yoki garovga berilmagan. Nilufarning mulk huquqi yuzasidan vujudga keladigan munosabatda majburiy tomon kim?",
+   "o": [
+    "uy joylashgan hududdagi mahalliy hokimlik",
+    "uyni Nilufarga sotgan avvalgi mulkdor",
+    "uy bilan chegaradosh yer uchastkasi egalari",
+    "noaniq doiradagi barcha uchinchi shaxslar"
+   ],
+   "c": 3,
+   "e": "Mulk huquqi mutlaq huquqiy munosabatni vujudga keltiradi: unda faqat vakolatli shaxs aniq bo‘ladi, majburiy tomonni esa mulkdorning huquqini buzmaslik burchi yuklangan noaniq doiradagi shaxslar tashkil etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-04",
+   "tur": "test",
+   "q": "Qodirov Sanjar «Nur Qurilish» MChJ bilan uyini ta’mirlash to‘g‘risida pudrat shartnomasini tuzdi. Subyektlarning aniqlanganligi va funksiyasiga ko‘ra bu munosabat qanday?",
+   "o": [
+    "mutlaq, tartibga soluvchi",
+    "nisbiy, tartibga soluvchi",
+    "nisbiy, muhofaza qiluvchi",
+    "mutlaq, muhofaza qiluvchi"
+   ],
+   "c": 1,
+   "e": "Shartnomada ikkala tomon nomma-nom aniq, demak munosabat nisbiy. U huquqbuzarlik natijasida emas, huquqqa muvofiq harakat asosida vujudga kelgani uchun tartibga soluvchi munosabatdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-05",
+   "tur": "test",
+   "q": "Quyidagi qaysi holat muhofaza qiluvchi huquqiy munosabatni vujudga keltiradi?",
+   "o": [
+    "fuqaroning kvartira sotib olish shartnomasini tuzishi",
+    "xodimning bir necha kun uzrsiz ishga kelmasligi",
+    "tadbirkorning litsenziya olish uchun ariza berishi",
+    "ota-onaning farzandini maktabga qabul qildirishi"
+   ],
+   "c": 1,
+   "e": "Muhofaza qiluvchi munosabat huquqbuzarlik sodir etilishi natijasida vujudga keladi va yuridik javobgarlikni amalga oshirishga xizmat qiladi. Ishga uzrsiz kelmaslik intizomiy nojo‘ya harakat bo‘lib, intizomiy jazo qo‘llash munosabatini keltirib chiqaradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-06",
+   "tur": "test",
+   "q": "Jo‘rayeva Zilola elektr ta’minoti korxonasi bilan shartnoma tuzdi: korxona energiyani uzluksiz yetkazib beradi, Zilola esa har oy haq to‘laydi. Murakkabligi va davomiyligiga ko‘ra bu munosabat qanday?",
+   "o": [
+    "sodda, davom etuvchi",
+    "murakkab, bir martalik",
+    "sodda, bir martalik",
+    "murakkab, davom etuvchi"
+   ],
+   "c": 3,
+   "e": "Har ikkala tomon bir vaqtda ham huquq egasi, ham burchdor bo‘lgani uchun munosabat murakkab. Huquq va burchlar har oy takrorlanib, uzoq muddat amalda bo‘lgani sababli u davom etuvchi munosabatdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-07",
+   "tur": "test",
+   "q": "Xolmirzayev Doston qarzini qaytarmagan tanishiga qarshi sudga da’vo arizasi berdi, sud arizani ish yuritishga qabul qildi. Doston va sud o‘rtasida qanday huquqiy munosabat vujudga keldi?",
+   "o": [
+    "protsessual huquqiy munosabat",
+    "moddiy huquqiy munosabat",
+    "mutlaq huquqiy munosabat",
+    "ma’muriy huquqiy munosabat"
+   ],
+   "c": 0,
+   "e": "Protsessual munosabat moddiy huquqni himoya qilish tartibiga oid bo‘lib, uning majburiy ishtirokchisi sud yoki boshqa yurisdiksion organdir. Qarz bo‘yicha Doston va tanishi o‘rtasidagi munosabat esa moddiy munosabat bo‘lib qoladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-08",
+   "tur": "test",
+   "q": "Tuman hokimligi davlat mulki bo‘lgan binoni tanlov asosida «Ilm Nur» MChJga ijaraga berdi. Ijara munosabatida davlat qanday maqomda ishtirok etadi?",
+   "o": [
+    "ijarachiga nisbatan hokimiyat vakolatlari bilan",
+    "ijarachiga majburiy ko‘rsatmalar beruvchi organ sifatida",
+    "boshqa ishtirokchilar bilan baravar asoslarda",
+    "fuqarolik qonunchiligi tatbiq etilmaydigan subyekt sifatida"
+   ],
+   "c": 2,
+   "e": "Davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarda boshqa ishtirokchilar bilan teng huquqli tomon sifatida qatnashadi, uning nomidan davlat hokimiyati va boshqaruvi organlari ishtirok etadi.",
+   "asos": "FK 79-modda 1, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-09",
+   "tur": "test",
+   "q": "2-sinf o‘quvchisi Tojiboyeva Kamolaga buvisi vasiyat bo‘yicha uy qoldirdi. Qarindoshlari «bola hali kichik, mulkdor bo‘la olmaydi» deyishmoqda. Kamolaning mulkdor bo‘la olishi nimaga asoslanadi?",
+   "o": [
+    "6 yoshdan vujudga keladigan qisman muomala layoqatiga",
+    "14 yoshdan vujudga keladigan qisman muomala layoqatiga",
+    "vasiyat bilan berilgan maxsus huquq layoqatiga",
+    "tug‘ilgan paytdan vujudga kelgan huquq layoqatiga"
+   ],
+   "c": 3,
+   "e": "Mol-mulkka ega bo‘lish va uni meros qilib olish huquq layoqatining mazmuniga kiradi, u esa yoshidan qat’i nazar tug‘ilgan paytdan vujudga keladi. Merosni bola nomidan qabul qilish va boshqarish uning qonuniy vakillari orqali amalga oshiriladi.",
+   "asos": "FK 17-modda 2-qism; FK 18-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-10",
+   "tur": "test",
+   "q": "Nurmatova Gulnora notarial hujjatda «bundan buyon o‘z nomimdan bitim tuzish layoqatimdan voz kechaman, barcha bitimlarni akam tuzadi» deb yozdi. Bu hujjat qanday baholanadi?",
+   "o": [
+    "notarial tasdiqlangani uchun haqiqiy",
+    "o‘z-o‘zidan haqiqiy emas hisoblanadi",
+    "akasining da’vosi bilan nizoli",
+    "vasiylik organi rozi bo‘lsa haqiqiy"
+   ],
+   "c": 1,
+   "e": "Fuqaroning muomala layoqatidan to‘la yoki qisman voz kechishi va uni cheklashga qaratilgan bitimlar, qonun yo‘l qo‘ygan hollardan tashqari, o‘z-o‘zidan haqiqiy emas. Notarial shakl bu nuqsonni bartaraf etmaydi.",
+   "asos": "FK 23-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-11",
+   "tur": "test",
+   "q": "«Yashil Vodiy» MChJ ta’sischilari 3-martda ta’sis hujjatlarini imzolab, 10-martda ariza berdi, jamiyat 12-martda davlat ro‘yxatidan o‘tkazildi. Jamiyatning huquq layoqati qaysi paytdan vujudga kelgan?",
+   "o": [
+    "ta’sis hujjatlari imzolangan kundan",
+    "ro‘yxatga olish uchun ariza berilgan kundan",
+    "davlat ro‘yxatidan o‘tkazilgan kundan",
+    "birinchi shartnoma tuzilgan kundan"
+   ],
+   "c": 2,
+   "e": "Yuridik shaxsning huquq layoqati u tuzilgan paytdan vujudga keladi, yuridik shaxs esa davlat ro‘yxatidan o‘tkazilgan paytdan tashkil etilgan hisoblanadi. Shu sababli 12-martgacha jamiyat huquq subyekti bo‘lmagan.",
+   "asos": "FK 41-modda 2-qism; FK 44-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-12",
+   "tur": "test",
+   "q": "«Shifo Farm» MChJ ustavida dorixona faoliyati ko‘rsatilgan. Qonunchilikka ko‘ra bu faoliyat turi litsenziyalanadi, ammo jamiyat litsenziya olmagan. Jamiyat dori vositalarini chakana sotishni boshlashga haqlimi?",
+   "o": [
+    "haqli emas: ruxsatnoma olingunga qadar mumkin emas",
+    "haqli: ustavda ko‘rsatilgan faoliyat cheklanmaydi",
+    "haqli: huquq layoqati ro‘yxatdan o‘tgach to‘liq bo‘ladi",
+    "haqli emas: ustavni avval vazirlik tasdiqlashi kerak"
+   ],
+   "c": 0,
+   "e": "Ro‘yxati qonunchilikda belgilangan ayrim faoliyat turlari bilan yuridik shaxs faqat maxsus ruxsatnoma asosida shug‘ullana oladi. Ustavda faoliyat ko‘rsatilgani va davlat ro‘yxatidan o‘tilgani bu talabni almashtirmaydi.",
+   "asos": "FK 41-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-13",
+   "tur": "test",
+   "q": "Hamroyeva Nodira 17 yoshida qonuniy asosda nikohdan o‘tdi, 4 oydan keyin nikohdan ajraldi. 17 yosh 8 oylikda u ota-onasining roziligisiz avtomobil sotib oldi. Uning muomala layoqati qanday?",
+   "o": [
+    "to‘la hajmda saqlanib qolgan hisoblanadi",
+    "nikoh tugashi bilan qisman hajmga qaytgan",
+    "sud qarori bilan qisman hajmga qaytadi",
+    "18 yoshga to‘lgunga qadar to‘xtatilgan"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmasdan nikohdan o‘tish to‘la muomala layoqatini beradi va 18 yoshga to‘lmasdan nikoh bekor qilinganda ham u to‘la saqlanib qoladi. Sud muomala layoqatini yo‘qotish haqida qarorni faqat nikoh haqiqiy emas deb topilganda qabul qilishi mumkin.",
+   "asos": "FK 22-modda 2, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-14",
+   "tur": "test",
+   "q": "10 yoshli Saidov Behruz buvisi «xohlaganingga ishlat» deb bergan pulga kitob do‘konidan rangli qalamlar to‘plamini sotib oldi. Bitim qanday baholanadi?",
+   "o": [
+    "haqiqiy emas: bitimni faqat ota-onasi tuza oladi",
+    "haqiqiy emas: ota-onasi yozma ma’qullamaguncha",
+    "haqiqiy: bunday bitimni u mustaqil tuzishga haqli",
+    "haqiqiy: agar sotuvchi bola yoshini tekshirgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Kichik yoshdagi bolalar mayda maishiy bitimlarni, shuningdek qonuniy vakil yoki uning roziligi bilan uchinchi shaxs erkin tasarruf etish uchun bergan mablag‘ni sarflash bitimlarini mustaqil tuzishga haqli. Arzon o‘quv qurolini sotib olish mayda maishiy bitimdir.",
+   "asos": "FK 29-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-15",
+   "tur": "test",
+   "q": "12 yoshli Ismoilov Temur mustaqil tuzgan mayda maishiy bitim bo‘yicha majburiyatni bajarmadi. Shu bitim bo‘yicha mulkiy javobgarlik kimga yuklanadi?",
+   "o": [
+    "bitimni mustaqil tuzgan Temurning o‘ziga",
+    "aybsizligini isbotlay olmagan ota-onasiga",
+    "ota-onadan qat’i nazar vasiylik organiga",
+    "bola yoshini tekshirmagan sotuvchiga"
+   ],
+   "c": 1,
+   "e": "Kichik yoshdagi bolaning bitimlari, shu jumladan o‘zi mustaqil tuzganlari bo‘yicha uning ota-onasi, farzandlikka oluvchilari yoki vasiyi, agar majburiyat buzilishida o‘z aybi yo‘qligini isbotlay olmasa, mulkiy javobgar bo‘ladi.",
+   "asos": "FK 29-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-16",
+   "tur": "test",
+   "q": "15 yoshli Normurodov Azamat ota-onasining yozma roziligi bilan bo‘lib-bo‘lib to‘lash sharti bilan velosiped sotib oldi, ammo qolgan to‘lovni to‘lamadi. Bu shartnoma bo‘yicha kim mulkiy javobgar?",
+   "o": [
+    "rozilik bergan ota-onasi mustaqil ravishda",
+    "Azamat va ota-onasi solidar ravishda",
+    "vasiylik va homiylik organi subsidiar ravishda",
+    "Azamatning o‘zi mustaqil ravishda"
+   ],
+   "c": 3,
+   "e": "14 yoshdan 18 yoshgacha bo‘lganlar ota-ona yozma roziligi bilan yoki mustaqil tuzgan bitimlari bo‘yicha o‘zlari mustaqil mulkiy javobgar bo‘ladi. Ota-onaning roziligi ularni bitimning tarafiga aylantirmaydi.",
+   "asos": "FK 27-modda 1, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-17",
+   "tur": "test",
+   "q": "16 yoshli Rustamova Feruza mehnat shartnomasi bo‘yicha tikuvchi bo‘lib ishlaydi. Ota-onasi uni to‘la muomalaga layoqatli deb e’lon qilishga rozi emas. Bu qanday tartibda amalga oshirilishi mumkin?",
+   "o": [
+    "vasiylik va homiylik organi qarori bilan",
+    "sud tomonidan qabul qilingan qaror bilan",
+    "ish beruvchining iltimosnomasi bilan",
+    "fuqarolar yig‘inining qarori bilan"
+   ],
+   "c": 1,
+   "e": "Voyaga yetmaganni to‘la muomalaga layoqatli deb e’lon qilish ota-ona roziligi bo‘lsa vasiylik va homiylik organining qarori bilan, bunday rozilik bo‘lmasa sudning qarori bilan amalga oshiriladi.",
+   "asos": "FK 28-modda 1, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-18",
+   "tur": "test",
+   "q": "Ichkilikka berilib, oila daromadini sarflab, oilasini og‘ir moddiy ahvolga solib qo‘ygan Boboyev Rustamga nisbatan xotini sudga murojaat qildi. Sud qanday chora ko‘rishi mumkin?",
+   "o": [
+    "muomala layoqatini cheklab, homiylik belgilash",
+    "muomalaga layoqatsiz deb topib, vasiylik belgilash",
+    "huquq layoqatini cheklab, homiylik belgilash",
+    "muomala layoqatini to‘xtatib, vasiylik belgilash"
+   ],
+   "c": 0,
+   "e": "Spirtli ichimliklarni suiiste’mol qilib oilasini og‘ir moddiy ahvolga solayotgan fuqaroning muomala layoqati sud tomonidan cheklanadi va unga homiylik belgilanadi. Muomalaga layoqatsiz deb topish ruhiy kasallik yoki aqli zaiflik bilan bog‘liq.",
+   "asos": "FK 31-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-19",
+   "tur": "test",
+   "q": "Sud ruhiy kasalligi sababli muomalaga layoqatsiz deb topgan Mirzayev Sardorbekning otasi vafot etdi. Sardorbek otasidan meros olishga haqlimi?",
+   "o": [
+    "haqli emas: muomalaga layoqatsizlik huquq layoqatini tugatadi",
+    "haqli: lekin sud muomala layoqatini tiklagandan keyingina",
+    "haqli emas: uning ulushi to‘g‘ridan-to‘g‘ri vasiyga o‘tadi",
+    "haqli: huquq layoqati saqlanadi, nomidan vasiy ish ko‘radi"
+   ],
+   "c": 3,
+   "e": "Muomalaga layoqatsiz deb topish huquq layoqatiga ta’sir qilmaydi: u fuqaro vafot etgunga qadar saqlanadi va meros olish imkoniyatini qamraydi. Bunday fuqaro nomidan bitimlar va boshqa yuridik ahamiyatli harakatlarni vasiy amalga oshiradi.",
+   "asos": "FK 17-modda 2-qism; FK 30-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-20",
+   "tur": "test",
+   "q": "15 yoshli O‘rinboyev Shohruh sinfdoshining smartfonini qasddan sindirdi. Fuqarolik-huquqiy tartibda zararni kim to‘laydi?",
+   "o": [
+    "ota-onasi, chunki Shohruh hali 16 yoshga to‘lmagan",
+    "Shohruh 18 yoshga to‘lgach o‘zi to‘laydi",
+    "Shohruhning o‘zi, mol-mulki yetmasa aybli ota-onasi",
+    "ota-onasi va Shohruh teng ulushlarda to‘laydi"
+   ],
+   "c": 2,
+   "e": "14 yoshdan 18 yoshgacha bo‘lganlar yetkazgan zarar uchun umumiy asoslarda mustaqil javobgar bo‘ladi. Ularning mol-mulki yoki daromadi yetarli bo‘lmasa, zararni aybsizligini isbotlay olmagan ota-onasi to‘laydi.",
+   "asos": "FK 994-modda 1, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-21",
+   "tur": "test",
+   "q": "Umumiy qoidaga ko‘ra deliktlik layoqati qaysi yoshdan vujudga keladi?",
+   "o": [
+    "jinoyat huquqida 14 yosh, ma’muriy huquqda 18 yosh",
+    "jinoyat huquqida 16 yosh, ma’muriy huquqda 18 yosh",
+    "jinoyat huquqida 16 yosh, ma’muriy huquqda 16 yosh",
+    "jinoyat huquqida 14 yosh, ma’muriy huquqda 16 yosh"
+   ],
+   "c": 2,
+   "e": "Umumiy qoidaga ko‘ra jinoyat sodir etgunga qadar 16 yoshga to‘lgan aqli raso shaxslar jinoiy javobgar bo‘ladi, ma’muriy huquqbuzarlik sodir etgan paytda 16 yoshga to‘lgan shaxslar ma’muriy javobgarlikka tortiladi. Jinoyat kodeksi ayrim jinoyatlar uchun 14 yoki 18 yoshni alohida belgilaydi.",
+   "asos": "JK 17-modda 1-qism; MJtK 13-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-22",
+   "tur": "test",
+   "q": "Xudoyberdiyeva Sevara internet nashrida o‘zi haqida sha’nini kamsituvchi, haqiqatga to‘g‘ri kelmaydigan ma’lumot tarqatilgani uchun raddiya talab qilmoqda. Bu munosabatning obyekti qaysi?",
+   "o": [
+    "nashr sayti — intellektual faoliyat natijasi",
+    "maqola matni — mualliflik huquqi obyekti",
+    "nashrning reklama daromadi — mulkiy huquq",
+    "sha’n va qadr-qimmat — nomoddiy ne’mat"
+   ],
+   "c": 3,
+   "e": "Sha’n va qadr-qimmat shaxsiy nomulkiy ne’matlar bo‘lib, tortib olinmaydi va boshqa shaxsga berilmaydi. Raddiya talab qilish munosabatida ishtirokchilarning huquq va burchlari aynan shu ne’matni himoya qilishga qaratilgan.",
+   "asos": "FK 81-modda; FK 99-modda; FK 100-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-23",
+   "tur": "test",
+   "q": "Fuqarolik kodeksiga ko‘ra quyidagilardan qaysi biri ko‘chmas mulk jumlasiga kiradi?",
+   "o": [
+    "ro‘yxatdan o‘tgan yengil avtomobil",
+    "yerga ekilgan ko‘p yillik dov-daraxtlar",
+    "omborda turgan qurilish materiallari",
+    "bankdagi omonat va kompaniya aksiyalari"
+   ],
+   "c": 1,
+   "e": "Ko‘chmas mulk jumlasiga yer bilan uzviy bog‘langan va belgilangan maqsadiga nomutanosib zarar yetkazmagan holda joyini o‘zgartirish mumkin bo‘lmagan obyektlar, jumladan ko‘p yillik dov-daraxtlar kiradi.",
+   "asos": "FK 83-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-24",
+   "tur": "test",
+   "q": "Mirzayeva Ozoda do‘stiga bergan qarzini 2 yil talab qilmay, «hozircha so‘ramayman» dedi. Do‘sti «sen huquqingdan voz kechding, qarz bekor bo‘ldi» demoqda. Bu fikr to‘g‘rimi?",
+   "o": [
+    "noto‘g‘ri: huquqni amalga oshirmaslik uni bekor qilmaydi",
+    "to‘g‘ri: 2 yil foydalanilmagan huquq o‘z-o‘zidan tugaydi",
+    "to‘g‘ri: og‘zaki voz kechish qarzni kechish hisoblanadi",
+    "noto‘g‘ri: qarzdan kechish notarial shaklda bo‘lishi shart"
+   ],
+   "c": 0,
+   "e": "Subyektiv huquq imkoniyat bo‘lib, egasi undan o‘z xohishiga ko‘ra foydalanadi; huquqni amalga oshirishdan voz kechish, qonunda nazarda tutilgan hollardan tashqari, uni bekor qilmaydi. «Hozircha so‘ramayman» degan gap qarzdan kechish emas.",
+   "asos": "FK 9-modda 1, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-25",
+   "tur": "test",
+   "q": "Saidova Barnoning uyiga kirish yo‘lini qo‘shnisi to‘sib qo‘ydi. Barno avval to‘siqni olib tashlashni so‘radi, natija bo‘lmagach sudga da’vo arizasi berdi. Sudga murojaat subyektiv huquqning qaysi vakolati?",
+   "o": [
+    "o‘zgadan muayyan xulqni talab qilish vakolati",
+    "o‘z xatti-harakatini amalga oshirish vakolati",
+    "ne’matdan bevosita foydalanish vakolati",
+    "davlat himoyasiga murojaat qilish vakolati"
+   ],
+   "c": 3,
+   "e": "Burch ixtiyoriy bajarilmaganda davlatning vakolatli organiga murojaat qilish imkoniyati himoyaga murojaat qilish vakolatidir. Qo‘shnidan to‘siqni olib tashlashni so‘rash esa talab qilish vakolatining amalga oshirilishi edi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-26",
+   "tur": "test",
+   "q": "Qaysi holatda majburiy shaxsning burchi passiv (salbiy) shaklda namoyon bo‘ladi?",
+   "o": [
+    "muallif asarini uning ruxsatisiz nashr etmaslik",
+    "sotilgan tovarni xaridorga muddatida topshirish",
+    "ijara haqini har oyning 10-sanasigacha to‘lash",
+    "buyurtmachiga loyiha hujjatlarini taqdim etish"
+   ],
+   "c": 0,
+   "e": "Passiv burch muayyan harakatdan tiyilishni taqozo etadi, masalan, o‘zganing mutlaq huquqiga aralashmaslik. Topshirish, to‘lash va taqdim etish faol harakat sodir etishni talab qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-27",
+   "tur": "test",
+   "q": "Kuchli sel natijasida Yo‘ldosheva Malikaning sug‘urta qilingan omborini suv bosdi. Ushbu hodisa yuridik fakt sifatida irodaga bog‘liqligiga ko‘ra qaysi turga kiradi?",
+   "o": [
+    "inson harakatidan kelib chiqqan nisbiy voqea",
+    "huquqiy oqibatga qaratilgan yuridik akt",
+    "inson irodasiga bog‘liq bo‘lmagan mutlaq voqea",
+    "oqibat ko‘zlanmagan yuridik xatti-harakat"
+   ],
+   "c": 2,
+   "e": "Sel inson faoliyati bilan bog‘liq bo‘lmagan tabiiy hodisa, ya’ni mutlaq voqeadir. Qonun va sug‘urta shartnomasi shunday hodisaga tovon to‘lash burchini bog‘laydi.",
+   "asos": "FK 8-modda 2-qism 9-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-28",
+   "tur": "test",
+   "q": "Talaba Hasanov Diyorbek ko‘chada egasi noma’lum hamyon topib, ichki ishlar organiga xabar qildi va topshirdi; shu bilan qonunda belgilangan huquqlarga ega bo‘ldi. Hamyonni topib topshirish qaysi yuridik faktga kiradi?",
+   "o": [
+    "huquqqa muvofiq yuridik akt (bitim)",
+    "huquqqa muvofiq yuridik xatti-harakat",
+    "inson irodasiga bog‘liq bo‘lmagan voqea",
+    "huquqqa xilof bo‘lgan nojo‘ya harakat"
+   ],
+   "c": 1,
+   "e": "Yuridik xatti-harakat huquqiy oqibatga erishish maqsadida sodir etilmasa-da, qonun kuchi bilan oqibat keltirib chiqaradi. Topilmani topshirgan shaxsning xarajatlarni qoplash va mukofot olish huquqi uning xohishidan qat’i nazar qonundan kelib chiqadi.",
+   "asos": "FK 192-modda 3, 4-qism; FK 194-modda 1, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-29",
+   "tur": "test",
+   "q": "Ismoilova Shahnoza va Qurbonov Javlon masjidda nikoh o‘qitib, birga yashay boshladi, ammo nikohni FHDYo organida ro‘yxatdan o‘tkazmadi. Ular o‘rtasida er-xotinlik huquq va majburiyatlari vujudga kelganmi?",
+   "o": [
+    "yo‘q: diniy nikoh huquqiy ahamiyatga ega emas",
+    "ha: diniy marosim nikohning yetarli dalilidir",
+    "ha: birga yashash boshlangan kundan vujudga kelgan",
+    "yo‘q: ular sud nikohni tan olgach vujudga keladi"
+   ],
+   "c": 0,
+   "e": "Er-xotinlik huquq va majburiyatlari nikoh fuqarolik holati dalolatnomalarini qayd etish organlarida ro‘yxatga olingan paytdan vujudga keladi. Diniy rasm-rusumlarga binoan tuzilgan nikoh qonun huquqiy oqibat bog‘laydigan yuridik fakt emas.",
+   "asos": "Oila kodeksi 13-modda 2-qism; 18-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-30",
+   "tur": "test",
+   "q": "Mamatqulov Islom 1-iyulda kvartira sotib olish shartnomasini tuzib, pulni to‘ladi va kalitlarni oldi. Huquq 20-iyulda davlat ro‘yxatidan o‘tkazildi. Islomda kvartiraga mulk huquqi qachon vujudga kelgan?",
+   "o": [
+    "shartnoma imzolangan va pul to‘langan kuni",
+    "huquq davlat ro‘yxatidan o‘tkazilgan kuni",
+    "kvartira kalitlari topshirilgan kuni",
+    "xaridor kvartiraga ko‘chib kirgan kuni"
+   ],
+   "c": 1,
+   "e": "Davlat ro‘yxatidan o‘tkazilishi shart bo‘lgan mol-mulkka huquqlar, qonunda boshqacha tartib bo‘lmasa, ro‘yxatdan o‘tkazilgan paytdan vujudga keladi. Bu murakkab yuridik tarkib: shartnoma tuzish va ro‘yxatdan o‘tkazish qat’iy ketma-ketlikda bo‘lishi kerak.",
+   "asos": "FK 8-modda 3-qism; FK 84-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-31",
+   "tur": "test",
+   "q": "Tergovchi ayblanuvchi Sobirov Akmalga «aybsiz bo‘lsangiz, buni o‘zingiz hujjatlar bilan isbotlang» dedi. Bu talab qaysi qoidaga zid?",
+   "o": [
+    "huquqni bilish prezumpsiyasiga",
+    "aybdorlik prezumpsiyasiga",
+    "vijdonlilik prezumpsiyasiga",
+    "aybsizlik prezumpsiyasiga"
+   ],
+   "c": 3,
+   "e": "Aybsizlik prezumpsiyasiga ko‘ra gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas; aybni isbotlash yuki ayblov tarafida bo‘ladi.",
+   "asos": "Konstitutsiya 28-modda 1, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-32",
+   "tur": "test",
+   "q": "Usmonov Akbarning kvartirasidan suv oqib, pastdagi Rahimova Lobarning shifti buzildi. Lobar zararni undirish uchun sudga murojaat qildi. Akbarning aybi masalasida isbotlash yuki kimda?",
+   "o": [
+    "Lobar Akbarning aybli ekanini isbotlashi kerak",
+    "sud o‘z tashabbusi bilan aybni isbotlashi kerak",
+    "Akbar zarar o‘z aybi bilan yetkazilmaganini isbotlaydi",
+    "Lobar Akbar qasddan harakat qilganini isbotlaydi"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquqida zarar yetkazuvchining aybi taxmin qilinadi: u zarar o‘z aybi bilan yetkazilmaganini isbotlasagina to‘lashdan ozod qilinadi. Jabrlanuvchi zarar va uning sababiy bog‘lanishini isbotlaydi, aybni emas.",
+   "asos": "FK 985-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-33",
+   "tur": "test",
+   "q": "Aminova Mohira nikohdan ajratilganidan 245 kun o‘tib o‘g‘il tug‘di, bu davrda u yangi nikohga kirmagan. Sobiq eri bola undan emasligini aytmoqda. Bola qaysi qoidaga ko‘ra kimning nikohida tug‘ilgan hisoblanadi?",
+   "o": [
+    "nikohdan tashqari; otalik faqat sud tartibida belgilanadi",
+    "sobiq er bilan nikohda; aksi sudda isbotlanishi mumkin",
+    "nikohdan tashqari; otalik onaning arizasi bilan yoziladi",
+    "sobiq er bilan nikohda; aksini isbotlashga yo‘l qo‘yilmaydi"
+   ],
+   "c": 1,
+   "e": "Nikoh tugaganidan keyin 300 kun ichida tug‘ilgan bola nikohda tug‘ilgan hisoblanadi; bu otalik prezumpsiyasi bo‘lib, otasi deb yozilgan shaxs yozuv ustidan sud tartibida e’tiroz bildirishi mumkin.",
+   "asos": "Oila kodeksi 60-modda 2-qism; 63-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-34",
+   "tur": "test",
+   "q": "Sud oddiy sharoitda bedarak yo‘qolgan Karimov Jasurni vafot etgan deb e’lon qildi: qaror 10-martda chiqarilib, 12-aprelda qonuniy kuchga kirdi. Qaysi kun Jasurning o‘lgan kuni hisoblanadi?",
+   "o": [
+    "sud qarori chiqarilgan kun",
+    "u haqida oxirgi ma’lumot olingan kun",
+    "qaror qonuniy kuchga kirgan kun",
+    "bedarak yo‘qolgan deb topilgan kun"
+   ],
+   "c": 2,
+   "e": "Sudning vafot etgan deb e’lon qilish haqidagi qarori qonuniy kuchga kirgan kun shaxsning o‘lgan kuni hisoblanadi. Halokat kunini o‘lim kuni deb topish faqat o‘lim xavfi yoki baxtsiz hodisa bilan bog‘liq vaziyatlarda mumkin.",
+   "asos": "FK 36-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-35",
+   "tur": "test",
+   "q": "Huquqiy fiksiyani huquqiy prezumpsiyadan farqlovchi belgi qaysi?",
+   "o": [
+    "haqiqatga mos emasligi ma’lum holatni shartli tan oladi",
+    "ehtimoliy faktni aksi isbotlanmaguncha haqiqiy deb hisoblaydi",
+    "faqat jinoyat-protsessual munosabatlarda qo‘llaniladi",
+    "qonunda nazarda tutilmagan hollarda ham qo‘llanadi"
+   ],
+   "c": 0,
+   "e": "Prezumpsiya ehtimoliy haqiqatga tayanadi va aksini isbotlash mumkin, fiksiya esa ataylab haqiqatga zid qoidani o‘rnatadi. Fiksiyalar faqat qonunda bevosita nazarda tutilgan hollarda qo‘llanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-36",
+   "tur": "test",
+   "q": "Ergashev Ravshan vafot etganida xotini homilador edi, bola otasi vafotidan 4 oy keyin tirik tug‘ildi. Bola otasidan qonun bo‘yicha meros oladimi?",
+   "o": [
+    "olmaydi: meros ochilganda u hali tug‘ilmagan edi",
+    "olmaydi: homila faqat vasiyat bo‘yicha merosxo‘r bo‘ladi",
+    "oladi: onasi uning ulushiga rozilik bersa",
+    "oladi: u otasi hayotligida homila holida bo‘lgan"
+   ],
+   "c": 3,
+   "e": "Meros qoldiruvchining hayotligida homila holida bo‘lgan va meros ochilgandan keyin tirik tug‘ilgan bolalar vasiyat bo‘yicha ham, qonun bo‘yicha ham merosxo‘r bo‘lishi mumkin. Qonun shu yo‘l bilan hali tug‘ilmagan bolaning kelgusidagi mulkiy manfaatini himoya qiladi.",
+   "asos": "FK 1118-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-15-37",
+   "tur": "tf",
+   "q": "Huquq normasi kabi huquqiy munosabat ham shaxsan belgilanmagan noaniq doiradagi shaxslarga qaratiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Huquq normasi umumiy va mavhum qoida bo‘lib, noaniq doiradagi shaxslarga qaratiladi; huquqiy munosabat esa individuallashgan bo‘lib, unda ishtirokchilar aniq belgilanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-38",
+   "tur": "tf",
+   "q": "Emansipatsiya qilingan voyaga yetmagan yetkazgan zarar uchun uning ota-onasi javobgar bo‘lmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "To‘la muomalaga layoqatli deb e’lon qilingan voyaga yetmaganning majburiyatlari, shu jumladan u yetkazgan zarardan kelib chiqqan majburiyatlar bo‘yicha ota-ona, farzandlikka oluvchilar va homiy javob bermaydi.",
+   "asos": "FK 28-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-39",
+   "tur": "tf",
+   "q": "Jinoyat kodeksi ayrim jinoyatlar uchun javobgarlik yoshini umumiy yoshdan yuqori qilib belgilagan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Jinoyat kodeksida sanab o‘tilgan ayrim jinoyatlar uchun faqat jinoyat sodir etgunga qadar 18 yoshga to‘lgan shaxslar javobgar bo‘ladi; bu deliktlik layoqati har bir soha va hatto qilmish turi bo‘yicha alohida belgilanishini ko‘rsatadi.",
+   "asos": "JK 17-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-40",
+   "tur": "tf",
+   "q": "Muomalada bo‘lishiga yo‘l qo‘yilmaydigan fuqarolik huquqlari obyektlari turlari idoraviy hujjat bilan ham belgilanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Muomaladan chiqarilgan obyektlarning turlari qonunda to‘g‘ridan-to‘g‘ri ko‘rsatilgan bo‘lishi kerak; muomalada bo‘lishi cheklangan obyektlar turlari esa qonunda ko‘rsatilgan tartibda belgilanadi.",
+   "asos": "FK 82-modda 2, 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-41",
+   "tur": "tf",
+   "q": "Fuqaroning vafoti ayni vaqtda bir huquqiy munosabatni vujudga keltiruvchi, boshqasini bekor qiluvchi yuridik fakt bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fuqaroning o‘limi bilan meros ochiladi, ya’ni meros munosabati vujudga keladi; ayni vaqtda u er-xotin o‘rtasidagi nikohni tugatadi.",
+   "asos": "FK 1116-modda 1-qism; Oila kodeksi 37-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-42",
+   "tur": "yoz",
+   "q": "Huquqiy munosabatning yagona obyekti majburiy shaxsning xulq-atvori, deb hisoblovchi nazariya qanday ataladi? (bitta so‘z: ___ nazariya)",
+   "w": "monistik",
+   "len": 8,
+   "e": "Monistik qarashga ko‘ra huquq normasi ashyoga emas, faqat xulq-atvorga ta’sir qila olgani uchun har qanday munosabatning obyekti majburiy shaxsning harakati yoki harakatsizligidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-43",
+   "tur": "yoz",
+   "q": "Huquqiy munosabat vujudga kelishi uchun zarur bo‘lgan bir necha yuridik faktning majmui qanday ataladi? (bitta so‘z: yuridik ___)",
+   "w": "tarkib",
+   "len": 6,
+   "e": "Bitta fakt yetarli bo‘lmagan hollarda munosabat bir necha faktning majmui bilan vujudga keladi; bunday majmu yuridik (fakt) tarkib deb ataladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-44",
+   "tur": "yoz",
+   "q": "Shaxsning o‘zi sodir etgan huquqbuzarlik uchun yuridik javobgarlikni zimmasiga ola bilish qobiliyati qanday ataladi? (bitta so‘z: ___ layoqati)",
+   "w": "deliktlik",
+   "len": 9,
+   "e": "Deliktlik layoqati huquq subyektligining unsuri bo‘lib, yosh va aqliy holat bilan belgilanadi; uning chegaralari har bir huquq sohasida mustaqil o‘rnatiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-45",
+   "tur": "yoz",
+   "q": "Bir ishtirokchining subyektiv huquqiga ikkinchisining yuridik burchi muqobil bo‘lishi, ya’ni huquq va burchning o‘zaro muvofiqligi qanday ataladi? (bitta so‘z)",
+   "w": "korrelyatsiya",
+   "len": 13,
+   "e": "Huquq va burchning o‘zaro muvofiqligi huquqiy munosabatning o‘zak belgisi: vakolatli shaxsning har bir huquqiga majburiy shaxsning tegishli burchi mos keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-46",
+   "tur": "sl",
+   "q": "Umumiy qoidaga ko‘ra fuqaroning qayerdaligi haqida yashash joyida kamida necha yil ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bu muddat umumiy qoida bo‘lib, yashash joyida fuqaroning qayerdaligi haqida ma’lumot bo‘lmagan davrdan hisoblanadi; o‘lim xavfi tug‘dirgan vaziyatlar va harbiy harakatlar uchun qonun alohida muddatlar belgilaydi.",
+   "asos": "FK 36-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-47",
+   "tur": "sl",
+   "q": "Biridan keyin boshqasi meros olishga haqli bo‘lgan shaxslar necha soat ichida vafot etgan bo‘lsa, ular bir vaqtda vafot etgan deb hisoblanadi?",
+   "v": 24,
+   "mn": 1,
+   "mx": 72,
+   "tol": 0,
+   "e": "Bunday shaxslar 1 kalendar sutka ichida vafot etgan bo‘lsa, bir vaqtda vafot etgan deb hisoblanadi, meros ularning har biridan keyin alohida ochiladi va har birining merosxo‘rlari chaqiriladi.",
+   "asos": "FK 1116-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-48",
+   "tur": "sl",
+   "q": "Harbiy harakatlar munosabati bilan bedarak yo‘qolgan fuqaro harbiy harakatlar tamom bo‘lgan kundan e’tiboran kamida necha yil o‘tgach sud tomonidan vafot etgan deb e’lon qilinishi mumkin?",
+   "v": 2,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Harbiy harakatlar bilan bog‘liq holatlar uchun qonun alohida muddat belgilaydi, u harbiy harakatlar tamom bo‘lgan kundan hisoblanadi.",
+   "asos": "FK 36-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-49",
+   "tur": "tr",
+   "q": "Oddiy sharoitda yo‘qolgan fuqaro bilan bog‘liq huquqiy holatlarni vaqt tartibida joylashtiring.",
+   "o": [
+    "yashash joyida fuqaro haqida oxirgi ma’lumot olinadi",
+    "sud uni bedarak yo‘qolgan deb topadi",
+    "sud uni vafot etgan deb e’lon qiladi",
+    "vafot etgan deb e’lon qilish haqidagi qaror kuchga kiradi",
+    "fuqaro qaytib keladi va sud qarorni bekor qiladi"
+   ],
+   "e": "Avval fuqaro haqidagi ma’lumotlar to‘xtaydi, so‘ng sud uni bedarak yo‘qolgan deb topadi va keyinroq vafot etgan deb e’lon qiladi; qaror qonuniy kuchga kirgach o‘z oqibatlarini keltirib chiqaradi, fuqaro qaytib kelsa, sud qarorni bekor qiladi.",
+   "asos": "FK 33-modda 1-qism; FK 36-modda 1, 3-qism; FK 37-modda 1-qism; FK 1116-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-50",
+   "tur": "tr",
+   "q": "Yuridik shaxs huquq subyektligining vujudga kelishi va tugashi bilan bog‘liq bosqichlarni tartib bilan joylashtiring.",
+   "o": [
+    "muassislar ta’sis hujjatlarini tasdiqlaydi",
+    "yuridik shaxs davlat ro‘yxatidan o‘tkaziladi",
+    "yuridik shaxs litsenziya olib, litsenziyalanadigan faoliyatni boshlaydi",
+    "yuridik shaxsni tugatish to‘g‘risida qaror qabul qilinadi",
+    "tugatish yakunlanadi va huquq layoqati tugaydi"
+   ],
+   "e": "Yuridik shaxsning huquq subyektligi ta’sis hujjatlari va davlat ro‘yxatidan o‘tkazish bilan shakllanadi, ayrim faoliyat turlari uchun esa qo‘shimcha ruxsatnoma kerak bo‘ladi. Tugatish to‘g‘risidagi qarordan keyin tugatish jarayoni boshlanadi, u yakunlanganda huquq layoqati ham tugaydi.",
+   "asos": "FK 41-modda 2, 4-qism; FK 44-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "dhn1-15-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Yusupova Madina «Sport Life» MChJ fitnes klubi bilan 12 oylik a’zolik shartnomasini imzolab, 3,6 mln so‘m to‘ladi. Shartnomaga ko‘ra klub haftasiga 3 marta trenajyor zali va murabbiy xizmatini ko‘rsatishi, Madina esa klubning ichki tartib qoidalariga rioya etishi kerak. 2 oy o‘tgach klub ma’muri Madinaga «bu shunchaki a’zolik kartasi, oramizda hech qanday huquqiy munosabat yo‘q» deb aytdi va murabbiy mashg‘ulotlarini to‘xtatdi. Madina shartnoma nusxasi va to‘lov chekini saqlab qo‘ygan. Klub ma’muri shartnomani notarial tasdiqlanmaganini ham ro‘kach qilmoqda.",
+   "savollar": [
+    "Madina va klub o‘rtasida huquqiy munosabat vujudga kelganmi, uning subyektlari, obyekti va mazmuni qanday?",
+    "Munosabatni qaysi yuridik fakt vujudga keltirgan va u qaysi turga kiradi?",
+    "Ma’murning notarial tasdiq yo‘qligi haqidagi e’tirozi asoslimi?"
+   ],
+   "irac": {
+    "muammo": "Fitnes klub bilan tuzilgan a’zolik shartnomasi huquqiy munosabatni vujudga keltiradimi va klub o‘z burchini bajarishdan bosh tortishga haqlimi?",
+    "norma": "Fuqarolik kodeksining 8-moddasi 2-qismi 1-bandiga ko‘ra fuqarolik huquq va burchlari shartnomalar va boshqa bitimlardan vujudga keladi. 81-moddaga ko‘ra ishlar va xizmatlar fuqarolik huquqlarining obyektlari hisoblanadi. 110-moddaning 2-qismiga ko‘ra bitimni notarial tasdiqlash qonunda ko‘rsatilgan hollarda yoki taraflardan birining talabi bo‘yicha shart.",
+    "tahlil": "Subyektlar — jismoniy shaxs Madina va yuridik shaxs «Sport Life» MChJ. Obyekt — trenajyor zali va murabbiy xizmati, ya’ni xizmat. Mazmun — Madinaning xizmatni talab qilish huquqi va tartib qoidalarga rioya qilish burchi, klubning xizmat ko‘rsatish burchi va haq olish huquqi. Munosabatni shartnoma tuzish, ya’ni huquqiy oqibatga qaratilgan yuridik akt vujudga keltirgan. U nisbiy, murakkab, davom etuvchi va tartibga soluvchi munosabatdir. Bunday shartnoma uchun qonun notarial tasdiqni talab qilmaydi, yozma shartnoma va to‘lov cheki uning mavjudligini tasdiqlaydi.",
+    "xulosa": "Huquqiy munosabat vujudga kelgan, klubning xizmatni to‘xtatishi burchni bajarmaslik hisoblanadi. Notarial tasdiq yo‘qligi haqidagi e’tiroz asossiz, Madina xizmatni davom ettirish yoki to‘lovni qaytarishni talab qilishga haqli."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo",
+     "mezon": "Huquqiy munosabat mavjudligi masalasini aniq qo‘yadi",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "FK 8-moddasi 2-qismi 1-bandi va 81-moddasini to‘g‘ri keltiradi",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Subyekt, obyekt, mazmun, yuridik fakt va munosabat turini to‘g‘ri aniqlaydi, notarial tasdiq e’tirozini baholaydi",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "Har bir savolga aniq javob beradi",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 8-modda 2-qism 1-band; FK 81-modda; FK 110-modda 2-qism"
+  },
+  {
+   "id": "dhn1-15-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Usmonov Bahrom 2020-yil sentabrida ishlash uchun boshqa shaharga ketib, darak topmadi; u haqda hech qanday o‘lim xavfi yoki baxtsiz hodisa ma’lumoti yo‘q edi. Sud 2024-yilda uni vafot etgan deb e’lon qildi, qaror 15-mayda qonuniy kuchga kirdi. Merosni qabul qilgan o‘g‘li Ulug‘bek otasining hovli uyini singlisi Dildoraga hadya qildi, avtomobilini esa qo‘shnisi Rasulov Anvarga 120 mln so‘mga sotdi. Anvar Bahromning tirikligini bilmagan, 80 mln so‘mni to‘lagan, qolganini 2026-yil dekabrgacha to‘lashi kerak edi. 2026-yil oktyabrida Bahrom qaytib keldi. Dildora «uy menga qonuniy hadya qilingan» deb uni qaytarishdan bosh tortmoqda.",
+   "savollar": [
+    "Bahrom huquqiy holatini tiklash uchun qanday yo‘l tutishi kerak?",
+    "Bahrom hovli uyni Dildoradan qaytarib olishga haqlimi va qaysi muddatda?",
+    "Avtomobil bo‘yicha Bahrom qanday huquqqa ega?"
+   ],
+   "irac": {
+    "muammo": "Vafot etgan deb e’lon qilingan fuqaro qaytib kelganda u merosxo‘rlar boshqa shaxslarga bepul va haq evaziga bergan mol-mulkini qay darajada qaytarib olishi mumkin?",
+    "norma": "FK 37-moddasining 1-qismiga ko‘ra vafot etgan deb e’lon qilingan fuqaro qaytib kelsa, sud qarorni bekor qiladi. 2-qismga ko‘ra u qaror bekor qilinganidan keyin 3 yil mobaynida har qanday shaxsdan unga bepul o‘tgan mavjud mol-mulkni qaytarishni sud orqali talab qilishga haqli (sud qarorlarini ijro etish tartibida sotilgan mol-mulk va insofli egallovchidagi pul bundan mustasno). 3-qismga ko‘ra mol-mulk uchinchi shaxsga sotilib, xarid narxi to‘liq to‘lanmagan bo‘lsa, to‘lanmagan summani talab qilish huquqi qaytgan fuqaroga o‘tadi. 4-qismga ko‘ra mol-mulkni haq evaziga olgan shaxs fuqaroning tirikligini bila turib olgani isbotlansa, uni qaytarishi shart.",
+    "tahlil": "Bahrom avval sudga murojaat qilib, vafot etgan deb e’lon qilish haqidagi qarorni bekor qildirishi kerak; shundan keyin uning huquq va burchlari tiklanadi. Hovli uy Dildoraga hadya, ya’ni bepul o‘tgan va mavjud, shu sababli uning «qonuniy hadya» haqidagi e’tirozi to‘siq emas: Bahrom qaror bekor qilinganidan keyin 3 yil ichida uyni qaytarishni talab qila oladi. Avtomobil Anvarga haq evaziga sotilgan va Anvar Bahromning tirikligini bilmagan, shuning uchun avtomobilni qaytarish talab qilinmaydi. Ammo 40 mln so‘m hali to‘lanmagan, bu summani talab qilish huquqi Bahromga o‘tadi.",
+    "xulosa": "1) Bahrom vafot etgan deb e’lon qilish haqidagi qarorni sud orqali bekor qildirishi kerak. 2) Uyni Dildoradan qaror bekor qilinganidan keyin 3 yil ichida sud orqali qaytarib olishga haqli. 3) Avtomobilni qaytarib ololmaydi, ammo Anvardan to‘lanmagan 40 mln so‘mni talab qilish huquqiga ega."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo",
+     "mezon": "Bepul va haq evaziga o‘tgan mol-mulk masalalarini ajratadi",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "FK 37-moddasining 1–4-qismlarini to‘g‘ri keltiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Hadya va sotuvni, Anvarning insofliligini va to‘lanmagan summani alohida baholaydi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "3 savolga aniq javob beradi, 40 mln so‘mni to‘g‘ri hisoblaydi",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 36-modda 1, 4-qism; FK 37-modda 1–4-qism"
+  },
+  {
+   "id": "dhn1-15-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Farg‘onalik 15 yoshli Rahmatullayev Abbos yozgi ta’tilda otasining yozma roziligi bilan kitob do‘konida sotuvchi yordamchisi bo‘lib ishlab, 3 mln so‘m ish haqi oldi. Bu pulni u ota-onasiga aytmasdan bankda o‘z nomiga ochilgan omonat hisobvarag‘iga qo‘ydi. Otasi omonat shartnomasi uning roziligisiz tuzilgani uchun haqiqiy emas deb hisoblaydi va pulni bankdan qaytarib olmoqchi. Oradan 1 hafta o‘tib Abbos hovlida to‘p o‘ynayotib, ehtiyotsizlik bilan qo‘shnisi Ahmedova Zulfiyaning 2,5 mln so‘mlik deraza oynasini sindirdi. Abbosning omonatdagi puldan boshqa mol-mulki yo‘q. Zulfiya zararni Abbosning ota-onasidan undirmoqchi, ota-onasi esa «u hali 16 yoshga to‘lmagan, hech kim javob bermaydi» deyishmoqda.",
+   "savollar": [
+    "Omonat shartnomasi haqiqiymi va otaning pulni qaytarib olish niyati asoslimi?",
+    "Zulfiyaga yetkazilgan zarar uchun kim va qanday tartibda javobgar?",
+    "Ota-onaning «16 yoshga to‘lmagan, hech kim javob bermaydi» degan fikri to‘g‘rimi?"
+   ],
+   "dastlabki_xulosa": "Omonat shartnomasi haqiqiy, chunki Abbos o‘z ish haqini mustaqil tasarruf etishga va uni omonatga qo‘yishga haqli; zarar uchun Abbosning o‘zi javob beradi, ota-ona faqat uning mol-mulki yetmasa va aybsizligini isbotlay olmasa javob beradi; 16 yosh ma’muriy va jinoiy javobgarlikning umumiy yoshi bo‘lib, fuqarolik-huquqiy javobgarlikka tatbiq etilmaydi.",
+   "irac": {
+    "muammo": "15 yoshli shaxs o‘z ish haqini ota-ona roziligisiz bankka omonatga qo‘yishi haqiqiymi va u ehtiyotsizlik bilan yetkazgan zarar uchun fuqarolik-huquqiy javobgarlik kimga yuklanadi?",
+    "norma": "FK 27-moddasining 2-qismiga ko‘ra 14 yoshdan 18 yoshgacha bo‘lganlar ota-ona roziligisiz o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etishga (1-band) hamda qonunga muvofiq kredit muassasalariga omonatlar qo‘yish va ularni tasarruf etishga (3-band) haqli; 3-qismga ko‘ra ular o‘zlari yetkazgan zarar uchun Kodeksga muvofiq javobgar bo‘ladi. FK 994-moddasining 1-qismiga ko‘ra bunday voyaga yetmaganlar zarar uchun umumiy asoslarda mustaqil javobgar; 2-qismga ko‘ra ularning mol-mulki yoki daromadi yetarli bo‘lmasa, zararning to‘liq yoki yetishmagan qismini aybsizligini isbotlay olmagan ota-onasi to‘laydi. FK 985-moddasining 1-qismiga ko‘ra zarar to‘liq hajmda qoplanadi. MJtK 13-moddasi ma’muriy javobgarlik yoshini 16 yosh deb belgilaydi.",
+    "tahlil": "Omonatga qo‘yilgan pul Abbosning ota-ona roziligi bilan ishlab topgan ish haqi; uni tasarruf etish va omonatga qo‘yish uchun ota-ona roziligi talab qilinmaydi, shuning uchun shartnoma haqiqiy va ota pulni o‘z xohishicha qaytarib ololmaydi. Deraza ehtiyotsizlik bilan sindirilgan, ya’ni aybli huquqqa xilof harakat zarar munosabatini vujudga keltirgan. Abbos 14 yoshdan katta, demak u umumiy asoslarda o‘zi javobgar. Omonatdagi 3 mln so‘m 2,5 mln so‘mlik zararni to‘liq qoplashga yetadi, shuning uchun ota-onaning qo‘shimcha javobgarligi vujudga kelmaydi va Zulfiyaning talabi Abbosga qaratilishi kerak. 16 yosh ma’muriy va umumiy jinoiy javobgarlik yoshi, fuqarolik-huquqiy deliktlik layoqati esa 14 yoshdan mustaqil javobgarlik ko‘rinishida boshlanadi.",
+    "xulosa": "1) Omonat shartnomasi haqiqiy, otaning niyati asossiz. 2) Zararni Abbos omonatidagi mablag‘ hisobidan to‘liq to‘laydi; uning mol-mulki yetmaganda edi, yetishmagan qismini aybsizligini isbotlay olmagan ota-onasi to‘lardi. 3) Ota-onaning fikri noto‘g‘ri: deliktlik layoqati har bir sohada alohida belgilanadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa",
+     "mezon": "Har 3 masala bo‘yicha qisqa pozitsiyani bildiradi",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo",
+     "mezon": "Omonat shartnomasining haqiqiyligi va zarar uchun javobgarlikni alohida masala sifatida ajratadi",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma",
+     "mezon": "FK 27, 994, 985-moddalari va MJtK 13-moddasini to‘g‘ri keltiradi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil",
+     "mezon": "Ish haqi va omonatni tasarruf etishni, omonat zararni qoplashga yetishini va ota-onaning qo‘shimcha javobgarligi shartlarini baholaydi, sohalar bo‘yicha yoshni farqlaydi",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa",
+     "mezon": "Dastlabki xulosani tasdiqlab, har bir savolga aniq javob beradi",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 27-modda 2-qism 1, 3-band, 3-qism; FK 985-modda 1-qism; FK 994-modda 1, 2-qism; MJtK 13-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "id": "dhn1-15-kt01",
+   "atama": "huquqiy munosabat",
+   "tarif": "Huquq normasi asosida vujudga keladigan, ishtirokchilari subyektiv huquq va yuridik burchlar bilan bog‘langan, davlat qo‘riqlaydigan individuallashgan ijtimoiy munosabat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt02",
+   "atama": "huquqiy munosabat tarkibi",
+   "tarif": "Huquqiy munosabatning zaruriy unsurlari: subyektlar, obyekt va mazmun (subyektiv huquq va yuridik burchlar).",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt03",
+   "atama": "huquq subyektligi",
+   "tarif": "Shaxsning huquqiy munosabat ishtirokchisi bo‘la olish qobiliyati; huquq layoqati, muomala layoqati va deliktlik layoqatini qamraydi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt04",
+   "atama": "huquq layoqati",
+   "tarif": "Fuqarolik huquq va burchlariga ega bo‘lish layoqati; yoshi va sog‘lig‘idan qat’i nazar barcha fuqarolarga tegishli, tug‘ilgan paytdan vujudga kelib, vafot bilan tugaydi.",
+   "asos": "FK 17-modda"
+  },
+  {
+   "id": "dhn1-15-kt05",
+   "atama": "muomala layoqati",
+   "tarif": "Fuqaroning o‘z harakatlari bilan huquqlarga ega bo‘lish va ularni amalga oshirish, o‘zi uchun burchlarni vujudga keltirish va bajarish layoqati; to‘la hajmda 18 yoshda vujudga keladi.",
+   "asos": "FK 22-modda 1-qism"
+  },
+  {
+   "id": "dhn1-15-kt06",
+   "atama": "deliktlik layoqati",
+   "tarif": "Shaxsning o‘zi sodir etgan huquqbuzarlik uchun yuridik javobgarlikni zimmasiga ola bilish qobiliyati; yoshi har bir huquq sohasida alohida belgilanadi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt07",
+   "atama": "emansipatsiya",
+   "tarif": "Mehnat shartnomasi bo‘yicha ishlayotgan yoki tadbirkorlik bilan shug‘ullanayotgan 16 yoshga to‘lgan voyaga yetmaganni to‘la muomalaga layoqatli deb e’lon qilish.",
+   "asos": "FK 28-modda 1, 2-qism"
+  },
+  {
+   "id": "dhn1-15-kt08",
+   "atama": "yuridik shaxsning huquq layoqati",
+   "tarif": "Ta’sis hujjatlarida nazarda tutilgan faoliyat maqsadlariga muvofiq huquq layoqati; tuzilgan paytdan vujudga kelib, tugatish yakunlangach tugaydi.",
+   "asos": "FK 41-modda 1, 2-qism"
+  },
+  {
+   "id": "dhn1-15-kt09",
+   "atama": "mutlaq huquqiy munosabat",
+   "tarif": "Faqat vakolatli shaxs aniq bo‘lgan, majburiy tomonni uning huquqini buzmaslik burchi yuklangan noaniq doiradagi shaxslar tashkil etuvchi munosabat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt10",
+   "atama": "nisbiy huquqiy munosabat",
+   "tarif": "Ikkala tomon ham nomma-nom aniq belgilangan, vakolatli shaxs huquqini faqat muayyan majburiy shaxsdan talab qila oladigan munosabat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt11",
+   "atama": "muhofaza qiluvchi huquqiy munosabat",
+   "tarif": "Huquqbuzarlik natijasida vujudga keladigan va yuridik javobgarlikni amalga oshirishga xizmat qiladigan munosabat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt12",
+   "atama": "huquqiy munosabat obyekti",
+   "tarif": "Subyektlarning huquq va burchlari qaratilgan ne’mat yoki natija: ashyolar, ishlar va xizmatlar, intellektual faoliyat natijalari, nomoddiy ne’matlar.",
+   "asos": "FK 81-modda"
+  },
+  {
+   "id": "dhn1-15-kt13",
+   "atama": "subyektiv huquq",
+   "tarif": "Vakolatli shaxsning huquq normasi bilan kafolatlangan va majburiy shaxsning burchi bilan ta’minlangan mumkin bo‘lgan xulq-atvor o‘lchovi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt14",
+   "atama": "yuridik burch",
+   "tarif": "Majburiy shaxsning vakolatli shaxs manfaati yo‘lida huquq normasi bilan belgilangan zarur xulq-atvor o‘lchovi; faol yoki passiv bo‘ladi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt15",
+   "atama": "yuridik fakt",
+   "tarif": "Qonunchilik huquqiy munosabatning vujudga kelishi, o‘zgarishi yoki bekor bo‘lishini bog‘laydigan aniq hayotiy holat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt16",
+   "atama": "voqea",
+   "tarif": "Inson irodasiga bog‘liq bo‘lmagan holda ro‘y beradigan, ammo huquqiy oqibat keltirib chiqaradigan hodisa: tug‘ilish, vafot, tabiiy ofat.",
+   "asos": "FK 8-modda 2-qism 9-band"
+  },
+  {
+   "id": "dhn1-15-kt17",
+   "atama": "yuridik akt",
+   "tarif": "Aynan huquqiy oqibatga erishish maqsadida sodir etiladigan huquqqa muvofiq harakat: bitim, ariza, davlat organining individual hujjati.",
+   "asos": "FK 101-modda"
+  },
+  {
+   "id": "dhn1-15-kt18",
+   "atama": "yuridik tarkib",
+   "tarif": "Huquqiy munosabat vujudga kelishi, o‘zgarishi yoki bekor bo‘lishi uchun zarur bo‘lgan bir necha yuridik faktning majmui.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-15-kt19",
+   "atama": "huquqiy prezumpsiya",
+   "tarif": "Qonunda mustahkamlangan, aksi isbotlanmaguncha haqiqiy deb hisoblanadigan taxmin; masalan, aybsizlik prezumpsiyasi.",
+   "asos": "Konstitutsiya 28-modda 1-qism"
+  },
+  {
+   "id": "dhn1-15-kt20",
+   "atama": "huquqiy fiksiya",
+   "tarif": "Haqiqatda mavjud bo‘lmagan holatni qonun kuchi bilan mavjud deb tan olish; masalan, bedarak yo‘qolgan fuqaroni vafot etgan deb e’lon qilish.",
+   "asos": "FK 36-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "dhn1-15-s1",
+   "vaziyat": "Baliqchi Haydarov Elyor qayiqda Aydarko‘lga chiqqan kuni kuchli bo‘ron bo‘ldi, qayiq siniqlari qirg‘oqqa chiqib qoldi, Elyorning o‘zi topilmadi. 7 oy davomida u haqda hech qanday ma’lumot bo‘lmadi. Xotini uni vafot etgan deb e’lon qilishni so‘rab sudga murojaat qildi. Qarindoshlaridan biri «hali yetarli vaqt o‘tmagan, bunday qaror chiqarib bo‘lmaydi» deb e’tiroz bildirdi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Arizani qanoatlantirib, Elyorni vafot etgan deb e’lon qilaman",
+    "Arizani rad etaman, chunki umumiy qoidadagi muddat hali o‘tmagan",
+    "Elyorni avval bedarak yo‘qolgan deb topaman, vafot etgan deb e’lon qilishni keyin ko‘raman"
+   ],
+   "c": 0,
+   "izoh": "Fuqaro o‘lim xavfi yoki baxtsiz hodisa bilan bog‘liq vaziyatda bedarak yo‘qolib, u haqida 6 oy ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin. Bunday holda sud taxmin qilingan halokat kunini o‘lgan kuni deb topishi mumkin.",
+   "asos": "FK 36-modda 1, 3-qism"
+  },
+  {
+   "id": "dhn1-15-s2",
+   "vaziyat": "Nazarova Gulbahor familiyasini turmush o‘rtog‘ining familiyasiga o‘zgartirib, yangi pasport oldi va qarzdoriga xabar yubordi. Qarzdor sudda «men qarzni Nazarovaga berishim kerak edi, endi bunday shaxs yo‘q, qarz bekor bo‘ldi» deb ta’kidlamoqda. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Da’voni rad etaman: shartnomada ko‘rsatilgan kreditor nomi endi hech qayerda mavjud emas",
+    "Da’voni rad etaman: Gulbahor avval shartnomaga yangi familiyasini kiritishi shart edi",
+    "Qarzni undiraman: ismni o‘zgartirish avvalgi ism bilan olingan huquqlarni bekor qilmaydi"
+   ],
+   "c": 2,
+   "izoh": "Fuqaroning o‘z ismini o‘zgartirishi avvalgi ismi bilan olgan huquq va burchlarini bekor qilish yoki o‘zgartirish uchun asos bo‘lmaydi. Gulbahor qarzdorni xabardor qilish burchini bajargan.",
+   "asos": "FK 19-modda 3, 4-qism"
+  },
+  {
+   "id": "dhn1-15-s3",
+   "vaziyat": "Normatov Jamshid va Ergasheva Nargiza kafe ochish uchun MChJ tuzishga qaror qilib, ta’sis hujjatlarini qonunga muvofiq rasmiylashtirdi. Ro‘yxatdan o‘tkazuvchi organ «tumanda kafelar yetarli, yangisini ochish maqsadga muvofiq emas» degan vaj bilan ro‘yxatdan o‘tkazishni rad etdi. Ta’sischilar sudga shikoyat qildi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Shikoyatni rad etaman: ro‘yxatdan o‘tkazuvchi organ hududdagi iqtisodiy vaziyatni baholashga haqli",
+    "Rad etishni noqonuniy deb topaman: maqsadga muvofiq emaslik vaji bilan rad etishga yo‘l qo‘yilmaydi",
+    "Shikoyatni rad etaman: yuridik shaxs hali tuzilmagani uchun sudga murojaat qila olmaydi"
+   ],
+   "c": 1,
+   "izoh": "Yuridik shaxsni tashkil etish maqsadga muvofiq emas degan vaj bilan uni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi, rad etish ustidan sudga shikoyat qilinishi mumkin.",
+   "asos": "FK 44-modda 2, 3-qism"
+  },
+  {
+   "id": "dhn1-15-s4",
+   "vaziyat": "Ayblanuvchi Qurbonov Nodirbek tergovda o‘g‘rilikni bo‘yniga oldi, ammo sudda iqroridan qaytdi. Ishda uning iqroridan boshqa dalil yo‘q: guvohlar uni ko‘rmagan, o‘g‘irlangan narsa topilmagan. Prokuror tergovdagi iqror yetarli deb hisoblaydi. Siz sudya sifatida qanday qaror qabul qilasiz?",
+   "variantlar": [
+    "Ayblov hukmi chiqaraman: tergovdagi iqror ixtiyoriy berilgan va bayonnomaga kiritilgan",
+    "Ayblov hukmi chiqaraman: iqrordan qaytish o‘z-o‘zidan himoya usuli hisoblanadi",
+    "Oqlov hukmi chiqaraman: iqror yagona dalil bo‘lsa, shaxs aybdor deb topilmaydi"
+   ],
+   "c": 2,
+   "izoh": "Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas. Iqrordan boshqa dalil bo‘lmagani sababli aybdorlikka oid shubhalarni bartaraf etish imkoniyati tugagan.",
+   "asos": "Konstitutsiya 28-modda 2, 5-qism"
+  },
+  {
+   "id": "dhn1-15-s5",
+   "vaziyat": "Toshmatova Dilfuza nikohdan ajralganidan 2 oy o‘tib yangi nikohga kirdi va oradan 5 oy o‘tib qiz tug‘di. Sobiq eri Salimov Bobur bola undan ekanini ta’kidlab, FHDYo organi otalikni yangi erga yozganini nizolamoqda. Siz sudya sifatida qanday yo‘l tutasiz?",
+   "variantlar": [
+    "Da’voni ko‘rmasdan rad etaman: bola yangi nikohda tug‘ilgan, bu qoidaning aksini isbotlab bo‘lmaydi",
+    "Ishni mazmunan ko‘raman: bola yangi nikohda tug‘ilgan hisoblanadi, ammo Bobur buni nizolashi mumkin",
+    "Otalikni Boburga yozdiraman: bola avvalgi nikoh tugaganidan keyin ko‘p o‘tmay tug‘ilgani yetarli"
+   ],
+   "c": 1,
+   "izoh": "Ayol avvalgi nikoh tugaganidan keyin qonunda belgilangan muddat ichida yangi nikohga kirgan va shu muddatda bola tug‘ilgan bo‘lsa, bola yangi nikohda tug‘ilgan hisoblanadi. Bu qoida rad etiladigan bo‘lib, sobiq er yoki uning ota-onasi bolaning kelib chiqishi yuzasidan nizolashishga haqli.",
+   "asos": "Oila kodeksi 60-modda 3-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "dhn1-15-m1",
+   "topshiriq": "Hayotiy holatni yuridik faktning turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "zilzila natijasida uyning vayron bo‘lishi",
+     "mutlaq voqea"
+    ],
+    [
+     "ijara shartnomasini imzolash",
+     "yuridik akt"
+    ],
+    [
+     "ilmiy maqolani yozib tugatish",
+     "yuridik xatti-harakat"
+    ],
+    [
+     "o‘zganing mulkini qasddan shikastlash",
+     "huquqbuzarlik"
+    ]
+   ],
+   "asos": "FK 8-modda 2-qism"
+  },
+  {
+   "id": "dhn1-15-m2",
+   "topshiriq": "Huquqiy munosabatni uning obyekti turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "kvartirani sotish shartnomasi",
+     "ashyo — ko‘chmas mol-mulk"
+    ],
+    [
+     "stomatologik davolash shartnomasi",
+     "xizmat"
+    ],
+    [
+     "garaj qurish pudrat shartnomasi",
+     "ishning moddiylashgan natijasi"
+    ],
+    [
+     "shaxsiy hayot sirini oshkor qilmaslik talabi",
+     "nomoddiy ne’mat"
+    ],
+    [
+     "patent bilan qo‘riqlanadigan ixtiroga litsenziya",
+     "intellektual faoliyat natijasi"
+    ]
+   ],
+   "asos": "FK 81-modda; FK 83-modda 2-qism; FK 99-modda"
+  },
+  {
+   "id": "dhn1-15-m3",
+   "topshiriq": "Fuqaroning holatini uning bitim tuzish imkoniyati bilan moslashtiring.",
+   "juftlar": [
+    [
+     "5 yoshli bola",
+     "bitimlarni uning nomidan qonuniy vakillari tuzadi"
+    ],
+    [
+     "11 yoshli bola",
+     "mayda maishiy bitimlarni mustaqil tuzadi"
+    ],
+    [
+     "15 yoshli o‘smir",
+     "ko‘p bitimlarni ota-ona yozma roziligi bilan tuzadi"
+    ],
+    [
+     "muomala layoqati cheklangan fuqaro",
+     "mayda maishiy bitimdan boshqasini homiy roziligi bilan tuzadi"
+    ],
+    [
+     "muomalaga layoqatsiz deb topilgan fuqaro",
+     "bitimlarni uning nomidan vasiy tuzadi"
+    ]
+   ],
+   "asos": "FK 27-modda 1-qism; FK 29-modda 1, 2-qism; FK 30-modda 2-qism; FK 31-modda 1-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "dhn1-15-b1",
+   "matn": "Barcha fuqarolarning fuqarolik huquq va burchlariga ega bo‘lish layoqati (huquq layoqati) ___ ravishda e’tirof etiladi.",
+   "javob": [
+    "teng"
+   ],
+   "asos": "FK 17-modda 1-qism"
+  },
+  {
+   "id": "dhn1-15-b2",
+   "matn": "Fuqaroning o‘z harakatlari bilan fuqarolik huquqlariga ega bo‘lish va ularni amalga oshirish, o‘zi uchun fuqarolik burchlarini vujudga keltirish va ularni bajarish layoqati (muomala layoqati) u voyaga yetgach, ya’ni ___ yoshga to‘lgach to‘la hajmda vujudga keladi.",
+   "javob": [
+    "18"
+   ],
+   "asos": "FK 22-modda 1-qism"
+  },
+  {
+   "id": "dhn1-15-b3",
+   "matn": "Yuridik shaxs o‘zining ___ hujjatlarida nazarda tutilgan faoliyati maqsadlariga muvofiq fuqarolik huquq layoqatiga ega bo‘ladi.",
+   "javob": [
+    "ta’sis"
+   ],
+   "asos": "FK 41-modda 1-qism"
+  },
+  {
+   "id": "dhn1-15-b4",
+   "matn": "Bitimlar deb fuqarolar va yuridik shaxslarning fuqarolik huquq va burchlarini belgilash, ___ yoki bekor qilishga qaratilgan harakatlariga aytiladi.",
+   "javob": [
+    "o‘zgartirish"
+   ],
+   "asos": "FK 101-modda"
+  },
+  {
+   "id": "dhn1-15-b5",
+   "matn": "Aybdorlikka oid barcha shubhalar, agar ularni bartaraf etish imkoniyatlari tugagan bo‘lsa, gumon qilinuvchining, ayblanuvchining, sudlanuvchining yoki mahkumning ___ hal qilinishi kerak.",
+   "javob": [
+    "foydasiga"
+   ],
+   "asos": "Konstitutsiya 28-modda 2-qism"
+  }
+ ]
+}

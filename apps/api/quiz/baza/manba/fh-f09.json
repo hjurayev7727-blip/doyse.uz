@@ -1,0 +1,1236 @@
+{
+ "fan": "Fuqarolik huquqi 1",
+ "fan_kodi": "fh1",
+ "mavzu": "Mulk shakllari. Umumiy mulk huquqi",
+ "mavzu_id": "f09",
+ "dastur_mavzu_raqami": 9,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 207-227-moddalar (16-18-boblar: xususiy mulk, ommaviy mulk, umumiy mulk), shuningdek 185-modda 2-qism — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/docs/-111189 (oyinlar/lex/fk1.txt, rus tilida). Eslatma: xo‘jalik yuritish huquqi (176, 177, 179-moddalar) 2025-yil 7-fevraldagi O‘RQ-1025-son Qonun bilan 2025-yil 8-maydan o‘z kuchini yo‘qotgan; 214 va 215-moddalarning 3-qismlari shu Qonun tahririda (operativ boshqarish), 215-moddaning 1, 2-qismlari 2025-yil 30-dekabrdagi O‘RQ-1109-son Qonun tahririda",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 65, 68-moddalar — https://lex.uz/docs/-6445145",
+  "O‘zbekiston Respublikasi Oila kodeksi, 23-28-moddalar (er va xotinning umumiy mulki) — https://lex.uz/docs/-104720 (oyinlar/lex/ok.txt, rus tilida)",
+  "O‘zbekiston Respublikasi Oliy xo‘jalik sudi Plenumining 2010-yil 19-noyabrdagi 220-son \"Mulk huquqini tan olishga oid ishlarni ko‘rishda iqtisodiy sudlar tomonidan qonun hujjatlari qo‘llanilishining ayrim masalalari to‘g‘risida\"gi qarori (keyingi o‘zgarishlar bilan), 12, 12.3, 12.4-bandlar — https://lex.uz/docs/-1947974. Qaror iqtisodiy sudlar uchun, shu sababli unga tayangan topshiriqda taraf yuridik shaxs",
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M9/A9 mavzusi: Mulk shakllari. Umumiy mulk huquqi"
+ ],
+ "savollar": [
+  {
+   "id": "fh1-09-01",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra fuqarolar farovonligini oshirishga qaratilgan O‘zbekiston iqtisodiyotining negizini nima tashkil etadi?",
+   "o": [
+    "Xilma-xil shakllardagi mulk",
+    "Davlat mulkining ustuvorligi",
+    "Respublika va munitsipal mulk",
+    "Ommaviy va jamoa mulki"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya iqtisodiyot negizini muayyan bir mulk shakliga emas, xilma-xil shakllardagi mulkka bog‘laydi. Davlat mulkining ustuvorligi yoki faqat ommaviy mulk negiz sifatida ko‘rsatilmagan.",
+   "asos": "Konstitutsiya 65-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-02",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasida mulk shakllarining o‘zaro huquqiy holati qanday?",
+   "o": [
+    "Ommaviy mulk boshqa mulk shakllariga nisbatan ustun himoyalanadi",
+    "Barcha mulk shakllari teng huquqli va teng himoya qilinadi",
+    "Xususiy mulk boshqa mulk shakllariga nisbatan ustun himoyalanadi",
+    "Mulk shakllarining himoya darajasini Hukumat belgilaydi"
+   ],
+   "c": 1,
+   "e": "Konstitutsiya barcha mulk shakllarining teng huquqliligi va huquqiy jihatdan himoya qilinishini ta’minlaydi. Xususiy mulkning daxlsizligi uning boshqa mulk shakllaridan ustunligini anglatmaydi.",
+   "asos": "Konstitutsiya 65-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-03",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra yer xususiy mulk bo‘lishi mumkinmi?",
+   "o": [
+    "Bo‘lishi mumkin emas, yer davlat mulki bo‘lib qoladi",
+    "Mahalla fuqarolar yig‘ini roziligi bilan har qanday yer bo‘lishi mumkin",
+    "Qonunda belgilangan shartlar va tartib asosida bo‘lishi mumkin",
+    "Bo‘lishi mumkin emas, yerga ijara huquqi beriladi"
+   ],
+   "c": 2,
+   "e": "Yer tabiiy resurs sifatida davlat muhofazasida bo‘lsa-da, undan oqilona foydalanish va uni muhofaza qilishni ta’minlovchi, qonunda nazarda tutilgan shartlar asosida va tartibda xususiy mulk bo‘lishi mumkin. Mahalla roziligi yoki faqat ijara huquqi bilan cheklanish nazarda tutilmagan.",
+   "asos": "Konstitutsiya 68-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-04",
+   "tur": "test",
+   "q": "FKga ko‘ra quyidagilardan qaysi biri respublika mulki hisoblanadi?",
+   "o": [
+    "Mahalliy budjet mablag‘lari va kommunal xo‘jalik",
+    "Jamoat birlashmasining binolari va jihozlari",
+    "Ko‘p kvartirali uyning yerto‘lalari va tomlari",
+    "Oltin zaxirasi va davlatning valyuta fondlari"
+   ],
+   "c": 3,
+   "e": "Kodeks oltin zaxirasi, davlatning valyuta fondi va boshqa fondlarini respublika mulki deb belgilaydi. Mahalliy budjet mablag‘lari va kommunal xo‘jalik munitsipal mulkka, jamoat birlashmasining mol-mulki xususiy mulkka, uyning umumiy joylari esa kvartira mulkdorlarining ulushli mulkiga kiradi.",
+   "asos": "FK 211-modda 1-qism; FK 214-modda 1-qism; FK 215-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-05",
+   "tur": "test",
+   "q": "Respublika mulki bo‘lgan mol-mulk davlat yuridik shaxslariga FKning amaldagi tahririga ko‘ra qaysi huquq asosida biriktirib qo‘yilishi mumkin?",
+   "o": [
+    "Operativ boshqarish huquqi asosida",
+    "Xo‘jalik yuritish huquqi asosida",
+    "Umrbod meros qilib egalik qilish asosida",
+    "Ishonchli boshqaruv shartnomasi asosida"
+   ],
+   "c": 0,
+   "e": "Amaldagi tahrirda respublika mulki davlat yuridik shaxslariga operativ boshqarish huquqi asosida biriktiriladi. Xo‘jalik yuritish huquqi 2025-yil 8-maydan Kodeksdan chiqarilgan, umrbod meros qilib egalik esa yer uchastkasiga nisbatan alohida ashyoviy huquqdir.",
+   "asos": "FK 214-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-06",
+   "tur": "test",
+   "q": "Samarqand shahriga mulk sifatida tegishli bo‘lgan sport majmuasini sotish masalasi ko‘rilmoqda. Qonunchilikda boshqacha tartib nazarda tutilmagan bo‘lsa, bu mol-mulkni kim tasarruf etadi?",
+   "o": [
+    "Vazirlar Mahkamasi yoki u maxsus vakil qilgan respublika ijro organi",
+    "Mahalliy davlat hokimiyati organlari yoki ular vakil qilgan organlar",
+    "Majmuaga operativ boshqarish huquqi bilan ega bo‘lgan muassasa",
+    "Oliy Majlis yoki u maxsus vakil qilgan respublika organi"
+   ],
+   "c": 1,
+   "e": "Munitsipal mulkni, qonunchilikda boshqacha tartib bo‘lmasa, mahalliy davlat hokimiyati organlari yoki ular vakil qilgan organlar tasarruf etadi. Oliy Majlis, Prezident va Hukumat respublika mulkini tasarruf qiladi, operativ boshqaruvchi esa mulkdorning roziligisiz tasarruf etolmaydi.",
+   "asos": "FK 215-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-07",
+   "tur": "test",
+   "q": "FKga ko‘ra quyidagilardan qaysilari xususiy mulk huquqining subyekti hisoblanadi?",
+   "o": [
+    "Davlat unitar korxonalari va muassasalari",
+    "Mahalliy davlat hokimiyati organlari",
+    "Jamoat birlashmalari va ijtimoiy fondlar",
+    "Davlat budjet tashkilotlari va fondlari"
+   ],
+   "c": 2,
+   "e": "Fuqarolar, xo‘jalik shirkatlari va jamiyatlari, kooperativlar, jamoat birlashmalari, ijtimoiy fondlar va davlatga qarashli bo‘lmagan boshqa yuridik shaxslar xususiy mulk subyektlaridir. Davlat korxonalari, muassasalari va hokimiyat organlari ommaviy mulk bilan bog‘liq.",
+   "asos": "FK 208-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-08",
+   "tur": "test",
+   "q": "Ergashev Doniyor Buxoroda 40 ta kvartira va 15 ta do‘konga egalik qiladi. Tanishi unga xususiy mol-mulkning miqdori qonun bilan chegaralangan, ortiqchasini sotish kerak, dedi. FKga ko‘ra qaysi qoida to‘g‘ri?",
+   "o": [
+    "Xususiy mulkdagi ko‘chmas mulk soni qonunda cheklanadi",
+    "Ortiqcha mol-mulk sud qarori bilan sotilishi lozim",
+    "Ortiqcha mol-mulk munitsipal mulkka o‘tkaziladi",
+    "Xususiy mulkning miqdori va qiymati cheklanmaydi"
+   ],
+   "c": 3,
+   "e": "Kodeks xususiy mulk bo‘lgan mol-mulkning miqdori va qiymatiga hech qanday chegara qo‘ymaydi. Shuning uchun Doniyor mol-mulkini sotishga yoki boshqa mulkka o‘tkazishga majbur emas.",
+   "asos": "FK 207-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-09",
+   "tur": "test",
+   "q": "Sobirov Ilhom uy-joy qurilish kooperativi a’zosi sifatida kvartirada yashaydi. U pay badalining 80 foizini to‘lagan, qolganini 2 yilda to‘lamoqchi. Kvartiraga mulk huquqi Ilhomda qachon vujudga keladi?",
+   "o": [
+    "Pay badallarini batamom to‘lab bo‘lganidan keyin",
+    "Kooperativ unga kvartirani topshirgan paytdan",
+    "Pay badalining 50 foizidan ko‘pi to‘langan paytdan",
+    "Kooperativga a’zo bo‘lib qabul qilingan paytdan"
+   ],
+   "c": 0,
+   "e": "Kooperativ uy-joyi, kvartirasi, garaji va boshqa binolariga mulk huquqi kooperativ a’zosi pay badallarini batamom to‘lab bo‘lganidan keyin vujudga keladi. Kvartirada yashash yoki badalning katta qismini to‘lash mulk huquqini bermaydi.",
+   "asos": "FK 210-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-10",
+   "tur": "test",
+   "q": "Rasulova Gulchehra ko‘p kvartirali uydagi kvartira mulkdori. U uy tomidagi o‘ziga tegishli ulushni kvartirasidan alohida qo‘shnisiga sotmoqchi. Bunday bitim FKga ko‘ra qanday baholanadi?",
+   "o": [
+    "Mumkin: boshqa mulkdorlarga imtiyozli sotib olish taklif qilinsa",
+    "Mumkin emas: ulushni kvartiradan alohida boshqa shaxsga berib bo‘lmaydi",
+    "Mumkin: bitim notarial tasdiqlanib, keyin davlat ro‘yxatidan o‘tkazilsa",
+    "Mumkin emas: uyning tomi munitsipal mulk hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Ko‘p kvartirali uyning umumiy mol-mulki joy mulkdorlariga ulushli mulk huquqi asosida tegishli bo‘lsa-da, mulkdor bu ulushni o‘z kvartirasiga bo‘lgan mulk huquqidan alohida boshqa shaxsga o‘tkazishga haqli emas. Shu sababli imtiyozli sotib olish yoki notarial shakl masalasi umuman yuzaga kelmaydi.",
+   "asos": "FK 211-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-11",
+   "tur": "test",
+   "q": "Nazarov Bahodir qurilish uchun ajratilmagan yer uchastkasida ruxsatnomasiz 2 qavatli do‘kon qurdi va uni ijaraga bermoqchi. Bahodir do‘kon yuzasidan ijara shartnomasi tuzishga haqlimi?",
+   "o": [
+    "Haqli, chunki ijara mulk huquqini boshqaga o‘tkazmaydi",
+    "Haqli, chunki imoratni u o‘z mablag‘i hisobiga qurgan",
+    "Haqli emas, chunki u bu imoratni tasarruf etolmaydi",
+    "Haqli emas, chunki imorat munitsipal mulkka o‘tgan"
+   ],
+   "c": 2,
+   "e": "O‘zboshimchalik bilan imorat qurgan shaxs unga mulk huquqini ololmaydi va uni sotish, hadya etish, ijaraga berish yoki u bo‘yicha boshqa bitimlar tuzishga haqli emas. Imorat bundan munitsipal mulkka aylanib qolmaydi.",
+   "asos": "FK 212-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-12",
+   "tur": "test",
+   "q": "O‘zboshimchalik bilan qurilgan imoratni buzib tashlash to‘g‘risidagi nizo kimning da’vosi bilan ko‘riladi va imorat kimning hisobidan buziladi?",
+   "o": [
+    "Huquqi buzilgan shaxs yoki davlat organi da’vosi bilan, davlat budjeti hisobidan",
+    "Mahalla fuqarolar yig‘ini da’vosi bilan, imoratni qurgan shaxs hisobidan",
+    "Mahalla fuqarolar yig‘ini da’vosi bilan, mahalliy budjet hisobidan",
+    "Huquqi buzilgan shaxs yoki davlat organi da’vosi bilan, quruvchi hisobidan"
+   ],
+   "c": 3,
+   "e": "O‘zboshimcha imorat huquqlari buzilgan shaxsning yoki tegishli davlat organining da’vosi bilan sud qaroriga binoan uni qurgan shaxs tomonidan yoki uning hisobidan buzib tashlanadi. Buzish xarajatlari budjetga yuklanmaydi.",
+   "asos": "FK 212-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-13",
+   "tur": "test",
+   "q": "Toshmatov Akbar qo‘shnisi Yusupova Shahnozaga tegishli yer uchastkasida uning ruxsatisiz hammom qurdi. Hammom qurilish normalariga mos va hech kimning huquqini buzmaydi, xavf tug‘dirmaydi. Sud hammomga kimning mulk huquqini e’tirof etishi mumkin?",
+   "o": [
+    "Shahnozaning, u Akbarning xarajatlarini sud belgilagan miqdorda qoplasa",
+    "Akbarning, u Shahnozaga uchastka qiymatini sud belgilagan miqdorda to‘lasa",
+    "Akbarning, u qurilish ruxsatnomasini keyinchalik belgilangan tartibda olsa",
+    "Shahnozaning, Akbarga hech qanday xarajat qoplanmagan holda"
+   ],
+   "c": 0,
+   "e": "O‘zboshimcha imoratga mulk huquqi uchastka mulkdori yoki unga umrbod meros sifatida, doimiy egalik qiluvchi shaxs uchun e’tirof etilishi mumkin, bunda u quruvchining xarajatlarini sud belgilagan miqdorda qoplaydi. Imoratni qurgan Akbar esa unga mulk huquqini ololmaydi.",
+   "asos": "FK 212-modda 2-qism, 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-14",
+   "tur": "test",
+   "q": "Aka-uka Jo‘rayev Sardor va Jo‘rayev Ulug‘bek ulgurji savdo uchun birgalikda 50 tonna un sotib olishdi. Shartnomada kimga qancha ulush tegishliligi ham, mulk rejimi ham ko‘rsatilmagan. Un ularga qaysi asosda tegishli?",
+   "o": [
+    "Umumiy birgalikdagi mulk huquqi asosida",
+    "Umumiy ulushli mulk huquqi asosida",
+    "Har birining alohida xususiy mulki sifatida",
+    "Shartnomani imzolagan shaxsning mulki sifatida"
+   ],
+   "c": 1,
+   "e": "2 shaxs egaligidagi mol-mulk umumiy mulk bo‘lib, qonunda birgalikdagi mulk nazarda tutilgan hollardan tashqari ulushlarga bo‘linadi. Un taqsimlanadigan mol-mulk, uning birgalikdagi mulkligi esa faqat qonunchilik yoki shartnomada nazarda tutilganda vujudga keladi; aka-ukalik bunga asos bo‘lmaydi.",
+   "asos": "FK 216-modda 1-qism, 3-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-15",
+   "tur": "test",
+   "q": "FKga ko‘ra umumiy birgalikdagi mulk qaysi holatda vujudga keladi?",
+   "o": [
+    "Bo‘linadigan ashyo 2 yoki undan ortiq shaxs mulkiga o‘tganda",
+    "Mulkdorlar ulushlarini notarial shartnomada aniqlaganda",
+    "Bo‘linmaydigan ashyo 2 yoki undan ortiq shaxs mulkiga o‘tganda",
+    "Ashyoni mulkdorlar teng mablag‘ bilan sotib olganda"
+   ],
+   "c": 2,
+   "e": "Birgalikdagi mulk vazifasini o‘zgartirmasdan taqsimlab bo‘lmaydigan yoki qonunga ko‘ra taqsimlanmaydigan mol-mulk bir necha shaxs mulkiga o‘tganda vujudga keladi. Taqsimlanadigan mol-mulk esa qonunchilik yoki shartnomada nazarda tutilgan hollardagina birgalikdagi mulk bo‘ladi.",
+   "asos": "FK 216-modda 4-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-16",
+   "tur": "test",
+   "q": "Yo‘ldosheva Kamola va Saidova Lola do‘konni ulushli mulk qilib sotib olishdi: Kamola 60 mln, Lola 40 mln so‘m to‘ladi. Ulushlar haqida kelishuv tuzilmagan, qonun ham ularni belgilamaydi. Ulushlar qanday aniqlanadi?",
+   "o": [
+    "To‘langan summalarga mutanosib belgilanadi",
+    "Ulushlar sud qarori bilan belgilanadi",
+    "Ko‘proq to‘lagan Kamolaning ulushi ustun bo‘ladi",
+    "Ulushlar o‘zaro teng deb hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Ulushlar qonun asosida belgilanmasa va barcha ishtirokchilar kelishuvi bilan aniqlanmagan bo‘lsa, ular teng deb hisoblanadi. Hissaga qarab aniqlash tartibi faqat ishtirokchilarning kelishuvi bilan o‘rnatilishi mumkin.",
+   "asos": "FK 217-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-17",
+   "tur": "test",
+   "q": "Mirzayev Otabek va singlisi Mirzayeva Dilorom uyga teng ulushda egalik qiladi. Foydalanishning belgilangan tartibiga rioya qilib, Otabek o‘z hisobidan uyga ajratib olib bo‘lmaydigan isitish tizimini o‘rnatdi. Otabek nimaga haqli?",
+   "o": [
+    "Umumiy mulkdagi ulushini tegishli darajada ko‘paytirishga",
+    "Isitish tizimini o‘z mulki sifatida alohida saqlab qolishga",
+    "Xarajatning 1/2 qismini singlisidan undirib, ulushni saqlashga",
+    "Isitish tizimiga alohida mulk huquqini ro‘yxatdan o‘tkazishga"
+   ],
+   "c": 0,
+   "e": "Foydalanish tartibiga amal qilib, o‘z hisobidan umumiy mol-mulkni ajratib olib bo‘lmaydigan tarzda yaxshilagan ulushli mulk ishtirokchisi o‘z ulushining tegishli darajada ko‘paytirilishiga haqli. Yaxshilash ajratib olinmaydigan bo‘lgani uchun u alohida mulk obyekti bo‘lolmaydi.",
+   "asos": "FK 217-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-18",
+   "tur": "test",
+   "q": "Karimov Rustam dala hovliga ulushli mulkdor. U o‘zining 1/3 ulushini jiyaniga hadya qilmoqchi edi, boshqa ishtirokchilar imtiyozli sotib olish huquqini aytib e’tiroz bildirdi. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Rustam haqli emas: ulushni hadya qilishga barchaning roziligi kerak",
+    "Rustam haqli: imtiyozli huquq ulush haq evaziga berilganda qo‘llanadi",
+    "Rustam haqli emas: avval ulushni boshqa ishtirokchilarga taklif qilishi shart",
+    "Rustam haqli, ammo hadya shartnomasini sud tasdiqlashi lozim"
+   ],
+   "c": 1,
+   "e": "Ulushli mulk ishtirokchisi o‘z ulushini o‘z xohishiga ko‘ra sotish, sovg‘a qilish, vasiyat qilish, garovga berish yoki boshqacha tasarruf etishga haqli. Imtiyozli sotib olish qoidalariga faqat ulush haq evaziga berilganda amal qilinadi.",
+   "asos": "FK 218-modda 2-qism; FK 224-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-19",
+   "tur": "test",
+   "q": "Eshonqulov Farrux uyning 1/2 ulushiga ega, uyda esa ikkinchi ulushli mulkdor yashaydi. Farruxning egaligiga ulushiga teng qismni berishning iloji yo‘q. Farrux nimani talab qilishga haqli?",
+   "o": [
+    "Uydan foydalanayotgan ishtirokchini sud orqali ko‘chirishni",
+    "Uyni kimoshdi savdosida sotib, pulni teng bo‘lishni",
+    "Uydan foydalanayotgan ishtirokchidan tegishli haq to‘lashni",
+    "Uydan navbat bilan foydalanish jadvalini notarius belgilashini"
+   ],
+   "c": 2,
+   "e": "Ulushli mulk ishtirokchisi ulushiga teng qism egaligiga berilishiga, bu imkonsiz bo‘lsa, mol-mulkdan foydalanayotgan boshqa ishtirokchilardan tegishli haq talab qilishga haqli. Ikkinchi ishtirokchini ko‘chirish yoki uyni sotish bunday huquqning mazmuniga kirmaydi.",
+   "asos": "FK 219-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-20",
+   "tur": "test",
+   "q": "Sharipov Jamshid (2/3) va Sharipova Malika (1/3) ulushli mulkdagi bog‘dan 9 tonna olma yig‘ishdi. Bog‘ni asosan Malika parvarish qilgan, hosilni taqsimlash haqida kelishuv yo‘q. Hosil qanday taqsimlanadi?",
+   "o": [
+    "Har ikkalasiga 4,5 tonnadan teng",
+    "Bog‘ni parvarish qilgan Malikaga to‘liq",
+    "Mehnat hissasiga mutanosib ravishda",
+    "Jamshidga 6 tonna, Malikaga 3 tonna"
+   ],
+   "c": 3,
+   "e": "Ulushli mulkdan olingan hosil, mahsulot va daromadlar umumiy mol-mulk tarkibiga qo‘shiladi va kelishuvda boshqacha tartib bo‘lmasa, ishtirokchilar o‘rtasida ulushlariga mutanosib taqsimlanadi. Parvarishga qo‘shilgan mehnat taqsimot nisbatini o‘zgartirmaydi.",
+   "asos": "FK 220-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-21",
+   "tur": "test",
+   "q": "Umarova Zilola ulushli mulkdagi hovliga boshqa mulkdorlarning roziligisiz bezak uchun favvora qurdirdi va xarajatni ulushlarga qarab bo‘lishni talab qildi. Xarajat kimga tushadi?",
+   "o": [
+    "Xarajat to‘liq Zilolaning o‘z zimmasiga tushadi",
+    "Ishtirokchilarga ulushlariga qarab taqsimlanadi",
+    "Ishtirokchilarga teng miqdorda taqsimlanadi",
+    "Favvoradan foydalanuvchilar o‘rtasida bo‘linadi"
+   ],
+   "c": 0,
+   "e": "Zarur bo‘lmagan hamda mulkdorlardan biri tomonidan qolganlarning roziligisiz qilingan xarajatlar uning o‘z zimmasiga tushadi; bezak favvorasi mol-mulkni saqlash uchun zarur emas. Ulushga qarab qatnashish majburiyati soliqlar hamda mol-mulkni saqlash va asrash chiqimlariga taalluqli.",
+   "asos": "FK 221-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-22",
+   "tur": "test",
+   "q": "«Nurafshon Tekstil» MChJ va «Chinoz Paxta» AJ 200 tonna paxta tolasiga ulushli mulkdor. MChJ imtiyozli huquqdan yozma voz kechgach, AJ ulushni sotish shartnomasini 1-martda tuzdi; unda ulush xaridor pulni o‘tkazgan kuni o‘tishi kelishildi. Pul 10-martda o‘tkazildi, tola 15-martda tekshirildi. Ulush qachon o‘tgan?",
+   "o": [
+    "Shartnoma tuzilgan kun — 1-martdan",
+    "Xaridor pulni o‘tkazgan kun — 10-martdan",
+    "Tola tekshirilgan kun — 15-martdan",
+    "MChJ imtiyozli huquqdan voz kechgan kundan"
+   ],
+   "c": 1,
+   "e": "Ulush shartnoma bo‘yicha oluvchiga shartnoma tuzilgan paytdan o‘tadi, biroq taraflar kelishuvi bilan boshqa payt belgilanishi mumkin. Taraflar ulush pul o‘tkazilgan kuni o‘tishini kelishgani uchun u 10-martdan o‘tgan.",
+   "asos": "FK 222-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-23",
+   "tur": "test",
+   "q": "Mamadaliyev Sherzod va 2 tanishi 1 xonali kvartiraga teng ulushda egalik qiladi. Ekspertiza kvartiradan ulushni asl holida ajratib bo‘lmasligini aniqladi. Sherzod umumiy mulkdan chiqmoqchi. U nimani talab qilishga haqli?",
+   "o": [
+    "Kvartiraning 1/3 qismini devor bilan ajratib berishni",
+    "Kvartirani kimoshdi savdosida sotib, pulni bo‘lishni",
+    "Boshqa ishtirokchilardan ulushining qiymatini to‘lashni",
+    "Kvartiradan navbat bilan foydalanish huquqini berishni"
+   ],
+   "c": 2,
+   "e": "Ulushni asl holida ajratish mumkin bo‘lmasa yoki mol-mulkka nomutanosib zarar yetkazmasdan ajratib bo‘lmasa, ajralib chiqayotgan mulkdor boshqa ishtirokchilardan ulushi qiymatini to‘lashni talab qilishga haqli. Kvartirani sotish yoki navbat bilan foydalanish bu huquqning mazmuniga kirmaydi.",
+   "asos": "FK 223-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-24",
+   "tur": "test",
+   "q": "Xudoyberdiyev Anvar uyning 1/20 ulushiga ega, uyda yashamaydi va undan foydalanishdan katta manfaati yo‘q, ulushni ajratib bo‘lmaydi. Boshqa mulkdorlar uning roziligisiz kompensatsiya to‘lab, ulushni olmoqchi. Sud shunday qaror qabul qila oladimi?",
+   "o": [
+    "Mumkin emas, chunki kompensatsiya to‘lashga mulkdorning roziligi shart",
+    "Mumkin, ammo kompensatsiya ulush qiymatining 2 baravari miqdorida to‘lanadi",
+    "Mumkin emas, chunki ulushli mulkdan chiqish mulkdorning o‘z ixtiyorida",
+    "Mumkin, chunki ulush arzimas va mulkdorning undan katta manfaati yo‘q"
+   ],
+   "c": 3,
+   "e": "Odatda kompensatsiya ishtirokchining roziligi bilan to‘lanadi, ammo ulush arzimas, amalda ajratib bo‘lmaydigan va mulkdorning umumiy mol-mulkdan foydalanishda katta manfaati bo‘lmagan hollarda sud uning roziligisiz ham qolgan ishtirokchilarga kompensatsiya to‘lash majburiyatini yuklashi mumkin.",
+   "asos": "FK 223-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-25",
+   "tur": "test",
+   "q": "Ulushli mulk ishtirokchisi Abdullayev Komilning ulushi sud qarorini ijro etish uchun kimoshdi savdosi orqali sotilmoqda. Ikkinchi ishtirokchi Abdullayeva Sitora ulushni imtiyozli sotib olish huquqini talab qildi. Talab asoslimi?",
+   "o": [
+    "Asossiz: kimoshdi savdosi orqali sotishda imtiyozli huquq qo‘llanmaydi",
+    "Asosli: u ulushni savdo narxida birinchi bo‘lib sotib olishga haqli",
+    "Asosli: savdo e’lon qilingan kundan 1 oy ichida u ustunlikka ega",
+    "Asossiz: imtiyozli huquq ko‘char mol-mulkdagi ulushga taalluqli"
+   ],
+   "c": 0,
+   "e": "Qolgan mulkdorlar ulushni u sotiladigan narxda va teng shartlarda imtiyozli sotib olish huquqiga ega, ammo kimoshdi savdosi orqali sotish hollari bundan mustasno. Kodeks bu istisnoni savdoning qaysi asosda o‘tkazilayotganiga bog‘lamaydi.",
+   "asos": "FK 224-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-26",
+   "tur": "test",
+   "q": "Nosirova Iroda akasi Nosirov Bobur bilan ulushli mulkdagi uyning 1/2 ulushini sotmoqchi. U 2-mayda Boburga narx va shartlarni yozma ma’lum qildi, Bobur javob bermadi. Iroda ulushni begona shaxsga qachondan sotishga haqli?",
+   "o": [
+    "Xabar qilingan kundan 10 kun o‘tgach",
+    "Xabar qilingan kundan 1 oy o‘tgach",
+    "Xabar qilingan kundan 3 oy o‘tgach",
+    "Xabar qilingan kundan 15 kun o‘tgach"
+   ],
+   "c": 1,
+   "e": "Ko‘chmas mulkdagi ulush bo‘yicha qolgan mulkdorlar imtiyozli huquqni xabar qilingan kundan e’tiboran 1 oy davomida amalga oshirmasa, sotuvchi ulushni har qanday shaxsga sotishga haqli. 10 kunlik muddat boshqa mol-mulkka nisbatan qo‘llanadi.",
+   "asos": "FK 224-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-27",
+   "tur": "test",
+   "q": "Ulushli mulkdor Hamidova Shahlo ikkinchi mulkdor Hamidov Tohirga xabar bermay, uydagi ulushini Salimov Alisherga sotdi. Tohir bitimdan 1 oy o‘tib bundan xabar topdi. Tohir qanday himoya usulidan foydalanishga haqli?",
+   "o": [
+    "Bitimni haqiqiy emas deb topib, ikki taraflama restitutsiya qo‘llashni talab qilish",
+    "Shahlodan ulush narxining 10 foizi miqdorida jarima undirishni talab qilish",
+    "Sud orqali xaridorning huquq va majburiyatlarini o‘ziga o‘tkazishni talab qilish",
+    "Alisherdan ulushni notarius orqali o‘ziga qayta sotishni talab qilish"
+   ],
+   "c": 2,
+   "e": "Ulush imtiyozli sotib olish huquqini buzgan holda sotilsa, boshqa mulkdorlar 3 oy mobaynida sotib oluvchining huquq va majburiyatlarini o‘zlariga o‘tkazishni sud tartibida talab qilishga haqli. Kodeks bu holatda bitimni haqiqiy emas deb topishni nazarda tutmaydi.",
+   "asos": "FK 224-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-28",
+   "tur": "test",
+   "q": "Ulushli mulkdor Bo‘ronov Akmal ikkinchi ishtirokchi sotayotgan ulushni imtiyozli sotib olish huquqini do‘sti Tursunov Sanjarga pul evaziga bermoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin emas: bu huquqni haq evaziga emas, tekin berish mumkin",
+    "Mumkin: huquqni berish to‘g‘risidagi bitim notarial tasdiqlansa",
+    "Mumkin: ulushni sotayotgan mulkdor bunga yozma rozilik bersa",
+    "Mumkin emas: bu huquqni boshqa shaxsga berishga yo‘l qo‘yilmaydi"
+   ],
+   "c": 3,
+   "e": "Ulushni sotib olishning imtiyozli huquqini boshqa shaxsga berishga yo‘l qo‘yilmaydi: bu huquq faqat umumiy mulk ishtirokchisining o‘ziga tegishli. Shuning uchun na notarial shakl, na sotuvchining roziligi bunday bitimni qonuniy qilmaydi.",
+   "asos": "FK 224-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-29",
+   "tur": "test",
+   "q": "«Chirchiq Kimyo» AJ 2 xonadonli uyning 1/2 ulushiga mulkdor, shu qismda Ergasheva Nodira ijarachi sifatida yashaydi; qolgan qism mulkdori Rahimov Timur. AJ ulushini sotmoqchi. Imtiyozli sotib olish huquqi birinchi navbatda kimga tegishli?",
+   "o": [
+    "Ijarachi Nodiraga, u voz kechsa yoki amalga oshirmasa — Timurga",
+    "Mulkdor Timurga, u voz kechsa yoki amalga oshirmasa — Nodiraga",
+    "Timur va Nodiraga teng asosda, kim avval murojaat qilsa unga",
+    "AJning aksiyadorlariga, ular voz kechsa — mulkdor Timurga"
+   ],
+   "c": 0,
+   "e": "Yuridik shaxs umumiy mulk bo‘lgan uy-joydagi ulushini sotganda, uyning tegishli qismida ijarachi sifatida yashayotgan shaxslar imtiyozli sotib olish huquqiga ega. Ular bu huquqdan voz kechsa yoki uni amalga oshirmasa, huquq boshqa mulkdorlarga o‘tadi.",
+   "asos": "FK 224-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-30",
+   "tur": "test",
+   "q": "Hamidov Azizbek va 2 ukasi shartnomaga ko‘ra birgalikdagi mulk bo‘lgan traktorni ukalarining roziligisiz Qurbonov Elyorga sotdi. Sotishdan 1 hafta oldin ukalar Elyorni traktorni sotishga qarshi ekanliklari haqida yozma ogohlantirgan edi. Ukalar bitimni nizolashdi. Sud qanday qaror qiladi?",
+   "o": [
+    "Rad etadi, chunki har bir ishtirokchi umumiy mulkni tasarruf etishga haqli",
+    "Qanoatlantiradi, chunki xaridor vakolat yo‘qligidan oldindan xabardor edi",
+    "Rad etadi, chunki to‘ng‘ich aka oila nomidan bitim tuzishga haqli",
+    "Qanoatlantiradi, chunki traktordagi ulushlar avval aniqlanishi kerak edi"
+   ],
+   "c": 1,
+   "e": "Birgalikdagi mulkni tasarruf etishga barcha ishtirokchilarning roziligi talab qilinadi, ishtirokchilardan biri tuzgan bitim esa vakolat yo‘qligi sababli ikkinchi taraf buni bilgan yoki bilishi lozim bo‘lgani isbotlansa haqiqiy emas deb topiladi. Elyor oldindan yozma ogohlantirilgani uchun bu shart bajarilgan.",
+   "asos": "FK 225-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-31",
+   "tur": "test",
+   "q": "«Sirdaryo Don» MChJ sud qarori bilan Hasanov Jasurdan 100 mln so‘m undirishi kerak, Jasurda boshqa mol-mulk yetarli emas. Jasur ukasi bilan uyga ulushli mulkdor, ulushni asl holida ajratib bo‘lmaydi. Kreditor Jasurning ulushini ukasiga sotishni talab qildi. Ulush ukasiga qanday narxda sotilishi kerak?",
+   "o": [
+    "Kreditorning 100 mln so‘mlik talabiga teng narxda",
+    "Jasur va ukasi o‘zaro kelishib olgan narxda",
+    "Ulushning qiymatiga mutanosib bo‘lgan narxda",
+    "Sud belgilagan, qiymatdan pastroq imtiyozli narxda"
+   ],
+   "c": 2,
+   "e": "Ulushni asl holida ajratib bo‘lmaganda kreditor qarzdor o‘z ulushini qolgan ishtirokchilarga shu ulush qiymatiga mutanosib narxda sotib, tushumni qarzni uzishga qaratishini talab qiladi. Narx qarz miqdoriga ham, qarzdorning ixtiyoriy kelishuviga ham bog‘lanmaydi.",
+   "asos": "FK 227-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-32",
+   "tur": "test",
+   "q": "Olimov Sanjar va Olimova Feruza nikoh davrida turli mol-mulkka ega bo‘lishdi. Quyidagilardan qaysi biri er-xotinning umumiy birgalikdagi mulki hisoblanadi?",
+   "o": [
+    "Sanjarga nikoh davrida otasidan meros qolgan dala hovli",
+    "Feruzaga onasi nikoh davrida hadya qilgan noutbuk",
+    "Sanjarning nikoh qayd etilgunga qadar olgan garaji",
+    "Feruzaning ish haqiga olingan, Sanjar nomidagi mashina"
+   ],
+   "c": 3,
+   "e": "Nikoh davrida er yoki xotinning mehnat daromadiga olingan mol-mulk kimning nomiga rasmiylashtirilganidan qat’i nazar umumiy mulkdir. Nikohgacha tegishli bo‘lgan hamda nikoh davrida meros yoki hadya tariqasida olingan mol-mulk har birining o‘z mulki hisoblanadi.",
+   "asos": "Oila kodeksi 23-modda 1-qism, 2-qism; Oila kodeksi 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-33",
+   "tur": "test",
+   "q": "Abdullayev Jahongir nikoh davrida umumiy mablag‘ga olingan, o‘z nomidagi kvartirani xotini Abdullayeva Sevinchning notarial tasdiqlangan roziligisiz sotdi. Sevinch bitimni haqiqiy emas deb topishni qaysi muddatda talab qilishga haqli?",
+   "o": [
+    "Bitimni bilgan yoki bilishi lozim bo‘lgan kundan 1 yil ichida",
+    "Bitimni bilgan yoki bilishi lozim bo‘lgan kundan 3 yil ichida",
+    "Bitim tuzilgan kundan boshlab hisoblanadigan 1 yil ichida",
+    "Bitim tuzilgan kundan boshlab hisoblanadigan 3 yil ichida"
+   ],
+   "c": 0,
+   "e": "Er yoki xotin o‘z nomidagi umumiy ko‘chmas mulkni tasarruf etishi uchun ikkinchisining notarial tasdiqlangan roziligi talab etiladi. Rozilik bermagan er yoki xotin bitim tuzilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlab 1 yil davomida uni sud tartibida nizolashi mumkin.",
+   "asos": "Oila kodeksi 24-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-34",
+   "tur": "test",
+   "q": "Musayev Diyor va Musayeva Malika nikohdan ajralishmoqda. Nikoh davrida umumiy mablag‘ga olingan quyidagi buyumlardan qaysi biri bo‘linadigan umumiy mulk tarkibiga kiradi?",
+   "o": [
+    "Malika kiyib yurgan qishki palto",
+    "Malika taqib yurgan olmosli uzuk",
+    "Diyor kiyib yurgan ish kostyumi",
+    "Diyor kiyib yurgan sport poyabzali"
+   ],
+   "c": 1,
+   "e": "Kiyim-bosh, poyabzal kabi shaxsiy foydalanishdagi buyumlar umumiy mablag‘ga olingan bo‘lsa ham ulardan foydalangan er yoki xotinning mulkidir. Qimmatbaho buyumlar va zeb-ziynatlar bu istisnoga kirmaydi va umumiy mulk sifatida bo‘linadi.",
+   "asos": "Oila kodeksi 26-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-35",
+   "tur": "test",
+   "q": "Nikohdan ajralayotgan Jalilov Farhod xotini Jalilova Nargizaning roziligisiz umumiy jamg‘armadan 90 mln so‘mni qimor o‘yinlarida yutqazgan. 2 voyaga yetmagan bola Nargiza bilan qoladi, nikoh shartnomasi yo‘q. Sud ulushlar to‘g‘risida qanday qaror qilishi mumkin?",
+   "o": [
+    "Nikoh shartnomasi bo‘lmagani uchun ulushlarni teng belgilaydi",
+    "Yutqazilgan summani hisobga olmay, ulushlarni teng belgilaydi",
+    "Nargiza foydasiga ulushlar tengligidan chekinishi mumkin",
+    "Farhodni umumiy mol-mulkdagi ulushidan butunlay mahrum qiladi"
+   ],
+   "c": 2,
+   "e": "Er-xotinning ulushlari odatda teng, ammo sud voyaga yetmagan bolalar manfaatini va mol-mulkning oila manfaatlariga zarar yetkazib sarflanganini hisobga olib, tenglikdan chekinishga haqli. Oila manfaatiga zid sarflangan mol-mulk yoki uning qiymati bo‘lishda hisobga olinadi.",
+   "asos": "Oila kodeksi 28-modda 1-qism, 2-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-09-36",
+   "tur": "tf",
+   "q": "O‘zboshimchalik bilan qurilgan imorat fuqarolarning hayoti va sog‘lig‘iga xavf tug‘dirsa ham, yer uchastkasi mulkdori unga mulk huquqini sud orqali e’tirof ettirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Imoratning saqlab qolinishi boshqa shaxslarning huquq va manfaatlarini buzsa yoki fuqarolarning hayoti va sog‘lig‘iga xavf tug‘dirsa, unga mulk huquqi hech kimga e’tirof etilmaydi.",
+   "asos": "FK 212-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-37",
+   "tur": "tf",
+   "q": "Ulushli mulkdagi umumiy mol-mulkka egalik qilish va undan foydalanish tartibi bo‘yicha ishtirokchilar kelishuvga erishmasa, bu tartibni sud belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Egalik va foydalanish ishtirokchilar kelishuviga muvofiq amalga oshiriladi, kelishuv bo‘lmagan taqdirda esa sud belgilagan tartibda amalga oshiriladi.",
+   "asos": "FK 219-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-38",
+   "tur": "tf",
+   "q": "Davlat ro‘yxatidan o‘tkazilishi kerak bo‘lgan shartnoma bo‘yicha umumiy mulkdagi ulush oluvchiga shartnoma imzolangan paytdan o‘tadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday shartnoma bo‘yicha ulushning o‘tish payti umumiy qoidaga ko‘ra emas, mulk huquqi vujudga kelishining davlat ro‘yxatidan o‘tkazish bilan bog‘liq qoidasi asosida belgilanadi.",
+   "asos": "FK 185-modda 2-qism; FK 222-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-39",
+   "tur": "tf",
+   "q": "Ulushli mulk ishtirokchisi ulushi uchun kompensatsiya olganidan keyin ham umumiy mol-mulkdagi ulushiga bo‘lgan huquqini saqlab qoladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Kompensatsiya ulushning o‘rnini qoplaydi, shuning uchun mulkdor uni olganidan keyin umumiy mol-mulkdagi ulushiga bo‘lgan huquqini yo‘qotadi.",
+   "asos": "FK 223-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-40",
+   "tur": "tf",
+   "q": "Umumiy mulkdagi ulush ayirboshlash shartnomasi bo‘yicha boshqa shaxsga berilganda imtiyozli sotib olish huquqi qoidalari qo‘llanilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Imtiyozli sotib olish to‘g‘risidagi qoidalar ulushni ayirboshlash shartnomasi bo‘yicha boshqa shaxsga berish chog‘ida ham qo‘llaniladi.",
+   "asos": "FK 224-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-41",
+   "tur": "yoz",
+   "q": "FKga ko‘ra respublika mulki va ma’muriy-hududiy tuzilmalar mulkidan iborat davlat mulki qanday mulk hisoblanadi? (bitta so‘z)",
+   "w": "ommaviy",
+   "len": 7,
+   "e": "Kodeks respublika mulki va ma’muriy-hududiy tuzilmalar mulkidan tashkil topgan davlat mulkini ommaviy mulk deb ataydi.",
+   "asos": "FK 213-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-42",
+   "tur": "yoz",
+   "q": "Mahalliy davlat hokimiyati organlarining mol-mulki, mahalliy budjet mablag‘lari va kommunal xo‘jalik qanday mulk bo‘ladi? (bitta so‘z)",
+   "w": "munitsipal",
+   "len": 10,
+   "e": "Mahalliy hokimiyat organlarining mol-mulki, mahalliy budjet mablag‘lari, uy-joy fondi va kommunal xo‘jalik ma’muriy-hududiy tuzilmalarning mulki, ya’ni munitsipal mulkdir.",
+   "asos": "FK 215-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-43",
+   "tur": "yoz",
+   "q": "Davlatga qarashli uy-joy (kvartira)ga fuqaroning mulk huquqi qonunchilikda nazarda tutilgan qaysi tartibda vujudga keladi? (bitta so‘z)",
+   "w": "xususiylashtirish",
+   "len": 17,
+   "e": "Davlat uy-joy fondidagi kvartiraga mulk huquqi qonunchilikda nazarda tutilgan xususiylashtirish tartibida vujudga keladi.",
+   "asos": "FK 210-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-44",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar qanday boylik hisoblanadi? (bitta so‘z)",
+   "w": "umummilliy",
+   "len": 10,
+   "e": "Asosiy qonun yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslarni umummilliy boylik deb belgilaydi; ulardan oqilona foydalanish zarur va ular davlat muhofazasida.",
+   "asos": "Konstitutsiya 68-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-45",
+   "tur": "sl",
+   "q": "Toshev Baxtiyor uyning 3/4, Tosheva Zuhra esa 1/4 ulushiga egalik qiladi; shartnomada xarajatlar bo‘yicha boshqacha tartib yo‘q. Uy bo‘yicha yillik mol-mulk solig‘i 8 mln so‘m. Zuhra soliqni to‘lashda necha mln so‘m bilan qatnashishi shart?",
+   "v": 2,
+   "mn": 0,
+   "mx": 8,
+   "tol": 0,
+   "e": "Har bir mulkdor soliqlar va boshqa majburiy to‘lovlarni, shartnomada boshqacha tartib bo‘lmasa, ulushiga qarab to‘lashda qatnashadi: 8 mln so‘mning 1/4 qismi 2 mln so‘m.",
+   "asos": "FK 221-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-46",
+   "tur": "sl",
+   "q": "Umumiy mulkdagi ko‘char mol-mulk ulushini sotish haqida yozma xabar olgan qolgan mulkdorlar imtiyozli sotib olish huquqini necha kun davomida amalga oshirishi mumkin?",
+   "v": 10,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Imtiyozli sotib olish huquqi ko‘chmas mulk bo‘yicha 1 oy, boshqa mol-mulk bo‘yicha esa xabar qilingan kundan e’tiboran 10 kun davomida amalga oshiriladi.",
+   "asos": "FK 224-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-47",
+   "tur": "sl",
+   "q": "Ulush imtiyozli sotib olish huquqini buzgan holda sotilganda, boshqa mulkdorlar necha oy mobaynida sotib oluvchining huquq va majburiyatlarini o‘zlariga o‘tkazishni sud tartibida talab qilishi mumkin?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Imtiyozli huquq buzilganda qolgan mulkdorlarga sotib oluvchining huquq va majburiyatlarini o‘tkazishni sud orqali talab qilish uchun 3 oylik muddat beriladi.",
+   "asos": "FK 224-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-48",
+   "tur": "tr",
+   "q": "Umumiy ulushli mulkdagi ko‘char mol-mulk ulushini begona shaxsga sotish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Sotuvchi qolgan mulkdorlarga ulush narxi va shartlarini yozma ma’lum qiladi",
+    "Qolgan mulkdorlar belgilangan muddatda imtiyozli huquqni amalga oshirmaydi",
+    "Sotuvchi ulushni begona shaxs bilan sotish shartnomasini tuzadi",
+    "Ulush shartnoma tuzilgan paytdan xaridorga o‘tadi"
+   ],
+   "e": "Sotuvchi avval qolgan mulkdorlarni yozma xabardor qiladi; ular 10 kun ichida imtiyozli huquqni amalga oshirmasa, ulushni har qanday shaxsga sotish mumkin, ulush esa kelishuvda boshqacha tartib bo‘lmasa, shartnoma tuzilgan paytdan o‘tadi.",
+   "asos": "FK 222-modda 1-qism; FK 224-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-49",
+   "tur": "tr",
+   "q": "Kreditor undiruvni qarzdorning umumiy mol-mulkdagi ulushiga qaratish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qarzdorda boshqa mol-mulk yetarli emasligi aniqlanadi",
+    "Kreditor qarzdorning ulushini ajratib berishni talab qiladi",
+    "Ajratish imkonsiz bo‘lgani uchun ulushni qolgan ishtirokchilarga sotish talab qilinadi",
+    "Qolgan ishtirokchilar ulushni sotib olishdan voz kechadi",
+    "Ulush sud orqali kimoshdi savdosida sotiladi"
+   ],
+   "e": "Undiruv ulushga qarzdorda boshqa mol-mulk yetarli bo‘lmaganda qaratiladi: avval ulushni ajratish, bu imkonsiz bo‘lsa uni qolgan ishtirokchilarga sotish talab qilinadi, ular voz kechgandagina ulush sud orqali kimoshdi savdosida sotiladi.",
+   "asos": "FK 227-modda 1-qism, 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-09-50",
+   "tur": "tr",
+   "q": "Birgalikdagi mulkni ishtirokchilar o‘rtasida taqsimlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ishtirokchilar kelishuvi bilan har birining ulushi aniqlanadi",
+    "Ulushni ajratish usuli va shartlari bo‘yicha kelishuvga erishilmaydi",
+    "Ishtirokchi o‘z ulushini asl holida ajratib berishni sud orqali talab qiladi",
+    "Ajratilgan mol-mulkning ulushga nomutanosibligi kompensatsiya bilan bartaraf etiladi"
+   ],
+   "e": "Birgalikdagi mulkni taqsimlash dastlab ulushlar aniqlanganidan keyin amalga oshiriladi; kelishuv bo‘lmasa ulush sud orqali asl holida ajratiladi va nomutanosiblik pul yoki boshqa kompensatsiya bilan tenglashtiriladi.",
+   "asos": "FK 223-modda 3-qism, 5-qism; FK 226-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "fh1-09-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Hamroyeva Zarina va singlisi Hamroyeva Shoira Navoiy shahridagi do‘konga 2/3 va 1/3 ulushda egalik qiladi. Ular o‘zaro kelishib, do‘konni boshqarishni Zarinaga topshirgan. 2025-yilda Zarina do‘konni ijaraga berib, 36 mln so‘m ijara haqi oldi va ijarachini o‘zi topgani uchun pulning hammasini o‘zida qoldirdi. Daromadni taqsimlash tartibi haqida opa-singil o‘rtasida alohida kelishuv yo‘q. Shu yili Zarina do‘kon uchun 6 mln so‘m mol-mulk solig‘ini ham o‘z hisobidan to‘ladi. Shoira o‘z ulushiga tegishli daromadni talab qildi.",
+   "savollar": [
+    "Ijara haqi kimga va qanday nisbatda tegishli?",
+    "Shoira qancha summa talab qila oladi va Zarina to‘lagan soliq bo‘yicha qanday talab qo‘yishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Ulushli mulkdagi do‘kondan olingan ijara haqi va do‘kon uchun to‘langan soliq ishtirokchilar o‘rtasida qanday taqsimlanadi?",
+    "norma": "FK 220-moddasiga ko‘ra ulushli mulkdagi mol-mulkdan foydalanish natijasida keladigan daromadlar umumiy mol-mulk tarkibiga qo‘shiladi va kelishuvda boshqacha tartib bo‘lmasa, ishtirokchilar o‘rtasida ulushlariga mutanosib taqsimlanadi. FK 221-moddasining 1-qismiga ko‘ra har bir mulkdor umumiy mol-mulk bo‘yicha soliqlar va boshqa majburiy to‘lovlarni to‘lashda, shartnomada boshqacha tartib bo‘lmasa, ulushiga qarab qatnashishi shart.",
+    "tahlil": "Do‘kon opa-singilning ulushli mulki, ijara haqi undan foydalanish natijasida olingan daromad. Daromadni taqsimlash haqida alohida kelishuv yo‘q; Zarinaga faqat boshqaruv topshirilgan, ijarachini topgani esa unga daromadning hammasini olish huquqini bermaydi. Demak, 36 mln so‘m ulushlarga mutanosib bo‘linadi: Zarinaga 24 mln, Shoiraga 12 mln so‘m. 6 mln so‘m soliqni ham opa-singil ulushiga qarab to‘lashi kerak edi: Zarinaga 4 mln, Shoiraga 2 mln so‘m; Zarina Shoiraning hissasini ham o‘zi to‘lagan.",
+    "xulosa": "Ijara haqi ulushlarga mutanosib taqsimlanadi, Shoira 12 mln so‘m talab qilishga haqli. Zarina o‘z navbatida Shoiradan u uchun to‘langan 2 mln so‘m soliqni talab qilishi mumkin (FK 220-modda; FK 221-modda 1-qism)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Daromad va soliqni taqsimlash masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 220 va 221-moddalari to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Kelishuv yo‘qligi, boshqaruv daromad huquqini bermasligi asoslangan, summalar to‘g‘ri hisoblangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har ikki savolga aniq summa bilan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 220-modda; FK 221-modda 1-qism"
+  },
+  {
+   "id": "fh1-09-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Valiyev Shoxrux 2019-yilda Valiyeva Gulnozaga uylandi. 2021-yilda Shoxruxning nikoh davridagi ish haqidan jamg‘arilgan mablag‘ga kvartira sotib olinib, Shoxrux nomiga rasmiylashtirildi. Gulnoza bu davrda bolalarni parvarish qilib, ishlamagan. 2025-yil fevralida Shoxrux kvartirani Gulnozaning notarial tasdiqlangan roziligini olmasdan Ahmedov Murodga sotdi; Murod Shoxruxning uylangan ekanini bilgan. Gulnoza bitim haqida 2025-yil 10-martda xabar topdi va 2026-yil 20-fevralda sudga da’vo berdi. Shoxrux kvartira uning nomida va uning ish haqiga olinganini, shuning uchun Gulnozaning roziligi kerak emasligini aytmoqda.",
+   "savollar": [
+    "Kvartira kimning mulki hisoblanadi?",
+    "Gulnoza bitimni haqiqiy emas deb topishni talab qila oladimi va u muddatni o‘tkazib yubormaganmi?"
+   ],
+   "irac": {
+    "muammo": "Nikoh davrida erning ish haqiga olinib, uning nomiga rasmiylashtirilgan kvartira er-xotinning umumiy mulkimi va xotinning notarial roziligisiz tuzilgan sotish bitimini u belgilangan muddatda nizolay oladimi?",
+    "norma": "Oila kodeksi 23-moddasiga ko‘ra nikoh davrida orttirilgan mol-mulk, shu jumladan har birining mehnat daromadiga olingan ko‘chmas ashyolar, kimning nomiga rasmiylashtirilganidan qat’i nazar, er-xotinning birgalikdagi umumiy mulki hisoblanadi; er yoki xotin uy-ro‘zg‘or yuritish, bolalarni parvarish qilish bilan band bo‘lib, mustaqil daromadga ega bo‘lmasa ham umumiy mol-mulkka teng huquqqa ega. 24-moddaning 4-qismiga ko‘ra o‘z nomidagi umumiy ko‘chmas mol-mulkni tasarruf etish uchun er (xotin) ikkinchisining notarial tasdiqlangan roziligini olishi lozim, rozilik olinmagan er yoki xotin bitim amalga oshirilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlab 1 yil davomida uni sud tartibida haqiqiy emas deb topishni talab qilishga haqli.",
+    "tahlil": "Kvartira 2021-yilda, ya’ni nikoh davrida, Shoxruxning mehnat daromadiga olingan; uning faqat Shoxrux nomiga rasmiylashtirilgani mulkning umumiyligiga ta’sir qilmaydi. Gulnozaning ishlamagani bolalarni parvarish qilish bilan bog‘liq, demak uning huquqi teng. Kvartira ko‘chmas mulk bo‘lgani uchun uni sotishga Gulnozaning notarial tasdiqlangan roziligi zarur edi, u olinmagan. Gulnoza bitim haqida 2025-yil 10-martda bilgan, 1 yillik muddat 2026-yil 10-martda tugaydi; da’vo 2026-yil 20-fevralda berilgani uchun muddat o‘tmagan. Bundan tashqari, xaridor Murod Shoxruxning uylanganini bilgan.",
+    "xulosa": "Kvartira er-xotinning birgalikdagi umumiy mulki (Oila kodeksi 23-modda 1-3-qism). Notarial rozilik olinmagani sababli Gulnoza bitimni haqiqiy emas deb topishni talab qilishga haqli va 1 yillik muddat ichida murojaat qilgan (Oila kodeksi 24-modda 4-qism)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Mulkning huquqiy rejimi va bitimni nizolash muddati masalalari ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Oila kodeksi 23 va 24-moddalari (4-qism) to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Nom bilan rasmiylashtirish va xotin ishlamaganligi baholangan, muddat sanalar bo‘yicha hisoblangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har ikki savolga asosli javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Oila kodeksi 23-modda 1-qism, 2-qism, 3-qism; Oila kodeksi 24-modda 4-qism"
+  },
+  {
+   "id": "fh1-09-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Farg‘ona Metall» MChJ va «Quva Temir» MChJ ombor binosiga 3/5 va 2/5 ulushda egalik qiladi. Sud qarori bilan «Quva Temir» MChJdan «Rishton Savdo» AJ foydasiga 900 mln so‘m undirilishi kerak, ammo MChJda boshqa mol-mulk yetarli emas. Ekspertiza binodan ulushni asl holida ajratib bo‘lmasligini aniqladi. «Rishton Savdo» AJ iqtisodiy sudga butun binoni kimoshdi savdosida sotib, tushgan mablag‘dan qarzni undirishni so‘radi. «Farg‘ona Metall» MChJ bunga e’tiroz bildirib, agar «Quva Temir» MChJ ulushi kimoshdi savdosida sotilsa ham, uni imtiyozli sotib olish huquqiga ega ekanini aytdi. «Quva Temir» MChJ o‘z ulushini «Farg‘ona Metall» MChJga sotishni hali taklif qilmagan.",
+   "savollar": [
+    "Kreditor butun binoni sotishni talab qilishga haqlimi?",
+    "Undiruv «Quva Temir» MChJ ulushiga qanday tartibda qaratilishi kerak?",
+    "«Farg‘ona Metall» MChJ kimoshdi savdosida imtiyozli sotib olish huquqiga egami va uning manfaatlari qanday himoyalanadi?"
+   ],
+   "dastlabki_xulosa": "Kreditor butun binoni emas, faqat qarzdorning 2/5 ulushiga undiruv qaratishi mumkin; ulushni asl holida ajratib bo‘lmagani uchun u avval qarzdor ulushini «Farg‘ona Metall» MChJga qiymatiga mutanosib narxda sotishini talab qilishi, MChJ voz kechsagina ulushni sud orqali kimoshdi savdosida sotishni talab qilishi mumkin; kimoshdi savdosida imtiyozli sotib olish huquqi qo‘llanmaydi.",
+   "irac": {
+    "muammo": "Umumiy ulushli mulk ishtirokchisining kreditori undiruvni qaysi mol-mulkka va qanday ketma-ketlikda qaratadi hamda boshqa ishtirokchi kimoshdi savdosida imtiyozli sotib olish huquqiga egami?",
+    "norma": "FK 227-moddasining 1-qismiga ko‘ra ulushli mulk ishtirokchisining kreditori mulkdorda boshqa mol-mulk yetarli bo‘lmaganda undiruvni qarzdorning ulushiga qaratish uchun uni ajratishni talab qiladi; 2-qismiga ko‘ra ulushni asli holida ajratib bo‘lmasa yoki qolgan ishtirokchilar e’tiroz bildirsa, kreditor qarzdor ulushini qolgan ishtirokchilarga qiymatiga mutanosib narxda sotib, tushumni qarzni uzishga qaratishini talab qiladi; 3-qismiga ko‘ra ular sotib olishdan voz kechsa, kreditor ulushni kimoshdi savdosida sotishni sud orqali talab qiladi. FK 224-moddasining 1-qismiga ko‘ra qolgan mulkdorlarning imtiyozli sotib olish huquqi kimoshdi savdosi orqali sotish hollariga taalluqli emas.",
+    "tahlil": "Binoning 3/5 qismi «Farg‘ona Metall» MChJga tegishli, u qarzdor emas, shuning uchun uning ulushi qarzga javob bermaydi; kreditor faqat qarzdorning 2/5 ulushiga undiruv qaratishi mumkin, butun binoni sotish talabi bu qoidaga zid. Qarzdorda boshqa mol-mulk yetarli emas, ya’ni ulushga undiruv qaratish sharti bor. Ekspertiza ulushni asl holida ajratib bo‘lmasligini aniqlagan, shuning uchun kreditor bevosita kimoshdi savdosini emas, avval qarzdor ulushini «Farg‘ona Metall» MChJga qiymatiga mutanosib narxda sotishini talab qilishi kerak; ulush hali taklif qilinmagan. «Farg‘ona Metall» MChJ sotib olishdan voz kechsagina ulush sud orqali kimoshdi savdosida sotiladi. Kimoshdi savdosida esa imtiyozli sotib olish huquqi qo‘llanmaydi, shuning uchun «Farg‘ona Metall» MChJning manfaati savdodan oldingi bosqichda — ulushni mutanosib narxda sotib olish imkoniyati orqali himoyalanadi.",
+    "xulosa": "1) Kreditorning butun binoni sotish haqidagi talabi asossiz, undiruv faqat qarzdorning 2/5 ulushiga qaratiladi (FK 227-modda 1-qism). 2) Ulushni ajratib bo‘lmagani uchun avval qarzdor ulushini «Farg‘ona Metall» MChJga mutanosib narxda sotishi talab qilinadi, u voz kechsagina ulush sud orqali kimoshdi savdosida sotiladi (FK 227-modda 2-qism, 3-qism). 3) Kimoshdi savdosida «Farg‘ona Metall» MChJ imtiyozli huquqqa ega emas, uning manfaati savdodan oldin ulushni sotib olish imkoniyati bilan ta’minlanadi (FK 224-modda 1-qism)."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Uchala savolga qisqa javob boshida bayon qilingan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Undiruv obyekti, ketma-ketlik va imtiyozli huquq masalalari ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 227-moddaning 3 qismi va 224-moddaning 1-qismi to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ikkinchi mulkdor ulushining daxlsizligi, ajratishning imkonsizligi va bosqichlar faktlar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Dastlabki xulosa tasdiqlangan, har bir savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 224-modda 1-qism; FK 227-modda 1-qism, 2-qism, 3-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Xususiy mulk huquqi",
+   "tarif": "Shaxsning qonunchilikka muvofiq qo‘lga kiritgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish huquqi; mol-mulk miqdori va qiymati cheklanmaydi.",
+   "asos": "FK 207-modda"
+  },
+  {
+   "atama": "Xususiy mulk subyektlari",
+   "tarif": "Fuqarolar, xo‘jalik shirkatlari va jamiyatlari, kooperativlar, jamoat birlashmalari, ijtimoiy fondlar va davlatga qarashli bo‘lmagan boshqa yuridik shaxslar.",
+   "asos": "FK 208-modda"
+  },
+  {
+   "atama": "Ommaviy mulk",
+   "tarif": "Respublika mulki va ma’muriy-hududiy tuzilmalar mulkidan (munitsipal mulk) iborat bo‘lgan davlat mulki.",
+   "asos": "FK 213-modda 1-qism"
+  },
+  {
+   "atama": "Respublika mulki",
+   "tarif": "Yer, yer osti boyliklari, suv va boshqa tabiiy boyliklar, respublika budjeti mablag‘lari, oltin zaxirasi, davlat fondlari va boshqa mol-mulk; Oliy Majlis, Prezident, Hukumat tasarruf etadi.",
+   "asos": "FK 214-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Munitsipal mulk",
+   "tarif": "Mahalliy hokimiyat organlarining mol-mulki, mahalliy budjet mablag‘lari, munitsipal uy-joy fondi, kommunal xo‘jalik va boshqa mol-mulk; mahalliy hokimiyat organlari tasarruf etadi.",
+   "asos": "FK 215-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Kooperativ uy-joyga mulk huquqi",
+   "tarif": "Kooperativ a’zosi pay badallarini batamom to‘lab bo‘lganidan keyin vujudga keladigan mulk huquqi.",
+   "asos": "FK 210-modda 3-qism"
+  },
+  {
+   "atama": "Ko‘p kvartirali uyning umumiy mol-mulki",
+   "tarif": "Uyning umumiy joylari, konstruksiyalari, zinapoyalari, liftlari, tomlari va tarmoqlari; joy mulkdorlariga ulushli mulk huquqida tegishli, ulush alohida berilmaydi.",
+   "asos": "FK 211-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "O‘zboshimchalik bilan qurilgan imorat",
+   "tarif": "Qurilish uchun ajratilmagan uchastkada, ruxsatnomasiz yoki normalarni jiddiy buzib qurilgan ko‘chmas mulk; quruvchi unga mulk huquqini ololmaydi.",
+   "asos": "FK 212-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Umumiy mulk",
+   "tarif": "2 yoki undan ortiq shaxsning egaligida bo‘lgan mol-mulk; ulushli yoki birgalikdagi bo‘lishi mumkin.",
+   "asos": "FK 216-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Ulushli mulk",
+   "tarif": "Mulkdorlardan har birining mulk huquqidagi ulushi aniqlab qo‘yilgan umumiy mulk; qonunda boshqacha nazarda tutilmasa, umumiy mulk ulushli bo‘ladi.",
+   "asos": "FK 216-modda 2-qism, 3-qism"
+  },
+  {
+   "atama": "Birgalikdagi mulk",
+   "tarif": "Ulushlar aniqlab qo‘yilmagan umumiy mulk; bo‘linmaydigan ashyo yoki qonun, shartnomada nazarda tutilgan hollarda vujudga keladi.",
+   "asos": "FK 216-modda 2-qism, 4-qism, 5-qism"
+  },
+  {
+   "atama": "Ulushlar tengligi",
+   "tarif": "Ulushlar qonun asosida belgilanmasa va barcha ishtirokchilar kelishuvi bilan aniqlanmagan bo‘lsa, ular teng deb hisoblanadi.",
+   "asos": "FK 217-modda 1-qism"
+  },
+  {
+   "atama": "Ajratib olinmaydigan yaxshilash",
+   "tarif": "Foydalanish tartibiga rioya qilib, o‘z hisobidan qilingan yaxshilash; ishtirokchiga ulushini tegishli darajada ko‘paytirish huquqini beradi.",
+   "asos": "FK 217-modda 3-qism"
+  },
+  {
+   "atama": "Imtiyozli sotib olish huquqi",
+   "tarif": "Ulush sotilganda qolgan mulkdorlarning uni o‘sha narx va teng shartlarda birinchi navbatda sotib olish huquqi; kimoshdi savdosida qo‘llanmaydi.",
+   "asos": "FK 224-modda 1-qism"
+  },
+  {
+   "atama": "Ulushni asl holida ajratish",
+   "tarif": "Kelishuv bo‘lmasa, ulushli mulk ishtirokchisining o‘z ulushini umumiy mol-mulkdan natura holida ajratib berishni sud orqali talab qilishi.",
+   "asos": "FK 223-modda 2-qism, 3-qism"
+  },
+  {
+   "atama": "Ulush uchun kompensatsiya",
+   "tarif": "Ulushni ajratish o‘rniga boshqa mulkdorlar to‘laydigan qiymat; olingach ulushga huquq yo‘qoladi.",
+   "asos": "FK 223-modda 6-qism, 7-qism"
+  },
+  {
+   "atama": "Undiruvni ulushga qaratish",
+   "tarif": "Mulkdorda boshqa mol-mulk yetarli bo‘lmaganda kreditorning qarzdor ulushini ajratish, qolgan ishtirokchilarga sotish yoki kimoshdi savdosida sotishni talab qilishi.",
+   "asos": "FK 227-modda"
+  },
+  {
+   "atama": "Er-xotinning umumiy mulki",
+   "tarif": "Nikoh davrida orttirilgan mol-mulk, kimning nomiga rasmiylashtirilganidan qat’i nazar; qonun yoki nikoh shartnomasida boshqacha bo‘lmasa, birgalikdagi mulk.",
+   "asos": "Oila kodeksi 23-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Er va xotin har birining mulki",
+   "tarif": "Nikohgacha tegishli bo‘lgan hamda nikoh davrida hadya, meros yoki boshqa bepul bitimlar asosida olingan mol-mulk.",
+   "asos": "Oila kodeksi 25-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "fh1-09-S1",
+   "vaziyat": "«Yangiyo‘l Qurilish» MChJ o‘ziga doimiy egalik qilish va foydalanish huquqi asosida berilgan yer uchastkasida ruxsatnomasiz ombor qurdi va iqtisodiy sudga omborga mulk huquqini tan olish haqida da’vo berdi. MChJ omborning qurilish normalariga mosligi va boshqalarning huquqlarini buzmasligi haqida dalil taqdim etmadi. U sud o‘zi davlat organlaridan xulosa so‘rab olishini iltimos qildi.",
+   "variantlar": [
+    "Davlat organlaridan xulosa talab qilib, olingan dalillar bo‘yicha hal qiladi",
+    "Da’voni rad etadi, chunki da’vogar zarur holatlarni isbotlamagan",
+    "Da’voni qanoatlantiradi, chunki uchastka MChJning doimiy egaligida"
+   ],
+   "c": 1,
+   "izoh": "Uchastkaga doimiy egalik qiluvchi shaxsning o‘zboshimcha imoratga mulk huquqi tan olinishi mumkin, biroq da’vogar imoratning normalarga mosligini, boshqalarning huquqlarini buzmasligini va xavf tug‘dirmasligini isbotlashi lozim. Sud bu holatlarni o‘z tashabbusi bilan davlat organlaridan dalil talab qilib emas, da’vogar dalillari asosida aniqlaydi; ular isbotlanmasa, da’vo rad etiladi.",
+   "asos": "FK 212-modda 4-qism, 5-qism; Oliy xo‘jalik sudi Plenumining 19.11.2010 yildagi 220-son qarori, 12.3-band, 12.4-band"
+  },
+  {
+   "id": "fh1-09-S2",
+   "vaziyat": "Po‘latov Ravshan nikoh davrida umumiy mablag‘ga olingan, o‘z nomidagi avtomobilni xotini Po‘latova Nilufarning roziligisiz Islomov Behruzga sotdi. Behruz Nilufarning bitimga qarshi ekanini bilmagan va bilishi mumkin ham emas edi. Nilufar bitimni haqiqiy emas deb topishni so‘rab sudga murojaat qildi.",
+   "variantlar": [
+    "Bitimni haqiqiy emas deb topadi, chunki Nilufar bitimga rozi bo‘lmagan",
+    "Bitimni haqiqiy emas deb topadi, chunki notarial rozilik olinmagan",
+    "Da’voni rad etadi, chunki xaridor xotinning rozi emasligini bilmagan"
+   ],
+   "c": 2,
+   "izoh": "Er-xotindan biri umumiy mol-mulkni tasarruf etganda ikkinchisining roziligi bor deb hisoblanadi. Bunday bitim rozilik yo‘qligi sababli faqat ikkinchi taraf bu haqda bilgan yoki bilishi lozim bo‘lgani isbotlansa haqiqiy emas deb topiladi; notarial rozilik esa ko‘chmas mulk bo‘yicha talab qilinadi.",
+   "asos": "Oila kodeksi 24-modda 2-qism, 3-qism, 4-qism"
+  },
+  {
+   "id": "fh1-09-S3",
+   "vaziyat": "Aka-uka Qosimov Nodir va Qosimov Jasur ota-onasidan meros qolgan hovliga meros guvohnomasiga ko‘ra teng ulushda egalik qiladi. Ular qaysi xonalardan kim foydalanishi borasida kelisha olmadi. Nodir sudga hovlidan foydalanish tartibini belgilashni so‘rab da’vo berdi, Jasur esa bu masala faqat ularning kelishuvi bilan hal qilinadi, deb e’tiroz bildirdi.",
+   "variantlar": [
+    "Da’voni ko‘rmaydi, chunki foydalanish tartibi kelishuv bilan belgilanadi",
+    "Ulushlarni hisobga olib, hovlidan foydalanish tartibini belgilaydi",
+    "Hovlini sotishni buyurib, pulni ulushlarga teng taqsimlaydi"
+   ],
+   "c": 1,
+   "izoh": "Ulushli mulkka egalik qilish va undan foydalanish ishtirokchilar kelishuviga muvofiq amalga oshiriladi, kelishuvga erishilmasa, tartibni sud belgilaydi. Bunda har bir ishtirokchi ulushiga teng qism egaligiga berilishiga haqli.",
+   "asos": "FK 219-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "fh1-09-S4",
+   "vaziyat": "Aka-uka Karimov Zafar va Karimov Doston shartnoma asosida avtomashina ta’mirlash ustaxonasini birgalikdagi mulk qilib sotib olishgan. Doston umumiy mol-mulkka ulushli mulk belgilashni so‘ragan edi, Zafar rozi bo‘lmadi. Doston sudga ustaxonaga ulushli mulk belgilash haqida da’vo berdi.",
+   "variantlar": [
+    "Da’voni rad etadi, chunki ulushli mulk ishtirokchilar kelishuvi bilan belgilanadi",
+    "Ustaxonani sotishni buyurib, tushgan pulni ishtirokchilarga teng bo‘ladi",
+    "Da’voni qanoatlantirib, umumiy mol-mulkka ulushli mulk belgilaydi"
+   ],
+   "c": 2,
+   "izoh": "Birgalikdagi mulk ishtirokchilarining kelishuvi bilan, kelishuvga erishilmasa esa sud qarori bilan umumiy mol-mulk ularning ulushli mulki qilib belgilanishi mumkin. Shu sababli Zafarning roziligi yo‘qligi da’voni rad etish uchun asos bo‘lmaydi.",
+   "asos": "FK 216-modda 6-qism"
+  },
+  {
+   "id": "fh1-09-S5",
+   "vaziyat": "«Bekobod Un» MChJ va «Sayhun Don» MChJ shartnomaga ko‘ra omborga teng ulushda egalik qiladi. «Bekobod Un» MChJ o‘z hisobidan ombor tomiga shikast yetkazmasdan yechib olinadigan quyosh panellarini o‘rnatdi. Ishtirokchilar o‘rtasida yaxshilashlar haqida kelishuv yo‘q. «Sayhun Don» MChJ panellarni umumiy mulk deb, ulardan teng foydalanishni talab qildi.",
+   "variantlar": [
+    "Panellarni ularni o‘rnatgan «Bekobod Un» MChJning mulki deb topadi",
+    "Panellarni umumiy mol-mulk tarkibiga qo‘shilgan deb topadi",
+    "Panellarni ishtirokchilar o‘rtasida ulushga mutanosib bo‘ladi"
+   ],
+   "c": 0,
+   "izoh": "Umumiy mol-mulkdagi ajratib olinadigan yaxshilashlar, ishtirokchilar kelishuvida boshqacha tartib bo‘lmasa, ularni amalga oshirgan ishtirokchining mulkiga qo‘shiladi. Faqat ajratib olinmaydigan yaxshilash ishtirokchining ulushini ko‘paytirish uchun asos bo‘ladi.",
+   "asos": "FK 217-modda 3-qism, 4-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "fh1-09-M1",
+   "topshiriq": "Mol-mulkni FKga ko‘ra u tegishli bo‘lgan mulk turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Yer osti boyliklari",
+     "Respublika mulki"
+    ],
+    [
+     "Munitsipal uy-joy fondi",
+     "Ma’muriy-hududiy tuzilma mulki"
+    ],
+    [
+     "Ijtimoiy fondning mol-mulki",
+     "Xususiy mulk"
+    ],
+    [
+     "Ko‘p kvartirali uyning liftlari va zinapoyalari",
+     "Joy mulkdorlarining ulushli mulki"
+    ],
+    [
+     "Bo‘linmaydigan ashyo 2 shaxs mulkiga o‘tganda",
+     "Umumiy birgalikdagi mulk"
+    ]
+   ],
+   "asos": "FK 208-modda; FK 211-modda 1-qism; FK 214-modda 1-qism; FK 215-modda 1-qism; FK 216-modda 4-qism"
+  },
+  {
+   "id": "fh1-09-M2",
+   "topshiriq": "Ulushli mulkdagi holatni uning huquqiy oqibati bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ulush imtiyozli huquqni buzib sotildi",
+     "Xaridorning huquq va majburiyatlarini o‘tkazish talabi"
+    ],
+    [
+     "Ulushni asl holida ajratib bo‘lmaydi",
+     "Ulush qiymatini to‘lashni talab qilish"
+    ],
+    [
+     "Ajratib olinmaydigan yaxshilash qilindi",
+     "Ulushni tegishli darajada ko‘paytirish"
+    ],
+    [
+     "Zarur bo‘lmagan xarajat roziliksiz qilindi",
+     "Xarajat uni qilgan mulkdor zimmasida qoladi"
+    ],
+    [
+     "Ulush uchun kompensatsiya olindi",
+     "Umumiy mol-mulkdagi ulushga huquq yo‘qoladi"
+    ]
+   ],
+   "asos": "FK 217-modda 3-qism; FK 221-modda 2-qism; FK 223-modda 4-qism, 7-qism; FK 224-modda 4-qism"
+  },
+  {
+   "id": "fh1-09-M3",
+   "topshiriq": "Muddatni u belgilangan holat bilan moslashtiring.",
+   "juftlar": [
+    [
+     "1 oy",
+     "Ko‘chmas mulkdagi ulushni imtiyozli sotib olish"
+    ],
+    [
+     "10 kun",
+     "Ko‘char mol-mulkdagi ulushni imtiyozli sotib olish"
+    ],
+    [
+     "3 oy",
+     "Imtiyozli huquq buzilganda xaridor huquqlarini o‘tkazish talabi"
+    ],
+    [
+     "1 yil",
+     "Er-xotinning notarial roziligisiz tuzilgan ko‘chmas mulk bitimini nizolash"
+    ],
+    [
+     "3 yil",
+     "Ajrashgan er-xotinning mol-mulkni bo‘lish talabi"
+    ]
+   ],
+   "asos": "FK 224-modda 3-qism, 4-qism; Oila kodeksi 24-modda 4-qism; Oila kodeksi 27-modda 9-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "fh1-09-B1",
+   "matn": "Xususiy mulk huquqi shaxsning ___ tarzda qo‘lga kiritgan mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish huquqidir.",
+   "javob": [
+    "qonunchilikka muvofiq"
+   ],
+   "asos": "FK 207-modda 1-qism"
+  },
+  {
+   "id": "fh1-09-B2",
+   "matn": "Mol-mulk mulkdorlardan har birining mulk huquqidagi ulushi aniqlab qo‘yilgan (___ mulk) yoki bunday ulushlar aniqlab qo‘yilmagan (___ mulk) holda umumiy mulk bo‘lishi mumkin.",
+   "javob": [
+    "ulushli",
+    "birgalikdagi"
+   ],
+   "asos": "FK 216-modda 2-qism"
+  },
+  {
+   "id": "fh1-09-B3",
+   "matn": "Mulkdorlardan biri o‘z ulushini boshqa shaxsga sotgan vaqtida qolgan mulkdorlar sotilayotgan ulushni u sotiladigan narxda va boshqa teng shartlarda ___ huquqiga egadirlar, kimoshdi savdosi orqali sotish hollari bundan mustasno.",
+   "javob": [
+    "imtiyozli sotib olish"
+   ],
+   "asos": "FK 224-modda 1-qism"
+  },
+  {
+   "id": "fh1-09-B4",
+   "matn": "O‘zboshimchalik bilan imorat qurgan shaxs unga ___ ololmaydi.",
+   "javob": [
+    "mulk huquqini"
+   ],
+   "asos": "FK 212-modda 2-qism"
+  },
+  {
+   "id": "fh1-09-B5",
+   "matn": "Er va xotinning umumiy mol-mulkini bo‘lishda hamda ularning shu mol-mulkdagi ulushlarini aniqlashda, agar er va xotin o‘rtasidagi ___ boshqacha hol nazarda tutilmagan bo‘lsa, er va xotinning ulushlari teng deb hisoblanadi.",
+   "javob": [
+    "nikoh shartnomasida"
+   ],
+   "asos": "Oila kodeksi 28-modda 1-qism"
+  }
+ ]
+}

@@ -1,0 +1,1253 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Jamiyatning iqtisodiy negizlari. Fuqarolik jamiyati institutlari. Ommaviy axborot vositalari",
+ "mavzu_id": "kq1",
+ "mavzu_id_izoh": "Saytdagi k01–k13 ro‘yxatida bu mavzu yo‘q (dastur M10). Fan bo‘yicha aralash o‘yinlarda ishlatiladi.",
+ "dastur_mavzu_raqami": 10,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil 30-aprel referendumida qabul qilingan yangi tahrir, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 65–75, 81, 82, 147–151-moddalar",
+  "«Siyosiy partiyalar to‘g‘risida»gi Qonun (26.12.1996, 337-I; 2025-yil 30-iyuldagi O‘RQ-1077-son Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-54191",
+  "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun (30.04.2004, 617-II), rasmiy lotin matni: https://lex.uz/docs/-168391",
+  "«Kasaba uyushmalari to‘g‘risida»gi Qonun (06.12.2019, O‘RQ-588; 2026-yil 11-iyundagi O‘RQ-1150-son Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-4631281",
+  "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (05.07.2021, O‘RQ-699), rasmiy lotin matni: https://lex.uz/docs/-5491534",
+  "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun (yangi tahrir, 15.01.2007, O‘RQ-78; 2024-yil 20-sentabrdagi O‘RQ-963-son Qonun bilan kiritilgan o‘zgarishlar hisobga olingan), rasmiy lotin matni: https://lex.uz/docs/-1106870",
+  "Konstitutsiyaviy huquq fani o‘quv dasturi (CSU, 2026/2027), M10/A10 «Jamiyatning iqtisodiy negizlari. Fuqarolik jamiyati institutlari. Ommaviy axborot vositalari»",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni ochiq manbada topilmadi; savollar Konstitutsiya va yuqoridagi qonunlar matniga asoslangan"
+ ],
+ "savollar": [
+  {
+   "id": "kh-q1-01",
+   "tur": "test",
+   "q": "Andijon shahar hokimining qarori bilan yo‘lni kengaytirish uchun tadbirkor Xolmatov Sardorning do‘koni buzildi. Bu masala bo‘yicha sud qarori yo‘q, hokimlik Sardorga kompensatsiya taklif qildi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga zid: mulkdan mahrum etish sud qaroriga asoslanmagan",
+    "Konstitutsiyaga mos: mulkdorga kompensatsiya taklif qilingan",
+    "Konstitutsiyaga mos: yo‘l qurilishi davlat ehtiyoji hisoblanadi",
+    "Konstitutsiyaga zid: buzish uchun viloyat Kengashi qarori kerak edi"
+   ],
+   "c": 0,
+   "e": "Mulkdor o‘z mol-mulkidan qonunda nazarda tutilgan hollar va tartibdan tashqari hamda sud qaroriga asoslanmagan holda mahrum etilishi mumkin emas. Kompensatsiya taklifi yoki davlat ehtiyoji sud qarori talabini almashtirmaydi.",
+   "asos": "Konstitutsiya 65-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-02",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini nimani hisobga olgan holda kafolatlaydi?",
+   "o": [
+    "Davlat mulkining iqtisodiyotdagi ustuvorligini",
+    "Iste’molchilar huquqlarining ustuvorligini",
+    "Mahalliy ishlab chiqaruvchilar manfaatlarini",
+    "Davlat budjeti daromadlari ehtiyojlarini"
+   ],
+   "c": 1,
+   "e": "Davlat bozor munosabatlarini rivojlantirish va halol raqobat uchun sharoit yaratib, iqtisodiy faoliyat erkinligini iste’molchilarning huquqlari ustuvorligini hisobga olgan holda kafolatlaydi. Davlat mulkining ustuvorligi esa barcha mulk shakllarining teng huquqliligiga zid bo‘lar edi.",
+   "asos": "Konstitutsiya 65-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-03",
+   "tur": "test",
+   "q": "Mulkdor Rasulov Bekzod o‘z yer uchastkasidagi sexdan chiqindi suvni ariqqa oqizmoqda. Tekshiruvchilarga u: «Mulk meniki, undan xohlaganimcha foydalanaman», dedi. Konstitutsiyaga ko‘ra Bekzodning da’vosi qanday baholanadi?",
+   "o": [
+    "Asosli: mulkdor mol-mulkiga o‘z xohishicha egalik qiladi va foydalanadi",
+    "Asosli: mulkdorning huquqi faqat sud qarori bilan cheklanishi mumkin",
+    "Asossiz: mulkdan foydalanish atrof-muhitga zarar yetkazmasligi kerak",
+    "Asossiz: ishlab chiqarish sexi faqat davlat mulkida bo‘lishi mumkin"
+   ],
+   "c": 2,
+   "e": "Mulkdor mol-mulkiga o‘z xohishicha egalik qiladi, foydalanadi va tasarruf etadi, biroq mol-mulkdan foydalanish atrof-muhitga zarar yetkazmasligi, boshqa shaxslar, jamiyat va davlatning huquq va qonuniy manfaatlarini buzmasligi kerak.",
+   "asos": "Konstitutsiya 66-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-04",
+   "tur": "test",
+   "q": "Tuman hokimligi tadbirkor Karimova Nodiraga yozma ko‘rsatma berib: «Tumanda novvoyxonalar yetarli, faqat tikuvchilik bilan shug‘ullaning», dedi. Qonunchilikda Nodira tanlagan novvoylik faoliyati taqiqlanmagan. Ko‘rsatma qanday baholanadi?",
+   "o": [
+    "Qonuniy: hokimlik hududdagi tadbirkorlik turlarini muvofiqlashtiradi",
+    "Qonuniy: bir xil faoliyat turida monopoliyaning oldi olinmoqda",
+    "Noqonuniy: bunday ko‘rsatmani faqat Vazirlar Mahkamasi bera oladi",
+    "Noqonuniy: tadbirkor faoliyat yo‘nalishini mustaqil tanlashga haqli"
+   ],
+   "c": 3,
+   "e": "Tadbirkorlar qonunchilikka muvofiq har qanday faoliyatni amalga oshirishga va o‘z faoliyati yo‘nalishlarini mustaqil ravishda tanlashga haqli. Hokimlik qonunda taqiqlanmagan faoliyatni cheklab, boshqa yo‘nalishni majburlay olmaydi.",
+   "asos": "Konstitutsiya 67-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-05",
+   "tur": "test",
+   "q": "Viloyat hokimi qaror chiqarib, viloyatda yetishtirilgan kartoshkani boshqa viloyatlarga olib chiqishni taqiqladi. Bu qaror Konstitutsiyaning qaysi qoidasini bevosita buzadi?",
+   "o": [
+    "Tovarlarning erkin harakatlanishi qoidasini",
+    "Mulk shakllarining teng huquqliligi qoidasini",
+    "Monopol faoliyatni cheklash to‘g‘risidagi qoidani",
+    "Umummilliy boyliklarni muhofaza qilish qoidasini"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston hududida iqtisodiy makon birligi, tovarlar, xizmatlar, mehnat resurslari va moliyaviy mablag‘larning erkin harakatlanishi kafolatlanadi. Viloyatlararo olib chiqishni taqiqlash aynan shu kafolatga zid.",
+   "asos": "Konstitutsiya 67-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-06",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra monopol faoliyatga nisbatan qanday qoida belgilangan?",
+   "o": [
+    "Faqat davlat korxonalari uchun ruxsat etiladi",
+    "Qonun bilan tartibga solinadi va cheklanadi",
+    "Hukumat qarori bilan tartibga solinadi",
+    "Mahalliy hokimliklar tomonidan cheklanadi"
+   ],
+   "c": 1,
+   "e": "Monopol faoliyat qonun bilan tartibga solinadi va cheklanadi, ya’ni bu qonun darajasida hal qilinadigan masala. Shu bilan birga davlat halol raqobat uchun shart-sharoitlar yaratadi.",
+   "asos": "Konstitutsiya 67-modda 4-qism; Konstitutsiya 65-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-07",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagilardan qaysi biri umummilliy boylik sifatida bevosita sanab o‘tilgan?",
+   "o": [
+    "Davlat korxonalari mol-mulki",
+    "Madaniy meros obyektlari",
+    "O‘simlik va hayvonot dunyosi",
+    "Oltin-valyuta zaxiralari"
+   ],
+   "c": 2,
+   "e": "Yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir va davlat muhofazasidadir. Qolgan obyektlar bu moddada sanab o‘tilmagan.",
+   "asos": "Konstitutsiya 68-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-08",
+   "tur": "test",
+   "q": "Fermer Jo‘rayev Anvar qo‘shnisiga: «Konstitutsiyaga ko‘ra yer umummilliy boylik, shuning uchun u xususiy mulk bo‘la olmaydi», dedi. Anvarning fikri qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: umummilliy boylik faqat davlat mulki bo‘lishi mumkin",
+    "To‘g‘ri: yerga faqat umrbod meros qilib egalik qilish mumkin",
+    "Noto‘g‘ri: yer hech qanday shartsiz istalgan shaxsning xususiy mulki bo‘ladi",
+    "Noto‘g‘ri: yer qonundagi shartlar asosida xususiy mulk bo‘la oladi"
+   ],
+   "c": 3,
+   "e": "Yer qonunda nazarda tutilgan hamda undan oqilona foydalanishni va uni umummilliy boylik sifatida muhofaza qilishni ta’minlovchi shartlar asosida va tartibda xususiy mulk bo‘lishi mumkin. Demak, xususiy mulk taqiqlanmagan, lekin shartsiz ham emas.",
+   "asos": "Konstitutsiya 68-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-09",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagilardan qaysi biri fuqarolik jamiyatining asosini tashkil etuvchi institutlar qatorida nomlangan?",
+   "o": [
+    "Fuqarolarning o‘zini o‘zi boshqarish organlari",
+    "Mahalliy davlat hokimiyatining vakillik organlari",
+    "Huquqni muhofaza qiluvchi davlat organlari",
+    "Davlat unitar korxonalari va muassasalari"
+   ],
+   "c": 0,
+   "e": "Fuqarolik jamiyatining asosini jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari hamda ommaviy axborot vositalari tashkil etadi. Qolgan variantlarda davlat tuzilmalari ko‘rsatilgan.",
+   "asos": "Konstitutsiya 69-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-10",
+   "tur": "test",
+   "q": "Viloyat adliya boshqarmasi o‘z buyrug‘i bilan «Yashil Vodiy» ekologik jamoat birlashmasining faoliyatini 3 oyga to‘xtatib qo‘ydi. Birlashma rahbari Mirzayeva Dilfuza buyruqni Konstitutsiyaga zid deb hisoblaydi. Kim haq?",
+   "o": [
+    "Boshqarma: birlashmani ro‘yxatdan o‘tkazgan organ uni to‘xtata oladi",
+    "Dilfuza: bunday cheklash faqat sud qarori asosida amalga oshiriladi",
+    "Boshqarma: 6 oydan kam muddatga to‘xtatish ma’muriy tartibda mumkin",
+    "Dilfuza: bunday cheklash faqat Adliya vazirligi qarori bilan mumkin"
+   ],
+   "c": 1,
+   "e": "Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlash yoki cheklab qo‘yish faqat sud qarori asosida amalga oshiriladi. Ro‘yxatdan o‘tkazgan organning maqomi ham, muddatning qisqaligi ham ma’muriy to‘xtatishni qonuniy qilmaydi.",
+   "asos": "Konstitutsiya 70-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-11",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagi tashkilotlardan qaysi birining tashkil etilishi taqiqlanadi?",
+   "o": [
+    "Faqat ayollarni a’zolikka qabul qiluvchi jamoat birlashmasi",
+    "Faqat nogironligi bo‘lgan shaxslarni birlashtiruvchi tashkilot",
+    "Faqat bir din vakillarini birlashtiruvchi siyosiy partiya",
+    "Faqat bir kasb vakillarini birlashtiruvchi ijodiy uyushma"
+   ],
+   "c": 2,
+   "e": "Milliy va diniy belgilariga ko‘ra siyosiy partiyalarning tashkil etilishi va faoliyati taqiqlanadi. Xotin-qizlar, nogironligi bo‘lgan shaxslar tashkilotlari va ijodiy uyushmalar esa Konstitutsiyada jamoat birlashmalari sifatida e’tirof etilgan.",
+   "asos": "Konstitutsiya 71-modda 1-qism; Konstitutsiya 70-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-12",
+   "tur": "test",
+   "q": "Tuman hokimi «Mehr Qo‘li» xayriya jamg‘armasi rahbari To‘xtayev Ulug‘bekka yozma ko‘rsatma berib, jamg‘arma yordamni faqat hokimlik tasdiqlagan ro‘yxatdagi oilalarga berishini talab qildi. Jamg‘arma nodavlat notijorat tashkiloti. Ko‘rsatma qanday baholanadi?",
+   "o": [
+    "Qonuniy: hokim hududdagi ijtimoiy yordamni muvofiqlashtiradi",
+    "Qonuniy: xayriya yordami ijtimoiy himoya siyosatining qismi",
+    "Noqonuniy: bunday ko‘rsatmani faqat adliya organi bera oladi",
+    "Noqonuniy: davlat organlari NNT faoliyatiga aralasha olmaydi"
+   ],
+   "c": 3,
+   "e": "Davlat organlari va mansabdor shaxslarning nodavlat notijorat tashkilotlari faoliyatiga aralashishiga yo‘l qo‘yilmaydi. Yordam oluvchilarni tanlash jamg‘armaning o‘z ustaviy faoliyati doirasidagi masala.",
+   "asos": "Konstitutsiya 72-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-13",
+   "tur": "test",
+   "q": "«Nur Tekstil» MChJ ishga qabul qilinayotgan Sobirova Loladan kasaba uyushmasiga a’zo bo‘lmaslik haqida yozma majburiyat oldi. Lola uni o‘z qo‘li bilan imzoladi. Bu majburiyat qanday huquqiy oqibatga ega?",
+   "o": [
+    "Haqiqiy emas: a’zolikka oid majburiyat olish taqiqlangan",
+    "Haqiqiy: Lola majburiyatni o‘z xohishi bilan imzolagan",
+    "Haqiqiy: mehnat shartnomasi amal qilguncha Lolani bog‘laydi",
+    "Haqiqiy emas: majburiyat notarial tasdiqlanmagan"
+   ],
+   "c": 0,
+   "e": "Kasaba uyushmalariga a’zo bo‘lish ixtiyoriy, ishga qabul qilishni a’zolik yoki a’zo bo‘lmaslik bilan bog‘lash taqiqlanadi. Xodimning kasaba uyushmasiga a’zo bo‘lmaslikka doir yozma yoki og‘zaki majburiyatlari haqiqiy emas.",
+   "asos": "Konstitutsiya 73-modda; «Kasaba uyushmalari to‘g‘risida»gi Qonun 8-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-14",
+   "tur": "test",
+   "q": "Kollejda o‘qiyotgan 16 yoshli Abdullayev Jahongir kasaba uyushmasiga a’zo bo‘lmoqchi, u hech qayerda ishlamaydi. Kollej direktori: «Kasaba uyushmasi faqat ishlovchilar uchun», dedi. Jahongir a’zo bo‘lishga haqlimi?",
+   "o": [
+    "Haqli emas: a’zolik faqat mehnat shartnomasi bilan ishlovchilarga tegishli",
+    "Haqli: ta’lim olayotgan 15 yoshga to‘lgan shaxslar ham a’zo bo‘la oladi",
+    "Haqli emas: kasaba uyushmasiga 18 yoshdan boshlab a’zo bo‘linadi",
+    "Haqli: lekin faqat ota-onasining yozma roziligi bilan a’zo bo‘la oladi"
+   ],
+   "c": 1,
+   "e": "Mehnat faoliyatini amalga oshirayotgan fuqarolar bilan bir qatorda o‘rta maxsus, kasb-hunar va oliy ta’lim muassasalarida ta’lim olayotgan 15 yoshga to‘lgan shaxslar ham oldindan ruxsat olmay kasaba uyushmalariga a’zo bo‘lish huquqiga ega.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 4-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-15",
+   "tur": "test",
+   "q": "Hamidova Zulfiya viloyat kasaba uyushmalari kengashi raisi etib saylangani sababli zavoddagi ishidan ozod etilgan edi. 5 yillik vakolati tugagach, zavod uning lavozimi boshqa xodim bilan band ekanini aytdi. Zulfiyaning huquqi qanday?",
+   "o": [
+    "Zavod uni qayta ishga olishga majbur emas, chunki ish joyi band",
+    "Faqat bo‘sh o‘rin paydo bo‘lganda navbat asosida ishga olinadi",
+    "Avvalgi ishi, u bo‘lmasa avvalgisiga teng boshqa ish berilishi shart",
+    "Uni kasaba uyushmasi o‘z apparatida ishlatishda davom etishi shart"
+   ],
+   "c": 2,
+   "e": "Kasaba uyushmalari organlaridagi saylanadigan lavozimga saylangani tufayli ishidan ozod etilgan xodimga vakolatlari tugagach avvalgi ishi, bunday ish bo‘lmasa o‘sha tashkilotda yoki xodimning roziligi bilan boshqa tashkilotda avvalgisiga teng ish beriladi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 16-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-16",
+   "tur": "test",
+   "q": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra quyidagi shaxslardan qaysi biri siyosiy partiyaga a’zo bo‘la oladi?",
+   "o": [
+    "Fuqarolik ishlari bo‘yicha tuman sudyasi",
+    "Tuman prokuraturasining tergovchisi",
+    "Milliy gvardiya qismining xodimi",
+    "Davlat oliy ta’lim muassasasi professori"
+   ],
+   "c": 3,
+   "e": "Sudyalar, prokurorlar va prokuratura tergovchilari, ichki ishlar, Milliy gvardiya va davlat xavfsizlik xizmati xodimlari hamda harbiy xizmatchilar partiyaga a’zo bo‘la olmaydi. Oliy ta’lim muassasasi professori bu ro‘yxatga kirmaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-17",
+   "tur": "test",
+   "q": "«Taraqqiyot» siyosiy partiyasi a’zosi Ahmedov Shavkat partiyadan chiqmasdan «Yangi Avlod» partiyasiga ham a’zolikka ariza berdi. U har 2 partiyaning dasturini ham qo‘llab-quvvatlaydi. Bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Yo‘q: fuqaro bir paytda faqat bitta partiyaga a’zo bo‘la oladi",
+    "Ha: agar partiyalarning dasturlari bir-biriga zid bo‘lmasa",
+    "Ha: agar har 2 partiyaning rahbar organlari rozilik bersa",
+    "Yo‘q: boshqa partiyaga o‘tish uchun 1 yil kutish kerak"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston fuqarosi bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin. Shavkat «Yangi Avlod»ga a’zo bo‘lishi uchun avval «Taraqqiyot»dan chiqishi kerak, qonunda kutish muddati belgilanmagan.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-18",
+   "tur": "test",
+   "q": "«Oltin Don» MChJ direktori Yusupov Sanjar xodimlarga ish vaqtida «Taraqqiyot» partiyasi uchun aholidan imzo yig‘ishni topshirdi va buning uchun qo‘shimcha haq to‘lashga va’da berdi. Bu topshiriq qanday baholanadi?",
+   "o": [
+    "Qonuniy: xodimlarga bu ish uchun qo‘shimcha haq to‘lanmoqda",
+    "Man etilgan: ish beruvchi ish vaqtida partiya ishini talab qila olmaydi",
+    "Qonuniy: xususiy korxona partiyalarni qo‘llab-quvvatlashga haqli",
+    "Man etilgan: imzo yig‘ishni faqat partiya a’zolari bajara oladi"
+   ],
+   "c": 1,
+   "e": "Xususiy ish beruvchilarning o‘z xodimlaridan mehnat vazifalarini bajarayotgan paytda partiya nomidan siyosiy faoliyat bilan shug‘ullanishni talab qilishi man etiladi. Qo‘shimcha haq va’da qilinishi bu taqiqni bekor qilmaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 5-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-19",
+   "tur": "test",
+   "q": "Siyosiy partiya o‘z ustavini buzgan va Adliya vazirligi belgilagan muddatda buzishlarni bartaraf etmagan. Qonunga ko‘ra partiyaning faoliyatini to‘xtatib turish qanday tartibda amalga oshiriladi?",
+   "o": [
+    "Adliya vazirligi tomonidan 6 oygacha muddatga",
+    "Oliy sud tomonidan 1 yilgacha muddatga",
+    "Oliy sud tomonidan 6 oygacha muddatga",
+    "Konstitutsiyaviy sud tomonidan 3 oygacha muddatga"
+   ],
+   "c": 2,
+   "e": "Buzishlar belgilangan muddatda bartaraf etilmasa, Adliya vazirligi yoki Bosh prokurorning taqdimnomasiga binoan Oliy sud partiya faoliyatini 6 oygacha muddatga to‘xtatib turishi mumkin. Adliya vazirligining o‘zi faqat buzishlarni ko‘rsatib, ularni bartaraf etish muddatini belgilaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 10-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-20",
+   "tur": "test",
+   "q": "Qonunga ko‘ra siyosiy partiya quyidagilardan qaysi biridan xayriya yordamini qonuniy qabul qila oladi?",
+   "o": [
+    "Chet el investitsiyalari ishtirokidagi korxonadan",
+    "Ro‘yxatdan o‘tgan mahalliy diniy tashkilotdan",
+    "Mahalladagi fuqarolar yig‘inining mablag‘idan",
+    "O‘zbekistonlik tadbirkorning shaxsiy mablag‘idan"
+   ],
+   "c": 3,
+   "e": "Siyosiy partiya xayriya yordamini faqat O‘zbekiston yuridik shaxslari (chet el investitsiyali korxonalar bundan mustasno) va fuqarolaridan oladi. Diniy tashkilotlar va fuqarolarning o‘zini o‘zi boshqarish organlaridan xayriya olish taqiqlangan.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 12-modda 1-qism; «Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 15-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-21",
+   "tur": "test",
+   "q": "«Yangi Avlod» partiyasi Germaniya fuqarosi Myuller Tomasdan partiya seminarini o‘tkazish xarajatlari uchun pul o‘tkazmasini oldi. Hisobchi Saidova Barno buni qonunga zid deb topdi. Partiya bu mablag‘ bilan qanday yo‘l tutishi kerak?",
+   "o": [
+    "1 oy ichida qaytarishi, imkon bo‘lmasa davlat daromadiga o‘tkazishi",
+    "Mablag‘ni saqlab, yillik moliyaviy hisobotda alohida ko‘rsatishi",
+    "Mablag‘ni Hisob palatasining depozit hisobvarag‘iga o‘tkazishi",
+    "Mablag‘ni faqat partiya ustavida nazarda tutilgan maqsadlarga sarflashi"
+   ],
+   "c": 0,
+   "e": "Chet el fuqarolari siyosiy partiyalarga xayriya yordami bera olmaydi, jumladan seminar xarajatlarini to‘lash orqali ham. Bunday yordam olingan kundan e’tiboran 1 oy ichida beruvchiga qaytarilishi, qaytarish imkoni bo‘lmasa davlat daromadiga o‘tkazilishi lozim.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 15-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-22",
+   "tur": "test",
+   "q": "«Taraqqiyot» partiyasi Qonunchilik palatasiga saylovda tashviqot xarajatlarini a’zolik badallaridan to‘plangan mablag‘ hisobidan qoplashga qaror qildi. Partiya raisi O‘rinboyev Doniyor: «Bu o‘z pulimiz», deydi. Qaror qanday baholanadi?",
+   "o": [
+    "Qonuniy: a’zolik badallari partiyaning qonuniy moliyalashtirish manbai",
+    "Noqonuniy: saylovda ishtirok faqat davlat mablag‘i hisobidan moliyalanadi",
+    "Qonuniy: agar xarajatlar Markaziy saylov komissiyasiga ma’lum qilinsa",
+    "Noqonuniy: a’zolik badallari faqat apparat xodimlari ish haqiga sarflanadi"
+   ],
+   "c": 1,
+   "e": "Siyosiy partiyalarning saylovda ishtirok etishi faqat shu maqsad uchun ajratiladigan davlat mablag‘lari hisobidan moliyalashtiriladi, boshqa mablag‘lar hisobidan moliyalashtirish taqiqlanadi. A’zolik badallari partiyaning ustavda nazarda tutilgan faoliyatini moliyalashtirish manbaidir.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 8-modda 1-qism; «Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-23",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra siyosiy partiyalar o‘z faoliyatining moliyalashtirilishi manbalari haqida kimga oshkora hisobotlar taqdim etadi?",
+   "o": [
+    "Senat Kengashiga yoki u vakolat bergan organga",
+    "Vazirlar Mahkamasiga yoki Moliya vazirligiga",
+    "Qonunchilik palatasiga yoki u vakolat bergan organga",
+    "Prezident Administratsiyasiga yoki Adliya vazirligiga"
+   ],
+   "c": 2,
+   "e": "Siyosiy partiyalar moliyalashtirish manbalari haqida Oliy Majlis Qonunchilik palatasiga yoki u vakolat bergan organga belgilangan tartibda oshkora hisobotlar taqdim etadi. Bu partiyalar faoliyatining shaffofligini ta’minlaydi.",
+   "asos": "Konstitutsiya 74-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-24",
+   "tur": "test",
+   "q": "Tuman hokimligi ro‘yxatdan o‘tgan masjid imomi Niyozov Farruxga juma namozidan keyin aholidan kommunal to‘lovlar bo‘yicha qarzni undirishda yordam berishni topshirdi. Bu topshiriq qanday baholanadi?",
+   "o": [
+    "Qonuniy: imom mahalladagi obro‘li shaxs sifatida yordam bera oladi",
+    "Qonuniy: masjid hokimlik ajratgan yerda joylashgani uchun bo‘ysunadi",
+    "Noqonuniy: bunday topshiriqni faqat Din ishlari qo‘mitasi bera oladi",
+    "Noqonuniy: davlat diniy tashkilotga davlat vazifasini yuklamaydi"
+   ],
+   "c": 3,
+   "e": "Din davlatdan ajratilgan: davlat diniy tashkilotlar zimmasiga davlatning biror vazifasini yuklamaydi, diniy tashkilotlar davlat vazifalarini bajarmaydi. Qarzni undirish vakolatli davlat organlarining vazifasidir.",
+   "asos": "Konstitutsiya 75-modda 1-qism; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 7-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-25",
+   "tur": "test",
+   "q": "Namangan tumanida doimiy yashovchi 45 nafar voyaga yetgan fuqaro va qo‘shni tumandan 10 nafar fuqaro mahalliy diniy tashkilot tuzish tashabbusi bilan chiqdi. Tashabbuskorlar tarkibi qonun talabiga javob beradimi?",
+   "o": [
+    "Yo‘q: tuman hududida yashovchi kamida 50 nafar fuqaro kerak",
+    "Ha: tashabbuskorlarning umumiy soni 50 nafardan oshadi",
+    "Ha: buning uchun kamida 20 nafar tashabbuskor yetarli",
+    "Yo‘q: kamida 100 nafar fuqaro tashabbusi talab qilinadi"
+   ],
+   "c": 0,
+   "e": "Mahalliy diniy tashkilot tegishli tuman (shahar) hududida doimiy yashayotgan, 18 yoshga to‘lgan kamida 50 nafar O‘zbekiston fuqarosi tashabbusi bilan tuziladi. Qo‘shni tumandagi fuqarolar hisobga olinmaydi, 45 nafar esa yetarli emas.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 17-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-26",
+   "tur": "test",
+   "q": "Tuman hokimligi kadrlar bo‘limi davlat xizmatiga kirish anketasiga «Diniy e’tiqodi» degan majburiy band kiritdi. Nomzod Qurbonova Shahlo bu bandni to‘ldirishdan bosh tortdi. Anketa talabi qanday baholanadi?",
+   "o": [
+    "Qonuniy: davlat xizmatchisi haqida to‘liq ma’lumot zarur",
+    "Noqonuniy: rasmiy hujjatda dinga munosabat ko‘rsatilmaydi",
+    "Qonuniy: agar anketa ma’lumotlari maxfiy saqlansa",
+    "Noqonuniy: bu ma’lumotni faqat Din ishlari qo‘mitasi so‘ray oladi"
+   ],
+   "c": 1,
+   "e": "Rasmiy hujjatlarda fuqarolarning dinga nisbatan munosabatini ko‘rsatishga yo‘l qo‘yilmaydi, fuqarolar dinga munosabatidan qat’i nazar qonun oldida teng. Ma’lumotning maxfiy saqlanishi bu taqiqni chetlab o‘tishga asos bo‘lmaydi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 6-modda 1-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-27",
+   "tur": "test",
+   "q": "Xususiy umumta’lim maktabi direktori Ismoilov Bahrom ota-onalar iltimosiga ko‘ra o‘quv rejasiga barcha o‘quvchilar uchun majburiy diniy fan kiritdi. Bu qaror qonunga mosmi?",
+   "o": [
+    "Mos: xususiy maktab o‘quv rejasini mustaqil belgilaydi",
+    "Mos: ota-onalarning ko‘pchiligi bunga rozilik bergan",
+    "Mos emas: ta’lim tizimi o‘quv dasturlariga diniy fan kiritilmaydi",
+    "Mos emas: buning uchun Din ishlari qo‘mitasi ruxsati kerak"
+   ],
+   "c": 2,
+   "e": "Ta’lim tizimi dindan ajratilgan va uning o‘quv dasturlariga diniy fanlar kiritilishiga yo‘l qo‘yilmaydi (diniy ta’lim muassasalari bundan mustasno). Xususiy maktab ham ta’lim tizimiga kiradi, ota-onalar roziligi bu taqiqni bekor qilmaydi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 8-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-28",
+   "tur": "test",
+   "q": "Viloyat hokimligi axborot xizmati rahbari «Viloyat Hayoti» gazetasi tahririyatidan hokimlik faoliyatiga oid har bir maqolani chop etishdan oldin o‘zi bilan kelishib olishni talab qildi. Bu talab qanday baholanadi?",
+   "o": [
+    "Qonuniy: hokimlik o‘zi haqidagi axborot to‘g‘riligini tekshiradi",
+    "Qonuniy: talab faqat hokimlikka oid maqolalarga tegishli",
+    "Noqonuniy: kelishuvni faqat gazeta muassisi talab qila oladi",
+    "Noqonuniy: bu Konstitutsiyada taqiqlangan senzura hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Senzuraga yo‘l qo‘yilmaydi: e’lon qilinayotgan materiallarni oldindan kelishib olishni, matnini o‘zgartirishni yoki nashrdan olib qolishni talab qilishga hech kimning, jumladan davlat organi va muassisning ham haqi yo‘q.",
+   "asos": "Konstitutsiya 82-modda 1-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 7-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-29",
+   "tur": "test",
+   "q": "«Shahar Nafasi» gazetasi jurnalisti Qodirova Malika nomini oshkor etmaslik sharti bilan olingan ma’lumot asosida qurilishdagi qoidabuzarliklar haqida maqola yozdi. Tuman hokimi tahririyatdan manbaning ismini aytishni yozma talab qildi. Tahririyat qanday yo‘l tutishi kerak?",
+   "o": [
+    "Manbaning yozma roziligisiz uning ismini oshkor etmasligi kerak",
+    "Hokimning yozma so‘roviga ko‘ra 10 kun ichida ismni aytishi kerak",
+    "Manba davlat xizmatchisi bo‘lsa, uning ismini oshkor etishi kerak",
+    "Bosh muharrir ruxsati bilan manbaning ismini oshkor etishi mumkin"
+   ],
+   "c": 0,
+   "e": "Tahririyat o‘z nomini oshkor etmaslik sharti bilan berilgan axborot manbaining nomini uning yozma roziligisiz oshkor etishga haqli emas. Hokimning so‘rovi yoki bosh muharrirning ruxsati bu kafolatni bekor qilmaydi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 33-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-30",
+   "tur": "test",
+   "q": "«Tong Sadosi» gazetasi tadbirkor Pardayev Oybek haqida haqiqatga to‘g‘ri kelmaydigan va uning ishchanlik obro‘sini tahqirlovchi ma’lumot e’lon qildi. Oybek tahririyatga raddiya matnini yubordi. Raddiya qayerda va qaysi muddatda e’lon qilinishi shart?",
+   "o": [
+    "Gazetaning birinchi sahifasida, 10 kun ichida",
+    "Material bosilgan sahifada maxsus rukn ostida, 1 oy ichida",
+    "Istalgan sahifada e’lonlar ruknida, navbatdagi sonda",
+    "Material bosilgan sahifada maxsus rukn ostida, 3 oy ichida"
+   ],
+   "c": 1,
+   "e": "Raddiya unga sabab bo‘lgan material bosilgan ayni o‘sha sahifada maxsus rukn ostida e’lon qilinadi; gazetalarda u olingan kundan e’tiboran 1 oy ichida, boshqa davriy nashrlarda navbatdagi sonda e’lon qilinishi shart.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 34-modda 1-qism, 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-31",
+   "tur": "test",
+   "q": "«Media Invest» MChJ ustav fondida chet el investitsiyalarining ulushi 35 foizni tashkil etadi. Jamiyat yangi onlayn nashrni ommaviy axborot vositasi sifatida ta’sis etmoqchi. Bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Ha: chet el ulushi 50 foizdan oshmagani uchun bunga yo‘l qo‘yiladi",
+    "Ha: onlayn nashrlarga muassis bo‘yicha cheklov qo‘llanilmaydi",
+    "Yo‘q: muassisda chet el ulushi 30 foizdan kam bo‘lishi shart",
+    "Yo‘q: OAVni faqat O‘zbekiston fuqarolari ta’sis eta oladi"
+   ],
+   "c": 2,
+   "e": "Ustav fondida chet el investitsiyalarining ulushi 30 foiz va undan ortiq bo‘lgan yuridik shaxslar tomonidan ommaviy axborot vositalari ta’sis etilishiga yo‘l qo‘yilmaydi. O‘zbekiston yuridik shaxslari ham OAV ta’sis etishi mumkin, lekin bu cheklov ularga ham tatbiq etiladi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 8-modda 1-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-32",
+   "tur": "test",
+   "q": "«Kun Yangiliklari» saytida vazirlik rasmiy veb-saytidan olingan statistik ma’lumot e’lon qilindi. Keyinchalik vazirlik ma’lumot xato bo‘lganini ma’lum qildi. Saytning bosh muharriri Bekmurodova Feruza bu uchun javobgar bo‘ladimi?",
+   "o": [
+    "Ha: OAV tarqatgan axborotning ishonchliligi uchun doim javobgar",
+    "Ha: bosh muharrir ma’lumotni mustaqil tekshirishi shart edi",
+    "Yo‘q: veb-saytlar ommaviy axborot vositasi hisoblanmaydi",
+    "Yo‘q: ma’lumot davlat organining rasmiy veb-saytidan olingan"
+   ],
+   "c": 3,
+   "e": "Bosh muharrir va jurnalist haqiqatga mos kelmaydigan ma’lumot davlat organlarining rasmiy veb-saytlari, rasmiy xabarlari yoki statistika hisobotlaridan olingan bo‘lsa, uni tarqatganlik uchun javobgar bo‘lmaydi. Veb-saytlar ham qonunda OAV shakli sifatida nazarda tutilgan.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 40-modda 2-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 4-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-33",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Davlat budjetining shakllantirilishi va ijro etilishi ustidan jamoatchilik nazoratini kimlar amalga oshiradi?",
+   "o": [
+    "Fuqarolar va fuqarolik jamiyati institutlari",
+    "Hisob palatasi va Moliya vazirligi organlari",
+    "Oliy Majlis palatalari va ularning qo‘mitalari",
+    "Markaziy bank va tijorat banklari kengashlari"
+   ],
+   "c": 0,
+   "e": "Fuqarolar va fuqarolik jamiyati institutlari Davlat budjetining shakllantirilishi va ijro etilishi ustidan jamoatchilik nazoratini amalga oshiradi. Davlat organlarining nazorati jamoatchilik nazorati hisoblanmaydi.",
+   "asos": "Konstitutsiya 148-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-34",
+   "tur": "test",
+   "q": "Viloyat hokimining qarori bilan viloyatdagi barcha tadbirkorlar uchun «obodonlashtirish solig‘i» joriy etildi. Tadbirkor Ernazarova Gulshoda bu soliqni to‘lashdan bosh tortdi. Konstitutsiyaga ko‘ra qaror qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga mos: mahalliy budjet hokimlik tasarrufida bo‘ladi",
+    "Konstitutsiyaga zid: soliqlarni joriy qilish Oliy Majlisga tegishli",
+    "Konstitutsiyaga mos: soliq faqat viloyat hududida amal qiladi",
+    "Konstitutsiyaga zid: soliqni faqat Prezident farmoni joriy qiladi"
+   ],
+   "c": 1,
+   "e": "O‘zbekistonda yagona soliq tizimi amal qiladi va soliqlarni joriy qilish huquqi Oliy Majlisga tegishli. Hokim o‘z qarori bilan yangi soliq joriy eta olmaydi.",
+   "asos": "Konstitutsiya 149-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-35",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra qonuniy to‘lov vositasi sifatida pul belgilarini muomalaga kiritish va muomaladan chiqarishda mutlaq huquq kimga tegishli?",
+   "o": [
+    "O‘zbekiston Respublikasi Moliya vazirligiga",
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasiga",
+    "O‘zbekiston Respublikasi Markaziy bankiga",
+    "O‘zbekiston Respublikasi Oliy Majlisi Senatiga"
+   ],
+   "c": 2,
+   "e": "Markaziy bank O‘zbekiston hududida qonuniy to‘lov vositalari sifatida pul belgilarini muomalaga kiritish va muomaladan chiqarishda mutlaq huquqqa ega. Moliya vazirligi va hukumat bu vakolatga ega emas.",
+   "asos": "Konstitutsiya 150-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-36",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra maxfiy jamiyatlar va birlashmalar tuzish ularning maqsadidan qat’i nazar taqiqlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya maxfiy jamiyatlar va birlashmalar tashkil etishni alohida qoida bilan taqiqlaydi va bu taqiqni ularning maqsadiga bog‘lamaydi.",
+   "asos": "Konstitutsiya 71-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-37",
+   "tur": "tf",
+   "q": "Prezident lavozimiga saylangan shaxs vakolat muddati davomida siyosiy partiyaga a’zoligini saqlab, partiya qurultoylarida ovoz berishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Prezident barcha fuqarolarning huquq va erkinliklariga rioya qilinishining kafili sifatida vakolat muddati davomida partiyaga a’zolikni yoki unda ishtirok etishni to‘xtatib turishi yoxud butunlay to‘xtatishi shart.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-38",
+   "tur": "tf",
+   "q": "Faoliyati to‘xtatib turilgan siyosiy partiya to‘xtatib turish muddatida saylovlarda ishtirok eta olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Partiya faoliyati to‘xtatib turilgan muddatda unga har qanday ommaviy axborot vositasidan foydalanish, targ‘ibot va tashviqot olib borish hamda saylovlarda ishtirok etish man qilinadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 10-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-39",
+   "tur": "tf",
+   "q": "Siyosiy partiya chet el bankida hisobvaraq ochishi mumkin, agar bu haqda Adliya vazirligini oldindan xabardor qilsa.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Siyosiy partiyalar va ularning tashkilotlariga bittadan ortiq bankda, shuningdek chet el banklarida hisobvaraqlarga ega bo‘lish taqiqlanadi, xabardor qilish bu taqiqni olib tashlamaydi.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 6-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-40",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Markaziy bank o‘z vazifalarini bajarishda Vazirlar Mahkamasiga bo‘ysunadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Markaziy bank o‘z vazifalarini bajarishda mustaqildir, uning faoliyatini tashkil etish tartibi qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 151-modda 4-qism, 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-41",
+   "tur": "yoz",
+   "q": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunga ko‘ra missionerlik faoliyatining bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyalarga o‘tkazishga qaratilgan shakli qanday ataladi? (bitta so‘z)",
+   "w": "prozelitizm",
+   "len": 11,
+   "e": "Prozelitizm missionerlikning bir konfessiya vakillarini boshqa konfessiyaga o‘tkazishga qaratilgan shakli bo‘lib, missionerlik bilan birga O‘zbekistonda yo‘l qo‘yilmaydi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-42",
+   "tur": "yoz",
+   "q": "Yangitdan shakllantirilgan hukumatning tutgan yo‘li va dasturiga qo‘shilmaydigan siyosiy partiya fraksiyasi Qonunchilik palatasida o‘zini nima deb e’lon qilishi mumkin? (bitta so‘z)",
+   "w": "muxolifat",
+   "len": 9,
+   "e": "Hukumat dasturiga yoki uning ayrim yo‘nalishlariga qo‘shilmaydigan fraksiyalar o‘zlarini muxolifat deb e’lon qilishi mumkin va qonun ularga qo‘shimcha kafolatlangan huquqlar beradi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 13-1-modda 3-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-43",
+   "tur": "yoz",
+   "q": "Chet davlat ommaviy axborot vositasining vakili O‘zbekistonda kasbiy faoliyatini Tashqi ishlar vazirligida qanday tartibdan o‘tgandan keyin boshlaydi? (bitta so‘z)",
+   "w": "akkreditatsiya",
+   "len": 14,
+   "e": "Chet davlatlar ommaviy axborot vositalarining vakolatxonalari va vakillari Tashqi ishlar vazirligida akkreditatsiya qilinganidan keyin O‘zbekistonda o‘z faoliyatini amalga oshiradi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 38-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-44",
+   "tur": "yoz",
+   "q": "Diniy mazmundagi materiallarni O‘zbekistonda tayyorlash, olib kirish va tarqatish qaysi ekspertizaning ijobiy xulosasi olinganidan keyin amalga oshiriladi? (bitta so‘z)",
+   "w": "dinshunoslik",
+   "len": 12,
+   "e": "Konfessiyalararo totuvlikni buzuvchi g‘oyalar tarqalishining oldini olish uchun diniy mazmundagi materiallar dinshunoslik ekspertizasining ijobiy xulosasidan keyin tayyorlanadi, olib kiriladi va tarqatiladi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 10-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-45",
+   "tur": "sl",
+   "q": "Kasaba uyushmasi organiga saylangan xodim bilan mehnat munosabatlarini vakolati tugagach necha yil ichida ish beruvchi tashabbusi bilan bekor qilish uchun mahalliy mehnat organining oldindan roziligi kerak?",
+   "v": 2,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Kasaba uyushmalari organlariga saylangan xodimlar bilan mehnatga oid munosabatlarni saylov vakolatlari tugaganidan keyin 2 yil ichida ish beruvchi tashabbusi bilan bekor qilishga mahalliy mehnat organining oldindan roziligisiz yo‘l qo‘yilmaydi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 17-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-46",
+   "tur": "sl",
+   "q": "Bitta yuridik yoki jismoniy shaxs tegishli bozorga chiqariladigan ommaviy axborot vositalarining necha foizidan ortig‘iga muassis bo‘lishga haqli emas?",
+   "v": 25,
+   "mn": 5,
+   "mx": 100,
+   "tol": 0,
+   "e": "Ommaviy axborot vositalari bozorini monopollashtirishga yo‘l qo‘yilmaydi: hech bir shaxs tegishli markaziy yoki mahalliy bozordagi OAVlarning 25 foizidan ortig‘iga muassis bo‘la olmaydi yoki ularni bevosita yoxud affillangan shaxslar orqali boshqara olmaydi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 30-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-47",
+   "tur": "sl",
+   "q": "Ommaviy axborot vositasining davlat organi faoliyati to‘g‘risida axborot olishga doir so‘rovi ko‘pi bilan necha kun muddatda ko‘rib chiqiladi?",
+   "v": 7,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "OAVning davlat hokimiyati va boshqaruvi organlari faoliyati haqida axborot olishga, shuningdek mansabdor shaxs intervyusini tashkil etishga doir so‘rovi ko‘pi bilan 7 kunda ko‘rib chiqiladi, rad etilsa asoslantirilgan javob yuboriladi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 35-1-modda 2-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-48",
+   "tur": "tr",
+   "q": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra yangi siyosiy partiyani tuzish va ro‘yxatdan o‘tkazish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Kamida 50 kishidan iborat tashabbuskorlar tashkiliy qo‘mita tuzadi",
+    "Tashkiliy qo‘mita 7 kun ichida Adliya vazirligini yozma xabardor qiladi",
+    "Ta’sis syezdi partiya ustavi va dasturini qabul qiladi",
+    "Ustav qabul qilinganidan keyin 1 oy ichida ro‘yxatga olish uchun hujjatlar topshiriladi",
+    "Partiya ro‘yxatdan o‘tgan kundan yuridik shaxs maqomini oladi"
+   ],
+   "e": "Tashabbuskorlar avval tashkiliy qo‘mita tuzadi va 7 kun ichida Adliya vazirligini xabardor qiladi; ta’sis syezdi ustav va dasturni qabul qilgach, 1 oy ichida ro‘yxatga olish uchun hujjatlar topshiriladi, partiya esa ro‘yxatdan o‘tgan kundan yuridik shaxs bo‘ladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 2-qism, 3-qism, 6-qism; «Siyosiy partiyalar to‘g‘risida»gi Qonun 8-modda 2-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-49",
+   "tur": "tr",
+   "q": "Diniy tashkilot qonunchilik talablarini buzgan holatda uning faoliyatini to‘xtatib turish va tugatish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prokuratura yoki ro‘yxatdan o‘tkazuvchi organ taqdimnoma kiritib, bartaraf etish muddatini belgilaydi",
+    "Belgilangan muddatda qoidabuzarliklar bartaraf etilmaydi",
+    "Sud tashkilot faoliyatini 6 oygacha muddatga to‘xtatib turadi",
+    "To‘xtatib turish muddatida ham qoidabuzarlik bartaraf etilmaydi",
+    "Taqdimnoma kiritgan organ tashkilotni tugatish haqida sudga taqdimnoma kiritadi"
+   ],
+   "e": "Avval prokuratura yoki ro‘yxatdan o‘tkazuvchi organ taqdimnoma kiritib muddat belgilaydi; qoidabuzarlik bartaraf etilmasa, sud faoliyatni 6 oygacha to‘xtatib turadi, shu muddatda ham bartaraf etilmasa, tugatish haqida sudga taqdimnoma kiritiladi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 25-modda 2-qism; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 26-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-50",
+   "tur": "tr",
+   "q": "Ommaviy axborot vositasini ta’sis etishdan tahririyat faoliyatini boshlashgacha bo‘lgan bosqichlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Muassis tahririyat ustavini (nizomini) tasdiqlaydi",
+    "Muassis ro‘yxatdan o‘tkazuvchi organga ta’sis hujjatlari ilova qilingan ariza beradi",
+    "Ro‘yxatdan o‘tkazuvchi organ arizani 10 kunlik muddatda ko‘rib chiqadi",
+    "Ommaviy axborot vositasi davlat ro‘yxatidan o‘tkaziladi",
+    "Tahririyat ommaviy axborot vositasini chiqarishni boshlaydi"
+   ],
+   "e": "Muassis avval tahririyat ustavini tasdiqlaydi, so‘ng ta’sis hujjatlarini ilova qilib ariza beradi; ro‘yxatdan o‘tkazuvchi organ uni 10 kunda ko‘rib chiqadi va OAV davlat ro‘yxatidan o‘tkazilgach, tahririyat faoliyatini boshlashi mumkin.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 14-modda 1-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 19-modda 2-qism, 3-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 20-modda 2-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 15-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-q1-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "G‘aniyev Sherali «Sharq Qurilish» AJda muhandis bo‘lib ishlaydi va ishlab chiqarishdagi ishidan ozod etilmagan holda jamiyatdagi boshlang‘ich kasaba uyushmasi tashkilotining raisi etib saylangan. U xodimlarning ish haqi kechiktirilayotgani haqida ochiq yig‘ilishda tanqidiy chiqish qilgach, 1 haftadan so‘ng ishga 20 daqiqa kechikkani uchun direktor buyrug‘i bilan unga hayfsan e’lon qilindi. Buyruq chiqarishdan oldin na tegishli kasaba uyushmalari birlashmasining, na mahalliy mehnat organining roziligi so‘ralgan. Direktor: «Kechikish fakti bor, intizomiy jazo berish ish beruvchining huquqi», deydi.",
+   "savollar": [
+    "Sheraliga intizomiy jazo berish tartibiga rioya qilinganmi?",
+    "Sherali o‘z huquqini qanday himoya qilishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Ishlab chiqarishdagi ishidan ozod etilmagan boshlang‘ich kasaba uyushmasi tashkiloti raisiga ish beruvchi kasaba uyushmalari birlashmasi va mahalliy mehnat organining roziligisiz intizomiy jazo bera oladimi?",
+    "norma": "Konstitutsiyaning 73-moddasiga ko‘ra kasaba uyushmalari xodimlarning ijtimoiy-iqtisodiy huquqlari va manfaatlarini ifoda etadi va himoya qiladi. «Kasaba uyushmalari to‘g‘risida»gi Qonunning 15-moddasi 1-qismiga ko‘ra tashkilotdagi kasaba uyushmalari organlarining rahbarlariga tegishli kasaba uyushmalari birlashmasining roziligisiz intizomiy jazo berilishi mumkin emas; 17-moddaga ko‘ra kasaba uyushmalari organlari tarkibiga saylangan va ishidan ozod etilmagan xodimlarga ish beruvchi tashabbusi bilan intizomiy jazo berishga mahalliy mehnat organining oldindan roziligisiz yo‘l qo‘yilmaydi; 52-moddaga ko‘ra qonunchilikni buzganlikda aybdor shaxslar javobgar bo‘ladi.",
+    "tahlil": "Sherali boshlang‘ich tashkilot raisi, ya’ni tashkilotdagi kasaba uyushmasi organining rahbari va ishlab chiqarishdagi ishidan ozod etilmagan. Shu sababli unga intizomiy jazo berish uchun 2 ta rozilik talab etiladi: kasaba uyushmalari birlashmasining roziligi va mahalliy mehnat organining oldindan roziligi. Direktor ularning hech birini olmagan. Kechikish fakti mavjudligi tartibni chetlab o‘tishga asos bo‘lmaydi, chunki bu kafolatlar aynan xodimlarning manfaatini himoya qiluvchi kasaba faolini ta’qibdan saqlash uchun belgilangan. Jazoning tanqidiy chiqishdan keyin darhol berilgani ham kafolatlarning ahamiyatini ko‘rsatadi.",
+    "xulosa": "Hayfsan qonunda belgilangan rozilik tartibi buzilgan holda e’lon qilingan va bekor qilinishi lozim. Sherali buyruq ustidan mehnat nizolarini ko‘rib chiquvchi organga yoki sudga murojaat qilishi, aybdor mansabdor shaxslar esa belgilangan tartibda javobgarlikka tortilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "I",
+     "mezon": "Muammoni kasaba organi rahbariga intizomiy jazo berishda rozilik talabi sifatida aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Konstitutsiya 73-moddasi hamda Qonunning 15 va 17-moddalaridagi 2 ta rozilik talabini ko‘rsatgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Sheralining maqomini va 2 ta roziligining hech biri olinmaganini fabula faktlari bilan tahlil qilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Hayfsan noqonuniyligi va himoya yo‘lini aniq ko‘rsatgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 73-modda; «Kasaba uyushmalari to‘g‘risida»gi Qonun 15-modda 1-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 17-modda; «Kasaba uyushmalari to‘g‘risida»gi Qonun 52-modda"
+  },
+  {
+   "id": "kh-q1-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Tuman hokimi Rahmonov Jasur ro‘yxatdan o‘tgan «Nur» mahalliy diniy tashkiloti (masjid) imomi hokimlik tomonidan o‘tkazilgan obodonlashtirish tadbirida aholini ishtirokka chaqirmagani uchun norozi bo‘ldi. Shundan so‘ng hokim qaror chiqarib, «sanitariya talablariga rioya etilmagani» sababli masjid faoliyatini 2 oyga to‘xtatdi. Bunga qadar prokuratura yoki ro‘yxatdan o‘tkazuvchi organ tomonidan masjidga hech qanday taqdimnoma kiritilmagan, sudga murojaat qilinmagan. Masjid rahbariyati qaror ustidan sudga murojaat qilmoqchi, ammo davlat boji to‘lash uchun mablag‘i yo‘qligini aytmoqda.",
+   "savollar": [
+    "Hokimning qarori qonuniymi?",
+    "Diniy tashkilot qanday himoya vositalaridan foydalanishi mumkin va davlat boji to‘lashi shartmi?"
+   ],
+   "irac": {
+    "muammo": "Hokim diniy tashkilot faoliyatini o‘z qarori bilan to‘xtatib qo‘yishga haqlimi va diniy tashkilot bu qarorni qanday tartibda nizolashishi mumkin?",
+    "norma": "Konstitutsiyaning 75-moddasiga ko‘ra diniy tashkilotlar davlatdan ajratilgan, davlat ularning faoliyatiga aralashmaydi va qonunda belgilangan tartibda faoliyat ko‘rsatayotgan diniy tashkilotlar faoliyati erkinligini kafolatlaydi. «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunning 25-moddasiga ko‘ra diniy tashkilot faoliyati faqat sud tomonidan to‘xtatib turilishi mumkin: avval prokuratura yoki ro‘yxatdan o‘tkazuvchi organ qoidabuzarlikni bartaraf etish haqida taqdimnoma kiritib muddat belgilaydi, bartaraf etilmasa sud qarori bilan 6 oygacha to‘xtatiladi. 13-moddaning 3 va 4-qismlariga ko‘ra diniy tashkilot g‘ayriqonuniy qarorlar ustidan yuqori turuvchi organga yoki sudga shikoyat qilishi mumkin va sudga murojaat qilganda davlat bojidan ozod etiladi.",
+    "tahlil": "Hokim diniy tashkilot faoliyatini to‘xtatish vakolatiga ega emas: bu masala faqat sud tomonidan va qonunda belgilangan bosqichlardan so‘ng hal etiladi. Fabulada taqdimnoma kiritilmagan, bartaraf etish muddati belgilanmagan, sud qarori yo‘q. Bundan tashqari, qarorning haqiqiy sababi imomning hokimlik tadbirida ishtirokka chaqirmagani bo‘lib, bu davlatning diniy tashkilot faoliyatiga aralashishi va uni davlat vazifalarini bajarishga jalb qilish urinishidir. Sanitariya qoidabuzarligi rost bo‘lsa ham, unga qonuniy javob taqdimnoma va sud tartibi bo‘lardi. Masjid qaror ustidan yuqori turuvchi organga yoki sudga shikoyat qilishi mumkin, sudga murojaatda esa davlat boji to‘lanmaydi.",
+    "xulosa": "Hokimning qarori Konstitutsiyaga va qonunga zid, chunki faoliyatni to‘xtatish faqat sud vakolatida. «Nur» masjidi qarorni yuqori turuvchi organga yoki sudga shikoyat qilib bekor qildirishi mumkin va sudga murojaat qilganda davlat bojini to‘lashdan ozod etiladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "I",
+     "mezon": "Diniy tashkilot faoliyatini to‘xtatish vakolati va himoya tartibi muammosini aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Konstitutsiya 75-moddasi, Qonunning 25-moddasi va 13-moddasi 3–4-qismlarini to‘g‘ri qo‘llagan",
+     "ball": 3
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Taqdimnoma va sud qarori yo‘qligini, aralashish belgilarini faktlar bilan tahlil qilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Qaror noqonuniyligi, shikoyat yo‘li va davlat bojidan ozodlikni ko‘rsatgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 75-modda; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 25-modda 1-qism, 2-qism; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 13-modda 3-qism, 4-qism"
+  },
+  {
+   "id": "kh-q1-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Vodiy TV» telekanalining jonli efirdagi «Ochiq suhbat» ko‘rsatuvida ishtirokchi fuqaro «Toza Suv» MChJ aholiga ifloslangan ichimlik suvi yetkazayotganini aytdi. Ko‘rsatuv oldindan yozib olinmagan edi. Keyinchalik o‘tkazilgan laboratoriya tekshiruvi suv me’yorlarga mosligini tasdiqladi. MChJ direktori Rustamov Elbek telekanalga raddiya matnini yubordi, biroq bosh muharrir Xudoyberdiyeva Nargiza «Bu mehmonning shaxsiy fikri, biz javob bermaymiz» deb raddiyani 2 oy davomida efirga bermadi. Elbek bosh muharrirni yolg‘on ma’lumot tarqatgani uchun javobgarlikka tortishni talab qilmoqda. Shu orada tuman hokimi «aholini vahimaga solgani» uchun telekanal ko‘rsatuvlarini 1 oyga to‘xtatish haqida yozma ko‘rsatma berdi.",
+   "savollar": [
+    "Bosh muharrir jonli efirda aytilgan haqiqatga mos kelmaydigan ma’lumot uchun javobgarmi?",
+    "Raddiyani efirga bermaslik qonuniymi va Elbek qanday yo‘l tutishi mumkin?",
+    "Hokimning ko‘rsatmasi qonuniymi?"
+   ],
+   "dastlabki_xulosa": "Bosh muharrir jonli efirdagi ishtirokchi so‘zlari uchun javobgar bo‘lmaydi, ammo telekanal raddiyani 1 oy ichida aynan o‘sha ko‘rsatuvda efirga berishi shart edi; Elbek sudga da’vo bilan murojaat qilishi mumkin. Hokimning ko‘rsatmasi noqonuniy, chunki OAV chiqarilishini faqat sud to‘xtata oladi.",
+   "irac": {
+    "muammo": "Jonli efirda boshqa shaxs aytgan noto‘g‘ri ma’lumot uchun bosh muharrir javobgarmi, telekanal raddiya berishdan bosh torta oladimi va hokim telekanal ko‘rsatuvlarini to‘xtatishga haqlimi?",
+    "norma": "Konstitutsiyaning 81-moddasiga ko‘ra OAV erkin va o‘zi taqdim etadigan axborotning ishonchliligi uchun javobgar; 82-moddasining 2-qismiga ko‘ra OAV faoliyatiga to‘sqinlik qilish yoki aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi. «Ommaviy axborot vositalari to‘g‘risida»gi Qonunning 40-moddasi 2-qismiga ko‘ra bosh muharrir va jurnalist haqiqatga mos kelmaydigan ma’lumot oldindan yozib olinmasdan efirga beriladigan mualliflik chiqishlarida mavjud bo‘lsa javobgar bo‘lmaydi. 34-moddaga ko‘ra shaxs o‘zining ishchanlik obro‘sini tahqirlovchi, haqiqatga mos kelmaydigan ma’lumot uchun raddiya talab qilishga haqli; teledasturlarda raddiya aynan o‘sha dastur yoki turkumda kelgan kundan 1 oydan kechiktirmay efirga beriladi; bo‘yin tovlansa, shaxs sudga da’vo bilan murojaat qilishi mumkin. 24-moddaning 1-qismiga ko‘ra OAV chiqarilishini to‘xtatib turish faqat ro‘yxatdan o‘tkazuvchi organning arizasi asosida sud qarori bilan amalga oshiriladi.",
+    "tahlil": "Noto‘g‘ri ma’lumot oldindan yozib olinmagan jonli ko‘rsatuvdagi ishtirokchi chiqishida aytilgan. Qonun «mualliflik chiqishi» tushunchasini alohida ta’riflamaydi; jonli efirdagi ishtirokchi chiqishini shu istisnoga kiritish matnga tayangan talqin bo‘lib, unga ko‘ra bosh muharrir ma’lumotni tarqatgani uchun javobgarlikka tortilmaydi. Biroq javobgarlikdan ozod bo‘lish raddiya berish majburiyatini bekor qilmaydi: ma’lumot haqiqatga mos emasligi laboratoriya xulosasi bilan tasdiqlangan va u MChJ ishchanlik obro‘sini tahqirlaydi. Telekanal raddiyani 1 oy ichida aynan o‘sha ko‘rsatuvda efirga berishi kerak edi, 2 oylik rad etish qonunni buzadi; Elbek sudga da’vo arizasi bilan murojaat qilishi mumkin. Hokim esa OAV chiqarilishini to‘xtatish vakolatiga ega emas: buning uchun ro‘yxatdan o‘tkazuvchi organning arizasi va sud qarori zarur. Uning ko‘rsatmasi OAV faoliyatiga aralashish bo‘lib, qonunga muvofiq javobgarlikka sabab bo‘ladi.",
+    "xulosa": "Bosh muharrir Xudoyberdiyeva Nargiza noto‘g‘ri ma’lumot uchun javobgar emas, lekin telekanal raddiyani efirga berishi shart va Elbek buni sud orqali talab qila oladi. Hokim Konstitutsiya bilan taqiqlangan aralashuvga yo‘l qo‘ygan, uning ko‘rsatmasi yuridik kuchga ega emas, telekanal faoliyatini faqat sud to‘xtata oladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "C",
+     "mezon": "Dastlabki xulosada 3 masala bo‘yicha aniq pozitsiya bildirgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "I",
+     "mezon": "Javobgarlik, raddiya va to‘xtatish vakolati masalalarini ajratib aniqlagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "R",
+     "mezon": "Konstitutsiya 81–82-moddalari va Qonunning 24, 34, 40-moddalarini to‘g‘ri qo‘llagan",
+     "ball": 2
+    },
+    {
+     "bosqich": "A",
+     "mezon": "Jonli efir istisnosi raddiya majburiyatini bekor qilmasligini va hokim vakolati yo‘qligini asoslagan",
+     "ball": 3
+    },
+    {
+     "bosqich": "C",
+     "mezon": "Yakuniy xulosani dastlabki xulosa bilan solishtirib, himoya yo‘llarini ko‘rsatgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 81-modda 3-qism; Konstitutsiya 82-modda 2-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 40-modda 2-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 34-modda 1-qism, 4-qism, 6-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 24-modda 1-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Xususiy mulk daxlsizligi",
+   "tarif": "Mulkdor o‘z mol-mulkidan qonunda nazarda tutilgan hollar va tartibdan tashqari hamda sud qaroriga asoslanmagan holda mahrum etilishi mumkin emasligi.",
+   "asos": "Konstitutsiya 65-modda 3-qism"
+  },
+  {
+   "atama": "Umummilliy boylik",
+   "tarif": "Yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar; ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir.",
+   "asos": "Konstitutsiya 68-modda 1-qism"
+  },
+  {
+   "atama": "Fuqarolik jamiyati asosi",
+   "tarif": "Jamoat birlashmalari va boshqa NNTlar, fuqarolarning o‘zini o‘zi boshqarish organlari hamda ommaviy axborot vositalari kabi fuqarolik jamiyati institutlari.",
+   "asos": "Konstitutsiya 69-modda 1-qism"
+  },
+  {
+   "atama": "Jamoat birlashmalari",
+   "tarif": "Kasaba uyushmalari, siyosiy partiyalar, olimlar jamiyatlari, xotin-qizlar, faxriylar, yoshlar tashkilotlari, ijodiy uyushmalar, ommaviy harakatlar va fuqarolarning boshqa birlashmalari.",
+   "asos": "Konstitutsiya 70-modda 1-qism"
+  },
+  {
+   "atama": "Siyosiy partiya",
+   "tarif": "Turli ijtimoiy tabaqa va guruhlarning siyosiy irodasini ifodalovchi, demokratik yo‘l bilan saylangan vakillari orqali davlat hokimiyatini tuzishda ishtirok etuvchi birlashma.",
+   "asos": "Konstitutsiya 74-modda"
+  },
+  {
+   "atama": "Kasaba uyushmasi",
+   "tarif": "Fuqarolarning mehnatga oid va ijtimoiy-iqtisodiy huquq va manfaatlarini ifodalash va himoya qilish uchun tuziladigan, ustavi asosida ishlovchi ixtiyoriy jamoat birlashmasi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Boshlang‘ich kasaba uyushmasi tashkiloti",
+   "tarif": "Bir yoki bir nechta ish beruvchida ishlaydigan yoki ta’lim muassasasida o‘qiydigan kasaba a’zolarining ustav asosida faoliyat ko‘rsatadigan ixtiyoriy birlashmasi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Diniy tashkilot",
+   "tarif": "Fuqarolarning birgalikda dinga e’tiqod qilish va diniy marosimlarni bajarish uchun tuzilgan, ro‘yxatdan o‘tgan, foydani a’zolari o‘rtasida taqsimlamaydigan ko‘ngilli birlashmasi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Missionerlik",
+   "tarif": "Mafkuraviy ta’sir orqali shaxsni o‘z diniga kiritish maqsadida unga diniy qarashlarni majburan singdirish va diniy ta’limotni tarqatishga doir faoliyat.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Qonunga xilof diniy faoliyat",
+   "tarif": "Ro‘yxatdan o‘tmasdan faoliyat ko‘rsatish, faoliyatni o‘z joyidan tashqarida yuritish yoki diniy ta’lim muassasalaridan tashqarida xususiy diniy ta’lim berish.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "atama": "Dinning davlatdan ajratilganligi",
+   "tarif": "Diniy tashkilotlar davlatdan ajratilgan va qonun oldida teng; davlat ularning faoliyatiga aralashmaydi, ular ham davlat vazifalarini bajarmaydi.",
+   "asos": "Konstitutsiya 75-modda 1-qism; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 7-modda 4-qism"
+  },
+  {
+   "atama": "Ommaviy axborot vositasi",
+   "tarif": "Gazeta, jurnal, tele- va radiokanal, veb-sayt kabi ommaviy axborotni davriy tarqatish shakli; OAV erkin va qonunga muvofiq ish olib boradi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 4-modda 1-qism; Konstitutsiya 81-modda 1-qism"
+  },
+  {
+   "atama": "Senzuraga yo‘l qo‘yilmasligi",
+   "tarif": "OAV materiallarini e’lon qilishdan oldin kelishib olishni yoki ularni o‘zgartirish, olib tashlashni talab qilishning konstitutsiyaviy taqiqi.",
+   "asos": "Konstitutsiya 82-modda 1-qism; «Ommaviy axborot vositalari to‘g‘risida»gi Qonun 7-modda"
+  },
+  {
+   "atama": "Axborot manbaini oshkor etmaslik",
+   "tarif": "Tahririyat nomini oshkor etmaslik sharti bilan axborot bergan manbaning yoki taxallusli muallifning nomini ularning yozma roziligisiz oshkor etishga haqli emasligi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 33-modda 1-qism"
+  },
+  {
+   "atama": "Raddiya",
+   "tarif": "OAVda e’lon qilingan, haqiqatga mos kelmaydigan va shaxsning sha’ni, qadr-qimmati yoki ishchanlik obro‘sini tahqirlovchi ma’lumotni rad etuvchi e’lon.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 34-modda 1-qism"
+  },
+  {
+   "atama": "OAV bozorini monopollashtirish taqiqi",
+   "tarif": "Bitta shaxs tegishli bozordagi OAVlarning 25 foizidan ortig‘iga muassis bo‘lishi yoki ularni bevosita yoxud affillangan shaxslar orqali boshqarishi taqiqlanishi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 30-modda 2-qism"
+  },
+  {
+   "atama": "Davlat budjeti",
+   "tarif": "Respublika budjeti, Qoraqalpog‘iston Respublikasi budjeti va mahalliy budjetlardan iborat; ochiqlik va shaffoflik asosida shakllantiriladi va ijro etiladi.",
+   "asos": "Konstitutsiya 148-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "So‘m",
+   "tarif": "O‘zbekiston Respublikasining pul birligi va uning butun hududida yagona cheklanmagan qonuniy to‘lov vositasi.",
+   "asos": "Konstitutsiya 150-modda 1-qism, 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-q1-s1",
+   "vaziyat": "Adliya vazirligi «Yashil Kelajak» siyosiy partiyasini ro‘yxatga olishni rad etdi, chunki ilgari xuddi shunday nomdagi jamoatchilik harakati ro‘yxatga olingan edi. Partiya rahbar organi a’zosi Sultonov Akrom rad etish ustidan shikoyat qilib, nom tanlash partiyaning ichki ishi ekanini da’vo qilmoqda.",
+   "variantlar": [
+    "Shikoyatni rad etish: shunday nomdagi harakat oldin ro‘yxatga olingan",
+    "Shikoyatni qanoatlantirish: nom tanlash partiyaning ichki ishi",
+    "Shikoyatni qanoatlantirish: rad etishga faqat ustavning zidligi asos"
+   ],
+   "c": 0,
+   "izoh": "Oldinroq xuddi shunday nomdagi siyosiy partiya yoki jamoatchilik harakati ro‘yxatga olingan bo‘lsa, partiya ro‘yxatga olinmaydi. Partiya hujjatlarni qonunchilikka muvofiqlashtirib, 1 oy ichida takror murojaat qilishi mumkin.",
+   "daraja": 2,
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 9-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-q1-s2",
+   "vaziyat": "«Charm Savdo» MChJ direktori boshlang‘ich kasaba uyushmasi tashkilotidan barcha yig‘ilish bayonnomalarini har oy taqdim etishni talab qildi, rad javobini olgach esa buyruq bilan tashkilotni «tugatilgan» deb e’lon qildi. Tashkilot raisi Usmonova Dildora buyruqni nizolashib sudga murojaat qildi.",
+   "variantlar": [
+    "Da’voni rad etish: ish beruvchi o‘z hududidagi tashkilotlarni nazorat qiladi",
+    "Da’voni qanoatlantirish: ish beruvchi kasaba faoliyatiga aralasha va uni tugata olmaydi",
+    "Da’voni qisman qanoatlantirish: bayonnomalar taqdim etilishi, tugatish bekor qilinishi"
+   ],
+   "c": 1,
+   "izoh": "Kasaba uyushmalari faoliyatiga aralashish, jumladan qonunda nazarda tutilmagan hollarda hujjat talab qilish taqiqlanadi. Kasaba uyushmalari faoliyatini ish beruvchi tashabbusi bilan tugatishga ham yo‘l qo‘yilmaydi.",
+   "daraja": 2,
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 12-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-q1-s3",
+   "vaziyat": "17 yoshli bloger Jalilov Sardor o‘zi muassis bo‘lgan «Yosh Ovoz» onlayn nashrini OAV sifatida ro‘yxatdan o‘tkazish uchun ariza berdi. Ro‘yxatdan o‘tkazuvchi organ rad etdi. Sardor 300 ming obunachisi borligini va ota-onasi yozma rozilik berganini aytib sudga murojaat qildi.",
+   "variantlar": [
+    "Arizani qanoatlantirish: ota-onaning yozma roziligi yetarli",
+    "Arizani qanoatlantirish: auditoriya hajmi kasbiy tajribani tasdiqlaydi",
+    "Arizani rad etish: 18 yoshga to‘lmagan shaxs OAV muassisi bo‘la olmaydi"
+   ],
+   "c": 2,
+   "izoh": "Qonun 18 yoshga to‘lmagan shaxsning OAV muassisi bo‘lishini to‘g‘ridan-to‘g‘ri taqiqlaydi. Ota-onaning roziligi yoki obunachilar soni bu taqiqni olib tashlamaydi.",
+   "daraja": 1,
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 8-modda 3-qism"
+  },
+  {
+   "id": "kh-q1-s4",
+   "vaziyat": "Shahar hokimi «Faol Yoshlar» nodavlat notijorat tashkilotiga xat yo‘llab, tashkilot raisini qayta saylashni va hokimlik tavsiya etgan nomzodni rais etib saylashni talab qildi. Tashkilot a’zosi Qosimov Diyor bu talab ustidan sudga shikoyat qildi.",
+   "variantlar": [
+    "Shikoyatni qanoatlantirish: davlat organlari NNT faoliyatiga aralasha olmaydi",
+    "Shikoyatni rad etish: hokim hududdagi tashkilotlar faoliyatini muvofiqlashtiradi",
+    "Shikoyatni rad etish: talab faqat tavsiya xarakterida bo‘lgan"
+   ],
+   "c": 0,
+   "izoh": "Davlat organlari va mansabdor shaxslarning nodavlat notijorat tashkilotlari faoliyatiga aralashishiga yo‘l qo‘yilmaydi. Rahbarni saylash tashkilotning o‘z ichki ishi bo‘lib, hokim bunda talab qo‘ya olmaydi.",
+   "daraja": 1,
+   "asos": "Konstitutsiya 72-modda 2-qism"
+  },
+  {
+   "id": "kh-q1-s5",
+   "vaziyat": "Ro‘yxatdan o‘tgan «Bog‘bon» jurnali 8 oy davomida birorta son chiqarmadi. Ro‘yxatdan o‘tkazuvchi organ uning chiqarilishini tugatish to‘g‘risida sudga ariza berdi. Muassis Nazarova Muqaddas moliyaviy qiyinchilik sababli chiqmaganini va OAV erkinligi buzilayotganini aytmoqda.",
+   "variantlar": [
+    "Arizani rad etish: OAV erkinligi chiqarilishni tugatishga to‘sqinlik qiladi",
+    "Arizani qanoatlantirish: OAV 6 oydan ziyod vaqt chiqarilmagan",
+    "Arizani rad etish: chiqarmaslik sababi uzrli, faqat ogohlantirish beriladi"
+   ],
+   "c": 1,
+   "izoh": "OAVning 6 oydan ziyod vaqt mobaynida chiqarilmaganligi sud tomonidan uning chiqarilishini tugatish uchun asos bo‘lishi mumkin. Tugatish ro‘yxatdan o‘tkazuvchi organ arizasi asosida sud qarori bilan amalga oshirilgani uchun OAV erkinligi buzilmaydi.",
+   "daraja": 2,
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 24-modda 1-qism, 6-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-q1-m1",
+   "ko_rsatma": "Davlat organini qonunda belgilangan vakolati bilan moslang",
+   "juftlar": [
+    [
+     "Adliya vazirligi",
+     "Siyosiy partiyalarni ro‘yxatga oladi"
+    ],
+    [
+     "Hisob palatasi",
+     "Partiya mablag‘larining kelib tushishi va sarflanishini nazorat qiladi"
+    ],
+    [
+     "Markaziy saylov komissiyasi",
+     "Saylov uchun bir nomzodga ajratiladigan davlat mablag‘i miqdorini belgilaydi"
+    ],
+    [
+     "Din ishlari bo‘yicha qo‘mita",
+     "Vijdon erkinligi qonunchiligining bir xil qo‘llanilishini ta’minlaydi"
+    ],
+    [
+     "Mahalliy mehnat organi",
+     "Kasaba organiga saylangan xodimga intizomiy jazo berishga oldindan rozilik beradi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 8-modda 1-qism; «Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 18-modda 1-qism; «Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 8-modda 2-qism; «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 5-modda 2-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 17-modda"
+  },
+  {
+   "id": "kh-q1-m2",
+   "ko_rsatma": "Tushunchani uning qonundagi ta’rifi bilan moslang",
+   "juftlar": [
+    [
+     "Qonunga xilof diniy faoliyat",
+     "Ro‘yxatdan o‘tmasdan yoki o‘z joyidan tashqarida diniy faoliyat yuritish"
+    ],
+    [
+     "Missionerlik",
+     "Shaxsni o‘z diniga kiritish uchun diniy qarashlarni majburan singdirish"
+    ],
+    [
+     "Diniy professional ta’lim",
+     "Diniy ta’lim muassasalarida muayyan konfessiyaga oid bilim berish"
+    ],
+    [
+     "Markaziy boshqaruv organi",
+     "Kamida 8 ta hududda ro‘yxatdan o‘tgan tashkilotlar tuzgan muvofiqlashtiruvchi organ"
+    ],
+    [
+     "Mahalliy diniy tashkilot",
+     "Tuman yoki shahar aholisi tashabbusi bilan tuzilgan masjid, cherkov, ibodatxona"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 3-modda"
+  },
+  {
+   "id": "kh-q1-m3",
+   "ko_rsatma": "Holatni u buzgan kasaba uyushmalari faoliyati prinsipi bilan moslang",
+   "juftlar": [
+    [
+     "Ish beruvchi barcha yangi xodimlarni kasaba uyushmasiga a’zo bo‘lishga majburladi",
+     "Ixtiyoriylik"
+    ],
+    [
+     "Kasaba a’zosi bo‘lgani uchun xodim lavozimga ko‘tarilmadi",
+     "Kamsitishga yo‘l qo‘ymaslik"
+    ],
+    [
+     "Vazirlik kasaba uyushmasi raisini o‘zi tayinladi",
+     "Mustaqillik va o‘zini o‘zi boshqarish"
+    ],
+    [
+     "Birlashmaga kirmagan kasaba uyushmasining huquqlari cheklandi",
+     "Teng huquqlilik"
+    ],
+    [
+     "Kasaba uyushmasi qabul qilgan ustavini hech qayerda e’lon qilmadi",
+     "Oshkoralik va ochiqlik"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 7-modda 3-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 8-modda 1-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 9-modda 2-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 10-modda 2-qism; «Kasaba uyushmalari to‘g‘risida»gi Qonun 11-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-q1-b1",
+   "matn": "Xususiy mulk ___. Mulkdor o‘z mol-mulkidan qonunda nazarda tutilgan hollardan va tartibdan tashqari hamda ___ qaroriga asoslanmagan holda mahrum etilishi mumkin emas.",
+   "javob": [
+    "daxlsizdir",
+    "sudning"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 65-modda 3-qism"
+  },
+  {
+   "id": "kh-q1-b2",
+   "matn": "Ommaviy axborot vositalari o‘zi taqdim etadigan axborotning ___ uchun javobgardir.",
+   "javob": [
+    "ishonchliligi"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 81-modda 3-qism"
+  },
+  {
+   "id": "kh-q1-b3",
+   "matn": "Kasaba uyushmalari xodimlarning ___ huquqlarini va manfaatlarini ifoda etadilar va himoya qiladilar. Kasaba uyushmalariga a’zo bo‘lish ___.",
+   "javob": [
+    "ijtimoiy-iqtisodiy",
+    "ixtiyoriydir"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 73-modda"
+  },
+  {
+   "id": "kh-q1-b4",
+   "matn": "Diniy tashkilotlar davlatdan ___ hamda qonun oldida tengdirlar. Davlat diniy tashkilotlarning faoliyatiga ___.",
+   "javob": [
+    "ajratilgan",
+    "aralashmaydi"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 75-modda 1-qism"
+  },
+  {
+   "id": "kh-q1-b5",
+   "matn": "Davlat budjetini shakllantirish hamda ijro etish tartib-taomillari ___ va ___ prinsiplari asosida amalga oshiriladi.",
+   "javob": [
+    "ochiqlik",
+    "shaffoflik"
+   ],
+   "daraja": 2,
+   "asos": "Konstitutsiya 148-modda 2-qism"
+  }
+ ]
+}
