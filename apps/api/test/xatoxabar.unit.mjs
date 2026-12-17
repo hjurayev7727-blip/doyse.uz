@@ -117,19 +117,11 @@ const P = await Promise.all([1, 2, 3].map(() => so('xato.savol', { ...X, token: 
 assert.equal(P.filter(x => x.ok && !x.takror).length, 1);
 assert.equal(ketdi.length, 1);
 
-// veb-hisob (Telegramsiz): matndagi «#u…» ga javob ketib qolmasin
+// veb-hisob (Telegramsiz, Google): 17.12 dan kirish faqat Telegram — bunday sessiya qabul qilinmaydi, xabar ketmaydi
 ketdi.length = 0;
 const G = await tok(-3000000000000123, 'Google');
-assert.equal((await so('xato.savol', { ...X, token: G, t: 'xato #u1002' })).ok, 1);
-assert.equal(
-  await murReply(S, env, {
-    from: { id: 77 },
-    chat: { id: 77 },
-    text: 'javob',
-    reply_to_message: { text: ketdi[0].text },
-  }),
-  false,
-);
+assert.notEqual((await so('xato.savol', { ...X, token: G, t: 'xato #u1002' })).ok, 1);
+assert.equal(ketdi.length, 0);
 
 // begona manzil qabul qilinmaydi
 for (const [url, i] of [

@@ -841,6 +841,56 @@
 .coin-varaq::backdrop {
   background: rgba(0, 0, 0, 0.45);
 }
+/* 17.12 (Sultan): asosiy oynalar pastdagi kichik varaq emas — telefonda TO'LIQ EKRAN, mazmun markazda va kattaroq;
+   kompyuterda markazdagi karta. (coin balansi, «Xato topdingizmi?», duel/odam tanlash, sovg'a manzili) */
+.coin-varaq[open] {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  border-radius: 0;
+  padding: calc(20px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  grid-template-columns: min(100%, 480px);
+  justify-content: center;
+  align-content: center;
+  gap: 20px;
+  font-size: 16px;
+}
+.coin-varaq > form {
+  display: grid;
+  gap: 16px;
+}
+.coin-varaq .coin-varaq__bosh .h3 {
+  font-size: 24px;
+}
+.coin-varaq .coin-varaq__bosh .h2 {
+  font-size: 32px;
+}
+.coin-varaq .kiritma,
+.coin-varaq .btn {
+  min-height: 52px;
+  font-size: 17px;
+}
+.coin-varaq .coin-varaq__k {
+  padding: 18px 4px;
+  font-size: 15px;
+}
+@media (min-width: 1024px) {
+  .coin-varaq[open] {
+    inset: auto;
+    margin: auto;
+    width: min(92vw, 520px);
+    height: auto;
+    max-height: 90vh;
+    border-radius: var(--r, 20px);
+    padding: 28px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .coin-varaq__bosh {
   display: flex;
   align-items: center;
