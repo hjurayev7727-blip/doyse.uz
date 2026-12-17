@@ -1,0 +1,1218 @@
+{
+ "fan": "Davlat va huquq nazariyasi 1",
+ "fan_kodi": "dhn1",
+ "mavzu": "Jamiyatning siyosiy tizimi va davlat",
+ "mavzu_id": "d07",
+ "dastur_mavzu_raqami": 7,
+ "manbalar": [
+  "Fan dasturi 2026-2027: M7/S7 «Jamiyatning siyosiy tizimi va davlat»",
+  "Ma’ruza M07, S.M. Jo‘rayev (Cyber university, 2026)",
+  "DHN darslik, 7-bob «Jamiyatning siyosiy tizimi va davlat»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 7, 10, 11, 12, 72, 73, 74, 82, 127, 130-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
+  "«Siyosiy partiyalar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (26.12.1996, 337-I), 1, 4, 5, 6, 8, 9, 11, 12, 13-1, 14-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-54191",
+  "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (14.04.1999, 763-I), 2, 4, 8, 11, 13, 14, 16, 18, 25, 26, 30, 31, 34-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-11360"
+ ],
+ "savollar": [
+  {
+   "id": "dhn1-07-01",
+   "tur": "test",
+   "q": "Darslikka ko‘ra X.T. Odilqoriyev siyosiy tizimni boshqa ijtimoiy tizimlardan ajratuvchi qaysi belgini ko‘rsatadi?",
+   "o": [
+    "Uning doirasidagi qarorlar butun jamiyat uchun majburiy",
+    "U jamiyatning iqtisodiy tuzilmasidan butunlay ajralib turadi",
+    "Uning unsurlari a’zolik badallari bilan ta’minlanadi",
+    "Uning qarorlari tavsiyaviy va ixtiyoriy tusga ega"
+   ],
+   "c": 0,
+   "e": "Siyosiy tizim doirasida qabul qilinadigan qarorlar butun jamiyat uchun majburiy bo‘ladi; u ijtimoiy-iqtisodiy tuzilma bilan uzviy bog‘liq bo‘lsa-da, boshqa tizimlarga nisbatan mustaqil.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-02",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra siyosiy tizim unsurlarining o‘zaro bog‘liqligi tizimga alohida unsurlarda mavjud bo‘lmagan yangi sifat berishi uning qaysi belgisi?",
+   "o": [
+    "Dinamiklik",
+    "Yaxlitlik",
+    "Iyerarxiklik",
+    "Normativlik"
+   ],
+   "c": 1,
+   "e": "Ma’ruzada sanalgan belgilarga ko‘ra unsurlarning o‘zaro bog‘liqligidan tug‘iladigan yangi sifat tizimning yaxlitligini bildiradi; dinamiklik esa tarkib va ichki nisbatlarning tarixan o‘zgarishini anglatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-03",
+   "tur": "test",
+   "q": "Ko‘p qavatli uy aholisi tuman hokimligiga hovlida bolalar maydonchasi qurishni so‘rab jamoaviy ariza yubordi. Darslik va ma’ruzadagi D. Iston modeliga ko‘ra bu ariza nimaga misol?",
+   "o": [
+    "Teskari aloqa signaliga",
+    "Chiqishdagi siyosiy qarorga",
+    "Kirishdagi talablarga",
+    "Chiqishdagi amaliy tadbirga"
+   ],
+   "c": 2,
+   "e": "Iston modelida fuqarolar va guruhlarning davlatga qaratilgan da’volari kirishdagi talablar hisoblanadi; qarorlar va tadbirlar esa tizimning chiqishdagi mahsulotidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-04",
+   "tur": "test",
+   "q": "Usmonov Bekzod soliqlarini o‘z vaqtida to‘laydi, qonunlarga rioya qiladi va saylovlarda muntazam ovoz beradi. Ma’ruzaga ko‘ra D. Iston modelida Bekzodning bu xulqi qaysi unsurga kiradi?",
+   "o": [
+    "Fuqarolar talablari",
+    "Siyosiy qarorlar",
+    "Amaliy tadbirlar",
+    "Qo‘llab-quvvatlash"
+   ],
+   "c": 3,
+   "e": "Ma’ruzaga ko‘ra soliq to‘lash, qonunga rioya etish, saylovda ishtirok va hokimiyatga ishonch tizimni kirishda qo‘llab-quvvatlash shaklidir; bu xulq tizimning barqaror ishlashi uchun zarur resursdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-05",
+   "tur": "test",
+   "q": "Vazirlikka 1 oy ichida minglab murojaat kelib tushdi, ammo ular o‘z vaqtida qarorga aylantirilmay, to‘planib qolmoqda. Ma’ruzaga ko‘ra D. Iston modelida bunday holat qanday ataladi?",
+   "o": [
+    "Kirishning haddan ortiq yuklanishi",
+    "Kirish kanalining sun’iy to‘silishi",
+    "Chiqishning teskari aloqasiz qolishi",
+    "Funksional bo‘shliq yuzaga kelishi"
+   ],
+   "c": 0,
+   "e": "Tizim juda ko‘p talabni qabul qilib, ularni o‘z vaqtida qarorga aylantira olmasa, kirishning haddan ortiq yuklanishi yuz beradi va tizim inqirozga uchrashi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-06",
+   "tur": "test",
+   "q": "Tuman hokimligi yo‘l ta’miri bo‘yicha murojaatlarni qabul qilmay qo‘ydi. Ko‘p o‘tmay aholi ko‘chani o‘zboshimchalik bilan to‘sib, norozilik bildira boshladi. Darslik va ma’ruzaga ko‘ra Iston modeli bu oqibatni qanday tushuntiradi?",
+   "o": [
+    "Tizim chiqishda yangi siyosiy qaror qabul qildi",
+    "Qondirilmagan manfaatlar norasmiy shaklga o‘tdi",
+    "Talablar kanali orqali murojaat qondirildi",
+    "Hokimlik vakolatlari aholiga o‘tib ketdi"
+   ],
+   "c": 1,
+   "e": "Talablar kanali sun’iy to‘silsa, qondirilmagan manfaatlar norasmiy, ba’zan huquqqa xilof shakllarga o‘tadi; shu bois murojaatlar tizimi barqarorlikni ta’minlovchi institutsional vosita hisoblanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-07",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra G. Almond siyosiy tizimni tahlil qilishda e’tiborni nimaga ko‘chirgan?",
+   "o": [
+    "Funksiyalardan institutlarning ichki tuzilishiga",
+    "Davlatdan siyosiy partiyalar tizimiga",
+    "Tuzilishdan tizim bajaradigan funksiyalarga",
+    "Huquqiy normalardan siyosiy mafkuraga"
+   ],
+   "c": 2,
+   "e": "Almond Iston modelini rivojlantirib, tizimning kirish va chiqish funksiyalari ro‘yxatini tuzgan; uning tahlilida institutning shakli emas, u bajaradigan ish birinchi o‘ringa chiqadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-08",
+   "tur": "test",
+   "q": "Kasaba uyushmasi o‘qituvchilarning dars yuklamasi bo‘yicha noroziligini aniq talablar ro‘yxatiga keltirib, vazirlikka ochiq murojaat sifatida yubordi. Ma’ruzaga ko‘ra uyushma qaysi funksiyani bajardi?",
+   "o": [
+    "Siyosiy sotsializatsiya",
+    "Siyosiy kommunikatsiya",
+    "Qoidalarni ishlab chiqish",
+    "Manfaatlar artikulyatsiyasi"
+   ],
+   "c": 3,
+   "e": "Artikulyatsiya ijtimoiy guruhning tarqoq ehtiyojlarini oshkora, aniq ifodalangan siyosiy da’voga aylantirishdir; ma’ruzaga ko‘ra bu funksiyani asosan kasaba uyushmalari, tadbirkorlar uyushmalari, NNT va OAV bajaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-09",
+   "tur": "test",
+   "q": "«Ezgu niyat» partiyasi fermerlar, tadbirkorlar va pensionerlar takliflarini o‘rganib, ulardan yagona saylovoldi dasturini tuzdi. Ma’ruzaga ko‘ra partiya qaysi funksiyani bajardi?",
+   "o": [
+    "Manfaatlar agregatsiyasi",
+    "Siyosiy kommunikatsiya",
+    "Qoidalarni qo‘llash",
+    "Siyosiy sotsializatsiya"
+   ],
+   "c": 0,
+   "e": "Ko‘p sonli, ko‘pincha bir-biriga zid talablarni yaxlit dastur yoki qaror loyihasiga aylantirish agregatsiyadir; ma’ruzaga ko‘ra bu funksiyaning klassik tashuvchisi siyosiy partiyalardir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-10",
+   "tur": "test",
+   "q": "Partiya yoshlar qanotidagi faollarni tanlov asosida saralab, ularni tuman Kengashi saylovida deputatlikka nomzod qilib ko‘rsatdi. Ma’ruzaga ko‘ra bu qaysi kirish funksiyasi?",
+   "o": [
+    "Siyosiy kommunikatsiya",
+    "Siyosiy rekrutlash",
+    "Siyosiy sotsializatsiya",
+    "Qoidalarni ijro etish"
+   ],
+   "c": 1,
+   "e": "Siyosiy rekrutlash tizim uchun kadrlarni saralash va tayyorlashdir: partiya faollarini yetishtirish, saylovlarda nomzod ko‘rsatish, davlat xizmatiga tanlov asosida qabul qilish.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-11",
+   "tur": "test",
+   "q": "Sud tadbirkor Jo‘rayeva Nilufarning soliq organi ustidan bergan shikoyatini ko‘rib, organ qarorini bekor qildi. Darslik va ma’ruzaga ko‘ra G. Almond tasnifida bu qaysi funksiya?",
+   "o": [
+    "Qoidani ijro etish va qo‘llash",
+    "Umummajburiy qoida yaratish",
+    "Qoida asosida nizoni hal etish",
+    "Siyosiy kommunikatsiya"
+   ],
+   "c": 2,
+   "e": "Almond tasnifida chiqish funksiyalari qoida yaratish, qoidani qo‘llash va qoida asosida nizoni hal etishdan iborat; oxirgisi sud hokimiyati vazifasiga mos keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-12",
+   "tur": "test",
+   "q": "Qozog‘iston fuqarosi Nurlanov Erlan Samarqandda yo‘l harakati qoidasini buzib, jarimaga tortildi. U «men O‘zbekiston fuqarosi emasman» deb e’tiroz bildirdi. Ma’ruzaga ko‘ra davlatning qaysi belgisi bu e’tirozni rad etadi?",
+   "o": [
+    "Moliya resurslari",
+    "Ramziy atributlar",
+    "Xalqaro vakillik",
+    "Umumiylik belgisi"
+   ],
+   "c": 3,
+   "e": "Ma’ruzaga ko‘ra davlat hududdagi butun aholini qamrab oladi va uning qarorlari fuqarolarga ham, chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarga ham taalluqli; nodavlat tashkilot esa o‘z a’zolari doirasida amal qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-13",
+   "tur": "test",
+   "q": "«Yashil vodiy» NNT ustavida hududdagi barcha korxonalar har yili 100 tup daraxt ekishi shartligi yozilgan. «Baraka Savdo» MChJ bu qoidaga amal qilmadi. NNT ustavining bu qoidasi MChJ uchun qanday ahamiyatga ega?",
+   "o": [
+    "Majburiy emas: ustav talablari NNT va uning a’zolariga tatbiq etiladi",
+    "Majburiy: NNT ustavi davlat ro‘yxatidan o‘tkazilgan",
+    "Majburiy, agar ustav ommaviy axborot vositalarida e’lon qilingan bo‘lsa",
+    "Majburiy emas: MChJ ekologik tashkilot hisoblanmaydi"
+   ],
+   "c": 0,
+   "e": "Ta’sis hujjatlarining talablari NNTning o‘zi, uning muassislari va qatnashchilari (a’zolari) uchun majburiy; uchinchi shaxslar uchun umummajburiy qoida o‘rnatish davlatning huquq ijodkorligi vakolatiga kiradi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 16-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-14",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasida davlat hokimiyati kim tomonidan amalga oshiriladi?",
+   "o": [
+    "Saylovda g‘olib chiqqan siyosiy partiyalar",
+    "Konstitutsiya va qonunlar vakolat bergan organlar",
+    "Xalq va u tuzgan jamoat birlashmalari",
+    "Prezident va u tayinlagan mansabdor shaxslar"
+   ],
+   "c": 1,
+   "e": "Hokimiyat xalq manfaatlarini ko‘zlab, Konstitutsiya va uning asosida qabul qilingan qonunlar vakolat bergan organlar tomonidangina amalga oshiriladi; partiya yoki jamoat birlashmasi uni o‘z nomidan amalga oshira olmaydi.",
+   "asos": "Konstitutsiya 7-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-15",
+   "tur": "test",
+   "q": "«Ozod fikr» harakati yetakchisi Rahimov Dilshod xorijiy forumda «O‘zbekiston xalqi nomidan» bayonot berdi. Konstitutsiyaga ko‘ra O‘zbekiston xalqi nomidan kim ish olib borishi mumkin?",
+   "o": [
+    "A’zolari eng ko‘p bo‘lgan siyosiy partiya",
+    "Fuqarolar yig‘inlarining respublika kengashi",
+    "U saylagan Oliy Majlis va Prezident",
+    "Ro‘yxatdan o‘tgan har qanday ommaviy harakat"
+   ],
+   "c": 2,
+   "e": "Xalq nomidan uning o‘zi saylagan Oliy Majlis va Prezident ish olib boradi; jamiyatning biror qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs bunga haqli emas.",
+   "asos": "Konstitutsiya 10-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-16",
+   "tur": "test",
+   "q": "Qonunchilik palatasida eng ko‘p o‘ringa ega partiya o‘z dasturini «yagona davlat g‘oyasi» deb e’lon qilish va uni maktablarda majburiy o‘qitishni taklif qildi. Konstitutsiyaga ko‘ra bu taklif qanday baholanadi?",
+   "o": [
+    "Mumkin emas: dastur oldin Prezident tomonidan tasdiqlanmagan",
+    "Mumkin, agar taklif qonun shaklida qabul qilinsa",
+    "Mumkin, agar Qonunchilik palatasi ma’qullasa",
+    "Mumkin emas: hech bir mafkura davlatniki deb o‘rnatilmaydi"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya siyosiy plyuralizmni mustahkamlab, birorta mafkurani davlat mafkurasi sifatida o‘rnatishni taqiqlaydi; bu taqiqni oddiy qonun yoki parlament ko‘pchiligi chetlab o‘ta olmaydi.",
+   "asos": "Konstitutsiya 12-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-17",
+   "tur": "test",
+   "q": "Bir guruh shaxslar tuman hokimligi o‘rniga «xalq qo‘mitasi» tuzib, uni hududdagi oliy hokimiyat organi deb e’lon qildi va hokimlik faoliyatini to‘xtatishni talab qildi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Konstitutsiyaga xilof, javobgarlikka tortishga asos bo‘ladi",
+    "Konstitutsiyaga xilof, ammo javobgarlik qo‘llanmaydi",
+    "Mahalliy referendum ma’qullasa, qonuniy organ bo‘ladi",
+    "Tuman Kengashi rozi bo‘lsa, vaqtinchalik jamoat organi bo‘ladi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyada nazarda tutilmagan tartibda hokimiyat vakolatlarini o‘zlashtirish, organlar faoliyatini to‘xtatish yoki yangi va muvoziy hokimiyat tuzilmalarini tashkil etish Konstitutsiyaga xilof bo‘lib, qonunga binoan javobgarlikka asos bo‘ladi.",
+   "asos": "Konstitutsiya 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-18",
+   "tur": "test",
+   "q": "Qo‘shni davlatda ro‘yxatdan o‘tgan «Yangi davr» partiyasi Toshkentda o‘z bo‘linmasini ochib, O‘zbekiston fuqarolarini a’zolikka qabul qilmoqchi. Qonunga ko‘ra bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Yo‘l qo‘yiladi: bo‘linma Adliya vazirligida ro‘yxatdan o‘tsa",
+    "Yo‘l qo‘yilmaydi: xorijiy partiya bo‘linmasi tashkil etilmaydi",
+    "Yo‘l qo‘yiladi: 20 ming fuqaro imzosi to‘plansa",
+    "Yo‘l qo‘yilmaydi: bo‘linma rahbari chet el fuqarosi bo‘lgan holda"
+   ],
+   "c": 1,
+   "e": "Respublika hududida xorijiy davlatlarning siyosiy partiyalarini, ularning bo‘linmalarini tashkil etish va faoliyatini amalga oshirishga yo‘l qo‘yilmaydi; bu taqiq ro‘yxatdan o‘tkazish yoki imzolar soniga bog‘liq emas.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-19",
+   "tur": "test",
+   "q": "«Saodat» partiyasi qurultoyi ustavga muvofiq partiyani tarqatib yuborishga qaror qildi va 2 kun ichida bu haqda Adliya vazirligiga xabar berdi. Qonunga ko‘ra partiyaning faoliyati qaysi paytdan tugaydi?",
+   "o": [
+    "Qurultoy o‘zini tarqatish haqida qaror qabul qilgan kundan",
+    "Partiya vazirlikka yozma xabar yuborgan kundan",
+    "Vazirlikning rasmiy xabari OAVda e’lon qilingan kundan",
+    "Oliy sud tugatish haqida qaror chiqargan kundan"
+   ],
+   "c": 2,
+   "e": "Partiya o‘z ustaviga ko‘ra tarqalib ketishi mumkin, oliy organ bu haqda 3 kun ichida Adliya vazirligiga xabar qiladi; faoliyat vazirlikning rasmiy xabari OAVda e’lon qilingan kundan tugaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 11-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-20",
+   "tur": "test",
+   "q": "Qonunchilik palatasida 2 partiya fraksiyasi dasturiy vazifalari yaqinligi sababli blok tuzdi va birgalikda o‘rinlarning yarmidan ortig‘ini egalladi. Qonunga ko‘ra bu blok va unga kirgan fraksiyalar maqomi qanday?",
+   "o": [
+    "Ko‘pchilikni tashkil etadi, fraksiyalar bitta fraksiyaga aylanadi",
+    "Ko‘pchilik bo‘la olmaydi: bu maqom bitta partiya fraksiyasiga beriladi",
+    "Ko‘pchilik bo‘la olmaydi: blok o‘zini muxolifat deb e’lon qiladi",
+    "Ko‘pchilikni tashkil etadi, fraksiyalar mustaqilligini saqlaydi"
+   ],
+   "c": 3,
+   "e": "Dasturiy vazifalari yaqin yoki mos bo‘lgan bir nechta fraksiya blok tuzib parlamentdagi ko‘pchilikni tashkil etishi mumkin; blokka birlashish qonunda nazarda tutilgan huquqlarni amalga oshirishda ularning mustaqilligini cheklamaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 13-1-modda 2-qism, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-21",
+   "tur": "test",
+   "q": "«Bilim ko‘prigi» NNT ustav maqsadlariga mos to‘lovli kurslardan foyda oldi. Boshqaruv raisi Karimov Javlon bu foydani tashkilot a’zolari o‘rtasida bo‘lib berishni taklif qildi. Qonunga ko‘ra bu taklif qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: NNT daromadni a’zolari o‘rtasida taqsimlamaydi",
+    "Yo‘l qo‘yilmaydi: NNT hech qanday tadbirkorlik bilan shug‘ullana olmaydi",
+    "Yo‘l qo‘yiladi, agar umumiy yig‘ilish shunday qaror qilsa",
+    "Yo‘l qo‘yiladi, agar soliqlar to‘liq to‘langan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "NNT daromad olishni o‘z faoliyatining maqsadi qilib olmaydi va olingan daromadni qatnashchilari (a’zolari) o‘rtasida taqsimlamaydi; ustav maqsadlariga mos tadbirkorlik esa unga ruxsat etilgan.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 2-modda 1-qism; 31-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-22",
+   "tur": "test",
+   "q": "Viloyat adliya boshqarmasi «Kitobsevarlar» NNTni ro‘yxatdan o‘tkazishni «viloyatda bunday tashkilotlar yetarli» degan asos bilan rad etdi. Hujjatlar to‘liq va muddatida topshirilgan. Qonunga ko‘ra rad etish qanday baholanadi?",
+   "o": [
+    "Asosli: adliya organi hududdagi ehtiyojni baholashga haqli",
+    "Asossiz: maqsadga muvofiq emaslik vaji bilan rad etilmaydi",
+    "Asosli: shunday nomdagi NNT oldin ro‘yxatdan o‘tgan",
+    "Asossiz: NNT ro‘yxatdan o‘tmasdan ham faoliyat yurita oladi"
+   ],
+   "c": 1,
+   "e": "Qonun NNTni tuzish maqsadga muvofiq emas degan vaj bilan ro‘yxatdan o‘tkazishni rad etishni taqiqlaydi; rad etish qonunda sanalgan asoslar bo‘yicha mumkin va uning ustidan sudga shikoyat qilinadi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 25-modda 3-qism; 26-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-23",
+   "tur": "test",
+   "q": "15 yoshli Qodirova Madina «Yosh ekologlar» yoshlar NNTiga a’zo bo‘lmoqchi. Ustavda yosh bo‘yicha alohida shart yo‘q, ammo rahbar «a’zolik 18 yoshdan» deb rad etdi. Qonunga ko‘ra Madina a’zo bo‘la oladimi?",
+   "o": [
+    "Ololmaydi: NNT a’zoligi 18 yoshdan boshlanadi",
+    "Oladi: ota-onasining yozma roziligi bo‘lsa",
+    "Oladi: yoshlar NNTiga 14 yoshdan a’zo bo‘lish mumkin",
+    "Ololmaydi: yoshlar NNTiga 16 yoshdan kiriladi"
+   ],
+   "c": 2,
+   "e": "Umumiy qoidaga ko‘ra NNT muassisi va a’zosi 18 yoshga to‘lgan shaxs bo‘ladi, biroq yoshlar NNTiga 14 yoshdan, bolalar NNTiga 10 yoshdan a’zo bo‘lish mumkin; boshqa shartlar ustavda belgilanadi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 18-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-24",
+   "tur": "test",
+   "q": "«Faol fuqaro» NNT xorijiy fonddan olingan grant hisobidan saylovoldi davrida saylovchilarni muayyan partiyaga ovoz berishga chaqiruvchi videoroliklar tayyorladi. Qonunga ko‘ra bu faoliyat qanday baholanadi?",
+   "o": [
+    "Taqiqlanmaydi: grant ro‘yxatdan o‘tkazuvchi organ bilan kelishilgan bo‘lsa",
+    "Taqiqlanmaydi: NNT o‘z faoliyati haqida axborot tarqatishga haqli",
+    "Taqiqlanadi: NNT siyosiy mavzuda video tayyorlay olmaydi",
+    "Taqiqlanadi: xorijiy mablag‘ saylov natijasiga ta’sir uchun ishlatilmaydi"
+   ],
+   "c": 3,
+   "e": "Chet davlatlar, xalqaro va chet el tashkilotlari yoki chet el fuqarolaridan olingan mablag‘ hisobidan saylov natijalariga ta’sir o‘tkazish yoki partiyalarning saylovoldi kampaniyasini moliyalash taqiqlanadi; grantning kelishilganligi bu taqiqni bekor qilmaydi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 30-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-25",
+   "tur": "test",
+   "q": "Darslikka ko‘ra siyosiy tizimlarni siyosiy rejim mezoni bo‘yicha tasniflashda qaysi ko‘rsatkich indikator sifatida olinadi?",
+   "o": [
+    "Fuqarolarning siyosatga jalb etilish darajasi",
+    "Davlat tuzilishining unitar yoki federativligi",
+    "Davlat boshlig‘ining vakolat muddati davomiyligi",
+    "Hukumatning parlament oldidagi javobgarligi"
+   ],
+   "c": 0,
+   "e": "Darslikka ko‘ra rejim mezonining indikatorlari shaxs huquq va erkinliklari darajasi, fuqarolarning siyosatga jalb etilishi hamda o‘zini o‘zi boshqarish va davlat boshqaruvi nisbatidir; davlat tuzilishi va boshqaruv shakli boshqa mezonlarga oid.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-26",
+   "tur": "test",
+   "q": "«Alfa» davlatida hokimiyat harbiy kengash qo‘lida, muxolif partiyalar faoliyati cheklangan, parlament ikkinchi darajali organga aylangan, ammo xususiy tadbirkorlik va diniy hayotga davlat deyarli aralashmaydi. Darslik va ma’ruzaga ko‘ra bu qaysi siyosiy tizim?",
+   "o": [
+    "Totalitar siyosiy tizim",
+    "Avtoritar siyosiy tizim",
+    "Demokratik siyosiy tizim",
+    "An’anaviy siyosiy tizim"
+   ],
+   "c": 1,
+   "e": "Avtoritar tizimda hokimiyat yakka shaxs yoki tor guruh qo‘lida to‘planib, siyosiy raqobat cheklanadi, biroq iqtisodiy va ma’naviy hayotning ko‘p qismi davlat aralashuvidan tashqarida qoladi; totalitar tizimda esa davlat barcha sohalarni to‘liq nazorat qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-27",
+   "tur": "test",
+   "q": "«Beta» davlati xalqaro shartnomalarda faol qatnashadi, xorijiy tajribani o‘zlashtiradi va qonunchiligini xalqaro standartlarga moslashtiradi. Ma’ruzaga ko‘ra tashqi muhit bilan aloqa mezoni bo‘yicha bu qanday tizim?",
+   "o": [
+    "Yopiq siyosiy tizim",
+    "O‘tish davri tizimi",
+    "Ochiq siyosiy tizim",
+    "An’anaviy siyosiy tizim"
+   ],
+   "c": 2,
+   "e": "Tizimli yondashuv doirasida tashqi muhit bilan faol almashinuvdagi, xorijiy tajribani o‘zlashtiruvchi va xalqaro standartlarga moslashuvchi tizim ochiq, tashqi ta’sirni tahdid deb biluvchi tizim esa yopiq hisoblanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-28",
+   "tur": "test",
+   "q": "Darslikka ko‘ra M. Veberning qonuniy hukmronlik turlari haqidagi ta’limotida qaysi turlar ajratilgan?",
+   "o": [
+    "Demokratik, avtoritar va totalitar",
+    "Monarxik, aristokratik va demokratik",
+    "Marksistik, an’anaviy va o‘tish davri",
+    "An’anaviy, xarizmatik va legal-ratsional"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra siyosiy tizimlarning marksistik, demokratik, modernizatsiyalashgan, an’anaviy va o‘tish davri turlariga bo‘linishining nazariy ildizi Veber ta’limotidir: an’anaviy, xarizmatik va legal-ratsional hukmronlik turli tizimlarda hokimiyat qonuniyligining manbalarini tushuntiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-29",
+   "tur": "test",
+   "q": "Darslikka ko‘ra hokimiyat har qanday siyosiy tizimda ozchilik qo‘lida to‘planishini ilgari suruvchi nazariya vakillari kimlar?",
+   "o": [
+    "V. Pareto va G. Moska",
+    "R. Dal va R. Darendorf",
+    "G. Almond va J. Koulman",
+    "G. Laski va M. Dyuverje"
+   ],
+   "c": 0,
+   "e": "Darslikka ko‘ra V. Pareto va G. Moska elita nazariyasi vakillari bo‘lib, hokimiyat har qanday tizimda ozchilik qo‘lida to‘planishini ilgari surgan; Sh.A. Saydullayev bu qarashning salbiy jihatini aholining hokimiyat ishlaridan chetlashtirilishida ko‘radi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-30",
+   "tur": "test",
+   "q": "Darslikka ko‘ra siyosiy tizimni shaxslarning siyosiy faolligini rivojlantiruvchi davlat, jamoat tashkilotlari va boshqa uyushmalar yig‘indisi deb ta’riflovchi tor yondashuv mualliflari kimlar?",
+   "o": [
+    "X.T. Odilqoriyev va Sh.A. Saydullayev",
+    "A.X. Saidov va U.T. Tojixonov",
+    "B. To‘ychiyev va K.S. Gadjiyev",
+    "M. Dyuverje va R. Darendorf"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra tor (institutsional) yondashuv A.X. Saidov va U.T. Tojixonov ta’rifida namoyon bo‘ladi; X.T. Odilqoriyev esa siyosiy tizimga normalar, prinsiplar, institutlar va jarayonlarni ham kiritib, keng yondashuvni ifodalaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-31",
+   "tur": "test",
+   "q": "Tadqiqotchi Rahmonova Gulnora O‘zbekiston va Fransiya siyosiy tizimlarini institutlar nomidan qat’i nazar, ular bajaradigan vazifalar bo‘yicha qiyosladi. Ma’ruzaga ko‘ra u qaysi yondashuvni qo‘lladi?",
+   "o": [
+    "Institutsional yondashuv",
+    "Tizimli yondashuv",
+    "Funksional yondashuv",
+    "Normativ yondashuv"
+   ],
+   "c": 2,
+   "e": "Funksional yondashuv «kim?» degan savoldan ko‘ra «qanday vazifa qanday bajarilmoqda?» degan savolga ustuvorlik beradi va institutlar nomi har xil bo‘lsa ham mamlakatlarni qiyoslash imkonini beradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-32",
+   "tur": "test",
+   "q": "«Yangi ufq» partiyasi ustavida a’zo partiya organining qaroridan sudga shikoyat qila olmasligi belgilangan. A’zo Tursunov Akmal bu qoidaga qarshi chiqdi. Ma’ruzadagi normativ quyi tizim iyerarxiyasiga ko‘ra bu qoida qanday baholanadi?",
+   "o": [
+    "Kuchga ega emas: ustavni Prezident tasdiqlamagan",
+    "Kuchga ega: a’zolar ustavni o‘z xohishi bilan qabul qilgan",
+    "Kuchga ega: partiya normalari qonundan ustun turadi",
+    "Kuchga ega emas: partiya normasi qonunga zid bo‘la olmaydi"
+   ],
+   "c": 3,
+   "e": "Ma’ruzaga ko‘ra normativ quyi tizimda huquq normalari boshqa normalar chegarasini belgilaydi: partiya ustavi qonunga zid bo‘lishi mumkin emas, aks holda tegishli qoida yuridik kuchga ega bo‘lmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-33",
+   "tur": "test",
+   "q": "«Shaffof shahar» NNT faollari hokimlik tender komissiyasi majlisiga kirib, g‘olibni o‘zlari belgilashni va komissiya qarorini qayta yozishni talab qildi. Konstitutsiyaga ko‘ra NNTning bu harakati qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: NNT davlat organi faoliyatiga aralasha olmaydi",
+    "Yo‘l qo‘yiladi: bu jamoatchilik nazoratining qonuniy shakli",
+    "Yo‘l qo‘yiladi, agar NNT ustavida shunday vakolat aniq yozilgan bo‘lsa",
+    "Yo‘l qo‘yilmaydi: NNT hokimlik bilan oldindan kelishmagan"
+   ],
+   "c": 0,
+   "e": "Davlat organlari va mansabdor shaxslarning NNT faoliyatiga, shuningdek NNTlarning davlat organlari va mansabdor shaxslar faoliyatiga aralashishiga yo‘l qo‘yilmaydi; jamoatchilik nazorati qaror qabul qilish vakolatini bermaydi.",
+   "asos": "Konstitutsiya 72-modda 2-qism; «Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 4-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-34",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Sh.A. Saydullayev siyosiy hokimiyatning shakllari sifatida qaysilarni ajratadi?",
+   "o": [
+    "Qonun chiqaruvchi, ijro etuvchi va sud hokimiyati",
+    "Davlat, siyosiy partiyalar va siyosiy liderlar hokimiyati",
+    "Markaziy, mahalliy va o‘zini o‘zi boshqarish hokimiyati",
+    "Iqtisodiy, mafkuraviy va harbiy hokimiyat"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra Sh.A. Saydullayev siyosiy hokimiyat shakllarini uning sohiblari bo‘yicha ajratadi: davlat hokimiyati, siyosiy partiyalar hokimiyati va siyosiy liderlar hokimiyati.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-35",
+   "tur": "test",
+   "q": "Hokimlik xodimi «Yashil makon» NNTga: «Qonunda sizga ko‘chat yarmarkasi o‘tkazish ruxsat etilgani yozilmagan, demak mumkin emas», dedi. Yarmarka NNT ustavidagi maqsadlarga mos. Qonunga ko‘ra xodimning fikri qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: NNT qonunda alohida sanab o‘tilgan faoliyat turlari bilan cheklangan",
+    "To‘g‘ri: NNT har bir tadbir uchun hokimlik ruxsatini olishi shart",
+    "Noto‘g‘ri: NNT qonun taqiqlamagan, ustavga mos faoliyatni yurita oladi",
+    "Noto‘g‘ri: NNT tadbir haqida hech bir organni xabardor qilmaydi"
+   ],
+   "c": 2,
+   "e": "NNT qonun bilan taqiqlanmagan va ta’sis hujjatlaridagi maqsadlarga mos har qanday faoliyatni amalga oshirishi mumkin; rejalashtirilgan tadbir haqida esa ro‘yxatdan o‘tkazuvchi organ xabardor qilinadi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 30-modda 1-qism; 8-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-36",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra plyuralistik demokratiya nazariyasi jamiyatni ko‘plab manfaat guruhlaridan iborat deb biladi va hokimiyat sinfiy tabiatidan xalos bo‘lganini ilgari suradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Darslikda G. Laski, M. Dyuverje, R. Darendorf va R. Dal kabi mualliflar ilgari surgan plyuralistik qarash aynan shunday tavsiflanadi; u hokimiyatni bir guruh qo‘lida to‘plangan deb hisoblamaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-37",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra huquqiy nigilizm keng tarqalgan jamiyatda eng mukammal institutsional tuzilma ham kutilgan natijani bermaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday jamiyatda fuqarolar rasmiy kanallardan foydalanmaydi, saylovga befarq qaraydi va nizolarni huquqiy yo‘l bilan hal qilishga ishonmaydi; shu bois huquqiy ta’lim tizim barqarorligining bevosita omilidir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-38",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra siyosiy partiyalar davlatdan oldin vujudga kelgan birinchi siyosiy tashkilotlardir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra davlat tarixan birinchi siyosiy tashkilot bo‘lib, boshqa uyushmalar keyinroq paydo bo‘lgan; shunga qaramay u tizimda markaziy o‘rinni saqlaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-39",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra siyosiy tizimlarning rejim mezoni va modernizatsiya mezoni bo‘yicha tasniflari bir-birini inkor etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tasniflar bir-birini to‘ldiradi: bitta tizim bir vaqtda demokratik va o‘tish davri tizimi bo‘lishi mumkin; rejim mezoni hokimiyat qanday amalga oshirilishini, modernizatsiya mezoni esa tizimning ixtisoslashuvini ko‘rsatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-40",
+   "tur": "tf",
+   "q": "«Bunyod» davlat korxonasi rahbari bo‘sh lavozimga nomzodlar ichidan muayyan partiya a’zolariga ustunlik berilishini e’lon qildi. Qonunga ko‘ra partiyaga mansubligi uchun fuqaroga bunday ustunlik berilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Partiyaga mansubligiga ko‘ra fuqaroning huquqlarini har qanday cheklash, xuddi shuningdek unga imtiyozlar yoki ustunliklar berish taqiqlanadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-41",
+   "tur": "tf",
+   "q": "Tuman hokimligi «Mehr» NNT tayyorlagan nogironligi bo‘lgan bolalar reabilitatsiyasi dasturini qisman moliyalashtirishga qaror qildi. Qonunga ko‘ra davlat NNTning alohida ijtimoiy foydali dasturlariga ko‘mak ko‘rsatishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davlat NNT huquqlariga rioya etilishini ta’minlab, ularning alohida ijtimoiy foydali dasturlariga ko‘mak ko‘rsatishi mumkin; bu ko‘mak NNT faoliyatiga aralashish huquqini bermaydi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-42",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra X.T. Odilqoriyev «siyosat» atamasi «davlatni boshqarish san’ati» ma’nosini anglatuvchi qaysi yunoncha so‘zdan kelib chiqqanini qayd etadi? (lotin harflarida)",
+   "w": "politikos",
+   "len": 9,
+   "e": "Darslikda Platon siyosatni hukmdorning jamiyatni boshqarish bilimi va qobiliyati deb ta’riflagani ham qayd etiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-43",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra davlat hokimiyatining mamlakat ichida oliy, tashqarida esa boshqa davlatlardan mustaqil bo‘lishini ifodalovchi davlat belgisi qanday ataladi? (1 so‘z)",
+   "w": "suverenitet",
+   "len": 11,
+   "e": "Hech bir siyosiy partiya yoki jamoat birlashmasi bunday xususiyatga ega emas; bu belgi davlatni siyosiy tizimning markaziy unsuriga aylantiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-44",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra hokimiyatning qonuniyligini asoslash va jamoatchilik ishonchini ta’minlashdan iborat umumtizim funksiyasi qanday ataladi? (1 so‘z)",
+   "w": "legitimatsiya",
+   "len": 13,
+   "e": "Ma’ruzaning amaliy jadvalida bu funksiya saylovlar, referendum va jamoatchilik muhokamalari orqali amalga oshishi ko‘rsatilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-45",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra ijtimoiy, madaniy va boshqa notijorat tusdagi vazifalarni amalga oshirish uchun jismoniy va (yoki) yuridik shaxslar tuzgan NNT shakli qanday ataladi? (1 so‘z)",
+   "w": "muassasa",
+   "len": 8,
+   "e": "Bu NNTning tashkiliy-huquqiy shakllaridan biri bo‘lib, jamoat birlashmasi va jamoat fondidan maqsadi va tuzilishi bilan farq qiladi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 13-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-46",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra qoidabuzarlik belgilangan muddatda bartaraf etilmasa, NNT faoliyati prokuratura yoki adliya organining taqdimnomasi asosida sud qarori bilan ko‘pi bilan necha oyga to‘xtatib qo‘yiladi?",
+   "v": 6,
+   "mn": 1,
+   "mx": 24,
+   "tol": 0,
+   "e": "Avval NNT rahbar organlariga taqdimnoma kiritilib, bartaraf etish muddati belgilanadi; shundan keyingina sud faoliyatni to‘xtatib qo‘yishi mumkin.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 34-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-47",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra siyosiy partiya tuzish tashabbuskorlari kamida necha kishidan iborat bo‘lishi lozim?",
+   "v": 50,
+   "mn": 10,
+   "mx": 200,
+   "tol": 0,
+   "e": "Tashabbuskorlar ta’sis hujjatlarini tayyorlash, a’zolar tarkibini shakllantirish va ta’sis syezdini chaqirish uchun tashkiliy qo‘mita tuzadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-48",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra xalq deputatlari tuman Kengashida bitta siyosiy partiyadan saylangan kamida nechta deputat birlashganda partiya guruhi tuziladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Partiya guruhi siyosiy partiyadan ko‘rsatilgan deputatlarning ta’sis yig‘ilishida tuziladi va tegishli Kengash tomonidan ro‘yxatga olinadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 14-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-49",
+   "tur": "tr",
+   "q": "Ma’ruzadagi D. Iston modeliga ko‘ra siyosiy tizim faoliyatining bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Muhitdan kelgan impulslar tizimga kiradi",
+    "Tizim kelgan impulslarni qayta ishlaydi",
+    "Tizim qarorlar va tadbirlar ko‘rinishida natija beradi",
+    "Natija teskari aloqa orqali yangi impulslarni shakllantiradi"
+   ],
+   "e": "Iston modelida muhit bilan almashinuv kirish, qayta ishlash, chiqish va teskari aloqa bosqichlaridan iborat yopiq aylanma jarayondir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-50",
+   "tur": "tr",
+   "q": "Ma’ruzadagi funksiyalar zanjiriga ko‘ra chiqindilarni qayta ishlash masalasining siyosiy tizimdagi harakat bosqichlarini tartiblang.",
+   "o": [
+    "Ekologik NNT aholi shikoyatlarini aniq talab shaklida e’lon qiladi",
+    "Partiya bu talabni boshqa takliflar bilan dasturiga jamlaydi",
+    "Qonunchilik palatasi chiqindilar haqidagi qonunni qabul qiladi",
+    "Vakolatli organlar qonunni amalda ijro etadi",
+    "Sud qonun buzilishi bo‘yicha nizolarni hal qiladi"
+   ],
+   "e": "Zanjir kirish funksiyalaridan (manfaatlarni ifodalash va umumlashtirish) chiqish funksiyalariga (qoida yaratish, qo‘llash va nizolarni hal etish) qarab harakatlanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "dhn1-07-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Farg‘ona viloyatidagi «Navbahor» mahallasi fuqarolar yig‘ini aholi taklifi bilan Navro‘z bayramini mahalla guzarida milliy an’analar asosida o‘tkazishga va tadbirni homiylar mablag‘i hisobidan tashkil etishga qaror qildi. Tuman hokimi o‘rinbosari Ergashev Bahodir yig‘in raisi Nazarova Muqaddasga xat yuborib, yig‘in hokimlikning quyi bo‘g‘ini ekanini bildirdi. Xatda yig‘inning barcha qarorlari hokimlik tomonidan oldindan tasdiqlanishi shartligi, aks holda qaror kuchsiz bo‘lishi yozilgan edi. Muqaddas opa bu talabga qo‘shilmadi. Tadbir jamoat tartibini buzmaydi va qonunga zid emas.",
+   "savollar": [
+    "Fuqarolar yig‘ini davlat hokimiyati organlari tizimiga kiradimi?",
+    "Yig‘in qarori kuchga ega bo‘lishi uchun hokimlikning oldindan tasdig‘i talab etiladimi?"
+   ],
+   "irac": {
+    "muammo": "Fuqarolarning o‘zini o‘zi boshqarish organi mahalliy ahamiyatga molik masala bo‘yicha qabul qilgan qarori uchun tuman hokimligining oldindan tasdig‘i talab etiladimi?",
+    "norma": "Konstitutsiyaning 127-moddasiga ko‘ra mahallalardagi fuqarolar yig‘inlari o‘zini o‘zi boshqarish organlari bo‘lib, ular davlat hokimiyati organlari tizimiga kirmaydi hamda mahalliy ahamiyatga molik masalalarni fuqarolarning manfaatlari, tarixiy xususiyatlar, milliy qadriyatlar, mahalliy urf-odat va an’analardan kelib chiqqan holda, qonunga muvofiq mustaqil hal etishga haqli. Davlat ularning faoliyati uchun zarur shart-sharoit yaratadi va qonunda belgilangan vakolatlarini amalga oshirishda ko‘maklashadi.",
+    "tahlil": "Navro‘z bayramini mahalla guzarida o‘tkazish mahalliy ahamiyatga molik, milliy an’anaga tayangan masaladir. Yig‘in davlat hokimiyati organlari tizimiga kirmagani uchun hokimlikning quyi bo‘g‘ini hisoblanmaydi va uning qarorlari hokimlik tasdig‘iga bog‘liq emas. Mustaqillikning chegarasi qonunga muvofiqlikdir: fabulaga ko‘ra tadbir qonunga zid emas va jamoat tartibini buzmaydi. Hokimlikning konstitutsiyaviy vazifasi tasdiqlash emas, balki shart-sharoit yaratish va ko‘maklashishdir.",
+    "xulosa": "Fuqarolar yig‘ini davlat hokimiyati organlari tizimiga kirmaydi. Uning mahalliy masala bo‘yicha qonunga zid bo‘lmagan qarori hokimlik tasdig‘isiz ham kuchga ega; hokim o‘rinbosarining talabi Konstitutsiyaga zid."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "O‘zini o‘zi boshqarish organining hokimlikdan mustaqilligi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 127-moddasining 2 va 3-qismlari mazmuni ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Masalaning mahalliy ahamiyati, mustaqillik chegarasi va hokimlik vazifasi faktlar bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "2 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 127-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "dhn1-07-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Tashabbuskorlar 8 ta hududiy subyektdan, shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahridan 20 ming fuqaro imzosini to‘plab, «Yashil kelajak» partiyasini tuzdi. Ta’sis syezdi ustav va dasturni qabul qildi, hujjatlar belgilangan muddatda Adliya vazirligiga topshirildi. Vazirlik 1 oy ichida partiyani ro‘yxatga olishni rad etdi va yozma xabarnomada avvalroq xuddi shunday nomdagi jamoatchilik harakati ro‘yxatga olinganini ko‘rsatdi. Partiya rahbar organi a’zosi Yo‘ldoshev Sardor rad etish «siyosiy sabablarga ko‘ra» bo‘lganini aytib, partiya nomidan saylovoldi tashviqotini boshlashni rejalashtirdi. Rahbar organning boshqa a’zolari esa partiya nomini o‘zgartirishni taklif qilmoqda.",
+   "savollar": [
+    "Ro‘yxatga olishni rad etish asoslimi?",
+    "Ro‘yxatdan o‘tmagan partiya o‘z nomidan tashviqot yurita oladimi?",
+    "Partiya rahbariyati qanday huquqiy yo‘llardan foydalanishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Oldin xuddi shunday nomdagi jamoatchilik harakati ro‘yxatga olingani partiyani ro‘yxatga olishni rad etishga asos bo‘ladimi va ro‘yxatdan o‘tmagan partiya qanday huquqiy imkoniyatlarga ega?",
+    "norma": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 9-moddasining 1-qismiga ko‘ra oldinroq xuddi shunday nomdagi siyosiy partiya yoki jamoatchilik harakati ro‘yxatga olingan bo‘lsa, partiya ro‘yxatga olinmaydi. 2-qismiga ko‘ra rad etilganda Adliya vazirligi qaysi qoidalar buzilganini ko‘rsatib yozma xabar qiladi, rahbar organning vakolatli a’zolari xabarnoma olingan kundan e’tiboran 1 oy ichida hujjatlarni qonunchilikka butunlay muvofiq holga keltirib, takror murojaat etishga haqli. 3-qismiga ko‘ra rad etish ustidan Oliy sudga shikoyat qilish mumkin. 8-moddaning 4-qismiga ko‘ra partiya ro‘yxatdan o‘tgan kundan e’tiboran yuridik shaxs maqomini oladi va o‘z faoliyatini amalga oshirishi mumkin.",
+    "tahlil": "Imzolar soni va hududiy qamrov talablari bajarilgan, hujjatlar muddatida topshirilgan, ammo rad etish boshqa, mustaqil asosga — nom bir xilligiga tayanadi. Bu asos qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan va vazirlik uni yozma ravishda ko‘rsatgan; «siyosiy sabab» haqidagi da’vo hech qanday fakt bilan tasdiqlanmagan. Partiya ro‘yxatdan o‘tmaguncha yuridik shaxs maqomiga ega emas va partiya sifatida faoliyat, jumladan saylovoldi tashviqotini olib bora olmaydi. Rahbar organ a’zolarining nomni o‘zgartirish taklifi qonunda nazarda tutilgan yo‘lga mos keladi, biroq u 1 oylik muddatda amalga oshirilishi kerak.",
+    "xulosa": "Rad etish asosli. Ro‘yxatdan o‘tmagan partiya o‘z nomidan tashviqot yurita olmaydi. Rahbariyat xabarnoma olingan kundan e’tiboran 1 oy ichida nomni o‘zgartirib, hujjatlarni qayta topshirishi yoki rad etish ustidan Oliy sudga shikoyat qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Nom bir xilligi rad etish asosi ekanligi va ro‘yxatdan o‘tmagan partiyaning holati masalasi ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 8-modda 4-qismi, 9-modda 1, 2, 3-qismlari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Bajarilgan talablar, rad etish asosi, «siyosiy sabab» da’vosi va tashviqot taqiqi faktlar bilan asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "3 savolga aniq javob va huquqiy yo‘llar ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 8-modda 4-qism; 9-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "id": "dhn1-07-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Mehr ko‘zgusi» NNT nogironligi bo‘lgan bolalarga reabilitatsiya xizmati ko‘rsatadi; u davlat ijtimoiy buyurtmasi tanlovida g‘olib bo‘lib, byudjet mablag‘i hisobidan xizmat ko‘rsatish shartnomasini tuzgan. Tuman hokimi Qosimov Rustam NNT direktori Aliyeva Shahnozaga xat yuborib, byudjet puli olgani uchun NNT hokimlikning ijtimoiy himoya bo‘limiga bo‘ysunishi va direktor lavozimiga hokimlik tavsiya qilgan shaxs tayinlanishi lozimligini bildirdi. NNT umumiy yig‘ilishi bu talabni rad etdi. Shundan so‘ng hokim tuman adliya bo‘limiga murojaat qildi va bo‘lim boshlig‘i o‘z buyrug‘i bilan NNT faoliyatini 3 oyga to‘xtatib qo‘ydi. Buyruqdan oldin NNTga hech qanday qoidabuzarlik haqida taqdimnoma kiritilmagan. NNT shartnoma bo‘yicha hisobotlarni muddatida topshirib kelgan.",
+   "savollar": [
+    "Davlat ijtimoiy buyurtmasini bajarish NNTni hokimlikka bo‘ysundiradimi?",
+    "Hokimning direktorni almashtirish haqidagi talabi qonuniymi?",
+    "Adliya bo‘limi boshlig‘ining buyrug‘i qonuniymi?"
+   ],
+   "dastlabki_xulosa": "NNT davlat buyurtmasini bajarganda ham mustaqil subyekt bo‘lib qoladi; hokimning talabi ham, adliya bo‘limining buyrug‘i ham qonunga zid.",
+   "irac": {
+    "muammo": "Byudjet mablag‘i hisobidan ijtimoiy xizmat ko‘rsatayotgan NNTning ichki boshqaruviga mahalliy hokimiyat aralasha oladimi va NNT faoliyatini kim, qanday tartibda to‘xtatib qo‘yishi mumkin?",
+    "norma": "Konstitutsiyaning 72-moddasiga ko‘ra davlat NNTlarning huquqlari va qonuniy manfaatlariga rioya etilishini ta’minlaydi, davlat organlari va mansabdor shaxslarning NNT faoliyatiga aralashishiga yo‘l qo‘yilmaydi; xuddi shu qoida «Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonunning 4-moddasi 3-qismida ham mustahkamlangan. Qonunning 34-moddasiga ko‘ra NNT faoliyati sud tomonidan to‘xtatib qo‘yilishi mumkin: qoidabuzarlik aniqlanganda prokuratura yoki adliya organlari avval NNT rahbar organlariga taqdimnoma kiritib, bartaraf etish muddatini belgilaydi, bu muddatda bartaraf etilmasa, ularning taqdimnomasi asosida sud qarori bilan faoliyat to‘xtatiladi.",
+    "tahlil": "Birinchidan, shartnoma asosida byudjet mablag‘idan foydalanish NNTga xizmat sifati va mablag‘ sarfi bo‘yicha hisobot majburiyatini yuklaydi va NNT bu majburiyatni bajarib kelgan; ammo shartnoma NNTni davlat organiga yoki hokimlikning tarkibiy bo‘linmasiga aylantirmaydi. Ikkinchidan, direktorni tayinlash NNTning ichki ishi bo‘lib, ta’sis hujjatlariga ko‘ra uning organlari tomonidan hal etiladi; hokimning yozma talabi mansabdor shaxsning NNT faoliyatiga aralashuvidir. Uchinchidan, fabulada NNTning qonunbuzarligi ko‘rsatilmagan, adliya bo‘limi taqdimnoma kiritmagan va bartaraf etish muddatini belgilamagan. To‘rtinchidan, faoliyatni to‘xtatib qo‘yish sud vakolatiga kiradi, adliya organi esa sudga taqdimnoma kiritishi mumkin xolos; bo‘lim boshlig‘ining buyrug‘i vakolatdan tashqari.",
+    "xulosa": "Ijtimoiy buyurtma NNTni hokimlikka bo‘ysundirmaydi. Direktorni almashtirish talabi NNT faoliyatiga aralashuv sifatida Konstitutsiyaga va qonunga zid. Adliya bo‘limining buyrug‘i sud qarorisiz va taqdimnoma tartibisiz chiqarilgani uchun qonunga zid, u nizolashilganda bekor qilinishi lozim."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "3 masala bo‘yicha qisqa dastlabki pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Aralashuv taqiqi va faoliyatni to‘xtatish tartibi masalalari ajratilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 72-modda, NNT to‘g‘risidagi Qonun 4 va 34-moddalari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Shartnoma maqomi, ichki ish, taqdimnoma tartibi va sud vakolati faktlar bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "3 savolga yakuniy asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 72-modda; «Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 4-modda 3-qism; 34-modda 1-qism, 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "id": "dhn1-07-kt01",
+   "atama": "Jamiyatning siyosiy tizimi",
+   "tarif": "Siyosiy hokimiyatni tashkil etish, amalga oshirish va unda ishtirok etish bilan bog‘liq davlat va nodavlat institutlar, normalar, siyosiy munosabatlar, ong va madaniyat majmui.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt02",
+   "atama": "Institutsional quyi tizim",
+   "tarif": "Siyosiy tizimning tashkiliy o‘zagi: davlat, siyosiy partiyalar, jamoat birlashmalari, diniy tashkilotlar, o‘zini o‘zi boshqarish organlari va OAV.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt03",
+   "atama": "Normativ quyi tizim",
+   "tarif": "Siyosiy munosabatlarni tartibga soluvchi huquq normalari, partiya va korporativ normalar, siyosiy an’ana va odatlar, axloqiy va diniy normalar majmui.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt04",
+   "atama": "Kommunikativ quyi tizim",
+   "tarif": "Siyosiy tizim unsurlari o‘rtasida hamda tizim bilan jamiyat o‘rtasidagi axborot almashinuvi va aloqa kanallari majmui.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt05",
+   "atama": "Funksional quyi tizim",
+   "tarif": "Hokimiyatni amalga oshirish usullari, shakllari va yo‘nalishlari; siyosiy rejim aynan shu quyi tizimda namoyon bo‘ladi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt06",
+   "atama": "Madaniy-mafkuraviy quyi tizim",
+   "tarif": "Siyosiy ong, siyosiy madaniyat, qadriyatlar va mafkuraviy qarashlar majmui; nazariy va kundalik qatlamlardan iborat.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt07",
+   "atama": "Manfaatlar artikulyatsiyasi",
+   "tarif": "Ijtimoiy guruhlarning tarqoq talab va ehtiyojlarini oshkora, aniq ifodalangan siyosiy da’vo shakliga keltirish funksiyasi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt08",
+   "atama": "Manfaatlar agregatsiyasi",
+   "tarif": "Ko‘p sonli, ko‘pincha bir-biriga zid talablarni umumlashtirib, yaxlit siyosiy dastur yoki qaror loyihasiga aylantirish funksiyasi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt09",
+   "atama": "Siyosiy sotsializatsiya",
+   "tarif": "Shaxsning siyosiy bilim, qadriyat va xulq-atvor namunalarini o‘zlashtirib, siyosiy tizimga qo‘shilish jarayoni.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt10",
+   "atama": "Siyosiy rekrutlash",
+   "tarif": "Siyosiy tizim uchun kadrlarni saralash, tayyorlash va ularni siyosiy rollar hamda davlat lavozimlariga ilgari surish funksiyasi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt11",
+   "atama": "«Kirish — chiqish» modeli",
+   "tarif": "D. Iston modeli: muhitdan kelgan impulslar kirish orqali tizimga tushadi, chiqishda qarorlar va siyosat paydo bo‘ladi, natija teskari aloqa orqali yana kirishga qaytadi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt12",
+   "atama": "Totalitar siyosiy tizim",
+   "tarif": "Davlat jamiyat hayotining barcha sohalarini to‘liq nazorat qiladigan va yagona majburiy mafkura o‘rnatilgan siyosiy tizim.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt13",
+   "atama": "Avtoritar siyosiy tizim",
+   "tarif": "Hokimiyat yakka shaxs yoki tor guruh qo‘lida to‘plangan, siyosiy raqobat cheklangan, biroq hayotning ko‘p sohalari davlat aralashuvidan tashqarida qolgan tizim.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt14",
+   "atama": "Fuqarolik jamiyati",
+   "tarif": "Davlatdan nisbatan mustaqil, fuqarolarning erkin tashabbusi va o‘zaro kelishuvi asosida shakllangan nodavlat institutlar, munosabatlar va qadriyatlar tizimi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt15",
+   "atama": "Nodavlat notijorat tashkiloti",
+   "tarif": "Jismoniy va (yoki) yuridik shaxslar ixtiyoriy tuzgan, daromad olishni asosiy maqsad qilmagan va daromadni qatnashchilari o‘rtasida taqsimlamaydigan o‘zini o‘zi boshqarish tashkiloti.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 2-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-kt16",
+   "atama": "Jamoat birlashmasi",
+   "tarif": "Ma’naviy yoki boshqa nomoddiy ehtiyojlarni qondirish uchun umumiy manfaatlar asosida qonunda belgilangan tartibda birlashgan fuqarolarning ixtiyoriy birlashmasi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 11-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-kt17",
+   "atama": "Partiya normalari",
+   "tarif": "Siyosiy partiya ustavi va dasturida belgilanadigan, partiya a’zolari uchun majburiy qoidalar: a’zolikka qabul, ichki intizom, nomzod ko‘rsatish tartibi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-kt18",
+   "atama": "Partiya guruhi",
+   "tarif": "Siyosiy partiyadan ko‘rsatilgan deputatlarning partiya manfaatlarini Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesida yoki xalq deputatlari Kengashida ifodalash uchun tuzgan va ro‘yxatdan o‘tkazilgan birlashmasi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 14-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "dhn1-07-s1",
+   "vaziyat": "Tuman sudida fuqaro Haydarov Olim ishtirokidagi fuqarolik ishi ko‘rilmoqda. «Bunyodkor» partiyasi hududiy kengashi raisi sudga rasmiy xat yuborib, Olim partiyaning faol a’zosi ekanini va ish uning foydasiga hal qilinishi «partiya pozitsiyasi» ekanini bildirdi. Siz sudya sifatida qanday yo‘l tutasiz?",
+   "variantlar": [
+    "Xatni ishga dalil sifatida qo‘shib, hal qiluv qarorida hisobga olaman",
+    "Xatni e’tiborga olmay, ishni qonun va dalillar asosida hal qilaman",
+    "Ishni partiya kengashi bilan maslahatlashib, murosali qaror chiqaraman"
+   ],
+   "c": 1,
+   "izoh": "Sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan va fuqarolik jamiyatining boshqa institutlaridan mustaqil ish yuritadi; partiyaning pozitsiyasi dalil emas va ish natijasiga ta’sir qilmasligi kerak.",
+   "asos": "Konstitutsiya 130-modda 2-qism"
+  },
+  {
+   "id": "dhn1-07-s2",
+   "vaziyat": "Tuman hokimligi «Ma’rifat yo‘li» partiyasi tuman kengashining a’zolar yig‘ilishini «hokimlik bilan oldindan kelishilmagan» degan sabab bilan taqiqlovchi qaror chiqardi. Yig‘ilish ustavga muvofiq, partiya binosida, ish vaqtidan tashqari o‘tkazilishi rejalashtirilgan edi. Partiya hokimlik qarorini sudda nizolashdi. Siz sudya sifatida qanday qaror qilasiz?",
+   "variantlar": [
+    "Hokimlik qarorini qonunga zid deb topaman",
+    "Hokimlik qarorini o‘z kuchida qoldiraman",
+    "Yig‘ilishni hokimlik vakili ishtirokida o‘tkazishga majbur qilaman"
+   ],
+   "c": 0,
+   "izoh": "Davlat organlari va mansabdor shaxslarning siyosiy partiyalar ichki ishlariga aralashishi yoxud qonun va ustavga muvofiq faoliyatiga to‘sqinlik qilishi man etiladi; partiya o‘z faoliyatiga oid yig‘ilishlar o‘tkazish huquqiga ega.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 5-modda 2-qism; 12-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-s3",
+   "vaziyat": "Qishloqdagi bir guruh oqsoqollar o‘zlarini «xalq sudi» deb e’lon qilib, qo‘shnisining tomorqasiga zarar yetkazgan Sobirov Jasurni 5 mln so‘m to‘lashga «hukm» qildi va to‘lamasa, uning mol-mulkini sotib undirishini aytdi. Jasur sudga murojaat qilib, bu «hukm»ni nizolashdi. Siz sudya sifatida qanday qaror qilasiz?",
+   "variantlar": [
+    "«Hukm»ni mahalliy an’anaga mos deb tan olaman",
+    "«Hukm»dagi summani yarmiga kamaytirib tasdiqlayman",
+    "«Hukm»ni yuridik kuchga ega bo‘lmagan hujjat deb topaman"
+   ],
+   "c": 2,
+   "izoh": "Odil sudlov faqat sud tomonidan amalga oshiriladi, shu sababli oqsoqollarning «hukmi» hech qanday majburiy kuchga ega emas. Zararni undirish masalasi jabrlanuvchining da’vosi bo‘yicha sudda hal etiladi.",
+   "asos": "Konstitutsiya 130-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-s4",
+   "vaziyat": "«Saxovat» jamoat fondi muassislari ustavni 10-yanvarda qabul qilib, ro‘yxatdan o‘tkazish uchun hujjatlarni 20-aprelda topshirdi. Adliya boshqarmasi qonunda belgilangan muddat o‘tkazib yuborilgani sababli ro‘yxatdan o‘tkazishni rad etdi. Muassislar sudga shikoyat qildi. Siz sudya sifatida qanday qaror qilasiz?",
+   "variantlar": [
+    "Rad etishni bekor qilib, fondni darhol ro‘yxatga olishni majburlayman",
+    "Rad etishni qonuniy deb topib, hujjatlarni takror topshirish huquqini tushuntiraman",
+    "Fondni sud qarori bilan ro‘yxatdan o‘tgan deb e’lon qilaman"
+   ],
+   "c": 1,
+   "izoh": "Hujjatlar ustav qabul qilingan paytdan boshlab 2 oylik muddat o‘tganidan keyin taqdim etilsa, ro‘yxatdan o‘tkazish rad etilishi mumkin; rad etish sabablari bartaraf etilgach, hujjatlar takroran topshirilishi mumkin.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 25-modda 1-qism, 4-qism; 26-modda"
+  },
+  {
+   "id": "dhn1-07-s5",
+   "vaziyat": "«Tayanch» partiyasi viloyat kengashi tuman hokimligiga «majburiy ko‘rsatma» yuborib, tadbirkor Ahmedova Nodiraga berilgan savdo shoxobchasi ruxsatnomasini bekor qilishni talab qildi. Hokimlik shu ko‘rsatma asosida ruxsatnomani bekor qildi va boshqa asos ko‘rsatmadi. Nodira hokimlik qarorini sudda nizolashdi. Siz sudya sifatida qanday qaror qilasiz?",
+   "variantlar": [
+    "Hokimlik qarorini o‘z kuchida qoldiraman: partiya saylovchilar vakili",
+    "Ishni partiya kengashiga qayta ko‘rib chiqish uchun yuboraman",
+    "Hokimlik qarorini qonunga zid deb topib, bekor qilaman"
+   ],
+   "c": 2,
+   "izoh": "Siyosiy partiyalarning davlat organlari va mansabdor shaxslar faoliyatiga aralashuviga yo‘l qo‘yilmaydi; partiya ko‘rsatmasi davlat organi qarori uchun huquqiy asos bo‘la olmaydi, boshqa qonuniy asos esa ko‘rsatilmagan.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 5-modda 3-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "dhn1-07-m1",
+   "topshiriq": "Ma’ruzaga ko‘ra siyosiy tizim unsurini u mansub bo‘lgan quyi tizim bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Kasaba uyushmasi",
+     "Institutsional quyi tizim"
+    ],
+    [
+     "Partiya ustavidagi ichki intizom qoidasi",
+     "Normativ quyi tizim"
+    ],
+    [
+     "Deputat so‘rovi va jamoatchilik tinglovi",
+     "Kommunikativ quyi tizim"
+    ],
+    [
+     "Hokimiyatni muzokara yoki majburlov orqali amalga oshirish usuli",
+     "Funksional quyi tizim"
+    ],
+    [
+     "Fuqarolarning qonunga bo‘lgan kundalik munosabati va stereotiplari",
+     "Madaniy-mafkuraviy quyi tizim"
+    ]
+   ],
+   "asos": ""
+  },
+  {
+   "id": "dhn1-07-m2",
+   "topshiriq": "Konstitutsiyadagi qoidani u taalluqli bo‘lgan fuqarolik jamiyati instituti bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Xodimlarning ijtimoiy-iqtisodiy huquqlari va manfaatlarini ifoda etadi va himoya qiladi",
+     "Kasaba uyushmalari"
+    ],
+    [
+     "Turli ijtimoiy tabaqa va guruhlarning siyosiy irodasini ifodalaydi",
+     "Siyosiy partiyalar"
+    ],
+    [
+     "Davlat hokimiyati organlari tizimiga kirmaydi, raisni saylaydi",
+     "Fuqarolarning o‘zini o‘zi boshqarish organlari"
+    ],
+    [
+     "Faoliyatiga to‘sqinlik qilish yoki aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi",
+     "Ommaviy axborot vositalari"
+    ]
+   ],
+   "asos": "Konstitutsiya 73-modda; 74-modda; 127-modda; 82-modda 2-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "dhn1-07-b1",
+   "matn": "Xalq davlat hokimiyatining ___ manbaidir.",
+   "javob": [
+    "birdan-bir"
+   ],
+   "asos": "Konstitutsiya 7-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-b2",
+   "matn": "O‘zbekiston Respublikasida ijtimoiy hayot siyosiy institutlar, mafkuralar va fikrlarning ___ asosida rivojlanadi.",
+   "javob": [
+    "xilma-xilligi"
+   ],
+   "asos": "Konstitutsiya 12-modda 1-qism"
+  },
+  {
+   "id": "dhn1-07-b3",
+   "matn": "O‘zbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga ___ prinsipiga asoslanadi.",
+   "javob": [
+    "bo‘linishi"
+   ],
+   "asos": "Konstitutsiya 11-modda"
+  },
+  {
+   "id": "dhn1-07-b4",
+   "matn": "Siyosiy partiya O‘zbekiston Respublikasi fuqarolarining qarashlar, manfaatlar va maqsadlar ___ asosida tuzilgan, davlat hokimiyati organlarini shakllantirishda jamiyat muayyan qismining siyosiy irodasini ro‘yobga chiqarishga intiluvchi hamda o‘z vakillari orqali davlat va jamoat ishlarini idora etishda qatnashuvchi ko‘ngilli birlashmasidir.",
+   "javob": [
+    "mushtarakligi"
+   ],
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 1-modda"
+  },
+  {
+   "id": "dhn1-07-b5",
+   "matn": "Parlamentdagi muxolifatning qonun bilan kafolatlangan huquqlari parlamentdagi ko‘pchilik tomonidan ___ mumkin emas.",
+   "javob": [
+    "kamsitilishi"
+   ],
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 13-1-modda 6-qism"
+  }
+ ]
+}

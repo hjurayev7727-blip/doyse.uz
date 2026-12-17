@@ -1,0 +1,1194 @@
+{
+ "fan": "Fuqarolik huquqi 1",
+ "fan_kodi": "fh1",
+ "mavzu": "Qarzdor va kreditorning kechiktirishi",
+ "mavzu_id": "f14",
+ "dastur_mavzu_raqami": 14,
+ "manbalar": [
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 14, 249, 326, 327, 330, 333, 335, 337–339-moddalar — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/docs/-111189. 337–339 va 327-moddalar 2025-yil 7-fevraldagi O‘RQ-1025-son Qonun bilan o‘zgartirilmagan (shu Qonun bilan 328-modda va 331-moddaning 1-qismi yangi tahrirda)",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 417, 419–421, 444, 447, 517, 664, 734–736, 744, 760, 766, 785, 816-moddalar — lex.uz, amaldagi rasmiy matn: https://lex.uz/docs/-180552",
+  "O‘zbekiston Respublikasi Oliy xo‘jalik sudi Plenumining 15.06.2007 yildagi 163-son «Majburiyatlarni bajarmaganlik yoki lozim darajada bajarmaganlik uchun mulkiy javobgarlik to‘g‘risidagi fuqarolik qonun hujjatlarini qo‘llashning ayrim masalalari haqida»gi qarori (4, 5, 7–15, 17, 18-bandlar), amaldagi tahrir: https://lex.uz/docs/-1636810",
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M14 mavzusi: Qarzdor va kreditorning kechiktirishi (pul majburiyatini bajarmaganlik uchun foizlar bilan)"
+ ],
+ "savollar": [
+  {
+   "id": "fh1-14-01",
+   "tur": "test",
+   "q": "Qodirov Anvar (tadbirkor emas) avtomobilini Xolmatova Feruzaga 1-iyunda topshirishi kerak edi, lekin uzrsiz kechiktirdi. 10-iyunda Anvarning hovlisida turgan avtomobilni sel oqimi yaroqsiz qildi; selda Anvarning aybi yo‘q. Feruza zararni qoplashni talab qilmoqda. Talab qanday hal etiladi?",
+   "o": [
+    "Rad etiladi: avtomobil Anvarning aybisiz yaroqsiz bo‘lgan",
+    "Rad etiladi: sel yengib bo‘lmaydigan kuch hisoblanadi",
+    "Qanoatlantiriladi: sel kechiktirish davrida yuz bergan",
+    "Qisman: zarar taraflar o‘rtasida teng taqsimlanadi"
+   ],
+   "c": 2,
+   "e": "Ijroni kechiktirgan qarzdor kechiktirish davrida tasodifan vujudga kelgan imkonsizlik uchun ham kreditor oldida javob beradi, shuning uchun Anvarning sel uchun aybsizligi uni ozod qilmaydi.",
+   "asos": "FK 337-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-02",
+   "tur": "test",
+   "q": "«Mehnat Texnika» MChJ «Bog‘ishamol» fermer xo‘jaligiga traktorni 20 kun kechiktirib topshirdi, xo‘jalik uni qabul qildi. Shu 20 kunda xo‘jalik boshqa traktorni ijaraga olib, 8 mln so‘m to‘lagan. 8 mln so‘m bo‘yicha qanday yechim to‘g‘ri?",
+   "o": [
+    "Traktor qabul qilingani uchun talab huquqi bekor bo‘lgan",
+    "Kechiktirish tufayli yetkazilgan zarar sifatida undiriladi",
+    "Shartnomada penya yo‘qligi uchun hech narsa undirilmaydi",
+    "Pul majburiyati bo‘lmasa ham 327-modda foizi sifatida undiriladi"
+   ],
+   "c": 1,
+   "e": "Ijroni kechiktirgan qarzdor kechiktirish tufayli yetkazilgan zarar uchun kreditor oldida javob beradi; qonun bu javobgarlikni kreditorning ijroni qabul qilmasligi sharti bilan bog‘lamaydi.",
+   "asos": "FK 337-modda 1-qism; FK 14-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-03",
+   "tur": "test",
+   "q": "Qarzdor ijroni kechiktirdi. Kreditor kechikib taklif qilingan ijroni qabul qilishdan bosh tortish huquqiga qaysi holatda ega bo‘ladi?",
+   "o": [
+    "Kechikish muddati 30 kundan oshib, qarzdor yozma ogohlantirilganda",
+    "Shartnomada kechikish uchun neustoyka belgilanganda",
+    "Qarzdor kechikish haqida oldindan xabar bermaganda",
+    "Kechikish tufayli ijro uning uchun ahamiyatini yo‘qotganda"
+   ],
+   "c": 3,
+   "e": "Bu huquq kechiktirish oqibatida ijro kreditor uchun ahamiyatini yo‘qotganiga bog‘langan; kechikish davomiyligi yoki neustoyka mavjudligi o‘z-o‘zidan asos bo‘lmaydi.",
+   "asos": "FK 337-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-04",
+   "tur": "test",
+   "q": "Tursunova Madina 15-avgustdagi to‘y uchun «Lola Gul» MChJdan zal bezagini buyurtma qildi. MChJ bezakni 17-avgustda, to‘y o‘tib bo‘lgach olib keldi va haqini talab qilmoqda. Madinaning huquqi qanday?",
+   "o": [
+    "Bezakni qabul qilmay, zararni undirishni talab qila oladi",
+    "Bezakni qabul qilib, narxni kechikkan kunlarga qarab kamaytira oladi",
+    "Bezakni qabul qilib, haqini to‘lashi shart, zarar talab qilinmaydi",
+    "Avval sud orqali shartnomani bekor qildirgach, zarar talab qila oladi"
+   ],
+   "c": 0,
+   "e": "To‘ydan keyin keltirilgan bezak buyurtmachi uchun ahamiyatini yo‘qotgan; bunday holda kreditor ijroni qabul qilmasligi va zararni to‘lashni talab qilishi mumkin, qonun bu huquqni sud qaroriga bog‘lamaydi.",
+   "asos": "FK 337-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-05",
+   "tur": "test",
+   "q": "«Navbahor Savdo» MChJ mahsulot yetkazib berish shartnomasi bo‘yicha «Toza Suv» AJdan nasoslarni 1-martgacha olishi kerak edi. 10-martda MChJ rad etish haqida xat jo‘natdi, xat AJga 14-martda yetdi. Nasoslar 12-martda keltirildi. Shartnomada boshqacha qoida yo‘q. MChJ qanday yo‘l tutishi kerak?",
+   "o": [
+    "Nasoslarni qabul qilmay, zararni talab qilishi mumkin",
+    "Nasoslarni saqlab, AJ hisobidan qaytarishi kerak",
+    "Nasoslar haqini to‘lab, ularni AJga qaytarishi mumkin",
+    "Nasoslarni qabul qilib, haqini to‘lashi kerak"
+   ],
+   "c": 3,
+   "e": "Mahsulot yetkazib berishda xaridor muddati o‘tkazib yuborilgan tovarni rad etishi mumkin, biroq yetkazib beruvchi bildirish xatini olgunga qadar keltirilgan tovarni qabul qilishi va haqini to‘lashi lozim; nasoslar xat yetib borishidan oldin keltirilgan.",
+   "asos": "FK 444-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-06",
+   "tur": "test",
+   "q": "Shartnomaga ko‘ra xaridor Ergashev Bobur 5-mayda sotuvchining Qarshidagi omboriga o‘z transporti bilan kelib, 10 tonna sementni olib ketishi kerak edi. Bobur kelmadi, sotuvchi esa sementni tayyorlab qo‘ygan. Kim muddatni kechiktirgan hisoblanadi?",
+   "o": [
+    "Sotuvchi — qarzdor sifatida",
+    "Xaridor Bobur — kreditor sifatida",
+    "Ikkala taraf teng ravishda",
+    "Hech kim, majburiyat to‘xtaydi"
+   ],
+   "c": 1,
+   "e": "Transport yuborib tovarni olib ketish xaridorning o‘zi bajarishi lozim bo‘lgan harakat bo‘lib, usiz sotuvchi tovarni topshira olmaydi; bunday harakatsizlik kreditorning kechiktirishi deb baholanadi.",
+   "asos": "FK 337-modda 3-qism; FK 417-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-07",
+   "tur": "test",
+   "q": "«Zarafshon Agro» MChJ «Bog‘bon» fermer xo‘jaligiga 40 mln so‘mni 1-oktabrgacha o‘tkazishi kerak edi. Xo‘jalik eski hisob raqamini yopib, yangisini 20-oktabrda ma’lum qildi; pul o‘sha kuni o‘tkazildi. Xo‘jalik 2–20-oktabr uchun foiz talab qilmoqda. Talab qanday hal etiladi?",
+   "o": [
+    "Qanoatlantiriladi: qarzdor pulni depozitga qo‘yishi kerak edi",
+    "Qisman: foizning yarmi undiriladi, ikkala taraf aybdor",
+    "Rad etiladi: bu davrda kreditor muddatni kechiktirgan",
+    "Qanoatlantiriladi: to‘lov muddati shartnomada aniq edi"
+   ],
+   "c": 2,
+   "e": "Mablag‘ o‘tkaziladigan hisob raqamini ma’lum qilmagan kreditor muddatni kechiktirgan hisoblanadi; pul majburiyati bo‘yicha kreditor kechiktirgan vaqt uchun qarzdor foiz to‘lashga majbur emas.",
+   "asos": "FK 337-modda 3-qism; FK 338-modda 2-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 17-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-08",
+   "tur": "test",
+   "q": "Usta Haydarov Rustam Saidova Malikaning uyi uchun buyurtma asosida o‘ymakor eshik yasab, kelishilgan kuni olib bordi, ammo Malika sababsiz qabul qilmadi. Eshik ustaxonada odatdagi tartibda saqlanayotganda yashin urib chiqqan yong‘inda yonib ketdi. Malika zararni to‘lashni talab qilmoqda. Talab qanday hal etiladi?",
+   "o": [
+    "Rad etiladi: imkonsizlik kreditor kechiktirgach yuzaga kelgan",
+    "Qanoatlantiriladi: eshik topshirilmagani uchun usta xatarida qolgan",
+    "Qanoatlantiriladi: usta shu narxda yangi eshik yasab berishi shart",
+    "Qisman: zarar usta va Malika o‘rtasida teng taqsimlanadi"
+   ],
+   "c": 0,
+   "e": "Kreditorning qabul qilishni kechiktirishi qarzdorni keyinchalik majburiyatni bajarish imkonsiz bo‘lib qolgani uchun javobgarlikdan ozod qiladi; eshik odatdagi tartibda saqlangan, yong‘in ustaning aybisiz yuz bergan.",
+   "asos": "FK 337-modda 3-qism; FK 338-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-09",
+   "tur": "test",
+   "q": "«Atlas Libos» MChJ ansambl uchun buyurtma asosida tikilgan 20 ta ko‘ylakni kelishilgan kuni olib keldi, buyurtmachi sababsiz qabul qilmadi. MChJ xodimi ko‘ylaklar qutisini 2 kun ochiq hovlida yomg‘ir ostida qoldirdi, ular yaroqsiz bo‘ldi. Buyurtmachi zarar talab qilmoqda. MChJ javob beradimi?",
+   "o": [
+    "Javob bermaydi: buyurtmachining o‘zi qabul qilishni kechiktirgan",
+    "Javob bermaydi: ko‘ylaklarni MChJ xodimi qarovsiz qoldirgan",
+    "Javob beradi: kreditor kechiktirishi qarzdor xatarini o‘zgartirmaydi",
+    "Javob beradi: ko‘ylaklar qo‘pol ehtiyotsizlikdan yaroqsiz bo‘lgan"
+   ],
+   "c": 3,
+   "e": "Kreditor kechiktirgan bo‘lsa ham, keyingi imkonsizlik qarzdorning qasdi yoki qo‘pol ehtiyotsizligi natijasi bo‘lsa, qarzdor javobgarlikdan ozod bo‘lmaydi; ko‘ylaklarni yomg‘ir ostida qoldirish shunday ehtiyotsizlikdir.",
+   "asos": "FK 338-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-10",
+   "tur": "test",
+   "q": "«Mustahkam Qurilish» MChJ belgilangan kuni Nazarov Sherzodning uyini ta’mirlashga keldi, ammo Sherzod 5 kun kalitni bermadi va ish boshlanmadi. MChJ shu kunlarda ijaraga olingan texnika uchun 15 mln so‘m to‘ladi. MChJ bu summa bo‘yicha qanday huquqqa ega?",
+   "o": [
+    "Sherzoddan zarar sifatida undirib olishga haqli",
+    "Sherzoddan foiz sifatida undirishga haqli",
+    "Uni ta’mirlash narxiga qo‘shishga haqli",
+    "Uni o‘zi ko‘taradi: bu tadbirkorlik xatari"
+   ],
+   "c": 0,
+   "e": "Pudratchi ishni buyurtmachi tufayli boshlay olmagan; buyurtmachining bunday kechiktirishi pudratchiga kechiktirish tufayli yetkazilgan zararni undirish huquqini beradi, ta’mirlash narxi esa shartnomada belgilangan.",
+   "asos": "FK 338-modda 1-qism; FK 337-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-11",
+   "tur": "test",
+   "q": "FK ga ko‘ra kreditor ijroni kechiktirganlik uchun javobgarlikdan qaysi holatda ozod qilinadi?",
+   "o": [
+    "Kechikishga ijro qilinadigan joydagi kutilmagan noqulay ob-havo sabab bo‘lsa",
+    "Kechikishga kreditorning vaqtincha yuzaga kelgan moliyaviy qiyinchiligi sabab bo‘lsa",
+    "Kechikishga qabul qilish yuklatilgan shaxslar qasdi yoki ehtiyotsizligi sabab bo‘lsa",
+    "Kechikishga kreditorning kontragentlari o‘z majburiyatlarini buzgani sabab bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Kreditor kechikish qonunga ko‘ra yoki uning topshirig‘i bilan ijroni qabul qilish vazifasi yuklatilgan shaxslarning qasdi yoki ehtiyotsizligidan kelib chiqqanini isbotlasa, javobgarlikdan ozod etiladi.",
+   "asos": "FK 339-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-12",
+   "tur": "test",
+   "q": "Ismoilov Javohir Mirzayeva Kamoladan 1 yilga yillik 20 foizli qarz oldi. 4 oydan so‘ng u qarzni to‘liq qaytarmoqchi bo‘ldi, Kamola rozi bo‘lmadi; shartnomada bu haqda shart yo‘q. Javohir Kamolani kechiktirgan deb, keyingi foizlarni to‘lamaslikni aytmoqda. Bu fikr to‘g‘rimi?",
+   "o": [
+    "To‘g‘ri: kreditor lozim darajadagi ijroni qabul qilishdan bosh tortgan",
+    "Noto‘g‘ri: foizli qarzni oldin qaytarishga Kamolaning roziligi kerak",
+    "To‘g‘ri, agar Javohir pulni notarius depozitiga qo‘ygan bo‘lsa",
+    "Noto‘g‘ri: qarzni muddatidan oldin qaytarish uchun sud qarori kerak"
+   ],
+   "c": 1,
+   "e": "Foiz evaziga berilgan qarz shartnomada nazarda tutilgan bo‘lsa yoki qarz beruvchining roziligi bilan muddatidan oldin qaytarilishi mumkin; shu shartlarsiz taklif qilingan ijroni qabul qilmaslik kreditorning kechiktirishi bo‘lmaydi.",
+   "asos": "FK 735-modda 4-qism; FK 337-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-13",
+   "tur": "test",
+   "q": "«Kamalak» MChJ xato bilan «Sitora» MChJ hisob raqamiga 25 mln so‘m o‘tkazdi. Taraflar o‘rtasida shartnoma yo‘q. «Sitora» pulni 3 oy qaytarmay foydalandi. «Kamalak» summani qaytarishdan tashqari yana nimani talab qilishga haqli?",
+   "o": [
+    "Mablag‘ summasiga foiz to‘lashni ham",
+    "Summaning 2 baravarini to‘lashni",
+    "Shartnomaviy neustoyka to‘lashni",
+    "Hech narsa, chunki shartnoma yo‘q"
+   ],
+   "c": 0,
+   "e": "Boshqa shaxs hisobidan asossiz olingan yoki jamg‘arilgan pul mablag‘idan foydalanganlik uchun shu summaga foiz to‘lanadi; Plenum tushuntirishicha, mablag‘ shartnomaviy munosabatlarsiz olingan bo‘lsa ham foiz to‘lanishi shart.",
+   "asos": "FK 327-modda 1-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 7-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-14",
+   "tur": "test",
+   "q": "Sud «Ulug‘bek Savdo» MChJdan 18 oy kechiktirilgan qarzni undirmoqda; shartnomada foiz miqdori yo‘q. Shu davrning ko‘p qismida bank foizi stavkasi 14 foiz bo‘lgan; da’vo kunida ham 14 foiz, qaror kunida esa yaqinda pasaygan 9 foiz. Sud qaysi stavkaga ustunlik bergani maqsadga muvofiq?",
+   "o": [
+    "Qaror kunidagi 9 foizga, u qarzdor uchun foydaliroq",
+    "Ikkalasining o‘rtachasi bo‘lgan 11,5 foizga",
+    "Shartnoma tuzilgan kundagi stavkaga, ma’lum bo‘lsa",
+    "Da’vo kunidagi 14 foizga, u butun davrga yaqinroq"
+   ],
+   "c": 3,
+   "e": "Kechiktirish davrida stavka o‘zgargan bo‘lsa, da’vo yoki qaror kunidagi stavkalardan butun kechiktirish davridagi stavkaga ahamiyati bo‘yicha yaqinrog‘iga ustunlik berish maqsadga muvofiq.",
+   "asos": "FK 327-modda 2-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-15",
+   "tur": "test",
+   "q": "Plenumga ko‘ra, boshqacha tartib bo‘lmasa, FK 327-moddasidagi foizlar qaysi vaqtgacha hisoblanadi?",
+   "o": [
+    "Kreditor sudga da’vo arizasi bergan kungacha",
+    "Sud hal qiluv qarori chiqarilgan kungacha",
+    "Pul majburiyati haqiqatda bajarilgan kungacha",
+    "Foizlar summasi asosiy qarz summasiga yetgunicha"
+   ],
+   "c": 2,
+   "e": "To‘lov tartibi, hisob-kitob shakli va ijro joyi haqidagi qoidalardan kelib chiqib, foizlar pul majburiyati amalda bajarilgan vaqtgacha hisoblanadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 9-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-16",
+   "tur": "test",
+   "q": "«Ishonch Bank» qarz oluvchi «Yulduz Print» MChJdan 300 mln so‘m kredit qarzini sud orqali undirdi, hal qiluv qarori 1-iyunda chiqdi. Qarz 1-sentabrda to‘landi. Bank 1-iyundan keyingi davr uchun ham foiz va neustoyka talab qilmoqda. Talab qanday baholanadi?",
+   "o": [
+    "Asosli: foiz va neustoyka to‘lov kunigacha hisoblanadi",
+    "Asossiz: qarorda ko‘rsatilgan summaga ular endi hisoblanmaydi",
+    "Qisman asosli: neustoyka to‘xtaydi, foiz hisoblanaveradi",
+    "Qisman asosli: foiz to‘xtaydi, neustoyka hisoblanaveradi"
+   ],
+   "c": 1,
+   "e": "Kredit qarzini undirish haqida sudning hal qiluv qarori chiqarilgach, qarorda ko‘rsatilgan summaga 327 va 734-moddalardagi foizlar hamda neustoyka hisoblanishi to‘xtatiladi.",
+   "asos": "FK 744-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-17",
+   "tur": "test",
+   "q": "Pardayev Sanjar Abdullayeva Mohiradan 60 mln so‘mni yillik 18 foiz bilan 1-martgacha qarzga oldi va qarzni 4 oy kechiktirdi. Shartnomada boshqacha qoida yo‘q. Mohira kechiktirilgan davr uchun nimani talab qila oladi?",
+   "o": [
+    "Shartnomadagi foizni, 327-modda foizi undirilmaydi",
+    "327-modda foizini, shartnomadagi foiz esa to‘xtaydi",
+    "Shartnomadagi foizni ham, 327-modda foizini ham",
+    "Ikkala foizdan kattarog‘ini tanlab olishni"
+   ],
+   "c": 2,
+   "e": "Qarz vaqtida qaytarilmasa, qarz shartnomasidagi foizlar to‘langan bo‘lishiga qaramay, qaytarilishi kerak bo‘lgan kundan qaytarilgan kungacha 327-moddadagi miqdorda foiz to‘lanadi.",
+   "asos": "FK 736-modda 1-qism; FK 734-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-18",
+   "tur": "test",
+   "q": "Plenumga ko‘ra quyidagi majburiyatlardan qaysi biri FK 327-moddasi ma’nosida pul majburiyati hisoblanmaydi?",
+   "o": [
+    "Qarz oluvchining qarz summasini qaytarish majburiyati",
+    "Ijarachining oylik ijara haqini to‘lash majburiyati",
+    "Buyurtmachining pudratchiga haq to‘lash majburiyati",
+    "Pul belgilarini tashiydigan yuk tashuvchi majburiyati"
+   ],
+   "c": 3,
+   "e": "Pul belgilari pullik qarzni qoplash uchun emas, balki tashish obyekti sifatida ishtirok etgan majburiyatlarga 327-modda qoidalari tatbiq qilinmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 5-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-19",
+   "tur": "test",
+   "q": "Plenumga ko‘ra 327-modda bo‘yicha belgilangan foiz stavkasi kechiktirish oqibatlariga ochiqdan-ochiq nomutanosib bo‘lsa, sud qanday yo‘l tutishga haqli?",
+   "o": [
+    "Stavkani kamaytirishga yoki undirishni to‘liq rad etishga",
+    "Stavkani o‘zgartirmay, foizni to‘liq undirishga majbur",
+    "Foiz shartini o‘z-o‘zidan haqiqiy emas deb topishga majbur",
+    "Foizni qarzdorning roziligi bo‘lsagina kamaytirishga"
+   ],
+   "c": 0,
+   "e": "Foizlarning qoplash tabiatini hisobga olib, sud ularning miqdorini (stavkasini) kamaytirishi yoki kreditorga ularni undirishni rad etishi mumkin.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 11-band; FK 326-modda; FK 335-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-20",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ «Durdona» MChJga tovar haqini 2 oy kechiktirdi va shartnomadagi penyadan ozod qilishni so‘radi: hisobida pul yo‘q edi, chunki o‘z xaridorlari to‘lovni kechiktirgan. Bu holatlar penyadan ozod qilishga asos bo‘ladimi?",
+   "o": [
+    "Ha, hisobda pul yo‘qligi isbotlansa ozod qilinadi",
+    "Yo‘q, ular ozod qilish uchun asos bo‘la olmaydi",
+    "Ha, xaridorlar aybi isbotlansa ozod qilinadi",
+    "Yo‘q, lekin penya 2 baravar kamaytiriladi"
+   ],
+   "c": 1,
+   "e": "Qarzdorda pul mablag‘lari mavjud emasligi va uning shartlashuvchi sheriklari majburiyatni buzgani qonun yoki shartnomadagi neustoyka va 327-modda foizlarini to‘lashdan ozod etish uchun asos bo‘lmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 12-band; FK 333-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-21",
+   "tur": "test",
+   "q": "«Sharq Yog‘» MChJ tovarni xaridorga oldindan to‘lovsiz jo‘natdi. Xaridor to‘lovni kechiktirgach, MChJ penya undirmoqda. Xaridor: «sotuvchi qiymatning 15 foizini oldindan olmay jo‘natgan, penya undirilmasin» demoqda. Bu e’tiroz qanday baholanadi?",
+   "o": [
+    "Asosli: sotuvchining o‘zi belgilangan tartibni buzib jo‘natgan",
+    "Asosli: penya o‘rniga 327-modda foizi undiriladi",
+    "Asossiz: oldindan to‘lovsiz jo‘natish rad etish asosi emas",
+    "Qisman asosli: penya 2 baravar kamaytiriladi"
+   ],
+   "c": 2,
+   "e": "Tovarlarning qiymatidan kamida 15 foizi oldindan to‘lanmasdan jo‘natilgani ularning haqi kechiktirilgani uchun neustoyka yoki bank foizini undirishni rad etishga asos bo‘la olmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 15-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-22",
+   "tur": "test",
+   "q": "Sotuvchi Sobirova Nilufar xaridorga oshxona jihozlarini topshirdi, shartnomaga ko‘ra haqi 10-aprelgacha to‘lanishi kerak edi. Xaridor to‘lamadi. Shartnomada javobgarlik haqida shart yo‘q. Nilufar nimani talab qilishga haqli?",
+   "o": [
+    "Tovar haqini va uning 2 baravari miqdorida jarimani",
+    "Tovar haqini, foizni esa qasd isbotlansagina",
+    "Tovarni qaytarishni, haqini talab qilmasdan",
+    "Tovar haqini va undan foydalanganlik uchun foizni"
+   ],
+   "c": 3,
+   "e": "Xaridor topshirilgan tovar haqini o‘z vaqtida to‘lamasa, sotuvchi tovar haqini va boshqa shaxsning pul mablag‘laridan foydalanganlik uchun foiz to‘lashni talab qilishga haqli.",
+   "asos": "FK 419-modda 3-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 14-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-23",
+   "tur": "test",
+   "q": "Qurbonov Elyor «Komfort» MChJga konditsioner uchun 1-aprelda to‘liq oldindan to‘lov qildi; tovar 1-mayda topshirilishi kerak edi, ammo topshirilmadi. 1-iyulda MChJ pulni qaytardi. Shartnomada boshqacha qoida yo‘q. 327-modda foizlari qaysi kundan hisoblanadi?",
+   "o": [
+    "Tovar topshirilishi lozim bo‘lgan 1-maydan",
+    "Oldindan to‘lov olingan 1-apreldan",
+    "Elyor pulni qaytarishni talab qilgan kundan",
+    "Pul qaytarilgan 1-iyuldan keyingi kundan"
+   ],
+   "c": 0,
+   "e": "Sotuvchi oldindan haqi to‘langan tovarni topshirmasa, shartnomada boshqacha tartib bo‘lmaganda, oldindan to‘langan summaga tovar topshirilishi lozim bo‘lgan kundan foiz hisoblanadi.",
+   "asos": "FK 420-modda 4-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 18-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-24",
+   "tur": "test",
+   "q": "«Usta Duradgor» MChJ Tojiyev Farruxning buyurtmasi bo‘yicha javon yasadi. Farrux javonni olishga kelmayapti va ishni qabul qilishdan bo‘yin tovlamoqda. MChJ javonni sotib yubormasdan qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Javonni Farruxning uyiga majburan topshirishi mumkin",
+    "Javonni ushlab turishi yoki zararni undirishi mumkin",
+    "Javonni o‘z mulki deb hisoblab, haqni qaytarishi mumkin",
+    "Javonni notariusga saqlashga topshirishi shart"
+   ],
+   "c": 1,
+   "e": "Buyurtmachi ish natijasini qabul qilishdan bo‘yin tovlaganda pudratchi natijani sotish o‘rniga uni ushlab turish yoki buyurtmachidan yetkazilgan zararni undirish huquqidan foydalanishi mumkin.",
+   "asos": "FK 664-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-25",
+   "tur": "test",
+   "q": "«Xalq Bank» mijoz Rahmonov Ulug‘bekka kelgan 50 mln so‘mni hisobvarag‘iga 4 kun kechiktirib kiritdi, bunga qonuniy asos yo‘q. Ulug‘bek shu sababli sherigiga to‘lovni kechiktirib, jarima to‘ladi. Ulug‘bek bankdan nimani talab qila oladi?",
+   "o": [
+    "Zararni qoplashni, foiz esa to‘lanmaydi",
+    "Foizni, zarar esa foiz summasiga kiritib yuboriladi",
+    "Summaga foiz to‘lashni va zararni qoplashni",
+    "Bank xizmati uchun olingan haqni qaytarishni"
+   ],
+   "c": 2,
+   "e": "Bank o‘z vaqtida kiritilmagan summaga 327-moddaga muvofiq foiz to‘lashi va zararning o‘rnini qoplashi ham shart.",
+   "asos": "FK 785-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-26",
+   "tur": "test",
+   "q": "FK 327-moddasiga ko‘ra pul majburiyati bo‘yicha foiz miqdori, boshqacha tartib bo‘lmasa, qaysi kundagi bank foizi stavkasi bilan belgilanadi?",
+   "o": [
+    "Taraflar shartnomani tuzgan kundagi",
+    "Shartnomadagi to‘lov muddati tugab bo‘lgan kundagi",
+    "Kreditor qarzdorga talab qo‘ygan kundagi",
+    "Majburiyat yoki uning qismi bajarilgan kundagi"
+   ],
+   "c": 3,
+   "e": "Foiz miqdori kreditorning yashash yoki joylashgan yerida pul majburiyati yoki uning tegishli qismi bajarilgan kunda mavjud bo‘lgan bank stavkasi bilan belgilanadi.",
+   "asos": "FK 327-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-27",
+   "tur": "test",
+   "q": "«Oltin Vodiy» MChJ bilan xaridor shartnomasida «to‘lov kechiktirilsa, kechiktirilgan summaga yillik 24 foiz to‘lanadi» deyilgan; bank stavkasi 14 foiz. Xaridor to‘lovni kechiktirdi. Foiz qaysi stavkada hisoblanadi?",
+   "o": [
+    "Shartnomada kelishilgan 24 foiz stavkada",
+    "Bank stavkasi bo‘lgan 14 foizda",
+    "2 stavkaning o‘rtachasi 19 foizda",
+    "Sud tanlagan istalgan stavkada"
+   ],
+   "c": 0,
+   "e": "Bank stavkasi bo‘yicha foiz belgilash qoidasi qonunda yoki shartnomada boshqa foiz miqdori belgilanmagan hollarda qo‘llanadi; shartnomadagi miqdor ustun turadi.",
+   "asos": "FK 327-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-28",
+   "tur": "test",
+   "q": "«Chust Savdo» MChJ shartnomaga ko‘ra tovar haqini topshirilgandan keyin 30 kun ichida to‘lashi kerak edi (nasiya), ammo 20 kun kechiktirdi. Shartnomada boshqacha qoida yo‘q. 327-modda foizlari qaysi kundan hisoblanadi?",
+   "o": [
+    "Tovar xaridorga amalda topshirib berilgan kundan",
+    "Tovar haqi to‘lanishi lozim bo‘lgan kundan",
+    "Sotuvchi talabnoma yuborgan kundan",
+    "Sotuvchi da’vo qo‘zg‘atgan kundan"
+   ],
+   "c": 1,
+   "e": "Nasiyaga sotishda xaridor muddatida to‘lamasa, kechikib to‘langan summaga shartnomaga binoan tovar haqi to‘lanishi lozim bo‘lgan kundan xaridor to‘lagan kungacha foiz to‘lanadi.",
+   "asos": "FK 421-modda 3-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 18-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-29",
+   "tur": "test",
+   "q": "Plenumga ko‘ra FK 327-moddasida nazarda tutilgan holatlarda to‘lanadigan foizlar huquqiy tabiatiga ko‘ra nima hisoblanadi?",
+   "o": [
+    "Qarz summasidan foydalanganlik uchun shartnomaviy haq",
+    "Majburiyat bajarilishini ta’minlash usuli sifatidagi penya",
+    "Pul majburiyatini bajarmaganlik uchun mulkiy javobgarlik",
+    "Asossiz boylik ortidan olingan daromadni qaytarish"
+   ],
+   "c": 2,
+   "e": "Boshqa shaxslarning pul mablag‘larini g‘ayriqonuniy ushlab qolish, qaytarishdan bosh tortish, to‘lashni kechiktirish yoki asossiz olish pul majburiyatini bajarmaganlik uchun qo‘llaniladigan mulkiy javobgarlik hisoblanadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 5-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-30",
+   "tur": "test",
+   "q": "Yusupova Shahnoza bank litsenziyasi bo‘lmagan «Tez Foyda» MChJga 20 mln so‘mni omonat sifatida topshirdi. MChJ pulni qaytarishni kechiktirmoqda. Shahnoza qonunga ko‘ra nimani talab qilishi mumkin?",
+   "o": [
+    "Summani shartnomadagi muddatda qaytarish va va’da qilingan foizni",
+    "Summani qaytarishni, foiz va zarar esa talab qilinmaydi",
+    "Va’da qilingan foizni, summa esa muddat tugagach qaytariladi",
+    "Summani zudlik bilan qaytarish, foiz va barcha zararni qoplashni"
+   ],
+   "c": 3,
+   "e": "Omonat qabul qilish huquqi bo‘lmagan shaxs fuqarodan omonat olsa, omonatchi summani zudlik bilan qaytarishni, unga 327-moddadagi foizni va foizdan tashqari yetkazilgan barcha zararni talab qilishi mumkin.",
+   "asos": "FK 760-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-31",
+   "tur": "test",
+   "q": "Sotuvchi Saidov Akmal Rahimova Dilnozaga oldindan haqi to‘langan muzlatkichni muddatida topshirmadi. Shartnomada boshqacha qoida yo‘q. Dilnoza qanday talab qo‘yishga haqli?",
+   "o": [
+    "Muzlatkichni topshirishni yoki to‘langan pulni qaytarishni",
+    "Pulni qaytarishni, muzlatkichni talab qila olmaydi",
+    "Muzlatkichni topshirishni, pulni talab qila olmaydi",
+    "Pulni sud qarori bilan shartnoma bekor qilingach qaytarishni"
+   ],
+   "c": 0,
+   "e": "Oldindan to‘langan summani olgan sotuvchi tovarni topshirmasa, xaridor tanlov huquqiga ega: haqi to‘langan tovarni topshirishni yoki topshirilmagan tovar uchun to‘langan summani qaytarishni talab qiladi.",
+   "asos": "FK 420-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-32",
+   "tur": "test",
+   "q": "«Gulzor Meva» MChJ xaridorga olma topshirmoqchi bo‘ldi, ammo xaridor shartnomani buzib, olmani qabul qilishdan ham, haqini to‘lashdan ham bosh tortdi. Shartnomada boshqacha qoida yo‘q. MChJ qanday huquqqa ega?",
+   "o": [
+    "Haqni to‘lashni talab qiladi, lekin shartnomadan bosh tortishga haqli emas",
+    "O‘z tanloviga ko‘ra haqni talab qiladi yoki shartnomadan bosh tortadi",
+    "Shartnomadan bosh tortadi, haqni to‘lashni talab qilishga haqli emas",
+    "Olmani xaridor hisobidan saqlab, sud qarorini kutishi shart"
+   ],
+   "c": 1,
+   "e": "Xaridor shartnomani buzib tovarni qabul qilish va haqini to‘lashdan bosh tortsa, sotuvchi o‘z ixtiyoriga ko‘ra tovar haqini to‘lashni talab qilish yoki shartnomani bajarishdan bosh tortish huquqiga ega.",
+   "asos": "FK 419-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-33",
+   "tur": "test",
+   "q": "«Pishiq G‘isht» MChJ shartnomasida to‘lov kechiktirilgan har kun uchun 0,1 foiz penya belgilangan. Xaridor to‘lovni kechiktirgach, MChJ shu davr uchun ham penya, ham 327-modda foizini undirishni so‘radi. Qonun va shartnomada boshqacha qoida yo‘q. Sud qanday qaror qiladi?",
+   "o": [
+    "Penya ham, 327-modda foizi ham to‘liq hajmda undiriladi",
+    "Penya undirilmaydi, 327-modda foizi undiriladi",
+    "Ikkala talab ham rad etiladi, zarar undiriladi",
+    "2 choradan birini qo‘llash talabi qanoatlantiriladi"
+   ],
+   "c": 3,
+   "e": "Plenum tushuntirishicha, pul majburiyatini kechiktirganlik uchun qonun yoki shartnomada penya nazarda tutilgan bo‘lsa va to‘g‘ridan-to‘g‘ri boshqacha tartib belgilanmagan bo‘lsa, kreditor penya va 327-modda foizidan birini qo‘llash haqida talab qo‘yishga haqli; ular yig‘ib undirilmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 13-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-14-34",
+   "tur": "tf",
+   "q": "Shartnomada boshqacha tartib belgilanmagan bo‘lsa, ilgari hisoblangan 327-modda foizlariga ham foiz hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Boshqacha kelishuv bo‘lmasa, foizlar tegishli pul mablag‘larining o‘ziga to‘lanadi; pul mablag‘laridan foydalanganlik uchun o‘rnatilgan foizlarga foiz hisoblanmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 9-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-35",
+   "tur": "tf",
+   "q": "«Ipak Yo‘li Tekstil» MChJ to‘lov kechiktirilgani uchun shartnomadagi penyani undirmoqda, lekin zarar ko‘rganini isbotlay olmadi. Shu sababli penya talabi rad etilishi kerak.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun yoki shartnomada to‘g‘ridan-to‘g‘ri boshqacha tartib bo‘lmasa, kreditor pul majburiyati bajarilmagani sababli zarar yetkazilganini va uning miqdorini isbotlamasa ham, neustoyka talab qilishga haqli.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 13-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-36",
+   "tur": "tf",
+   "q": "Chek bo‘yicha pul to‘lanmasa, chek saqlovchi chek summasi va o‘z chiqimlaridan tashqari 327-moddaning 1 va 2-qismlarida nazarda tutilgan foizlarni ham talab qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Chek bo‘yicha to‘lovdan bosh tortish tasdiqlanganda chek saqlovchi majburiyatli shaxslardan chek summasi, chiqimlar va 327-moddaning tegishli qismlaridagi foizlarni talab qiladi.",
+   "asos": "FK 816-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-37",
+   "tur": "tf",
+   "q": "Mirzayev Doniyor sotuvchi taklif qilgan, sifati shartnomaga mos kelmaydigan tovarni qabul qilmadi. Bu holda Doniyor kreditor sifatida muddatni kechiktirgan hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Kreditorning kechiktirishi qarzdor taklif qilgan lozim darajadagi ijroni qabul qilmaslik bilan bog‘liq; sifati shartnomaga mos kelmaydigan tovar lozim darajadagi ijro emas.",
+   "asos": "FK 337-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-38",
+   "tur": "tf",
+   "q": "Plenumga ko‘ra pul majburiyati qarz shartnomasidagi kabi bir butun majburiyat bo‘lishi ham, tarafning tovar, ish yoki xizmat haqini to‘lash majburiyati bo‘lishi ham mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Pul majburiyati majburiyatning o‘zi bo‘lishi ham, o‘zaro shartnomadagi taraflardan birining haq to‘lash majburiyati bo‘lishi ham mumkin.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 5-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-39",
+   "tur": "tf",
+   "q": "Renta shartnomasida boshqacha foiz miqdori nazarda tutilmagan bo‘lsa, rentani kechiktirib to‘lagan renta to‘lovchi renta oluvchiga 327-moddada nazarda tutilgan foizlarni to‘laydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Renta to‘lashni kechiktirganlik uchun, shartnomada boshqacha miqdor bo‘lmasa, pul majburiyatini bajarmaganlik uchun belgilangan umumiy foizlar qo‘llanadi.",
+   "asos": "FK 517-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-40",
+   "tur": "yoz",
+   "q": "Kechiktirish sababli ahamiyatini yo‘qotgan ijroni kreditor qabul qilmasa, qarzdor majburiyatni qanday holida bajarishdan ozod bo‘ladi? (1 so‘z: «... holida»)",
+   "w": "asl",
+   "len": 3,
+   "e": "Kreditorning ahamiyatini yo‘qotgan ijroni qabul qilishdan bosh tortishi qarzdorni majburiyatni natura shaklida bajarishdan ozod qiladi.",
+   "asos": "FK 330-modda 3-qism; FK 337-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-41",
+   "tur": "yoz",
+   "q": "Plenumga ko‘ra 327-modda foizlari qarz shartnomasi, kredit shartnomasi va qaysi kredit shartnomasi bo‘yicha to‘lanadigan foizlardan farqlanadi? (1 so‘z: «... krediti»)",
+   "w": "tijorat",
+   "len": 7,
+   "e": "Plenum 327-modda foizlarini qarz, kredit va 748-moddada nazarda tutilgan kredit turi bo‘yicha pul mablag‘laridan foydalanganlik uchun to‘lanadigan foizlardan ajratadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 10-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-42",
+   "tur": "yoz",
+   "q": "FK 327-moddasiga ko‘ra foizlar miqdori bank foizining qanday stavkasi bilan belgilanadi? (1 so‘z: «... stavkasi»)",
+   "w": "hisob",
+   "len": 5,
+   "e": "Qonun yoki shartnomada boshqa miqdor bo‘lmasa, 327-modda foizi bank foizining hisob stavkasi bo‘yicha aniqlanadi; Plenum ham shu stavkani qo‘llashni tushuntiradi.",
+   "asos": "FK 327-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-43",
+   "tur": "sl",
+   "q": "«Bekobod Metall» MChJ 120 mln so‘mlik tovar haqini 2 oy kechiktirdi. Shartnomada boshqa foiz yo‘q, bank stavkasi yillik 15 foiz. FK 327-moddasi bo‘yicha necha mln so‘m foiz undiriladi?",
+   "v": 3,
+   "mn": 0,
+   "mx": 20,
+   "tol": 0,
+   "e": "Yillik stavka kechiktirilgan muddatga mutanosib qo‘llanadi: 120 × 0,15 × 2/12 = 3.",
+   "asos": "FK 327-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-44",
+   "tur": "sl",
+   "q": "«Termiz Agro» MChJdan undirilayotgan shartnomaviy penya 24 mln so‘mni tashkil etdi va sud uni nomutanosib deb kamaytirmoqchi. Shu davr uchun 327-modda bo‘yicha foiz 6 mln so‘m bo‘lardi. Penya eng kami bilan necha mln so‘mgacha kamaytirilishi mumkin?",
+   "v": 6,
+   "mn": 0,
+   "mx": 24,
+   "tol": 0,
+   "e": "Neustoykani kamaytirishda uning eng kam miqdori 327-moddada ko‘rsatilgan foizlar miqdoridan kam bo‘lmasligi lozim.",
+   "asos": "FK 326-modda; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 4-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-45",
+   "tur": "sl",
+   "q": "Plenumga ko‘ra taraflar kelishuvida yoki ish muomalasi odatlarida boshqacha tartib bo‘lmasa, foiz hisoblashda yil necha kunga teng deb olinadi?",
+   "v": 360,
+   "mn": 300,
+   "mx": 400,
+   "tol": 0,
+   "e": "To‘lanadigan foizlarni hisoblashda yildagi kunlar 360 ga, oydagi kunlar 30 ga teng deb qabul qilinadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 8-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-46",
+   "tur": "sl",
+   "q": "Qarz shartnomasida qaytarish muddati ko‘rsatilmagan. Qarz beruvchi 1-martda qarzni qaytarishni talab qildi. Qarz oluvchi talab qilingan kundan boshlab necha kun ichida qaytarishi kerak?",
+   "v": 30,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Qaytarish muddati shartnomada belgilanmagan bo‘lsa, qarz oluvchi qarzni qarz beruvchi talab qo‘ygan kundan boshlab 30 kun mobaynida qaytaradi; umumiy 7 kunlik qoida bu yerda qo‘llanmaydi.",
+   "asos": "FK 735-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-47",
+   "tur": "sl",
+   "q": "Buyurtmachi ish natijasini qabul qilish uchun kelmasa, pudratchi uni yozma ogohlantirgandan keyin necha oy o‘tgach natijani oqilona narxda sotishga haqli?",
+   "v": 2,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Pudratchi buyurtmachini yozma ogohlantirgandan keyin 2 oy o‘tgach ish natijasini sotib, tushgan pulni o‘ziga tegishli to‘lovlarni chegirib, buyurtmachi nomiga depozitga o‘tkazishi mumkin.",
+   "asos": "FK 664-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-14-48",
+   "tur": "tr",
+   "q": "Pul majburiyatini kechiktirganlik uchun 327-modda foizini undirish talabini hal qilishda sud tekshiradigan masalalarni mantiqiy tartibda joylashtiring.",
+   "o": [
+    "Pul majburiyati mavjudligini aniqlash",
+    "To‘lov muddati o‘tganini aniqlash",
+    "Qo‘llanadigan stavka va kunlar sonini aniqlash",
+    "Foiz summasini hisoblab chiqish"
+   ],
+   "e": "Foiz mavjud pul majburiyati muddatida bajarilmaganda hisoblanadi, shundan keyin stavka va davr belgilanib, summa chiqariladi.",
+   "asos": "FK 327-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-14-49",
+   "tur": "tr",
+   "q": "Muddatsiz qarz bo‘yicha voqealarni vaqt tartibida joylashtiring.",
+   "o": [
+    "Qarz qaytarish muddati ko‘rsatilmay beriladi",
+    "Qarz beruvchi qaytarishni talab qiladi",
+    "Qonunda belgilangan muddat o‘tadi",
+    "Qarz oluvchi kechiktirgan hisoblanadi",
+    "Qarz beruvchi foiz undirish uchun da’vo qo‘zg‘atadi"
+   ],
+   "e": "Muddatsiz qarzda qaytarish muddati talab qo‘yilgandan keyin boshlanadi; u o‘tgach qarz oluvchi kechiktirgan hisoblanadi va foiz talab qilish mumkin bo‘ladi.",
+   "asos": "FK 735-modda 2-qism; FK 736-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-14-50",
+   "tur": "tr",
+   "q": "Mahsulot yetkazib berishda xaridor kechikkan tovarni rad etishi bosqichlarini vaqt tartibida joylashtiring.",
+   "o": [
+    "Yetkazib berish muddati o‘tib ketadi",
+    "Xaridor rad etish haqida bildirish xati yuboradi",
+    "Yetkazib beruvchi bildirish xatini oladi",
+    "Xaridor bundan keyin keltirilgan tovarni qabul qilmaydi"
+   ],
+   "e": "Xaridor yetkazib beruvchini xabardor qilib, muddati o‘tgan tovarni rad etadi; rad etish bildirish xati olingandan keyin keltirilgan tovarga nisbatan amal qiladi.",
+   "asos": "FK 444-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "fh1-14-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Toshkentlik «Archa Savdo» MChJ Yangi yil bayramida sotish uchun «Chimyon Nihol» fermer xo‘jaligidan 200 ta archa sotib olish shartnomasini tuzdi. Archalar 20-dekabrgacha yetkazilishi kerak edi, haq yetkazilgach to‘lanadi. MChJ savdo nuqtasini dekabr oyiga 6 mln so‘mga ijaraga oldi. Xo‘jalik archalarni uzrsiz kechiktirib, 3-yanvarda olib keldi. MChJ archalarni qabul qilmadi va bo‘sh qolgan savdo nuqtasi ijarasi uchun 6 mln so‘m zarar talab qildi. Xo‘jalik esa archalarni qabul qilib, haqini to‘lashni talab qilmoqda.",
+   "savollar": [
+    "MChJ archalarni qabul qilishdan bosh tortishga haqlimi?",
+    "Taraflarning talablari qanday hal etiladi?"
+   ],
+   "irac": {
+    "muammo": "Qarzdor kechiktirgani sababli ijro kreditor uchun ahamiyatini yo‘qotgan bo‘lsa, kreditor ijroni qabul qilmasdan zararni undira oladimi va qarzdor ijroni majburan qabul qildira oladimi?",
+    "norma": "FK 337-moddasining 2-qismiga ko‘ra qarzdor ijroni kechiktirganligi tufayli kreditor uchun uning ahamiyati qolmagan bo‘lsa, kreditor ijroni qabul qilishdan bosh tortishi va zararni to‘lashni talab qilishi mumkin. FK 330-moddasining 3-qismiga ko‘ra bunday bosh tortish qarzdorni majburiyatni natura shaklida bajarishdan ozod qiladi. FK 14-moddasiga ko‘ra zarar tarkibiga huquqi buzilgan shaxs qilgan xarajatlar kiradi.",
+    "tahlil": "Archalar Yangi yil savdosi uchun olingan; bayram o‘tgach, 3-yanvarda keltirilgan archalar MChJ uchun ahamiyatini yo‘qotgan. Kechikish xo‘jalikning uzrsiz harakati bilan bog‘liq. Demak MChJ archalarni qabul qilmaslikka haqli, xo‘jalik esa ijroni qabul qildirishni va haqni talab qila olmaydi. Savdo nuqtasi ijarasiga sarflangan 6 mln so‘m kechikish sababli behuda ketgan xarajat bo‘lib, zarar tarkibiga kiradi.",
+    "xulosa": "MChJ archalarni qabul qilishdan bosh tortishga haqli. Xo‘jalikning haq to‘lash haqidagi talabi rad etiladi, MChJ foydasiga 6 mln so‘m zarar undiriladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ijro ahamiyatini yo‘qotganda kreditorning huquqlari masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 337-modda 2-qism, 330-modda 3-qism va 14-modda ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Bayramdan keyingi ijro ahamiyatsizligi va ijara xarajati zarar ekani asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala tarafning talabiga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 337-modda 2-qism; FK 330-modda 3-qism; FK 14-modda 2-qism"
+  },
+  {
+   "id": "fh1-14-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "«Samarqand Mebel» MChJ «Registon» mehmonxonasi uchun buyurtma asosida 30 ta yog‘och karavot yasab, ularni kelishilgan sana 1-mayda olib keldi. Mehmonxona omborida ta’mir ketayotganini aytib, karavotlarni qabul qilmadi va yangi sana belgilamadi. MChJ karavotlarni o‘z omboriga qaytarib, 10 kun saqladi va qo‘riqlash, yuklash uchun 3 mln so‘m sarfladi. 9-mayda kuchli bo‘ron MChJ omborining tomini uchirib ketdi, karavotlarning yarmi yaroqsiz bo‘ldi; ombor odatdagi talablarga javob bergan. Mehmonxona endi yaroqsiz bo‘lgan karavotlar o‘rniga yangilarini topshirishni va kechiktirish uchun penya to‘lashni talab qilmoqda. MChJ esa 3 mln so‘m xarajatni qoplashni so‘ramoqda.",
+   "savollar": [
+    "Taraflardan qaysi biri muddatni kechiktirgan?",
+    "Yaroqsiz karavotlar, penya va 3 mln so‘m xarajat masalasi qanday hal etiladi?"
+   ],
+   "irac": {
+    "muammo": "Kreditor lozim darajadagi ijroni qabul qilmagandan keyin ijro tasodifan imkonsiz bo‘lsa, qarzdor javob beradimi va kreditor kechiktirishi qanday mulkiy oqibatlarga olib keladi?",
+    "norma": "FK 337-moddasining 3-qismiga ko‘ra kreditor qarzdor taklif qilgan lozim darajadagi ijroni qabul qilishdan bosh tortsa, muddatni kechiktirgan hisoblanadi. FK 338-moddasining 1-qismiga ko‘ra kreditorning kechiktirishi qarzdorga kechiktirish tufayli yetkazilgan zararni undirish huquqini beradi va keyinchalik majburiyatni ijro etish mumkin bo‘lmay qolsa, qasd yoki qo‘pol ehtiyotsizlik hollari bundan mustasno, uni javobgarlikdan ozod qiladi.",
+    "tahlil": "MChJ shartnomaga mos karavotlarni belgilangan kuni olib kelgan; mehmonxonaning ichki ta’miri qabul qilmaslik uchun qonuniy asos emas. Demak mehmonxona kreditor sifatida kechiktirgan. Karavotlar buyurtma asosida yasalgan bo‘lib, ularning yarmi kreditor kechiktirgandan keyin bo‘ron tufayli yaroqsiz bo‘lgan; ombor odatdagi talablarga javob bergani MChJda qasd yoki qo‘pol ehtiyotsizlik yo‘qligini ko‘rsatadi. Shu sababli MChJ bu qism uchun javob bermaydi; MChJ ijroni o‘z vaqtida taklif qilgani uchun u muddatni kechiktirmagan, demak penya talabi asossiz. Saqlash va qo‘riqlash uchun 3 mln so‘m kreditor kechiktirishi tufayli qilingan xarajat bo‘lib, zarar sifatida undiriladi.",
+    "xulosa": "Muddatni mehmonxona kechiktirgan. Yaroqsiz karavotlar uchun MChJ javobgarlikdan ozod, penya talabi rad etiladi, mehmonxonadan MChJ foydasiga 3 mln so‘m zarar undiriladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Kreditor kechiktirishi va keyingi imkonsizlik masalasi ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 337-modda 3-qism va 338-modda 1-qism ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Kechiktirgan taraf, qo‘pol ehtiyotsizlik yo‘qligi va xarajat tabiati asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala talab bo‘yicha aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 337-modda 3-qism; FK 338-modda 1-qism"
+  },
+  {
+   "id": "fh1-14-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "«Farg‘ona Tekstil» AJ «Andijon Paxta» MChJdan paxta tolasini olgan va 600 mln so‘mni 1-martgacha to‘lashi kerak edi; shartnomada foiz va penya haqida shart yo‘q. MChJ boshqa bankka o‘tib, eski hisob raqamini yopdi va yangi raqamni 1-aprelda ma’lum qildi. AJ shundan keyin ham to‘lamadi: uning xaridorlari to‘lovni kechiktirgani sababli hisobida pul yo‘q edi. Qarz 1-iyulda to‘landi. Butun davrda bank foizi stavkasi yillik 14 foiz bo‘lgan. MChJ mart–iyun (4 oy) uchun 327-modda foizini, shuningdek aylanma mablag‘ yetishmagani sababli 1-aprelda kredit olib, aprel–iyun uchun bankka to‘lagan 26 mln so‘m foizni zarar sifatida, jami 54 mln so‘m talab qildi.",
+   "savollar": [
+    "Foiz qaysi davr uchun hisoblanadi va AJning e’tirozi asoslimi?",
+    "MChJ foydasiga qancha summa undiriladi?"
+   ],
+   "dastlabki_xulosa": "Mart oyi kreditor kechiktirgan davr bo‘lgani sababli foiz aprel–iyun uchun hisoblanadi; pul yo‘qligi AJni ozod qilmaydi; zararning foizdan oshgan qismi qo‘shimcha undiriladi.",
+   "irac": {
+    "muammo": "Pul majburiyati bo‘yicha kreditor kechiktirgan davr, qarzdorning mablag‘ yetishmasligi va foizdan ortiq zarar 327-modda bo‘yicha undiriladigan summaga qanday ta’sir qiladi?",
+    "norma": "FK 327-moddasining 1 va 2-qismlariga ko‘ra pul to‘lashni kechiktirganlik uchun bank foizi stavkasi bo‘yicha foiz to‘lanadi, 3-qismiga ko‘ra zarar foizlar summasidan oshsa, kreditor ortiqcha qismni talab qilishga haqli. FK 338-moddasining 2-qismiga ko‘ra kreditor kechiktirgan vaqt uchun qarzdor foiz to‘lashga majbur emas. 163-son Plenum qarorining 8-bandiga ko‘ra oy 30, yil 360 kun deb olinadi; 12-bandiga ko‘ra pul mablag‘lari yo‘qligi va kontragentlar majburiyatni buzgani foizdan ozod qilish asosi emas; 17-bandiga ko‘ra hisob raqami haqida xabar bermagan kreditor kechiktirgan hisoblanadi.",
+    "tahlil": "Mart oyida AJ to‘lay olmagan, chunki MChJ yangi hisob raqamini ma’lum qilmagan; bu kreditorning kechiktirishi, shuning uchun mart oyi uchun foiz hisoblanmaydi. 1-apreldan 1-iyulgacha AJ kechiktirgan; xaridorlar to‘lamagani va hisobda pul yo‘qligi ozod qilish asosi emas. Foiz: 600 × 0,14 × 90/360 = 21 mln so‘m. MChJ isbotlagan zarar 26 mln so‘m, bu foizdan 5 mln so‘mga ko‘p, demak 5 mln so‘m qo‘shimcha undiriladi. Mart oyi uchun talab qilingan foiz va zararning qolgan qismi asossiz.",
+    "xulosa": "Foiz aprel–iyun davri uchun hisoblanadi, AJning pul yo‘qligi haqidagi e’tirozi asossiz. MChJ foydasiga 21 mln so‘m foiz va 5 mln so‘m zarar, jami 26 mln so‘m undiriladi; 54 mln so‘mlik talabning qolgan qismi rad etiladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Foiz davri va zarar nisbati haqida qisqa pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Kreditor kechiktirishi, qarzdorning mablag‘ yo‘qligi va foizdan ortiq zarar masalalari ajratilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 327, 338-moddalar va Plenumning 8, 12, 17-bandlari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Davrlar ajratilgan, 21 mln so‘m foiz va 5 mln so‘m ortiqcha zarar to‘g‘ri hisoblangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Undiriladigan va rad etiladigan summalar aniq ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 327-modda; FK 338-modda 2-qism; OXS Plenumining 15.06.2007 yildagi 163-son qarori, 8, 12, 17-bandlar"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Qarzdorning kechiktirishi",
+   "tarif": "Qarzdor majburiyatni belgilangan muddatda bajarmasligi; u kechikish zarari va shu davrdagi tasodifiy imkonsizlik uchun javob beradi.",
+   "asos": "FK 337-modda 1-qism"
+  },
+  {
+   "atama": "Ijroning ahamiyatini yo‘qotishi",
+   "tarif": "Kechikish tufayli ijro kreditor uchun ahamiyatsiz bo‘lsa, u ijroni qabul qilmasdan zararni talab qilishi mumkin.",
+   "asos": "FK 337-modda 2-qism"
+  },
+  {
+   "atama": "Kreditorning kechiktirishi",
+   "tarif": "Kreditor lozim darajadagi ijroni qabul qilmasa yoki usiz qarzdor bajara olmaydigan o‘z harakatlarini qilmasa.",
+   "asos": "FK 337-modda 3-qism"
+  },
+  {
+   "atama": "Kreditor kechiktirishining oqibatlari",
+   "tarif": "Qarzdor kechikish zararini undiradi va keyingi imkonsizlik uchun, qasd yoki qo‘pol ehtiyotsizlikdan tashqari, javob bermaydi.",
+   "asos": "FK 338-modda 1-qism"
+  },
+  {
+   "atama": "Kreditor kechiktirgan davrdagi foiz",
+   "tarif": "Pul majburiyati bo‘yicha kreditor kechiktirgan vaqt uchun qarzdor foiz to‘lashga majbur emas.",
+   "asos": "FK 338-modda 2-qism"
+  },
+  {
+   "atama": "Kreditorni javobgarlikdan ozod qilish",
+   "tarif": "Kechikish ijroni qabul qilish yuklatilgan shaxslarning qasdi yoki ehtiyotsizligidan kelib chiqqani isbotlansa.",
+   "asos": "FK 339-modda"
+  },
+  {
+   "atama": "Ahamiyatsiz ijrodan bosh tortish oqibati",
+   "tarif": "Kechikish tufayli ahamiyatini yo‘qotgan ijroni qabul qilmaslik qarzdorni majburiyatni natura shaklida bajarishdan ozod qiladi.",
+   "asos": "FK 330-modda 3-qism"
+  },
+  {
+   "atama": "Pul majburiyatini bajarmaganlik uchun foiz",
+   "tarif": "Pulni g‘ayriqonuniy ushlab qolish, qaytarishdan bosh tortish, to‘lashni kechiktirish yoki asossiz olish uchun summaga to‘lanadigan foiz.",
+   "asos": "FK 327-modda 1-qism"
+  },
+  {
+   "atama": "Foiz miqdori",
+   "tarif": "Kreditor yashaydigan (joylashgan) yerdagi bank foizi stavkasi asosida aniqlanadigan foiz; qonun yoki shartnoma boshqa miqdor belgilashi mumkin.",
+   "asos": "FK 327-modda 2-qism"
+  },
+  {
+   "atama": "Foizdan ortiq zarar",
+   "tarif": "Zarar foizlar summasidan oshsa, kreditor zararning ortiqcha qismini qarzdordan talab qiladi.",
+   "asos": "FK 327-modda 3-qism"
+  },
+  {
+   "atama": "Foiz hisoblashda kunlar soni",
+   "tarif": "Taraflar kelishuvi yoki ish muomalasi odatlarida boshqacha tartib bo‘lmasa, foiz hisoblashda yil va oy kunlari Plenumda belgilangan shartli songa teng deb olinadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 8-band"
+  },
+  {
+   "atama": "Pul majburiyati (327-modda ma’nosida)",
+   "tarif": "Pul to‘lov yoki pullik qarzni qoplash vositasi bo‘lgan majburiyat; pul belgilarini tashish yoki kassaga topshirish bunga kirmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 5-band"
+  },
+  {
+   "atama": "Kechikkan qarz uchun foiz",
+   "tarif": "Qarz vaqtida qaytarilmasa, shartnomaviy foizdan tashqari qaytarilishi kerak bo‘lgan kundan 327-modda foizi to‘lanadi.",
+   "asos": "FK 736-modda 1-qism"
+  },
+  {
+   "atama": "Muddatsiz qarzni qaytarish",
+   "tarif": "Qaytarish muddati belgilanmagan qarz qarz beruvchi talab qo‘ygan kundan boshlab qonunda belgilangan muddat ichida qaytariladi.",
+   "asos": "FK 735-modda 2-qism"
+  },
+  {
+   "atama": "Oldindan to‘langan summaga foiz",
+   "tarif": "Sotuvchi haqi oldindan to‘langan tovarni topshirmasa, tovar topshirilishi lozim bo‘lgan kundan foiz hisoblanadi.",
+   "asos": "FK 420-modda 4-qism"
+  },
+  {
+   "atama": "Muddati o‘tgan tovarni rad etish",
+   "tarif": "Xaridor yetkazib beruvchini xabardor qilib, kechikkan tovarni rad etadi; xat olingunga qadar keltirilgan tovar qabul qilinadi.",
+   "asos": "FK 444-modda"
+  },
+  {
+   "atama": "Ish natijasini qabul qilmaslik oqibati",
+   "tarif": "Buyurtmachi natijani qabul qilishdan bo‘yin tovlasa, pudratchi uni yozma ogohlantirib, qonundagi muddat o‘tgach natijani oqilona narxda sotishi va pulni depozitga o‘tkazishi mumkin.",
+   "asos": "FK 664-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "fh1-14-S1",
+   "vaziyat": "«Nur Market» MChJ kunlik kassa tushumini bankka eltish uchun «Tez Inkassatsiya» MChJ bilan shartnoma tuzgan. Inkassator 80 mln so‘m naqd pulni bankka 3 kun kechiktirib topshirdi. «Nur Market» kechiktirilgan summaga FK 327-moddasi bo‘yicha foiz undirishni so‘ramoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Foiz talabini rad etaman, da’vogar zararni umumiy tartibda talab qilishi mumkin",
+    "Foizni bank stavkasi bo‘yicha 3 kun uchun undiraman",
+    "Foizni ham, isbotlanmagan zararni ham undiraman"
+   ],
+   "c": 0,
+   "izoh": "Pul belgilarini tashiydigan yuk tashuvchining majburiyatida pul to‘lov yoki pullik qarzni qoplash vositasi emas, shuning uchun bu majburiyat 327-modda ma’nosida pul majburiyati hisoblanmaydi; kechikish zarari umumiy asoslarda undiriladi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 5-band; FK 14-modda"
+  },
+  {
+   "id": "fh1-14-S2",
+   "vaziyat": "Shartnomada to‘lov kechiktirilsa, kechiktirilgan summaga kuniga 1 foiz to‘lanishi belgilangan. Xaridor 100 mln so‘mni 90 kun kechiktirdi, sotuvchi 90 mln so‘m foiz talab qilmoqda; sotuvchi biror zarar ko‘rganini ko‘rsatmagan, bank stavkasi yillik 14 foiz. Xaridor foizni kamaytirishni so‘radi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Shartnoma erkin tuzilgan, 90 mln so‘mni to‘liq undiraman",
+    "Foiz kechiktirish oqibatlariga ochiqdan-ochiq nomutanosib, uning miqdorini kamaytiraman",
+    "Foiz shartini haqiqiy emas deb, talabni butunlay rad etaman"
+   ],
+   "c": 1,
+   "izoh": "Plenum tushuntirishicha, 327-moddaga muvofiq belgilangan foizlar stavkasi kechiktirish oqibatlariga ochiqdan-ochiq nomutanosib bo‘lsa, sud ularning qoplash tabiatini hisobga olib, stavkani kamaytirishga haqli; yillik qariyb 365 foiz bank stavkasidan 20 baravardan ortiq yuqori.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 11-band; FK 326-modda"
+  },
+  {
+   "id": "fh1-14-S3",
+   "vaziyat": "Haydarova Shahnoza «Ishonch Bank»dagi omonatini qaytarishni talab qildi, bank uni qonunda belgilangan muddatda qaytarmadi. Shu sababli Shahnoza uy sotib olish bitimini o‘z vaqtida bajara olmay, sotuvchiga 15 mln so‘m jarima to‘ladi. Bank omonatga 327-modda foizlarini to‘lashga tayyor, ammo zararni qoplashdan bosh tortmoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Foiz to‘langani sababli zarar talabini rad etaman",
+    "Zararni undiraman, foiz talabini esa rad etaman",
+    "Bankdan foiz bilan birga 15 mln so‘m zararni ham undiraman"
+   ],
+   "c": 2,
+   "izoh": "Bank omonatni qaytarish haqidagi talabni qonunda belgilangan muddatlarda bajarmasa, u omonatga 327-modda bo‘yicha foiz to‘lashi bilan birga keltirilgan zararni ham to‘lashi shart.",
+   "asos": "FK 766-modda"
+  },
+  {
+   "id": "fh1-14-S4",
+   "vaziyat": "«Bunyodkor» MChJ shartnoma bo‘yicha maktab binosini 1-sentabrgacha ta’mirlashi kerak edi, ishni boshlash uchun buyurtmachi obyekt va loyiha hujjatlarini 1-iyunda topshirishi lozim edi. Buyurtmachi ularni 1-iyulda topshirdi, ish 1-oktabrda tugadi. MChJ 1 oy bekor turgan texnika ijarasi uchun 12 mln so‘m talab qilmoqda; buyurtmachi «shartnomada bunday xarajatni to‘lash nazarda tutilmagan» deb e’tiroz bildirdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "12 mln so‘mni kechiktirish zarari sifatida undiraman",
+    "Shartnomada nazarda tutilmagani uchun talabni rad etaman",
+    "Zararni taraflar o‘rtasida teng taqsimlab, 6 mln so‘m undiraman"
+   ],
+   "c": 0,
+   "izoh": "Buyurtmachi o‘zi bajarishi lozim bo‘lgan, usiz pudratchi ishni boshlay olmaydigan harakatni kechiktirgani uchun kreditor sifatida muddatni kechiktirgan; qonun bu pudratchiga kechiktirish tufayli yetkazilgan zararni undirish huquqini beradi, bu huquq shartnomada alohida nazarda tutilishiga bog‘liq emas.",
+   "asos": "FK 337-modda 3-qism; FK 338-modda 1-qism"
+  },
+  {
+   "id": "fh1-14-S5",
+   "vaziyat": "Oldi-sotdi shartnomasida «sotuvchi tovarni topshirmasa, oldindan to‘langan summaga u olingan kundan boshlab foiz to‘laydi» degan shart bor. Xaridor 1-fevralda oldindan to‘lov qildi, tovar 1-martda topshirilishi kerak edi, lekin topshirilmadi va pul 1-mayda qaytarildi. Xaridor foizni 1-fevraldan hisoblashni talab qilmoqda, sotuvchi esa 1-martdan hisoblash kerak deb e’tiroz bildirdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Foizni 1-martdan hisoblayman, shart qonunga zid",
+    "Foizni shartnomaga ko‘ra 1-fevraldan hisoblayman",
+    "Foizni pul qaytarilgan 1-maydan hisoblayman"
+   ],
+   "c": 1,
+   "izoh": "Umumiy qoidaga ko‘ra foiz tovar topshirilishi lozim bo‘lgan kundan hisoblanadi, ammo shartnomada sotuvchining oldindan to‘langan summaga u olingan kundan boshlab foiz to‘lash majburiyati nazarda tutilishi mumkin.",
+   "asos": "FK 420-modda 4-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "fh1-14-M1",
+   "topshiriq": "Qoida mazmunini FK 1-qismi moddasi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ijroning qarzdor va kreditor tomonidan kechiktirilishi",
+     "FK 337-modda"
+    ],
+    [
+     "Kreditorning ijroni kechiktirish oqibatlari",
+     "FK 338-modda"
+    ],
+    [
+     "Kechiktirish uchun kreditorni javobgarlikdan ozod qilish",
+     "FK 339-modda"
+    ],
+    [
+     "Pul majburiyatini bajarmaganlik uchun javobgarlik",
+     "FK 327-modda"
+    ],
+    [
+     "Qarzni depozitga qo‘yish yo‘li bilan bajarish",
+     "FK 249-modda"
+    ]
+   ],
+   "asos": "FK 249, 327, 337, 338, 339-moddalar"
+  },
+  {
+   "id": "fh1-14-M2",
+   "topshiriq": "Kechiktirishga oid maxsus qoidani FK 2-qismi moddasi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Muddati o‘tkazib yuborilgan tovarlarni qabul qilishni rad etish",
+     "FK 444-modda"
+    ],
+    [
+     "Buyurtmachi ish natijasini qabul qilish uchun kelmasligi",
+     "FK 664-modda"
+    ],
+    [
+     "Renta to‘lashni kechiktirganlik uchun javobgarlik",
+     "FK 517-modda"
+    ],
+    [
+     "Qarz oluvchi tomonidan qarz shartnomasini buzish",
+     "FK 736-modda"
+    ],
+    [
+     "Tovar haqini oldindan to‘lash",
+     "FK 420-modda"
+    ]
+   ],
+   "asos": "FK 420, 444, 517, 664, 736-moddalar"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "fh1-14-B1",
+   "matn": "Kreditorning pul mablag‘laridan qonunsiz foydalanish tufayli unga yetkazilgan zarar ushbu moddaning 1 va 2-qismlariga asosan unga tegishi kerak bo‘lgan foizlar summasidan oshib ketsa, kreditor qarzdordan zararning bu summadan ___ bo‘lgan qismini to‘lashni talab qilishga haqli.",
+   "javob": [
+    "ortiqcha"
+   ],
+   "asos": "FK 327-modda 3-qism"
+  },
+  {
+   "id": "fh1-14-B2",
+   "matn": "Agar qarz shartnomasida qarzni qismlab (bo‘lib-bo‘lib) qaytarish nazarda tutilgan bo‘lsa, qarz oluvchi qarzning navbatdagi qismini qaytarish uchun belgilangan muddatni buzgan taqdirda, qarz beruvchi qarzning ___ barcha summasini tegishli foizlar bilan birga muddatidan oldin qaytarishni talab qilishga haqli.",
+   "javob": [
+    "qolgan"
+   ],
+   "asos": "FK 736-modda 2-qism"
+  },
+  {
+   "id": "fh1-14-B3",
+   "matn": "Bank omonatchining omonatni yoki uning bir qismini qaytarish haqidagi talabini ushbu Kodeksning 762-moddasida nazarda tutilgan muddatlarda bajarmagan taqdirda, ushbu Kodeksning 327-moddasiga muvofiq bank omonatga foizlar to‘lashdan ___ ___, keltirilgan zararni to‘lashi shart.",
+   "javob": [
+    "qat’i",
+    "nazar"
+   ],
+   "asos": "FK 766-modda"
+  },
+  {
+   "id": "fh1-14-B4",
+   "matn": "Mahsulot yetkazib beruvchi sotib oluvchi (oluvchi) mas’uliyatli saqlashga olgan tovarni olib chiqib ketishi yoki oqilona muddat ichida tasarruf etishi shart. Agar mahsulot yetkazib beruvchi shu muddatda tovarni tasarruf etmasa, sotib oluvchi tovarni ___ qilishga yoki mahsulot yetkazib beruvchiga qaytarib yuborishga haqli.",
+   "javob": [
+    "realizatsiya"
+   ],
+   "asos": "FK 447-modda 2-qism"
+  },
+  {
+   "id": "fh1-14-B5",
+   "matn": "Mijozga kelgan pul mablag‘lari hisobvaraqqa o‘z vaqtida kiritib qo‘yilmagan yoki bank hisobvaraqdan mablag‘larni asossiz ravishda o‘chirgan hollarda bank mijozning talabi bilan tegishli summani ___ hisobvaraqqa kiritib qo‘yishi shart, qonunda nazarda tutilgan hollar bundan mustasno.",
+   "javob": [
+    "darhol"
+   ],
+   "asos": "FK 785-modda 1-qism"
+  }
+ ]
+}
