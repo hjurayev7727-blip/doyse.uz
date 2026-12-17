@@ -34,23 +34,6 @@ function chiz(kay) {
 
 const TOSIQ = '.chat-qalam';
 
-// tugma, maydon, matn yoki rasm — pet ularni yopmaydi (bo'sh joyda turadi, aks holda chetdan mo'ralaydi)
-const BOSILADI = 'a[href], button, input, select, textarea, label, summary, [role="button"], [onclick], p, li, h1, h2, h3, h4, img, strong, small, td, th, .karta, .qator';
-function tugmaUstidami(x, y, o, kH) {
-  if (!document.elementsFromPoint) return false;
-  for (const [fx, fy] of [[0.2, 0.2], [0.8, 0.2], [0.5, 0.5], [0.2, 0.85], [0.8, 0.85]]) {
-    const px = x + o * fx, py = y + kH * fy;
-    if (px < 0 || py < 0 || px > innerWidth || py > innerHeight) continue;
-    for (const e of document.elementsFromPoint(px, py)) {
-      if (e === el || el.contains(e)) continue;
-      if (e.closest('.tablar, .yuqori')) break;
-      if (e.closest(BOSILADI)) return true;
-      break;
-    }
-  }
-  return false;
-}
-
 function joylash() {
   const o = holat.o;
   const kH = Math.round((o * 210) / 220);
@@ -59,24 +42,21 @@ function joylash() {
     holat.x = innerWidth - o - 12;
     holat.y = innerHeight - kH - pastBosh;
   }
-  // yashirin: yarmi ekran chetidan tashqarida
+  // 17.12 (Sultan): yashirin faqat foydalanuvchi o'zi chetga surganda — 4 tomonning istalganiga yopishadi, o'zicha yo'qolmaydi
   const chap = holat.x + o / 2 < innerWidth / 2;
-  let x = holat.yashirin ? (chap ? -o * 0.55 : innerWidth - o * 0.45) : chegara(holat.x, 4, innerWidth - o - 4);
-  let y = chegara(holat.y, 60, innerHeight - kH - 8);
-  holat.y = y;
+  const tomon = holat.yashirin ? holat.tomon || (chap ? 'chap' : 'ong') : null;
+  let x = tomon === 'chap' ? -o * 0.55 : tomon === 'ong' ? innerWidth - o * 0.45 : chegara(holat.x, 4, innerWidth - o - 4);
+  let y = tomon === 'tepa' ? -kH * 0.5 : tomon === 'past' ? innerHeight - kH * 0.5 : chegara(holat.y, 60, innerHeight - kH - 8);
+  if (!tomon || tomon === 'chap' || tomon === 'ong') holat.y = chegara(holat.y, 60, innerHeight - kH - 8);
+  if (tomon === 'chap' || tomon === 'ong') y = holat.y;
   // 17.12: suzuvchi tugmalarni (chat qalami va h.k.) yopmaydi — ustiga ko'tariladi (saqlanmaydi)
   if (!holat.yashirin) for (const t of document.querySelectorAll(TOSIQ)) {
     const r = t.getBoundingClientRect();
     if (r.width && x < r.right && x + o > r.left && y < r.bottom && y + kH > r.top) y = Math.max(60, r.top - kH - 6);
   }
-  // 17.12 tuzatish (Sultan: «ust-ust tushgan»): pet tugma, havola yoki maydonni yopsa — o'sha paytda chetga yarim yashirinadi
-  let moral = false;
-  if (!holat.yashirin && tugmaUstidami(x, y, o, kH)) {
-    moral = true;
-    x = chap ? -o * 0.55 : innerWidth - o * 0.45;
-  }
   el.style.transform = `translate(${x}px, ${y}px)`;
-  el.classList.toggle('pet--yashirin', holat.yashirin || moral);
+  el.classList.toggle('pet--yashirin', !!tomon);
+  el.dataset.tomon = tomon || '';
   el.classList.toggle('pet--chap', chap);
 }
 
@@ -340,6 +320,7 @@ function boshqaruv() {
     holat.yashirin = false;
     holat.x = bosh.hx + dx;
     holat.y = bosh.hy + dy;
+    bosh.ry = holat.y; // chegaralanmagan joy: tepa/past chetga yopishish uchun
     bosh.iz.push({ x: e.clientX, y: e.clientY, t: performance.now() });
     if (bosh.iz.length > 6) bosh.iz.shift();
     el.classList.add('pet--suril');
@@ -351,7 +332,8 @@ function boshqaruv() {
     if (!bosh || nuqta.size) return;
     el.classList.remove('pet--ushlandi', 'pet--suril');
     const iz = bosh.iz;
-    const v = iz.length > 2 ? { x: (iz.at(-1).x - iz[0].x) / (iz.at(-1).t - iz[0].t || 1), y: (iz.at(-1).y - iz[0].y) / (iz.at(-1).t - iz[0].t || 1) } : null;
+    // to'xtab qo'yib yuborilsa — otilmaydi (17.12: o'zicha uchib ketmasin)
+    const v = iz.length > 2 && performance.now() - iz.at(-1).t < 90 ? { x: (iz.at(-1).x - iz[0].x) / (iz.at(-1).t - iz[0].t || 1), y: (iz.at(-1).y - iz[0].y) / (iz.at(-1).t - iz[0].t || 1) } : null;
     if (bosh.surildi && v && Math.hypot(v.x, v.y) > 0.7 && nuqta.size === 0 && !holat.yashirin) {
       // tez otildi — fizika bilan uchadi
       bosh = null;
@@ -359,9 +341,11 @@ function boshqaruv() {
       return;
     }
     if (bosh.surildi) {
-      // chetga yaqin qo'yilsa — yarmi yashirinadi
-      if (holat.x < -holat.o * 0.25 || holat.x > innerWidth - holat.o * 0.75) holat.yashirin = true;
+      // chetga yaqin qo'yilsa — o'sha tomonga yopishib, yarmi mo'ralaydi (4 tomon)
       const kH = Math.round((holat.o * 210) / 220);
+      const ry = bosh.ry ?? holat.y;
+      const tomon = holat.x < -holat.o * 0.25 ? 'chap' : holat.x > innerWidth - holat.o * 0.75 ? 'ong' : ry < 30 ? 'tepa' : ry > innerHeight - kH * 0.7 ? 'past' : null;
+      if (tomon) ((holat.yashirin = true), (holat.tomon = tomon));
       const k = !holat.yashirin && kartaTop(holat.x, holat.y + kH);
       if (k) {
         el.classList.remove('pet--ushlandi', 'pet--suril');
@@ -373,8 +357,12 @@ function boshqaruv() {
       joylash();
       saqla();
     } else if (holat.yashirin) {
+      const kH = Math.round((holat.o * 210) / 220);
+      if (holat.tomon === 'tepa') holat.y = 72;
+      else if (holat.tomon === 'past') holat.y = innerHeight - kH - (innerWidth <= 1023 ? 100 : 24);
+      else holat.x = holat.x < innerWidth / 2 ? 8 : innerWidth - holat.o - 8;
       holat.yashirin = false;
-      holat.x = holat.x < innerWidth / 2 ? 8 : innerWidth - holat.o - 8;
+      holat.tomon = null;
       joylash();
       saqla();
     } else {
@@ -483,7 +471,16 @@ export function petUrnat() {
   } catch {}
   ichi = h('span.pet__ichi');
   const oyoq = h('span.pet__oyoqlar', h('i'), h('i'));
-  el = h('div.pet', { 'aria-hidden': 'true' }, oyoq, ichi);
+  // 17.12 (Sultan: «kattalashtirish, kichiklashtirish bo'lsin»): kompyuterda ustiga kelganda − / + tugmalari
+  const olcham = d => e => {
+    e.stopPropagation();
+    holat.o = Math.round(chegara(holat.o + d, MIN, MAX));
+    chiz(el.dataset.uxlaydi ? 'uyqu' : asosKay);
+    joylash();
+    saqla();
+  };
+  const tug = (t, d, nom) => h('button.pet__ol', { type: 'button', title: nom, 'aria-label': nom, onpointerdown: e => e.stopPropagation(), onclick: olcham(d) }, t);
+  el = h('div.pet', { 'aria-hidden': 'true' }, oyoq, ichi, h('span.pet__olcham', tug('−', -16, 'Kichiklashtirish'), tug('+', 16, 'Kattalashtirish')));
   document.body.append(el);
   chiz(asosKay);
   joylash();
