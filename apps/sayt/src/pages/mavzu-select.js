@@ -74,7 +74,7 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit 
       const fanlar = new Set(F.map(f => f.id));
       // 17.12 (Sultan karta 10): savollar soni — mavzudagi eng katta to'plam; filtr — o'yin uchun mos mavzular
       const n = new Map();
-      for (const g of R.list || []) n.set(g.fan + '-' + g.t, Math.max(n.get(g.fan + '-' + g.t) || 0, g.n || 0));
+      for (const g of R.list || []) n.set(g.fan + '-' + g.t, Math.max(n.get(g.fan + '-' + g.t) || 0, g.jami || g.n || 0)); // 17.12: bazadagi jami savol
       L = (R.list || []).filter(g => fanlar.has(g.fan) && !kor.has(g.fan + '-' + g.t) && kor.add(g.fan + '-' + g.t)).map(g => ({ set: g.fan + '-' + g.t, fan: g.fan, nom: g.title, n: n.get(g.fan + '-' + g.t) }));
       if (filtr) L = L.filter(filtr);
       if (soni) L = L.filter(x => x.n > 0);

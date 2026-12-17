@@ -1,0 +1,1702 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "O‘zbekiston Respublikasi Oliy Majlisi",
+ "mavzu_id": "q11",
+ "mavzu_id_izoh": "q11 = dastur M11 «O‘zbekiston Respublikasi Oliy Majlisi» (palatalar tuzilishi va vakolatlari, qonunchilik jarayoni, fraksiyalar va muxolifat, parlament nazorati, deputat va senator maqomi). Darslik qo‘lda yo‘q: savollar Konstitutsiya (2023) va Oliy Majlis palatalari to‘g‘risidagi qonunlarning lex.uz dagi amaldagi matnlariga asoslangan.",
+ "dastur_mavzu_raqami": 11,
+ "manbalar": [
+  "«Cyber University» davlat universiteti «Konstitutsiyaviy huquq» fanining o‘quv dasturi (2026/2027), M11 «O‘zbekiston Respublikasi Oliy Majlisi»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy lotin matni: https://lex.uz/docs/-6445145 — 91–104, 109, 112, 113, 118, 119-moddalar",
+  "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun (434-II), https://lex.uz/docs/-51961",
+  "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun (432-II), https://lex.uz/docs/-51799",
+  "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun (704-II), https://lex.uz/docs/-436914",
+  "«Parlament nazorati to‘g‘risida»gi Qonun (O‘RQ-403), https://lex.uz/docs/-2929477",
+  "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun (522-II), https://lex.uz/docs/-39573",
+  "«Referendum yakunlari hamda davlat hokimiyati tashkil etilishining asosiy prinsiplari to‘g‘risida»gi Konstitutsiyaviy Qonun (350-II), https://lex.uz/docs/-51255"
+ ],
+ "savollar": [
+  {
+   "id": "kh-11-01",
+   "tur": "tf",
+   "q": "Oliy Majlis Qonunchilik palatasi va Senatining vakolat muddati bir xil bo‘lib, 5 yilni tashkil etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyada har ikki palata uchun yagona vakolat muddati belgilangan, yangi chaqiriq ish boshlaguniga qadar palatalar faoliyatini davom ettiradi.",
+   "asos": "Konstitutsiya 91-modda 3-qism; Konstitutsiya 96-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-02",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra Senat Oliy Majlisning hududiy vakillik palatasi bo‘lib, qavs ichida qanday palata deb ham ataladi: «___ palata»? (bitta so‘z)",
+   "w": "yuqori",
+   "len": 6,
+   "e": "Oliy Majlis ikki palatadan iborat: deputatlar saylanadigan palata va hududlarni ifodalovchi Senat.",
+   "asos": "Konstitutsiya 91-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-03",
+   "tur": "sl",
+   "q": "Senat majlislari zaruratga qarab, lekin yiliga kamida necha marta o‘tkaziladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Qonunchilik palatasidan farqli o‘laroq Senat sessiyalar tartibida emas, alohida majlislar shaklida ishlaydi.",
+   "asos": "Konstitutsiya 96-modda 4-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-04",
+   "tur": "test",
+   "q": "Prezident fan, san’at va davlat faoliyati sohasida katta tajribaga ega 12 nafar fuqaroni Senat a’zoligiga tayinlash to‘g‘risida farmon loyihasini tayyorlatdi. Bu qanday baholanadi?",
+   "o": [
+    "Mumkin: tayinlanadigan senatorlar soni cheklanmagan",
+    "Mumkin, agar Senat Kengashi oldindan rozilik bersa",
+    "Yo‘l qo‘yilmaydi: Prezident 5 nafar senatorni tayinlaydi",
+    "Yo‘l qo‘yilmaydi: Prezident 9 nafar senatorni tayinlaydi"
+   ],
+   "c": 3,
+   "e": "Konstitutsiya Prezident tayinlaydigan senatorlar sonini aniq belgilagan, uni farmon bilan oshirib bo‘lmaydi.",
+   "asos": "Konstitutsiya 92-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-05",
+   "tur": "test",
+   "q": "Qonunchilik palatasi deputati etib saylangan Hamroyev Bobur ayni paytda Samarqand viloyati xalq deputatlari Kengashi deputati bo‘lib qolishni istaydi. Bu mumkinmi?",
+   "o": [
+    "Mumkin emas: mahalliy Kengash deputati bo‘lib qola olmaydi",
+    "Mumkin: mahalliy deputatlik mandati saqlanib qoladi",
+    "Mumkin, agar viloyat Kengashi bunga rozilik bersa",
+    "Mumkin, agar Hamroyev palatada doimiy ishlamasa"
+   ],
+   "c": 0,
+   "e": "Qonunchilik palatasi deputati bir vaqtning o‘zida mahalliy vakillik organi deputati bo‘la olmaydi; senatorlar esa aksincha mahalliy Kengashlar deputatlari orasidan saylanadi.",
+   "asos": "Konstitutsiya 92-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-06",
+   "tur": "test",
+   "q": "Senator Tursunova Dilfuzaning Buxoro viloyati xalq deputatlari Kengashi deputati sifatidagi vakolati muddatidan ilgari tugatildi. Uning senatorlik vakolatiga bu qanday ta’sir qiladi?",
+   "o": [
+    "Senatorlik vakolati ham muddatidan ilgari tugaydi",
+    "Senatorlik vakolati muddati tugaguncha saqlanadi",
+    "Senatorlik vakolati 6 oyga to‘xtatib turiladi",
+    "Masala Prezident farmoni bilan hal etiladi"
+   ],
+   "c": 0,
+   "e": "Mahalliy Kengashdan senator etib saylangan shaxsning senatorligi uning mahalliy deputatlik maqomiga bog‘liq.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-07",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri Qonunchilik palatasining mutlaq vakolatiga kiradi?",
+   "o": [
+    "Markaziy saylov komissiyasini tuzish",
+    "Hisob palatasining hisobotini ko‘rib chiqish",
+    "Davlat strategik dasturlarini qabul qilish",
+    "Amnistiya to‘g‘risidagi hujjatni qabul qilish"
+   ],
+   "c": 1,
+   "e": "Markaziy saylov komissiyasini tuzish va strategik dasturlarni qabul qilish palatalarning birgalikdagi vakolati, amnistiya hujjati esa Senat vakolatidir.",
+   "asos": "Konstitutsiya 94-modda 1-qism 2-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-08",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri Senatning mutlaq vakolatiga kiradi?",
+   "o": [
+    "Referendum o‘tkazish sanasini tayinlash",
+    "Mahalliy vakillik organlariga ko‘maklashish",
+    "Bosh vazir nomzodini ko‘rib chiqib ma’qullash",
+    "Soliqlar va majburiy to‘lovlarni joriy qilish"
+   ],
+   "c": 1,
+   "e": "Senat hududiy vakillik palatasi sifatida mahalliy Kengashlarga ko‘maklashadi; referendum sanasi va soliqlar birgalikdagi vakolatga kiradi.",
+   "asos": "Konstitutsiya 95-modda 1-qism 11-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-09",
+   "tur": "test",
+   "q": "Senat a’zosi Bekmurodov Olim Qonunchilik palatasiga deputat etib saylandi va ikkala mandatni ham saqlab qolmoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin emas: bir paytda senator va deputat bo‘lib bo‘lmaydi",
+    "Mumkin, agar u Senatda doimiy asosda ishlamasa",
+    "Mumkin, agar har ikki palata bunga rozilik bersa",
+    "Mumkin: senatorlik va deputatlik turli mandatlardir"
+   ],
+   "c": 0,
+   "e": "Ikki palata a’zoligi bir-biriga mos kelmaydi, shuning uchun shaxs mandatlardan birini tanlashi kerak.",
+   "asos": "Konstitutsiya 92-modda 5-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-10",
+   "tur": "test",
+   "q": "Senatning yangi tarkibi 2027-yil 10-fevralda tarkib topdi. Uning birinchi majlisi eng kechi bilan qachongacha chaqirilishi kerak?",
+   "o": [
+    "2027-yil 10-aprelgacha",
+    "2027-yil 10-maygacha",
+    "2027-yil 25-fevralgacha",
+    "2027-yil 10-martgacha"
+   ],
+   "c": 3,
+   "e": "Senatning birinchi majlisi tarkib topganidan keyin 1 oydan kechiktirmay chaqiriladi; deputatlar palatasi uchun bu muddat uzunroq.",
+   "asos": "Konstitutsiya 96-modda 2-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-11",
+   "tur": "test",
+   "q": "Qonunchilik palatasi qabul qilgan qarorlarni kim imzolaydi?",
+   "o": [
+    "Oliy Majlis Senatining Raisi",
+    "Qonunchilik palatasi Spikeri",
+    "Qonunchilik palatasi Kengashi",
+    "Mas’ul qo‘mitaning raisi"
+   ],
+   "c": 1,
+   "e": "Palata rahbari uning majlislarini chaqiradi va ularda raislik qiladi, palata nomidan ish ko‘radi va uning hujjatlarini rasmiylashtiradi.",
+   "asos": "Konstitutsiya 100-modda 5-qism 7-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-12",
+   "tur": "test",
+   "q": "Senat rad etgan qonun bo‘yicha kelishuv komissiyasi tuzildi. Komissiya ishiga kim rahbarlik qiladi?",
+   "o": [
+    "Qonunchilik palatasi Spikeri shaxsan",
+    "Senat Raisi tayinlagan komissiya raisi",
+    "Komissiya a’zolarining eng keksasi",
+    "Har bir palata a’zolari saylagan hamraislar"
+   ],
+   "c": 3,
+   "e": "Komissiyaning har bir palatadan ko‘rsatilgan a’zolari o‘z tarkibidan ko‘pchilik ovoz bilan rahbar saylaydi; xulosani ikkala rahbar imzolaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 30-modda 2-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 16-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-13",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi 2027-yil uchun tashqi qarz jalb etish rejasini tayyorladi. Davlat qarzining eng yuqori miqdorini qaysi organ belgilaydi?",
+   "o": [
+    "Oliy Majlis palatalari birgalikda",
+    "Vazirlar Mahkamasi qarori bilan",
+    "Senat o‘z mutlaq vakolati doirasida",
+    "Markaziy bank boshqaruvi qarori bilan"
+   ],
+   "c": 0,
+   "e": "Davlat qarzi chegarasini belgilash ijro organiga emas, parlamentning har ikki palatasiga tegishli masala.",
+   "asos": "Konstitutsiya 93-modda 1-qism 10-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-14",
+   "tur": "tf",
+   "q": "Palatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval Senatda ko‘rib chiqiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday masalalar qoida tariqasida avval Qonunchilik palatasida, so‘ngra Senatda ko‘rib chiqiladi.",
+   "asos": "Konstitutsiya 93-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-15",
+   "tur": "test",
+   "q": "Qonunchilik palatasida o‘zini o‘zi tarqatib yuborish masalasi ovozga qo‘yildi va uni 104 deputat yoqladi. Qaror va uning oqibati qanday?",
+   "o": [
+    "Qaror qabul qilindi, yangi saylov 3 oy mobaynida o‘tkaziladi",
+    "Qaror qabul qilindi, yangi saylov 2 oy ichida o‘tkaziladi",
+    "Qaror qabul qilinmadi, kamida 113 deputat ovozi kerak",
+    "Qaror qabul qilindi, uni Prezident 1 oyda tasdiqlaydi"
+   ],
+   "c": 1,
+   "e": "O‘zini tarqatish uchun kamida 100 ovoz kerak; Prezident qarori bilan tarqatilgandagi saylov muddati bundan uzunroq.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 34-modda 3-qism, 4-qism; Konstitutsiya 94-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-16",
+   "tur": "sl",
+   "q": "Senat o‘zini o‘zi tarqatib yuborgan taqdirda uning yangi tarkibi necha oy ichida shakllantiriladi?",
+   "v": 1,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Prezident qarori bilan tarqatilgan holatdan farqli o‘laroq, o‘zini o‘zi tarqatganda yangi tarkib qisqaroq muddatda tuziladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 29-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-17",
+   "tur": "test",
+   "q": "Qonunchilik palatasining sessiyalari, qoida tariqasida, qaysi davrda o‘tkaziladi?",
+   "o": [
+    "Sentabrdan kelgusi yilning iyunigacha",
+    "Yanvardan joriy yilning dekabrigacha",
+    "Oktabrdan kelgusi yilning mayigacha",
+    "Martdan joriy yilning noyabrigacha"
+   ],
+   "c": 0,
+   "e": "Sessiya sentabrning birinchi ish kunidan boshlanib, kelgusi yil iyun oyining oxirgi ish kunida tugaydi.",
+   "asos": "Konstitutsiya 96-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-18",
+   "tur": "test",
+   "q": "Saylovdan keyin Qonunchilik palatasining birinchi majlisini kim ochadi?",
+   "o": [
+    "Yoshi eng katta bo‘lgan deputat",
+    "Avvalgi chaqiriqdagi palata Spikeri",
+    "Oliy Majlis Senatining Raisi",
+    "Markaziy saylov komissiyasi Raisi"
+   ],
+   "c": 3,
+   "e": "Birinchi majlis saylovdan so‘ng 2 oydan kechiktirmay chaqiriladi va Spiker saylanguniga qadar saylov organi rahbari tomonidan ochiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 3-qism, 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-19",
+   "tur": "test",
+   "q": "Qonunchilik palatasi majlisida 74 deputat ishtirok etmoqda. Majlis qonun qabul qilishga vakolatlimi?",
+   "o": [
+    "Vakolatli emas: deputatlarning yarmidan ko‘pi kerak",
+    "Vakolatli: deputatlarning 1/3 qismidan ko‘pi yetarli",
+    "Vakolatli emas: deputatlarning 2/3 qismi kerak",
+    "Vakolatli: kvorumni Spiker o‘z qarori bilan belgilaydi"
+   ],
+   "c": 0,
+   "e": "Kvorum deputatlarning umumiy soniga nisbatan hisoblanadi va majlisda qatnashayotganlar soni bu talabga yetmaydi.",
+   "asos": "Konstitutsiya 96-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-20",
+   "tur": "test",
+   "q": "Qonunchilik palatasi majlisida 115 deputat ishtirok etdi, qonun loyihasini 72 deputat yoqladi. Qonun qabul qilindimi?",
+   "o": [
+    "Ha, majlisda hozir bo‘lganlarning ko‘pchiligi yoqladi",
+    "Ha, deputatlarning 1/3 qismidan ko‘prog‘i yoqladi",
+    "Yo‘q, deputatlar umumiy sonining ko‘pchiligi kerak",
+    "Yo‘q, deputatlar umumiy sonining 2/3 qismi kerak"
+   ],
+   "c": 2,
+   "e": "Ovozlar majlisda hozir bo‘lganlarga emas, palata tarkibiga nisbatan hisoblanadi, shuning uchun kamida 76 ovoz zarur edi.",
+   "asos": "Konstitutsiya 97-modda 2-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 29-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-21",
+   "tur": "tf",
+   "q": "Qonunchilik palatasida ovoz berishning shakli va usuli to‘g‘risidagi qaror majlisda hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan ochiq ovoz berish orqali qabul qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ovoz berish ochiq yoki yashirin bo‘lishi mumkin, uning shaklini palata majlisning o‘zida hal qiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 29-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-22",
+   "tur": "test",
+   "q": "Palatalarning qo‘shma majlisida 95 deputat va 50 senator ishtirok etmoqda. Qo‘shma majlis vakolatlimi?",
+   "o": [
+    "Vakolatli: jami ishtirokchilar yarmidan ko‘p",
+    "Vakolatsiz: senatorlar 2/3 qismdan kam",
+    "Vakolatsiz: deputatlar 2/3 qismdan kam",
+    "Vakolatli: har ikki palatada kvorum bor"
+   ],
+   "c": 2,
+   "e": "Qo‘shma majlis kvorumi har bir palata uchun alohida hisoblanadi: senatorlar yetarli, ammo deputatlar kamida 100 nafar bo‘lishi kerak edi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 11-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-23",
+   "tur": "test",
+   "q": "Xorijiy davlat Prezidenti rasmiy tashrif chog‘ida Oliy Majlis oldida nutq so‘zlamoqchi. Bu qanday shaklda o‘tkaziladi?",
+   "o": [
+    "Qonunchilik palatasining majlisida",
+    "Senatning navbatdan tashqari majlisida",
+    "Palatalar Kengashlarining yig‘ilishida",
+    "Palatalarning qo‘shma majlisida"
+   ],
+   "c": 3,
+   "e": "Palatalar odatda alohida majlis o‘tkazadi, ammo Prezident qasamyodi, uning nutqi va chet davlatlar rahbarlarining nutqi bundan istisno.",
+   "asos": "Konstitutsiya 96-modda 9-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-24",
+   "tur": "tr",
+   "q": "Qonunning yuridik kuchga kirish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qonunchilik palatasi qonunni qabul qiladi",
+    "Qonun Senatga yuboriladi",
+    "Senat qonunni ma’qullaydi",
+    "Qonun Prezidentga yuboriladi",
+    "Prezident qonunni imzolaydi",
+    "Qonun rasmiy manbalarda e’lon qilinadi"
+   ],
+   "e": "Qonun bir palatada qabul qilinib, ikkinchisida ma’qullanadi, so‘ngra davlat rahbari imzolaganidan va rasmiy e’londan keyin kuchga kiradi.",
+   "asos": "Konstitutsiya 99-modda 1-qism, 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-25",
+   "tur": "tr",
+   "q": "Qonunchilik palatasida qonun loyihasi bilan ishlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Tashabbus subyekti loyihani palataga kiritadi",
+    "Spiker mas’ul qo‘mitani belgilab, loyihani fraksiyalarga ham topshiradi",
+    "Mas’ul qo‘mita fraksiyalar fikrini to‘plab, xulosa beradi",
+    "Palata Kengashi loyihani ko‘rib chiqishga qabul qiladi",
+    "Loyiha birinchi o‘qishda ko‘rib chiqiladi",
+    "Loyiha ikkinchi o‘qishda ko‘rib chiqiladi"
+   ],
+   "e": "Loyiha avval qo‘mita va fraksiyalarda dastlabki tarzda o‘rganiladi, Kengash qaroridan so‘nggina palata majlisida o‘qishlar boshlanadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 12-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 13-modda 1-qism, 3-qism, 4-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 15-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-26",
+   "tur": "test",
+   "q": "Oliy sud soliq stavkalarini o‘zgartirishga oid qonun loyihasini Qonunchilik palatasiga kiritdi. Palata Kengashi qanday yo‘l tutadi?",
+   "o": [
+    "Loyihani birinchi o‘qishga kiritadi",
+    "Loyihani kiritgan subyektga qaytaradi",
+    "Loyihani Senat xulosasiga yuboradi",
+    "Bosh prokuror qo‘llasa, ko‘rib chiqadi"
+   ],
+   "c": 1,
+   "e": "Oliy sudning qonunchilik tashabbusi uning vakolatiga kiruvchi masalalar bilan cheklangan; boshqa masaladagi loyiha ko‘rib chiqishga qabul qilinmaydi.",
+   "asos": "Konstitutsiya 98-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 13-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-27",
+   "tur": "test",
+   "q": "Senator Tojiyev Doniyor tadbirkorlikka oid yangi qonun qabul qilish g‘oyasini ilgari surdi va Senat uni qo‘llab-quvvatladi. Senat bu g‘oyani qanday shaklda Qonunchilik palatasiga yo‘llaydi?",
+   "o": [
+    "Qonun loyihasi sifatida kiritadi",
+    "Qonunni o‘zi qabul qilib, ma’qullaydi",
+    "Prezident orqali farmon loyihasi qiladi",
+    "Qonunchilik taklifi sifatida kiritadi"
+   ],
+   "c": 3,
+   "e": "Senat qonunchilik tashabbusi huquqi subyektlari qatoriga kirmaydi, lekin o‘z g‘oyasini qonunchilik tashabbusi tartibida palataga kirita oladi.",
+   "asos": "Konstitutsiya 98-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 28-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-28",
+   "tur": "test",
+   "q": "Deputatlar guruhi pensiyalarni oshirishni nazarda tutuvchi, qo‘shimcha budjet xarajatlarini talab qiladigan qonun loyihasini tayyorladi. Loyiha kiritilganda unga nima ilova qilinishi shart?",
+   "o": [
+    "Hisob palatasining auditorlik hisoboti",
+    "Senat Budjet qo‘mitasining roziligi",
+    "Vazirlar Mahkamasining xulosasi",
+    "Moliya vazirligining axborot xati"
+   ],
+   "c": 2,
+   "e": "Davlat xarajatlarini ko‘paytiradigan yoki daromadlarini kamaytiradigan loyihalar hukumatning fikrisiz kiritilmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 27-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 12-modda 2-qism 5-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-29",
+   "tur": "test",
+   "q": "Qonun loyihasini kiritgan deputatlar guruhi loyiha matniga o‘zgartirish kiritmoqchi. U bunga qaysi bosqichgacha haqli?",
+   "o": [
+    "Loyiha ikkinchi o‘qishda qabul qilinguniga qadar",
+    "Loyiha Senatga yuborilguniga qadar istalgan payt",
+    "Loyiha mas’ul qo‘mitaga topshirilguniga qadar",
+    "Loyiha birinchi o‘qishda qabul qilinguniga qadar"
+   ],
+   "c": 3,
+   "e": "Shu bosqichgacha tashabbus subyekti matnni o‘zgartirishi yoki loyihani butunlay chaqirib olishi ham mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 12-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-30",
+   "tur": "yoz",
+   "q": "Birinchi o‘qishda qonun loyihasini qabul qilish zarurati bilan birga uning asosiy g‘oyasi muhokama qilinadi. Reglamentda loyihaning bu asosiy g‘oyasi qanday ataladi? (bitta so‘z)",
+   "w": "konsepsiya",
+   "len": 10,
+   "e": "Birinchi o‘qishda loyihaning Konstitutsiya va qonunlarga muvofiqligi hamda uni amalga oshirish xarajatlari ham ko‘rib chiqiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 15-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-31",
+   "tur": "test",
+   "q": "Qonun loyihasi Qonunchilik palatasida uchinchi o‘qishda qanday ko‘rib chiqiladi?",
+   "o": [
+    "Muhokama qilinmasdan to‘laligicha ovozga qo‘yiladi",
+    "Har bir modda bo‘yicha alohida ovozga qo‘yiladi",
+    "Tuzatishlar qayta muhokama qilinib, ovozga qo‘yiladi",
+    "Fraksiyalar xulosasi asosida qo‘mitada ma’qullanadi"
+   ],
+   "c": 0,
+   "e": "Oxirgi o‘qish yakuniy ovoz berish bosqichi bo‘lib, matn ustida bahs yuritilmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 15-modda 17-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-32",
+   "tur": "sl",
+   "q": "Qonunchilik palatasi qabul qilgan qonun qabul qilingan kundan e’tiboran necha kundan kechiktirmay Senatga yuboriladi?",
+   "v": 10,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Bu muddat qonun matnini rasmiylashtirib, ikkinchi palataga yetkazish uchun belgilangan.",
+   "asos": "Konstitutsiya 99-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-33",
+   "tur": "test",
+   "q": "Qonunchilik palatasi qonunni 5-martda Senatga yubordi. Senat 10-maygacha qonunni ko‘rib chiqmadi va hech qanday qaror qabul qilmadi. Qonunning taqdiri qanday hal bo‘ladi?",
+   "o": [
+    "Qonun rad etilgan hisoblanib, palataga qaytadi",
+    "Kelishuv komissiyasi tuzilishi majburiy bo‘ladi",
+    "Senatga ko‘rib chiqish uchun yana 30 kun beriladi",
+    "Qonun imzolash uchun Prezidentga yuboriladi"
+   ],
+   "c": 3,
+   "e": "Senatga berilgan 60 kunlik muddat 4-mayda tugagan; sukut qonunni rad etish sifatida baholanmaydi.",
+   "asos": "Konstitutsiya 99-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-34",
+   "tur": "test",
+   "q": "Senat qonunni rad etdi. Spiker Qosimov Farrux qonunni palatada qayta ovozga qo‘ydi va uni 104 deputat yoqladi. Qonun endi qayerga yuboriladi?",
+   "o": [
+    "Qayta ko‘rib chiqish uchun yana Senatga",
+    "Xulosa olish uchun Konstitutsiyaviy sudga",
+    "Ma’qullash uchun palatalar qo‘shma majlisiga",
+    "Imzolash va e’lon qilish uchun Prezidentga"
+   ],
+   "c": 3,
+   "e": "Rad etilgan qonunni palata kamida 100 ovoz bilan qayta ma’qullasa, u Oliy Majlis tomonidan qabul qilingan hisoblanadi.",
+   "asos": "Konstitutsiya 99-modda 6-qism, 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-35",
+   "tur": "test",
+   "q": "Senat rad etgan qonun bo‘yicha kelishuv komissiyasi tuzilmoqda. Qonunchilik palatasi 8 deputat, Senat esa 4 senator ko‘rsatmoqchi. Bu qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: tarkib palatalar soniga mutanosib bo‘ladi",
+    "Noto‘g‘ri: komissiya palatalardan teng sonda tuziladi",
+    "To‘g‘ri: komissiya tarkibini Spiker belgilaydi",
+    "Noto‘g‘ri: komissiyaga senatorlar ko‘proq kiradi"
+   ],
+   "c": 1,
+   "e": "Palatalar o‘rtasidagi kelishmovchilikni bartaraf etuvchi organda biror palata ustunlikka ega bo‘lmasligi kerak.",
+   "asos": "Konstitutsiya 99-modda 8-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 30-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-36",
+   "tur": "test",
+   "q": "Kelishuv komissiyasi majlisida komissiyaga kirgan barcha deputatlar va senator a’zolarning 1/3 qismi taklifni yoqladi. Taklif qabul qilinganmi?",
+   "o": [
+    "Ha, komissiya a’zolari umumiy sonining yarmidan ko‘pi yoqladi",
+    "Yo‘q, har bir palata a’zolarining ko‘pchiligi alohida yoqlashi kerak",
+    "Ha, deputatlar ovozi hal qiluvchi ahamiyatga ega",
+    "Yo‘q, komissiya qarori bir ovozdan qabul qilinadi"
+   ],
+   "c": 1,
+   "e": "Komissiyada deputatlar va senatorlar alohida-alohida ovoz beradi, shuning uchun umumiy ko‘pchilik yetarli emas.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 16-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-37",
+   "tur": "test",
+   "q": "Prezident qonunni e’tirozlari bilan qaytardi. Qonunchilik palatasi va Senat qonunni avvalgi tahririda 2/3 ko‘pchilik ovozi bilan qayta ma’qulladi. Prezident qanday harakat qiladi?",
+   "o": [
+    "Qonunni yana bir marta qaytarishga haqli",
+    "14 kun ichida qonunni imzolab, e’lon qiladi",
+    "Qonunni Konstitutsiyaviy sudga yuborishi shart",
+    "Qonunni 1 oy ichida qayta ko‘rib chiqadi"
+   ],
+   "c": 1,
+   "e": "Palatalar e’tirozni malakali ko‘pchilik bilan yengib o‘tsa, davlat rahbari qonunni imzolashga majbur.",
+   "asos": "Konstitutsiya 99-modda 9-qism, 10-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-38",
+   "tur": "tf",
+   "q": "Prezident unga yuborilgan qonunni 30 kun ichida imzolaydi va e’lon qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Prezidentga qonunni ko‘rib chiqish uchun bundan 2 baravar uzoq muddat berilgan.",
+   "asos": "Konstitutsiya 99-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-39",
+   "tur": "test",
+   "q": "Senat majlisida 60 senator ishtirok etdi va konstitutsiyaviy qonunni 40 senator yoqladi (Senat tarkibi 65 nafar). Qonun ma’qullandimi?",
+   "o": [
+    "Yo‘q, kamida 44 senator yoqlashi kerak edi",
+    "Ha, hozir bo‘lganlarning 2/3 qismi yoqladi",
+    "Ha, senatorlar umumiy sonining ko‘pchiligi yoqladi",
+    "Yo‘q, kamida 49 senator yoqlashi kerak edi"
+   ],
+   "c": 0,
+   "e": "Konstitutsiyaviy qonun senatorlar umumiy sonining kamida 2/3 qismi ovozi bilan ma’qullanadi; 65 nafarning 2/3 qismi 43 dan ortiq.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 23-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-40",
+   "tur": "sl",
+   "q": "Qonunchilik palatasida fraksiya tuzish uchun kamida necha nafar deputat kerak?",
+   "v": 5,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Fraksiya siyosiy partiyadan ko‘rsatilgan deputatlarning ro‘yxatdan o‘tkazilgan birlashmasi bo‘lib, uni tuzish uchun minimal son belgilangan.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 24-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-41",
+   "tur": "tf",
+   "q": "Partiyadan ko‘rsatilib saylangan deputat Sharipov Nodirbek o‘z fraksiyasidan chiqib, boshqa partiya fraksiyasiga a’zo bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Deputat bir fraksiya a’zosi bo‘ladi va bu o‘zini ko‘rsatgan partiyaning fraksiyasi bo‘lishi shart.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 23-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-42",
+   "tur": "test",
+   "q": "Saylovdan so‘ng «Yangi yo‘l» partiyasi fraksiyasi o‘zini parlamentdagi muxolifat deb e’lon qildi. Qo‘mitalar rahbariyatini shakllantirishda bu fraksiyaga qaysi lavozimlar ajratiladi?",
+   "o": [
+    "2 nafar qo‘mita raisi va 1 nafar rais o‘rinbosari",
+    "1 nafar qo‘mita raisi va 1 nafar rais o‘rinbosari",
+    "1 nafar qo‘mita raisi va 2 nafar rais o‘rinbosari",
+    "2 nafar qo‘mita raisi va 2 nafar rais o‘rinbosari"
+   ],
+   "c": 2,
+   "e": "Bu lavozimlar muxolifat uchun kafolatli tarzda ajratiladi va ko‘pchilik ularni boshqa fraksiyaga bera olmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 17-modda 2-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 25-1-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-43",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Spikeri etib saylangan Yusupov Sardor fraksiya va qo‘mita a’zoligini saqlab qolmoqchi. Qonunga ko‘ra qanday holat yuzaga keladi?",
+   "o": [
+    "Fraksiyaga ham, qo‘mitaga ham a’zo bo‘la olmaydi",
+    "Fraksiyada qoladi, qo‘mitaga a’zo bo‘la olmaydi",
+    "Qo‘mitada qoladi, fraksiyaga a’zo bo‘la olmaydi",
+    "Fraksiya va qo‘mita a’zoligi to‘liq saqlanadi"
+   ],
+   "c": 0,
+   "e": "Spiker vazifasini bajarish davrida partiyaga a’zoligini to‘xtatib turadi; u qo‘mitalar faoliyatini muvofiqlashtiradi, lekin ularning tarkibiga kirmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 13-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-44",
+   "tur": "tf",
+   "q": "Ayni bir shaxs Qonunchilik palatasi Spikeri lavozimini surunkasiga 3 muddat egallashi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Spiker lavozimini surunkasiga egallash muddatlar soni bilan cheklangan va bu chegara bundan kam.",
+   "asos": "Konstitutsiya 100-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-45",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Spikerini muddatidan ilgari chaqirib olish masalasi yashirin ovozga qo‘yildi va uni 100 deputat yoqladi. Qaror qabul qilindimi?",
+   "o": [
+    "Ha, deputatlarning 2/3 qismi yoqladi",
+    "Ha, umumiy son ko‘pchiligi yetarli",
+    "Yo‘q, kamida 101 deputat ovozi zarur",
+    "Yo‘q, kamida 113 deputat ovozi zarur"
+   ],
+   "c": 2,
+   "e": "Chaqirib olish uchun deputatlar umumiy sonining 2/3 qismidan ko‘prog‘i talab etiladi; aynan 2/3 qism yetarli emas.",
+   "asos": "Konstitutsiya 100-modda 4-qism; «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 13-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-46",
+   "tur": "test",
+   "q": "Senatning yangi tarkibi Senat Raisini saylamoqchi. Senator Ismoilov Rustam o‘z nomzodini o‘zi ko‘rsatdi. Bu qanday baholanadi?",
+   "o": [
+    "Senatorlar o‘z nomzodini ko‘rsatishga haqli",
+    "Nomzodni Senat Kengashi ko‘rsatadi",
+    "Rais Prezident taqdimiga binoan saylanadi",
+    "Nomzodni Qonunchilik palatasi Spikeri beradi"
+   ],
+   "c": 2,
+   "e": "Senat Raisi yashirin ovoz bilan senatorlar umumiy sonining ko‘pchiligi tomonidan saylanadi, ammo nomzod tashqaridan taqdim etiladi.",
+   "asos": "Konstitutsiya 101-modda 1-qism; Konstitutsiya 109-modda 1-qism 8-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-47",
+   "tur": "sl",
+   "q": "Reglamentga ko‘ra Qonunchilik palatasi qo‘mitalarining umumiy soni, qoida tariqasida, nechtadan oshmasligi kerak?",
+   "v": 11,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Qo‘mitalar palata vakolati muddatiga deputatlar orasidan rais, uning o‘rinbosari va a’zolardan iborat tarkibda tuziladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 7-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-48",
+   "tur": "test",
+   "q": "10 a’zodan iborat qo‘mitaning majlisida 5 nafar a’zo hozir bo‘ldi. Majlis vakolatlimi?",
+   "o": [
+    "Vakolatsiz: a’zolarning yarmidan ko‘pi kerak",
+    "Vakolatsiz: a’zolarning 2/3 qismi kerak",
+    "Vakolatli: a’zolarning kamida yarmi hozir",
+    "Vakolatli: qo‘mita uchun kvorum talab etilmaydi"
+   ],
+   "c": 2,
+   "e": "Qo‘mita majlisi uchun palata majlisidan farqli kvorum qoidasi belgilangan.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 20-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-49",
+   "tur": "test",
+   "q": "Deputat Qodirova Nilufar Agrar va suv xo‘jaligi masalalari qo‘mitasi a’zosi emas, lekin uning majlisida ishtirok etib, fikr bildirmoqchi. Uning maqomi qanday?",
+   "o": [
+    "Hal qiluvchi ovoz huquqi bilan ishtirok etadi",
+    "Maslahat ovozi huquqi bilan ishtirok etadi",
+    "Qo‘mita raisining ruxsatisiz ishtirok eta olmaydi",
+    "Kuzatuvchi sifatida so‘zga chiqmasdan qatnashadi"
+   ],
+   "c": 1,
+   "e": "Qo‘mita a’zolari teng huquqlarga ega, a’zo bo‘lmagan deputat esa ovoz berishda qatnashmaydi, ammo fikr bildira oladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 17-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-50",
+   "tur": "test",
+   "q": "Farg‘ona viloyatidan saylangan senatorlar Senatda o‘z hududi manfaatlarini himoya qilish uchun alohida guruh tuzmoqchi. Bu mumkinmi?",
+   "o": [
+    "Mumkin: senatorlar guruhi Senat Kengashida qayd etiladi",
+    "Mumkin, agar guruhga kamida 1/3 senator kirsa",
+    "Mumkin emas: hududiy asosda guruh tuzish taqiqlangan",
+    "Mumkin emas: guruhni siyosiy partiya tuzishi kerak"
+   ],
+   "c": 2,
+   "e": "Senatda partiyaviy fraksiyalar bo‘lmaydi va senatorlar hududiy, siyosiy yoki boshqa belgi bo‘yicha birlashmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-51",
+   "tur": "sl",
+   "q": "Senatda doimiy asosda ishlovchi senatorlarning soni ko‘pi bilan necha nafargacha bo‘lishi mumkin?",
+   "v": 25,
+   "mn": 1,
+   "mx": 65,
+   "tol": 0,
+   "e": "Senatorlar Senatda doimiy asosda ham, o‘z asosiy ishidan ajralmagan holda ham ishlashi mumkin.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-52",
+   "tur": "yoz",
+   "q": "Qonunchilik palatasi, uning organlari va deputatlar faoliyatining tashkiliy, axborot, moddiy-texnika ta’minotini amalga oshiruvchi, yuridik shaxs hisoblangan ishchi organ qanday ataladi? (bitta so‘z)",
+   "w": "devon",
+   "len": 5,
+   "e": "Bu organ tuzilmasi va shtatlarini Spiker tasdiqlaydi, xodimlarining mehnat munosabatlari palata vakolati muddatiga bog‘liq emas.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 36-modda 1-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-53",
+   "tur": "yoz",
+   "q": "Saylangan deputat va senatorga Markaziy saylov komissiyasi guvohnoma bilan birga yana qanday belgini beradi: «ko‘krak ___»? (bitta so‘z)",
+   "w": "nishoni",
+   "len": 7,
+   "e": "Bu hujjat va belgidan deputat, senator o‘z vakolatlari muddati mobaynida foydalanadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 5-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-54",
+   "tur": "test",
+   "q": "Qonunchilik palatasi deputati Karimova Malika universitetda haq evaziga dars berishni va xususiy firmada haq evaziga maslahatchi bo‘lishni rejalashtirmoqda. Qaysi faoliyatga ruxsat etiladi?",
+   "o": [
+    "Maslahatchilik mumkin, dars berish mumkin emas",
+    "Ikkala faoliyat ham ruxsat etiladi",
+    "Dars berish mumkin, maslahatchilik mumkin emas",
+    "Ikkala faoliyat ham ruxsat etilmaydi"
+   ],
+   "c": 2,
+   "e": "Deputatlar ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan ish bilan shug‘ullana olmaydi.",
+   "asos": "Konstitutsiya 104-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-55",
+   "tur": "test",
+   "q": "Senatda doimiy asosda ishlamaydigan senator Abdurahmonov Shavkat davlat korxonasi direktori lavozimida ishlashni davom ettirmoqda. Bu qonuniymi?",
+   "o": [
+    "Noqonuniy: senatorlar haq to‘lanadigan ishda ishlay olmaydi",
+    "Qonuniy: cheklov doimiy asosda ishlovchi senatorlarga tegishli",
+    "Qonuniy, agar Senat Kengashi bunga ruxsat bergan bo‘lsa",
+    "Noqonuniy: davlat korxonasida ishlash senatorga man etilgan"
+   ],
+   "c": 1,
+   "e": "Haq to‘lanadigan faoliyatga oid taqiq deputatlarga va Senatda doimiy ishlovchi a’zolarga qaratilgan.",
+   "asos": "Konstitutsiya 104-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-56",
+   "tur": "test",
+   "q": "Partiyadan ko‘rsatilib saylangan deputat Rahimov Jasur o‘z ixtiyori bilan partiya a’zoligidan chiqdi. Uning deputatlik vakolatiga bu qanday ta’sir qiladi?",
+   "o": [
+    "Vakolat saqlanadi, u mustaqil deputatga aylanadi",
+    "Deputatlik vakolati muddatidan ilgari tugatiladi",
+    "Vakolat keyingi sessiyagacha to‘xtatib turiladi",
+    "Vakolat saqlanadi, fraksiya a’zoligi to‘xtaydi"
+   ],
+   "c": 1,
+   "e": "Partiya ro‘yxati bilan saylangan deputatning mandati partiyaga a’zolik bilan bog‘liq.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-57",
+   "tur": "sl",
+   "q": "Deputat 1 kalendar yil ichida palata, fraksiya yoki o‘zi saylangan qo‘mita faoliyatida kamida necha ish kuni uzrli sababsiz ishtirok etmasa, vakolati palata qarori bilan muddatidan ilgari tugatiladi?",
+   "v": 30,
+   "mn": 5,
+   "mx": 60,
+   "tol": 0,
+   "e": "Bunday holatda vakolatni tugatish to‘g‘risidagi masala tegishli palata qarori bilan hal etiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 2-qism, 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-58",
+   "tur": "test",
+   "q": "Deputat Mirzayev Asilbek 1 oy davomida palata majlislarida 3 marta uzrli sababsiz qatnashmadi. Bu uning ish haqiga qanday ta’sir qiladi?",
+   "o": [
+    "Ish haqidan ushlanmaydi, unga ogohlantirish beriladi",
+    "1 oylik ish haqining 1/4 qismi ushlab qolinadi",
+    "Ish haqi o‘rniga vakolati muddatidan ilgari tugaydi",
+    "3 kunlik ish haqi uning roziligisiz ushlab qolinadi"
+   ],
+   "c": 3,
+   "e": "Har bir qatnashilmagan holat uchun alohida chora qo‘llaniladi, uning roziligi talab qilinmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 11-1-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-59",
+   "tur": "test",
+   "q": "Sobiq deputat Xolmurodov Elyor vakolati tugaganidan 2 yil o‘tib, deputatlik davrida palatada ovoz berish chog‘ida haqorat qilmasdan bildirgan fikri uchun javobgarlikka tortilishi mumkinmi?",
+   "o": [
+    "Ha, daxlsizlik vakolat muddati tugashi bilan bekor bo‘ladi",
+    "Ha, agar palata Bosh prokurorga rozilik bergan bo‘lsa",
+    "Yo‘q, bu fikr uchun vakolat tugaganidan keyin ham javobgar emas",
+    "Yo‘q, agar fikr yopiq majlisda bildirilgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Vakolatni amalga oshirish bilan bog‘liq fikr va harakatlar uchun himoya muddatsiz, haqorat va tuhmat holatlari bundan istisno.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 13-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-60",
+   "tur": "test",
+   "q": "Senator Mahmudov Akbarga nisbatan Senat majlislari oralig‘idagi davrda uni jinoiy javobgarlikka tortishga rozilik so‘ralmoqda. Bu davrda rozilikni kim beradi?",
+   "o": [
+    "Senat Raisi yakka o‘zi rozilik beradi",
+    "Rozilik keyingi Senat majlisigacha kutiladi",
+    "Senat Kengashi rozilik beradi",
+    "Bosh prokuror o‘zi mustaqil qaror qiladi"
+   ],
+   "c": 2,
+   "e": "Senat majlislari doimiy o‘tkazilmaganligi sababli majlislar oralig‘ida bu masalani palataning maxsus organi hal qiladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 6-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 14-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-61",
+   "tur": "test",
+   "q": "Bosh prokuror deputat Saidova Shahnozani jinoiy javobgarlikka tortishga rozilik so‘rab taqdimnoma kiritdi, palata rozilik berishni rad etdi. Ish bo‘yicha qanday oqibat yuzaga keladi?",
+   "o": [
+    "Ish vakolat tugaguncha to‘xtatib turiladi",
+    "Bosh prokuror 1 oydan keyin qayta so‘raydi",
+    "Unga nisbatan jinoyat ishi tugatiladi",
+    "Ish ma’muriy javobgarlik tartibida davom etadi"
+   ],
+   "c": 2,
+   "e": "Palataning rad javobi ish yuritishni istisno etuvchi holat hisoblanadi va keyinchalik ish qayta tiklanmaydi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 14-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-62",
+   "tur": "tf",
+   "q": "Deputatni daxlsizlik huquqidan mahrum etishga rozilik berish masalasi Qonunchilik palatasida ochiq ovoz berish orqali hal qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu masala bo‘yicha ovoz berish deputatlarning ovoz sirini ta’minlaydigan shaklda o‘tkaziladi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 30-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-63",
+   "tur": "test",
+   "q": "Deputat Ergasheva Mohira saylovchisining iltimosiga ko‘ra Bosh prokurorga tergov qilinayotgan muayyan jinoyat ishi yuzasidan deputat so‘rovi yubordi. Bu qanday baholanadi?",
+   "o": [
+    "Mumkin: deputat saylovchilar manfaatini himoya qiladi",
+    "Mumkin, agar so‘rovni fraksiya qo‘llab-quvvatlasa",
+    "Yo‘l qo‘yilmaydi: deputat so‘rovni Senat orqali yuboradi",
+    "Yo‘l qo‘yilmaydi: so‘rov muayyan ishga taalluqli bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Bu cheklov sud va tergov organlarining mustaqilligini ta’minlashga qaratilgan.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 10-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-64",
+   "tur": "sl",
+   "q": "Mansabdor shaxs deputat so‘roviga, agar boshqa muddat belgilanmagan bo‘lsa, so‘rov olingan kundan e’tiboran necha kundan kechiktirmay yozma javob yuborishi kerak?",
+   "v": 10,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Deputat so‘rovi saylovchilar huquqlarini ta’minlash bilan bog‘liq masalalar yuzasidan yuboriladi va unga yozma javob berish majburiy.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 10-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-65",
+   "tur": "test",
+   "q": "Turli fraksiyalarga mansub 25 nafar deputat birgalikda Qonunchilik palatasiga parlament so‘rovi yuborish taklifini kiritdi. Taklif ko‘rib chiqilishi uchun bu yetarlimi?",
+   "o": [
+    "Yetarli emas: kamida 30 deputat taklif kiritishi kerak",
+    "Yetarli: istalgan deputatlar guruhi taklif kirita oladi",
+    "Yetarli: deputatlarning 1/6 qismi taklif kiritgan",
+    "Yetarli emas: kamida 50 deputat taklif kiritishi kerak"
+   ],
+   "c": 0,
+   "e": "Qo‘mita yoki fraksiya bo‘lmagan deputatlar guruhi uchun palata tarkibining 1/5 qismi talab qilinadi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 14-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-66",
+   "tur": "tf",
+   "q": "Qonunchilik palatasining parlament so‘rovi yuborish to‘g‘risidagi qarori majlisda hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan qabul qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu qaror uchun ovozlar majlisda qatnashganlarga emas, palata deputatlarining umumiy soniga nisbatan hisoblanadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Reglamenti to‘g‘risida»gi Qonun 32-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-67",
+   "tur": "test",
+   "q": "Qonunchilik palatasi navbatdagi davr uchun «hukumat soati» o‘tkazish jadvalini tuzmoqda. Jadval qanday tartibda belgilanadi?",
+   "o": [
+    "Spiker o‘z farmoyishi bilan yakka tartibda belgilaydi",
+    "Vazirlar Mahkamasining qarori bilan belgilanadi",
+    "Palata Kengashi Bosh vazir bilan kelishib belgilaydi",
+    "Palata majlisida fraksiyalar ovozi bilan belgilanadi"
+   ],
+   "c": 2,
+   "e": "Hukumat a’zolari qatnashadigan tadbir jadvali palata va hukumat o‘rtasidagi kelishuvga asoslanadi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 10-1-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-68",
+   "tur": "test",
+   "q": "Jizzax viloyati hokimi Xudoyqulov Bekzodning hududni rivojlantirish masalalari yuzasidan hisobotini eshitish rejalashtirilmoqda. Bunday hisobot qayerda eshitiladi?",
+   "o": [
+    "Senat hokimning hisobotini eshitadi",
+    "Qonunchilik palatasi hisobotni eshitadi",
+    "Palatalarning qo‘shma majlisida eshitiladi",
+    "Vazirlar Mahkamasi majlisida eshitiladi"
+   ],
+   "c": 0,
+   "e": "Hokimlar hisobotini eshitish masalasi hududiy vakillik palatasining qo‘mitalari tashabbusiga ko‘ra ko‘riladi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 10-2-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-69",
+   "tur": "test",
+   "q": "Korrupsiyaga qarshi kurashish to‘g‘risidagi har yilgi milliy ma’ruzani Oliy Majlis palatalariga kim taqdim etadi?",
+   "o": [
+    "Bosh prokuror yoki uning birinchi o‘rinbosari",
+    "Hisob palatasining raisi va auditorlari",
+    "Vazirlar Mahkamasi nomidan Bosh vazir",
+    "Korrupsiyaga qarshi kurashish agentligi direktori"
+   ],
+   "c": 3,
+   "e": "Ma’ruzani tayyorlagan idora rahbari uni taqdim etadi, palatalar esa eshitish yakunlari bo‘yicha qarorlar qabul qiladi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 8-2-modda 1-qism; Konstitutsiya 93-modda 1-qism 19-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-70",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi Prezident Murojaatnomasidan kelib chiqadigan davlat dasturi bajarilishining borishi to‘g‘risida Qonunchilik palatasiga qanday davriylikda hisobot beradi?",
+   "o": [
+    "Har yarim yilda",
+    "Har chorakda",
+    "Har yil yakunida",
+    "Har 2 yilda"
+   ],
+   "c": 0,
+   "e": "Hisobotni Bosh vazir hukumat a’zolari bilan birgalikda taqdim etadi, uni fraksiyalar va qo‘mitalar dastlabki tarzda ko‘rib chiqadi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 8-1-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-71",
+   "tur": "test",
+   "q": "Parlament tekshiruvi qanday hujjat asosida o‘tkaziladi?",
+   "o": [
+    "Qonunchilik palatasining qarori asosida",
+    "Palatalarning qo‘shma qarori asosida",
+    "Senat Kengashining qarori asosida",
+    "Prezident farmoyishi asosida"
+   ],
+   "c": 1,
+   "e": "Tekshiruv xavfsizlik, barqaror rivojlanish, inson huquqlariga tahdid soluvchi faktlarni o‘rganish uchun ikki palata kelishgan holda o‘tkaziladi.",
+   "asos": "Konstitutsiya 103-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-72",
+   "tur": "test",
+   "q": "«Parlament nazorati to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri parlament nazorati subyekti hisoblanadi?",
+   "o": [
+    "Inson huquqlari bo‘yicha vakil (ombudsman)",
+    "O‘zbekiston Respublikasi Bosh prokuraturasi",
+    "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+    "Vazirlar Mahkamasi huzuridagi inspeksiya"
+   ],
+   "c": 0,
+   "e": "Nazorat subyektlari qatoriga palatalar, ularning qo‘mitalari, fraksiyalar, deputatlar va senatorlar bilan birga Oliy Majlisning vakili kiradi.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-73",
+   "tur": "tf",
+   "q": "Qonunning rasmiy e’lon qilinishi uni qo‘llashning majburiy sharti hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "E’lon qilinmagan qonun yuridik kuchga kirmaydi va uni qo‘llab bo‘lmaydi.",
+   "asos": "Konstitutsiya 99-modda 11-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-74",
+   "tur": "tr",
+   "q": "Qonunchilik palatasidan kelgan qonunni Senatda ko‘rib chiqish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Senat Raisi mas’ul qo‘mitani belgilaydi",
+    "Mas’ul qo‘mita qonunni dastlabki tarzda ko‘rib chiqadi",
+    "Mas’ul qo‘mita qonun yuzasidan xulosa qabul qiladi",
+    "Senat majlisida qonun muhokama qilinadi",
+    "Senat qonunni ma’qullash yoki rad etish to‘g‘risida qaror qiladi"
+   ],
+   "e": "Senatda ham qonun avval qo‘mitada o‘rganiladi, yakuniy qaror esa palata majlisida qabul qilinadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 23-modda 1-qism, 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-75",
+   "tur": "test",
+   "q": "Prezident Bosh vazir lavozimiga nomzodni Qonunchilik palatasiga taqdim etdi. Nomzodi ko‘rib chiqilayotganda nomzod palataga nimani taqdim etishi kerak?",
+   "o": [
+    "Daromadlari to‘g‘risidagi deklaratsiyani",
+    "Vazirlar Mahkamasi a’zolari ro‘yxatini",
+    "Vazirlar Mahkamasining harakat dasturini",
+    "Davlat budjeti loyihasini ma’ruza bilan"
+   ],
+   "c": 2,
+   "e": "Nomzod hukumatning yaqin muddatga va uzoq istiqbolga mo‘ljallangan rejalarini ochib berishi kerak.",
+   "asos": "Konstitutsiya 118-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-76",
+   "tur": "test",
+   "q": "«Yashil vodiy» partiyasi fraksiyasi o‘zini parlamentdagi muxolifat deb e’lon qildi. «Hukumat soati»ga masala kiritish bo‘yicha u qanday kafolatga ega?",
+   "o": [
+    "Har oyda kamida 1 ta masala kiritish",
+    "Yilning har choragida kamida 1 ta masala kiritish",
+    "Yilning har yarmida kamida 1 ta masala kiritish",
+    "Yiliga kamida 1 ta masala kiritish"
+   ],
+   "c": 1,
+   "e": "Muxolifat bu huquqdan boshqa fraksiyalarga beriladigan vakolatlar bilan bir qatorda foydalanadi; parlament so‘roviga masala kiritishda ham xuddi shunday kafolat bor.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 25-1-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-77",
+   "tur": "test",
+   "q": "Bosh prokuror 3-aprelda deputatni jinoiy javobgarlikka tortishga rozilik so‘rab Qonunchilik palatasiga taqdimnoma kiritdi. Palata bu masalani qanday muddatda hal etishi kerak?",
+   "o": [
+    "30 kun ichida hal etadi",
+    "10 kun ichida hal etadi",
+    "Joriy sessiya oxirigacha",
+    "1 oy ichida hal etadi"
+   ],
+   "c": 1,
+   "e": "Daxlsizlik masalasi tegishli palata tomonidan qisqa muddatda ko‘rib chiqiladi, sessiyalar oralig‘ida esa bu vakolatni palata organi bajaradi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 14-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-78",
+   "tur": "tf",
+   "q": "Palatalarning qo‘shma majlislarida, agar boshqacha qoida belgilanmagan bo‘lsa, Qonunchilik palatasi Spikeri va Senat Raisi navbatma-navbat raislik qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qo‘shma majlis ochiq va oshkora o‘tkaziladi, uni boshqarishda har ikki palata rahbari teng ishtirok etadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 11-modda 2-qism, 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-11-79",
+   "tur": "test",
+   "q": "Palata roziligidan so‘ng deputat Sobirova Dilnozaga nisbatan qo‘zg‘atilgan ish bo‘yicha ish yuritish 2-iyunda tamomlandi. Bosh prokuror natija haqida palataga qanday muddatda xabar berishi shart?",
+   "o": [
+    "10 kunlik muddat ichida",
+    "1 oylik muddat ichida",
+    "Sud hukmi kuchga kirgach",
+    "3 kunlik muddat ichida"
+   ],
+   "c": 3,
+   "e": "Rozilik bergan palata ishni tergov qilish va sudda ko‘rib chiqish natijalaridan tezkor xabardor qilinishi kerak.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 14-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-11-80",
+   "tur": "test",
+   "q": "Ikki palatali professional parlament tuzish masalasi qaysi umumxalq referendumida hal etilgan?",
+   "o": [
+    "2002-yil 27-yanvardagi referendumda",
+    "1991-yil 29-dekabrdagi referendumda",
+    "1995-yil 26-martdagi referendumda",
+    "2023-yil 30-apreldagi referendumda"
+   ],
+   "c": 0,
+   "e": "O‘sha referendumda Prezidentning vakolat muddati masalasi ham ovozga qo‘yilgan, uning yakunlari alohida konstitutsiyaviy qonun bilan mustahkamlangan.",
+   "asos": "«Referendum yakunlari hamda davlat hokimiyati tashkil etilishining asosiy prinsiplari to‘g‘risida»gi Konstitutsiyaviy Qonun 1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-11-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Qonunchilik palatasi deputati Hasanov Ulug‘bek saylov okrugidagi uchrashuvdan qaytayotganida yo‘l-patrul xizmati inspektori Rasulov Temur uning xizmat avtomobilini to‘xtatdi. Inspektor «tekshiruv» bahonasida avtomobil yukxonasini va deputatning portfelidagi hujjatlarni ko‘zdan kechirmoqchi bo‘ldi. Hasanov deputatlik guvohnomasini ko‘rsatib, bunga qarshilik qildi. Shundan so‘ng inspektor tushuntirish xati olish uchun uni ichki ishlar bo‘limiga majburan olib bormoqchi bo‘ldi. Bo‘lim navbatchisi telefon orqali «deputat daxlsizligi faqat jinoiy javobgarlikdan himoya qiladi, yuk va hujjatlarni tekshirishga to‘sqinlik qilmaydi» deb tushuntirdi.",
+   "savollar": [
+    "Deputatning avtomobil yukxonasi va hujjatlarini ko‘zdan kechirishga yo‘l qo‘yiladimi?",
+    "Deputatni bo‘limga majburan olib borish qonuniymi?",
+    "Navbatchining daxlsizlik haqidagi tushuntirishi to‘g‘rimi?"
+   ],
+   "irac": {
+    "muammo": "Deputat daxlsizligi uning yuki, transporti va hujjatlarini ko‘zdan kechirish hamda uni majburiy keltirishga nisbatan ham amal qiladimi?",
+    "norma": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonunning 13-moddasi 1-qismiga ko‘ra deputat vakolatlari muddati mobaynida daxlsizlik huquqiga ega; 2-qismga ko‘ra palata roziligisiz u jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki sud tartibida beriladigan ma’muriy jazoga tortilishi mumkin emas; 3-qismga ko‘ra deputatni majburiy keltirishga, uning yuki, shaxsiy va xizmat transporti vositalari, yozishmalari hamda unga tegishli hujjatlarni ko‘zdan kechirishga yo‘l qo‘yilmaydi.",
+    "tahlil": "Hasanov vakolat muddatidagi deputat bo‘lib, guvohnomasini ko‘rsatgan. Inspektor ko‘zdan kechirmoqchi bo‘lgan yukxona xizmat transporti vositasining qismi, portfeldagi qog‘ozlar esa deputatga tegishli hujjatlardir; qonun bunday ko‘zdan kechirishni to‘g‘ridan to‘g‘ri taqiqlaydi. Tushuntirish xati olish uchun bo‘limga majburan olib borish majburiy keltirishning o‘zi bo‘lib, u ham man etilgan. Navbatchi daxlsizlikni jinoiy javobgarlik bilan cheklab, normaning 3-qismini e’tiborsiz qoldirgan.",
+    "xulosa": "1) Yo‘q, yukxona va hujjatlarni ko‘zdan kechirishga yo‘l qo‘yilmaydi. 2) Yo‘q, deputatni majburiy keltirish taqiqlangan. 3) Noto‘g‘ri: daxlsizlik jinoiy javobgarlik bilan cheklanmaydi, u majburiy keltirish va ko‘zdan kechirishni ham istisno etadi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Daxlsizlikning yuk, transport, hujjatlar va majburiy keltirishga tatbiq etilishi masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "13-moddaning 1, 2 va 3-qismlari to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Inspektor va navbatchining har bir harakati norma bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 13-modda 1-qism, 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-11-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Senator Yo‘ldosheva Gulnora hudud aholisidan ichimlik suvi tez-tez uzilib qolayotgani haqida ko‘plab murojaatlar oldi. U senatorlik guvohnomasini ko‘rsatib, viloyat suv ta’minoti korxonasiga keldi va direktor Qurbonov Anvar bilan uchrashishni so‘radi. Qorovul uni binoga kiritmadi, direktor esa «fuqarolarni qabul qilish kunim seshanba, oldindan yoziling» deb uchrashuvdan bosh tortdi. Korxona hududidagi, faoliyati davlat siri bilan bog‘liq rejimli suv tozalash inshootiga ham senator kiritilmadi. 1 haftadan so‘ng direktor senatorga ataylab noto‘g‘ri raqamlar yozilgan ma’lumotnoma yubordi.",
+   "savollar": [
+    "Senatorni korxona binosiga kiritmaslik va direktorning uni qabul qilmasligi qonuniymi?",
+    "Rejimli inshootga kiritmaslik qanday baholanadi?",
+    "Ataylab noto‘g‘ri ma’lumot berish qanday oqibatga olib keladi?"
+   ],
+   "irac": {
+    "muammo": "Senatorning korxonalarga kirish va rahbarlar tomonidan darhol qabul qilinish huquqi qanday chegaralarga ega va unga to‘sqinlik qilgan mansabdor shaxs javobgar bo‘ladimi?",
+    "norma": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonunning 15-moddasi 1-qismiga ko‘ra senator vakolatlarini amalga oshirayotganda guvohnomasini ko‘rsatib, korxona, muassasa va tashkilotlarga moneliksiz kirish hamda ularning rahbarlari tomonidan darhol qabul qilinish huquqidan foydalanadi; 2-qismga ko‘ra faoliyati davlat siri bilan bog‘liq tashkilotlarga kirish tartibi qonunda belgilanadi. 12-moddaning 4-qismiga ko‘ra senatorning ishiga to‘sqinlik qiladigan, bila turib unga yolg‘on axborot beradigan mansabdor shaxslar qonunchilikka muvofiq javobgar bo‘ladi.",
+    "tahlil": "Gulnora saylovchilar murojaatlari yuzasidan, ya’ni vakolatini amalga oshirish uchun kelgan va guvohnomasini ko‘rsatgan. Korxona binosiga kiritmaslik va qabul kunini ro‘kach qilish moneliksiz kirish hamda darhol qabul qilinish kafolatini buzadi. Rejimli inshoot davlat siri bilan bog‘liq bo‘lgani uchun unga kirish maxsus qonunda belgilangan tartibga bo‘ysunadi, shu sababli bu qismdagi rad etish o‘z-o‘zidan qonunbuzarlik emas. Ataylab noto‘g‘ri ma’lumotnoma yuborish bila turib yolg‘on axborot berish bo‘lib, direktor javobgarligini keltirib chiqaradi.",
+    "xulosa": "1) Yo‘q, senator binoga moneliksiz kiritilishi va direktor tomonidan darhol qabul qilinishi kerak edi. 2) Rejimli inshootga kirish maxsus qonun tartibida amalga oshiriladi, bu tartibga asoslangan rad etish qonuniy bo‘lishi mumkin. 3) Direktor qonunchilikka muvofiq javobgarlikka tortiladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Kirish, qabul qilinish va axborot olish huquqlari chegarasi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "15-moddaning 1 va 2-qismlari hamda 12-moddaning 4-qismi keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Bino, rejimli inshoot va ma’lumotnoma holatlari alohida baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 15-modda 1-qism, 2-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 12-modda 4-qism"
+  },
+  {
+   "id": "kh-11-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Senat yozgi tanaffusda bo‘lgan paytda Qonunchilik palatasidan yo‘l harakati xavfsizligi to‘g‘risidagi qonun keldi. Ish tezroq bitsin deb, Senat Raisi Senat Kengashini yig‘di, Kengash qonunni «ma’qulladi» va Rais uni Prezidentga imzolash uchun yubordi. Bundan norozi bo‘lgan 20 nafar senator navbatdan tashqari Senat majlisini chaqirishni talab qildi (Senat tarkibi 65 nafar). Rais «navbatdan tashqari majlisni Prezident chaqiradi» deb rad javobini berdi. Senator Nurmatov Javlon esa yana bir e’tiroz bildirdi: Kengash yig‘ilishida Qonunchilik palatasi Spikeri qatnashib, fikr bildirgan, bu uning fikricha palatalar mustaqilligini buzadi.",
+   "savollar": [
+    "Senat Kengashining qonunni ma’qullashi haqiqiymi?",
+    "20 nafar senatorning talabi va Raisning javobi qanday baholanadi?",
+    "Spikerning Kengash yig‘ilishida ishtirok etishiga oid e’tiroz asoslimi?"
+   ],
+   "dastlabki_xulosa": "Kengashning ma’qullashi haqiqiy emas, qonun Senat majlisida ko‘rilishi kerak. 20 senator talab qilish uchun yetarli emas, biroq Raisning «faqat Prezident chaqiradi» degan javobi ham noto‘g‘ri. Spikerning ishtiroki qonunga zid emas.",
+   "irac": {
+    "muammo": "Qonunni Senat organi ma’qullashi mumkinmi, navbatdan tashqari majlis kimning taklifi bilan chaqiriladi va Senat organlari ishida Spiker qatnashishi mumkinmi?",
+    "norma": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonunning 10-moddasi 5-qismiga ko‘ra Senatning navbatdan tashqari majlisi Prezident, Senat Raisi taklifiga binoan yoki senatorlar umumiy sonining kamida 1/3 qismi taklifiga binoan chaqiriladi; 6-qismga ko‘ra qonunlar va Senat hujjatlari Senat majlislaridagina ma’qullanadi va qabul qilinadi; 7-qismga ko‘ra Senat va uning organlari majlislarida Prezident, Qonunchilik palatasi Spikeri va boshqa mansabdor shaxslar ishtirok etishi mumkin.",
+    "tahlil": "Qonunni ma’qullash Senat majlisining vakolati bo‘lib, uni Kengashga o‘tkazib bo‘lmaydi; shuning uchun Kengashning «ma’qullashi» huquqiy oqibat keltirmaydi va Prezidentga yuborilgan matn Senat ma’qullagan qonun hisoblanmaydi. Navbatdan tashqari majlisni talab qilish uchun 65 senatorning 1/3 qismi, ya’ni kamida 22 kishi kerak; 20 senator yetarli emas. Ammo Raisning javobi ham xato: Rais o‘zi bunday majlisni chaqirish taklifi bilan chiqishga haqli. Spiker Senat organlari majlislarida ishtirok eta oladi, bu palatalar mustaqilligini buzmaydi.",
+    "xulosa": "1) Haqiqiy emas, qonun Senat majlisida qayta ko‘rilishi kerak. 2) Talab yetarli ovozga ega emas (kamida 22 senator kerak), Raisning javobi esa noto‘g‘ri: Prezident bilan bir qatorda Rais ham taklif kirita oladi. 3) E’tiroz asossiz, Spikerning ishtiroki qonunga muvofiq."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Har 3 savolga qisqa taxminiy javob berilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ma’qullash, navbatdan tashqari majlis va Spiker ishtiroki masalalari ajratilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "10-moddaning 5, 6 va 7-qismlari to‘g‘ri keltirilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "22 senator hisobi va Rais vakolati to‘g‘ri tahlil qilingan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Yakuniy javoblar dastlabki xulosa bilan solishtirilib, aniq berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 10-modda 5-qism, 6-qism, 7-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Qonunchilik palatasi",
+   "tarif": "Ko‘ppartiyaviylik asosida umumiy, teng va to‘g‘ridan to‘g‘ri saylov huquqi asosida yashirin ovoz bilan saylanadigan, deputatlari professional doimiy asosda ishlaydigan palata.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Senat",
+   "tarif": "Oliy Majlisning hududiy vakillik palatasi; uning ishi yalpi majlislarga va qo‘mitalar majlislariga to‘planadigan senatorlar faoliyatiga asoslanadi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 1-qism; Konstitutsiya 92-modda 2-qism"
+  },
+  {
+   "atama": "Fraksiya",
+   "tarif": "Siyosiy partiyadan ko‘rsatilgan deputatlar tomonidan partiya manfaatlarini palatada ifodalash maqsadida tuziladigan va ro‘yxatdan o‘tkazilgan deputatlar birlashmasi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 23-modda 1-qism"
+  },
+  {
+   "atama": "Parlamentdagi ko‘pchilik",
+   "tarif": "Qonunchilik palatasida ko‘pchilik o‘rinni egallagan fraksiya yoki dasturiy vazifalari yaqin bo‘lgan bir nechta fraksiyalarning bloki.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 25-1-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Parlamentdagi muxolifat",
+   "tarif": "Yangitdan shakllantirilgan hukumatning tutgan yo‘li va dasturiga yoki uning ayrim yo‘nalishlariga qo‘shilmaydigan va o‘zini shunday deb e’lon qilgan fraksiya.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 25-1-modda 3-qism"
+  },
+  {
+   "atama": "Parlament so‘rovi",
+   "tarif": "Palataning davlat organi mansabdor shaxsidan qonunlar, davlat dasturlari ijrosi va boshqa muhim masalalar yuzasidan asoslantirilgan tushuntirish talab qiluvchi murojaati.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 14-modda 1-qism"
+  },
+  {
+   "atama": "Parlament tekshiruvi",
+   "tarif": "Xavfsizlik va barqaror rivojlanishga salbiy ta’sir qiluvchi, inson huquqlari, jamiyat va davlat manfaatlariga tahdid soluvchi fakt va voqealarni o‘rganish shakli.",
+   "asos": "Konstitutsiya 103-modda 1-qism"
+  },
+  {
+   "atama": "Kelishuv komissiyasi",
+   "tarif": "Senat rad etgan qonun bo‘yicha palatalar kelishmovchiligini bartaraf etish uchun tuziladigan, Senat e’tirozlarini ko‘rib qonunning yagona matnini ishlab chiquvchi organ.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 30-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Qonunchilik tashabbusi huquqi",
+   "tarif": "Qonunchilik tashabbusi subyektlarining qonun loyihasini Qonunchilik palatasiga kiritish orqali amalga oshiriladigan huquqi.",
+   "asos": "Konstitutsiya 98-modda 2-qism"
+  },
+  {
+   "atama": "Hukumat soati",
+   "tarif": "Qonunchilik palatasi majlisida hukumat a’zolarining deputatlar savollariga javoblarini eshitish shakli; yakunlari bo‘yicha palata qaror qabul qilishi mumkin.",
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 10-1-modda 1-qism, 5-qism"
+  },
+  {
+   "atama": "Qonunchilik palatasi Kengashi",
+   "tarif": "Palata faoliyatini samarali tashkil etish maqsadida tuziladigan organ; tarkibiga Spiker, uning o‘rinbosarlari, fraksiyalar rahbarlari va qo‘mitalar raislari kiradi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 16-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Deputat daxlsizligi",
+   "tarif": "Palata roziligisiz deputatni jinoiy javobgarlikka tortish, ushlab turish, qamoqqa olish yoki sud tartibida beriladigan ma’muriy jazoga tortish mumkin emasligi.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 13-modda 2-qism"
+  },
+  {
+   "atama": "Deputat",
+   "tarif": "Qonunchilik palatasiga saylangan, palata vakolatlari muddati davomida saylovchilar va o‘zini ko‘rsatgan partiya manfaatlarini ifoda etuvchi xalq vakili.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 9-modda 1-qism"
+  },
+  {
+   "atama": "Senator",
+   "tarif": "Senatga hududiy vakillik organlari deputatlari orasidan saylangan yoki Prezident tomonidan tayinlangan, Senat vakolatlari muddatiga ish olib boruvchi a’zo.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 2-qism, 3-qism"
+  },
+  {
+   "atama": "Qonunchilik palatasi Spikeri",
+   "tarif": "Qonunchilik palatasi deputatlari orasidan palata vakolati muddatiga saylanadigan, uning majlislarini chaqiradigan va ularda raislik qiladigan mansabdor shaxs.",
+   "asos": "Konstitutsiya 100-modda 1-qism, 2-qism, 5-qism 1-band"
+  },
+  {
+   "atama": "Deputat yordamchisi",
+   "tarif": "Deputatga partiya bilan aloqani saqlash va saylov okrugidagi faoliyatini tashkil etishda ko‘maklashuvchi, muddatli mehnat shartnomasi asosida ishlovchi fuqaro.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 9-4-modda 1-qism"
+  },
+  {
+   "atama": "Odob-axloq qoidalari",
+   "tarif": "Deputat va senator rioya etishi shart bo‘lgan, tegishincha Qonunchilik palatasi va Senat qarori bilan tasdiqlanadigan xulq-atvor qoidalari.",
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 11-modda 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-11-s1",
+   "vaziyat": "Deputat Ahmedov Lochin o‘z akasi Ahmedov Baxromni deputat yordamchisi etib ishga olishni so‘radi. Partiya bu iltimosni rad etdi. Deputat «yordamchini tanlash mening shaxsiy huquqim» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asosli: yordamchini deputat o‘zi erkin tanlaydi",
+    "E’tiroz asossiz: yaqin qarindosh yordamchi bo‘la olmaydi",
+    "E’tiroz asosli: aka yaqin qarindoshlar qatoriga kirmaydi"
+   ],
+   "c": 1,
+   "izoh": "Deputat yordamchisi 18 yoshga to‘lgan fuqaro bo‘lishi mumkin, ammo deputatning ota-onasi, aka-ukasi, opa-singlisi, farzandi va boshqa yaqin qarindoshlari bu lavozimga olinmaydi.",
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 9-4-modda 2-qism, 3-qism"
+  },
+  {
+   "id": "kh-11-s2",
+   "vaziyat": "Deputat Hakimova Lolaning vakolatlari tugaganidan 25 kun o‘tdi, ammo u Toshkentdagi xizmat turar joyini bo‘shatmadi. Palata uni sud orqali ko‘chirish to‘g‘risida da’vo qo‘zg‘atdi, Lola «turar joy menga oilam bilan yashash uchun berilgan» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "Da’vo qanoatlantiriladi: bo‘shatish muddati o‘tib ketgan",
+    "Da’vo rad etiladi: turar joy oila a’zolari bilan doimiy beriladi",
+    "Da’vo rad etiladi: ko‘chirish uchun palata qarori yetarli"
+   ],
+   "c": 0,
+   "izoh": "Xizmat turar joyi vakolatlar amal qiladigan muddatga beriladi va vakolat tugagan kundan e’tiboran 10 kun ichida bo‘shatilmasa, sud tartibida ko‘chirtirishga sabab bo‘ladi.",
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 21-modda 1-qism, 2-qism"
+  },
+  {
+   "id": "kh-11-s3",
+   "vaziyat": "Sobiq deputat Qo‘chqorov Odil vakolatlari tugagach, ilgari ishlagan «Zarafshon Sanoat» AJ ga qaytdi. Korxona qayta tashkil etilib, yangi jamiyat tarkibiga qo‘shilgan edi. Huquqiy voris «sizning lavozimingiz tugatilgan» deb uni ishga olishni rad etdi.",
+   "variantlar": [
+    "Rad asosli: qayta tashkil etishda kafolat amal qilmaydi",
+    "Rad asosli: ishga joylashtirishni Vazirlar Mahkamasi hal qiladi",
+    "Rad asossiz: huquqiy voris teng lavozim berishi shart"
+   ],
+   "c": 2,
+   "izoh": "Korxona qayta tashkil etilganda deputatga avvalgi ish joyida avvalgisiga teng lavozim beriladi va bu majburiyat huquqiy vorisga yuklatiladi.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 16-modda 4-qism"
+  },
+  {
+   "id": "kh-11-s4",
+   "vaziyat": "Deputat Ortiqova Feruza vazirga so‘rov yubordi. Vazir ishda bo‘lishiga qaramay, javob xatini vazirlikning bo‘lim boshlig‘i imzolab yubordi. Feruza buni so‘rovga javob berilmagan deb hisoblab, shikoyat qildi.",
+   "variantlar": [
+    "Shikoyat asossiz: javob mazmuni muhim, imzo emas",
+    "Shikoyat asosli: javobni so‘rov yo‘llangan shaxs imzolashi kerak",
+    "Shikoyat asossiz: javobni vazirlikning istalgan rahbari imzolaydi"
+   ],
+   "c": 1,
+   "izoh": "So‘rovga javobni nomiga so‘rov yuborilgan mansabdor shaxs yoki uning vazifasini vaqtincha bajarayotgan shaxs imzolaydi; vazir ishda bo‘lgani uchun bo‘lim boshlig‘ining imzosi yetarli emas.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 10-modda 2-qism"
+  },
+  {
+   "id": "kh-11-s5",
+   "vaziyat": "Deputat Valiyev Shoxrux xizmat safariga ketishidan oldin palata majlisida o‘z nomidan ovoz berishni hamkasbi Sattorov Ilhomga yozma ishonchnoma bilan topshirdi. Ilhom ikki marta ovoz berdi.",
+   "variantlar": [
+    "Ikkinchi ovoz haqiqiy emas: ovoz berish shaxsan amalga oshiriladi",
+    "Ikkinchi ovoz haqiqiy: ishonchnoma yozma rasmiylashtirilgan",
+    "Ikkinchi ovoz haqiqiy, agar fraksiya rahbari rozi bo‘lsa"
+   ],
+   "c": 0,
+   "izoh": "Deputat ovoz berish huquqini shaxsan amalga oshiradi, vakolatlarini boshqa shaxsga topshirish esa qonunda to‘g‘ridan to‘g‘ri taqiqlangan.",
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 8-modda 1-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 4-modda 6-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-11-m1",
+   "ko_rsatma": "Senatda eshitiladigan hisobot yoki ma’ruzani uni dastlabki tarzda ko‘rib chiquvchi subyekt bilan moslang",
+   "juftlar": [
+    [
+     "Bosh prokurorning hisoboti",
+     "Senatning Sud-huquq masalalari va korrupsiyaga qarshi kurashish qo‘mitasi"
+    ],
+    [
+     "Markaziy bank boshqaruvi raisining hisoboti",
+     "Senatning Budjet va iqtisodiy masalalar qo‘mitasi"
+    ],
+    [
+     "Diplomatik vakolatxonalar rahbarlarining hisobotlari",
+     "Senatning Xalqaro munosabatlar, tashqi iqtisodiy aloqalar, xorijiy investitsiyalar va turizm masalalari qo‘mitasi"
+    ],
+    [
+     "Korrupsiyaga qarshi kurashish to‘g‘risidagi milliy ma’ruza",
+     "Fraksiyalar va ikkala palataning qo‘mitalari"
+    ]
+   ],
+   "daraja": 3,
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 12-modda 2-qism; «Parlament nazorati to‘g‘risida»gi Qonun 13-modda 2-qism; «Parlament nazorati to‘g‘risida»gi Qonun 10-3-modda 1-qism; «Parlament nazorati to‘g‘risida»gi Qonun 8-2-modda 2-qism"
+  },
+  {
+   "id": "kh-11-m2",
+   "ko_rsatma": "Deputat va senator faoliyatining kafolatini uning mazmuni bilan moslang",
+   "juftlar": [
+    [
+     "Har yilgi mehnat ta’tili",
+     "36 ish kunidan iborat haq to‘lanadigan ta’til"
+    ],
+    [
+     "Faoliyat bilan bog‘liq xarajatlar",
+     "Har oyda BHMning 5 baravari miqdorida soliq solinmaydigan mablag‘"
+    ],
+    [
+     "Harbiy yig‘inlar",
+     "Vakolatlar muddatida ulardan ozod qilinadi"
+    ],
+    [
+     "Xizmat xonasi",
+     "Palata binosida jihozlangan alohida xona yoki ish joyi"
+    ],
+    [
+     "Transportda yurish",
+     "Havo, temir yo‘l va avtomobil yo‘lovchilar transportida tekin yurish"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 16-modda 2-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 17-modda; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 18-modda 3-qism; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 19-modda; «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 20-modda 1-qism"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-11-b1",
+   "matn": "Davlat organlari va ular mansabdor shaxslarining Konstitutsiya va qonunlarni, Oliy Majlis palatalari qarorlarini, davlat dasturlarini ijro etish bo‘yicha faoliyati parlament nazoratining ___ hisoblanadi.",
+   "javob": [
+    "obyekti",
+    "obyektidir"
+   ],
+   "daraja": 2,
+   "asos": "«Parlament nazorati to‘g‘risida»gi Qonun 4-modda 1-qism"
+  },
+  {
+   "id": "kh-11-b2",
+   "matn": "Senat ishi ___ majlislarga va uning qo‘mitalari majlislariga to‘planadigan senatorlar faoliyatiga asoslanadi.",
+   "javob": [
+    "yalpi"
+   ],
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy Qonun 2-modda 4-qism"
+  },
+  {
+   "id": "kh-11-b3",
+   "matn": "Parlamentdagi muxolifatning qonun bilan kafolatlangan huquqlari parlamentdagi ko‘pchilik tomonidan ___ mumkin emas.",
+   "javob": [
+    "kamsitilishi"
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy Qonun 25-1-modda 6-qism"
+  },
+  {
+   "id": "kh-11-b4",
+   "matn": "Deputatlik, senatorlik vakolatlarini amalga oshirishiga to‘sqinlik qilish maqsadida deputatga, senatorga qanaqa tarzda bo‘lmasin ___ ko‘rsatishga yo‘l qo‘yilmaydi.",
+   "javob": [
+    "ta’sir"
+   ],
+   "daraja": 1,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 12-modda 3-qism"
+  },
+  {
+   "id": "kh-11-b5",
+   "matn": "Deputatning, senatorning o‘z ___ fuqarolarning, jamiyat va davlatning qonuniy manfaatlariga ziyon yetkazadigan tarzda foydalanishiga yo‘l qo‘yilmaydi.",
+   "javob": [
+    "maqomidan"
+   ],
+   "daraja": 2,
+   "asos": "«O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatining va Senati a’zosining maqomi to‘g‘risida»gi Qonun 11-modda 1-qism"
+  }
+ ]
+}

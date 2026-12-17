@@ -1,0 +1,1735 @@
+{
+ "fan": "Konstitutsiyaviy huquq",
+ "fan_kodi": "kh",
+ "mavzu": "Advokaturaning konstitutsiyaviy maqomi. Prokuratura organlari",
+ "mavzu_id": "q15",
+ "mavzu_id_izoh": "Fan dasturining M15 mavzusi (dastur raqami bilan bir xil ID q15): advokaturaning konstitutsiyaviy-huquqiy asoslari, advokatura prinsiplari va tashkiliy shakllari, advokat maqomi, huquqlari va kafolatlari; prokuratura organlarining maqomi, tizimi, vakolatlari, nazorat faoliyati, prokuror nazorati hujjatlari va xodimlari. Savollar Konstitutsiyaning XXIV–XXV boblari hamda «Advokatura to‘g‘risida», «Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida», «Prokuratura to‘g‘risida»gi qonunlarning 17.12.2026 holatidagi amaldagi matniga asoslangan.",
+ "dastur_mavzu_raqami": 15,
+ "manbalar": [
+  "«Cyber University» davlat universiteti «Konstitutsiyaviy huquq» fanining o‘quv dasturi (2026/2027), M15 «Advokaturaning konstitutsiyaviy maqomi. Prokuratura organlari»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023-yil tahriri, 2026-yil 13-iyuldagi O‘RQ-1158-son Konstitutsiyaviy Qonun o‘zgarishlari bilan), rasmiy matn: https://lex.uz/docs/-6445145 — 98, 141, 142, 143, 144, 145, 146-moddalar",
+  "«Advokatura to‘g‘risida»gi Qonun (27.12.1996, 349-I; oxirgi o‘zgartishlar 2025-yil 7-fevraldagi O‘RQ-1025 bilan), rasmiy lotin matni: https://lex.uz/docs/-54503",
+  "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun (25.12.1998, 721-I; oxirgi o‘zgartishlar 2024-yil 20-sentabrdagi O‘RQ-963 bilan), rasmiy lotin matni: https://lex.uz/docs/-29626",
+  "«Prokuratura to‘g‘risida»gi Qonun (yangi tahriri 29.08.2001, 257-II; oxirgi o‘zgartishlar 2025-yil 15-avgustdagi O‘RQ-1081 bilan), rasmiy lotin matni: https://lex.uz/docs/-106197",
+  "Darslik: Konstitutsiyaviy huquq bo‘yicha rasmiy darslik matni qo‘lda yo‘q; barcha savollar Konstitutsiya va qonunlar matniga asoslangan (doktrinal savollar yo‘q)"
+ ],
+ "savollar": [
+  {
+   "id": "kh-15-01",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra advokatura faoliyati qaysi prinsiplarga asoslanadi?",
+   "o": [
+    "Qonuniylik, mustaqillik va o‘zini o‘zi boshqarish",
+    "Mustaqillik, ixtiyoriylik va kollegiallik prinsiplari",
+    "Insonparvarlik, xolislik va tenglik prinsiplari",
+    "Qonuniylik, xolislik va kollegiallik prinsiplari"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya advokaturaning asosiy prinsiplari sifatida qonuniylik, mustaqillik va o‘zini o‘zi boshqarishni mustahkamlaydi; advokatura tashkil etilishi va faoliyati tartibi qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 141-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-02",
+   "tur": "test",
+   "q": "Tergov hibsxonasida saqlanayotgan Ergashev Doniyorning advokati Qosimova Nilufar u bilan uchrashmoqchi. Hibsxona boshlig‘i uchrashuvga faqat tergovchi ishtirokida ruxsat berdi. Konstitutsiyaga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: uchrashuv shaklini tergovchi o‘z qarori bilan belgilaydi",
+    "To‘g‘ri: hibsdagi shaxs bilan uchrashuv tergovchi nazoratida o‘tadi",
+    "Noto‘g‘ri: uchrashuvda prokuror ishtirok etishi shart edi",
+    "Noto‘g‘ri: advokatga u bilan holi uchrashish sharoiti ta’minlanadi"
+   ],
+   "c": 3,
+   "e": "Advokatga o‘z himoyasidagi shaxs bilan moneliksiz va holi uchrashish, maslahatlar berish uchun shart-sharoitlar ta’minlanadi; uchrashuvga tergovchining qatnashishi bu kafolatni buzadi.",
+   "asos": "Konstitutsiya 142-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-03",
+   "tur": "test",
+   "q": "Tuman hokimligiga qarshi sudda fuqaro Yo‘ldoshev Bahromning manfaatini himoya qilayotgan advokat Sattorova Dilfuzani hokim o‘z idorasiga chaqirib, ishdan voz kechishni talab qildi. Konstitutsiyaga ko‘ra hokimning harakati qanday baholanadi?",
+   "o": [
+    "Advokatning kasbiy faoliyatiga aralashish, unga yo‘l qo‘yilmaydi",
+    "Hokimlik manfaati bo‘lgani uchun qonuniy talab hisoblanadi",
+    "Advokatlar palatasi rozilik bergan bo‘lsa, qonuniy talab hisoblanadi",
+    "Mahalliy ijroiya hokimiyati boshlig‘i sifatida hokim haqli"
+   ],
+   "c": 0,
+   "e": "Advokat kasbiy vazifalarini bajarayotganda uning faoliyatiga aralashishga yo‘l qo‘yilmaydi; hokim ham bu taqiqdan istisno emas.",
+   "asos": "Konstitutsiya 142-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-04",
+   "tur": "test",
+   "q": "Bosh prokuror lavozimida surunkasiga 2 muddat ishlagan Hamidov Rustamni Prezident yana shu lavozimga nomzod sifatida Senatga kiritmoqchi. Konstitutsiyaga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin: Senat ma’qullasa, muddatlar soni cheklanmaydi",
+    "Mumkin emas: bir shaxs surunkasiga 2 muddatdan ortiq egallay olmaydi",
+    "Mumkin emas: Bosh prokuror 1 martagina tayinlanishi mumkin",
+    "Mumkin: cheklov viloyat prokurorlarigagina taalluqli"
+   ],
+   "c": 1,
+   "e": "Ayni bir shaxs Bosh prokuror lavozimini surunkasiga ikki muddatdan ortiq egallashi mumkin emas; Senatning ma’qullashi bu cheklovni bartaraf etmaydi.",
+   "asos": "Konstitutsiya 144-modda 5-qism; «Prokuratura to‘g‘risida»gi Qonun 12-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-05",
+   "tur": "test",
+   "q": "Navoiy viloyati prokurori Nazarov Shuhrat lavozimga tayinlanguniga qadar siyosiy partiya a’zosi edi. Konstitutsiyaga ko‘ra vakolat davrida uning partiyaga a’zoligi masalasi qanday hal qilinadi?",
+   "o": [
+    "Partiyadan chiqish to‘g‘risida ariza berishi shart",
+    "Bosh prokurorning roziligi bilan a’zolik saqlanadi",
+    "A’zolik vakolatlari davrida to‘xtatib turiladi",
+    "A’zolik saqlanadi, partiyada rahbarlik qilish taqiqlanadi"
+   ],
+   "c": 2,
+   "e": "Prokurorlar vakolat davrida siyosiy partiyalarga va siyosiy maqsadlarni ko‘zlovchi boshqa jamoat birlashmalariga a’zolikni to‘xtatib turadilar.",
+   "asos": "Konstitutsiya 145-modda 2-qism; «Prokuratura to‘g‘risida»gi Qonun 5-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-06",
+   "tur": "test",
+   "q": "«Qalqon Detektiv» MChJ ta’sischilari jinoyatchilikka qarshi kurash bo‘yicha mustaqil ravishda tergov va tezkor-qidiruv ishlarini olib boruvchi bo‘linma ochmoqchi. Konstitutsiyaga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Taqiqlanadi: bunday xususiy tashkilotlar tuzilishi man etilgan",
+    "Taqiqlanadi: bunday vakolat jamoat birlashmalarigagina berilgan",
+    "Joiz: tegishli litsenziya olingan holda faoliyat yuritadi",
+    "Joiz: prokuratura bilan shartnoma tuzilsa faoliyat yuritadi"
+   ],
+   "c": 0,
+   "e": "O‘zbekiston hududida jinoyatchilikka qarshi kurash bo‘yicha tezkor-qidiruv, tergov va boshqa maxsus vazifalarni mustaqil bajaruvchi xususiy tashkilotlar, jamoat birlashmalari va ularning bo‘linmalarini tuzish va ularning faoliyati taqiqlanadi.",
+   "asos": "Konstitutsiya 146-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-07",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra qonuniylik va huquqiy tartibotni himoya qilishda huquqni muhofaza qiluvchi organlarga jamoat tashkilotlari va fuqarolar yordam ko‘rsatishlari mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya jinoyatchilikka qarshi kurashda xususiy tuzilmalarni taqiqlagani holda, fuqarolar va jamoat tashkilotlarining huquqni muhofaza qiluvchi organlarga ko‘maklashishiga yo‘l qo‘yadi.",
+   "asos": "Konstitutsiya 146-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-08",
+   "tur": "test",
+   "q": "Bosh prokuratura jinoyat ishlarini tergov qilish tartibini takomillashtiruvchi qonun loyihasini tayyorladi. Konstitutsiyaga ko‘ra Bosh prokuror loyihani qanday kiritadi?",
+   "o": [
+    "Vazirlar Mahkamasi orqali Qonunchilik palatasiga kiritadi",
+    "O‘z vakolatidagi masala sifatida Qonunchilik palatasiga kiritadi",
+    "Prezident Administratsiyasi orqali Qonunchilik palatasiga kiritadi",
+    "Adliya vazirligi xulosasi bilan Oliy Majlis Senatiga kiritadi"
+   ],
+   "c": 1,
+   "e": "Bosh prokuror o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha qonunchilik tashabbusi huquqiga ega va u bu huquqni Qonunchilik palatasiga loyiha kiritish orqali amalga oshiradi.",
+   "asos": "Konstitutsiya 98-modda 1-qism; «Prokuratura to‘g‘risida»gi Qonun 13-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-09",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra tuman prokurorining vakolat muddati necha yil?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bosh prokuror, Qoraqalpog‘iston Respublikasi prokurori, viloyat, tuman va shahar prokurorlari uchun bir xil vakolat muddati belgilangan.",
+   "asos": "Konstitutsiya 144-modda 4-qism; «Prokuratura to‘g‘risida»gi Qonun 11-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-10",
+   "tur": "test",
+   "q": "Advokat Karimova Zarina bo‘sh vaqtida haq evaziga quyidagi faoliyatlardan birini boshlamoqchi. Qonunga ko‘ra ulardan qaysi biri advokatlik bilan birga olib borilishi mumkin?",
+   "o": [
+    "Savdo do‘koni ochib tadbirkorlik qilish",
+    "Tuman hokimligida bosh mutaxassis bo‘lish",
+    "Hakamlik sudida sudya sifatida ishlash",
+    "Notarial idorada notarius bo‘lib ishlash"
+   ],
+   "c": 2,
+   "e": "Advokat qonunda sanab o‘tilgan istisnolardan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishga haqli emas; hakamlik sudlarida sudya sifatidagi faoliyat shu istisnolar qatoriga kiradi, advokat esa davlat xizmatida turishi mumkin emas.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3-modda 3-qism; «Advokatura to‘g‘risida»gi Qonun 7-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-11",
+   "tur": "tf",
+   "q": "Ilgari firibgarlik uchun sudlangan, sudlanganlik holati hali tugallanmagan Mirzayev Akbar malaka imtihonini topshirib, advokatlik faoliyati bilan shug‘ullanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sudlanganlik holati tugallanmagan yoki sudlanganligi olib tashlanmagan shaxslarning advokatlik faoliyati bilan shug‘ullanishiga yo‘l qo‘yilmaydi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-12",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra advokat maqomiga talabgor shaxs advokatlik tuzilmasida kamida necha oy stajirovka o‘tashi kerak?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Talabgor litsenziya olish uchun advokatlik byurosi, firmasi, hay’ati yoki yuridik maslahatxonada belgilangan eng kam muddatda stajirovka o‘tashi va malaka imtihonini topshirishi shart.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3¹-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-13",
+   "tur": "test",
+   "q": "Tuman prokuraturasida 4 yil prokuror bo‘lib ishlagan Ahmedova Gulnoza advokat bo‘lmoqchi. Qonunga ko‘ra u malaka imtihoniga qanday tartibda qo‘yiladi?",
+   "o": [
+    "Advokatlik tuzilmasida 1 yil stajirovka o‘tagach imtihonda ishtirok etadi",
+    "Advokatlik tuzilmasida stajirovka o‘tamasdan imtihonda ishtirok etadi",
+    "Advokatlik tuzilmasida 6 oy stajirovka o‘tagach imtihonda ishtirok etadi",
+    "Imtihonsiz, Advokatlar palatasi tavsiyasi bilan litsenziya oladi"
+   ],
+   "c": 1,
+   "e": "Sudya, tergovchi, surishtiruvchi yoki prokuror lavozimida kamida 3 yil yuridik ish stajiga ega bo‘lgan shaxs advokatlik tuzilmasida stajirovkadan o‘tmasdan malaka imtihonida ishtirok etishga haqli.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3¹-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-14",
+   "tur": "test",
+   "q": "Advokatlik firmasiga kirganini tasdiqlovchi hujjatlar adliya organi tomonidan olindi. Qonunga ko‘ra talabgor Ismoilov Behzod advokat maqomini qachondan e’tiboran oladi?",
+   "o": [
+    "Malaka imtihonini topshirgan kundan e’tiboran",
+    "Advokatlik guvohnomasi berilgan kundan e’tiboran",
+    "Litsenziya berish haqida qaror qabul qilingan kundan",
+    "Advokat qasamyodini qabul qilgan kundan e’tiboran"
+   ],
+   "c": 1,
+   "e": "Talabgor advokatlik guvohnomasi berilgan kundan e’tiboran advokat maqomini oladi; guvohnoma tuzilmaga kirganlikni tasdiqlovchi hujjatlar olingan paytdan 2 ish kuni ichida beriladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3¹-modda 8-qism, 9-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-15",
+   "tur": "tf",
+   "q": "Advokat Yusupova Feruza o‘z advokatlik byurosini ochib, bir vaqtning o‘zida advokatlar hay’ati a’zosi sifatida ham advokatlik faoliyatini yuritishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Advokat o‘z faoliyatini bitta advokatlik tuzilmasidagina amalga oshirishga haqli, shu sababli byuro va hay’atda bir vaqtda ishlash mumkin emas.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-16",
+   "tur": "test",
+   "q": "Advokat Qurbonov Ravshan o‘ziga mulk huquqida tegishli kvartirada faoliyat yuritmoqchi. Qonunga ko‘ra qaysi advokatlik tuzilmasida bunga yo‘l qo‘yiladi?",
+   "o": [
+    "Yuridik maslahatxonada",
+    "Advokatlik byurosida",
+    "Advokatlar hay’atida",
+    "Advokatlik firmasida"
+   ],
+   "c": 1,
+   "e": "Advokatlik firmasi va advokatlar hay’ati yashash uchun mo‘ljallanmagan joyda joylashishi kerak, byuroni ta’sis etgan advokat esa o‘ziga tegishli turar joyda uni noturar toifaga o‘tkazmasdan faoliyat yuritishi mumkin.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4-modda 6-qism, 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-17",
+   "tur": "tf",
+   "q": "Sheriklik shartnomasi tugatilgan advokatlik firmasida yangi shartnoma tuzilguniga qadar advokat Rajabov Sardor mijoz bilan yuridik yordam ko‘rsatish to‘g‘risida yangi bitim tuzishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sheriklik shartnomasi tugatilgan paytdan firma boshqa shaklga o‘zgartirilguncha yoki yangi sheriklik shartnomasi tuzilguncha advokatlar yuridik yordam to‘g‘risida bitim tuzishga haqli emas.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4²-modda 10-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-18",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra advokatlar hay’ati tarkibidagi a’zolar soni kamida nechta bo‘lishi kerak?",
+   "v": 10,
+   "mn": 2,
+   "mx": 30,
+   "tol": 0,
+   "e": "Advokatlar hay’ati a’zolikka asoslangan tuzilma bo‘lib, qonun uning a’zolari sonining quyi chegarasini belgilaydi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4³-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-19",
+   "tur": "test",
+   "q": "Advokat Hasanova Lola 1 kunda 4 ta topshiriq oldi. Qonunga ko‘ra ulardan qaysi biri advokatlik faoliyati turlariga kirmaydi?",
+   "o": [
+    "Ma’muriy huquqbuzarlik ishida vakillik qilish",
+    "Tadbirkorlik faoliyatiga yuridik xizmat ko‘rsatish",
+    "Hakamlik sudida tarafning vakili bo‘lish",
+    "Ma’muriy ish bo‘yicha jarima qarorini chiqarish"
+   ],
+   "c": 3,
+   "e": "Advokat maslahat beradi, hujjatlar tuzadi, sud va boshqa organlarda vakillik qiladi, hakamlik sudida vakil bo‘ladi; jarima qarorini chiqarish davlat organining vakolati bo‘lib, advokatlik faoliyati turiga kirmaydi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 5-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-20",
+   "tur": "test",
+   "q": "Advokat Mahmudov Ulug‘bek tergov hibsxonasidagi himoyasi ostidagi shaxs bilan deyarli har kuni uchrashmoqda. Ma’muriyat uchrashuvlarni haftasiga 2 marta, har biri 1 soatdan qilib cheklamoqchi. Qonunga ko‘ra bu cheklov qanday baholanadi?",
+   "o": [
+    "Noqonuniy: bunday cheklovni ma’muriyat emas, sud belgilaydi",
+    "Noqonuniy: holi uchrashuvlar soni va davomiyligi cheklanmaydi",
+    "Qonuniy: uchrashuvlar soni hibsxona ichki tartibida belgilanadi",
+    "Qonuniy: tergovchi ruxsat bersa cheklovni bekor qilish mumkin"
+   ],
+   "c": 1,
+   "e": "Advokat ishonch bildiruvchi shaxs bilan, shu jumladan u qamoqda saqlanayotgan davrda, maxfiylik ta’minlangan sharoitda uchrashuvlar soni va davomiyligi cheklanmagan holda holi uchrashish huquqiga ega.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 6-modda 1-qism; «Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 4-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-21",
+   "tur": "test",
+   "q": "Fuqarolik ishida vakil bo‘lgan advokat Sobirova Kamola ishonch bildiruvchining roziligi bilan nodavlat ekspertiza tashkilotida shartnoma asosida ekspertiza o‘tkazdirdi. Sud «ekspertizani sud tayinlaydi» deb xulosani qabul qilmadi. Qonunga ko‘ra qaysi fikr to‘g‘ri?",
+   "o": [
+    "Sud to‘g‘ri: ekspertiza sud ajrimisiz o‘tkazilishi mumkin emas",
+    "Xulosa tergovchi orqali taqdim etilgandagina qabul qilinadi",
+    "Advokat xulosani ishga qo‘shishni va baholashni talab qilishga haqli",
+    "Xulosa mijozning shaxsiy arizasi bilangina qabul qilinadi"
+   ],
+   "c": 2,
+   "e": "Fuqarolik, iqtisodiy va ma’muriy ishlarda advokat ishonch bildiruvchining roziligi bilan shartnoma asosida ekspertiza o‘tkazilishini so‘rashi hamda xulosa ish materiallariga qo‘shilib, boshqa dalillar bilan birga baholanishini talab qilishi mumkin.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 6-modda 1-qism; «Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 4-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-22",
+   "tur": "test",
+   "q": "Advokat Po‘latov Erkin ilgari tarjimon sifatida ishtirok etgan jinoyat ishi bo‘yicha ayblanuvchining onasi undan himoyachi bo‘lishni so‘radi. Qonunga ko‘ra Erkin qanday yo‘l tutishi kerak?",
+   "o": [
+    "Sudning ruxsati bilan topshiriqni qabul qiladi",
+    "Topshiriqni qabul qilishga haqli emas",
+    "Ishonch bildiruvchining roziligi bilan qabul qiladi",
+    "Advokatlar palatasi roziligi bilan qabul qiladi"
+   ],
+   "c": 1,
+   "e": "Shu ishda sudya, prokuror, tergovchi, ekspert, guvoh, tarjimon kabi sifatlarda ishtirok etgan advokat yuridik yordam ko‘rsatish topshirig‘ini qabul qilishga haqli emas; bu taqiqni hech kimning roziligi bekor qilmaydi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-23",
+   "tur": "test",
+   "q": "Ayblanuvchi Aminov Boburning himoyachisi Raximov Shavkat ishning murakkabligini ko‘rib, himoyadan voz kechmoqchi. Bobur uni bu majburiyatdan ozod qilmagan. Qonunga ko‘ra Shavkatning niyati qanday baholanadi?",
+   "o": [
+    "Bosh tortishga haqli emas, Bobur uni ozod qilmagan",
+    "Malaka komissiyasi ruxsati bilan bosh tortadi",
+    "Haq to‘lanmagan bo‘lsa, bosh tortishi mumkin",
+    "Tergovchini oldindan xabardor qilib, bosh tortishi mumkin"
+   ],
+   "c": 0,
+   "e": "Advokat gumon qilinuvchi, ayblanuvchi yoki sudlanuvchini himoya qilishdan, agar himoya ostidagi shaxsning o‘zi uni bundan ozod qilmasa, bosh tortishga haqli emas.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-24",
+   "tur": "test",
+   "q": "Davlat hisobidan himoyachi etib tanlangan advokat Nurmatov Alisher sudlanuvchining kambag‘alligini ko‘rib, «keyin haq to‘lay olmaysiz» deb yuridik yordamdan bosh tortdi. Qonunga ko‘ra bu rad etish qanday baholanadi?",
+   "o": [
+    "Asosli: davlat hisobidan yordam ko‘rsatish ixtiyoriy",
+    "Asossiz: to‘lovga qobiliyatsizlikni vaj qilishga haqli emas",
+    "Asosli: yuridik yordam haqi shartnoma bilan belgilanadi",
+    "Asossiz: haqni Advokatlar palatasi to‘lashi shart"
+   ],
+   "c": 1,
+   "e": "Davlat hisobidan yuridik yordam ko‘rsatish uchun tanlangan advokat fuqaroning to‘lovga qobiliyatsizligini vaj qilib, yordam ko‘rsatishdan bosh tortishga haqli emas; bunday yordam haqi Vazirlar Mahkamasi belgilagan tartibda to‘lanadi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7-modda 5-qism; «Advokatura to‘g‘risida»gi Qonun 11-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-25",
+   "tur": "test",
+   "q": "Advokat Ergashev Nodir soliq inspeksiyasiga advokat so‘rovi yubordi, so‘rov 1-mart kuni olindi. So‘rovga ish bo‘yicha tergov boshlanganini tasdiqlovchi hujjat ilova qilinmagan. Qonunga ko‘ra axborot qachongacha taqdim etilishi kerak?",
+   "o": [
+    "So‘rov olinganidan e’tiboran 15 kundan kechiktirmay",
+    "So‘rov olinganidan e’tiboran 30 kundan kechiktirmasdan",
+    "So‘rov olinganidan e’tiboran 10 kundan kechiktirmay",
+    "So‘rov olinganidan e’tiboran 20 kundan kechiktirmay"
+   ],
+   "c": 0,
+   "e": "Advokat so‘roviga ko‘ra axborot va hujjatlar umumiy qoidaga ko‘ra so‘rov olingan sanadan boshlab belgilangan muddatda beriladi; tergov yoki sud boshlanganini tasdiqlovchi hujjat ilova qilinsa, muddat qisqaroq bo‘ladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7¹-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-26",
+   "tur": "tf",
+   "q": "«Yashil Vodiy» MChJ advokat Rasulova Sevinch so‘ragan hujjatga ega emas. MChJ bu haqda so‘rov olingan sanadan e’tiboran 5 kundan kechiktirmay advokatga xabar qilishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "So‘ralgan axborotga ega bo‘lmagan organ yoki tashkilot advokatga bu haqda qonunda belgilangan qisqa muddatda xabar berishi shart.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7¹-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-27",
+   "tur": "test",
+   "q": "Advokat Jo‘rayeva Nodira vazirlikka advokat so‘rovini yuborib, davlat sirini tashkil etuvchi ma’lumotlarni so‘radi. Qonunga ko‘ra vazirlik qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Axborotni to‘liq taqdim etishi shart",
+    "Axborotni sud ruxsati bilan beradi",
+    "Axborotni berishni rad etishi mumkin",
+    "Axborotni prokuror ruxsati bilan beradi"
+   ],
+   "c": 2,
+   "e": "So‘ralayotgan ma’lumotlarda davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sir mavjud bo‘lsa, advokatga axborot taqdim etish rad etilishi mumkin.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7¹-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-28",
+   "tur": "test",
+   "q": "Advokat Toshmatov Akmal kasal bo‘lib qolgani uchun yordamchisi Komilov Asadni o‘rniga sud majlisiga ishonch bildiruvchining vakili sifatida yubordi. Qonunga ko‘ra bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Ha: yordamchi advokat topshirig‘i bilan uning huquqlaridan foydalanadi",
+    "Ha: yordamchida oliy yuridik ma’lumot bo‘lsa ruxsat etiladi",
+    "Yo‘q: buning uchun sudning alohida ajrimi talab etiladi",
+    "Yo‘q: yordamchining sudlarda ishlarni olib borishi mumkin emas"
+   ],
+   "c": 3,
+   "e": "Advokat yordamchisi advokat huquqlariga ega bo‘lmaydi va uning sudlarda hamda boshqa davlat organlarida ishlarni olib borishiga yo‘l qo‘yilmaydi; u advokatning protsessual vakolatlariga taalluqli bo‘lmagan topshiriqlarni bajaradi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 8-modda 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-29",
+   "tur": "test",
+   "q": "Qonunga ko‘ra advokat yordamchisi va advokat stajyoriga qo‘yiladigan ma’lumot talabi qanday farqlanadi?",
+   "o": [
+    "Yordamchiga yuridik, stajyorga oliy yuridik ma’lumot talab qilinadi",
+    "Ikkalasiga ham oliy yuridik ma’lumot bo‘lishi talab qilinadi",
+    "Yordamchiga oliy yuridik, stajyorga yuridik ma’lumot talab qilinadi",
+    "Ikkalasiga ham o‘rta maxsus yuridik ma’lumot yetarli bo‘ladi"
+   ],
+   "c": 0,
+   "e": "Yuridik ma’lumotga ega O‘zbekiston fuqarosi advokat yordamchisi bo‘lishi mumkin, advokat stajyori uchun esa oliy yuridik ma’lumot talab etiladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 8-modda 1-qism; «Advokatura to‘g‘risida»gi Qonun 8¹-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-30",
+   "tur": "test",
+   "q": "Prokuror Alimov Javlon advokat Sodiqova Barnoga xat yuborib, fuqaro Valiyev Odil unga yuridik yordam so‘rab murojaat qilgan-qilmaganini ma’lum qilishni talab qildi. Qonunga ko‘ra bu ma’lumot qanday maqomga ega?",
+   "o": [
+    "Advokatlik siri, uni oshkor etish man etiladi",
+    "Xizmat ma’lumoti, adliya organi orqali beriladi",
+    "Shaxsiy ma’lumot, sud ajrimi bilan beriladi",
+    "Ochiq ma’lumot, prokurorga berilishi shart"
+   ],
+   "c": 0,
+   "e": "Shaxsning advokatga yordam so‘rab murojaat etganligining o‘zi ham advokatlik siri jumlasiga kiradi, uni oshkor etish va undan foydalanish man etiladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 9-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-31",
+   "tur": "test",
+   "q": "Mijoz Usmonov Sherzod advokat Yo‘ldosheva Madinaga yuridik yordam haqini naqd pulda to‘lamoqchi. Qonunga ko‘ra bu haq qayerga kirim qilinishi shart?",
+   "o": [
+    "Advokatlar palatasi hududiy boshqarmasining hisobiga",
+    "Advokatning shaxsiy bank kartasiga yoki elektron hamyoniga",
+    "Advokatlik tuzilmasining kassasiga yoki hisobvarag‘iga",
+    "Adliya organining depozit hisobvarag‘iga o‘tkaziladi"
+   ],
+   "c": 2,
+   "e": "Advokatga to‘lanadigan haq va xarajatlar kompensatsiyasi bitimda nazarda tutilgan tartibda advokatlik tuzilmasining kassasiga kirim qilinishi yoki uning bankdagi hisobvarag‘iga o‘tkazilishi shart.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 9¹-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-32",
+   "tur": "test",
+   "q": "Tergovchi Haydarov Sanjar himoyachi Abdullayeva Ozodani u himoya qilayotgan shaxsdan eshitgan tafsilotlar yuzasidan guvoh sifatida so‘roq qilish uchun chaqirdi. Qonunga ko‘ra Ozoda qanday holatda?",
+   "o": [
+    "Chaqiruvga ko‘ra kelib, barcha savollarga javob berishi shart",
+    "Himoya ostidagi shaxs rozi bo‘lmasa ham so‘roq qilinishi mumkin",
+    "Prokuror sanksiyasi bo‘lsa guvoh sifatida so‘roq qilinadi",
+    "Bu tafsilotlar yuzasidan guvoh sifatida so‘roq qilinishi mumkin emas"
+   ],
+   "c": 3,
+   "e": "Advokat himoyachilik yoki vakillik vazifasini bajarayotganda o‘ziga ma’lum bo‘lib qolgan tafsilotlar yuzasidan guvoh sifatida so‘roq qilinishi mumkin emas.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 10-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-33",
+   "tur": "test",
+   "q": "Tuman sudi sudyasi himoyachi Sultonova Gulshanning ish yuzasidan bildirgan fikrini noto‘g‘ri deb hisoblab, unga nisbatan xususiy ajrim chiqarmoqchi. Qonunga ko‘ra sudyaning niyati qanday baholanadi?",
+   "o": [
+    "Joiz: sud advokatning pozitsiyasiga baho berishga haqli",
+    "Yo‘l qo‘yilmaydi: bu masalani malaka komissiyasi hal qiladi",
+    "Joiz: xususiy ajrim intizomiy ish qo‘zg‘atishga asos bo‘ladi",
+    "Yo‘l qo‘yilmaydi: huquqiy nuqtai nazar uchun xususiy ajrim chiqarilmaydi"
+   ],
+   "c": 3,
+   "e": "Advokatning ish bo‘yicha huquqiy nuqtai nazari uchun surishtiruvchi, tergovchi, prokuror taqdimnoma kiritishi, sud esa xususiy ajrim chiqarishi mumkin emas; xususiy ajrim boshqa qoidabuzarliklar uchun intizomiy ishga asos bo‘ladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 10-modda 3-qism; «Advokatura to‘g‘risida»gi Qonun 14-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-34",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra Advokatlar palatasiga a’zolik advokatlar uchun ixtiyoriy hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Advokatlar palatasi barcha advokatlarning majburiy a’zoligiga asoslangan tashkilot; advokat guvohnoma olgach, adliya organi xabarnomasi bilan palata a’zosiga aylanadi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 12¹-modda 1-qism; «Advokatura to‘g‘risida»gi Qonun 3¹-modda 9-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-35",
+   "tur": "test",
+   "q": "Bir guruh advokatlar Advokatlar palatasi bilan bir xil vazifa va vakolatlarga ega «Advokatlar ittifoqi» tashkil etmoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin: Adliya vazirligi ro‘yxatdan o‘tkazsa faoliyat yuritadi",
+    "Mumkin emas: buning uchun Prezident qarori talab qilinadi",
+    "Mumkin: advokatlar jamoat birlashmalarini tuzishga haqli",
+    "Mumkin emas: bunday tashkilot tuzishga yo‘l qo‘yilmaydi"
+   ],
+   "c": 3,
+   "e": "Advokatlar jamoat birlashmalari tuzishi mumkin bo‘lsa-da, Advokatlar palatasining vazifa va vakolatlariga o‘xshash vazifa va vakolatlarga ega boshqa tashkilotlarni tashkil etishga yo‘l qo‘yilmaydi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 12¹-modda 4-qism; «Advokatura to‘g‘risida»gi Qonun 4-modda 9-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-36",
+   "tur": "test",
+   "q": "Qonunga ko‘ra advokatga nisbatan qo‘llanilishi mumkin bo‘lgan intizomiy jazo choralari qaysi qatorda to‘g‘ri ko‘rsatilgan?",
+   "o": [
+    "Hayfsan, jarima solish, litsenziyani 1 yilgacha to‘xtatib turish",
+    "Hayfsan, mansab maoshini kamaytirish, litsenziyani tugatish",
+    "Ogohlantirish, litsenziyani 6 oygacha to‘xtatish, litsenziyani tugatish",
+    "Ogohlantirish, jarima solish, Advokatlar palatasidan chiqarish"
+   ],
+   "c": 2,
+   "e": "Intizomiy ish natijalari bo‘yicha advokatga ogohlantirish, litsenziya amal qilishini muayyan muddatga to‘xtatib turish yoki litsenziya amal qilishini tugatish choralari qo‘llanilishi mumkin.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 14-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-37",
+   "tur": "test",
+   "q": "Advokat Rahmonov Islomning kasb etikasi qoidalarini buzgani nojo‘ya xatti-harakat sodir etilganidan 8 oy o‘tib aniqlandi. Holat moliya-xo‘jalik tekshiruviga aloqador emas. Qonunga ko‘ra unga intizomiy jazo qo‘llash mumkinmi?",
+   "o": [
+    "Mumkin: nojo‘ya harakat sodir etilganidan 1 yil o‘tmagan",
+    "Mumkin emas: aniqlangan kundan 1 oy o‘tgan",
+    "Mumkin emas: nojo‘ya harakatdan 6 oy o‘tgan",
+    "Mumkin: aniqlangan kundan 6 oy o‘tmagan"
+   ],
+   "c": 2,
+   "e": "Intizomiy jazo nojo‘ya xatti-harakat sodir etilgan kundan 6 oy o‘tganidan keyin qo‘llanilmaydi; muddat aniqlangan kundan emas, sodir etilgan kundan hisoblanadi, moliya-xo‘jalik tekshiruvi natijalari uchun esa 2 yillik muddat amal qiladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 14-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-38",
+   "tur": "test",
+   "q": "Advokat Qodirova Mavluda jinoyat ishi bo‘yicha ayblanuvchi sifatida jalb qilindi. Qonunga ko‘ra uning litsenziyasi amal qilishini to‘xtatib turish qaysi qaror bilan amalga oshiriladi?",
+   "o": [
+    "Adliya organining arizasiga ko‘ra ma’muriy sud qarori bilan",
+    "Hududiy boshqarma huzuridagi malaka komissiyasi qarori bilan",
+    "Unga guvohnoma bergan adliya organining qarori bilan",
+    "Jinoyat ishi yuritilayotgan tergovchining qarori bilan"
+   ],
+   "c": 2,
+   "e": "Advokat ayblanuvchi sifatida jalb etilganda litsenziya amal qilishi hukm kuchga kirguncha yoki reabilitatsiya asosida ozod etilguncha to‘xtatib turiladi va bu advokatga guvohnoma bergan adliya organining qarori bilan amalga oshiriladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 15-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-39",
+   "tur": "test",
+   "q": "Sud binosiga kirishda qo‘riqchi advokat Xudoyberdiyev Shohruhdan uning zarur hujjatlaridan tashqari sud raisining yozma ruxsatnomasini ham talab qildi. Qonunga ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Man etilgan: ruxsatnomani ish sudyasi berishi kerak",
+    "Man etilgan: boshqa maxsus ruxsatnoma talab qilinmaydi",
+    "Qonuniy: sud binosiga kirish rais ruxsati bilan bo‘ladi",
+    "Qonuniy: sud ichki tartib qoidalarida shunday belgilangan"
+   ],
+   "c": 1,
+   "e": "Advokatlik faoliyatini amalga oshirishda qonunda nazarda tutilgan hujjatlardan tashqari biron-bir maxsus ruxsatnoma talab qilish yoki boshqa to‘siqlar yaratish man etiladi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-40",
+   "tur": "test",
+   "q": "Tergovchi advokat Ortiqova Shoiraning xizmat xonasida tintuv o‘tkazmoqchi. Qonunga ko‘ra tintuv qaysi prokurorning sanksiyasi bilan o‘tkazilishi mumkin?",
+   "o": [
+    "Tergov bo‘limi boshlig‘ining yozma ruxsatnomasi bilan",
+    "Tuman prokurori yoki uning o‘rinbosarining",
+    "Tuman prokurori yordamchisining sanksiyasi bilan",
+    "Viloyat yoki undan yuqori darajadagi prokurorning"
+   ],
+   "c": 3,
+   "e": "Advokatning xizmat xonasi va uy-joyida tintuv, olib qo‘yish va boshqa harakatlar Bosh prokuror, Qoraqalpog‘iston Respublikasi prokurori, viloyat, Toshkent shahar prokurorlari va ularga tenglashtirilgan prokurorlarning sanksiyasi bilan amalga oshiriladi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 6-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-41",
+   "tur": "test",
+   "q": "Advokat Ne’matov Elbekka nisbatan qamoqqa olish tarzidagi ehtiyot chorasini qo‘llash masalasi ko‘rilmoqda. Qonunga ko‘ra bu chora qaysi organ tomonidan qo‘llaniladi?",
+   "o": [
+    "Advokatlar palatasi roziligi bilan viloyat sudi tomonidan",
+    "Oliy sud raisining ruxsati bilan Oliy sud tomonidan",
+    "Jinoyat ishlari bo‘yicha tuman (shahar) sudi tomonidan",
+    "Prokurorning sanksiyasi bilan tergovchi tomonidan"
+   ],
+   "c": 2,
+   "e": "Advokatga nisbatan qamoqqa olish yoki uy qamog‘i tarzidagi ehtiyot chorasi vakolatli prokurorning iltimosnomasiga ko‘ra jinoyat ishlari bo‘yicha tuman (shahar) sudi tomonidan qo‘llaniladi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 6-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-42",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra advokatning muayyan ishni olib borishga vakolatli ekanligini tasdiqlovchi hujjat qanday ataladi? (bitta so‘z)",
+   "w": "order",
+   "len": 5,
+   "e": "Advokatning muayyan ish bo‘yicha vakolati maxsus hujjat bilan tasdiqlanadi, uning shaklini Adliya vazirligi tasdiqlaydi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 4-modda 2-qism; «Advokatura to‘g‘risida»gi Qonun 17-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-43",
+   "tur": "yoz",
+   "q": "Adliya vazirligi yuritadigan, hammaning foydalanishi uchun ochiq bo‘lgan advokatlarning yig‘ma davlat ... qanday ataladi? (bitta so‘z)",
+   "w": "reyestr",
+   "len": 7,
+   "e": "Adliya vazirligi advokatlar haqidagi yig‘ma ro‘yxatni ochiq tarzda yuritadi, hududiy adliya organlari esa tegishli hududdagi ro‘yxatlarni yuritadi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 17-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-44",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra advokatura qanday tashkilot hisoblanadi va faoliyatini o‘z mablag‘lari hisobidan amalga oshiradi? (bitta so‘z)",
+   "w": "notijorat",
+   "len": 9,
+   "e": "Advokatura foyda olishni maqsad qilmaydigan tashkilot bo‘lib, faoliyatini o‘z mablag‘lari hisobidan amalga oshiradi; uning shtatlari va smetalari moliya organlarida ro‘yxatdan o‘tkazilmaydi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-45",
+   "tur": "yoz",
+   "q": "Advokat haq to‘lanadigan faoliyat sifatida patent vakili bilan bir qatorda nizolarni hal etishga ko‘maklashuvchi qanday shaxs sifatida ishlashi mumkin? (bitta so‘z)",
+   "w": "mediator",
+   "len": 8,
+   "e": "Qonun advokatga haq to‘lanadigan boshqa faoliyatni taqiqlaydi, ammo ilmiy-pedagogik faoliyat, patent vakili va nizolarni muzokara orqali hal etishga ko‘maklashuvchi shaxs sifatidagi faoliyat istisno qilingan.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-46",
+   "tur": "tr",
+   "q": "Advokat maqomiga ega bo‘lish yo‘lidagi bosqichlarni qonunda belgilangan tartibda joylashtiring.",
+   "o": [
+    "Advokatlik tuzilmasida stajirovka o‘tash",
+    "Malaka imtihonini muvaffaqiyatli topshirish",
+    "Litsenziya olish uchun adliya organiga murojaat qilish",
+    "Advokat qasamyodini qabul qilish va tuzilmaga kirish"
+   ],
+   "e": "Talabgor avval stajirovka o‘taydi va malaka imtihonini topshiradi, so‘ng litsenziya olish uchun adliya organiga murojaat qiladi; litsenziya olgach, qasamyod qabul qilib, advokatlik tuzilmasini tuzadi yoki unga kiradi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3¹-modda 2-qism, 5-qism, 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-47",
+   "tur": "tr",
+   "q": "Advokatga nisbatan intizomiy ish yuritish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Jismoniy shaxs advokatning noqonuniy xatti-harakati ustidan murojaat qiladi",
+    "Malaka komissiyasi qarori bilan intizomiy ish qo‘zg‘atiladi",
+    "Malaka komissiyasi intizomiy ishni ko‘rib chiqadi",
+    "Ko‘rib chiqish natijasida intizomiy jazo chorasi qo‘llaniladi"
+   ],
+   "e": "Jismoniy yoki yuridik shaxsning murojaati intizomiy ish qo‘zg‘atishga asos bo‘ladi; ish malaka komissiyasi qarori bilan qo‘zg‘atiladi, ko‘rib chiqiladi va natijasiga ko‘ra jazo chorasi qo‘llaniladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 14-modda 2-qism, 3-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-48",
+   "tur": "tr",
+   "q": "Advokatlik firmasida sheriklik shartnomasi tugaganidan keyingi holatlarni qonunda nazarda tutilgan tartibda joylashtiring.",
+   "o": [
+    "Sheriklik shartnomasining amal qilish muddati tugaydi",
+    "Advokatlarda yangi sheriklik shartnomasini tuzish majburiyati paydo bo‘ladi",
+    "Belgilangan muddatda yangi shartnoma tuzilmaydi",
+    "Firma boshqa shaklga o‘zgartiriladi yoki tugatiladi"
+   ],
+   "e": "Muddat tugashi sheriklik shartnomasini tugatadi, shundan keyin advokatlar yangi shartnoma tuzishi shart; u qonunda belgilangan muddatda tuzilmasa, firma advokatlik tuzilmasining boshqa shakliga o‘zgartiriladi yoki tugatiladi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4²-modda 6-qism, 9-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-49",
+   "tur": "test",
+   "q": "«Prokuratura to‘g‘risida»gi Qonunga ko‘ra prokuratura organlari faoliyatining asosiy prinsiplari qaysi qatorda to‘g‘ri ko‘rsatilgan?",
+   "o": [
+    "Birlik, saylab qo‘yilishlik, qonuniylik, insonparvarlik",
+    "Markazlashganlik, sudga bo‘ysunish, qonuniylik, xolislik, oshkoralik",
+    "Kollegiallik, qonuniylik, xolislik, mustaqillik, tenglik",
+    "Birlik, markazlashganlik, qonuniylik, mustaqillik, oshkoralik"
+   ],
+   "c": 3,
+   "e": "Prokuratura organlarini tashkil etish va ular faoliyatining asosiy prinsiplari sifatida qonunda birlik, markazlashganlik, qonuniylik, mustaqillik va oshkoralik belgilangan.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 5-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-50",
+   "tur": "test",
+   "q": "Toshkent viloyati Chinoz tumani prokurori Ergashev Lochin jinoyat ishini tugatish to‘g‘risida qaror chiqardi. Viloyat prokurori bu qarorni asossiz deb topdi. Qonunga ko‘ra viloyat prokurori qanday yo‘l tutishga haqli?",
+   "o": [
+    "Qarorni bekor qilishni Bosh prokurordan so‘rashi shart",
+    "Tuman prokuroriga protest keltirib, uning qarorini kutadi",
+    "Qarorni bekor qilish uchun sudga ariza bilan murojaat qiladi",
+    "Quyi turuvchi prokurorning qarorini o‘zi bekor qilishga haqli"
+   ],
+   "c": 3,
+   "e": "Yuqori turuvchi prokuror quyi turuvchi prokurorga ko‘rsatmalar berishga yoxud uning har qanday, shu jumladan protsessual qarorini o‘zgartirish yoki bekor qilishga haqli.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 5-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-51",
+   "tur": "test",
+   "q": "«Shirin Non» MChJ prokuror talabiga ko‘ra hujjatlar nusxasini berib, buning uchun haq to‘lashni so‘radi, prokuror talabi ustidan esa shikoyat qildi. Qonunga ko‘ra qaysi fikr to‘g‘ri?",
+   "o": [
+    "Nusxalar uchun haq olinadi, shikoyat talab ijrosini to‘xtatadi",
+    "Nusxalar uchun haq olinadi, shikoyat talab ijrosini to‘xtatmaydi",
+    "Nusxalar bepul beriladi, shikoyat talab ijrosini to‘xtatmaydi",
+    "Nusxalar bepul beriladi, shikoyat talab ijrosini to‘xtatadi"
+   ],
+   "c": 2,
+   "e": "Prokuratura organlariga zarur axborot, hujjatlar va ularning nusxalari bepul beriladi, prokuror talablari ustidan shikoyat qilinishi esa ularning ijrosini to‘xtatib qo‘ymaydi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 6-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-52",
+   "tur": "test",
+   "q": "Fuqaro Holmatova Zulfiya o‘z arizasi bo‘yicha tuman prokurori qabul qilgan qarordan norozi. Qonunga ko‘ra u bu qaror ustidan qayerga shikoyat qilishi mumkin?",
+   "o": [
+    "Tuman xalq deputatlari Kengashiga",
+    "Viloyat hokimining o‘rinbosariga",
+    "Yuqori turuvchi prokurorga",
+    "Hududiy adliya boshqarmasiga"
+   ],
+   "c": 2,
+   "e": "Fuqarolarning ariza va shikoyatlarini ko‘rib chiqish natijalari bo‘yicha prokuror qabul qilgan qaror ustidan yuqori turuvchi prokurorga shikoyat qilinishi mumkin.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 7-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-53",
+   "tur": "test",
+   "q": "Qonunga ko‘ra O‘zbekiston Respublikasi Harbiy prokuraturasi prokuratura tizimida qaysi prokuraturalarga tenglashtirilgan?",
+   "o": [
+    "Viloyat prokuraturalariga",
+    "Shahar prokuraturalariga",
+    "Tuman prokuraturalariga",
+    "Bosh prokuratura boshqarmasiga"
+   ],
+   "c": 0,
+   "e": "Harbiy prokuratura va Transport prokuraturasi viloyat prokuraturalariga, hududiy harbiy, transport va ixtisoslashtirilgan prokuraturalar esa tuman prokuraturalariga tenglashtirilgan.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 10-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-54",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Bosh prokurorning individual xususiyatga ega bo‘lmagan buyrug‘i Konstitutsiya va qonunlarga zid bo‘lsa, u qanday bekor qilinadi?",
+   "o": [
+    "Oliy Majlis Senatining tegishli qarori asosida",
+    "Oliy sud Plenumining qarori asosida",
+    "Adliya vazirligining xulosasi asosida",
+    "Konstitutsiyaviy sudning qarori asosida"
+   ],
+   "c": 3,
+   "e": "Bosh prokurorning buyruqlari va boshqa hujjatlari, individual hujjatlar bundan mustasno, Konstitutsiya va qonunlarga zid bo‘lsa, Konstitutsiyaviy sudning qarori asosida bekor qilinadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 13-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-55",
+   "tur": "test",
+   "q": "Qonunga ko‘ra O‘zbekiston Respublikasi Bosh prokurori kimlar oldida hisobdor?",
+   "o": [
+    "Senat va Konstitutsiyaviy sud oldida",
+    "Vazirlar Mahkamasi va Prezident oldida",
+    "Prezident va Oliy Majlis Senati oldida",
+    "Prezident va Qonunchilik palatasi oldida"
+   ],
+   "c": 2,
+   "e": "Bosh prokuror Prezident va Oliy Majlis Senati oldida hisobdor bo‘lib, Senatga o‘z faoliyati haqida muntazam hisobot beradi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 14-modda 1-qism, 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-56",
+   "tur": "test",
+   "q": "Viloyatda ko‘plab qurbonlarga olib kelgan favqulodda hodisa yuz berdi. Qonunga ko‘ra Bosh prokuror bu haqda Prezidentga qachon axborot beradi?",
+   "o": [
+    "Zudlik bilan beradi",
+    "Har 6 oylik hisobotda",
+    "Yillik hisobotda beradi",
+    "Har oyning oxirida"
+   ],
+   "c": 0,
+   "e": "Bosh prokuror Prezidentga o‘ta og‘ir jinoyatlar va favqulodda hodisalar haqida zudlik bilan, qonuniylik holati haqida muntazam, prokuratura ishlari haqida esa davriy axborot beradi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 14-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-57",
+   "tur": "test",
+   "q": "Bosh prokuratura tekshiruvida viloyat hokimi qarorining fuqarolarning konstitutsiyaviy huquqlarini jiddiy kamsitayotgani aniqlandi. Qonunga ko‘ra Bosh prokuror qanday chora ko‘rishi mumkin?",
+   "o": [
+    "Hokimni lavozimidan chetlatish haqida qaror chiqaradi",
+    "Qarorni bekor qilish haqida Senatga taqdimnoma kiritadi",
+    "Hokim qarorini o‘z buyrug‘i bilan darhol bekor qiladi",
+    "Qarorni to‘xtatish yoki bekor qilish haqida Prezidentga taklif kiritadi"
+   ],
+   "c": 3,
+   "e": "Davlat boshqaruvi organlari va hokimlarning hujjatlari fuqarolarning konstitutsiyaviy huquq va erkinliklarini jiddiy kamsitsa, Bosh prokuror ularni to‘xtatib turish yoki bekor qilish haqida Prezidentga takliflar kiritishi mumkin.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 14-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-58",
+   "tur": "test",
+   "q": "Qonunga ko‘ra O‘zbekiston Respublikasi Harbiy prokurori qanday tartibda lavozimga tayinlanadi?",
+   "o": [
+    "Bosh prokuror taqdimiga binoan Prezident tomonidan",
+    "Senat ma’qullaganidan keyin Prezident tomonidan",
+    "Bosh prokuror tomonidan Mudofaa vaziri bilan kelishib",
+    "Mudofaa vaziri taqdimiga binoan Prezident tomonidan"
+   ],
+   "c": 0,
+   "e": "Lavozimiga ko‘ra Bosh prokuror o‘rinbosari bo‘lgan Harbiy prokuror Bosh prokurorning taqdimiga binoan Prezident tomonidan tayinlanadi va lavozimidan ozod etiladi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 16-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-59",
+   "tur": "test",
+   "q": "Jizzax viloyati Zomin tumani prokurori lavozimi bo‘sh. Viloyat prokurori Usmonov Doniyor bu lavozimga o‘z buyrug‘i bilan nomzod tayinlamoqchi. Qonunga ko‘ra qaysi fikr to‘g‘ri?",
+   "o": [
+    "Viloyat hokimi bilan oldindan kelishib tayinlaydi",
+    "Tuman prokurorini Bosh prokuror tayinlaydi",
+    "Viloyat Kengashi ma’qullasa tayinlaydi",
+    "Viloyat prokurori tayinlashga haqli"
+   ],
+   "c": 1,
+   "e": "Viloyat, tuman va shahar prokurorlari Bosh prokuror tomonidan tayinlanadi; tuman prokurorlari yuqori turuvchi prokurorga va Bosh prokurorga bo‘ysunadi.",
+   "asos": "Konstitutsiya 144-modda 3-qism; «Prokuratura to‘g‘risida»gi Qonun 17-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-60",
+   "tur": "test",
+   "q": "Tuman prokurori Hakimov Ravshan fermer xo‘jaligiga paxta terimini qaysi kuni boshlash va qancha ishchi jalb qilish haqida ko‘rsatma berdi. Qonunga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: bunday ko‘rsatmani hokim berishi kerak",
+    "Yo‘l qo‘yilmaydi: prokuror xo‘jalik faoliyatiga aralashmaydi",
+    "Joiz: bu qonunlar ijrosi ustidan nazorat doirasiga kiradi",
+    "Joiz: prokuror talablari barcha shaxslar uchun majburiydir"
+   ],
+   "c": 1,
+   "e": "Xo‘jalik va boshqa faoliyatga prokurorning bevosita aralashishiga, shuningdek idoraviy boshqaruv va tekshiruv organlari vazifalarini bajarishiga yo‘l qo‘yilmaydi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 23-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-61",
+   "tur": "test",
+   "q": "Nogironligi bo‘lgan Rahmatova Oydinning uy-joy huquqi buzildi, ammo u sog‘lig‘i sababli sudda o‘z huquqini shaxsan himoya qila olmaydi. Qonunga ko‘ra qanday yo‘l tutiladi?",
+   "o": [
+    "Da’voni mahalla fuqarolar yig‘ini taqdim etadi",
+    "Da’voni prokuror taqdim etadi va sudda quvvatlaydi",
+    "Da’voni Oydinning yaqin qarindoshi ishonchnomasiz beradi",
+    "Sud ishni o‘z tashabbusi bilan qo‘zg‘atadi"
+   ],
+   "c": 1,
+   "e": "Fuqaro sog‘lig‘i, yoshi yoki boshqa sabablarga ko‘ra sudda o‘z huquqlarini shaxsan himoya qila olmasa, da’voni prokuror taqdim etadi va sudda quvvatlaydi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 26-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-62",
+   "tur": "test",
+   "q": "Prokuror Yusupov Anvar tergov hibsxonasini tekshirib, qamoqda saqlash muddati tugaganiga qaramay 3 kundan beri saqlanayotgan Qo‘chqorov Ilyosni aniqladi. Qonunga ko‘ra prokuror qanday yo‘l tutadi?",
+   "o": [
+    "Hibsxona boshlig‘iga ogohlantiruv e’lon qiladi",
+    "Tergovchiga ozod qilish haqida taqdimnoma kiritadi",
+    "Ilyosni darhol ozod qilishga haqli bo‘ladi",
+    "Sudga ozod qilish haqida iltimosnoma kiritadi"
+   ],
+   "c": 2,
+   "e": "Prokuror ushlab turish va qamoqda saqlash joylarida noqonuniy saqlab turilgan shaxslarni darhol ozod qilishga haqli.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 31-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-63",
+   "tur": "test",
+   "q": "Ayblov xulosasini tasdiqlagan tuman prokurori ishni sudga yuborgach, qo‘shimcha tergov zarurligini aniqladi. Ish hali sudda ko‘rish uchun tayinlanmagan. Qonunga ko‘ra prokuror nima qila oladi?",
+   "o": [
+    "Hukm chiqqach unga protest keltira oladi",
+    "Ishni Bosh prokuror orqali qaytarib oladi",
+    "Ishni qaytarishni sud majlisida so‘raydi",
+    "Ishni suddan chaqirib olishga haqli"
+   ],
+   "c": 3,
+   "e": "Ayblov xulosasini tasdiqlagan prokuror yoki yuqori turuvchi prokuror jinoyat ishi sudda ko‘rish uchun tayinlanguniga qadar ishni suddan chaqirib olish huquqiga ega.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 34-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-64",
+   "tur": "test",
+   "q": "Tuman prokurori tuman hokimining qonunga zid qaroriga protest keltirdi, protest hokimlikka 3-mart kuni kelib tushdi. Qonunga ko‘ra protest qachongacha ko‘rib chiqilishi shart?",
+   "o": [
+    "Kelib tushgan vaqtdan 10 kunlik muddatdan kechiktirmay",
+    "Kelib tushgan vaqtdan 15 kunlik muddatdan kechiktirmasdan",
+    "Kelib tushgan vaqtdan 3 kunlik muddatdan kechiktirmay",
+    "Kelib tushgan vaqtdan 1 oylik muddatdan kechiktirmay"
+   ],
+   "c": 0,
+   "e": "Protest kelib tushgan vaqtdan boshlab qonunda belgilangan muddatda ko‘rib chiqilishi, natijasi esa prokurorga yozma ravishda ma’lum qilinishi shart; alohida hollarda prokuror qisqaroq muddat belgilashi mumkin.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 38-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-65",
+   "tur": "test",
+   "q": "Samarqand viloyati hokimi prokurorning o‘z qaroriga keltirgan protestini rad etdi. Qonunga ko‘ra prokuror bundan keyin qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Rad etish haqida xabar olgach 1 oy ichida sudga ariza beradi",
+    "Hokimning qarorini o‘z qarori bilan bekor qiladi",
+    "Rad etish haqida xabar olgach 10 kun ichida sudga ariza beradi",
+    "Takroran protest keltirib, Senatni xabardor qiladi"
+   ],
+   "c": 0,
+   "e": "Protest rad etilsa, prokuror rad etilganligi haqidagi xabarni olgan paytdan boshlab 1 oylik muddatda hujjatni g‘ayriqonuniy deb e’tirof etish to‘g‘risida sudga ariza bilan murojaat qilishga haqli.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 38-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-66",
+   "tur": "tf",
+   "q": "Prokuror tomonidan sudga ariza berilishi protest keltirilgan hujjatning amal qilishini ariza sudda ko‘rib chiqilgunga qadar to‘xtatib qo‘yadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Protest rad etilgach prokuror sudga murojaat qilsa, bahsli hujjat sud qaror qabul qilgunga qadar ijro etilmaydi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 38-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-67",
+   "tur": "test",
+   "q": "Tuman prokurori vazirlik tizimidagi korxona direktoriga nisbatan intizomiy ish qo‘zg‘atish haqida qaror chiqarib, uni vazirlikka yubordi. Qonunga ko‘ra vazirlik qarorni qancha muddatda ko‘rib chiqishi shart?",
+   "o": [
+    "Kelib tushgan kundan 3 kun ichida",
+    "Kelib tushgan kundan 15 kun ichida",
+    "Kelib tushgan kundan 1 oy muddat ichida",
+    "Kelib tushgan kundan 10 kun ichida"
+   ],
+   "c": 1,
+   "e": "Prokurorning ma’muriy yoki intizomiy javobgarlik to‘g‘risidagi ish qo‘zg‘atish haqidagi qarori belgilangan muddatda ko‘rib chiqilib, natijasi 3 kunlik muddatda prokurorga yozma ma’lum qilinadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 39-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-68",
+   "tur": "test",
+   "q": "Prokuraturaga «Bunyodkor Qurilish» MChJ rahbari Ismoilov Farhod aholi foydalanadigan ariqni qonunga xilof ravishda to‘sib qo‘yishga tayyorlanayotgani haqida ishonchli ma’lumot keldi. Huquqbuzarlik hali sodir etilmagan. Qonunga ko‘ra prokuror qanday chora ko‘radi?",
+   "o": [
+    "Yozma ogohlantiruv e’lon qiladi",
+    "Protest keltirib, ijroni to‘xtatadi",
+    "Taqdimnoma kiritib, tekshiradi",
+    "Ma’muriy ish qo‘zg‘atadi"
+   ],
+   "c": 0,
+   "e": "G‘ayriqonuniy xatti-harakat tayyorlanayotgani haqida ishonchli ma’lumot bo‘lganda prokuror huquqbuzarlikning oldini olish maqsadida mansabdor shaxs yoki fuqaroni qonun buzilishiga yo‘l qo‘ymaslik haqida yozma ogohlantiradi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 42-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-69",
+   "tur": "test",
+   "q": "Tuman prokurori Abdurahmonov Komilning o‘g‘li shu prokuraturada otasiga bevosita bo‘ysunadigan tergovchi lavozimiga nomzod qilib ko‘rsatildi. Qonunga ko‘ra uning tayinlanishi mumkinmi?",
+   "o": [
+    "Mumkin emas: bevosita bo‘ysunuvda birga xizmat qilish taqiqlangan",
+    "Mumkin: o‘g‘li oliy yuridik ma’lumotga ega bo‘lsa bas",
+    "Mumkin emas: qarindoshlar bitta tizimda xizmat qila olmaydi",
+    "Mumkin: Bosh prokurorning yozma roziligi olinsa"
+   ],
+   "c": 0,
+   "e": "Prokuratura xodimlari yaqin qarindoshlari bilan, agar birga xizmat qilish ulardan birining ikkinchisiga bevosita bo‘ysunishiga olib kelsa, prokuratura organlarida birga xizmat qilishga haqli emas.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 43¹-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-70",
+   "tur": "test",
+   "q": "Viloyat prokuraturasi prokurori Saidova Nargiza chet eldagi universitet magistraturasida o‘qish uchun o‘sha davlat bankida hisobvaraq ochdi. Qonunga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Joiz: hisobvaraqdagi mablag‘ deklaratsiya qilinsa",
+    "Taqiqlangan: xodim xorijda hisobvaraq ochishga haqli emas",
+    "Joiz: ta’lim olish maqsadidagi hisobvaraq cheklovdan istisno",
+    "Taqiqlangan: buning uchun Bosh prokuror ruxsati kerak"
+   ],
+   "c": 2,
+   "e": "Prokuratura xodimlariga O‘zbekistondan tashqarida hisobvaraq ochish taqiqlangan, ammo chet davlatda ta’lim olish, stajirovka o‘tash va tibbiy xizmatlardan foydalanish maqsadida ochilgan hisobvaraqlar bundan mustasno.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 43¹-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-71",
+   "tur": "test",
+   "q": "Tuman IIB tergovchisi tuman prokurori yordamchisi Tojiboyev Akmalga nisbatan pora olish holati bo‘yicha jinoyat ishi qo‘zg‘atdi. Qonunga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Qonuniy: korrupsiya ishlari IIB tergoviga taalluqli",
+    "Noqonuniy: bu prokuratura organlarining mutlaq vakolati",
+    "Qonuniy: jinoyat joyidagi tergovchi ish qo‘zg‘atishga haqli",
+    "Noqonuniy: ishni sud ruxsati bilan qo‘zg‘atish kerak edi"
+   ],
+   "c": 1,
+   "e": "Prokuror, tergovchi va surishtiruvchiga nisbatan jinoyat ishi qo‘zg‘atish va dastlabki tergov o‘tkazish prokuratura organlarining mutlaq vakolati hisoblanadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 49-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-72",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagilardan qaysi biri prokuratura organlari faoliyatining asosiy yo‘nalishi hisoblanmaydi?",
+   "o": [
+    "Qonun ijodkorligi faoliyatida ishtirok etish",
+    "Qurolli Kuchlarda qonunlar ijrosini nazorat qilish",
+    "Jinoyatlar yuzasidan dastlabki tergov olib borish",
+    "Fuqarolik ishlari bo‘yicha sudlov yuritish"
+   ],
+   "c": 3,
+   "e": "Prokuratura qonunlar ijrosini nazorat qiladi, dastlabki tergov olib boradi, sudlarda ishtirok etadi va qonun ijodkorligida qatnashadi; sudlov odil sudlov vazifasi bo‘lib, sudlarga tegishli.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-15-73",
+   "tur": "tf",
+   "q": "Prokuror Saidov Nodirbekni qonunlar ijrosini tekshirish uchun zavod hududiga qo‘riqchi direktor ruxsati yo‘qligini aytib kiritmadi. Qonunga ko‘ra prokuror tashkilot hududiga moneliksiz kirish huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonunlar ijrosi ustidan nazorat jarayonida prokuror vazirliklar, idoralar, korxonalar va tashkilotlarning hududi va xonalariga moneliksiz kirishga haqli.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 22-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-74",
+   "tur": "tf",
+   "q": "Prokuror jinoyat-protsessual qonunga muvofiq har qanday jinoyatni tergov qilishni o‘z ish yurituviga olishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Prokuror istalgan jinoyat bo‘yicha tergovni o‘z yurituviga olishi, bo‘ysunuvchi prokurorga topshirishi yoki tergov guruhini tuzishi mumkin.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 29-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-75",
+   "tur": "tf",
+   "q": "«Prokuratura to‘g‘risida»gi Qonunda qo‘llanilgan «fuqarolar» atamasi chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarni ham qamrab oladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonunda «fuqarolar» deganda O‘zbekiston fuqarolari bilan bir qatorda chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ham tushuniladi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 56-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-15-76",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra tuman prokurori lavozimiga tayinlanadigan shaxs kamida necha yoshda bo‘lishi kerak?",
+   "v": 25,
+   "mn": 18,
+   "mx": 40,
+   "tol": 0,
+   "e": "Bosh prokurordan tortib tuman va shahar prokurorlarigacha rahbar prokurorlar lavozimiga qonunda belgilangan yoshdan kichik bo‘lmagan shaxslar tayinlanadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 43-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-77",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra tuman prokurorining faoliyati vakolat muddati ichida yuqori turuvchi prokuror tomonidan kamida necha marta kompleks o‘rganib chiqiladi?",
+   "v": 2,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Prokurorlar faoliyati yuqori turuvchi prokurorlar tomonidan muntazam kompleks o‘rganiladi; baholash mezoni qonuniylik holati va huquqlar himoyasining ta’minlanishidir.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 45-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-78",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra prokuratura organlari xodimlari Bosh prokuror belgilaydigan tartibda qanday baholashdan o‘tkazilishi lozim? (bitta so‘z)",
+   "w": "attestatsiya",
+   "len": 12,
+   "e": "Prokuratura xodimlarining kasbiy darajasi va lavozimga muvofiqligi Bosh prokuror belgilagan tartibda davriy tekshiriladi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 43-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-79",
+   "tur": "tr",
+   "q": "Prokuratura organlarida bo‘ysunish tartibini yuqoridan quyiga qarab joylashtiring.",
+   "o": [
+    "O‘zbekiston Respublikasi Bosh prokurori",
+    "Samarqand viloyati prokurori",
+    "Urgut tumani prokurori",
+    "Urgut tumani prokurorining yordamchisi"
+   ],
+   "e": "Prokuratura yagona markazlashgan tizim bo‘lib, quyi turuvchi prokurorlar yuqori turuvchi prokurorlarga va Bosh prokurorga bo‘ysunadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 5-modda 2-qism; «Prokuratura to‘g‘risida»gi Qonun 17-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-15-80",
+   "tur": "tr",
+   "q": "Prokurorning ma’muriy ish qo‘zg‘atish haqidagi qarori bo‘yicha harakatlarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prokuror qonun buzilishini aniqlab, ish qo‘zg‘atish haqida qaror chiqaradi",
+    "Qaror vakolatli organ yoki mansabdor shaxsga kelib tushadi",
+    "Organ qarorni qonunda belgilangan muddatda ko‘rib chiqadi",
+    "Ko‘rib chiqish natijasi prokurorga yozma ravishda ma’lum qilinadi"
+   ],
+   "e": "Prokuror qonun buzilishining xususiyatiga qarab qaror chiqaradi; qaror kelib tushgan kundan belgilangan muddatda ko‘rib chiqiladi va natijasi prokurorga yozma ma’lum qilinadi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 39-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "kh-15-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Qashqadaryo viloyati Kitob tumani prokurori Eshmatov Farrux tuman hokimining o‘rinbosari Qodirov Bahodirning yer ajratishdagi harakatlarida mansabdorlik jinoyati alomatlarini aniqladi. Tuman hokimi Normatov Shavkat prokurorni telefon orqali chaqirib, o‘rinbosariga nisbatan jinoyat ishi qo‘zg‘atmaslikni talab qildi. Hokim aks holda tuman Kengashi sessiyasida prokuratura axborotini «qoniqarsiz» deb baholatishini aytdi. Prokuror har yili tuman Kengashiga o‘z faoliyati haqida axborot berib keladi. Hokim «prokuror Kengash oldida hisobot beradi, demak u mahalliy hokimiyatga bo‘ysunadi» deb hisoblaydi.",
+   "savollar": [
+    "Hokimning talabi qonuniymi?",
+    "Kengashga axborot berish majburiyati prokurorni mahalliy hokimiyatga bo‘ysundiradimi?",
+    "Hokimning harakati qanday oqibatlarga olib kelishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Tuman hokimi prokurordan muayyan protsessual qarorni qabul qilmaslikni talab qilishga va bosim o‘tkazishga haqlimi, Kengashga axborot berish esa prokurorning mustaqilligiga ta’sir qiladimi?",
+    "norma": "Konstitutsiyaning 145-moddasi 1-qismiga ko‘ra prokuratura organlari o‘z vakolatlarini boshqa davlat organlari va mansabdor shaxslardan mustaqil ravishda, faqat Konstitutsiya va qonunlarga bo‘ysungan holda amalga oshiradi. «Prokuratura to‘g‘risida»gi Qonunning 5-moddasi 5-qismiga ko‘ra prokuratura faoliyatiga aralashish taqiqlanadi; 6-qismiga ko‘ra prokurorning g‘ayriqonuniy qaror qabul qilishiga erishish maqsadida unga har qanday shaklda ta’sir ko‘rsatish belgilangan tartibda javobgarlikka sabab bo‘ladi; 9-qismiga ko‘ra tuman prokurorlari har yili xalq deputatlari Kengashlariga o‘z faoliyati to‘g‘risida axborot taqdim etadi.",
+    "tahlil": "Hokim mansabdor shaxs sifatida prokurordan jinoyat ishi qo‘zg‘atmaslikni talab qilgan, ya’ni muayyan qaror qabul qilinishiga erishmoqchi bo‘lgan; bu prokuratura faoliyatiga aralashishdir. Kengash sessiyasida baholatish bilan qo‘rqitish ta’sir ko‘rsatish shakli hisoblanadi. Prokurorning Kengashga yillik axborot berishi qonunda nazarda tutilgan oshkoralik vositasi bo‘lib, bo‘ysunishni anglatmaydi, chunki prokuror faqat Konstitutsiya va qonunlarga bo‘ysunadi. Demak, hokimning pozitsiyasi asossiz.",
+    "xulosa": "1) Talab noqonuniy, prokuror uni bajarmasligi va qonunga muvofiq qaror qabul qilishi kerak. 2) Yo‘q, Kengashga axborot berish bo‘ysunish emas, prokuror mustaqil. 3) Prokurorga ta’sir ko‘rsatish hokimni qonunda belgilangan javobgarlikka tortishga asos bo‘ladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Aralashish va mustaqillik masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 145-moddasi va Qonun 5-moddasining tegishli qismlari keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Talab, tahdid va Kengashga axborot berish faktlari norma bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 145-modda 1-qism; «Prokuratura to‘g‘risida»gi Qonun 5-modda 5-qism, 6-qism, 9-qism"
+  },
+  {
+   "id": "kh-15-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Farg‘onalik tadbirkor Ro‘ziyev Oybek «Mega Savdo» MChJdan yetkazib berilmagan tovar uchun zararni undirish maqsadida Andijonlik advokat Zokirova Feruzaga murojaat qildi. Feruzaga guvohnomani Andijon viloyati adliya boshqarmasi bergan. Feruza 2025-yilda Oybekning akasini boshqa, oilaviy nizo bo‘yicha himoya qilgan, «Mega Savdo» MChJ esa hech qachon uning mijozi bo‘lmagan. Oybek telefon orqali kelishib, shartnomani tuzmasdan ishni boshlashni so‘radi. Feruza ham «haqni keyin kelishamiz» deb rozi bo‘ldi. Oybekning yuristi bo‘lgan do‘sti «boshqa viloyat advokati Farg‘onalik mijoz bilan shartnoma tuza olmaydi» deb e’tiroz bildirdi.",
+   "savollar": [
+    "Feruza bu topshiriqni qabul qila oladimi?",
+    "Yuridik yordam ko‘rsatish to‘g‘risidagi bitim qanday shaklda va qanday muhim shartlar bilan tuzilishi kerak?",
+    "Do‘stning e’tirozi asoslimi?"
+   ],
+   "irac": {
+    "muammo": "Advokat oldingi mijozining qarindoshi bilan ishlashi manfaatlar to‘qnashuvi hisoblanadimi, yuridik yordam to‘g‘risidagi bitimni og‘zaki tuzish va boshqa viloyat mijozi bilan ishlash mumkinmi?",
+    "norma": "«Advokatura to‘g‘risida»gi Qonunning 7-moddasi 2-qismiga ko‘ra advokat ilgari yuridik yordam ko‘rsatgan shaxslarning manfaatlari murojaat etgan shaxs manfaatlariga zid kelsa yoki u ishdan shaxsan manfaatdor bo‘lsa, topshiriqni qabul qilishga haqli emas. 9¹-moddaning 1-qismi va 2-qismiga ko‘ra advokatlik faoliyati ishonch bildiruvchi bilan tuziladigan, oddiy yozma shakldagi fuqarolik-huquqiy bitim asosida amalga oshiriladi; 4-qismiga ko‘ra advokat guvohnomani qaysi adliya organi berganidan va mijozning yashash joyidan qat’i nazar bitim tuzishga haqli; 5-qismiga ko‘ra bitimning muhim shartlari: advokat haqidagi ma’lumotlar, topshiriq predmeti, haq to‘lash shartlari, xarajatlarni kompensatsiya qilish tartibi va advokat javobgarligining miqdori va xususiyati.",
+    "tahlil": "Feruza ilgari «Mega Savdo» MChJ manfaatini ifodalamagan, Oybekning akasini esa aloqasiz oilaviy nizoda himoya qilgan; bu manfaatlar zidligini yuzaga keltirmaydi, shaxsiy manfaatdorlik ham ko‘rinmaydi. Telefon orqali og‘zaki kelishuv va haqni keyinga qoldirish qonun talabiga zid: bitim oddiy yozma shaklda, haq to‘lash shartlari kabi muhim shartlar bilan tuzilishi kerak. Feruzaning Andijonda guvohnoma olgani va Oybekning Farg‘onada yashashi bitim tuzishga to‘siq emas.",
+    "xulosa": "1) Ha, manfaatlar zidligi yo‘q, topshiriqni qabul qilishi mumkin. 2) Bitim oddiy yozma shaklda, barcha muhim shartlar, jumladan haq to‘lash shartlari ko‘rsatilgan holda tuzilishi kerak. 3) E’tiroz asossiz: guvohnoma bergan organ va mijozning yashash joyi ahamiyatga ega emas."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Manfaatlar zidligi, bitim shakli va hudud masalalari aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "7-modda 2-qismi va 9¹-moddaning tegishli qismlari to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Akasini himoya qilgani, og‘zaki kelishuv va yashash joyi faktlari baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7-modda 2-qism; «Advokatura to‘g‘risida»gi Qonun 9¹-modda 1-qism, 2-qism, 4-qism, 5-qism"
+  },
+  {
+   "id": "kh-15-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Advokat Xolmatov Baxodir 2024-yil martida Sirdaryo viloyati Guliston tumani hokimining o‘rinbosari etib tayinlandi. Malaka komissiyasi uning advokat maqomini ish davriga to‘xtatib turdi, adliya organi guvohnomasini olib qo‘ydi. 2026-yil 12-yanvarda Baxodir hokim o‘rinbosari lavozimidan ozod qilindi. Shundan keyin u 5 oy davomida biror advokatlik tuzilmasini tuzmadi va mavjud tuzilmalarga kirmadi. Bu davrda Advokatlar palatasining hududiy boshqarmasi unga 2025-yil uchun a’zolik badalini to‘lash haqida xat yubordi. 2026-yil iyun oyida adliya boshqarmasi Baxodirning litsenziyasi amal qilishini tugatish haqida qaror qabul qildi. Baxodir «maqomim to‘xtatib turilgan, buning muddati cheklanmagan» deb qarorni ustidan sudga shikoyat qildi.",
+   "savollar": [
+    "Baxodirning maqomini to‘xtatib turish asosli bo‘lganmi va u qaysi davrga to‘xtatiladi?",
+    "To‘xtatib turish davrida Baxodir Advokatlar palatasining a’zosi hisoblanadimi?",
+    "Litsenziyani tugatish qonuniymi?"
+   ],
+   "dastlabki_xulosa": "Maqom asosli ravishda ish davriga to‘xtatilgan, bu davrda palata a’zoligi ham to‘xtatilgan. Lavozimdan ozod bo‘lgach Baxodir qonunda belgilangan muddatda faoliyatga kirishmagani uchun litsenziyani adliya organi tugatgani qonuniy.",
+   "irac": {
+    "muammo": "Davlat lavozimiga tayinlangan advokatning maqomi qanday to‘xtatib turiladi, bu palata a’zoligiga qanday ta’sir qiladi va lavozimdan ozod bo‘lgach faoliyatga kirishmaslik litsenziyani tugatishga asos bo‘ladimi?",
+    "norma": "«Advokatura to‘g‘risida»gi Qonunning 7-moddasi 6-qismiga ko‘ra advokat davlat xizmatida turishi mumkin emas. 13¹-moddaning 1-qismiga ko‘ra advokat advokatlik faoliyati bilan birga olib borib bo‘lmaydigan doimiy lavozimga tayinlanganda maqomi malaka komissiyasi qarori bilan ish davriga to‘xtatib turiladi; 4-qismiga ko‘ra maqomning to‘xtatib turilishi palataga a’zolikning to‘xtatib turilishiga sabab bo‘ladi; 6-qismiga ko‘ra to‘xtatib turish asoslari tugaganidan keyin 3 oy ichida advokatlik faoliyatiga kirishish kerak, aks holda litsenziya 16-moddada belgilangan tartibda tugatiladi. 16-moddaning 1-qismiga ko‘ra 13¹-moddaning 6-qismi talabi bajarilmaganda litsenziya guvohnoma bergan adliya organining qarori bilan tugatiladi, 11-qismiga ko‘ra bu qaror ustidan sudga shikoyat qilinishi mumkin.",
+    "tahlil": "Hokim o‘rinbosari lavozimi davlat xizmati bo‘lib, advokatlik bilan birga olib borilmaydi, shu sababli malaka komissiyasi maqomni ish davriga to‘g‘ri to‘xtatgan. To‘xtatib turish davrida Baxodirning palataga a’zoligi ham to‘xtatilgan, shuning uchun 2025-yil uchun a’zolik badalini talab qilish asossiz. Baxodirning «muddat cheklanmagan» degan fikri noto‘g‘ri: to‘xtatish ish davriga bo‘lib, 2026-yil 12-yanvarda asos tugagan. Qonunda belgilangan 3 oylik muddat aprel oyida o‘tgan, Baxodir 5 oy davomida faoliyatga kirishmagan. Shu sababli adliya boshqarmasi litsenziyani o‘z qarori bilan tugatishga haqli bo‘lgan; Baxodirning sudga shikoyat qilish huquqi saqlanadi, ammo asosi yo‘q.",
+    "xulosa": "1) To‘xtatib turish asosli, u hokim o‘rinbosari lavozimida ishlagan davrga qo‘llangan. 2) Yo‘q, maqom to‘xtatilgan davrda palata a’zoligi ham to‘xtatiladi, badal talabi asossiz. 3) Litsenziyani tugatish qonuniy, shikoyat qanoatlantirilmasligi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "3 savol bo‘yicha dastlabki pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "To‘xtatib turish, a’zolik va tugatish masalalari aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "7, 13¹ va 16-moddalarning tegishli qismlari to‘g‘ri keltirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Lavozim, badal xati, muddat hisobi va organ vakolati faktlar bilan solishtirilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Har 3 savolga asoslangan yakuniy javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7-modda 6-qism; «Advokatura to‘g‘risida»gi Qonun 13¹-modda 1-qism, 4-qism, 6-qism; «Advokatura to‘g‘risida»gi Qonun 16-modda 1-qism, 11-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Advokatura",
+   "tarif": "Jismoniy va yuridik shaxslarga malakali yuridik yordam ko‘rsatish uchun faoliyat yurituvchi huquqiy institut.",
+   "asos": "Konstitutsiya 141-modda 1-qism"
+  },
+  {
+   "atama": "Advokat",
+   "tarif": "Oliy yuridik ma’lumotga ega, advokatlik faoliyati bilan shug‘ullanish huquqini beruvchi litsenziyani belgilangan tartibda olgan O‘zbekiston Respublikasi fuqarosi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 3-modda 1-qism"
+  },
+  {
+   "atama": "Advokatlik byurosi",
+   "tarif": "Advokat advokatlik faoliyatini yakka tartibda amalga oshirish uchun ta’sis etgan advokatlik tuzilmasi; ta’sis hujjati — ustav.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4¹-modda"
+  },
+  {
+   "atama": "Advokatlik firmasi",
+   "tarif": "Sheriklikka asoslangan va advokatlar tomonidan ta’sis etilgan advokatlik tuzilmasi; sheriklar o‘zaro oddiy yozma sheriklik shartnomasini tuzadi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4²-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Advokatlar hay’ati",
+   "tarif": "A’zolikka asoslangan, advokatlar ta’sis etgan advokatlik tuzilmasi; ta’sis hujjatlari — ustav va ta’sis shartnomasi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4³-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Yuridik maslahatxona",
+   "tarif": "Advokatlar palatasining hududiy boshqarmasi tomonidan tashkil etiladigan, yuridik shaxs maqomiga ega bo‘lmagan advokatlik tuzilmasi.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4⁴-modda 1-qism"
+  },
+  {
+   "atama": "Advokat so‘rovi",
+   "tarif": "Advokatning malakali yuridik yordam uchun zarur ma’lumotnoma, tavsifnoma va boshqa hujjatlarni taqdim etish haqida organ va tashkilotlarga yuboradigan murojaati.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 7¹-modda 1-qism"
+  },
+  {
+   "atama": "Yuridik yordam ko‘rsatish to‘g‘risidagi bitim",
+   "tarif": "Ishonch bildiruvchi shaxs bilan advokat o‘rtasida yuridik yordam ko‘rsatish uchun tuziladigan fuqarolik-huquqiy shartnoma.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 9¹-modda 1-qism, 2-qism"
+  },
+  {
+   "atama": "Advokatlar palatasi",
+   "tarif": "Advokatlik tuzilmalari faoliyatini markazlashgan holda muvofiqlashtiruvchi, advokatlarni kasbiy ta’qiblardan himoya qiluvchi va ularning malakasini oshirishni tashkil etuvchi tashkilot.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 12²-modda"
+  },
+  {
+   "atama": "Malaka komissiyasi",
+   "tarif": "Litsenziya berish masalasini hal etish, advokat qasamyodini qabul qilish va intizomiy ish yuritish uchun Advokatlar palatasining hududiy boshqarmasi huzurida tuziladigan organ.",
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 13-modda 1-qism"
+  },
+  {
+   "atama": "Advokatning daxlsizligi",
+   "tarif": "Advokat shaxsining, shuningdek uning uy-joyi, xizmat xonasi, transporti, aloqa vositalari, xat-xabarlari, ashyolari va hujjatlarining daxlsizligi.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 6-modda 1-qism"
+  },
+  {
+   "atama": "Advokatlik faoliyatining prinsiplari",
+   "tarif": "Advokatning mustaqilligi, kasb etikasi qoidalari, advokatlik siri va qasamyodiga rioya etish, qonunchilikda man qilinmagan usul va vositalarni qo‘llash.",
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 2-modda"
+  },
+  {
+   "atama": "Prokuratura",
+   "tarif": "Bosh prokuror rahbarlik qiladigan, qonunlarning aniq va bir xilda bajarilishini nazorat qiluvchi prokuratura organlarining yagona tizimi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 1-modda"
+  },
+  {
+   "atama": "Prokuror nazorati hujjatlari",
+   "tarif": "Prokuror qonun buzilishiga javoban qo‘llaydigan hujjatlar: protest, qaror, taqdimnoma, ariza va ogohlantiruv.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 37-modda"
+  },
+  {
+   "atama": "Protest",
+   "tarif": "Prokurorning qonunga zid hujjatga yoki mansabdor shaxsning noqonuniy qaroriga nisbatan uni qabul qilgan yoki yuqori turuvchi organga keltiradigan hujjati.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 38-modda 1-qism"
+  },
+  {
+   "atama": "Taqdimnoma",
+   "tarif": "Qonun buzilishi, uning sabablari va shart-sharoitlarini bartaraf etish haqida vakolatli organ yoki mansabdor shaxsga kiritiladigan prokuror hujjati.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 40-modda 1-qism"
+  },
+  {
+   "atama": "Prokuror qarori",
+   "tarif": "Qonun buzilishining xususiyatiga qarab jinoyat ishi, ma’muriy yoki intizomiy javobgarlik to‘g‘risida ish qo‘zg‘atish haqida prokuror chiqaradigan hujjat.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 39-modda 1-qism"
+  },
+  {
+   "atama": "Prokuratura hay’ati",
+   "tarif": "Bosh prokuratura va hududiy prokuraturalarda tuziladigan, qonuniylik holati, kadrlar va prokuratura faoliyati masalalarini ko‘radigan maslahat organi.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 19-modda 3-qism"
+  },
+  {
+   "atama": "Ichki xavfsizlikni ta’minlash bo‘linmasi",
+   "tarif": "Prokuratura xodimlarining xizmat mavqeyini suiiste’mol qilishi, korrupsiya va boshqa nojo‘ya xatti-harakatlari bo‘yicha xizmat tekshiruvlari o‘tkazuvchi bo‘linma.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 46-modda"
+  },
+  {
+   "atama": "Prokuratura organlari xodimlari",
+   "tarif": "Darajali unvonlarga (harbiy unvonlarga) ega bo‘lgan prokuratura organlari va muassasalarining barcha xodimlari hamda ish o‘rganuvchilar.",
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 56-modda 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "kh-15-s1",
+   "vaziyat": "Advokat stajyori Mamatova Shahlo rahbar advokatdan bexabar mijoz bilan o‘zi kelishib, tuman sudida uning da’vo ishi bo‘yicha vakil sifatida qatnashdi. Javobgar taraf stajyorning vakolatiga e’tiroz bildirdi. Shahlo «men advokatlik tuzilmasida stajirovka o‘tayapman» deb javob berdi.",
+   "variantlar": [
+    "E’tiroz asossiz: stajyor tuzilmada ishlagani uchun vakil bo‘la oladi",
+    "E’tiroz asosli: stajyor advokatlik faoliyati bilan mustaqil shug‘ullana olmaydi",
+    "E’tiroz asossiz: rahbar advokat keyinchalik ma’qullasa yetarli"
+   ],
+   "c": 1,
+   "izoh": "Advokat stajyori o‘z faoliyatini advokat rahbarligida, uning alohida topshiriqlarini bajargan holda amalga oshiradi va advokatlik faoliyati bilan mustaqil ravishda shug‘ullanishga haqli emas.",
+   "daraja": 2,
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 8¹-modda 4-qism"
+  },
+  {
+   "id": "kh-15-s2",
+   "vaziyat": "Tuman prokurori davlat mulkini noqonuniy egallab olgan korxonadan uni qaytarish to‘g‘risida iqtisodiy sudga ariza bilan murojaat qildi. Sud arizani davlat boji to‘lanmaganligi sababli harakatsiz qoldirdi. Prokuror bu ajrim ustidan shikoyat qildi.",
+   "variantlar": [
+    "Ajrim to‘g‘ri: davlat boji umumiy tartibda to‘lanadi",
+    "Ajrim to‘g‘ri: boj ish yakunida prokuraturadan undiriladi",
+    "Ajrim noto‘g‘ri: prokuror arizasidan davlat boji olinmaydi"
+   ],
+   "c": 2,
+   "izoh": "Prokuror fuqarolar, yuridik shaxslar va davlatning huquqlari hamda qonuniy manfaatlarini himoya qilish uchun sudga ariza bilan murojaat qilishga haqli va uning arizasidan davlat boji olinmaydi.",
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 41-modda 1-qism, 3-qism"
+  },
+  {
+   "id": "kh-15-s3",
+   "vaziyat": "Viloyat prokurori fuqarolarning shikoyati asosida 2025-yilda qonuniy kuchga kirgan fuqarolik ishini o‘rganish uchun tuman sudidan talab qilib oldi. Sud raisi «ish arxivga topshirilgan, hal qiluv qarori kuchga kirgan, prokurorga berilmaydi» deb rad etdi.",
+   "variantlar": [
+    "Rad etish asossiz: prokuror kuchga kirgan har qanday ishni talab qilib olishga haqli",
+    "Rad etish asosli: arxivdagi ishlar sud ruxsatisiz berilmaydi",
+    "Rad etish asosli: ishni Bosh prokuror so‘rovi bilangina olish mumkin"
+   ],
+   "c": 0,
+   "izoh": "Sudning hukmi, hal qiluv qarori, ajrimi va qarori qonuniy kuchga kirgan har qanday ishni prokuror o‘z vakolatlari doirasida suddan talab qilib olish huquqiga ega.",
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 34-modda 1-qism"
+  },
+  {
+   "id": "kh-15-s4",
+   "vaziyat": "Viloyat prokuraturasi prokurori Yo‘ldoshev Ilhom kechki vaqtlarda universitetda haq evaziga soatbay dars beradi. Ichki xavfsizlikni ta’minlash bo‘linmasi buni xizmat cheklovlarining buzilishi deb hisoblab, unga intizomiy jazo qo‘llashni taklif qildi. Ilhom bu taklif ustidan e’tiroz bildirdi.",
+   "variantlar": [
+    "E’tiroz asosli: pedagogik faoliyat cheklovlar qatoriga kirmaydi",
+    "E’tiroz asossiz: haq to‘lanadigan qo‘shimcha ish taqiqlangan",
+    "E’tiroz asossiz: dars berish Bosh prokuror ruxsati bilan mumkin"
+   ],
+   "c": 0,
+   "izoh": "Prokuratura xodimlari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishga haqli emas; pedagogik faoliyat esa istisno sifatida ruxsat etilgan.",
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 43¹-modda 1-qism"
+  },
+  {
+   "id": "kh-15-s5",
+   "vaziyat": "«Huquq va Adolat» advokatlik firmasining sherigi Rasulov Jahongir sheriklik shartnomasidan chiqib, o‘z byurosini ochdi. U o‘zi yuritayotgan 12 ta ishni yangi byurosiga olib ketdi. Boshqaruvchi sherik bu ishlarni firmaga qaytarishni talab qildi.",
+   "variantlar": [
+    "Talab asossiz: sherik o‘z ishlarini olib ketishga haqli",
+    "Talab asossiz: ishlar palata qarori bilan taqsimlanadi",
+    "Talab asosli: ishlar boshqaruvchi sherikka topshirilishi shart"
+   ],
+   "c": 2,
+   "izoh": "Sheriklardan biri sheriklik shartnomasidan chiqqanda u o‘zi yuridik yordam ko‘rsatgan barcha ishlar bo‘yicha ish yuritishni boshqaruvchi sherikka topshirishi shart.",
+   "daraja": 3,
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4²-modda 8-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "kh-15-m1",
+   "ko_rsatma": "Advokat maqomini to‘xtatib turish asosini to‘xtatib turish muddati bilan moslang",
+   "juftlar": [
+    [
+     "Og‘ir kasallik tufayli vaqtincha mehnatga qobiliyatsizlik",
+     "Sog‘ayguncha, biroq ko‘pi bilan 1 yilga"
+    ],
+    [
+     "Harbiy xizmatga chaqirilish",
+     "Harbiy xizmatni o‘tash davriga"
+    ],
+    [
+     "Ta’lim muassasasiga o‘qishga kirish",
+     "O‘qish davriga, biroq ko‘pi bilan 3 yilga"
+    ],
+    [
+     "3 yoshgacha bolani parvarish qilish ta’tili",
+     "Ta’til vaqtiga"
+    ],
+    [
+     "Advokatlik tuzilmasidan chiqish",
+     "Boshqa tuzilmaga kirguncha, 3 oydan oshmagan muddatga"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 13¹-modda 1-qism"
+  },
+  {
+   "id": "kh-15-m2",
+   "ko_rsatma": "Prokuratura organlari xodimining ish stajini unga beriladigan qo‘shimcha yillik ta’til bilan moslang",
+   "juftlar": [
+    [
+     "10 yildan ortiq ish staji",
+     "5 kalendar kun"
+    ],
+    [
+     "15 yildan ortiq ish staji",
+     "10 kalendar kun"
+    ],
+    [
+     "20 yildan ortiq ish staji",
+     "15 kalendar kun"
+    ],
+    [
+     "Asosiy haq to‘lanadigan yillik ta’til",
+     "30 kalendar kun"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 50-modda 3-qism"
+  },
+  {
+   "id": "kh-15-m3",
+   "ko_rsatma": "Advokatlik tuzilmasini uning o‘ziga xos belgisi bilan moslang",
+   "juftlar": [
+    [
+     "Advokatlik byurosi",
+     "Advokat faoliyatni yakka tartibda yuritadi, ta’sis hujjati — ustav"
+    ],
+    [
+     "Advokatlik firmasi",
+     "Sheriklik shartnomasiga asoslanadi"
+    ],
+    [
+     "Advokatlar hay’ati",
+     "A’zolikka asoslanadi, ustav va ta’sis shartnomasiga ega"
+    ],
+    [
+     "Yuridik maslahatxona",
+     "Palataning hududiy boshqarmasi tashkil etadi, yuridik shaxs emas"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 4¹-modda; «Advokatura to‘g‘risida»gi Qonun 4²-modda; «Advokatura to‘g‘risida»gi Qonun 4³-modda; «Advokatura to‘g‘risida»gi Qonun 4⁴-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "kh-15-b1",
+   "matn": "Advokat, uning sha’ni, qadr-qimmati va kasbiy faoliyati ___ himoyasida bo‘ladi va qonun bilan muhofaza qilinadi.",
+   "javob": [
+    "davlat"
+   ],
+   "daraja": 1,
+   "asos": "Konstitutsiya 142-modda 3-qism"
+  },
+  {
+   "id": "kh-15-b2",
+   "matn": "Prokuratura organlarining asosiy vazifalari qonun ___ ta’minlash, qonuniylikni mustahkamlash, fuqarolarning huquq hamda erkinliklarini, jamiyat va davlatning qonun bilan qo‘riqlanadigan manfaatlarini himoya qilishdan iborat.",
+   "javob": [
+    "ustuvorligini"
+   ],
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 2-modda"
+  },
+  {
+   "id": "kh-15-b3",
+   "matn": "Byuro direktori lavozimiga ko‘ra O‘zbekiston Respublikasi Bosh davlat ___ hisoblanadi.",
+   "javob": [
+    "ijrochisi"
+   ],
+   "daraja": 2,
+   "asos": "«Prokuratura to‘g‘risida»gi Qonun 18¹-modda 2-qism"
+  },
+  {
+   "id": "kh-15-b4",
+   "matn": "Advokatura — huquqiy institut bo‘lib, u advokatlik faoliyati bilan shug‘ullanuvchi shaxslar hamda xususiy advokatlik amaliyoti bilan shug‘ullanuvchi ayrim shaxslarning mustaqil, ___, kasbiy birlashmalarini o‘z ichiga oladi.",
+   "javob": [
+    "ko‘ngilli"
+   ],
+   "daraja": 2,
+   "asos": "«Advokatura to‘g‘risida»gi Qonun 1-modda"
+  },
+  {
+   "id": "kh-15-b5",
+   "matn": "Advokat qasamyodi: «O‘z kasbiy burchimni halol va vijdonan bajarishga, inson huquqlari va erkinliklarini hamisha himoya qilishga, advokatlik sirini saqlashga, O‘zbekiston Respublikasining Konstitutsiyasi va qonunlariga ___ rioya etishga tantanali qasamyod qilaman».",
+   "javob": [
+    "qat’iy"
+   ],
+   "daraja": 1,
+   "asos": "«Advokatlik faoliyatining kafolatlari va advokatlarning ijtimoiy himoyasi to‘g‘risida»gi Qonun 3-modda"
+  }
+ ]
+}

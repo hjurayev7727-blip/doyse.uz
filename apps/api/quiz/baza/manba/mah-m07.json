@@ -1,0 +1,1679 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ma’muriy aktning haqiqiy emasligi",
+ "mavzu_id": "m07",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturida M7/S7 (ma’muriy aktning haqiqiy emasligi: nuqson turlari, nol akt, noqonuniy va qonuniy aktni bekor qilish, ishonchni himoya qilish, sud tartibida haqiqiy emas deb topish) ga mos. baza/mh-a08 da so‘ralgan 59-moddaning asosiy qismlari, 55, 57, 58, 60, 61-moddalar takrorlanmasligi uchun bu yerda ishonch himoyasi istisnolari, qonuniy hujjatni bekor qilish asoslari, vaqt bo‘yicha oqibatlar, Kodeksdagi haqiqiy emas deb topish tartibi va darslikning 7-bobi asos qilib olingan.",
+ "dastur_mavzu_raqami": 7,
+ "manbalar": [
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457 (kuchga kirgan sana 10.01.2019), 4, 16, 16-1, 32-1, 37, 38, 39-3, 58, 59, 60, 61, 62, 69-1, 69-2, 70, 82, 84-moddalar (amaldagi tahrir, 2021-yil O‘RQ-683, 2025-yil O‘RQ-1070, 2026-yil 13-iyuldagi O‘RQ-1158 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-3492199",
+  "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 25.01.2018, O‘RQ-462, 9, 10, 11, 11-1, 16, 26-1, 27, 66, 67-3, 67-4, 92-2, 93-1, 94-2, 185, 186, 187-2, 188-3, 188-4, 189-2 – 189-6-moddalar (amaldagi tahrir, 2026-yil O‘RQ-1165 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-3527353",
+  "Ma’muriy huquq darsligi (2-versiya), 7-bob, 7.1–7.6: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M7/S7"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-07-01",
+   "tur": "test",
+   "q": "Tuman hokimligi Saidova Malikaning savdo ruxsatnomasi haqidagi arizasini rad etishdan oldin, qonun talab qilishiga qaramay, uning tushuntirishini tinglamadi. Darslikdagi tasnifga ko‘ra bu nuqson qaysi guruhga kiradi?",
+   "o": [
+    "Ijro bosqichi nuqsonlariga",
+    "Protsedura nuqsonlariga",
+    "Mazmun nuqsonlariga",
+    "Vakolat nuqsonlariga"
+   ],
+   "e": "Manfaatdor shaxsni tinglamaslik, manfaatdor mansabdorning ishtiroki yoki majburiy majlisning o‘tkazilmasligi aktni qabul qilish tartibidagi kamchilik sifatida baholanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-02",
+   "tur": "test",
+   "q": "Tuman madaniyat bo‘limi o‘z vakolatiga kirmaydigan masala bo‘yicha Ro‘zmetov Bahromga ko‘chada savdo qilish uchun ruxsatnoma berdi. Darslik yondashuviga ko‘ra bu ruxsatnoma qanday baholanadi?",
+   "o": [
+    "Protsessual hujjat hisoblanadi",
+    "Qonuniy akt hisoblanadi",
+    "Nol akt deb hisoblanadi",
+    "Bahslanadigan akt hisoblanadi"
+   ],
+   "e": "Bo‘lim ma’muriy organ bo‘lib, nuqson vakolat chegarasidan chiqish bilan bog‘liq; darslik bunday nuqsonni nollik emas, oddiy noqonuniylik holati deb biladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-03",
+   "tur": "test",
+   "q": "Inspeksiya kichik sanitariya kamchiligi uchun Yo‘ldoshev Ravshanning oshxonasi faoliyatini to‘xtatdi, holbuki qonun bunday holatda ogohlantirish bilan cheklanishga imkon beradi. Darslikka ko‘ra bu nuqson qaysi guruhga kiradi?",
+   "o": [
+    "Protsedura nuqsonlariga",
+    "Hisob nuqsonlariga",
+    "Shakl nuqsonlariga",
+    "Mazmun nuqsonlariga"
+   ],
+   "e": "Mutanosib bo‘lmagan yoki ixtiyoriylik chegarasidan chiqqan qaror aktning mazmunidagi kamchilik sifatida baholanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-04",
+   "tur": "test",
+   "q": "Darslikka ko‘ra nol akt qanday huquqiy oqibat keltirib chiqaradi?",
+   "o": [
+    "Bekor qilingan paytdan oqibati to‘xtaydi",
+    "Vakolatli organ bekor qilguncha amal qiladi",
+    "Qabul qilingan paytdan hech qanday oqibat yo‘q",
+    "Adresat roziligi bilan oqibat keltirib chiqaradi"
+   ],
+   "e": "Aynan shu belgi nol aktni bahslanadigan aktdan ajratib turuvchi asosiy farq hisoblanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-05",
+   "tur": "test",
+   "q": "Darslikka ko‘ra sud ma’muriy aktni nol deb e’tirof etsa, bu qaror huquqiy holatga qanday ta’sir qiladi?",
+   "o": [
+    "Mavjud holatni tasdiqlaydi, yangisini yaratmaydi",
+    "Aktni o‘zgartirib, uni qonuniy holatga keltiradi",
+    "Aktni shu kundan boshlab kuchdan mahrum qiladi",
+    "Aktni qabul qilgan organga qayta ko‘rishni yuklaydi"
+   ],
+   "e": "Nemis doktrinasiga ko‘ra nollikni e’tirof etuvchi qaror yangi huquqiy holat yaratmaydi, mavjudini qayd etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-06",
+   "tur": "test",
+   "q": "Darslikka ko‘ra nemis doktrinasida aktni nol deb hisoblashning asosiy mezoni nima?",
+   "o": [
+    "Nuqsonning takroriyligi va qasddan qilingani",
+    "Yetkazilgan zararning miqdori va davomiyligi",
+    "Aktni qabul qilgan organning darajasi va turi",
+    "Nuqsonning o‘ta jiddiyligi va ochiq-oydinligi"
+   ],
+   "e": "Nuqsonning og‘irligi va ravshanligi birga talab qilinadi; boshqa hollarda akt nuqsonli bo‘lsa ham bahslanadigan bo‘lib qoladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-07",
+   "tur": "test",
+   "q": "Tuman hokimligi Qodirova Zuhraga 2023-yilda buzib yuborilgan va o‘rni asfalt qilingan binoni 10 kun ichida ta’mirlash majburiyatini yukladi. Darslikdagi nollikning tipik holatlaridan qaysi biri bu vaziyatga mos keladi?",
+   "o": [
+    "Aktni hech kim amalda ijro eta olmaydi",
+    "Akt huquqbuzarlik sodir etishni talab qiladi",
+    "Organ sud vakolatiga daxl qilgan",
+    "Aktni qaysi organ chiqargani noma’lum"
+   ],
+   "e": "Mavjud bo‘lmagan obyektni ta’mirlash obyektiv jihatdan imkonsiz, shuning uchun bunday majburiyatni hech kim bajara olmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-08",
+   "tur": "test",
+   "q": "Tuman hokimi o‘z qarori bilan Azimov Bekzodni qo‘shnisining mol-mulkini o‘g‘irlashda aybdor deb topdi va unga jarima tayinladi. Darslikdagi nollikning tipik holatlaridan qaysi biri bu vaziyatga mos keladi?",
+   "o": [
+    "Eng muhim shakliy unsur mutlaqo yo‘q",
+    "Akt huquqbuzarlik sodir etishni talab qiladi",
+    "Aktni hech kim amalda ijro eta olmaydi",
+    "Organ sud vakolatiga daxl qilgan"
+   ],
+   "e": "Shaxsni jinoyatda aybdor deb topish odil sudlov vakolatiga kiradi; ijro organining uni o‘zlashtirishi hokimiyatlar bo‘linishiga zid.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-09",
+   "tur": "test",
+   "q": "Sobirov Anvar pochta orqali imzosiz, muhrsiz va qaysi organdan yuborilgani ko‘rsatilmagan «uyni 5 kunda buzish to‘g‘risida qaror» oldi. Darslikka ko‘ra bu hujjat nol hisoblanishiga qaysi holat asos bo‘ladi?",
+   "o": [
+    "Aktni hech kim amalda ijro eta olmaydi",
+    "Organ sud vakolatiga daxl qilgan",
+    "Aktni qaysi organ chiqargani noma’lum",
+    "Akt asoslantiruvchi qismga ega emas"
+   ],
+   "e": "Muallifi aniqlanmaydigan hujjatni hech bir ma’muriy organ irodasining ifodasi deb bo‘lmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-10",
+   "tur": "test",
+   "q": "Darslikka ko‘ra «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunda aktning nolligi masalasi qanday aks etgan?",
+   "o": [
+    "Nollik asoslarini Vazirlar Mahkamasi belgilashi aytilgan",
+    "Nol aktlar shikoyat predmeti bo‘la olmasligi belgilangan",
+    "Haqiqiy emas deb topish qayd etilgan, asoslari sanalmagan",
+    "Nollik asoslari alohida moddada to‘liq sanab o‘tilgan"
+   ],
+   "e": "Shu sababli nollik holatlari qiyosiy tajribaga tayangan doktrina orqali aniqlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-11",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Shershtoboyev aniqlaganidek, aksariyat huquq tizimlari nuqsonli aktga nisbatan qaysi konstruksiyani afzal ko‘radi?",
+   "o": [
+    "Aktning bahslanadiganligi konstruksiyasini",
+    "Avtomatik bekor bo‘lish konstruksiyasini",
+    "Sud tasdig‘iga muhtojlikning konstruksiyasini",
+    "Aktning nolligi konstruksiyasini"
+   ],
+   "e": "Muallif nuqsonli aktni nol deb e’lon qilishni istisno holat deb hisoblaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-12",
+   "tur": "test",
+   "q": "Tuman hokimligining Rasulov Akbarga nisbatan qabul qilgan qarori bahslanadigan akt hisoblanadi. Darslikka ko‘ra quyidagilardan qaysi biri bu aktni bekor qilish yo‘llariga kirmaydi?",
+   "o": [
+    "Akbarning aktdan bir tomonlama voz kechishi",
+    "Aktni qabul qilgan organning o‘z qarori",
+    "Ma’muriy sudning ish yuritish tartibidagi qarori",
+    "Yuqori organning shikoyat bo‘yicha qarori"
+   ],
+   "e": "Bahslanadigan akt vakolatli ommaviy subyekt qarori bilan kuchdan mahrum qilinadi; adresatning xohishi buning uchun yetarli emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-13",
+   "tur": "test",
+   "q": "Hech kim shikoyat qilmagan holda tuman qurilish bo‘limi 2025-yilda o‘zi bergan ruxsatnomani o‘z tashabbusi bilan qayta ko‘rmoqda. Qaysi holat Qonunga ko‘ra bo‘limga uni bekor qilish yoki o‘zgartirish huquqini beradi?",
+   "o": [
+    "Adresat bo‘lim bilan boshqa ish bo‘yicha sudlashayotgani",
+    "Bo‘lim boshlig‘i lavozimga yangi tayinlangani",
+    "Ruxsatnomaning qonunchilikka nomuvofiqligi aniqlangani",
+    "Ruxsatnoma 1 yildan ortiq vaqtdan beri amal qilayotgani"
+   ],
+   "e": "Organ o‘z hujjatini qonunchilikdagi o‘zgartishlar, jamoat manfaatiga tahdidning oldini olish yoki hujjat nomuvofiqligi sababli qayta ko‘rishga haqli; boshqa sabablar bunday huquq bermaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-14",
+   "tur": "test",
+   "q": "Hokimlik Karimov Dilshodga do‘kon uchun ruxsatnoma bergan, unda muayyan shart yuzaga kelsa bekor qilish imkoniyati nazarda tutilgan. Shart yuzaga keldi, biroq Dilshod hozir ham barcha talablarga javob beradi va unga xuddi shunday ruxsatnoma qayta berilishi kerak bo‘ladi. Hokimlik ruxsatnomani bekor qila oladimi?",
+   "o": [
+    "Bekor qila olmaydi: hujjat takroran qabul qilinishi lozim",
+    "Bekor qila olmaydi: qonuniy hujjat bekor qilinmaydi",
+    "Bekor qila oladi, ammo sud tartibida va prokuror xulosasi bilan",
+    "Bekor qila oladi: imkoniyat hujjatning o‘zida bor"
+   ],
+   "e": "Bir xil mazmundagi hujjatni qayta qabul qilish uchun asos saqlanib turgan bo‘lsa, uni bekor qilish ma’nosiz bo‘lgani sababli Qonun bunga yo‘l qo‘ymaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 13-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-15",
+   "tur": "test",
+   "q": "Qonunga muvofiq qabul qilingan hujjat bilan fermer Normatov Jasurga paxta yig‘ishtirish uchun davlat traktori bepul foydalanishga berildi. Jasur traktorni boshqa shaxsga ijaraga berib, daromad oldi. Organ hujjatni bekor qilib, uni qabul qilingan kundan e’tiboran kuchsiz deb belgilamoqchi. Organ bunga haqlimi?",
+   "o": [
+    "Haqli emas: buning uchun sud qarori kerak",
+    "Haqli: buyumdan maqsadsiz foydalanilgan",
+    "Haqli emas: qonuniy hujjatga orqaga kuch berilmaydi",
+    "Haqli, lekin Jasurning roziligi bilan"
+   ],
+   "e": "Qonuniy hujjatni o‘tgan davr uchun bekor qilishga ayrim asoslar bo‘yicha, shu jumladan berilgan buyumdan maqsadsiz foydalanilgan holatda yo‘l qo‘yiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 12-qism; 59-modda 14-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-16",
+   "tur": "test",
+   "q": "Hokimlik Sultonova Dildoraga qonunga muvofiq 6 oylik sayyor savdo ruxsatnomasi bergan. Dildora muddatni 1 yilga uzaytirishni so‘radi; bu boshqa manfaatdor shaxslarga hech qanday qiyinchilik tug‘dirmaydi. Hokimlik hujjatni shu tarzda o‘zgartirishga haqlimi?",
+   "o": [
+    "Haqli emas: buni yuqori turuvchi organ hal qilishi kerak",
+    "Haqli: o‘zgartirish adresat foydasiga amalga oshadi",
+    "Haqli emas: qonuniy hujjat o‘zgartirilmaydi",
+    "Haqli, lekin sudning ruxsati olingan taqdirdagina"
+   ],
+   "e": "Qonuniy hujjatni manfaatdor shaxs foydasiga, boshqalarga qiyinchilik tug‘dirmagan holda o‘zgartirishga Qonun yo‘l qo‘yadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 12-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-17",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagi qaysi holatda g‘ayrihuquqiy ma’muriy hujjatni orqaga qaytish kuchi bilan bekor qilish qoidasi tatbiq etilmaydi?",
+   "o": [
+    "Qonun ishonchni hisobga olmay bekor qilishni talab etsa",
+    "Shaxs berilgan mablag‘dan maqsadli foydalanmagan bo‘lsa",
+    "Shaxs hujjatga oid qo‘shimcha majburiyatni bajarmasa",
+    "Hujjat organga tahdid qilish oqibatida qabul qilinsa"
+   ],
+   "e": "Orqaga qaytish kuchi ishonch himoyalanmaydigan holatlarning shaxs xulq-atvori bilan bog‘liq qismiga tatbiq etiladi; qonunning bevosita talabi bu ro‘yxatga kiritilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism; 59-modda 8-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-18",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy aktni bekor qilishning vaqt bo‘yicha umumiy qoidasi qanday?",
+   "o": [
+    "Sud belgilagan sanadan e’tiboran bekor qilinadi",
+    "Kelajakka nisbatan (ex nunc) bekor qilinadi",
+    "Adresat tanlagan sanadan e’tiboran bekor qilinadi",
+    "Orqaga qaytish kuchi bilan (ex tunc) bekor qilinadi"
+   ],
+   "e": "O‘tgan davrga ta’sir qiluvchi bekor qilish istisno bo‘lib, qonunda ko‘rsatilgan hollardagina qo‘llanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-19",
+   "tur": "test",
+   "q": "Darslikka ko‘ra nuqsonli aktning taqdirini belgilashda amaliyotda qaysi 2 savol hal qiluvchi?",
+   "o": [
+    "Akt qaysi tilda va qaysi organ tomonidan qabul qilingan",
+    "Akt yozma yoki og‘zaki va muddatli yoki muddatsizmi",
+    "Akt qonuniymi va u naf beradimi yoki yuk yuklaydimi",
+    "Akt e’lon qilinganmi va uni kim imzolagan"
+   ],
+   "e": "Ana shu 2 mezonning kesishmasi bekor qilish rejimini belgilab beradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-20",
+   "tur": "test",
+   "q": "Inspeksiya Olimov Rustamga qonunda nazarda tutilmagan qo‘shimcha hisobot topshirish majburiyatini yukladi va keyin bu xatoni o‘zi aniqladi. Darslikka ko‘ra aktni bekor qilishga ishonch himoyasi to‘siq bo‘ladimi?",
+   "o": [
+    "Bo‘lmaydi: yuklovchi aktni bekor qilish to‘siqsiz",
+    "Bo‘ladi: bekor qilish sud orqali amalga oshadi",
+    "Bo‘ladi: har qanday akt ishonch bilan himoyalangan",
+    "Bo‘lmaydi, ammo uni yuqori organ bekor qiladi"
+   ],
+   "e": "Adresatga yuk yuklovchi noqonuniy aktning bekor qilinishi uning manfaatiga xizmat qiladi, shu sababli ishonchni himoya qilish masalasi tug‘ilmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-21",
+   "tur": "test",
+   "q": "Hokimlik qarori bilan Xudoyqulov Sheraliga ijaradagi bino uchun 2 yillik ijara to‘lovidan imtiyoz berildi; Sherali tejalgan mablag‘ni ishlab chiqarishni kengaytirishga yo‘naltirdi. Keyin qaror noqonuniy ekani ma’lum bo‘ldi, Sherali buni bilmagan. Qonunga ko‘ra uning ishonchi himoya qilinadimi?",
+   "o": [
+    "Himoya qilinmaydi: qarorning noqonuniyligi yetarli",
+    "Himoya qilinadi: hujjatdagi imtiyozdan foydalangan",
+    "Himoya qilinmaydi: imtiyozni qaytarishi shart",
+    "Himoya qilinadi: bino davlat mulki bo‘lgani uchun"
+   ],
+   "e": "Vijdonan harakat qilgan shaxs hujjatda belgilangan naf va imtiyozlardan foydalangan bo‘lsa, Qonun uning ishonchini himoyaga loyiq deb biladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-22",
+   "tur": "test",
+   "q": "Tursunova Mohira arizasiga ilova qilingan yer tuzish xulosasini o‘qimay topshirdi; xulosada uchastka qo‘riqlanadigan hududda ekani aniq yozilgan edi. Organ baribir unga qurilishga ruxsat berdi va endi ruxsatni bekor qilmoqda. Mohiraning ishonchi himoya qilinadimi?",
+   "o": [
+    "Himoya qilinmaydi: ruxsat aldash yo‘li bilan olingan",
+    "Himoya qilinadi: u organni aldash yoki tahdid yo‘liga bormagan",
+    "Himoya qilinadi: xatoga organning o‘zi yo‘l qo‘ygan",
+    "Himoya qilinmaydi: noqonuniylikni o‘z aybi bilan bilmagan"
+   ],
+   "e": "Shaxs o‘zi taqdim etgan hujjatdagi ravshan ma’lumotni e’tiborsiz qoldirgan bo‘lsa, g‘ayrihuquqiylikdan bexabarligi uning o‘z aybi bilan izohlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-23",
+   "tur": "test",
+   "q": "Maxsus qonunda talablarga javob bermaydigan dorixona litsenziyalari egasining ishonchi hisobga olinmagan holda bekor qilinishi belgilangan. Litsenziya egasi Hakimov Odil vijdonan harakat qilgan va jihozlarga mablag‘ sarflagan. Odilning ishonchi himoya qilinadimi?",
+   "o": [
+    "Himoya qilinmaydi: u noqonuniylikni bilgan",
+    "Himoya qilinadi: u vijdonan harakat qilgan",
+    "Himoya qilinmaydi: qonun shuni talab etadi",
+    "Himoya qilinadi: u jihozga mablag‘ sarflagan"
+   ],
+   "e": "Ishonch himoyasini hisobga olmasdan bekor qilish talab etilgan hollarda shaxsning vijdonan harakat qilgani ham, sarflagan mablag‘i ham hal qiluvchi ahamiyatga ega bo‘lmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-24",
+   "tur": "test",
+   "q": "Hokimlik Ravshanov Olimjonga omborni kafe sifatida foydalanishga ruxsat berib, unda 3 oy ichida yong‘in signalizatsiyasini o‘rnatish majburiyatini belgilagan. Olimjon buni bajarmadi; keyin ruxsat noqonuniy berilgani aniqlandi. Olimjonning ishonchi himoya qilinadimi?",
+   "o": [
+    "Himoya qilinmaydi: qo‘shimcha majburiyat bajarilmagan",
+    "Himoya qilinadi: u ruxsatdan foydalanib kelgan",
+    "Himoya qilinmaydi: ruxsat aldash yo‘li bilan olingan",
+    "Himoya qilinadi: noqonuniylikka hokimlik aybdor"
+   ],
+   "e": "Hujjat bilan bog‘liq majburiyatni bajarmagan shaxs o‘z zimmasidagi shartni buzgan, shuning uchun uning ishonchi qonun himoyasidan chiqadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-25",
+   "tur": "test",
+   "q": "Usmonov Diyor ruxsatnoma olish uchun mansabdor shaxsga pora berdi va ruxsatnoma asosida qurilishni boshladi. Pora fakti aniqlangach, hokimlik ruxsatnomani bekor qilmoqda. Diyorning ishonchi himoya qilinadimi?",
+   "o": [
+    "Himoya qilinmaydi: u qo‘shimcha majburiyatni bajarmagan",
+    "Himoya qilinmaydi: organga g‘ayrihuquqiy ta’sir qilingan",
+    "Himoya qilinadi: u qurilishga mablag‘ sarflagan",
+    "Himoya qilinadi: pora masalasi jinoyat ishida hal etiladi"
+   ],
+   "e": "Organga g‘ayrihuquqiy ta’sir ko‘rsatish orqali olingan hujjatga tayanish vijdonan ishonch deb baholanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-26",
+   "tur": "test",
+   "q": "Sud noqonuniy berilgan ruxsatnoma bo‘yicha Murodov Elbekning ishonchi himoyaga loyiq ekanini inobatga olib, ruxsatnomani saqlab qoldi. Darslikka ko‘ra bu ishonch himoyasining qaysi shakli?",
+   "o": [
+    "Intizomiy himoya",
+    "Mulkiy himoya",
+    "Protsessual himoya",
+    "Mavjudlik himoyasi"
+   ],
+   "e": "Bu shaklda himoya pul to‘lovi orqali emas, aktning huquqiy kuchini saqlash orqali amalga oshadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-27",
+   "tur": "test",
+   "q": "Tuman hokimligi kafe yozgi maydonchalariga ruxsat berish amaliyotini 1 yil ichida 4 marta o‘zgartirdi. Har safar yangi talab barcha arizachilarga birdek qo‘llandi va jamoat manfaati bilan izohlandi. Tadbirkor Aliyev Farrux shikoyat qilmoqda. Qonunga ko‘ra amaliyot o‘zgarishiga qo‘yiladigan qaysi talab buzilgan?",
+   "o": [
+    "Jamoat manfaatiga asoslanishi",
+    "Choraning mutanosib bo‘lishi",
+    "Amaliyotning umumiy tus olishi",
+    "Amaliyotning barqaror bo‘lishi"
+   ],
+   "e": "Amaliyotni o‘zgartirish asosli va hammaga birdek qo‘llangan bo‘lsa ham, uni tez-tez o‘zgartirish shaxslarning qonuniy kutishlarini izdan chiqaradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 16-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-28",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi To‘xtasinov Boburning arizasi bo‘yicha ish yuritishni Bobur ishtiroki zarur bo‘lgan majlisga uzrsiz sabab bilan kelmagani uchun tugatdi. Qonunga ko‘ra bu tugatish qanday hujjat bilan rasmiylashtiriladi?",
+   "o": [
+    "Protsessual hujjat bilan",
+    "Majlis bayonnomasi bilan",
+    "Ma’muriy hujjat bilan",
+    "Ijro hujjati bilan"
+   ],
+   "e": "Tugatish manfaatdor shaxsning huquq va majburiyatlarini mohiyatan belgilamaydi, u faqat ish yuritishning taqdirini hal qiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-29",
+   "tur": "test",
+   "q": "Ish yuritish davomida organ Bozorov Shuhratning majlisni keyinga qoldirish haqidagi iltimosnomasini rad etdi; Qonunda bu rad etish ustidan alohida shikoyat nazarda tutilmagan. Darslikka ko‘ra bunday protsessual nuqson odatda qanday baholanadi?",
+   "o": [
+    "Hech qanday huquqiy ahamiyatga ega bo‘lmaydi",
+    "Ish yuritishni avtomatik ravishda tugatadi",
+    "Yakuniy ma’muriy hujjat bilan birga baholanadi",
+    "Alohida sud ishida haqiqiy emas deb topiladi"
+   ],
+   "e": "Ishni hal etmaydigan hujjatning kamchiligi yakuniy qarorning qonuniyligiga ta’sir qilgan-qilmaganiga qarab tekshiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-30",
+   "tur": "test",
+   "q": "Hokimlik xodimlari hech qanday qaror rasmiylashtirmay, Qosimov Nodirning do‘koni peshtoqidagi yozuvni bo‘yab tashladi. Nodir ma’muriy sudga murojaat qildi. Sud talabni asosli deb topsa, Kodeksga ko‘ra qanday hal qiluv qarori qabul qiladi?",
+   "o": [
+    "Harakatlarni haqiqiy emas deb topadi",
+    "Harakatlarni bekor qilish haqida qaror chiqaradi",
+    "Harakatlarni nol deb e’lon qiladi",
+    "Harakatlarni qonunga xilof deb topadi"
+   ],
+   "e": "Qarorlarga va harakatlarga (harakatsizlikka) nisbatan turli ta’riflar qo‘llanadi: «haqiqiy emas» degan baho qarorlarga tegishli.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 189-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-31",
+   "tur": "test",
+   "q": "Tuman obodonlashtirish xizmati qarorsiz Hasanova Zulfiyaning hovlisi oldidagi 3 tup daraxtni kesib, yog‘ochni olib ketdi. Darslikka ko‘ra bunday faktik harakatdan himoyalanishning qaysi usuli qo‘llanilMAYDI?",
+   "o": [
+    "Harakat noqonuniyligini sudda e’tirof ettirish",
+    "Harakatni ma’muriy akt kabi bekor qilish",
+    "Organni yog‘ochni qaytarishga majburlash",
+    "Yetkazilgan zararni qoplashni undirish"
+   ],
+   "e": "Amalga oshib bo‘lgan faktik harakatni kuchdan mahrum qilib bo‘lmaydi, shu sababli himoya uning oqibatlarini bartaraf etish va zararni qoplashga qaratiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-32",
+   "tur": "test",
+   "q": "Sud tuman hokimligining Valiyeva Ozodaga ruxsat bermaslik haqidagi qarorini haqiqiy emas deb topdi. Kodeksga ko‘ra sud hokimlik zimmasiga qanday majburiyat yuklaydi?",
+   "o": [
+    "Qonunga muvofiq qaror qabul qilish va ijro haqida xabar berish",
+    "Ozodaga ma’naviy zarar to‘lash va undan kechirim so‘rash",
+    "Ishni prokuraturaga qo‘shimcha tekshirish uchun yuborish",
+    "Qarorni tayyorlagan xodimni intizomiy javobgarlikka tortish"
+   ],
+   "e": "Sud buzilgan huquqni tiklash uchun organga qonuniy qaror qabul qilish yoki buzilishni boshqacha bartaraf etish va natijasini sudga hamda arizachiga ma’lum qilishni yuklaydi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 189-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-33",
+   "tur": "test",
+   "q": "Ma’muriy sudda tuman hokimligi Ergasheva Barnoga ruxsatnoma berishni rad etgan qarorini himoya qilib, qarorda ko‘rsatilmagan yangi asos — Barnoda sanitariya xulosasi yo‘qligini keltirdi. Kodeksga ko‘ra sud bu asosni qanday baholaydi?",
+   "o": [
+    "Hisobga oladi: yangi asos qarorni mustahkamlaydi",
+    "Hisobga olmaydi: asos arizachiga 1 oy oldin yozma bildirilmagan",
+    "Hisobga olmaydi: organ o‘zi tayangan asoslarni keltira oladi",
+    "Hisobga oladi: sud ish holatlarini faol tekshiradi"
+   ],
+   "e": "Organ sudda qaror qabul qilishda haqiqatan tayangan asoslar bilan cheklanadi; keyin topilgan asos qarorni oqlash uchun xizmat qilmaydi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 67-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-34",
+   "tur": "test",
+   "q": "Ma’muriy sud hokimlikdan ruxsatnoma rad etilishiga asos bo‘lgan ekspertiza xulosasini talab qildi; hokimlik xulosa o‘zida bo‘lsa-da, uni belgilangan muddatda taqdim etmadi. Kodeksga ko‘ra xulosadagi ma’lumotlar qanday hisoblanadi?",
+   "o": [
+    "Ekspertiza qayta o‘tkazilgunga qadar noaniq qoladi",
+    "Arizachi manfaatlariga qarshi deb faraz qilinadi",
+    "Sud tomonidan inobatga olinmaydi, ish to‘xtatiladi",
+    "Hokimlik manfaatlariga qarshi deb faraz qilinadi"
+   ],
+   "e": "Dalilni yashirgan taraf bundan foyda ko‘rmasligi uchun Kodeks undagi ma’lumotlarni shu taraf tomonidan tan olingan deb hisoblaydi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 67-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-35",
+   "tur": "test",
+   "q": "Sud Qurbonov Akmalning hokimlik qarorini haqiqiy emas deb topish haqidagi arizasini qanoatlantirdi. 2 oydan so‘ng Akmal shu qaror tufayli ko‘rgan zararini qoplash talabi bilan alohida murojaat qilmoqchi. Kodeksga ko‘ra bu talab qaysi sudda ko‘riladi?",
+   "o": [
+    "Apellyatsiya instansiyasidagi ma’muriy sudda",
+    "Jinoyat ishlari bo‘yicha sudda",
+    "Fuqarolik ishlari bo‘yicha sudda",
+    "Qarorni ko‘rgan ma’muriy sudda"
+   ],
+   "e": "Qarorni nizolash talabidan ajratilgan zarar talabi mulkiy nizo sifatida taalluqliligiga ko‘ra boshqa sud tizimida hal etiladi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 27-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-36",
+   "tur": "test",
+   "q": "Hokimlik qarori bilan Normurodov Sanjarning kafesini buzish belgilandi. Sanjar qarorni nizolab ma’muriy sudga ariza berdi, buzish ishlari esa ertaga boshlanishi mumkin. Kodeksga ko‘ra sud qaysi dastlabki himoya chorasini ko‘rishi mumkin?",
+   "o": [
+    "Sanjarga yangi ruxsatnoma berishni majburlash",
+    "Hokimlik rahbarini lavozimidan chetlashtirish",
+    "Nizolashilayotgan qaror ijrosini to‘xtatib turish",
+    "Qarorni ish ko‘rilmasdan haqiqiy emas deb topish"
+   ],
+   "e": "Dastlabki himoya choralari nizo hal bo‘lgunga qadar holatni saqlab turadi va mazmunan qaror qabul qilishni almashtirmaydi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 93-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-37",
+   "tur": "test",
+   "q": "Sud hokimlik qarorining 5 bandidan 2 tasi qonunchilikka zid va arizachi Jo‘rayeva Nodiraning huquqlarini buzishini, qolganlari qonuniy ekanini aniqladi. Kodeksga ko‘ra sud qanday hal qiluv qarori qabul qiladi?",
+   "o": [
+    "Qarorni to‘liq haqiqiy emas deb topadi",
+    "Arizani qanoatlantirishni to‘liq rad etadi",
+    "Ishni hokimlikka qayta ko‘rib chiqish uchun qaytaradi",
+    "Qarorning shu 2 bandini haqiqiy emas deb topadi"
+   ],
+   "e": "Sud qarorni yoki uning ayrim qismlarini haqiqiy emas deb topishi mumkin, qonuniy qismlar esa kuchda qoladi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 189-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-38",
+   "tur": "test",
+   "q": "Darslikka ko‘ra amaldagi aktning bir qismiga yangi mazmun berish qanday ataladi?",
+   "o": [
+    "Tushuntirish",
+    "O‘zgartirish",
+    "Tuzatish",
+    "Bekor qilish"
+   ],
+   "e": "Bekor qilish aktni to‘liq kuchdan mahrum qilsa, bu harakat uning bir qismini yangilaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-39",
+   "tur": "test",
+   "q": "Darslikka ko‘ra «haqiqiy emas deb topish» bekor qilishdan nimasi bilan farq qiladi?",
+   "o": [
+    "Aktni kelajak uchun kuchdan mahrum qiluvchi yangi qaror",
+    "Yuqori organning shikoyat bo‘yicha qarori bilan bo‘ladi",
+    "Aktning qabul qilingan paytdan nuqsonliligini qayd etadi",
+    "Qonuniy qabul qilingan aktlarga nisbatan qo‘llaniladi"
+   ],
+   "e": "Bekor qilish amaldagi aktga yangi ma’muriy qaror bilan barham bersa, haqiqiy emas deb topish nuqson akt tug‘ilgan paytdayoq mavjud bo‘lganiga asoslanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-40",
+   "tur": "test",
+   "q": "Hokimlik qarori bilan Ahmedova Sevinchga bo‘sh bino ijaraga berildi. Sevinch binoda o‘quv markazi ochish uchun mebel yetkazib berish shartnomasini tuzib, oldindan to‘lov qildi. Keyin qaror noqonuniy ekani aniqlandi; Sevinch buni bilmagan. Qonunga ko‘ra uning ishonchi qaysi holat tufayli himoyaga loyiq?",
+   "o": [
+    "Ijara haqini har oy o‘z vaqtida to‘lab kelgani",
+    "Mulkini tasarruf etish uchun bitim tuzgani",
+    "Bino davlat mulki ro‘yxatida turgani",
+    "Qaror rasmiy blankada chiqarilgani"
+   ],
+   "e": "Hujjatning qonuniy kuchiga ishonib o‘z mablag‘ini tasarruf etish bo‘yicha majburiyat olgan shaxs vijdonan ishongan deb hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-41",
+   "tur": "test",
+   "q": "Ma’muriy sudda tuman hokimligi vakili «qaror mazmunan to‘g‘ri, hokimlikning vakolati masalasini sud tekshirmaydi» deb e’tiroz bildirdi. Kodeksga ko‘ra bu e’tiroz qanday baholanadi?",
+   "o": [
+    "Asossiz: sud organ vakolatlarini ham tekshiradi",
+    "Asossiz: vakolatni prokuror tekshirishi kerak",
+    "Asosli: vakolatni yuqori turuvchi organ tekshiradi",
+    "Asosli: vakolat masalasi arizada ko‘rsatilmagan"
+   ],
+   "e": "Ish ko‘rilganda sud qaror qonuniyligi bilan birga uni qabul qilgan organ yoki mansabdor shaxsning vakolatini ham tekshiradi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 188-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-42",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qonuniy kutishlarni ma’muriy huquqning mustaqil sud nazorati asosi sifatida alohida bobda yoritgan muallif kim?",
+   "o": [
+    "Davydov",
+    "Shyonberg",
+    "Starilov",
+    "Kreyg"
+   ],
+   "e": "Bu muallif qonuniy kutishlarni sud nazoratining alohida asosi sifatida tahlil qilganlar qatorida ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-43",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Shyonberg qonuniy kutishlarni himoya qilish prinsipini nimalar bilan bog‘laydi?",
+   "o": [
+    "Mutanosiblik va qaror qabul qilish tezkorligi",
+    "Huquqiy aniqlik va suiiste’molning oldini olish",
+    "Tenglik va ma’muriy jarayonning oshkoraligi",
+    "Qonuniylik va budjet mablag‘larini tejash"
+   ],
+   "e": "Muallif bu prinsipni ingliz, fransuz va Yevropa hamjamiyati huquqi misolida tizimli tahlil qilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-44",
+   "tur": "test",
+   "q": "Darslikka ko‘ra quyidagi hujjatlardan qaysi biri nol akt hisoblanadi?",
+   "o": [
+    "Inspeksiyaning faktik asoslari ko‘rsatilmagan rad javobi",
+    "Hokimlikning manfaatdor shaxsni tinglamay qabul qilgan qarori",
+    "Vazirlikning qonuniy muddat o‘tib qabul qilgan qarori",
+    "Xususiy firma direktorining «hokimlik nomidan» chiqargan qarori"
+   ],
+   "e": "Ma’muriy vakolatga umuman ega bo‘lmagan shaxs chiqargan hujjat organ aktining minimal belgilariga ham javob bermaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-45",
+   "tur": "test",
+   "q": "Ma’muriy sud hokimlik qarorini haqiqiy emas deb topdi; hal qiluv qarori ustidan apellyatsiya shikoyati berilmadi, protest ham keltirilmadi. Hal qiluv qarori qachon qonuniy kuchga kiradi?",
+   "o": [
+    "Qabul qilinganidan 15 kun o‘tgach",
+    "Qabul qilinganidan 3 oy o‘tgach",
+    "Qabul qilinganidan 1 oy o‘tgach",
+    "Qabul qilinganidan 10 kun o‘tgach"
+   ],
+   "e": "Shikoyat yoki protest keltirilmagan hal qiluv qarori apellyatsiya muddati tugagach qonuniy kuchga kiradi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 189-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-46",
+   "tur": "test",
+   "q": "Mirzayeva Gulchehra tuman hokimligining qarorini ma’muriy sudda nizolamoqda. Kodeksga ko‘ra qarorning qonuniyligini isbotlash majburiyati kimga yuklatiladi?",
+   "o": [
+    "Ishni ko‘rayotgan ma’muriy sudning o‘ziga",
+    "Qarorni nizolayotgan Gulchehraning o‘ziga",
+    "Qarorni qabul qilgan ma’muriy organga",
+    "Ishda ishtirok etayotgan prokurorga"
+   ],
+   "e": "Ommaviy nizoda taraflar teng imkoniyatga ega emas, shu sababli qaror asoslarini isbotlash yuki uni qabul qilgan subyektga yuklatilgan.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 67-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "c": 2
+  },
+  {
+   "id": "mah1-07-47",
+   "tur": "test",
+   "q": "Darslikka ko‘ra nemis Ma’muriy protsedura qonunining (VwVfG) § 49 qaysi institutni tartibga soladi?",
+   "o": [
+    "Qonuniy aktni chaqirib olishni",
+    "Ma’muriy aktning nolligini",
+    "Ommaviy shartnoma nuqsonlarini",
+    "Noqonuniy aktni qaytarib olishni"
+   ],
+   "e": "Nemis modelida noqonuniy va qonuniy aktlarni bekor qilish rejimlari alohida paragraflarda ajratilgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-48",
+   "tur": "test",
+   "q": "Darslikka ko‘ra qonuniy qabul qilingan ma’muriy aktni bekor qilish asoslari qanday xususiyatga ega?",
+   "o": [
+    "Sud amaliyotida shakllanadigan asoslar",
+    "Organ ixtiyoriga qoldirilgan ochiq asoslar",
+    "Adresat roziligiga bog‘liq asoslar",
+    "Qonunda sanab o‘tilgan, cheklangan asoslar"
+   ],
+   "e": "Qonuniy aktga tayangan shaxsni himoya qilish uchun uni bekor qilish imkoniyati qat’iy chegaralangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "c": 3
+  },
+  {
+   "id": "mah1-07-49",
+   "tur": "test",
+   "q": "Qodirov Elyor Qonunda shikoyat qilish nazarda tutilgan protsessual hujjat ustidan viloyat boshqarmasiga ma’muriy shikoyat berdi. Boshqarma hujjatni noqonuniy deb topdi. Qonunga ko‘ra boshqarma qanday qaror qabul qilishga haqli?",
+   "o": [
+    "Shikoyatni qaytarish: bu ma’muriy hujjat emas",
+    "Hujjatni bekor qilib, kerak bo‘lsa yangisini qabul qilish",
+    "Hujjatni haqiqiy emas deb topib, ishni yopish",
+    "Shikoyatni ma’muriy sudga ko‘rib chiqish uchun jo‘natish"
+   ],
+   "e": "Ma’muriy shikoyat bo‘yicha yuqori organ ma’muriy hujjatga nisbatan qanday vakolatga ega bo‘lsa, protsessual hujjatga nisbatan ham shunday vakolatga ega.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 69-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-50",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Oliy sud Plenumi ma’muriy organ harakatlarini qanday talqin qiladi?",
+   "o": [
+    "Organ rahbarining shaxsiy topshirig‘i bilan bajarilgan ishlar",
+    "Qaror shaklida bo‘lmasa ham huquqlarni buzgan harakatlar",
+    "Huquqiy oqibatga ega bo‘lmagan texnik amallar",
+    "Yozma qaror bilan rasmiylashtirilgan harakatlar"
+   ],
+   "e": "Bu talqin shaxs huquqlariga ta’sir qilgan, ammo hujjat shaklini olmagan faoliyatni ham sud nazorati doirasiga kiritadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-51",
+   "tur": "test",
+   "q": "Hokimlik qarori bilan Tojiboyeva Gavharga qurilish materiallarini ko‘chada vaqtincha saqlashga ruxsat berildi; qarorda «qurilish tugagach, ruxsat o‘z kuchini yo‘qotadi» deyilgan. Qurilish tugadi. Ruxsatning holati qanday?",
+   "o": [
+    "Amal qiladi: hokimlik uni alohida bekor qilmagan",
+    "Amal qilishi tugaydi: tugatish sharti yuzaga kelgan",
+    "To‘xtatib turiladi: masala majlisda hal qilinadi",
+    "Amal qiladi: ruxsatning muddati ko‘rsatilmagan"
+   ],
+   "e": "Hujjatning o‘zida belgilangan shart ro‘y berishi bilan uning kuchi organning qo‘shimcha qarorisiz yo‘qoladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 58-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 1
+  },
+  {
+   "id": "mah1-07-52",
+   "tur": "test",
+   "q": "Haydarova Lola hokimlik qarorini haqiqiy emas deb topish talabi bilan birga shu qaror tufayli ko‘rgan zararni qoplash talabini ham ma’muriy sudga bermoqchi. Kodeksga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin: talablar sababiy bog‘lanishda bo‘lsa",
+    "Mumkin emas: avval qaror haqiqiy emas deb topilsin",
+    "Mumkin emas: zararni hokimlik o‘zi aniqlashi kerak",
+    "Mumkin, lekin prokurorning roziligi bilan"
+   ],
+   "e": "Qarorni nizolash talabiga sababiy bog‘langan zarar talabi shu ishda birga ko‘rib chiqilishi mumkin.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 27-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "c": 0
+  },
+  {
+   "id": "mah1-07-53",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra nemis Ma’muriy protsedura qonunida aktning nolligi va aktni bekor qilish bitta paragrafda tartibga solingan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Nollik alohida paragrafda, noqonuniy va qonuniy aktlarni bekor qilish esa boshqa paragraflarda tartibga solingan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-54",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra haqiqiy emaslik qoidalari faqat yakuniy ma’muriy hujjatga taalluqli bo‘lib, protsessual hujjatlar va ma’muriy harakatlarga tatbiq etilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu qoidalar boshqa huquqiy shakllarga ham taalluqli, ammo ularning oqibatlari farq qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-55",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ta’lim sohasidagi monitoring va reyting odatda bevosita huquq va majburiyat keltirib chiqarmaydi, ammo natijasi grantga bog‘langan bo‘lsa, shikoyat obyekti bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday natija adresat huquqlariga ta’sir qila boshlagach, u nizolanishi mumkin bo‘lgan faoliyatga aylanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-56",
+   "tur": "tf",
+   "q": "Qonunga muvofiq qabul qilingan ma’muriy hujjat adresat foydasiga bekor qilinganda, unga orqaga qaytish kuchi berilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonuniy hujjatni o‘tgan davr uchun bekor qilish Qonunda ko‘rsatilgan ayrim asoslarda mumkin, adresat foydasiga bekor qilish ular qatoriga kiritilmagan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 12-qism; 59-modda 14-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-57",
+   "tur": "tf",
+   "q": "Qonunchilikka muvofiq emas deb topilgan hujjatning saqlanishi jamoat manfaatlariga tahdid solsa, organ uni manfaatdor shaxsning ishonchidan qat’i nazar bekor qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ishonch himoyasi mutlaq emas: jamoat manfaatiga tahdid uni ustun turuvchi omil sifatida chetga suradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 9-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-58",
+   "tur": "tf",
+   "q": "Ma’muriy organ qarori natijasida yetkazilgan zararni qoplash talabini ko‘rib chiqishda ma’muriy sud arizachining arizasiga ko‘ra dastlabki himoya choralarini ko‘rishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Zararni qoplash talablarida Kodeks dastlabki himoya choralarini ko‘rishni sud ixtiyoriga emas, arizachining arizasiga bog‘lagan.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 92-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-59",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra yozma shaklning yoki asoslashning yo‘qligi ma’muriy akt nuqsonlarining shakl nuqsonlari guruhiga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Nuqsonlar manbaiga ko‘ra guruhlanganda aktning tashqi ifodasiga oid kamchiliklar alohida ajratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-60",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ishonch himoyasi faqat mulkiy zararni qoplash shaklida namoyon bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ishonch himoyasining 2 shakli ajratiladi, mulkiy zararni qoplash ulardan biridir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-61",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra ma’muriy hujjat qonunchilikda nazarda tutilgan hollarda uni qabul qilgan va yuqori turuvchi organdan tashqari boshqa organlar tomonidan ham bekor qilinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bekor qilish yoki o‘zgartirish vakolati umumiy qoidada 2 organga berilgan, ammo qonunchilik bu doirani kengaytirishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-62",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriy aktning noqonuniyligi oqibatlari uni qaysi subyekt aniqlaganidan qat’i nazar bir xil bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Organ tomonidan va sud tomonidan aniqlangan noqonuniylikning oqibatlari alohida ko‘rib chiqiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-63",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra ma’muriy hujjat amal qilish muddatining o‘tishi bilan tugashi vakolatli subyektning irodaviy akti hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Muddatning o‘tishi amal qilish tugashining obyektiv asoslari qatoriga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-64",
+   "tur": "tf",
+   "q": "Qonuniy kuchga kirgan ma’muriy sud hujjatlari O‘zbekiston Respublikasining butun hududida ijro etilishi lozim.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Sud hujjatlarining majburiyligi prinsipi ularning davlat organlari, tashkilotlar, mansabdor shaxslar va fuqarolar uchun birdek majburiyligini anglatadi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 16-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-65",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra nemis modelida qonuniy qabul qilingan aktni «chaqirib olish» qanday nemischa atama bilan ifodalanadi? (bitta so‘z)",
+   "w": "Widerruf",
+   "len": 8,
+   "e": "Noqonuniy aktni «qaytarib olish» esa boshqa atama bilan ifodalanadi va alohida paragrafda tartibga solingan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-66",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonundagi «ma’muriy harakat» doktrinada yana qanday akt deb ataladi? (bitta so‘z)",
+   "w": "real",
+   "len": 4,
+   "e": "Bu atama hujjat shaklini olmagan, lekin yuridik ahamiyatga ega faktik faoliyatni bildiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-67",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra g‘ayrihuquqiy ma’muriy hujjat orqaga qaytish kuchi bilan bekor qilinganda, uni bekor qilishning yoki yo‘q qilishning qanday payti belgilanishi kerak? (bitta so‘z)",
+   "w": "aniq",
+   "len": 4,
+   "e": "O‘tgan davrga ta’sir qiluvchi bekor qilishda huquqiy noaniqlikka yo‘l qo‘ymaslik uchun hujjat qaysi paytdan kuchsizligi qat’iy ko‘rsatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-68",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra Shershtoboyev postsovet va Yevropa qonunchiligini qiyoslab, aktning nolligini qanday hodisa sifatida baholaydi? (bitta so‘z)",
+   "w": "anomaliya",
+   "len": 9,
+   "e": "Muallif fikricha, nollik odatiy qoida emas, balki istisno holatdir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-69",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra nemis doktrinasida nollikning asosiy mezonini ifodalovchi nazariya qanday ataladi? (nemischa, bitta so‘z)",
+   "w": "Evidenztheorie",
+   "len": 14,
+   "e": "Nazariya nuqsonning har qanday kuzatuvchiga ravshan bo‘lishini talab qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-70",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra nol aktni hatto vaqtincha majburiy deb tan olish qanday davlat g‘oyasiga zid bo‘ladi? (bitta so‘z)",
+   "w": "huquqiy",
+   "len": 7,
+   "e": "Nollik davlat hokimiyatining huquq bilan bog‘langanligi g‘oyasidan kelib chiqib asoslanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-71",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra nemis Ma’muriy protsedura qonunida (VwVfG) aktning nolligi nechanchi paragrafda tartibga solingan?",
+   "v": 44,
+   "mn": 1,
+   "mx": 100,
+   "tol": 0,
+   "e": "Nemis qonunida nollik bekor qilish rejimlaridan oldin, alohida paragrafda tartibga solingan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-72",
+   "tur": "sl",
+   "q": "Hokimlik Yunusov Botirga berilgan hujjatni bekor qildi, Botirning ishonchi himoyaga loyiq deb topildi. Hujjat mazmuniga ko‘ra Botir olishi kerak bo‘lgan naf 40 mln so‘m, ishonch sababli ko‘rgan mulkiy zarari esa 65 mln so‘m. Qonunga ko‘ra zarar ko‘pi bilan necha mln so‘m qoplanadi?",
+   "v": 40,
+   "mn": 0,
+   "mx": 100,
+   "tol": 0,
+   "e": "Qoplash miqdori hujjat bo‘yicha olinishi kerak bo‘lgan naf bilan cheklangan, shuning uchun undan ortiq zarar qoplanmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 11-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-73",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra manfaatdor shaxsning ishonchi himoya qilinmaydigan nechta holat sanab o‘tilgan?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Bu holatlar shaxsning xulq-atvori yoki qonunning bevosita talabi bilan bog‘liq.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-74",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra ma’muriy akt nuqsonlari manbaiga ko‘ra nechta guruhga ajratiladi?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Guruhlar aktni kim, qanday tartibda, qanday shaklda va qanday mazmunda qabul qilgani bilan bog‘liq.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-75",
+   "tur": "sl",
+   "q": "Darslikda qiyosiy tajribaga tayanib nollikning nechta tipik holati sanab o‘tilgan?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Nollik asoslari qonunda sanalmagani uchun ular qiyosiy tajriba asosida ajratiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-76",
+   "tur": "tr",
+   "q": "Kodeksga ko‘ra ma’muriy organ qarorini haqiqiy emas deb topish to‘g‘risidagi arizada qo‘shimcha ko‘rsatiladigan ma’lumotlarni Kodeksdagi tartibda joylashtiring.",
+   "o": [
+    "Qarorni qabul qilgan organning nomi",
+    "Qarorning nomi, raqami va qabul qilingan sanasi",
+    "Arizachining buzilayotgan huquqlari haqidagi ma’lumot",
+    "Qaror qaysi qonunchilikka zid ekani",
+    "Qarorni haqiqiy emas deb topish talabi"
+   ],
+   "e": "Arizada avval nizolashilayotgan qaror va uning muallifi, so‘ng arizachining da’volari va talabi bayon etiladi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 187-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-77",
+   "tur": "tr",
+   "q": "Quyidagi voqealarni xronologik tartibda joylashtiring.",
+   "o": [
+    "Nemis Ma’muriy protsedura qonuni amal qila boshladi",
+    "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun qabul qilindi",
+    "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun kuchga kirdi",
+    "O‘RQ-683 bilan bekor qilish to‘g‘risidagi moddaning bir qator qismlari yangi tahrirda bayon etildi",
+    "Kodeksga ishonchning huquqiy himoyasi to‘g‘risidagi modda kiritildi"
+   ],
+   "e": "Voqealar 1977, 2018, 2019, 2021 va 2026-yillarga to‘g‘ri keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-78",
+   "tur": "tr",
+   "q": "Darslikning «Ma’muriy aktning haqiqiy emasligi» bobidagi paragraflarni darslikdagi tartibda joylashtiring.",
+   "o": [
+    "Aktning amal qilishini tugatish: bekor qilish, o‘zgartirish va haqiqiy emas deb topish",
+    "Noqonuniy ma’muriy akt va uning huquqiy oqibatlari",
+    "Nol aktlar: tushunchasi va asoslari",
+    "Bahslanadigan akt. Bekor qilish va o‘zgartirish xususiyatlari",
+    "Ishonch va qonuniy kutishlarni himoya qilish",
+    "Protsessual akt va ma’muriy harakat: oqibatlari"
+   ],
+   "e": "Bob umumiy tushunchalardan boshlanib, nuqson turlari, himoya vositalari va boshqa huquqiy shakllar bilan yakunlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-07-79",
+   "tur": "tr",
+   "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning ma’muriy hujjat kuchini yo‘qotishiga oid moddalarini Qonundagi tartibda joylashtiring.",
+   "o": [
+    "Ma’muriy hujjatning amal qilishini tugatish",
+    "Ma’muriy hujjatni bekor qilish, o‘zgartirish yoki haqiqiy emas deb topish",
+    "Ma’muriy hujjatni bekor qilish tartib-taomili",
+    "Hujjatlar, buyumlar va pul mablag‘larini qaytarish"
+   ],
+   "e": "Hujjat kuchini yo‘qotishiga oid masalalar 4-bobda ketma-ket 4 moddada tartibga solingan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 58-modda; 59-modda; 60-modda; 61-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-07-80",
+   "tur": "tr",
+   "q": "Kodeksga ko‘ra dastlabki himoya choralarini ko‘rish to‘g‘risidagi arizada ko‘rsatiladigan ma’lumotlarni Kodeksdagi tartibda joylashtiring.",
+   "o": [
+    "Ariza berilayotgan sudning nomi",
+    "Taraflarning nomlari va manzili",
+    "Talab predmeti",
+    "Choraning zarurligi asoslantirilganligi",
+    "So‘ralayotgan dastlabki himoya chorasining turi",
+    "Ilova qilinayotgan hujjatlar ro‘yxati"
+   ],
+   "e": "Arizada sud va taraflar, so‘ng talab, choraning zarurligi va turi, oxirida ilovalar ko‘rsatiladi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 94-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-07-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Andijon tuman hokimligi 2026-yil 2-sentabrda ko‘p bolali Eshmatova Dilfuzaning oilasiga ijtimoiy uy-joydan xonadon ajratish to‘g‘risida qaror qabul qildi va shu kuni Dilfuzani bu haqda tegishli tarzda xabardor qildi. Qarorda xonadonni topshirish muddati ko‘rsatilmagan. Dilfuza bir necha bor murojaat qilsa-da, hokimlik kalit va topshirish-qabul qilish dalolatnomasini bermayapti, yozma javob ham qaytarmayapti. 2026-yil 1-oktabrda Dilfuza viloyat hokimligiga murojaat qilmoqchi bo‘ldi. Tuman hokimligi xodimi «qaror allaqachon qabul qilingan, endi shikoyat qiladigan narsa yo‘q» deb aytdi.",
+   "savollar": [
+    "Hokimlikning o‘z qarorini ijro etmasligi qanday baholanadi va undan shikoyat qilish mumkinmi?",
+    "Viloyat hokimligi shikoyat bo‘yicha qanday chora ko‘rishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Ma’muriy organ o‘zi qabul qilgan, adresatga naf beruvchi hujjat bo‘yicha o‘z majburiyatini bajarmasa, manfaatdor shaxs bu harakatsizlik ustidan ma’muriy shikoyat berishga haqlimi va yuqori organ qanday chora ko‘radi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 4-moddasiga ko‘ra ma’muriy harakatlar tushunchasi organning yuridik ahamiyatga ega harakatsizligini ham qamrab oladi. 82-moddaga ko‘ra organ o‘z hujjati bo‘yicha majburiyatlarini hujjatda belgilangan ijro muddati ichida, bunday muddat belgilanmagan bo‘lsa, hujjat qabul qilingan kundan e’tiboran 10 kun ichida bajarmasa, manfaatdor shaxs bu ustidan ma’muriy hujjat ustidan shikoyat qilish uchun belgilangan tartibda shikoyat qilishga haqli. 62-moddaga ko‘ra ma’muriy harakatlar ham ma’muriy shikoyat predmeti hisoblanadi. 69-moddaning 2-qismiga ko‘ra ma’muriy harakatlar ustidan shikoyat qilinganda yuqori turuvchi organ quyi organ zimmasiga muayyan harakatni amalga oshirish majburiyatini yuklashi mumkin.",
+    "tahlil": "Qaror 2-sentabrda qabul qilingan va unda ijro muddati yo‘q, demak hokimlik xonadonni 12-sentabrga qadar topshirishi kerak edi. Kalit va dalolatnoma berilmagani, yozma javob ham qaytarilmagani organning yuridik ahamiyatga ega harakatsizligidir. Qarorning qabul qilingani shikoyat imkoniyatini yo‘qqa chiqarmaydi: nizo predmeti qarorning o‘zi emas, balki uni ijro etmaslikdir. 1-oktabrga kelib muddat o‘tgan, shu sababli Dilfuza ma’muriy shikoyat berishga haqli. Xodimning fikri Qonunga zid.",
+    "xulosa": "1) Hokimlik o‘z qarori bo‘yicha majburiyatni Qonunda belgilangan muddatda bajarmagan, bu ma’muriy harakatsizlikdir. 2) Dilfuza bu harakatsizlik ustidan ma’muriy shikoyat berishga haqli. 3) Viloyat hokimligi tuman hokimligi zimmasiga xonadonni topshirish majburiyatini yuklashi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ijro etmaslikning huquqiy tabiati masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 4, 62, 69 va 82-moddalari to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Muddat hisoblangan, harakatsizlik va shikoyat imkoniyati asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda; 62-modda; 69-modda 2-qism; 82-modda"
+  },
+  {
+   "id": "mah1-07-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "2023-yilda Samarqand viloyati Urgut tuman hokimligining qarori bilan Saidov Murodjonga yakka tartibdagi uy-joy qurish uchun yer uchastkasi ajratildi. Murodjon uy qurib, oilasi bilan unda yashamoqda; u qaror qabul qilinishidagi kamchiliklardan bexabar bo‘lgan. 2026-yilda qo‘shnisi Ergasheva Dilorom ma’muriy sudga murojaat qildi: uchastka mahallaning yagona o‘tish yo‘lini to‘sib qo‘ygan, qaror esa yo‘lni umumiy foydalanishdan chiqarish tartibini buzib qabul qilingan. Sud qaror qonunchilikka zid ekanini va Diloromning huquqlarini buzayotganini aniqladi. Hokimlik vakili «qaror haqiqiy emas deb topilsa, uy buzilishi kerak» degan fikrda.",
+   "savollar": [
+    "Murodjonning qarorga bo‘lgan ishonchi qonun bilan qo‘riqlanadimi?",
+    "Sud hal qiluv qarorida Murodjonning manfaatini qanday inobatga olishi kerak?"
+   ],
+   "irac": {
+    "muammo": "Qonunga zid qaror asosida vijdonan uy qurgan shaxsning ishonchi sudda himoyalanadimi va bu hal qiluv qarorining oqibatlariga qanday ta’sir qiladi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 16-moddasi 1-qismiga ko‘ra vijdonan harakat qiluvchi manfaatdor shaxslarning ma’muriy hujjatga bo‘lgan ishonchi qonun bilan qo‘riqlanadi. Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksning 11¹-moddasi vijdonan harakat qiluvchi shaxsning ma’muriy organ qarori qonuniy ekanligiga bo‘lgan ishonchini qonun bilan qo‘riqlaydi. Kodeksning 188-moddasi 4-qismiga ko‘ra manfaatdor shaxsning ishonchi himoya qilinishi lozim bo‘lgan hollarda hal qiluv qarori asosida ommaviy huquqiy munosabatlarning tugatilishi bu shaxsning o‘z mulkidan mahrum bo‘lishiga yoki boshqa og‘ir oqibatlarga olib kelmasligi kerak.",
+    "tahlil": "Murodjon qarorga tayanib uy qurgan va unda yashamoqda, qarordagi nuqsonlardan bexabar bo‘lgan; aldash yoki organga ta’sir ko‘rsatish holati yo‘q. Demak, u vijdonan harakat qilgan va ishonchi himoyaga loyiq. Diloromning huquqi haqiqatan buzilgani sababli sud qarorni haqiqiy emas deb topishi mumkin, ammo buning oqibati Murodjonni uyidan mahrum qilish bo‘lmasligi kerak. Hokimlik vakilining «uy buzilishi kerak» degan pozitsiyasi Kodeksning 2026-yilda kiritilgan talabiga zid.",
+    "xulosa": "1) Murodjonning ishonchi qonun bilan qo‘riqlanadi. 2) Sud qarorni haqiqiy emas deb topganda ham munosabatlarni Murodjonni mulkidan mahrum qilmaydigan tarzda hal etishi, Diloromning o‘tish huquqini esa boshqa yo‘l bilan tiklashni ta’minlashi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ishonch va sud qarori oqibatlari o‘rtasidagi masala aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 16-moddasi va Kodeksning 11¹, 188-moddalari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Vijdonanlik belgilari va hokimlik pozitsiyasi asosli baholangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 16-modda 1-qism; Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 11¹-modda; 188-modda 4-qism"
+  },
+  {
+   "id": "mah1-07-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "2024-yilda Farg‘ona shahar hokimligi qonunchilikka muvofiq «Gulzor Savdo» MChJga maktab hududidan 40 metr masofada kiosk o‘rnatish uchun 3 yillik ruxsat berdi. 2026-yilda qonunchilikka o‘zgartish kiritilib, ta’lim muassasalaridan 100 metr doirasida bunday kiosklar joylashtirish taqiqlandi; jamiyat kioskni boshqa joyga ko‘chirish imkoniga ega emas. Hokimlik jamiyat vakilini chaqirmay, majlis o‘tkazmasdan ruxsatni bekor qilish to‘g‘risida qaror qabul qildi. Qarorda ruxsat «berilgan kundan e’tiboran» kuchsiz deb ko‘rsatilgan va jamiyatning 2024–2026-yillardagi faoliyati «ruxsatsiz» deb baholangan. Jamiyat qarorni nizolamoqda.",
+   "savollar": [
+    "Hokimlik qonuniy berilgan ruxsatni bekor qilishga haqlimi?",
+    "Bekor qilish tartibi to‘g‘ri tanlanganmi?",
+    "Ruxsatni berilgan kundan kuchsiz deb belgilash qonuniymi?"
+   ],
+   "dastlabki_xulosa": "Hokimlik ruxsatni bekor qilishga haqli, lekin uni majlissiz va o‘tgan davr uchun bekor qilishi qonunga zid.",
+   "irac": {
+    "muammo": "Qonunchilik o‘zgargani sababli jamoat manfaatini himoya qilish maqsadida qonuniy berilgan ruxsatni bekor qilish mumkinmi, bu qanday tartibda va qaysi paytdan e’tiboran amalga oshiriladi?",
+    "norma": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 59-moddasi 12-qismiga ko‘ra qonunchilikka muvofiq qabul qilingan hujjat, agar qonunchilikdagi o‘zgartishlar asosida jamoat manfaatlariga zarar yetishining oldini olish uchun zarur bo‘lsa, organ tomonidan bekor qilinishi mumkin. 59-moddaning 14-qismi qonuniy hujjatni orqaga qaytish kuchi bilan bekor qilishni 12-qismning boshqa ayrim xatboshilariga bog‘laydi, qonunchilikdagi o‘zgartishlar asosidagi bekor qilish ular qatoriga kirmaydi. 60-moddaning 2-qismiga ko‘ra hujjatni manfaatdor shaxs manfaatlariga zid ravishda bekor qilish, qonunda boshqacha qoida bo‘lmasa, uni majlisda qayta ko‘rib chiqish orqali amalga oshiriladi.",
+    "tahlil": "Ruxsat qonuniy berilgan, lekin yangi qonunchilik kioskning maktab yaqinida joylashishini taqiqlaydi va jamiyat uni ko‘chira olmaydi; ruxsatning saqlanishi bolalar manfaatiga, ya’ni jamoat manfaatiga zid. Shu sababli bekor qilish uchun moddiy asos bor. Biroq bekor qilish jamiyat manfaatlariga zid, demak majlis o‘tkazilishi va jamiyat ishtirok etishi kerak edi; bu talab bajarilmagan. Ruxsat 2024–2026-yillarda qonuniy amal qilgan, qonunchilikning keyingi o‘zgarishi o‘tgan davrdagi faoliyatni noqonuniy qilmaydi va mazkur asos bo‘yicha orqaga qaytish kuchi berilmaydi.",
+    "xulosa": "1) Ruxsatni bekor qilish uchun asos mavjud. 2) Majlis o‘tkazmasdan bekor qilish tartibi buzilgan, qaror shu jihatdan nizolanishi mumkin. 3) Ruxsatni berilgan kundan kuchsiz deb belgilash va o‘tgan davrdagi faoliyatni ruxsatsiz deb baholash qonunga zid; ruxsat kelajak uchun kuchini yo‘qotishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Uchala masala bo‘yicha dastlabki pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Asos, tartib va vaqt bo‘yicha oqibat masalalari ajratilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "59-moddaning 12, 14-qismlari va 60-moddaning 2-qismi ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Jamoat manfaati, majlis talabi va orqaga kuch masalasi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 12-qism; 59-modda 14-qism; 60-modda 2-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ma’muriy organlar",
+   "tarif": "Ma’muriy-huquqiy faoliyat sohasida ma’muriy boshqaruv vakolati berilgan organlar, shu jumladan o‘zini o‘zi boshqarish organlari, vakolatli tashkilotlar va maxsus komissiyalar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy tartib-taomil",
+   "tarif": "Ma’muriy organlarning ma’muriy-huquqiy faoliyatini tartibga soluvchi protsessual qoidalar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ma’muriy-huquqiy faoliyat",
+   "tarif": "Ayrim jismoniy yoki yuridik shaxslarga yoxud xususiy belgilariga ko‘ra ajratiladigan shaxslar guruhiga ta’sir ko‘rsatuvchi boshqaruv faoliyati.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Ishonchning himoya qilinishi prinsipi",
+   "tarif": "Vijdonan harakat qiluvchi manfaatdor shaxslarning ma’muriy hujjatga bo‘lgan ishonchi qonun bilan qo‘riqlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 16-modda 1-qism"
+  },
+  {
+   "atama": "Qonuniy kutilgan natijalar",
+   "tarif": "Manfaatdor shaxslarning yuzaga kelgan ma’muriy amaliyot bilan bog‘liq, ma’muriy organlar hurmat qilishi shart bo‘lgan kutishlari.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 16-modda 2-qism"
+  },
+  {
+   "atama": "Ommaviy shartnomaning haqiqiy emasligi",
+   "tarif": "Fuqarolik huquqidagi umumiy asoslar yoki ommaviy huquqqa xos asoslar (vakolat yo‘qligi, majburiy tanlovni chetlab o‘tish va b.) tufayli shartnomaning nuqsonliligi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Ma’muriy sudga taalluqli ishlar",
+   "tarif": "Ma’muriy va boshqa ommaviy huquqiy munosabatlardan kelib chiqadigan, buzilgan yoki nizolashilayotgan huquqlarni himoya qilish to‘g‘risidagi ishlar.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 26-modda 1-qism"
+  },
+  {
+   "atama": "Isbotlash",
+   "tarif": "Ish uchun ahamiyatli holatlarni aniqlash maqsadida dalillarni to‘plash, tekshirish va baholash.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 66-modda"
+  },
+  {
+   "atama": "Ma’muriy reglament",
+   "tarif": "Ma’muriy organlar faoliyatining o‘ziga xos xususiyatlarini hisobga oluvchi, Vazirlar Mahkamasi tasdiqlaydigan hujjat.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 84-modda"
+  },
+  {
+   "atama": "Qonun va sud oldida tenglik",
+   "tarif": "Odil sudlov shaxslarning jinsi, irqi, millati, tili, dini, ijtimoiy mavqeyi va boshqa holatlardan qat’i nazar teng asosda amalga oshiriladi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 9-modda"
+  },
+  {
+   "atama": "Ma’muriy shikoyat predmeti",
+   "tarif": "Ma’muriy hujjatlar, Qonunda shikoyat nazarda tutilgan protsessual hujjatlar va ma’muriy harakatlar.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda"
+  },
+  {
+   "atama": "Ma’muriy ish yuritishni to‘xtatib turish",
+   "tarif": "Qonunda sanalgan hollarda organning ishni vaqtincha to‘xtatishi; u ish yuritish muddatlari o‘tishini to‘xtatadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism, 3-qism"
+  },
+  {
+   "atama": "Ma’muriy ish yuritishni tiklash",
+   "tarif": "To‘xtatib turishga asos bo‘lgan holatlar bartaraf etilgach ishni yuritishni davom ettirish; muddatlar o‘tishi shu kundan davom etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda"
+  },
+  {
+   "atama": "Sudyalarning mustaqilligi",
+   "tarif": "Odil sudlovni amalga oshirishda sudyalar mustaqil va faqat qonunga bo‘ysunadi, ularning faoliyatiga aralashishga yo‘l qo‘yilmaydi.",
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 10-modda"
+  },
+  {
+   "atama": "Rad qilish",
+   "tarif": "Manfaatdor shaxsning mansabdor shaxs yoki ishni hal etishga ko‘maklashayotgan shaxsni ishdan chetlatish haqidagi asoslantirilgan yozma arizasi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 32-modda 1-qism, 2-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-07-S1",
+   "vaziyat": "Hokimlik Mahmudov Rustamga berilgan ruxsatnomani bekor qildi va 2025-yil 10-martda bu haqda uni tegishli tarzda xabardor qildi. Rustamning ishonchi himoyaga loyiq bo‘lgan. U ruxsatnomaga ishonib ko‘rgan mulkiy zararini qoplash talabini 2026-yil 20-mayda qo‘ydi.",
+   "variantlar": [
+    "Talabni rad etish: talab qo‘yish muddati o‘tgan",
+    "Talabni qanoatlantirish: zarar ishonch tufayli kelib chiqqan",
+    "Talabni qanoatlantirish: umumiy da’vo muddati 3 yil"
+   ],
+   "c": 0,
+   "izoh": "Zararni qoplash talabi bekor qilinganlik haqida xabardor qilingan paytdan e’tiboran 1 yil ichida qo‘yilishi mumkin; Rustam bu muddatdan kechikkan.",
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 11-qism"
+  },
+  {
+   "id": "mah1-07-S2",
+   "vaziyat": "Inspeksiya Hamidov Sardorga do‘kon oldidagi ayvonni 10 kunda olib tashlash majburiyatini yuklagan qaror chiqardi; qaror Sardor tinglanmasdan qabul qilingan. Sardor qarorni nizolamadi va «noqonuniy qaror o‘z-o‘zidan kuchsiz» deb uni bajarmadi. Inspeksiya majburiy ijro choralarini ko‘rmoqda, Sardor bunga qarshi.",
+   "variantlar": [
+    "E’tirozni rad etish: qaror bekor qilinmaguncha amal qiladi",
+    "E’tirozni qanoatlantirish: tinglanmasdan qabul qilingan qaror nol",
+    "E’tirozni qanoatlantirish: noqonuniy qarorni bajarmaslik mumkin"
+   ],
+   "c": 0,
+   "izoh": "Darslikka ko‘ra nollik istisno holat bo‘lib, bunday nuqson aktni bahslanadigan qiladi; bahslanadigan akt vakolatli organ yoki sud tomonidan bekor qilinmaguncha majburiy kuchini saqlaydi.",
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-07-S3",
+   "vaziyat": "Tuman hokimining qarori bilan tadbirkor Jo‘rayev Sanjarga qurilish chiqindilarini daryo o‘zaniga to‘kish majburiyati yuklandi; bu harakat qonunda ma’muriy huquqbuzarlik sifatida taqiqlangan. Sanjar qarorni bajarmadi, hokimlik esa uni majburlamoqda.",
+   "variantlar": [
+    "Sanjarning pozitsiyasini to‘g‘ri deb topish: nol aktni bajarish shart emas",
+    "Hokimlik pozitsiyasini to‘g‘ri deb topish: qaror bekor qilinmaguncha amal qiladi",
+    "Hokimlik pozitsiyasini to‘g‘ri deb topish: hokim qarori hudud uchun majburiy"
+   ],
+   "c": 0,
+   "izoh": "Huquqbuzarlik sodir etishni talab qiluvchi akt darslikda nollikning tipik holati sifatida ko‘rsatilgan; bunday aktni hech kim bajarishga majbur emas.",
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-07-S4",
+   "vaziyat": "Toshev Bahodir hokimlikning boshqa tumandagi «Yashil Vodiy» MChJga bergan ruxsatnomasini haqiqiy emas deb topishni so‘rab ma’muriy sudga murojaat qildi. Sud ruxsatnoma tartib buzilib berilganini aniqladi, biroq u Bahodirning huquq va qonuniy manfaatlariga hech qanday daxl qilmaydi.",
+   "variantlar": [
+    "Arizani qanoatlantirishni rad etish: arizachi huquqlari buzilmagan",
+    "Ruxsatnomani haqiqiy emas deb topish: tartib buzilgani yetarli",
+    "Ishni hokimlikka qayta ko‘rish uchun qaytarish"
+   ],
+   "c": 0,
+   "izoh": "Qarorni haqiqiy emas deb topish uchun uning qonunchilikka zidligi bilan birga arizachining huquqlari buzilgani ham aniqlanishi kerak.",
+   "daraja": 2,
+   "asos": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks 185-modda; 189-modda 2-qism"
+  },
+  {
+   "id": "mah1-07-S5",
+   "vaziyat": "Hokimlik 2025-yilda Ismoilova Shahnozaga issiqxona qurish uchun grant ajratish to‘g‘risida qaror qabul qildi. Shahnoza grantni to‘liq issiqxona qurilishiga sarfladi. 2026-yilda qaror tanlov shartlari buzilgan holda qabul qilingani aniqlandi; Shahnoza buni bilmagan. Hokimlik qarorni o‘zi bekor qilib, uni 2025-yildan kuchsiz deb belgiladi va grantni qaytarishni talab qildi.",
+   "variantlar": [
+    "Bekor qilish qarorini haqiqiy emas deb topish: masala sudda hal etilishi kerak",
+    "Bekor qilish qarorini kuchda qoldirish: hujjat tanlovsiz qabul qilingan",
+    "Bekor qilish qarorini kuchda qoldirish: grant qaytarilishi lozim"
+   ],
+   "c": 0,
+   "izoh": "Shahnoza vijdonan harakat qilgan va mablag‘dan maqsadli foydalangan, shu sababli uning ishonchi himoyaga loyiq; bunday hollarda bekor qilish masalasini organ emas, sud hal qiladi, orqaga qaytish kuchi esa qo‘llanmaydi.",
+   "daraja": 3,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 5-qism; 59-modda 6-qism; 59-modda 8-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-07-M1",
+   "topshiriq": "Qonundagi ta’rif mazmunini tegishli atama bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Organning ommaviy munosabatni yuzaga keltiruvchi, o‘zgartiruvchi yoki tugatuvchi ta’sir chorasi",
+     "Ma’muriy hujjat"
+    ],
+    [
+     "Hujjat bo‘lmagan, yuridik ahamiyatga ega harakatlar (harakatsizlik)",
+     "Ma’muriy harakatlar"
+    ],
+    [
+     "Hujjat yoki harakat huquqlariga daxl qilishi mumkin bo‘lgan shaxs",
+     "Manfaatdor shaxs"
+    ],
+    [
+     "Ishni ko‘rish, hujjat qabul qilish, qayta ko‘rish va ijro etish jarayoni",
+     "Ma’muriy ish yuritish"
+    ],
+    [
+     "Qonun doirasidagi choralardan birini o‘z bahosi asosida tanlash huquqi",
+     "Ma’muriy ixtiyoriylik"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "id": "mah1-07-M2",
+   "topshiriq": "Ma’muriy akt namunasini darslikdagi turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Hokimlik fermerga sug‘orish uskunasi uchun subsidiya ajratdi",
+     "Foyda keltiruvchi akt"
+    ],
+    [
+     "Inspeksiya korxonaga 10 kunda chiqindini olib chiqishni buyurdi",
+     "Yuklovchi akt"
+    ],
+    [
+     "Hokimlik ko‘p qavatli uy qurishga ruxsat berdi, qo‘shni hovlilar soyada qoladi",
+     "Ikki tomonlama ta’sirli akt"
+    ],
+    [
+     "Hokim bir ko‘chada 1 hafta davomida avtomobil to‘xtatishni taqiqladi",
+     "Umumiy farmoyish"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-07-B1",
+   "matn": "Ma’muriy hujjat qonunchilikka muvofiq emas deb topilgan taqdirda, u ma’muriy organ tomonidan bekor qilinishi yoki o‘zgartirilishi ___.",
+   "javob": [
+    "kerak"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 4-qism"
+  },
+  {
+   "id": "mah1-07-B2",
+   "matn": "Ma’muriy hujjat qonunda belgilangan tartibda ___ tomonidan haqiqiy emas deb topilishi mumkin.",
+   "javob": [
+    "sud"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 16-qism"
+  },
+  {
+   "id": "mah1-07-B3",
+   "matn": "Ilgari qabul qilingan ma’muriy hujjatni bekor qilish yoki o‘zgartirish to‘g‘risidagi ma’muriy hujjatni qabul qilayotganda ma’muriy organ bekor qilinayotgan yoki o‘zgartirilayotgan ma’muriy hujjatning qaysi qismi va qaysi ___ e’tiboran o‘z kuchini yo‘qotishini belgilashi kerak.",
+   "javob": [
+    "vaqtdan"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 59-modda 15-qism"
+  },
+  {
+   "id": "mah1-07-B4",
+   "matn": "Protsessual hujjat — ma’muriy organ tomonidan ma’muriy ish yuritish davomida qabul qilinadigan, ma’muriy ishni ___ hal etmaydigan hujjat.",
+   "javob": [
+    "mazmunan"
+   ],
+   "daraja": 1,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "id": "mah1-07-B5",
+   "matn": "Ma’muriy harakatlar ustidan, shu jumladan ma’muriy hujjatni qabul qilishni rad etish yoki uni tegishli ___ qabul qilmaganlik ustidan shikoyat qilinishi mumkin.",
+   "javob": [
+    "muddatda"
+   ],
+   "daraja": 2,
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 62-modda"
+  }
+ ]
+}

@@ -1,0 +1,1680 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Davlat xizmati va davlat xizmatchisi",
+ "mavzu_id": "m13",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturining M13/S13 mavzusi «Davlat xizmati va davlat xizmatchisi» (davlat xizmatining tushunchasi va tizimi, tamoyillari, davlat fuqarolik xizmatiga kirish, uni o‘tash va tugatish, xizmatchining huquqiy maqomi, lavozimlari, cheklovlar, odob-axloq qoidalari, manfaatlar to‘qnashuvi, deklaratsiya). Asosiy manba — «Davlat fuqarolik xizmati to‘g‘risida»gi Qonun (O‘RQ-788) va darslikning 13-bobi. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning davlat xizmatini o‘tashga tatbiq etilmasligi a01 va a08 da so‘ralgani uchun bu yerda takrorlanmagan.",
+ "dastur_mavzu_raqami": 13,
+ "manbalar": [
+  "«Davlat fuqarolik xizmati to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.08.2022, O‘RQ-788 (kuchga kirgan sana 10.11.2022; 2023-yil 28-noyabrdagi O‘RQ-880 va 2024-yil 20-sentabrdagi O‘RQ-963 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan), 3–64-moddalar: https://lex.uz/docs/-6145972",
+  "Ma’muriy huquq darsligi (2-versiya), 13-bob (13.1–13.6): manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M13 / S13"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-13-01",
+   "tur": "test",
+   "q": "Qonunga ko‘ra davlat fuqarolik xizmati davlat xizmatining bir turi sifatida qanday faoliyatni ifodalaydi?",
+   "o": [
+    "Fuqarolarning lavozimdagi haq to‘lanadigan kasbiy faoliyatini",
+    "Fuqarolarning davlat organidagi ko‘ngilli jamoatchilik faoliyatini",
+    "Saylangan deputatlarning vakillik organidagi faoliyatini",
+    "Davlat organi xodimlarining har qanday mehnat faoliyatini"
+   ],
+   "c": 0,
+   "e": "Ta’rif 2 belgiga tayanadi: faoliyat davlat fuqarolik xizmati lavozimida amalga oshiriladi va u haq to‘lanadigan kasbiy faoliyatdir; davlat organidagi har qanday ish yoki saylov asosidagi faoliyat bu tushunchaga kirmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-02",
+   "tur": "test",
+   "q": "Vazirlikda xizmat avtomobili haydovchisi bo‘lib ishlayotgan Tursunov Bekzod o‘zini davlat fuqarolik xizmatchisi deb hisoblab, malaka darajasi berilishini so‘radi. «Davlat fuqarolik xizmati to‘g‘risida»gi Qonun Bekzodga tatbiq etiladimi?",
+   "o": [
+    "Tatbiq etiladi: u vazirlik bilan mehnat shartnomasi tuzgan",
+    "Tatbiq etiladi: u vazirlik shtatidagi xodim hisoblanadi",
+    "Tatbiq etilmaydi: u texnik va xizmat ko‘rsatish xodimi",
+    "Tatbiq etilmaydi: u vazirlikning rahbar xodimi emas"
+   ],
+   "c": 2,
+   "e": "Qonun davlat organlarining texnik, ishlab chiqarish va xizmat ko‘rsatish xodimlari faoliyatiga tatbiq etilmaydi; ularning munosabatlari umumiy mehnat qonunchiligi bilan tartibga solinadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 3-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-03",
+   "tur": "test",
+   "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun quyidagilardan qaysi birining faoliyatiga tatbiq etiladi?",
+   "o": [
+    "Tuman prokuraturasining katta tergovchisi",
+    "Viloyat sudining fuqarolik ishlari sudyasi",
+    "Vazirlik departamentining bosh mutaxassisi",
+    "Oliy Majlis Senatining a’zosi (senator)"
+   ],
+   "c": 2,
+   "e": "Prokuratura xodimlari, sudyalar va Senat a’zolari Qonunning amal qilish doirasidan chiqarilgan; vazirlik apparatidagi reyestrga kiritilgan lavozim esa davlat fuqarolik xizmati lavozimidir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 3-modda 1, 2-qismlar",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-04",
+   "tur": "test",
+   "q": "Qonunning davlat fuqarolik xizmati lavozimlarining malaka darajalariga oid qoidalari qaysi xodimlarga nisbatan tatbiq etilmaydi?",
+   "o": [
+    "Diplomatiya xizmati xodimlariga",
+    "Markaziy bank xodimlariga",
+    "Hokimliklar apparati xodimlariga",
+    "Vazirliklar apparati xodimlariga"
+   ],
+   "c": 0,
+   "e": "Malaka darajalari va mehnatga haq to‘lashga oid moddalar diplomatiya xizmati xodimlariga tatbiq etilmaydi; Markaziy bank xodimlari uchun esa faqat mehnatga haq to‘lash moddasi istisno qilingan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 3-modda 3, 4-qismlar; 24-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-05",
+   "tur": "test",
+   "q": "Qonunga ko‘ra davlat fuqarolik xizmati sohasidagi maxsus vakolatli davlat organi qaysi organ?",
+   "o": [
+    "Vazirlar Mahkamasi huzuridagi Kadrlar siyosati agentligi",
+    "Adliya vazirligi huzuridagi Davlat xizmati inspeksiyasi",
+    "Bandlik va mehnat munosabatlari vazirligining kadrlar boshqarmasi",
+    "Prezident huzuridagi Davlat xizmatini rivojlantirish agentligi"
+   ],
+   "c": 3,
+   "e": "Qonun maxsus vakolatli davlat organini aniq ko‘rsatadi; u sohada yagona davlat siyosatini amalga oshiradi va davlat organlarining kadrlar faoliyatini muvofiqlashtiradi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 8-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-06",
+   "tur": "test",
+   "q": "Maxsus vakolatli davlat organi monitoring davomida tuman hokimligi bosh mutaxassis lavozimiga Sattorov Anvarni tanlov o‘tkazmasdan tayinlaganini aniqladi. Organ qonunga ko‘ra qanday huquqiy vositani qo‘llaydi?",
+   "o": [
+    "Tayinlash to‘g‘risidagi hokim qarorini o‘zi bekor qiladi",
+    "Hokimga nisbatan intizomiy jazo chorasini qo‘llaydi",
+    "Anvarni lavozimdan vaqtincha chetga olish to‘g‘risida buyruq beradi",
+    "Hokimga ko‘rib chiqilishi majburiy bo‘lgan taqdimnoma kiritadi"
+   ],
+   "c": 3,
+   "e": "Monitoringda qonunchilik buzilishi aniqlansa, maxsus vakolatli organ davlat organi rahbariga buzilishlarni, ularning sabablari va shart-sharoitlarini bartaraf etish haqida majburiy tartibda ko‘rib chiqiladigan hujjat kiritadi; hujjatni o‘zi bekor qilish vakolati unga berilmagan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 26-modda 3-qism; 8-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-07",
+   "tur": "test",
+   "q": "Davlat fuqarolik xizmati lavozimlarining davlat reyestri bo‘yicha vakolatlar qanday taqsimlangan?",
+   "o": [
+    "Vazirlar Mahkamasi tasdiqlaydi, maxsus vakolatli organ yuritadi",
+    "Prezident tasdiqlaydi, maxsus vakolatli organ yuritadi",
+    "Prezident tasdiqlaydi, Adliya vazirligi yuritadi",
+    "Vazirlar Mahkamasi tasdiqlaydi, Adliya vazirligi yuritadi"
+   ],
+   "c": 1,
+   "e": "Reyestr davlat boshlig‘i darajasida tasdiqlanadi, uni yuritish va o‘zgartishlarni rasmiy veb-saytda e’lon qilish esa sohadagi maxsus vakolatli organ zimmasidadir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 22-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-08",
+   "tur": "test",
+   "q": "Qaysi guruhga kiruvchi davlat fuqarolik xizmatchilarini lavozimga tayinlash va lavozimdan ozod qilish tartibi alohida qonunlar va Prezident qarorlari bilan belgilanadi?",
+   "o": [
+    "Lavozimlarning boshqaruv guruhi",
+    "Lavozimlarning yordamchi guruhi",
+    "Lavozimlarning siyosiy guruhi",
+    "Lavozimlarning mutaxassislar toifasi"
+   ],
+   "c": 2,
+   "e": "Boshqaruv va yordamchi guruh lavozimlariga tanlov asosida tayinlanadi va davlat organi rahbari ozod qiladi; yuqori rahbar lavozimlar guruhi uchun esa alohida tartib nazarda tutilgan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 23-modda 2, 3-qismlar",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-09",
+   "tur": "test",
+   "q": "Viloyat hokimligining yordamchi guruhdagi lavozimini egallab turgan mutaxassis Ergasheva Malika navbatdagi malaka darajasini olish uchun hujjat tayyorlamoqda. Malikaga qaysi malaka darajasi berilishi mumkin?",
+   "o": [
+    "2-darajali xizmatchi",
+    "3-darajali maslahatchi",
+    "5-darajali xizmatchi",
+    "1-darajali xizmatchi"
+   ],
+   "c": 2,
+   "e": "Yordamchi guruhdagi «mutaxassislar» toifasiga 4, 5 va 6-darajali xizmatchi malaka darajalari beriladi; 1–3-darajali xizmatchi boshqaruv kadrlariga, maslahatchi darajalari esa rahbar kadrlarga tegishli.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 24-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-10",
+   "tur": "test",
+   "q": "Davlat fuqarolik xizmatchisiga malaka darajasi qoida tariqasida qaysi shartlar mavjud bo‘lganda beriladi?",
+   "o": [
+    "Oliy ma’lumot, ilmiy daraja, rahbar tavsiyasi va attestatsiyaning ijobiy natijasi",
+    "Oliy ma’lumot, ish staji, malaka oshirish sertifikati, komissiya xulosasi",
+    "Ish staji, sudlanmaganlik, tibbiy xulosa va rahbarning tavsiyanomasi",
+    "Ilmiy daraja, xorijiy til sertifikati, ish staji va tanlov natijasi"
+   ],
+   "c": 1,
+   "e": "Malaka darajalari izchil tartibda, oliy ma’lumot va muayyan ish staji, malaka oshirish kursi sertifikati hamda malaka komissiyasining ijobiy xulosasi bo‘lganda beriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 24-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-11",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagi holatlardan qaysi birida davlat fuqarolik xizmati lavozimi tanlov o‘tkazilmasdan egallanadi?",
+   "o": [
+    "Xizmatchi rotatsiya tartibida teng lavozimga o‘tkazilganda",
+    "Nomzod organ rahbarining yozma tavsiyanomasiga ega bo‘lganda",
+    "Nomzod shu organda texnik xodim bo‘lib ishlab kelganda",
+    "Nomzod imtiyozli diplom bilan oliy ta’limni tugatganda"
+   ],
+   "c": 0,
+   "e": "Lavozimni egallash tanlov asosida amalga oshiriladi; istisnolar kafolat bo‘yicha oldingi yoki teng lavozimni taqdim etish, rotatsiya va boshqa organga vaqtincha xizmat safari bilan bog‘liq.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 29-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-12",
+   "tur": "test",
+   "q": "Universitet o‘qituvchisi Qodirov Sanjar vazirlikdagi bo‘sh lavozimga e’lon qilingan ichki tanlovga hujjat topshirdi. U malaka talablariga to‘liq javob beradi. Sanjarning ishtiroki qanday hal etiladi?",
+   "o": [
+    "Yo‘l qo‘yiladi: u malaka talablariga to‘liq javob beradi",
+    "Yo‘l qo‘yiladi: tanlov barcha fuqarolar uchun ochiq bo‘ladi",
+    "Yo‘l qo‘yilmaydi: o‘qituvchilar tanlovda qatnasha olmaydi",
+    "Yo‘l qo‘yilmaydi: ichki tanlov davlat xizmatchilari uchun"
+   ],
+   "c": 3,
+   "e": "Ichki tanlovda davlat fuqarolik xizmatchilari ishtirok etadi; malaka talablariga javob beradigan boshqa fuqarolar esa tashqi tanlovda qatnashish huquqiga ega.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 29-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-13",
+   "tur": "test",
+   "q": "Davlat fuqarolik xizmatining bo‘sh turgan (vakant) lavozimini egallash bo‘yicha tanlovlar qanday o‘tkaziladi?",
+   "o": [
+    "Lavozim bo‘sh bo‘lgan organning o‘z binosida",
+    "Hududiy hokimlik huzuridagi kadrlar komissiyasida",
+    "Maxsus vakolatli organning axborot tizimi orqali",
+    "Davlat organining rasmiy ijtimoiy tarmoq sahifasida"
+   ],
+   "c": 2,
+   "e": "Vakant lavozimlarga ichki va tashqi tanlovlar maxsus vakolatli davlat organining axborot tizimi orqali o‘tkaziladi, bu tanlovning shaffofligi va yagona tartibini ta’minlaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-14",
+   "tur": "test",
+   "q": "Tanlovda eng yuqori ball to‘plagan Mahmudova Dilnozaning akasi ilgari sudlangani aniqlandi. Shu sababli tanlov komissiyasi uni lavozimga tayinlashni rad etishni taklif qildi. Taklif qanday baholanadi?",
+   "o": [
+    "Qonuniy: nomzodning yaqin qarindoshi sudlangan bo‘lsa",
+    "Qonuniy: komissiya nomzodni o‘z ixtiyoricha tanlaydi",
+    "Qonunga zid: qarindoshining sudlanganligi asos bo‘lmaydi",
+    "Qonunga zid: rad etishni sud tasdiqlashi kerak bo‘ladi"
+   ],
+   "c": 2,
+   "e": "2024-yilda kiritilgan qoidaga ko‘ra qarindoshning sudlanganligi va undan kelib chiqadigan oqibatlar xizmatga qabul qilish va uni o‘tashda fuqaro huquqlarini cheklashga asos bo‘lmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 10-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-15",
+   "tur": "test",
+   "q": "Quyidagi shaxslardan qaysi biri davlat fuqarolik xizmatiga qabul qilinishi mumkin?",
+   "o": [
+    "Korrupsiyaga oid jinoyatda sud tomonidan aybdor deb topilgan shaxs",
+    "Sud muomala layoqati cheklangan deb topgan shaxs",
+    "Og‘ir jinoyat uchun sudlanganligi olib tashlangan shaxs",
+    "Sud lavozim egallash huquqidan mahrum qilgan shaxs"
+   ],
+   "c": 2,
+   "e": "Og‘ir jinoyat uchun sudlanganlik faqat tugallanmagan yoki olib tashlanmagan bo‘lsa to‘siq bo‘ladi; korrupsiyaga oid jinoyatda aybdor deb topilganlik, muomala layoqatining cheklanganligi va mahrum qilish muddati esa qabul qilishni istisno etadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 28-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-16",
+   "tur": "test",
+   "q": "Tashqi tanlov g‘olibi Saidova Gulnora «Ilm Nur» MChJning direktori. Lavozimga tayinlash oldidan u direktorlikdan ketishni va ulushidan voz kechishni rad etdi. Gulnorani xizmatga qabul qilish masalasi qanday hal etiladi?",
+   "o": [
+    "Qabul qilinmaydi: cheklovlarga rioya etishni rad qildi",
+    "Qabul qilinadi: cheklovlar tayinlangandan keyin qo‘llanadi",
+    "Qabul qilinadi: tanlov natijasi organ uchun majburiy",
+    "Qabul qilinmaydi: tadbirkorlar xizmatga umuman kira olmaydi"
+   ],
+   "c": 0,
+   "e": "Xizmat bilan bog‘liq cheklovlarga rioya etishni rad qilgan shaxs davlat fuqarolik xizmatiga qabul qilinmaydi; tadbirkor bo‘lganlikning o‘zi to‘siq emas, chunki faoliyatni to‘xtatib turish tartibi nazarda tutilgan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 28-modda 3-qism; 13-modda 1, 2-qismlar",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-17",
+   "tur": "test",
+   "q": "Darslikka ko‘ra O‘zbekiston qonunchiligi davlat fuqarolik xizmati munosabatining huquqiy tabiati masalasida qanday yondashuvni tanlagan?",
+   "o": [
+    "Aralash: mehnat-huquqiy shakl va ommaviy-huquqiy rejim",
+    "Sof mehnat-huquqiy: xizmat oddiy mehnat munosabati",
+    "Sof ommaviy-huquqiy: shartnomasiz ma’muriy tayinlash",
+    "Fuqarolik-huquqiy: xizmat ko‘rsatish shartnomasi"
+   ],
+   "c": 0,
+   "e": "Xizmatga kirish shakli sifatida mehnat huquqi mexanizmi qo‘llanadi, ammo cheklovlar, deklaratsiya, rotatsiya va intizom qoidalari ommaviy-huquqiy rejimga bo‘ysundiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-18",
+   "tur": "test",
+   "q": "«Ishonch Kredit» banki kredit arizasini ko‘rib chiqish uchun vazirlik kadrlar bo‘linmasidan xizmatchi Mahmudov Rustamning shaxsiy hujjatlar to‘plamidagi ma’lumotlarni so‘radi. Bo‘linma qanday yo‘l tutishi kerak?",
+   "o": [
+    "Bank so‘roviga ko‘ra ma’lumotni to‘liq berishi kerak",
+    "Rustamning roziligisiz ma’lumot bermasligi kerak",
+    "Vazir buyrug‘i bilan ma’lumotni berishi mumkin",
+    "Ma’lumotni ish haqi qismida berishi mumkin"
+   ],
+   "c": 1,
+   "e": "Shaxsiy hujjatlar to‘plamidagi axborotni uchinchi shaxslarga xizmatchining roziligisiz berish taqiqlanadi, qonunchilikda belgilangan hollar bundan mustasno; bankning tijorat so‘rovi bunday hollarga kirmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 31-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-19",
+   "tur": "test",
+   "q": "Tashqi tanlov g‘olibi Qurbonov Otabek 1-mart kuni e’lon qilindi, 5-martda uni lavozimga tayinlash to‘g‘risida buyruq chiqdi, 10-martda unga xizmat guvohnomasi berildi. Otabek qaysi kundan davlat fuqarolik xizmatchisi maqomiga ega?",
+   "o": [
+    "1-martdan: tanlov g‘olibi e’lon qilingan kundan",
+    "10-martdan: xizmat guvohnomasi berilgan kundan",
+    "Sinov muddati tugagan kundan: shartnomaga ko‘ra",
+    "5-martdan: lavozimga tayinlangan kundan"
+   ],
+   "c": 3,
+   "e": "Fuqaro davlat fuqarolik xizmati lavozimiga tayinlangan paytdan e’tiboran xizmatchi maqomiga ega bo‘ladi va faoliyati tugatilishi bilan uni yo‘qotadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 10-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-20",
+   "tur": "test",
+   "q": "Tuman hokimligi xizmatchisi Yusupov Doniyorning 2 yoshli farzandi bor, turmush o‘rtog‘i xususiy klinikada ishlaydi. Doniyor ish vaqtini qisqartirishni so‘radi. Uning so‘rovi qanday hal etiladi?",
+   "o": [
+    "Qisqartirilgan ish vaqti otaga nisbatan qo‘llanmaydi",
+    "Haftasiga 30 soatdan oshmaydigan ish vaqti belgilanadi",
+    "Haftasiga 36 soatdan oshmaydigan ish vaqti belgilanadi",
+    "Haftasiga 35 soatdan oshmaydigan ish vaqti belgilanadi"
+   ],
+   "c": 3,
+   "e": "3 yoshga to‘lmagan bolasi bor, davlat fuqarolik xizmatchisi bo‘lgan ota-onadan biriga (ota-onaning o‘rnini bosuvchi shaxsga) qisqartirilgan ish vaqti belgilanadi; norma ota va onani farqlamaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 34-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-21",
+   "tur": "test",
+   "q": "Vazirlik xizmatchisi Rahimova Nigora hisobot tayyorlash uchun 6 soat ish vaqtidan tashqari ishladi. Rahbar «bu xizmat burchi» deb hech qanday kompensatsiya bermadi. Nigoraga qonunga ko‘ra qanday kompensatsiya berilishi kerak?",
+   "o": [
+    "1,5 hissa haq, qo‘shimcha dam olish vaqti berilmaydi",
+    "Kompensatsiya oylik ish rejasida nazarda tutilgan bo‘lsa beriladi",
+    "Kompensatsiya yil yakunidagi mukofot orqali to‘lanadi",
+    "Kamida 2 hissa haq yoki shuncha qo‘shimcha dam olish vaqti"
+   ],
+   "c": 3,
+   "e": "Ish vaqtidan tashqari ish uchun haqiqatda ishlangan soatlarga kamida 2 hissa miqdorida haq to‘lanadi yoki ortiqcha ishlangan vaqtga mos qo‘shimcha dam olish vaqti beriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 34-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-22",
+   "tur": "test",
+   "q": "Sel kelishi oqibatida favqulodda vaziyat e’lon qilingan tumanda hokimlik xizmatchisi Sobirov Ulug‘bek kechki soatlarda aholini evakuatsiya qilishga chaqirildi. U rozilik bermadi. Ulug‘bekni bu ishga jalb etish mumkinmi?",
+   "o": [
+    "Mumkin emas: bunday ish uchun yozma rozilik kerak",
+    "Mumkin: kasaba uyushmasi roziligi olingan bo‘lsa",
+    "Mumkin: favqulodda vaziyatda roziligi talab etilmaydi",
+    "Mumkin emas: bunday ishga harbiy xizmatchilar jalb etiladi"
+   ],
+   "c": 2,
+   "e": "Tabiiy yoki texnogen xususiyatli favqulodda vaziyat yuz berganda davlat organi xizmatchini uning roziligisiz ish vaqtidan tashqari ishga jalb etishi mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 34-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-23",
+   "tur": "test",
+   "q": "Tanlov g‘olibi Ahmedova Nilufar vazirlik bilan mehnat shartnomasini imzoladi, lavozim yo‘riqnomasi bilan esa uni 2 haftadan keyin tanishtirishdi. Tanishtirish tartibi qanday baholanadi?",
+   "o": [
+    "Buzilgan: tanishtirish shartnoma imzolanishidan oldin bo‘ladi",
+    "Buzilmagan: tanishtirish sinov muddati davomida o‘tkaziladi",
+    "Buzilmagan: tanishtirish 1 oy ichida o‘tkazilishi kifoya",
+    "Buzilgan: tanishtirish tanlov e’lon qilinganda bo‘lishi kerak"
+   ],
+   "c": 0,
+   "e": "Xizmatchi mehnat shartnomasini imzolashdan oldin lavozim yo‘riqnomasi bilan imzo qo‘ydirib tanishtirilishi kerak, chunki u xizmatchining vakolatlari, majburiyatlari va javobgarligini belgilaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 35-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-24",
+   "tur": "test",
+   "q": "Soliq inspeksiyasi bosh inspektori Nurmatov Sherzod egallagan lavozim korrupsiyaviy xavf sababli majburiy rotatsiya qilinadigan lavozimlar ro‘yxatiga kiritilgan. Sherzod roziligi so‘ralmaganini aytib, rotatsiyaga qarshi chiqdi. Uning e’tirozi asoslimi?",
+   "o": [
+    "Asosli: rotatsiya xizmatchining roziligi bilan o‘tkaziladi",
+    "Asosli: rotatsiya uchun sudning ruxsati olinishi kerak",
+    "Asossiz: rotatsiya bilan bog‘liq nizolar ko‘rib chiqilmaydi",
+    "Asossiz: bunday lavozimda rotatsiya roziligisiz o‘tkaziladi"
+   ],
+   "c": 3,
+   "e": "Umumiy qoidada rotatsiya xizmatchining roziligi bilan o‘tkaziladi, biroq korrupsiyaga oid huquqbuzarliklarning oldini olish uchun belgilangan ro‘yxatdagi lavozimlarda u roziliksiz amalga oshiriladi; qarordan norozi xizmatchi shikoyat qilishi mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 39-modda 3, 6-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-25",
+   "tur": "test",
+   "q": "Quyidagi davlat fuqarolik xizmatchilaridan qaysi biri rotatsiya qilinmaydi?",
+   "o": [
+    "3 yoshga to‘lmagan bolasi bor ota-xizmatchi",
+    "Shu lavozimda 5 yildan ortiq ishlagan xizmatchi",
+    "Yaqinda intizomiy jazo olgan xizmatchi",
+    "Malaka oshirish kursida o‘qiyotgan xizmatchi"
+   ],
+   "c": 3,
+   "e": "Tayyorlash, qayta tayyorlash va malaka oshirishdan o‘tayotgan xizmatchilar rotatsiya qilinmaydi; kichik yoshdagi bolasi borligi sababli rotatsiyadan ozod qilish imtiyozi esa otaga nisbatan nazarda tutilmagan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 39-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-26",
+   "tur": "test",
+   "q": "Navoiy viloyat hokimligi xizmatchisi Jo‘rayev Sardor vazirlikka vaqtincha xizmat safariga yuborildi. Vazirlikdagi lavozim maoshi uning asosiy lavozimi maoshidan kamroq. Sardorga qanday ish haqi to‘lanadi?",
+   "o": [
+    "Vazirlikdagi lavozimga belgilangan maosh miqdorida",
+    "Asosiy lavozimidagidan kam bo‘lmagan miqdorda",
+    "Ikkala lavozim maoshining o‘rtachasi miqdorida",
+    "Asosiy lavozimdagi maoshning 80 foizi miqdorida"
+   ],
+   "c": 1,
+   "e": "Vaqtincha xizmat safaridagi xizmatchiga haqiqatda bajarilgan ishiga qarab, asosiy lavozimidagidan kam bo‘lmagan ish haqi to‘lanadi; shartlar farq qilsa, xizmatchi uchun qulayrog‘i qo‘llanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 41-modda 2, 5-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-27",
+   "tur": "test",
+   "q": "Tuman hokimligi xizmatchisi Xudoyberdiyeva Lola 5 kunlik xizmat safariga yuborildi. Buxgalteriya safar kunlari uchun ish haqini hisoblamadi va mehmonxona xarajatini qoplashni rad etdi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Qonuniy: safar kunlari ish vaqti hisoblanmaydi",
+    "Qonuniy: safar xarajatlari kundalik pul bilan qoplanadi",
+    "Noqonuniy: safar uchun 2 hissa haq to‘lanadi",
+    "Noqonuniy: lavozim va o‘rtacha ish haqi saqlanadi"
+   ],
+   "c": 3,
+   "e": "Xizmat safariga yuborilganda xizmatchining lavozimi va o‘rtacha ish haqi saqlanadi, yashash, transport va boshqa safar xarajatlarining o‘rni davlat organi tomonidan qoplanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 40-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-28",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri qonunga ko‘ra davlat fuqarolik xizmatchisining mehnatiga haq to‘lash tarkibiga kirmaydi?",
+   "o": [
+    "Xizmat uy-joyi uchun beriladigan pulli kompensatsiya",
+    "Malaka darajasi uchun to‘lanadigan qo‘shimcha to‘lov",
+    "Ko‘p yillik xizmat uchun to‘lanadigan qo‘shimcha to‘lov",
+    "Hisobot davri yakunlari bo‘yicha rag‘batlantirish to‘lovi"
+   ],
+   "c": 0,
+   "e": "Mehnatga haq to‘lash bazaviy maosh, ko‘p yillik xizmat va malaka darajasi uchun qo‘shimcha to‘lovlar, samaradorlik ustamasi hamda hisobot davri bo‘yicha rag‘batlantirish to‘lovlaridan iborat; uy-joy kompensatsiyasi ijtimoiy himoya chorasidir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 43-modda 1-qism; 53-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-29",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri davlat fuqarolik xizmatchisiga nisbatan qo‘llanadigan rag‘batlantirish chorasi sifatida qonunda nazarda tutilgan?",
+   "o": [
+    "Qo‘shimcha haq to‘lanadigan ta’til berish",
+    "Navbatdan tashqari malaka darajasini berish",
+    "Tanlovsiz yuqori lavozimga ko‘tarish",
+    "Intizomiy jazoni muddatidan oldin olib tashlash"
+   ],
+   "c": 1,
+   "e": "Rag‘batlantirish choralari ro‘yxatiga lavozim maoshiga ustama, pul mukofoti, navbatdan tashqari malaka darajasi berish, minnatdorchilik e’lon qilish va qimmatbaho sovg‘a, esdalik yoki ko‘krak nishoni bilan mukofotlash kiradi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 44-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-30",
+   "tur": "test",
+   "q": "Vazirlik rahbari hujjatni kechiktirgani uchun xizmatchi Ro‘ziyev Farhodga o‘rtacha oylik ish haqining 50 foizi miqdorida intizomiy jarima qo‘lladi. Farhod jazoni nizolamoqda. Jarima qanday baholanadi?",
+   "o": [
+    "Qonuniy: jarima miqdorini rahbar erkin belgilaydi",
+    "Noqonuniy: jarima ish haqining 30 foizidan oshmasligi kerak",
+    "Qonuniy: jarima oylik ish haqining yarmigacha bo‘ladi",
+    "Noqonuniy: intizomiy jarima faqat sud qarori bilan solinadi"
+   ],
+   "c": 1,
+   "e": "Intizomiy jarima o‘rtacha oylik ish haqining belgilangan foizidan oshmasligi kerak; qonunda nazarda tutilmagan yoki belgilangan chegaradan oshgan jazo qo‘llash taqiqlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 46-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-31",
+   "tur": "test",
+   "q": "Qonunga ko‘ra har bir davlat organi xizmatchilarning odob-axloq qoidalari bo‘yicha qanday vakolatga ega?",
+   "o": [
+    "Faoliyati xususiyatini hisobga olib ichki qoidalarini tasdiqlaydi",
+    "Qonunchilikdagi umumiy qoidalarni o‘z buyrug‘i bilan bekor qiladi",
+    "Odob-axloq qoidalarini Adliya vazirligida ro‘yxatdan o‘tkazadi",
+    "Odob-axloq qoidalarini fuqarolar yig‘ini bilan kelishib oladi"
+   ],
+   "c": 0,
+   "e": "Odob-axloq qoidalari qonunchilikda belgilanadi, har bir davlat organi esa ular asosida faoliyatining o‘ziga xos xususiyatlarini hisobga olgan holda ichki odob-axloq qoidalarini tasdiqlaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 17-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-32",
+   "tur": "test",
+   "q": "Rahbar xizmatchi Toshpo‘latov Akmalga 1 ta intizomiy qilmishi uchun bir vaqtning o‘zida jarima va malaka darajasini pasaytirish choralarini qo‘lladi. Bu qaror qanday baholanadi?",
+   "o": [
+    "Qonuniy: jarima boshqa chora bilan birga qo‘llanishi mumkin",
+    "Qonunga zid: har bir qilmish uchun 1 ta jazo qo‘llanadi",
+    "Qonuniy: jazo turlari va sonini rahbar o‘zi tanlaydi",
+    "Qonunga zid: malaka darajasini sud pasaytirishi kerak"
+   ],
+   "c": 1,
+   "e": "Har bir intizomiy qilmish uchun bitta intizomiy jazo chorasi qo‘llanishi mumkin; rahbarga choraning turini tanlash huquqi berilgan, ularni jamlash huquqi emas.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-33",
+   "tur": "test",
+   "q": "Vazirlik rahbari xizmatchi Alimova Feruzaga nisbatan jarima qo‘llash to‘g‘risida qaror chiqardi, lekin qaror Feruzaga e’lon qilinmadi, jarima summasi esa ish haqidan ushlab qolindi. Feruzaning holati qanday baholanadi?",
+   "o": [
+    "Jazo qo‘llangan: qaror imzolangan kundan kuchga kiradi",
+    "Jazo qo‘llangan: ushlab qolish tanishtirishni almashtiradi",
+    "Jazoga tortilmagan: qaror unga e’lon qilinmagan",
+    "Jazoga tortilmagan: jarimani sud qo‘llashi kerak edi"
+   ],
+   "c": 2,
+   "e": "Intizomiy jazo to‘g‘risidagi qaror xizmatchiga sabablari ko‘rsatilgan holda imzo qo‘ydirib e’lon qilinishi kerak; qaror bilan tanishtirilmagan xizmatchi intizomiy jazoga tortilmagan hisoblanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 3, 4-qismlar",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-34",
+   "tur": "test",
+   "q": "Xizmatchi Karimov Nodir o‘ziga nisbatan intizomiy jazo qo‘llash to‘g‘risidagi qaror bilan tanishishdan va unga imzo qo‘yishdan bosh tortdi. Bu holat qanday rasmiylashtiriladi?",
+   "o": [
+    "Qaror kasaba uyushmasi qo‘mitasi orqali qayta e’lon qilinishi shart bo‘ladi",
+    "Guvohlar ko‘rsatilgan dalolatnoma tuziladi, u tanishtirilgan hisoblanadi",
+    "Rahbar qarorni Nodirning bevosita rahbariga imzolatib, kuchga kiritadi",
+    "Qaror Nodirning yashash joyiga buyurtma xat orqali yuborilishi shart bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Xizmatchi qaror bilan tanishishni rad etsa, bunda hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma tuziladi va xizmatchi qaror bilan tanishtirilgan deb hisoblanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-35",
+   "tur": "test",
+   "q": "Rahbar xizmatchi G‘aniyev Olimjonni topshiriqni bajarmagani uchun xizmat tekshiruvi o‘tkazmasdan, o‘z buyrug‘i bilan pastroq lavozimga tushirdi. Olimjon buyruqni nizolamoqda. Buyruq qanday baholanadi?",
+   "o": [
+    "Noqonuniy: bu chora xizmat tekshiruvi xulosasiga asosan qo‘llanadi",
+    "Qonuniy: jazo chorasini tanlash rahbarning mutlaq huquqi hisoblanadi",
+    "Qonuniy: tekshiruv faqat ozod qilish chorasi uchun o‘tkaziladi",
+    "Noqonuniy: lavozimni pasaytirish faqat sud qarori bilan bo‘ladi"
+   ],
+   "c": 0,
+   "e": "Og‘ir oqibatli jazo choralari, jumladan lavozimni pasaytirish, xizmatchiga nisbatan o‘tkazilgan xizmat tekshiruvining xulosasiga asosan qo‘llanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 7-qism; 46-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-36",
+   "tur": "test",
+   "q": "Moliya-xo‘jalik faoliyatini tekshirish natijasida xizmatchi Rasulov Akmal 7 oy oldin hisobotga noto‘g‘ri ma’lumot kiritgani aniqlandi. Rahbar shundan 10 kun o‘tib unga jazo qo‘lladi. Jazo muddat jihatidan qanday baholanadi?",
+   "o": [
+    "Noqonuniy: qilmish sodir etilganidan 6 oy o‘tib ketgan",
+    "Qonuniy: jazo aniqlangan kundan 1 yil ichida qo‘llanadi",
+    "Noqonuniy: tekshiruv natijasi jazoga asos bo‘la olmaydi",
+    "Qonuniy: bu holda qilmishdan 2 yil ichida qo‘llanadi"
+   ],
+   "c": 3,
+   "e": "Umumiy qoidada jazo qilmish sodir etilganidan 6 oydan kechiktirmay qo‘llanadi, biroq taftish, moliya-xo‘jalik faoliyatini tekshirish yoki audit natijasida aniqlangan qilmish uchun bu muddat uzaytirilgan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 48-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-37",
+   "tur": "test",
+   "q": "Xizmatchi Bobomurodova Zarina kasallik varaqasi bilan uyda davolanayotgan kunlarda rahbar unga ilgari sodir etgan qilmishi uchun intizomiy jazo qo‘lladi. Bu qaror qanday baholanadi?",
+   "o": [
+    "Qonuniy: kasallik davri jazo qo‘llashga hech qanday to‘sqinlik qilmaydi",
+    "Qonuniy: jazo qaror qabul qilingan kundan kuchga kiradi",
+    "Noqonuniy: kasallikdan keyin xizmatchi jazodan ozod bo‘ladi",
+    "Noqonuniy: vaqtincha mehnatga qobiliyatsizlikda jazo qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Intizomiy jazo xizmatchi vaqtincha mehnatga qobiliyatsiz, ta’tilda, xizmat safarida yoki o‘qishda bo‘lgan davrda qo‘llanishi mumkin emas; jazo qo‘llash muddati shu davrlarda to‘xtatib turiladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 48-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-38",
+   "tur": "test",
+   "q": "Vazirlikda xizmatchi Abdurahmonov Jasurga nisbatan xizmat tekshiruvi tayinlandi. Komissiya tarkibiga vazir va Jasur ustidan bildirgi yozgan bo‘lim boshlig‘i ham kiritildi. Komissiya tarkibi qanday baholanadi?",
+   "o": [
+    "Qonuniy: komissiya tarkibini rahbar o‘z ixtiyoricha tuzadi",
+    "Noqonuniy: rahbar va natijadan manfaatdor shaxs kira olmaydi",
+    "Qonuniy: bildirgi muallifi vaziyatni boshqalardan yaxshiroq biladi",
+    "Noqonuniy: komissiya tarkibiga kasaba uyushmasi kirishi mumkin emas"
+   ],
+   "c": 1,
+   "e": "Xizmat tekshiruvi komissiyasi kadrlar, yuridik va boshqa bo‘linmalar hamda kasaba uyushmasi vakillaridan tuziladi; organ rahbari va tekshiruv natijasidan manfaatdor shaxslar uning tarkibiga kira olmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 49-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-39",
+   "tur": "test",
+   "q": "Xizmatchi Nazarov Botir tanlovda magistr diplomini taqdim etgan, bu diplom lavozim uchun majburiy talab edi. 2 yildan so‘ng diplom soxta ekani aniqlandi. Botirning faoliyatini tugatish uchun qaysi asos qo‘llanadi?",
+   "o": [
+    "Xizmatchining malaka talablariga javob bermay qolgani",
+    "Lavozim uchun muhim yolg‘on axborot taqdim etilgani",
+    "Faoliyat samaradorligi past deb baholangani",
+    "Rahbariyatning xizmatchiga ishonchi yo‘qolgani"
+   ],
+   "c": 1,
+   "e": "Lavozimni egallash uchun ahamiyatga ega bo‘lgan yolg‘on axborot taqdim etilganligi xizmatchi faoliyatini tugatishning qonunda alohida ko‘rsatilgan asosidir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 50-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-40",
+   "tur": "test",
+   "q": "Sud xizmatchi Yo‘ldosheva Kamola faoliyati qonunga xilof ravishda tugatilganini aniqladi. Biroq u ishlagan tuman bo‘limi shu vaqt ichida tugatilgan. Kamolaning huquqlari qanday tiklanadi?",
+   "o": [
+    "Lavozim berilmaydi, unga kompensatsiya to‘lanadi",
+    "Avvalgi lavozimiga teng boshqa lavozimga tayinlanadi",
+    "Bo‘sh lavozimga umumiy asosda tanlovda qatnashadi",
+    "Yuqori turuvchi organning shtatdan tashqari xodimi bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Qonunga xilof tugatilgan xizmatchi avvalgi lavozimiga tiklanadi; organ tugatilgani yoki shtatlar qisqarishi sababli bu imkonsiz bo‘lsa, avvalgi lavozimga teng boshqa lavozimga tayinlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 51-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-41",
+   "tur": "test",
+   "q": "Xizmatchi Rajabova Shoira davlat organidan o‘ziga yetkazilgan ma’naviy ziyonni kompensatsiya qilishni talab qilmoqda, organ bunga rozi emas. Bu nizo qaysi tartibda hal etiladi?",
+   "o": [
+    "Ma’muriy sud ishlarini yuritish tartibida",
+    "Ma’muriy huquqbuzarlik ishlari tartibida",
+    "Fuqarolik protsessual qonunchiligi tartibida",
+    "Iqtisodiy protsessual qonunchiligi tartibida"
+   ],
+   "c": 2,
+   "e": "Xizmatchiga yetkazilgan moddiy zararni qoplash va ma’naviy ziyonni kompensatsiya qilish bilan bog‘liq nizolar fuqarolik protsessual qonunchiligida belgilangan tartibda hal etiladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 52-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-42",
+   "tur": "test",
+   "q": "Bo‘lim boshlig‘ining yozma topshirig‘i bilan xizmatchi «Baraka Savdo» MChJ omborini muhrlab qo‘ydi. Sud bu harakatni qonunga xilof deb topdi, MChJ zarar ko‘rdi. Zarar kimning hisobidan qoplanadi?",
+   "o": [
+    "Organ qoplaydi, so‘ng topshiriq bergan rahbardan undiradi",
+    "Organ qoplaydi, so‘ng topshiriqni bajargan xodimdan undiradi",
+    "Topshiriqni bajargan xizmatchi zararni o‘zi to‘liq qoplaydi",
+    "Topshiriq bergan rahbar va xizmatchi zararni teng qoplaydi"
+   ],
+   "c": 0,
+   "e": "Rahbarning qonunga xilof topshirig‘ini bajarish natijasida yetkazilgan zararni davlat organi qoplaydi, so‘ng zarar miqdori topshiriqni bergan rahbar yoki mansabdor shaxsdan undiriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 14-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-43",
+   "tur": "test",
+   "q": "Bo‘lim boshlig‘i xizmatchi Mirzayev Bekzodga tadbirkor bo‘yicha soxta tekshiruv hisobotini tayyorlashni og‘zaki buyurdi. Bekzod topshiriqni bajarmasa, unga nisbatan qanday huquqiy baho beriladi?",
+   "o": [
+    "U noqonuniy topshiriqni bajarishdan bosh tortishga haqli",
+    "U topshiriqni bajarib, keyin shikoyat qilishi shart",
+    "U topshiriqni bajarmagani uchun intizomiy javob beradi",
+    "U topshiriqni yozma shaklda olgandan so‘ng bajarishi shart"
+   ],
+   "c": 0,
+   "e": "Xizmatchi davlat organi rahbariyatining noqonuniy topshiriq va talablarini bajarishdan bosh tortishga haqli; bunday rad etish intizomiy qilmish hisoblanmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-44",
+   "tur": "test",
+   "q": "Vazirlikdan ishdan ketgan sobiq xizmatchi Tojiyev Ravshan o‘z blogida xizmat davrida bilgan davlat sirini tashkil etuvchi ma’lumotlarni e’lon qilmoqchi. Bu borada qanday qoida amal qiladi?",
+   "o": [
+    "Majburiyat xizmatchi faoliyati tugatilishi bilan bekor bo‘ladi",
+    "Majburiyat ishdan ketgandan keyin 1 yil davomida amal qiladi",
+    "Sirni saqlash majburiyati faoliyat tugagach ham amal qiladi",
+    "Sobiq rahbarining yozma ruxsati bilan sirni oshkor qilish mumkin"
+   ],
+   "c": 2,
+   "e": "Xizmatchi xizmat davrida olgan davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma’lumotlarni oshkor qilmasligi shart, shu jumladan faoliyati tugaganidan keyin ham.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 12-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-45",
+   "tur": "test",
+   "q": "Hokimlik bo‘lim boshlig‘i Haydarov Farrux xotinining akasini o‘z bo‘limiga, ya’ni o‘ziga bevosita bo‘ysunadigan bosh mutaxassis lavozimiga olmoqchi. Bunga yo‘l qo‘yiladimi?",
+   "o": [
+    "Yo‘l qo‘yiladi: cheklov qon-qarindoshlarga nisbatan qo‘llanadi",
+    "Yo‘l qo‘yilmaydi: xotinining akasi bevosita bo‘ysunuvda bo‘ladi",
+    "Yo‘l qo‘yiladi: tanlovdan o‘tsa qarindoshlik ahamiyatga ega emas",
+    "Yo‘l qo‘yilmaydi: qarindoshlar bitta organda umuman ishlay olmaydi"
+   ],
+   "c": 1,
+   "e": "Er-xotinlarning ota-onalari, aka-ukalari, opa-singillari va farzandlari ham cheklov doirasiga kiradi; ular bitta organda birining ikkinchisiga bevosita bo‘ysunishi yoki nazorati ostida xizmat qilishi taqiqlanadi, bo‘ysunuv bo‘lmasa birga ishlash mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 13-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-46",
+   "tur": "test",
+   "q": "Davlat fuqarolik xizmatchisi qonun bo‘yicha quyidagi haq to‘lanadigan faoliyatlardan qaysi biri bilan shug‘ullanishi mumkin?",
+   "o": [
+    "Oliy ta’lim muassasasida soatbay dars berish",
+    "Xususiy klinikada buxgalter bo‘lib ishlash",
+    "Kechki soatlarda taksi xizmatida ishlash",
+    "Qurilish firmasida yuridik maslahatchi bo‘lish"
+   ],
+   "c": 0,
+   "e": "Xizmatchiga pedagogik, ilmiy va ijodiy faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanish taqiqlanadi, qonunlar va Prezident qarorlarida nazarda tutilgan holatlar bundan mustasno.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 13-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-47",
+   "tur": "test",
+   "q": "Moliya vazirligi xizmatchisi Usmonov Dilshod fond birjasida erkin muomalada bo‘lgan bir nechta aksiyadorlik jamiyatlarining aksiyalarini sotib oldi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Mumkin emas: aksiya olish tadbirkorlik faoliyati hisoblanadi",
+    "Mumkin: erkin muomaladagi aksiyalarga egalik qilish mumkin",
+    "Mumkin: xizmatchi har qanday tashkilot ulushiga ega bo‘ladi",
+    "Mumkin emas: xizmatchi qimmatli qog‘ozlarga ega bo‘lolmaydi"
+   ],
+   "c": 1,
+   "e": "Xizmatchiga tadbirkorlik subyektlarining muassisi (ishtirokchisi) bo‘lish taqiqlangan, biroq aksiyadorlik jamiyatlarining erkin muomaladagi aksiyalariga qonunchilik talablari doirasida egalik qilish istisno qilingan; o‘z organi nazoratidagi tashkilotlar aksiyalarini olish esa taqiqlangan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 13-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-48",
+   "tur": "test",
+   "q": "Xizmatchi Ergashev Shohruh davlat fuqarolik xizmatiga kirishdan oldin chet davlatdagi kvartirani meros qilib olgan va buni xizmatga kirishda oshkor qilgan. Rahbar kvartirani sotishni talab qilmoqda. Talab asoslimi?",
+   "o": [
+    "Asosli: xizmatchi chet eldagi ko‘chmas mulkka ega bo‘la olmaydi",
+    "Asosli: meros qilib olingan mulk 1 yil ichida sotilishi kerak",
+    "Asossiz: kirishdan oldin olingan va oshkor qilingan mulk istisno",
+    "Asossiz: cheklov faqat chet eldagi bank hisobvaraqlariga taalluqli"
+   ],
+   "c": 2,
+   "e": "Xizmatchiga chet elda ko‘chmas mulk va boshqa mol-mulkka egalik qilish taqiqlangan, biroq xizmatga kirishdan oldin olingan va oshkor qilingan mol-mulk bundan mustasno.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 13-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-49",
+   "tur": "test",
+   "q": "Tuman hokimligi xizmatchisi Qosimova Nargiza hamkasbining tadbirkordan pul olib ruxsatnoma berayotgani haqida ishonchli ma’lumotga ega bo‘ldi. Nargiza qonunga ko‘ra nima qilishi kerak?",
+   "o": [
+    "Avval hamkasbidan yozma tushuntirish xati olib, uni tekshirishi",
+    "Bu haqda yillik faoliyat hisobotida ma’lumot berishi",
+    "Yuqori yoki korrupsiyaga qarshi organga darhol xabar qilishi",
+    "Rahbar so‘ragunga qadar dalillarni to‘plab turishi"
+   ],
+   "c": 2,
+   "e": "Korrupsiya faktlari to‘g‘risida axborotga ega bo‘lgan xizmatchi yuqori turuvchi organni yoki korrupsiyaga qarshi kurashish bo‘yicha maxsus vakolatli organni darhol xabardor qilishi yoxud huquqni muhofaza qiluvchi organga murojaat etishi kerak.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 16-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-50",
+   "tur": "test",
+   "q": "Vazirlik xizmatchisi Sultonov Akbar dam olish kuni shaxsiy sahifasida murojaat qilgan fuqarolarni kamsituvchi post joyladi. Akbar «bu xizmatdan tashqari shaxsiy hayotim» deb hisoblaydi. Qaysi baho to‘g‘ri?",
+   "o": [
+    "Javobgarlik mumkin emas: post dam olish kuni joylangan",
+    "Javobgarlik mumkin: qoidalar xizmatdan tashqari xulqni ham qamraydi",
+    "Javobgarlik mumkin emas: shaxsiy sahifa so‘z erkinligi doirasida qoladi",
+    "Javobgarlik mumkin: post Akbarning xizmat sahifasida joylangan"
+   ],
+   "c": 1,
+   "e": "Odob-axloq qoidalari xizmatchining xizmat faoliyatidagi va xizmatdan tashqaridagi xulq-atvorining asosiy qoidalarini ham belgilaydi; ularni buzish javobgarlikka tortish uchun asos bo‘ladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 17-modda 1, 2-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-51",
+   "tur": "test",
+   "q": "Tadbirkor Yo‘ldoshev Ilhom litsenziya olganidan so‘ng uni bergan xizmatchi Hamroyeva Madinaga «minnatdorchilik» sifatida qimmatbaho telefon olib keldi. Madina sovg‘ani olishi mumkinmi?",
+   "o": [
+    "Mumkin: sovg‘a litsenziya berilgandan keyin berilgan",
+    "Mumkin: sovg‘a qiymati deklaratsiyada ko‘rsatilsa olinadi",
+    "Mumkin emas: xizmatchi umuman sovg‘a ololmaydi",
+    "Mumkin emas: vakolat evaziga sovg‘a olish taqiqlangan"
+   ],
+   "c": 3,
+   "e": "Xizmat vakolatlarini jismoniy va yuridik shaxslar manfaatini ko‘zlab bajarish yoki bajarmaslik evaziga har qanday sovg‘a olish taqiqlanadi; rasmiy tadbirlar va alohida xizmatlar uchun olingan sovg‘alar bundan mustasno.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 18-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-52",
+   "tur": "test",
+   "q": "Hokimlikning tender komissiyasi a’zosi Islomov Bahodir ishtirokchilar orasida ukasiga tegishli «Oq Yo‘l» MChJ borligini bildi. Qonunga ko‘ra Bahodir qanday harakat qilishi kerak?",
+   "o": [
+    "Rahbariga yoki yuqori organga darhol yozma xabar qilishi",
+    "Tender yakunlangach, holatni yillik hisobotda ko‘rsatishi",
+    "Ukasidan tenderdan chiqishni og‘zaki iltimos qilishi",
+    "Ovoz berishda betaraf qolib, hech kimga xabar bermasligi"
+   ],
+   "c": 0,
+   "e": "Shaxsiy manfaatdorlik xizmat vakolatlarini bajarishga ta’sir qilishi mumkin bo‘lgan vaziyat yuzaga kelganda xizmatchi rahbarini yoki yuqori turuvchi organni darhol yozma ravishda xabardor qiladi, rahbar esa uni bartaraf etish choralarini ko‘radi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 19-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-53",
+   "tur": "test",
+   "q": "Darslikka ko‘ra «Manfaatlar to‘qnashuvi to‘g‘risida»gi Qonun bo‘yicha xodim mavjud manfaatlar to‘qnashuvi haqidagi xabarnomani qancha muddatda taqdim etishi shart?",
+   "o": [
+    "3 ish kuni ichida",
+    "5 ish kuni ichida",
+    "10 kun ichida",
+    "1 ish kuni ichida"
+   ],
+   "c": 3,
+   "e": "Darslikda keltirilishicha, xodim to‘qnashuv o‘ziga ma’lum bo‘lib qolgan paytdan e’tiboran belgilangan shakldagi xabarnomani bevosita rahbariga yoki maxsus bo‘linmaga topshiradi; ehtimoliy to‘qnashuv esa deklaratsiya orqali oshkor qilinadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-54",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri qonunga ko‘ra Vazirlar Mahkamasining davlat fuqarolik xizmati sohasidagi vakolati hisoblanadi?",
+   "o": [
+    "Xizmatni rivojlantirishning ustuvor yo‘nalishlarini belgilash",
+    "Sohada yagona davlat siyosatini amalga oshirish",
+    "Vazirliklarning sohadagi faoliyatini muvofiqlashtirish",
+    "Xizmatchilar haqidagi ma’lumotlar bazasini shakllantirish"
+   ],
+   "c": 2,
+   "e": "Hukumat vazirliklar va boshqa davlat boshqaruvi organlarining sohadagi faoliyatini muvofiqlashtiradi; ustuvor yo‘nalishlarni Prezident belgilaydi, yagona siyosat va ma’lumotlar bazasi esa maxsus vakolatli organ vakolatida.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 7-modda 1-qism; 6-modda; 8-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-55",
+   "tur": "test",
+   "q": "Xizmatchi Abdullayeva Sevinchga nisbatan qo‘llangan intizomiy jarima asossiz deb hisoblaydi. Sevinch bu jazo ustidan qayerga shikoyat qilishi mumkin?",
+   "o": [
+    "Yuqori organga, maxsus vakolatli organga yoki sudga",
+    "Yuqori organga, so‘ng uning roziligi bilan sudga",
+    "Mehnat inspeksiyasiga, so‘ngra prokuraturaga",
+    "Organning odob-axloq komissiyasiga, so‘ng sudga"
+   ],
+   "c": 0,
+   "e": "Xizmatchi o‘ziga nisbatan qo‘llangan intizomiy jazo ustidan yuqori turuvchi davlat organiga, maxsus vakolatli davlat organiga yoki bevosita sudga shikoyat qilishga haqli.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-56",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra davlat fuqarolik xizmatchisining hayoti va sog‘lig‘i qonunchilikda belgilangan tartibda majburiy sug‘urta qilinadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xizmatchining hayoti va sog‘lig‘i davlat muhofazasida bo‘ladi; majburiy sug‘urta uning ijtimoiy himoya kafolatlaridan biri sifatida belgilangan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 55-modda; 53-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-57",
+   "tur": "tf",
+   "q": "Davlat fuqarolik xizmati lavozimlarining siyosiy guruhiga kiruvchi xizmatchilar bilan ham muddatli mehnat shartnomasi tuziladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Xizmatga kirayotgan shaxs bilan shartnoma umumiy qoidada yozma shaklda tuziladi, biroq siyosiy guruhdagi xizmatchilar bilan mehnat shartnomasi tuzilmaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 30-modda 1, 2-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-58",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra organga yangi rahbar tayinlangani uchun xodimlarni asossiz bo‘shatish xizmat prinsiplarining kafolat guruhiga zid keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Darslikda kafolat prinsiplari xizmatchini siyosiy va ma’muriy o‘zboshimchalikdan himoya qiluvchi prinsiplar sifatida tavsiflanadi; rahbar almashuvi bo‘shatish uchun asos bo‘lmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-59",
+   "tur": "tf",
+   "q": "Xizmatchining intizomiy javobgarlikka tortilishi unga nisbatan rag‘batlantirish choralari qo‘llanishini istisno etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Intizomiy javobgarlikka tortilish rag‘batlantirish choralari qo‘llanilishini bekor qilmaydi; bu 2 institut bir-biridan mustaqil amal qiladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 47-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-60",
+   "tur": "tf",
+   "q": "Organ rahbari intizomiy jazoni muddatidan ilgari xizmatchining o‘z iltimosiga ko‘ra ham olib tashlashi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Rahbar jazoni o‘z tashabbusi bilan, bevosita rahbarning yoki kasaba uyushmasining iltimosnomasiga ko‘ra, shuningdek xizmatchining iltimosiga binoan muddatidan ilgari olib tashlash huquqiga ega.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 48-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-61",
+   "tur": "tf",
+   "q": "Xizmatchi Abdullayev Bobur o‘ziga asossiz ayblov qo‘yilgan deb hisoblaydi. U o‘zining yozma arizasi asosida xizmat tekshiruvi o‘tkazilishini so‘rashga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xizmat tekshiruvi rahbar qarori bilan o‘tkaziladi, biroq xizmatchi o‘ziga nisbatan asossiz ayblov qo‘yilgan yoki xulosa chiqarilgan deb hisoblasa, uning yozma arizasi asosida ham o‘tkazilishi mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 49-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-62",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra manfaatlar to‘qnashuvining o‘zi huquqbuzarlik hisoblanadi va xodim shu fakt uchun javobgarlikka tortiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Darslik institutning asosiy g‘oyasini shunday izohlaydi: javobgarlik to‘qnashuvning mavjudligi uchun emas, uni yashirish yoki hal etmaslik uchun yuzaga keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-63",
+   "tur": "tf",
+   "q": "Davlat fuqarolik xizmatchisi o‘zining shaxsiy hujjatlar to‘plami bilan tanishish huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shaxsiy hujjatlar to‘plami bilan tanishish xizmatchining qonunda sanab o‘tilgan huquqlaridan biri; bu uning to‘g‘risidagi ma’lumotlar ustidan nazoratni ta’minlaydi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-64",
+   "tur": "tf",
+   "q": "Davlat fuqarolik xizmatchisining davlat pensiya ta’minoti bevosita u ishlagan davlat organining xarajatlar smetasidan amalga oshiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Pensiya ta’minoti Moliya vazirligi huzuridagi budjetdan tashqari Pensiya jamg‘armasi mablag‘lari hisobidan amalga oshiriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 57-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-65",
+   "tur": "yoz",
+   "q": "Qonunda sanab o‘tilgan intizomiy jazo choralari ro‘yxatida jarimadan oldin keladigan, moddiy oqibatsiz chora qanday ataladi? (bitta so‘z)",
+   "w": "hayfsan",
+   "len": 7,
+   "e": "Bu ro‘yxatdagi eng yengil chora bo‘lib, qonunda nazarda tutilmagan boshqa intizomiy jazolarni qo‘llash taqiqlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 46-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-66",
+   "tur": "yoz",
+   "q": "Xizmatchi faoliyatini qonunga xilof ravishda tugatish bilan bog‘liq zarar miqdori aybdor shaxsdan qanday tartibda undiriladi? (bitta so‘z)",
+   "w": "regress",
+   "len": 7,
+   "e": "Tiklangan xizmatchiga yetkazilgan zarar Davlat budjeti mablag‘lari hisobidan qoplanadi, so‘ng to‘langan summa qonunga xilof tugatishda aybdor shaxsdan undiriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 51-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-67",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra deklaratsiya topshirish muddati va tartibini alohida qonunga yuklovchi 20-modda normasi qanday norma hisoblanadi? (o‘zbekcha bitta so‘z)",
+   "w": "havolaki",
+   "len": 8,
+   "e": "Darslikda bu norma blanket xususiyatli deb baholanadi: majburiyat e’lon qilingan, lekin muddat, shakl, tekshirish va javobgarlik mexanizmi maxsus qonunga qoldirilgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-68",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra teng kirish, professionallik, kompetentlik va xolislik prinsiplari xizmat prinsiplarining qaysi guruhini tashkil etadi? (bitta so‘z)",
+   "w": "meritokratik",
+   "len": 12,
+   "e": "Darslik bu guruhni lavozimga shaxsiy sadoqat yoki qarindoshlik emas, bilim va natija asosida tayinlash talabi bilan bog‘laydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-69",
+   "tur": "yoz",
+   "q": "Xizmat tekshiruvi o‘tkazilayotgan davrda rahbar xizmatchiga nisbatan o‘rtacha ish haqini saqlagan holda qanday chora ko‘rishi mumkin? (bitta so‘z, harakat nomi)",
+   "w": "chetlatish",
+   "len": 10,
+   "e": "Rahbar xizmatchini tekshiruv mobaynida xizmat majburiyatlarini bajarishdan vaqtincha chetlatish to‘g‘risida qaror qabul qilishi mumkin, bunda o‘rtacha ish haqi saqlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 49-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-70",
+   "tur": "yoz",
+   "q": "Rahbarlik lavozimlarini malakali kadrlar bilan to‘ldirish maqsadida xizmatchilarni saralab olish, tayyorlash va malakasini uzluksiz oshirish tizimi milliy kadrlar ___ deyiladi. (bitta so‘z)",
+   "w": "zaxirasi",
+   "len": 8,
+   "e": "Bu tizim rahbar kadrlar tarkibini ta’minlash va uning sifatini yaxshilash uchun shakllantiriladi, uni maxsus vakolatli organ yuritadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-71",
+   "tur": "sl",
+   "q": "5 kunlik ish haftasida davlat fuqarolik xizmatchisining ish vaqti davomiyligi haftasiga eng ko‘pi bilan necha soat bo‘lishi mumkin?",
+   "v": 40,
+   "mn": 20,
+   "mx": 60,
+   "tol": 0,
+   "e": "6 kunlik ish haftasi belgilangan taqdirda ham haftalik ish vaqtining shu davomiyligi saqlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 34-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-72",
+   "tur": "sl",
+   "q": "Davlat fuqarolik xizmati lavozimiga doir malaka talablarida boshqacha qoida bo‘lmasa, necha yoshga to‘lmagan shaxs xizmatga qabul qilinmaydi?",
+   "v": 18,
+   "mn": 14,
+   "mx": 30,
+   "tol": 0,
+   "e": "Yosh chegarasi umumiy qoida bo‘lib, muayyan lavozim malaka talablarida boshqacha belgilanishi mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 28-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-73",
+   "tur": "sl",
+   "q": "Yangi tayinlangan xizmatchi Mirzayeva Gulchehra yillik asosiy ta’til haqida so‘radi. Qonunga ko‘ra unga eng kamida necha kalendar kunlik yillik asosiy ta’til beriladi?",
+   "v": 27,
+   "mn": 10,
+   "mx": 60,
+   "tol": 0,
+   "e": "Bundan tashqari ko‘p yillik xizmat va alohida mehnat sharoitlari uchun yillik qo‘shimcha mehnat ta’tillari beriladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 54-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-74",
+   "tur": "sl",
+   "q": "Xizmatchi xizmat majburiyatlarini bajarayotganda vafot etsa, qaramog‘idagi oila a’zolariga beriladigan bir yo‘la nafaqa uning o‘rtacha yillik ish haqining kamida necha baravari miqdorida bo‘ladi?",
+   "v": 6,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Nafaqani davlat organi to‘laydi va u oila a’zolari soniga teng taqsimlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 56-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-75",
+   "tur": "sl",
+   "q": "Xizmat tekshiruvini o‘tkazish muddati (uzaytirishni hisobga olmaganda) necha ish kunidan oshmasligi kerak?",
+   "v": 15,
+   "mn": 5,
+   "mx": 60,
+   "tol": 0,
+   "e": "Rahbar komissiyaning asoslantirilgan vajlariga ko‘ra bu muddatni yana shuncha ish kunigacha uzaytirishi mumkin.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 49-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-76",
+   "tur": "sl",
+   "q": "Davlat fuqarolik xizmatchisi boshqa davlat organiga eng ko‘pi bilan necha oy muddatga vaqtincha xizmat safariga yuborilishi mumkin?",
+   "v": 12,
+   "mn": 1,
+   "mx": 36,
+   "tol": 0,
+   "e": "Qonun bu muddatni 1 yildan ko‘p bo‘lmagan davr bilan cheklaydi; avvalgi joydagi mehnat shartnomasi shu davrda to‘xtatib turiladi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 41-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-77",
+   "tur": "tr",
+   "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun bilan bog‘liq voqealarni xronologik tartibda joylashtiring.",
+   "o": [
+    "Qonunchilik palatasi Qonunni qabul qildi",
+    "Senat Qonunni ma’qulladi",
+    "Prezident Qonunni imzoladi",
+    "Qonun kuchga kirdi",
+    "Vazirlar Mahkamasi vakolatlariga oid 7-modda qisman yangi tahrirda bayon etildi"
+   ],
+   "e": "Qonun 2022-yil 2-martda qabul qilingan, 28-mayda ma’qullangan, 8-avgustda imzolangan va rasmiy e’lon qilingandan 3 oy o‘tib, 10-noyabrda kuchga kirgan; 7-moddaga o‘zgartish 2023-yil noyabrda kiritilgan.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 64-modda; 7-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-13-78",
+   "tur": "tr",
+   "q": "Quyidagi intizomiy jazo choralarini qonundagi ro‘yxat tartibida joylashtiring.",
+   "o": [
+    "O‘rtacha oylik ish haqining belgilangan foizigacha jarima",
+    "Malaka darajasini pasaytirish",
+    "Davlat fuqarolik xizmati lavozimini pasaytirish",
+    "Egallab turgan lavozimidan ozod qilish"
+   ],
+   "e": "Qonundagi ro‘yxat ta’sir kuchi ortib boruvchi tartibda tuzilgan va yopiq; unda ko‘rsatilmagan boshqa intizomiy jazolarni qo‘llash taqiqlanadi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 46-modda 2, 3-qismlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-79",
+   "tur": "tr",
+   "q": "Davlat fuqarolik xizmati lavozimlarining malaka darajalarini quyidan yuqoriga qarab tartiblang.",
+   "o": [
+    "6-darajali xizmatchi",
+    "4-darajali xizmatchi",
+    "2-darajali xizmatchi",
+    "3-darajali maslahatchi",
+    "1-darajali maslahatchi",
+    "Oliy darajali maslahatchi"
+   ],
+   "e": "Malaka darajalari mutaxassislar, boshqaruv kadrlari va rahbar kadrlar toifalari bo‘yicha pog‘onama-pog‘ona joylashgan; eng yuqorisi oliy darajali maslahatchidir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 24-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-13-80",
+   "tur": "tr",
+   "q": "Darslikda bayon etilgan davlat fuqarolik xizmatchisining xizmat yo‘li bosqichlarini tartiblang.",
+   "o": [
+    "Xizmatga kirish: qabul qilish shartlariga muvofiqlik",
+    "Lavozimni egallash: tayinlash va mehnat shartnomasi",
+    "Xizmatni o‘tash: baholash, rotatsiya, rag‘batlantirish",
+    "Faoliyatni tugatish: qonunda belgilangan asoslar"
+   ],
+   "e": "Darslikda xizmat yo‘li Qonunning 6, 7 va 8-boblari ketma-ketligida ko‘rsatilgan: kirish va lavozimni egallash, xizmatni o‘tash, so‘ng faoliyatni tugatish.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-13-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Tuman hokimligi kadrlar bo‘linmasi bosh mutaxassis Nazarova Mohiraning elektron shaxsiy hujjatlar to‘plamiga mahalladan olingan, uning turmush o‘rtog‘i bilan oilaviy kelishmovchiliklari haqidagi ma’lumotnomani kiritdi. Shu bilan birga to‘plamga Mohiraning diniy tadbirlarda qatnashgani haqidagi xabar ham qo‘shildi. Bo‘linma boshlig‘i «xodim haqida hamma narsani bilishimiz kerak» deb tushuntirdi. Mohira bu haqda hamkasbidan eshitib qoldi va hujjatlarni to‘plamdan chiqarishni talab qildi. Mohiraning xizmat faoliyatiga oid boshqa ma’lumotlar to‘plamda to‘g‘ri aks ettirilgan.",
+   "savollar": [
+    "Oilaviy munosabatlar va diniy tadbirlar haqidagi ma’lumotlarni shaxsiy hujjatlar to‘plamiga kiritish qonuniymi?",
+    "Mohiraning talabi qanday hal etilishi kerak?"
+   ],
+   "irac": {
+    "muammo": "Kadrlar bo‘linmasi xizmatchining shaxsiy hujjatlar to‘plamiga xizmatni o‘tash bilan bog‘liq bo‘lmagan shaxsiy hayotga oid ma’lumotlarni kiritishga haqlimi?",
+    "norma": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonunning 31-moddasiga ko‘ra shaxsiy hujjatlar to‘plami xizmatchining shaxsga doir ma’lumotlari va xizmatni o‘tash to‘g‘risidagi axborotdan iborat; unga davlat fuqarolik xizmatini o‘tash bilan bog‘liq bo‘lmagan axborotni kiritish taqiqlanadi, qonunchilikda belgilangan hollar bundan mustasno.",
+    "tahlil": "Oilaviy kelishmovchiliklar va diniy tadbirlarda qatnashish Mohiraning xizmat majburiyatlarini bajarishi, lavozimi, malaka darajasi yoki baholanishi bilan bog‘liq emas, ya’ni xizmatni o‘tash to‘g‘risidagi axborot hisoblanmaydi. Bunday ma’lumotlarni kiritishga ruxsat beruvchi maxsus qonun normasi fabulada ko‘rsatilmagan. Bo‘linma boshlig‘ining «hamma narsani bilish» haqidagi vaji qonunda belgilangan chegarani kengaytira olmaydi. Mohiraning xizmatga oid boshqa ma’lumotlari to‘g‘ri yuritilgani bu 2 hujjatning noqonuniyligiga ta’sir qilmaydi.",
+    "xulosa": "Ma’lumotlarni kiritish qonunga zid. Kadrlar bo‘linmasi oilaviy munosabatlar va diniy tadbirlarga oid hujjatlarni to‘plamdan chiqarishi, Mohiraning talabi esa qanoatlantirilishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Xizmatga aloqasiz ma’lumotni kiritish masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "31-moddadagi to‘plam tarkibi va taqiq to‘g‘ri ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ikkala ma’lumot xizmatni o‘tash bilan solishtirilib, aloqasizligi asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 31-modda 1, 4-qismlar"
+  },
+  {
+   "id": "mah1-13-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Vazirlik bosh mutaxassisi Ismoilov Jahongirga 2025-yil 10-martda hisobotni kechiktirgani uchun intizomiy jarima qo‘llangan. Shundan keyin unga boshqa jazo qo‘llanmagan. 2026-yil 20-aprelda Jahongir navbatdagi hisobotni 2 kun kechiktirib topshirdi, bu kechikish hech qanday zarar keltirmagan. Rahbar xizmat tekshiruvi tayinladi, komissiya xulosasida Jahongirning avvalgi jazosi «takroriy buzilish» belgisi sifatida qayd etildi. Rahbar shu xulosaga tayanib Jahongirni egallab turgan lavozimidan ozod qildi. Jahongir buyruqni nizolamoqda.",
+   "savollar": [
+    "Avvalgi jarima yangi qilmish uchun jazo tanlashda hisobga olinishi mumkinmi?",
+    "Lavozimdan ozod qilish chorasini tanlash qonuniymi?"
+   ],
+   "irac": {
+    "muammo": "1 yildan ortiq vaqt oldin qo‘llangan intizomiy jazo «takroriylik» asosi bo‘la oladimi va kichik qilmish uchun eng og‘ir chorani tanlash qonun talablariga mos keladimi?",
+    "norma": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonunning 48-moddasiga ko‘ra intizomiy jazo qo‘llanilgan kundan boshlab 1 yil davomida amal qiladi; shu muddatda yangi jazo qo‘llanmasa, xizmatchi jazoga tortilmagan hisoblanadi va jazo muddati avtomatik tugaydi. 47-moddaga ko‘ra jazo chorasini tanlashda qilmishning og‘ir-yengilligi, holatlari va xizmatchining xulq-atvori hisobga olinadi.",
+    "tahlil": "Jarima 2025-yil 10-martda qo‘llangan, yangi qilmish esa 2026-yil 20-aprelda, ya’ni 1 yildan ko‘proq vaqt o‘tib sodir etilgan; oraliqda boshqa jazo bo‘lmagan. Demak jarima muddati avtomatik tugagan va Jahongir jazoga tortilmagan hisoblanadi, uni takroriylik belgisi sifatida qayd etish huquqiy asosga ega emas. Yangi qilmish 2 kunlik kechikish bo‘lib, zarar keltirmagan; bunday qilmish uchun lavozimdan ozod qilish og‘ir-yengillik mezoniga mos kelmaydi. Xizmat tekshiruvi o‘tkazilgani tartib talabini bajaradi, lekin xulosaning o‘zi noto‘g‘ri asosga tayangan.",
+    "xulosa": "Avvalgi jarima hisobga olinmaydi, chunki u avtomatik tugagan. Lavozimdan ozod qilish qilmishning og‘irligiga nomutanosib va noqonuniy asosga tayangan; buyruq bekor qilinishi, Jahongir lavozimiga tiklanishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Jazo muddati va mutanosiblik masalalari aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "48-moddadagi jazo muddati va 47-moddadagi tanlash mezonlari ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Sanalar solishtirilgan, qilmish og‘irligi baholangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob va oqibat ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 48-modda 5-qism; 47-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Viloyat hokimligining investitsiyalar bo‘limi bosh mutaxassisi To‘xtayeva Sarvinoz og‘ir jarrohlik amaliyotidan so‘ng ishga qaytdi. Tibbiy xulosaga ko‘ra u tez-tez uzoq xizmat safarlarini talab qiluvchi o‘z lavozimida ishlay olmaydi, ammo idorada ishlashiga qarshi ko‘rsatma yo‘q. Hokimlikda uning iqtisodiy kompetensiyasiga mos ikkita bo‘sh lavozim bor edi. Rahbar esa Sarvinozga roziligini so‘ramay, arxiv bo‘limining kompetensiyasiga mos kelmaydigan 2 pog‘ona past lavozimini berdi. Sarvinoz yozma ravishda rozilik bermadi va mos lavozimni so‘radi. Rahbar «lavozimga muvofiq emas» degan asos bilan uning faoliyatini tugatdi. Sud ishni ko‘rib chiqmoqda.",
+   "savollar": [
+    "Sarvinozni arxiv bo‘limiga o‘tkazish qonuniymi?",
+    "Faoliyatni tugatish qonuniymi?",
+    "Sud qanday oqibatlarni belgilashi kerak?"
+   ],
+   "dastlabki_xulosa": "O‘tkazish ham, tugatish ham qonunga zid: rahbar Sarvinozga uning roziligi bilan kompetensiyasiga mos lavozim taklif qilishi shart edi; Sarvinoz avvalgi lavozimiga tiklanishi kerak.",
+   "irac": {
+    "muammo": "Sog‘lig‘i sababli o‘z lavozimida ishlay olmaydigan xizmatchini roziligisiz kompetensiyasiga mos kelmaydigan lavozimga o‘tkazish va bunday o‘tkazishga rozilik bermagani uchun faoliyatini tugatish qonuniymi?",
+    "norma": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonunning 38-moddasiga ko‘ra boshqa lavozimga o‘tkazish xizmatchining yozma roziligi bilan amalga oshiriladi; tibbiy xulosaga ko‘ra o‘z lavozimida ishlay olmaydigan xizmatchiga uning yozma roziligi bilan kasbiy kompetensiyalariga mos va sog‘lig‘iga qarshi ko‘rsatma bo‘lmagan boshqa lavozim beriladi. 50-moddada faoliyatni tugatish asoslari belgilangan. 51-moddaga ko‘ra faoliyati qonunga xilof tugatilgan xizmatchi avvalgi lavozimiga tiklanadi va unga yetkazilgan zarar Davlat budjeti mablag‘lari hisobidan qoplanadi.",
+    "tahlil": "Tibbiy xulosa Sarvinozning faqat uzoq safarli lavozimda ishlay olmasligini tasdiqlaydi, idoradagi ishga to‘sqinlik yo‘q. Hokimlikda uning kompetensiyasiga mos 2 ta bo‘sh lavozim bo‘lgani holda, rahbar mos kelmaydigan va roziligi olinmagan lavozimni bergan; bu 38-moddaning ikkala talabini — rozilik va kompetensiyaga moslikni — buzadi. Sarvinozning rad etishi qonuniy huquqni amalga oshirish bo‘lib, uni intizomiy qilmish yoki nomuvofiqlik deb baholab bo‘lmaydi. Mehnat qonunchiligi bo‘yicha nomuvofiqlik asosida shartnomani bekor qilish ham avval mos ish taklif etilishini taqozo etadi, bu talab bajarilmagan. Demak 50-moddada nazarda tutilgan asoslardan hech biri mavjud emas.",
+    "xulosa": "1) Arxiv bo‘limiga o‘tkazish qonunga zid. 2) Faoliyatni tugatish qonuniy asosga ega emas. 3) Sud Sarvinozni avvalgi lavozimiga tiklashi, majburiy bekor turgan vaqt uchun zararni Davlat budjeti hisobidan qoplashni belgilashi kerak; hokimlik unga roziligi bilan kompetensiyasiga mos lavozim taklif etishi lozim."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "O‘tkazish va tugatishning qonuniyligi masalasi aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "38, 50, 51-moddalar to‘g‘ri ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Tibbiy xulosa, bo‘sh lavozimlar va rozilik faktlari norma belgilari bilan solishtirilgan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob va oqibatlar ko‘rsatilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 38-modda 1, 2-qismlar; 50-modda 1-qism; 51-modda 1, 2-qismlar"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Davlat organi",
+   "tarif": "Davlat fuqarolik xizmati tatbiq qilinadigan organlar ro‘yxatiga kiritilgan, davlat hokimiyat vakolatlariga ega tashkiliy jihatdan alohida tuzilma.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Davlat fuqarolik xizmati lavozimi",
+   "tarif": "Davlat organining vakolatlarini amalga oshirish uchun Davlat fuqarolik xizmati lavozimlarining davlat reyestriga kiritilgan lavozim.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Malaka talablari",
+   "tarif": "Muayyan malaka darajasini berish yoki lavozimni egallash uchun nomzodga davlat organi belgilaydigan ish tajribasi va kasbiy kompetensiyaga doir talablar.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Odob-axloq qoidalari",
+   "tarif": "Davlat fuqarolik xizmatchilari rioya etishi shart bo‘lgan odob-axloq normalari majmui.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 4-modda"
+  },
+  {
+   "atama": "Davlat fuqarolik xizmatchisi",
+   "tarif": "Davlat fuqarolik xizmati lavozimida o‘z faoliyatini amalga oshirayotgan O‘zbekiston Respublikasi fuqarosi.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 10-modda 1-qism"
+  },
+  {
+   "atama": "Lavozimlar davlat reyestri",
+   "tarif": "Organ darajasidan kelib chiqib birxillashtirilgan va tasniflangan lavozim guruhlari, toifalari va malaka darajalaridan iborat ro‘yxat.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 22-modda 1-qism"
+  },
+  {
+   "atama": "Lavozim yo‘riqnomasi",
+   "tarif": "Xizmatchining mansab vakolatlari, xizmat majburiyatlari va javobgarligini belgilaydigan hujjat.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 35-modda 1-qism"
+  },
+  {
+   "atama": "Xizmat guvohnomasi",
+   "tarif": "Xizmatchiga beriladigan, egallagan lavozimi, malaka darajasi, organ nomi, berilgan sanasi va amal qilish muddati ko‘rsatilgan hujjat.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 32-modda 1, 2-qismlar"
+  },
+  {
+   "atama": "Sovg‘a",
+   "tarif": "Xizmatchiga yoki uning oila a’zolariga bepul berilgan moddiy qimmatga ega mol-mulk yoki ularga beg‘araz ko‘rsatilgan xizmat.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 18-modda 1-qism"
+  },
+  {
+   "atama": "Manfaatlar to‘qnashuvi",
+   "tarif": "Xizmatchining shaxsiy manfaatdorligi vakolatlarini lozim darajada bajarishiga ta’sir qiladigan yoki qilishi mumkin bo‘lgan, manfaatlar o‘rtasida qarama-qarshilik yuzaga keladigan vaziyat.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 19-modda 1-qism"
+  },
+  {
+   "atama": "Rotatsiya",
+   "tarif": "Shaxsiy va kasbiy sifatlarni rivojlantirish, samaradorlikni oshirish va korrupsiyaviy xavfning oldini olish maqsadida xizmatchini egallab turgan lavozimiga teng boshqa lavozimga o‘tkazish.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 39-modda 1, 2-qismlar"
+  },
+  {
+   "atama": "Xizmat safari",
+   "tarif": "Xizmat vazifasini bajarish uchun davlat organining qaroriga ko‘ra xizmatchini muayyan muddatga respublika hududida yoki undan tashqariga yuborish.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 40-modda 1-qism"
+  },
+  {
+   "atama": "Monitoring",
+   "tarif": "Maxsus vakolatli organ tomonidan davlat organida xizmat to‘g‘risidagi qonunchilik ijrosini o‘rganish yo‘li bilan o‘tkaziladigan, bir xil amaliyotni ta’minlashga qaratilgan tadbir.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 26-modda 1, 2-qismlar"
+  },
+  {
+   "atama": "Kadrlar bo‘linmasi",
+   "tarif": "Davlat organida xizmat to‘g‘risidagi qonunchilik ijrosini ta’minlash, komissiyalar faoliyatini tashkil etish va nazorat vakolatlarini amalga oshirish uchun faoliyat yurituvchi bo‘linma.",
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 9-modda 3-qism"
+  },
+  {
+   "atama": "Deklaratsiya",
+   "tarif": "Xizmatchining daromadlari, mol-mulki va majburiyatlari haqida vakolatli organga belgilangan shaklda ma’lumot berishi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Xizmatdagi cheklovlar",
+   "tarif": "Xizmatchining xolisligi va mustaqilligini ta’minlash uchun uning konstitutsiyaviy huquqlariga (mehnat, tadbirkorlik, mulk) qonun bilan qo‘yiladigan chegaralar (darslik).",
+   "asos": ""
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-13-S1",
+   "vaziyat": "Vazirlik rahbari homilador xodima Qahhorova Dilfuzani uning roziligini so‘ramay rotatsiya tartibida boshqa tumandagi hududiy boshqarmaga o‘tkazdi. Dilfuza bu qarorni sudda nizolamoqda.",
+   "variantlar": [
+    "Qarorni kuchda qoldirish: rotatsiya korrupsiya xavfini kamaytiradi",
+    "Qarorni bekor qilish: homilador ayollar rotatsiya qilinmaydi",
+    "Qarorni kuchda qoldirish: o‘tkazish teng lavozimga amalga oshirilgan"
+   ],
+   "c": 1,
+   "izoh": "Qonun homilador ayollarni rotatsiya qilinmaydigan xizmatchilar qatoriga kiritgan; rotatsiyaning maqsadi bu himoya kafolatini chetlab o‘tishga asos bo‘lmaydi.",
+   "daraja": 1,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 39-modda 4-qism"
+  },
+  {
+   "id": "mah1-13-S2",
+   "vaziyat": "Tuman hokimligi xizmatchisi Eshmatov Laziz ish vaqtida shaxsiy ishlari bilan uzoq vaqt idoradan chiqib ketgani 2-fevral kuni aniqlandi. U shu davrda ta’tilda ham, kasal ham bo‘lmagan. Hokim unga nisbatan jazo to‘g‘risidagi qarorni 10-aprel kuni chiqardi. Laziz qarorni nizolamoqda.",
+   "variantlar": [
+    "Qarorni kuchda qoldirish: qilmishdan 6 oy o‘tmagan",
+    "Qarorni kuchda qoldirish: jazo muddatini rahbar belgilaydi",
+    "Qarorni bekor qilish: jazo aniqlangan kundan 1 oy ichida qo‘llanmagan"
+   ],
+   "c": 2,
+   "izoh": "Intizomiy jazo qilmish aniqlangan kundan e’tiboran 1 oydan kechiktirmay qo‘llanadi; 6 oylik muddat qo‘shimcha chegara bo‘lib, bu talabni almashtirmaydi.",
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 48-modda 1, 4-qismlar"
+  },
+  {
+   "id": "mah1-13-S3",
+   "vaziyat": "Tashqi tanlovda yuqori ball olgan nomzod Pak Viktor suhbat paytida davlat tilida hujjat tayyorlay olmasligini, bu tilni bilmasligini ochiq aytdi. Organ uni lavozimga tayinlashni rad etdi. Viktor rad etishni kamsitish deb hisoblab, sudga murojaat qildi.",
+   "variantlar": [
+    "Rad etishni qonuniy deb topish: xizmatga davlat tilini biladigan fuqarolar qabul qilinadi",
+    "Rad etishni bekor qilish: tanlov natijasi organ uchun majburiy",
+    "Rad etishni bekor qilish: til bo‘yicha talab qo‘yish kamsitish hisoblanadi"
+   ],
+   "c": 0,
+   "izoh": "Davlat tilini bilish xizmatga qabul qilishning qonunda belgilangan shartlaridan biri; bu talab barcha nomzodlarga teng qo‘llanadi va kamsitish hisoblanmaydi.",
+   "daraja": 1,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 28-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-S4",
+   "vaziyat": "Viloyat moliya boshqarmasi xizmatchisi Abdug‘aniyev Temur rahbar buyrug‘i bilan vazirlikdagi lavozim majburiyatlarini bajarish uchun 6 oyga vaqtincha xizmat safariga yuborildi. Temur oilaviy sabablarga ko‘ra rozilik bermagan, uning fikri so‘ralmagan ham. Temur buyruqni nizolamoqda.",
+   "variantlar": [
+    "Buyruqni kuchda qoldirish: muddat qonundagi chegaradan oshmagan",
+    "Buyruqni bekor qilish: bunday safar xizmatchining yozma roziligi bilan bo‘ladi",
+    "Buyruqni kuchda qoldirish: xizmat zarurati rozilikdan ustun turadi"
+   ],
+   "c": 1,
+   "izoh": "Xizmatchini boshqa davlat organining lavozim majburiyatlarini bajarish uchun vaqtincha xizmat safariga yuborish faqat uning yozma roziligi bilan amalga oshirilishi mumkin; muddat talabiga rioya qilish rozilik yo‘qligini qoplamaydi.",
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 41-modda 3-qism"
+  },
+  {
+   "id": "mah1-13-S5",
+   "vaziyat": "Fuqaro Valiyeva Muhabbat tuman hokimligi xizmatchisi uning arizasini qonunga xilof ravishda ko‘rib chiqmaganini aytib, bevosita sudga shikoyat qildi. Hokimlik vakili «avval yuqori turuvchi organga murojaat qilish kerak edi» deb ishni ko‘rmaslikni so‘radi.",
+   "variantlar": [
+    "Shikoyatni ko‘rmaslik: avval yuqori organga murojaat qilish shart",
+    "Shikoyatni ko‘rib chiqish: fuqaro yuqori organ yoki sudni o‘zi tanlaydi",
+    "Shikoyatni ko‘rmaslik: xizmatchi ustidan shikoyat hokimga beriladi"
+   ],
+   "c": 1,
+   "izoh": "Xizmatchining harakati (harakatsizligi) huquqlarini buzgan deb hisoblovchi jismoniy yoki yuridik shaxs yuqori turuvchi organga yoki sudga shikoyat qilishga haqli; qonun sudgacha majburiy bosqichni nazarda tutmaydi.",
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 14-modda 2-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-13-M1",
+   "topshiriq": "Qonunda belgilangan vakolatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Yillik qo‘shimcha mehnat ta’tillarining davomiyligini belgilash",
+     "Vazirlar Mahkamasi"
+    ],
+    [
+     "Tanlov o‘tkaziladigan lavozimlar va tanlov tartibini belgilash",
+     "Prezident"
+    ],
+    [
+     "Mehnat shartnomasiga doir namunaviy talablarni belgilash",
+     "Maxsus vakolatli davlat organi"
+    ],
+    [
+     "Xizmatchiga nisbatan rag‘batlantirish choralarini qo‘llash",
+     "Davlat organining rahbari"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 54-modda 3-qism; 29-modda 5-qism; 30-modda 4-qism; 45-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-M2",
+   "topshiriq": "Atamani uning qonundagi mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Qayta tayyorlash",
+     "Samarali faoliyat uchun qo‘shimcha bilim va ko‘nikmalarni egallashga qaratilgan ta’lim jarayoni"
+    ],
+    [
+     "Malaka oshirish",
+     "Kasbiy kompetensiyani oshirish va muntazam yangilab borishga qaratilgan ta’lim jarayoni"
+    ],
+    [
+     "Mustaqil ta’lim",
+     "Ishdan bo‘sh vaqtda yangi bilim va tajribaga ega bo‘lish jarayoni"
+    ],
+    [
+     "Ko‘tarilish",
+     "Natijadorlik asosida yuqoriroq lavozimga tayinlash yoki yuqoriroq daraja berish"
+    ]
+   ],
+   "daraja": 1,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 42-modda 4–6-qismlar; 37-modda"
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-13-B1",
+   "matn": "Davlat fuqarolik xizmatining asosiy prinsiplari: davlat fuqarolik xizmati tizimining yagonaligi va ___; qonuniylik; adolatlilik; xalqqa xizmat qilish.",
+   "javob": [
+    "barqarorligi"
+   ],
+   "daraja": 1,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 5-modda"
+  },
+  {
+   "id": "mah1-13-B2",
+   "matn": "Davlat fuqarolik xizmatchisi davlat mulkining but saqlanishini ta’minlashi, o‘ziga ishonib topshirilgan davlat mulkidan faqat ___ maqsadlarida foydalanishi shart.",
+   "javob": [
+    "xizmat"
+   ],
+   "daraja": 1,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 12-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-B3",
+   "matn": "Davlat fuqarolik xizmatchisini rag‘batlantirish hamda xolisona va adolatli mezonlar asosida xizmatda lavozim bo‘yicha ko‘tarilishini ta’minlash uchun uning faoliyati samaradorligini eng muhim ___ asosida baholash tizimi joriy etiladi.",
+   "javob": [
+    "ko‘rsatkichlar"
+   ],
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 36-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-B4",
+   "matn": "Davlat fuqarolik xizmatchisi korrupsiyaga nisbatan ___ munosabatda bo‘lishi va korrupsiyaga olib kelishi mumkin bo‘lgan harakatlarning (harakatsizlikning) oldini olishi shart.",
+   "javob": [
+    "murosasiz"
+   ],
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 16-modda 1-qism"
+  },
+  {
+   "id": "mah1-13-B5",
+   "matn": "Davlat fuqarolik xizmati tizimi davlat fuqarolik xizmatchilarini ___ tarzda tanlab olish, hisobga olish, joy-joyiga qo‘yish, ularning mehnatiga haq to‘lash, kasbiy kompetensiyasini oshirish va xizmatda lavozim bo‘yicha ko‘tarish mexanizmlarining yagona tashkiliy-huquqiy majmuidir.",
+   "javob": [
+    "markazlashtirilgan"
+   ],
+   "daraja": 2,
+   "asos": "Davlat fuqarolik xizmati to‘g‘risidagi qonun 21-modda 1-qism"
+  }
+ ]
+}

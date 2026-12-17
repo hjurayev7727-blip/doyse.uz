@@ -1,0 +1,1702 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ijro etuvchi hokimiyat organlarining huquqiy maqomi",
+ "mavzu_id": "m03",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturining M3/S3 mavzusi (ijro etuvchi hokimiyat organi tushunchasi va belgilari, turlari, Vazirlar Mahkamasi, vazirliklar, qo‘mitalar, agentliklar, inspeksiyalar, mahalliy hokimiyat, ierarxiya va vakolatlar taqsimoti, markazlashtirish va markazsizlashtirish, ichki reglamentlar). baza/mh-a02.json da VM maqomi, tarkibi, prinsiplari, Rayosat nomi, hokimning tayinlanishi, vakolat muddati, Kengash raisi bo‘la olmasligi va markazsizlashtirish ta’riflari so‘ralgani uchun bu yerda O‘RQ-982 ning 7, 8, 20–44-moddalari, 913-XII-son Qonunning 1–29-moddalari va darslikning 3-bobidagi boshqa jihatlar olingan.",
+ "dastur_mavzu_raqami": 3,
+ "manbalar": [
+  "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy Qonun, 25.10.2024, O‘RQ-982, 3, 4, 7, 8, 20–30, 32–35, 38, 39, 43, 44-moddalar (amaldagi tahrir, 2026-yil 30-apreldagi O‘RQ-1142 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-7172667",
+  "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonun, 02.09.1993, 913-XII, 1, 2, 4–7, 8-1, 10, 21–23, 24, 25-1, 26–29-moddalar (amaldagi tahrir, 2024-yil 17-oktabrdagi O‘RQ-976 o‘zgartishlari bilan; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-112170",
+  "O‘zbekiston Respublikasi Konstitutsiyasi (2023, amaldagi tahrir), 21, 114, 116, 118–120, 124, 127-moddalar: https://lex.uz/docs/-6445145",
+  "Ma’muriy huquq darsligi (2-versiya), 3.1–3.6 va 3-bob ilovalari: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M3/S3"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-03-01",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasi o‘z faoliyatini ijro etuvchi hokimiyat faoliyatining kim tomonidan belgilanadigan asosiy yo‘nalishlari doirasida amalga oshiradi?",
+   "o": [
+    "Qonunchilik palatasi tomonidan",
+    "Vazirlar Mahkamasi Rayosati tomonidan",
+    "Respublika Prezidenti tomonidan",
+    "Oliy Majlis Senati tomonidan"
+   ],
+   "c": 2,
+   "e": "Hukumat ijro hokimiyatining oliy organi bo‘lsa-da, uning faoliyat yo‘nalishlari davlat boshlig‘i belgilagan ustuvorliklar doirasida bo‘ladi.",
+   "asos": "Konstitutsiya 114-modda 2-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 3-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-02",
+   "tur": "test",
+   "q": "Yangi tuzilgan vazirlikning vaziri Qodirov Sherzod tizim ichidagi barcha muhim masalalarni hay’at a’zolarining ko‘pchilik ovozi bilan hal qilish tartibini joriy etmoqchi. Qonunga ko‘ra vazirlikda tizim ichidagi rahbarlik qaysi asosda tashkil etiladi?",
+   "o": [
+    "Yakkaboshchilik asosida",
+    "Kollegiallik asosida",
+    "Hay’at va vazir tengligida",
+    "Hukumat bilan kelishuvda"
+   ],
+   "c": 0,
+   "e": "Qonun vazirlikni rahbarlikni bir shaxs qo‘lida jamlaydigan organ sifatida ta’riflaydi; kollegial rahbarlik qo‘mitaga xos belgi hisoblanadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-03",
+   "tur": "test",
+   "q": "Qonunchilik palatasining 150 nafar deputatidan 120 nafari qatnashgan majlisda Bosh vazir lavozimiga nomzod Rasulov Akmalga 70 deputat ovoz berdi. Nomzod ma’qullangan hisoblanadimi?",
+   "o": [
+    "Ha: majlisda qatnashganlarning yarmidan ko‘pi ovoz berdi",
+    "Ha: kvorum bo‘lgani uchun oddiy ko‘pchilik yetarli",
+    "Yo‘q: deputatlar umumiy sonining 2/3 qismi kerak",
+    "Yo‘q: deputatlar umumiy sonining yarmidan ko‘pi kerak"
+   ],
+   "c": 3,
+   "e": "Ovozlar majlisda qatnashganlar soniga emas, palata deputatlarining umumiy soniga nisbatan hisoblanadi; 150 deputatda bu 76 ovozni talab qiladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 4-qism; Konstitutsiya 118-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-04",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Prezident taqdim etgan Bosh vazir nomzodlarini ketma-ket 3 marta rad etdi. Konstitutsiyaga ko‘ra Prezident qanday huquqqa ega?",
+   "o": [
+    "Nomzodni Senat orqali tasdiqlatib olish",
+    "Bosh vazirni tayinlash, palatani tarqatish",
+    "Masalani referendumga qo‘yish huquqi",
+    "Bosh vazir vazifasini o‘zi bajarish huquqi"
+   ],
+   "c": 1,
+   "e": "Bunday holatda parlamentning ma’qullashi talab etilmaydi: davlat boshlig‘i hukumat rahbarini o‘zi tayinlaydi va palataning vakolatini muddatidan oldin tugatishi mumkin.",
+   "asos": "Konstitutsiya 118-modda 5-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-05",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Bosh vazir lavozimiga nomzod Qonunchilik palatasida uning nomzodi ko‘rib chiqilayotganda nimani taqdim etadi?",
+   "o": [
+    "Daromadlari va mol-mulki to‘g‘risidagi deklaratsiyani",
+    "Hukumatning yaqin va uzoq istiqboldagi harakat dasturini",
+    "Vazirlar tarkibi bo‘yicha kelishilgan nomzodlar ro‘yxatini",
+    "Navbatdagi yilga mo‘ljallangan Davlat budjeti loyihasini"
+   ],
+   "c": 1,
+   "e": "Nomzod parlamentga hukumatning kelgusidagi faoliyati rejasini asoslab berishi kerak; vazirlar nomzodlari esa alohida tartibda ko‘rib chiqiladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-06",
+   "tur": "test",
+   "q": "Sog‘liqni saqlash vaziri lavozimiga nomzod Rahimova Dilfuzaning nomzodi Qonunchilik palatasida ko‘rib chiqilmoqda. Qonunning amaldagi tahririga ko‘ra u qaysi hujjatlarni taqdim etadi?",
+   "o": [
+    "Hukumatning uzoq istiqbolga mo‘ljallangan harakat dasturi",
+    "Vazirlik budjeti va shtat jadvalining yillik loyihasi",
+    "Sohani rivojlantirish konsepsiyasi va tuzilma sxemasi",
+    "Harakatlar rejasi va korrupsiyaga qarshi kurashish rejasi"
+   ],
+   "c": 3,
+   "e": "2026-yilgi tahrirga ko‘ra hukumat a’zosiga nomzod maqsadli ko‘rsatkichlarga erishish choralarini nazarda tutuvchi reja bilan birga korrupsiyaga qarshi chora-tadbirlarni ham taqdim etadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-07",
+   "tur": "test",
+   "q": "Oliy Majlisga navbatdagi saylov o‘tib, palatalar shakllandi. Vazir Usmonov Farrux «hukumatning vakolati tugadi, endi hech qanday hujjat imzolay olmayman» dedi. Bu fikr qanday baholanadi?",
+   "o": [
+    "Noto‘g‘ri: yangi tarkib tuzilguncha faoliyat davom etadi",
+    "To‘g‘ri: hukumat vakolati saylov kuni o‘z-o‘zidan tugaydi",
+    "Noto‘g‘ri: hukumat vakolati Senat qaroriga qadar saqlanadi",
+    "To‘g‘ri: vakolatlarni Bosh vazir kotibiyati bajarib turadi"
+   ],
+   "c": 0,
+   "e": "Amaldagi hukumat yangi parlament oldida vakolatlarini zimmasidan soqit qiladi, biroq boshqaruvda uzilish bo‘lmasligi uchun yangi tarkib shakllanguncha faoliyatini davom ettiradi.",
+   "asos": "Konstitutsiya 116-modda 3-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 15-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-08",
+   "tur": "test",
+   "q": "Qonunchilik palatasidagi yetakchi fraksiyalar Bosh vazirni ozod etish tashabbusini qo‘llab-quvvatladi. Prezident masalani ovozga qo‘ydi va 150 deputatdan 100 nafari tashabbus uchun ovoz berdi. Bu ozod etish uchun yetarlimi?",
+   "o": [
+    "Yetarli: umumiy sonning 2/3 qismi ovoz bergan",
+    "Yetarli: umumiy sonning yarmidan ko‘pi ovoz bergan",
+    "Yetarli emas: 2/3 qismidan ko‘proq ovoz kerak",
+    "Yetarli emas: Senat ham buni ma’qullashi kerak"
+   ],
+   "c": 2,
+   "e": "Fraksiyalar tashabbusi bilan ozod etishda ovozlar 2/3 chegarasidan oshishi talab etiladi; 150 deputatda 100 ovoz aynan chegaraga teng, undan ko‘p emas.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 8-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-09",
+   "tur": "test",
+   "q": "Yangi tuzilgan Ekologiya inspeksiyasi to‘g‘risidagi nizomni inspeksiya boshlig‘i Nazarov Ulug‘bek o‘z buyrug‘i bilan tasdiqladi. Qonunga ko‘ra respublika ijro etuvchi hokimiyat organi to‘g‘risidagi nizomni kim tasdiqlaydi?",
+   "o": [
+    "Inspeksiya boshlig‘i yoki uning hay’ati",
+    "Tegishli vazirlik yoki Adliya vazirligi",
+    "Qonunchilik palatasi yoki Senat",
+    "Prezident yoki Vazirlar Mahkamasi"
+   ],
+   "c": 3,
+   "e": "Organning vazifa va vakolatlarini belgilovchi asosiy hujjatni organning o‘zi emas, undan yuqori turuvchi davlat hokimiyati tasdiqlaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-10",
+   "tur": "test",
+   "q": "Agentlik direktori Ahmedov Bekzod o‘z buyrug‘i bilan o‘z o‘rinbosarlari sonini 2 nafardan 4 nafarga oshirdi. Qonunga ko‘ra respublika organi rahbari o‘rinbosarlarining soni kim tomonidan belgilanadi?",
+   "o": [
+    "Vazirlar Mahkamasi tomonidan",
+    "Agentlik direktori tomonidan",
+    "Prezident tomonidan",
+    "Tegishli vazir tomonidan"
+   ],
+   "c": 2,
+   "e": "Respublika organlarining tashkiliy tuzilmasi va rahbar o‘rinbosarlari soni davlat boshlig‘i vakolatiga kiradi, shuning uchun direktor buyrug‘i bu masalani hal qila olmaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-11",
+   "tur": "test",
+   "q": "Vazir Ergashev Anvar universitetda haq evaziga ma’ruza o‘qiydi va xususiy kompaniyada haq evaziga maslahatchi bo‘lishni rejalashtirmoqda. Qonunda boshqacha istisno yo‘q. Bu faoliyat turlari qanday baholanadi?",
+   "o": [
+    "Maslahatchilik mumkin, ma’ruza o‘qish mumkin emas",
+    "Ma’ruza o‘qish mumkin, maslahatchilik mumkin emas",
+    "Ma’ruza o‘qish ham, maslahatchilik ham mumkin emas",
+    "Ma’ruza o‘qish ham, maslahatchilik ham mumkin"
+   ],
+   "c": 1,
+   "e": "Respublika organi rahbari uchun ilmiy, ijodiy va pedagogik faoliyat istisno sifatida ruxsat etilgan, boshqa haq to‘lanadigan faoliyat esa taqiqlangan.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 14-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-12",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Bosh vazir o‘rinbosarlari o‘rtasida vazifalar kim tomonidan va qanday tartibda taqsimlanadi?",
+   "o": [
+    "Bosh vazir, Prezident bilan kelishgan holda",
+    "Prezident, Bosh vazirning taqdimiga ko‘ra",
+    "Vazirlar Mahkamasi, majlisda ovoz berib",
+    "Bosh vazir, Qonunchilik palatasi bilan kelishib"
+   ],
+   "c": 0,
+   "e": "Vazifalar taqsimoti hukumat rahbarining vakolati, ammo bu masalada u davlat boshlig‘i bilan kelishishi shart.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 22-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-13",
+   "tur": "test",
+   "q": "Bosh vazir Sirdaryo viloyati hokimining faoliyatidan norozi. Qonunga ko‘ra Bosh vazir bu masalada qanday choraga haqli?",
+   "o": [
+    "Farmoyish bilan hokimni lavozimidan ozod qiladi",
+    "Viloyat Kengashiga hokimni ozod etishni topshiradi",
+    "Prezidentga hokimni ozod etish taklifini kiritadi",
+    "Hukumat qarori bilan hokim vakolatini to‘xtatadi"
+   ],
+   "c": 2,
+   "e": "Viloyat hokimini tayinlash va ozod etish davlat boshlig‘ining vakolati, hukumat rahbari esa bu borada faqat taklif kiritish huquqiga ega.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 22-modda 1-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 40-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-14",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Bosh vazir yo‘qligida uning vazifasini kim bajarib turadi?",
+   "o": [
+    "Bosh vazir o‘rinbosarlaridan biri",
+    "Bosh vazir kotibiyatining rahbari",
+    "Bosh vazirning maslahatchisi",
+    "Iqtisodiyot va moliya vaziri"
+   ],
+   "c": 0,
+   "e": "Hukumat rahbari vazifasini bajarib turish uning o‘rinbosarlariga yuklatilgan.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 22-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-15",
+   "tur": "test",
+   "q": "Qonunga ko‘ra «hukumat kunlari» deganda nima tushuniladi?",
+   "o": [
+    "Hukumat a’zolarining deputatlar savollariga javoblari",
+    "Bosh vazirning har yarim yillik hisobotlari",
+    "Vazirlarning fuqarolarni sayyor qabul qilishi",
+    "Hududlarda Hukumatning mavzuli sayyor majlislari"
+   ],
+   "c": 3,
+   "e": "Ular islohotlar borishini joylarda o‘rganish va aholi ko‘targan muammolarni tezkor hal etish maqsadida hududlarda o‘tkaziladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 23-modda 1-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 31-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-16",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Hukumat a’zolarining Qonunchilik palatasi majlisida deputatlarning savollariga javoblarni taqdim etishi qanday ataladi?",
+   "o": [
+    "«Parlament so‘rovi»",
+    "«Hukumat soati»",
+    "«Deputat so‘rovi»",
+    "«Ochiq muloqot»"
+   ],
+   "c": 1,
+   "e": "Bu shakl hukumat a’zolarining parlament oldidagi bevosita hisobdorligini ta’minlaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 39-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-17",
+   "tur": "test",
+   "q": "Qishloq xo‘jaligi vaziri aholi kam bo‘lgan 2 qo‘shni tumanda alohida bo‘limlar o‘rniga 1 ta tumanlararo bo‘lim tashkil etmoqchi. Qonunga ko‘ra bu masalani kim hal qiladi?",
+   "o": [
+    "Vazirlar Mahkamasi",
+    "Vazirning o‘zi",
+    "Respublika Prezidenti",
+    "Viloyat Kengashi"
+   ],
+   "c": 1,
+   "e": "Hududdagi ehtiyoj va sharoitdan kelib chiqib hududiy bo‘linmalar yoki ularning tumanlararo shakllarini tashkil etish vazirning vakolatiga kiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 25-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-18",
+   "tur": "test",
+   "q": "Davlat ulushi bo‘lgan «Energiya Servis» AJ o‘z sohasidagi normativ-huquqiy hujjat loyihasini Vazirlar Mahkamasiga to‘g‘ridan-to‘g‘ri kiritdi. Qonunga ko‘ra bunday loyiha qanday kiritiladi?",
+   "o": [
+    "Jamiyatning kuzatuv kengashi qarori bilan",
+    "Prezident Administratsiyasi orqali",
+    "Adliya vazirligining xulosasi bilan",
+    "Sohadagi vakolatli organ rahbari orqali"
+   ],
+   "c": 3,
+   "e": "Davlat ishtirokidagi tashkilotlar va xo‘jalik birlashmalari hukumatga masalani mustaqil emas, tegishli respublika ijro etuvchi hokimiyat organi rahbari orqali kiritadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 27-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-19",
+   "tur": "test",
+   "q": "Vazirlik tarkibidagi agentlik direktori Yusupov Jasur o‘z faoliyatiga oid masalani ko‘rib chiqish uchun Vazirlar Mahkamasiga o‘zi kiritdi. Qonunga ko‘ra u bunga haqlimi?",
+   "o": [
+    "Yo‘q: masalani hukumat a’zosi bo‘lgan vazir kiritadi",
+    "Ha: har qanday respublika organi rahbari kirita oladi",
+    "Ha: agentlik direktori Prezident tomonidan tayinlanadi",
+    "Yo‘q: masalani viloyat hokimi kiritishi kerak"
+   ],
+   "c": 0,
+   "e": "Masala kirituvchilar doirasi qonunda sanab o‘tilgan; vazirlik bo‘ysunuvidagi organ rahbari unga kirmaydi, vazirlikning bo‘ysunuviga kirmaydigan organlar rahbarlari esa kiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 27-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-20",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasi Rayosati majlisida soliq stavkalarini o‘zgartirish to‘g‘risidagi taklif ko‘rib chiqilib, ma’qullandi. Bu tartib qanday baholanadi?",
+   "o": [
+    "Qonuniy: Rayosat VM ning doimiy organi hisoblanadi",
+    "Qonuniy, agar majlisga Bosh vazir raislik qilgan bo‘lsa",
+    "Noqonuniy: bu masala VM majlisida ko‘rilishi kerak",
+    "Noqonuniy: bu masala Prezident Administratsiyasida ko‘riladi"
+   ],
+   "c": 2,
+   "e": "Soliq va boshqa majburiy to‘lovlar stavkalari bo‘yicha takliflar qonunda hukumatning to‘liq tarkibdagi majlisiga mutlaq tegishli masalalar qatorida sanalgan; Rayosat ularni ko‘ra olmaydi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 30-modda 1-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 34-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-21",
+   "tur": "test",
+   "q": "Qonunga ko‘ra quyidagi masalalardan qaysi biri Vazirlar Mahkamasi Rayosatining majlisida ko‘rib chiqilishi mumkin?",
+   "o": [
+    "Davlat budjetini tayyorlash va ijro etish",
+    "Davlatlararo shartnomalarni imzolash takliflari",
+    "Davlat qarzini oshirish chegaralari takliflari",
+    "Prezident topshiriqlari ijrosini tashkil etish"
+   ],
+   "c": 3,
+   "e": "Rayosat hukumat vakolatidagi masalalarni ko‘radi, biroq budjet, davlat qarzi va davlatlararo shartnomalar kabi masalalar hukumat majlisiga qoldirilgan.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 34-modda; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 30-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-22",
+   "tur": "test",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasining majlisida ko‘rib chiqiladigan masalalar bo‘yicha qarorlar qanday qabul qilinadi?",
+   "o": [
+    "Bosh vazirning yakka tartibdagi qarori bilan",
+    "Hukumat a’zolarining 2/3 qismi ovozi bilan",
+    "Hukumat a’zolarining ko‘pchilik ovozi bilan",
+    "Majlis ishtirokchilarining bir ovozdan qarori bilan"
+   ],
+   "c": 2,
+   "e": "Hukumat kollegial organ bo‘lgani uchun uning majlisidagi qarorlar a’zolarning ovoz berishi natijasida qabul qilinadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 32-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-23",
+   "tur": "test",
+   "q": "Vazirlar Mahkamasining farmoyishi 3-martda imzolanib, 6-martda e’lon qilindi. Farmoyishning o‘zida kuchga kirish bo‘yicha boshqacha qoida yo‘q. U qachondan kuchga kirgan?",
+   "o": [
+    "6-martdan: e’lon qilingan kundan",
+    "3-martdan: imzolangan kundan",
+    "4-martdan: imzolanganning ertasidan",
+    "16-martdan: e’londan 10 kun o‘tib"
+   ],
+   "c": 1,
+   "e": "Tezkor va joriy masalalar bo‘yicha hujjat sifatida farmoyish normativ qarorlardan farqli ravishda e’lon qilinishini kutmasdan kuchga kiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 38-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-24",
+   "tur": "test",
+   "q": "Qonunchilik palatasi Qurilish vazirining faoliyati haqidagi hisobotini eshitib, uning ishini qoniqarsiz deb topdi. Qonunga ko‘ra palata qanday huquqqa ega?",
+   "o": [
+    "Vazir iste’fosi haqida Prezidentga taklif kiritish",
+    "Vazirni o‘z qarori bilan darhol lavozimidan ozod etish",
+    "Vazir faoliyatini sud orqali to‘xtatib turish",
+    "Vazirga nisbatan ishonchsizlik votumi bildirish"
+   ],
+   "c": 0,
+   "e": "Parlament hukumat a’zosini o‘zi ozod etmaydi; hisobot yakunlari bo‘yicha u davlat boshlig‘iga taklif kiritish orqali ta’sir ko‘rsatadi.",
+   "asos": "Konstitutsiya 118-modda 8-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 39-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-25",
+   "tur": "test",
+   "q": "Qoraqalpog‘iston Respublikasi Vazirlar Kengashining farmoyishi O‘zbekiston Respublikasi qonuniga zid. Qonunga ko‘ra Vazirlar Mahkamasi bu farmoyishga nisbatan qanday vakolatga ega?",
+   "o": [
+    "Bekor qila oladi, ijrosini to‘xtata olmaydi",
+    "Ijrosini to‘xtata oladi va bekor qila oladi",
+    "Ijrosini to‘xtata oladi, bekor qila olmaydi",
+    "Ijrosini to‘xtata olmaydi, bekor ham qilmaydi"
+   ],
+   "c": 2,
+   "e": "Qoraqalpog‘iston Respublikasining maqomi hisobga olinib, hukumatga uning hukumati hujjatlariga nisbatan bekor qilish emas, to‘xtatib turish vakolati berilgan.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 43-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-26",
+   "tur": "test",
+   "q": "Suv xo‘jaligi vazirligi va Jizzax viloyati hokimi o‘rtasida kanalni ta’mirlash dasturini amalga oshirish yuzasidan kelishmovchilik yuzaga keldi. Qonunga ko‘ra bunday nizoli masalani qaysi organ hal etadi?",
+   "o": [
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis Senati",
+    "Respublika Oliy sudi",
+    "Bosh prokuratura"
+   ],
+   "c": 0,
+   "e": "Hukumat respublika organlarining viloyat hokimlari bilan hamkorligini ta’minlaydi va bunda yuzaga keladigan nizoli masalalarni o‘zi hal etadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 44-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-27",
+   "tur": "test",
+   "q": "Tuman hokimi Rahimov Doniyor o‘z qarori bilan tumandagi mahalliy soliq stavkasini belgiladi. Qonunga ko‘ra mahalliy soliqlar stavkalari kim tomonidan belgilanadi?",
+   "o": [
+    "Tuman hokimi, qonunchilikdagi miqdorlar doirasida",
+    "Viloyat hokimi, tuman Kengashining taklifiga ko‘ra",
+    "Soliq qo‘mitasi hududiy boshqarmasi, hokim taklifiga ko‘ra",
+    "Tuman Kengashi, qonunchilikdagi miqdorlar doirasida"
+   ],
+   "c": 3,
+   "e": "Mahalliy soliq va majburiy to‘lov stavkalarini belgilash vakillik organining vakolati bo‘lib, u qonunchilikdagi chegaralar bilan cheklangan.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 24-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-28",
+   "tur": "test",
+   "q": "Buxoro viloyatidagi tumanga bo‘ysunadigan shahar hokimi lavozimiga Sobirova Nilufar nomzodi ko‘rib chiqilmoqda. Konstitutsiyaga ko‘ra bunday shahar hokimi qanday tartibda lavozimga tayinlanadi?",
+   "o": [
+    "Viloyat hokimi tayinlaydi, tuman Kengashi tasdiqlaydi",
+    "Tuman hokimi tayinlaydi, tuman Kengashi tasdiqlaydi",
+    "Tuman hokimi tayinlaydi, viloyat Kengashi tasdiqlaydi",
+    "Viloyat hokimi tayinlaydi, viloyat Kengashi tasdiqlaydi"
+   ],
+   "c": 1,
+   "e": "Tumanga bo‘ysunadigan shaharning hokimi hokimiyat ierarxiyasida bevosita yuqori turuvchi tuman darajasidagi organlar tomonidan shakllantiriladi.",
+   "asos": "Konstitutsiya 124-modda 3-qism; Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 11-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-29",
+   "tur": "test",
+   "q": "Xalq deputatlari Samarqand viloyati Kengashi Prezident taqdim etgan viloyat hokimi nomzodlarini 3 marta rad etdi. Qonunga ko‘ra Prezident qanday huquqqa ega?",
+   "o": [
+    "Nomzodni Senat orqali tasdiqlatish va farmon chiqarish",
+    "Hokim vazifasini bajaruvchini tayinlash, Kengashni tarqatish",
+    "Viloyat hokimi nomzodini 4-marta Kengashga taqdim etish",
+    "Hokim vakolatlarini vaqtincha Vazirlar Mahkamasiga topshirish"
+   ],
+   "c": 1,
+   "e": "Vakillik organi nomzodni qayta-qayta rad etganda boshqaruvning uzluksizligi davlat boshlig‘ining maxsus vakolatlari orqali ta’minlanadi va Kengashga yangi saylov o‘tkaziladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-30",
+   "tur": "test",
+   "q": "Navoiy viloyati hokimi viloyatdagi bir shahar hokimini qo‘shni tuman hokimiga bo‘ysundirib, yagona boshqaruv organi tuzmoqchi. Shahar tarkibida tuman yo‘q. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin emas: bu masala Prezidentning farmoni bilan hal etiladi",
+    "Mumkin: viloyat hokimining qaroriga kelishuv talab etilmaydi",
+    "Mumkin emas: bu masala Qonunchilik palatasining vakolatida",
+    "Mumkin: VM bilan kelishib, keyin viloyat Kengashi tasdiqlaydi"
+   ],
+   "c": 3,
+   "e": "Qonun viloyat hokimiga bunday vakolatni beradi, ammo uni hukumat bilan kelishish va vakillik organining keyingi tasdig‘i bilan cheklaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 12-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-31",
+   "tur": "test",
+   "q": "Qonunga ko‘ra tuman hokimi kimlar oldida hisobdor?",
+   "o": [
+    "Yuqori turuvchi hokim va tuman Kengashi oldida",
+    "Respublika Prezidenti va tuman Kengashi oldida",
+    "Vazirlar Mahkamasi va viloyat Kengashi oldida",
+    "Tuman prokurori va tuman Kengashi oldida"
+   ],
+   "c": 0,
+   "e": "Tuman hokimi ikki tomonlama hisobdor: ijro hokimiyati vertikali bo‘yicha yuqori hokimga, hududiy vakillik organiga esa joyida hisob beradi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 1-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-32",
+   "tur": "test",
+   "q": "Tuman hokimining Saidova Madinaga kafe uchun yer uchastkasini ijaraga berish to‘g‘risidagi qarori imzolangan, biroq mahalliy hokimiyat organlari qarorlarining Yagona elektron tizimida ro‘yxatdan o‘tkazilmagan. Qonunda istisno yo‘q. Qarorning huquqiy holati qanday?",
+   "o": [
+    "Imzolangan kundan kuchga kirgan",
+    "Kengash tasdiqlasa kuchga kiradi",
+    "Huquqiy oqibatlarga olib kelmaydi",
+    "Adresatga yetkazilsa kuchga kiradi"
+   ],
+   "c": 2,
+   "e": "Mahalliy hokimiyat hujjatlarini ro‘yxatdan o‘tkazish shunchaki texnik talab emas: ro‘yxatdan o‘tmagan hujjat munosabatlarni tartibga solish uchun asos bo‘la olmaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 6-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-33",
+   "tur": "test",
+   "q": "Qashqadaryo viloyati hokimining qarori bilan viloyatdagi qurilish korxonalariga sementni viloyat ichidagi zavoddan sotib olish majburiyati yuklandi. Bunday cheklov qonunda nazarda tutilmagan. Qaror qanday baholanadi?",
+   "o": [
+    "Qonuniy: hokim hudud iqtisodiyotini rivojlantiradi",
+    "Qonuniy, agar viloyat Kengashi uni tasdiqlasa",
+    "Noqonuniy: bu masala VM vakolatiga kiradi",
+    "Noqonuniy: qonunda yo‘q cheklov joriy etilgan"
+   ],
+   "c": 3,
+   "e": "Mahalliy hokimiyat organlari tadbirkorlik va xo‘jalik faoliyatini erkin yuritishga to‘sqinlik qiluvchi, qonunchilikda nazarda tutilmagan cheklovlarni o‘rnatishga haqli emas.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 7-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-34",
+   "tur": "test",
+   "q": "Tuman yo‘lini kengaytirish uchun Mirzayev Botirning yer uchastkasini kompensatsiya evaziga jamoat ehtiyojlari uchun olib qo‘yish zarur. Qonunga ko‘ra bu haqda qarorni qaysi organ qabul qiladi?",
+   "o": [
+    "Kadastr agentligi hududiy boshqarmasi",
+    "Tegishli viloyatning hokimi",
+    "Xalq deputatlari viloyat Kengashi",
+    "Xalq deputatlari tuman Kengashi"
+   ],
+   "c": 2,
+   "e": "Yer uchastkasini jamoat ehtiyojlari uchun olib qo‘yish mulk huquqiga jiddiy aralashuv bo‘lgani sababli qonun bu qarorni viloyat darajasidagi vakillik organiga yuklagan.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 10-modda 3-qism; Mahalliy davlat hokimiyati to‘g‘risidagi qonun 24-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-35",
+   "tur": "test",
+   "q": "Chust tumani hokimi o‘z o‘rinbosarini viloyat hokimi bilan kelishmasdan tayinladi va qarorni tuman Kengashining tasdig‘iga kiritmadi. Qonunga ko‘ra tuman hokimi o‘rinbosari qanday tayinlanadi?",
+   "o": [
+    "Viloyat hokimi tayinlaydi, tuman hokimi bilan kelishadi",
+    "Yuqori hokim bilan kelishib tayinlanadi, Kengash tasdiqlaydi",
+    "Tuman hokimi mustaqil tayinlaydi, kelishuv talab etilmaydi",
+    "Tuman Kengashi saylaydi, tuman hokimi tasdiqlaydi"
+   ],
+   "c": 1,
+   "e": "O‘rinbosarni tanlash tuman hokimining huquqi, lekin ijro vertikali bo‘yicha kelishuv va vakillik organining tasdig‘i bu huquqni cheklaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-36",
+   "tur": "test",
+   "q": "Viloyat hokimi Xolmatov Rustam xizmat safariga ketdi va o‘rniga kim ishlashini topshiriq bilan belgilamadi. Qonunga ko‘ra hokim yo‘qligida uning vakolatlarini kim bajaradi?",
+   "o": [
+    "Hokimning birinchi o‘rinbosari",
+    "Viloyat Kengashining raisi",
+    "Hokimlik apparati rahbari",
+    "Viloyat hokimining maslahatchisi"
+   ],
+   "c": 0,
+   "e": "Topshiriq bo‘lmaganda vakolatlar o‘z-o‘zidan birinchi o‘rinbosarga o‘tadi; topshiriq bo‘lsa, ularni boshqa o‘rinbosar ham bajarishi mumkin.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-37",
+   "tur": "test",
+   "q": "Viloyat hokimining o‘rinbosari Toshpo‘latova Nigora bir vaqtda xususiy klinikada haq evaziga ijrochi direktor lavozimini egallamoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin: cheklov o‘rinbosarga emas, hokimga taalluqli",
+    "Mumkin: klinika davlatga tegishli bo‘lmasa",
+    "Mumkin emas: boshqa haq to‘lanadigan ish taqiqlangan",
+    "Mumkin, agar viloyat Kengashi rozilik bersa"
+   ],
+   "c": 2,
+   "e": "Hokim, uning o‘rinbosarlari va hokimlik xodimlari uchun boshqa haq to‘lanadigan lavozimni egallash taqiqi bir xilda amal qiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 8-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-38",
+   "tur": "test",
+   "q": "Viloyat hokimi tuman Kengashining qonunga zid qarorini o‘z qarori bilan bekor qildi. Qonunga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Noqonuniy: viloyat Kengashiga taqdimnoma kiritishi kerak edi",
+    "Qonuniy: yuqori hokim quyi organlar hujjatlarini bekor qiladi",
+    "Qonuniy, agar Kengash qarori Konstitutsiyaga zid bo‘lsa",
+    "Noqonuniy: bu masalani Vazirlar Mahkamasi hal qiladi"
+   ],
+   "c": 0,
+   "e": "Yuqori hokim quyi hokimlarning qarorlarini bekor qilishi mumkin, ammo quyi vakillik organi hujjatlari bo‘yicha u faqat o‘z Kengashiga taqdimnoma kirita oladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-39",
+   "tur": "test",
+   "q": "Farg‘ona viloyati hokimi viloyat ijro etuvchi hokimiyat organlarining tuzilmasi va shtatlarini o‘zgartirmoqchi. Qonunga ko‘ra bu qanday tartibda amalga oshiriladi?",
+   "o": [
+    "Prezident hokim taklifiga ko‘ra farmon bilan belgilaydi",
+    "Viloyat Kengashi hokim taklifisiz o‘zi belgilaydi",
+    "Hokim yakka tartibda, kelishuvlarsiz belgilaydi",
+    "Hokim VM bilan kelishib, budjet doirasida belgilaydi"
+   ],
+   "c": 3,
+   "e": "Tuzilma va shtatlarni belgilash hokimning ishi, lekin u hukumat bilan kelishuv va vakillik organi tasdiqlagan budjet chegarasida amalga oshiriladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 22-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-40",
+   "tur": "test",
+   "q": "Tuman hokimi hokimlikning qurilish bo‘limi boshlig‘ini Qurilish va uy-joy kommunal xo‘jaligi vazirligi bilan kelishmasdan tayinladi. Qonunda boshqacha tartib belgilanmagan. Qonunga ko‘ra qanday tartib qo‘llanadi?",
+   "o": [
+    "Vazirlik tayinlaydi, tuman hokimi bilan kelishib",
+    "Hokim tayinlaydi, yuqori organ bilan kelishib",
+    "Hokim tayinlaydi, kelishuv talab etilmaydi",
+    "Tuman Kengashi tayinlaydi, hokim taqdimiga ko‘ra"
+   ],
+   "c": 1,
+   "e": "Bu qoida hokimlik tarkibiy bo‘linmalarining ikki tomonlama bo‘ysunishini aks ettiradi: tayinlovchi hokim, ammo tarmoq vertikalining roziligi ham zarur.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 23-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-41",
+   "tur": "test",
+   "q": "Qonunga ko‘ra viloyat hokimining hisobotini xalq deputatlari Kengashida muhokama qilishda nima hisobga olinadi?",
+   "o": [
+    "Viloyat prokurorining hududdagi qonuniylik haqidagi axboroti",
+    "VM majlisida berilgan baholar va belgilangan vazifalar",
+    "Hisob palatasining mahalliy budjet loyihasiga xulosasi",
+    "Tuman hokimlarining oldingi yildagi hisobotlari yakunlari"
+   ],
+   "c": 1,
+   "e": "Hokim hisobotini muhokama qilish hukumat darajasida hudud faoliyatiga berilgan baholar bilan uyg‘unlashtiriladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 25-1-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-42",
+   "tur": "test",
+   "q": "Tuman hokimi Kengashning qarori qonunga zid deb, uni qayta ko‘rib chiqish to‘g‘risida taqdimnoma kiritdi. Kengash taqdimnomani qanoatlantirmadi. Qonunga ko‘ra hokim qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Kengash qarorini o‘z qarori bilan bekor qilish",
+    "Kengash qarori ijrosini o‘zi to‘xtatib turish",
+    "Masalani hal etish uchun Vazirlar Mahkamasiga yuborish",
+    "Yuqori Kengash, Senat yoki sudga murojaat qilish"
+   ],
+   "c": 3,
+   "e": "Vakillik organining qarorini hokim bir tomonlama bekor qila olmaydi; nizo yuqori turuvchi vakillik organi, parlament yuqori palatasi yoki sud orqali hal etiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 26-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-43",
+   "tur": "test",
+   "q": "Tuman prokurori tuman hokimining Konstitutsiyaga zid qaroriga protest bildirdi. Hokim «protestni sud ko‘rishi kerak» deb javob berdi. Qonunga ko‘ra protest bildirilgan qarorni kim qayta ko‘rib chiqadi?",
+   "o": [
+    "Hokimning o‘zi, yuqori hokim yoki VM",
+    "Tuman Kengashi yoki tuman sudi",
+    "Viloyat prokurori yoki Senat",
+    "Prokurorning o‘zi yoki Adliya vazirligi"
+   ],
+   "c": 0,
+   "e": "Protest bildirilgan qarorni qayta ko‘rib chiqish majburiy; buni hokimning o‘zi yoki ijro hokimiyati ierarxiyasidagi yuqori organlar, zarurat bo‘lsa Prezident amalga oshiradi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 29-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-44",
+   "tur": "test",
+   "q": "Darslikdagi tasnifga ko‘ra kompetensiya xususiyati mezoni bo‘yicha viloyat hokimi qaysi turdagi organga kiradi?",
+   "o": [
+    "Tarmoq kompetensiyali organ",
+    "Tarmoqlararo kompetensiyali organ",
+    "Umumiy kompetensiyali organ",
+    "Maxsus kompetensiyali organ"
+   ],
+   "c": 2,
+   "e": "Darslikda hokim Vazirlar Mahkamasi bilan birga hududdagi barcha soha masalalarini hal etuvchi organ sifatida ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-45",
+   "tur": "test",
+   "q": "Favqulodda vaziyatlar vazirligining yong‘in xavfsizligi xizmati Oliy ta’lim vazirligiga bo‘ysunuvchi universitetga yong‘in xavfsizligi bo‘yicha majburiy talablar qo‘ydi. Darslikka ko‘ra bu organlar o‘rtasidagi qanday munosabat?",
+   "o": [
+    "Vertikal munosabat",
+    "Gorizontal munosabat",
+    "Ierarxik munosabat",
+    "Diagonal munosabat"
+   ],
+   "c": 3,
+   "e": "Bunda tarmoqlararo organ o‘ziga bo‘ysunmaydigan boshqa tizimdagi tashkilotga o‘z funksional sohasida majburiy talablar qo‘yadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-46",
+   "tur": "test",
+   "q": "Vazirlik qonunda nazarda tutilgan tartibda o‘z vakolatlaridan birini 3 yil muddatga va aniq shartlar bilan kasbiy uyushmaga topshirdi. Darslikka ko‘ra bu markazsizlashtirishning qaysi shakli?",
+   "o": [
+    "Devolyutsiya",
+    "Deregulyatsiya",
+    "Delegatsiya",
+    "Privatizatsiya"
+   ],
+   "c": 2,
+   "e": "Darslikda vakolatning muddat va shartlar bilan boshqa subyektga topshirilishi markazsizlashtirishning alohida shakli sifatida ko‘rsatilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-47",
+   "tur": "test",
+   "q": "Darslikka ko‘ra siyosatni vazirlik, xizmatni agentlik, nazoratni inspeksiya amalga oshirishi qanday maqsadga xizmat qiladi?",
+   "o": [
+    "Organlar sonini kamaytirib, budjetni tejash",
+    "To‘qnashuvni kamaytirib, javobgarlikni aniqlashtirish",
+    "Qarorlarni yagona organda jamlab, tezlashtirish",
+    "Hokimlarning tarmoq organlariga ta’sirini kuchaytirish"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra bir organ qoida ham yaratib, xizmat ham ko‘rsatib, o‘zini ham nazorat qilsa, manfaatlar to‘qnashuvi xavfi oshadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-48",
+   "tur": "test",
+   "q": "Tadbirkor Jo‘rayeva Sevara sanitariya talablarining o‘zi asossiz va eskirgan deb hisoblaydi va uni o‘zgartirishni so‘ramoqchi. Darslikka ko‘ra u qaysi organga murojaat qilishi to‘g‘ri bo‘ladi?",
+   "o": [
+    "Siyosat uchun javobgar vazirlikka",
+    "Xizmatni ko‘rsatgan agentlikning o‘ziga",
+    "Tekshiruv o‘tkazgan inspeksiyaga",
+    "Tuman hokimligining bo‘limiga"
+   ],
+   "c": 0,
+   "e": "Darslik murojaat manzilini organlar funksiyasiga bog‘laydi: qoidaning mazmuniga e’tiroz qoidani ishlab chiquvchi bo‘g‘inga yo‘naltiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-49",
+   "tur": "test",
+   "q": "Agentlik o‘zining ichki reglamentiga arizachilar uchun qo‘shimcha hujjat talabini kiritdi. Reglament davlat ro‘yxatidan o‘tkazilmagan va e’lon qilinmagan. Darslikka ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Ichki hujjat bo‘lgani uchun arizachilarga majburiy",
+    "Agentlik rahbari imzolagani uchun qonuniy kuchga ega",
+    "Hujjat mazmunan normativ, shu sababli talablarga zid",
+    "Vazirlik rozilik bersa, arizachilar uchun majburiy"
+   ],
+   "c": 2,
+   "e": "Darslikka ko‘ra ichki hujjat tashqi shaxslar uchun majburiy qoida o‘rnatsa, u normativ-huquqiy hujjat talablariga, jumladan ro‘yxatdan o‘tkazish va e’lon qilishga javob berishi kerak.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-50",
+   "tur": "test",
+   "q": "Darslikka ko‘ra organ xodimining vazifalari, huquqlari va javobgarligini belgilovchi lavozim yo‘riqnomasini kim tasdiqlaydi?",
+   "o": [
+    "Organning rahbari",
+    "Vazirlar Mahkamasi",
+    "Respublika Prezidenti",
+    "Adliya vazirligi"
+   ],
+   "c": 0,
+   "e": "Darslikdagi ichki hujjatlar jadvalida bu hujjat muayyan xodim uchun majburiy bo‘lgan, organ ichida tasdiqlanadigan hujjat sifatida ko‘rsatilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-51",
+   "tur": "test",
+   "q": "Tuman hokimining qarori bilan «Bog‘bon Agro» MChJ bilan tuzilgan yer ijarasi shartnomasi bir tomonlama bekor qilindi. Darslikdagi sud amaliyoti tahliliga ko‘ra bunday qaror qanday baholanadi?",
+   "o": [
+    "Hududda majburiy, shu sababli qonuniy hisoblanadi",
+    "Qonuniy, agar tuman Kengashi uni tasdiqlagan bo‘lsa",
+    "Qonuniy, agar ijarachi ijara haqini kechiktirgan bo‘lsa",
+    "Vakolatdan tashqari, sudda haqiqiy emas deb topiladi"
+   ],
+   "c": 3,
+   "e": "Darslikda keltirilgan ishda sud fuqarolik-huquqiy shartnomani bir tomonlama bekor qilish hokim kompetensiyasiga kirmasligini ko‘rsatgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-52",
+   "tur": "test",
+   "q": "Darslikka ko‘ra K. Hud yangi davlat menejmentini qanday baholagan?",
+   "o": [
+    "U davlat boshqaruvining yagona maqbul modeli",
+    "G‘oyalarini universal yechim deb bilish asossiz",
+    "U ierarxik boshqaruvga to‘liq qaytishni talab qiladi",
+    "U moliya sohasidagina qo‘llanadigan tor model"
+   ],
+   "c": 1,
+   "e": "Hud bu konsepsiya g‘oyalarini tizimlashtirgan va ularning barcha sharoitlar uchun yaroqli emasligini ko‘rsatgan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-53",
+   "tur": "test",
+   "q": "Darslikka ko‘ra hududiy boshqarmalarning ikki tomonlama bo‘ysunishi qanday xavf tug‘diradi?",
+   "o": [
+    "Hokimning hududdagi ta’siri butunlay yo‘qoladi",
+    "Vakolat ajratilmasa, javobgarlik xiralashadi",
+    "Vazirliklar hududiy boshqarmalarini tugatadi",
+    "Hududiy boshqarmalar mustaqil organga aylanadi"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra bunday holatda fuqaro qarorni aslida kim qabul qilganini aniqlay olmay qolishi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-54",
+   "tur": "test",
+   "q": "Shahar hokimi yig‘ilishda yong‘in xavfsizligi bo‘limi boshlig‘iga shahardagi savdo markazlarini tekshirib, kamchiligi bor markazlarni darhol yopishni og‘zaki buyurdi. Darslikka ko‘ra bu ko‘rsatma qanday baholanadi?",
+   "o": [
+    "Majburiy: hokim hududda ijro hokimiyatiga rahbar",
+    "Majburiy, agar keyinroq yozma qaror bilan tasdiqlansa",
+    "Majburiy emas: yopish masalasini shahar Kengashi hal qiladi",
+    "Majburiy emas: nazorat vakolati maxsus qonunga tayanadi"
+   ],
+   "c": 3,
+   "e": "Darslikka ko‘ra hokim hujjatlari o‘z vakolatlari doirasida majburiy, nazorat-tekshiruv vakolatlari va faoliyatni to‘xtatish choralari esa maxsus qonun va organ nizomi bilan belgilanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-55",
+   "tur": "test",
+   "q": "Darslikka ko‘ra markazlashtirishning asosiy kamchiligi nimada?",
+   "o": [
+    "Sekinlik va mahalliy ehtiyojlardan uzoqlashish xavfi",
+    "Yagona standartlarning yo‘qolishi va tarqoqlik",
+    "Nazoratning susayishi va javobgarlikning yo‘qligi",
+    "Mahalliy organlar vakolatining haddan tashqari kengligi"
+   ],
+   "c": 0,
+   "e": "Darslikka ko‘ra markazlashtirish yagona standart va qat’iy nazoratni ta’minlasa-da, qaror qabul qilish markazda to‘planishi ijobiy jihatlar bilan birga salbiy oqibat ham beradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-56",
+   "tur": "tf",
+   "q": "Prezident Qishloq xo‘jaligi vazirligi rahbari lavozimiga Karimov Ilhomni Qonunchilik palatasi ma’qullagan nomzod sifatida tayinladi. Qonunga ko‘ra Ilhom palata uni ma’qullagan kundan e’tiboran vazifasini bajarishga kirishgan hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Hukumat a’zosi vazifaga palata ma’qullaganidan emas, davlat boshlig‘i lavozimga tayinlaganidan keyin kirishadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 10-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-57",
+   "tur": "tf",
+   "q": "Andijon viloyati Asaka tumani hokimi Mamatov Ravshan tuman xalq deputatlari Kengashi deputati etib saylandi. Qonunga ko‘ra bu holat qonunchilikka zid.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun hokimning tegishli Kengash deputati bo‘lishiga yo‘l qo‘yadi; taqiq faqat Kengash raisi lavozimiga taalluqli.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 9-qism; Konstitutsiya 120-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-58",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra Bosh vazir kotibiyatining rahbari Vazirlar Mahkamasi Rayosatining tarkibiga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Rayosat tarkibi qonunda aniq sanab o‘tilgan va unga hukumat a’zolari, Bosh vazir maslahatchisi hamda Qoraqalpog‘iston Respublikasi hukumati rahbari kiradi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 33-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-59",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasining majlislarini Bosh vazir o‘tkazadi, biroq Prezident bu majlislarda raislik qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davlat boshlig‘ining bu huquqi hukumat faoliyatining asosiy yo‘nalishlarini u belgilashi bilan bog‘liq.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 29-modda 2-qism, 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-60",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra Prezidentning favqulodda holat joriy etish to‘g‘risidagi farmonida tegishli hududda mahalliy davlat hokimiyati organlarining vakolatlarini to‘liq yoki qisman to‘xtatib turish nazarda tutilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu cheklov favqulodda holat amal qiladigan davr va hudud bilan chegaralangan.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 26-1-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-61",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra viloyat, tuman, shahar hokimi zarur bo‘lgan hollarda o‘z faoliyati to‘g‘risida fuqarolarning o‘zini o‘zi boshqarish organlariga hisobot taqdim etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Mahalliy davlat hokimiyati o‘zini o‘zi boshqarish organlari bilan hamkorlik qiladi va ular oldida ham ochiq bo‘lishi kerak.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-62",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra Oliy sud Plenumi Prezident farmoni bilan tasdiqlangan respublika davlat boshqaruvi organlarining hududiy organlarini ma’muriy organlar qatoriga kiritmagan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra Plenum vazirliklar, qo‘mitalar, agentliklar, inspeksiyalar bilan birga ularning hududiy organlarini ham ma’muriy organlar qatoriga kiritgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-63",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra vakolatsiz shaxs imzolagan yoki majburiy kelishuvsiz qabul qilingan qaror kabi ichki tartib buzilishi ma’muriy hujjatning qonuniyligiga ta’sir qilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Darslikka ko‘ra ichki tartibning buzilishi ham ma’muriy hujjatning qonuniyligiga ta’sir qilishi mumkin.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-64",
+   "tur": "tf",
+   "q": "Bosh vazir sog‘lig‘i sababli iste’fo to‘g‘risida ariza berdi va Prezident uni lavozimidan ozod etdi. Qonunga ko‘ra vazirlar bu holatda o‘z lavozimlarida qolaveradi, chunki iste’fo arizasini faqat Bosh vazir bergan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Hukumat rahbarining lavozimidan ozod etilishi, asosidan qat’i nazar, butun hukumatning iste’fosiga olib keladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 8-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-65",
+   "tur": "tf",
+   "q": "Qonunga ko‘ra hokim hisobotini muhokama qilish yakunlari bo‘yicha Kengash qarori va hokimning hisoboti rasmiy nashrlarda hamda mahalliy hokimiyat organlari veb-saytlarida e’lon qilinishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu talab hokim faoliyati bo‘yicha jamoatchilikning xabardorligini va ochiqlikni ta’minlaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 25-1-modda 8-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-66",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra Germaniyada har bir federal vazirning kansler belgilagan yo‘nalishlar doirasida o‘z sohasini mustaqil boshqarishi qaysi prinsip deb ataladi? (bitta so‘z, nemischa)",
+   "w": "Ressortprinzip",
+   "len": 14,
+   "e": "Bu prinsip kanslerning siyosat yo‘nalishlarini belgilash vakolati va hukumatning kollegial prinsipi bilan birga amal qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-67",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra Fransiyada hududdagi markaziy davlat vakili qanday mansabdor shaxs? (bitta so‘z)",
+   "w": "prefekt",
+   "len": 7,
+   "e": "Darslikdagi qiyosiy jadvalda bu lavozim O‘zbekistondagi hokim maqomi bilan solishtiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-68",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasi Rayosatining majlislarida qabul qilingan qarorlar qanday hujjat tarzida rasmiylashtiriladi va raislik qiluvchi tomonidan imzolanadi? (bitta so‘z)",
+   "w": "bayonnoma",
+   "len": 9,
+   "e": "Rayosat qarorlari hukumatning qaror va farmoyishlaridan farqli shaklda rasmiylashtiriladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 35-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-69",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra fransuz doktrinasida qaror qabul qiluvchi markaziy davlatning hududdagi vakili bo‘lib qoladigan markazsizlashtirish shakli qanday ataladi? (bitta so‘z)",
+   "w": "dekonsentratsiya",
+   "len": 16,
+   "e": "Fransuz doktrinasida bu shakl qaror mustaqil mahalliy jamoaga o‘tadigan markazsizlashtirishdan farqlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-70",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra organning vazifalari, funksiyalari, huquqlari, javobgarligi va tuzilmasini belgilovchi ichki hujjat qanday ataladi? (bitta so‘z)",
+   "w": "nizom",
+   "len": 5,
+   "e": "Darslikda bu hujjat reglament, bo‘linma nizomlari va lavozim yo‘riqnomalari bilan birga ichki reglamentlar qatorida ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-71",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra Qonunchilik palatasi Prezident taqdim etgan Bosh vazir nomzodini taqdimnoma kiritilgan kundan e’tiboran necha kun ichida ko‘rib chiqadi?",
+   "v": 10,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Bu muddat hukumatni shakllantirishning cho‘zilib ketmasligini ta’minlaydi.",
+   "asos": "Konstitutsiya 118-modda 2-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-72",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra Prezident viloyat Kengashini tarqatib yuborgan taqdirda, Kengashga saylov tarqatib yuborish to‘g‘risida qaror qabul qilingan kundan e’tiboran necha oy ichida o‘tkaziladi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Qisqa muddat hududda vakillik organisiz davr uzoq davom etmasligini kafolatlaydi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-73",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra xalq deputatlari Kengashi hokimning Kengash qarorini qayta ko‘rib chiqish to‘g‘risidagi taqdimnomasini necha oylik muddatda ko‘rib chiqadi?",
+   "v": 1,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Ko‘rib chiqish natijasida Kengash o‘z qarorini o‘zgartiradi yoki bekor qiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 26-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-74",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra Buyuk Britaniyada siyosat ishlab chiqish va xizmat ko‘rsatish funksiyalarini ajratgan Next Steps islohoti qaysi yilda amalga oshirilgan?",
+   "v": 1988,
+   "mn": 1970,
+   "mx": 2010,
+   "tol": 0,
+   "e": "Darslik bu islohotni yangi davlat menejmenti g‘oyalarining eng ko‘p o‘rganilgan amaliy ifodasi deb ataydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-75",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra viloyat hokimi nomzodi Kengash deputatlari umumiy sonining ko‘pchilik ovozini ololmasa, Prezident 1 oy ichida nomzodlarni yana necha marta taqdim etish huquqiga ega?",
+   "v": 2,
+   "mn": 1,
+   "mx": 5,
+   "tol": 0,
+   "e": "Bu imkoniyat tugaganidan keyin vakillik organi bilan ziddiyat maxsus tartibda hal etiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-76",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra Vazirlar Mahkamasi a’zosini lavozimga tayinlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident nomzodni Qonunchilik palatasiga taqdim etadi",
+    "Mas’ul qo‘mita va fraksiyalar nomzodni dastlabki tarzda ko‘rib chiqadi",
+    "Qonunchilik palatasi majlisida nomzod ko‘rib chiqilib, ma’qullanadi",
+    "Prezident nomzodni lavozimga tayinlaydi",
+    "Nomzod o‘z vazifalarini bajarishga kirishadi"
+   ],
+   "e": "Parlamentning ma’qullashi tayinlashdan oldin keladi, hukumat a’zosining vakolati esa tayinlangan paytdan boshlanadi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 6-qism, 7-qism, 10-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-77",
+   "tur": "tr",
+   "q": "Darslikdagi «organ maqomini tahlil qilish algoritmi» bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qonuniy asos: organ qaysi hujjat bilan tuzilgan",
+    "Tur: vazirlik, qo‘mita, agentlik yoki inspeksiya",
+    "Bo‘ysunish: organ kimga hisobdor",
+    "Kompetensiya: nizomdagi vazifa va funksiyalar",
+    "Hujjatlar: organ qanday hujjat qabul qiladi",
+    "Shikoyat: qarorlari ustidan qayerga murojaat qilinadi"
+   ],
+   "e": "Darslikka ko‘ra tahlil organning huquqiy asosidan boshlanib, uning qarorlari ustidan himoya yo‘lini aniqlash bilan yakunlanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-78",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra viloyat hokimi nomzodini tasdiqlash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Prezident Kengashdagi partiya guruhlari bilan maslahatlashadi",
+    "Prezident nomzodni viloyat Kengashiga tasdiqlash uchun taqdim etadi",
+    "Nomzod hududni rivojlantirish dasturi va korrupsiyaga qarshi rejani taqdim etadi",
+    "Kengash deputatlari ko‘pchilik ovozi bilan nomzodni tasdiqlaydi",
+    "Prezident Kengash qaroriga muvofiq farmon qabul qiladi"
+   ],
+   "e": "Vakillik organi nomzod dasturi bilan tanishib chiqqanidan keyin ovoz beradi, yakuniy hujjatni esa davlat boshlig‘i qabul qiladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 2-modda 2-qism, 3-qism, 4-qism, 7-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-79",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra viloyat va tuman hokimlarining yillik hisobotlarini eshitish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Vazirlar Mahkamasining hududga bag‘ishlangan tegishli majlisi o‘tkaziladi",
+    "Viloyat Kengashi sessiyasida viloyat hokimining hisoboti eshitiladi",
+    "Tuman Kengashi sessiyasida tuman hokimining hisoboti eshitiladi",
+    "Kengash qarori va hokim hisoboti rasmiy nashrlarda e’lon qilinadi"
+   ],
+   "e": "Hisobotlar yuqoridan quyiga qarab eshitiladi: har bir quyi darajadagi sessiya yuqori darajadagi tegishli majlisdan keyin belgilangan muddatda o‘tkaziladi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 25-1-modda 2-qism, 8-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-80",
+   "tur": "tr",
+   "q": "Qonunga ko‘ra fraksiyalar tashabbusi bilan Bosh vazirni lavozimidan ozod etish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Fraksiyalar tashabbusni Prezident ko‘rib chiqishi uchun taqdim etadi",
+    "Tashabbusni yetakchi fraksiyalar qo‘llab-quvvatlaydi",
+    "Prezident masalani Qonunchilik palatasida ovozga qo‘yadi",
+    "Prezident Bosh vazirni ozod etish to‘g‘risida qaror qabul qiladi",
+    "Vazirlar Mahkamasi iste’foga chiqadi"
+   ],
+   "e": "Bu tartibda parlament ovozi hal qiluvchi, ammo ozod etish to‘g‘risidagi qarorni davlat boshlig‘i qabul qiladi va u hukumatning iste’fosiga olib keladi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 8-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-03-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Prezident o‘z tashabbusi bilan Transport vaziri Hamroyev Sanjarni iste’foga chiqarish to‘g‘risida qaror qabul qildi. Sanjar bundan norozi bo‘lib, quyidagicha e’tiroz bildirdi: «Mening nomzodimni Qonunchilik palatasi ma’qullagan, demak meni lavozimdan ozod etish uchun ham palataning roziligi kerak». Qonunchilik palatasi bu masalani muhokama qilmagan. Sanjarning faoliyatiga oid hech qanday hisobot ham eshitilmagan.",
+   "savollar": [
+    "Prezident hukumat a’zosini parlament roziligisiz iste’foga chiqara oladimi?",
+    "Sanjarning e’tirozi qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Qonunchilik palatasi ma’qullagan hukumat a’zosini Prezident o‘z tashabbusi bilan, palata ishtirokisiz iste’foga chiqarishga haqlimi?",
+    "norma": "Konstitutsiyaning 118-moddasi 7-qismi va «Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonunning 7-moddasi 11-qismiga ko‘ra Prezident o‘z tashabbusi bilan Bosh vazirni, Vazirlar Mahkamasining amaldagi tarkibini yoki a’zosini iste’foga chiqarishga haqli.",
+    "tahlil": "Palataning ma’qullashi hukumat a’zosini lavozimga tayinlash bosqichi bo‘lib, normalar uni ozod etish uchun ham shart qilib qo‘ymaydi. Iste’foga chiqarish to‘g‘risidagi norma Prezidentning o‘z tashabbusiga tayanadi va parlament roziligini talab qilmaydi. Sanjar ozod etish ham tayinlash kabi tartibda bo‘lishi kerak, degan xulosaga keladi, lekin bunday o‘xshatish qonunda nazarda tutilmagan.",
+    "xulosa": "Prezident hukumat a’zosini o‘z tashabbusi bilan palataning roziligisiz iste’foga chiqarishga haqli; Sanjarning e’tirozi asossiz."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Tayinlash va ozod etish tartibining nisbati masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya va Konstitutsiyaviy qonundagi tegishli normalar ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Palata ma’qullashining tayinlash bosqichi ekani va ozod etishga tatbiq etilmasligi asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 118-modda 7-qism; Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 7-modda 11-qism"
+  },
+  {
+   "id": "mah1-03-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Toshkent viloyati hokimi Ergashev Murod viloyat markazidagi davlatga tegishli eski ikki qavatli ma’muriy binoni buzib tashlash to‘g‘risida qaror qabul qildi. Qarorda bino «eskirgan va zamonaviy talablarga javob bermaydi» deb asoslangan. Bino bo‘yicha Qurilish va uy-joy kommunal xo‘jaligi sohasida nazorat inspeksiyasining xulosasi olinmagan. Binoda hozirgacha 2 ta davlat muassasasi joylashgan bo‘lib, ular boshqa joyga ko‘chirilishi kerak. Muassasalardan biri qarordan norozi bo‘lib, uning qonuniyligini so‘ramoqda.",
+   "savollar": [
+    "Viloyat hokimi davlat ko‘chmas mulk obyektini buzib tashlash to‘g‘risida qaror qabul qilishga haqlimi va qanday shart bilan?",
+    "Murodning qarori qonuniymi?"
+   ],
+   "irac": {
+    "muammo": "Viloyat hokimi davlat ko‘chmas mulk obyektini vakolatli nazorat organining xulosasisiz buzib tashlash to‘g‘risida qaror qabul qila oladimi?",
+    "norma": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonunning 7-moddasi 2-qismiga ko‘ra viloyatlar va Toshkent shahar hokimlari Qurilish va uy-joy kommunal xo‘jaligi vazirligi huzuridagi Qurilish va uy-joy kommunal xo‘jaligi sohasida nazorat inspeksiyasining xulosasiga ko‘ra yaroqsiz deb topilgan davlat ko‘chmas mulk obyektlarini buzib tashlash to‘g‘risida qonunda belgilangan tartibda qarorlar qabul qilish huquqiga ega. 6-moddaga ko‘ra hokim hujjatlari o‘z vakolatlari doirasida qabul qilingandagina majburiy.",
+    "tahlil": "Viloyat hokimining bunday qaror qabul qilish vakolati bor, biroq u maxsus shart bilan bog‘langan: obyekt vakolatli inspeksiya xulosasiga ko‘ra yaroqsiz deb topilgan bo‘lishi kerak. Fabulada xulosa olinmagan, qarordagi «eskirgan» degan umumiy baho esa inspeksiya xulosasining o‘rnini bosa olmaydi. Binoda davlat muassasalari faoliyat yuritayotgani uning yaroqsizligi isbotlanmaganini ham ko‘rsatadi. Shunday qilib, qaror vakolat doirasidan, ya’ni qonun belgilagan shartdan tashqarida qabul qilingan.",
+    "xulosa": "Viloyat hokimi davlat ko‘chmas mulk obyektini faqat inspeksiya xulosasiga ko‘ra yaroqsiz deb topilgan taqdirda buzish to‘g‘risida qaror qabul qila oladi; Murodning qarori bu shartga rioya etilmagani uchun qonunga xilof va nizolanishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Vakolatning maxsus shart bilan bog‘liqligi masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "7-moddaning 2-qismi va «o‘z vakolatlari doirasida» mezoni ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Inspeksiya xulosasining yo‘qligi va umumiy bahoning yetarli emasligi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 7-modda 2-qism; Mahalliy davlat hokimiyati to‘g‘risidagi qonun 6-modda 7-qism"
+  },
+  {
+   "id": "mah1-03-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Surxondaryo viloyati Denov tumani hokimi 1 oy ichida 2 ta qaror qabul qildi. Birinchi qaror bilan fuqaro Qurbonov Elyorga qonunda belgilangan tartibda yakka tartibdagi uy-joy qurish uchun yer uchastkasi berildi va Elyorning bu uchastkaga huquqi vujudga keldi. Ikkinchi qaror bilan tumandagi har bir xonadonga obodonlashtirish uchun oyiga 200 ming so‘m miqdorida majburiy to‘lov belgilandi; bunday to‘lov qonunda nazarda tutilmagan. Viloyat hokimi har ikkala qarorni qonunchilikka zid deb hisoblab, ikkalasini ham o‘z qarori bilan bekor qildi. Elyor va tuman aholisidan Normatova Gulchehra viloyat hokimining qarorini nizolamoqda.",
+   "savollar": [
+    "Viloyat hokimi quyi turuvchi hokimning qarorlarini bekor qilishga haqlimi?",
+    "Har ikkala qarorni bekor qilish qanday baholanadi?",
+    "Elyorga berilgan uchastka bo‘yicha qaror noqonuniy bo‘lsa, uni qanday yo‘l bilan nizolash mumkin?"
+   ],
+   "dastlabki_xulosa": "Viloyat hokimi majburiy to‘lov belgilagan qarorni bekor qilishga haqli, ammo yer uchastkasiga huquq vujudga kelishiga asos bo‘lgan qarorni o‘z qarori bilan bekor qila olmaydi.",
+   "irac": {
+    "muammo": "Yuqori turuvchi hokim quyi hokimning qonunchilikka zid qarorlarini bekor qilish vakolatiga ega bo‘lsa, bu vakolat yer uchastkasiga huquq vujudga kelishiga asos bo‘lgan qarorlarga ham tatbiq etiladimi?",
+    "norma": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonunning 21-1-moddasiga ko‘ra hokim quyi turuvchi hokimlarning Konstitutsiya, qonunlar va yuqori organlar hujjatlariga zid qarorlarini bekor qiladi, bundan xususiy mulk huquqining, shuningdek yer uchastkasiga bo‘lgan huquqning yuzaga kelishi uchun asos bo‘lgan qarorlar mustasno. Konstitutsiyaning 21-moddasi 1-qismiga ko‘ra hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas. Qonunning 28-moddasiga ko‘ra hokim hujjatlari ustidan sud tartibida shikoyat qilinishi mumkin.",
+    "tahlil": "Ikkinchi qaror aholiga qonunda nazarda tutilmagan pul majburiyatini yuklaydi, demak u Konstitutsiyaga zid va istisno doirasiga kirmaydi; uni viloyat hokimi bekor qilishga haqli, Gulchehraning e’tirozi asossiz. Birinchi qaror asosida Elyorning yer uchastkasiga huquqi vujudga kelgan, bu esa qonunda to‘g‘ridan-to‘g‘ri istisno sifatida ko‘rsatilgan. Shu sababli qaror haqiqatan ham noqonuniy bo‘lgan taqdirda ham uni yuqori hokim bir tomonlama bekor qila olmaydi: vujudga kelgan huquq nizosi sud tartibida hal etiladi. Bu istisno shaxsning qo‘lga kiritgan mulkiy huquqlari barqarorligini himoya qiladi.",
+    "xulosa": "1) Viloyat hokimi quyi hokim qarorlarini qonunda belgilangan istisnolardan tashqari bekor qilishga haqli. 2) Majburiy to‘lov to‘g‘risidagi qarorni bekor qilish qonuniy, yer uchastkasi berish to‘g‘risidagi qarorni bekor qilish esa noqonuniy. 3) Birinchi qaror noqonuniy bo‘lsa, u sud tartibida nizolanishi kerak."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Ikki qaror bo‘yicha farqlangan dastlabki pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Bekor qilish vakolati va uning istisnosi masalasi aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "21-1-modda istisnosi, Konstitutsiyaning 21-moddasi va sudga shikoyat normasi ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Har bir qaror alohida tahlil qilinib, istisnoning maqsadi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 21-1-modda 1-qism; Mahalliy davlat hokimiyati to‘g‘risidagi qonun 28-modda; Konstitutsiya 21-modda 1-qism"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "Ijro etuvchi hokimiyat",
+   "tarif": "Hokimiyatlar bo‘linishi tizimida qonunni kundalik hayotda amalga oshiruvchi tarmoq: ruxsat beradi, ro‘yxatga oladi, nazorat qiladi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Markazsizlashtirish",
+   "tarif": "Qaror qabul qilish vakolatlarini markaziy organlardan hududiy bo‘g‘inlar, mahalliy hokimiyat yoki boshqa subyektlarga o‘tkazish; darslikda uning 3 shakli ajratiladi.",
+   "asos": ""
+  },
+  {
+   "atama": "Ichki reglament",
+   "tarif": "Ijro etuvchi hokimiyat organining ichki faoliyatini, ish tartibi va hujjat aylanishini tartibga soluvchi hujjat (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Bosh vazir kotibiyati",
+   "tarif": "Hukumat faoliyatini huquqiy, tashkiliy-texnik, axborot-tahliliy va protokol jihatdan ta’minlovchi Vazirlar Mahkamasi tarkibiy bo‘linmasi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 28-modda 2-qism"
+  },
+  {
+   "atama": "Ishonchsizlik votumi",
+   "tarif": "Bosh vazir va Qonunchilik palatasi o‘rtasidagi ziddiyat doimiy tus olgan holda palata tomonidan Bosh vazirga nisbatan bildiriladigan siyosiy-huquqiy javobgarlik chorasi.",
+   "asos": "Konstitutsiya 119-modda"
+  },
+  {
+   "atama": "Vazirlar Mahkamasining qarori",
+   "tarif": "Vazirlar Mahkamasining normativ-huquqiy tusdagi hujjati.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 37-modda 1-qism"
+  },
+  {
+   "atama": "Vazirlar Mahkamasining farmoyishi",
+   "tarif": "Vazirlar Mahkamasining tezkor va boshqa joriy masalalar bo‘yicha qabul qilinadigan hujjati.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 38-modda 1-qism"
+  },
+  {
+   "atama": "Hokimlik",
+   "tarif": "Boshqarmalar, bo‘limlar va boshqa bo‘linmalardan iborat bo‘lgan mahalliy ijro etuvchi hokimiyat organi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 22-modda 1-qism"
+  },
+  {
+   "atama": "Xalq deputatlari Kengashi",
+   "tarif": "Viloyat, tuman va shahardagi (tumanga bo‘ysunadigan shahardan tashqari) davlat hokimiyatining vakillik organi.",
+   "asos": "Konstitutsiya 120-modda 1-qism"
+  },
+  {
+   "atama": "Yagona elektron tizim",
+   "tarif": "Mahalliy davlat hokimiyati organlarining qarorlarini ishlab chiqish, kelishish va ro‘yxatdan o‘tkazish tizimi.",
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 6-modda 3-qism"
+  },
+  {
+   "atama": "Richtlinienkompetenz",
+   "tarif": "Germaniyada federal kanslerning siyosatning asosiy yo‘nalishlarini belgilash va ular uchun javob berish vakolati (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Kollegialprinzip",
+   "tarif": "Germaniyada federal vazirlar o‘rtasidagi kelishmovchiliklarni federal hukumat kollegial hal qilishi prinsipi (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Next Steps",
+   "tarif": "Buyuk Britaniyada vazirlik siyosat ishlab chiqishini va ijroiya agentliklar xizmat ko‘rsatishini ajratgan islohot (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Yangi davlat menejmenti",
+   "tarif": "Xususiy sektor boshqaruv uslublari, samaradorlik standartlari va natijaga yo‘naltirilgan nazoratni davlat sektoriga ko‘chirishni taklif qilgan konsepsiya (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "VM ning Oliy Majlisdagi Vakolatli vakili",
+   "tarif": "Hukumatning parlament palatalari bilan qonun ijodkorligi faoliyatidagi hamkorligini tashkil etuvchi va parlament nazoratida hukumat ishtirokiga ko‘maklashuvchi mansabdor shaxs.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 39-modda"
+  },
+  {
+   "atama": "Vazirlar Mahkamasining doimiy komissiyasi",
+   "tarif": "Vazirlar Mahkamasi tomonidan tuziladigan, vazifalari, funksiyalari va faoliyat tartibi hukumat tomonidan belgilanadigan organ.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 26-modda 1-qism"
+  },
+  {
+   "atama": "Qoraqalpog‘iston VK Doimiy vakolatxonasi",
+   "tarif": "Vazirlar Mahkamasi huzurida faoliyat yurituvchi Qoraqalpog‘iston Respublikasi Vazirlar Kengashining vakolatxonasi.",
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 43-modda"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-03-S1",
+   "vaziyat": "Xorazm viloyatining 2 qo‘shni tuman hokimligi umumiy chiqindi poligonini birgalikda qurish va undan foydalanish to‘g‘risida shartnoma tuzdi. Fuqaro Matyoqubov Shavkat «hokimliklar o‘zaro shartnoma tuza olmaydi, bu masalani faqat viloyat hal qiladi» deb shartnomani haqiqiy emas deb topishni so‘radi.",
+   "variantlar": [
+    "Talabni rad etish: hokimlar umumiy manfaatli tadbirlar uchun shartnoma tuzishga haqli",
+    "Talabni qanoatlantirish: tumanlar o‘rtasidagi munosabatlar viloyat qarori bilan belgilanadi",
+    "Talabni qanoatlantirish: hokimliklar o‘zaro munosabatni Kengash qarori bilan rasmiylashtiradi"
+   ],
+   "c": 0,
+   "izoh": "Qonun mahalliy hokimiyat organlariga umum manfaatni ifodalovchi tadbirlar o‘tkazish va faoliyatni uyg‘unlashtirish uchun boshqa hududlar organlari bilan shartnomalar asosida munosabat o‘rnatish huquqini beradi.",
+   "daraja": 1,
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 5-modda"
+  },
+  {
+   "id": "mah1-03-S2",
+   "vaziyat": "Xalq deputatlari tuman Kengashi tuzgan budjetdan tashqari jamg‘armaga tumandagi davlat maktabining budjet mablag‘laridan «ixtiyoriy badal» sifatida mablag‘ o‘tkazildi. Maktab direktori Qosimova Shahlo bu mablag‘ni qaytarishni talab qilmoqda; Kengash vakili «badal ixtiyoriy berilgan» deb e’tiroz bildirdi.",
+   "variantlar": [
+    "Talabni rad etish: ixtiyoriy badallar jamg‘armaga kiritilishi mumkin",
+    "Talabni qanoatlantirish: budjet tashkilotlarining badallari jamg‘armaga kiritilmaydi",
+    "Talabni rad etish: jamg‘arma mablag‘lari olib qo‘yilmaydi"
+   ],
+   "c": 1,
+   "izoh": "Budjetdan tashqari jamg‘armalar ixtiyoriy badal va xayriyalardan shakllanadi, ammo qonun budjet tashkilotlarining badallarini bu manbalar qatoridan istisno qilgan.",
+   "daraja": 2,
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 8-1-modda 1-qism"
+  },
+  {
+   "id": "mah1-03-S3",
+   "vaziyat": "Tuman hokimi o‘z qarori bilan mahalla fuqarolar yig‘ini raisi Hasanov Olimjonni «ish samarasizligi» sababli lavozimidan ozod qildi va o‘rniga hokimlik xodimini tayinladi. Olimjon hokim qarorini haqiqiy emas deb topishni so‘ramoqda.",
+   "variantlar": [
+    "Talabni rad etish: hokim hududdagi barcha rahbarlar faoliyatini nazorat qiladi",
+    "Talabni rad etish: mahalla raisi hokimlik tizimidagi mansabdor shaxs",
+    "Talabni qanoatlantirish: yig‘in raisini fuqarolar yig‘ini saylaydi"
+   ],
+   "c": 2,
+   "izoh": "Fuqarolarning o‘zini o‘zi boshqarish organlari davlat hokimiyati organlari tizimiga kirmaydi va o‘z raisini o‘zi saylaydi; hokim ularning faoliyatiga faqat ko‘maklashadi va uni yo‘naltirib turadi.",
+   "daraja": 2,
+   "asos": "Konstitutsiya 127-modda 1-qism, 2-qism; Mahalliy davlat hokimiyati to‘g‘risidagi qonun 4-modda 1-qism"
+  },
+  {
+   "id": "mah1-03-S4",
+   "vaziyat": "Tadbirkor Haydarov Javlon vazirlik tashkiliy bo‘ysunuvidagi davlat qo‘mitasining qarori ustidan shu vazirlikka ma’muriy shikoyat berdi. Vazirlik «qo‘mita alohida respublika organi, uning qarorlarini biz ko‘rmaymiz» deb shikoyatni ko‘rib chiqmadi. Qo‘mita alohida maqomga ega emas. Javlon vazirlikning harakatsizligini nizolamoqda.",
+   "variantlar": [
+    "Harakatsizlikni qonunga xilof deb topish: vazirlik qo‘mita uchun yuqori turuvchi organ",
+    "Talabni rad etish: qo‘mita Vazirlar Mahkamasiga bevosita bo‘ysunadi",
+    "Talabni rad etish: qo‘mita qarori ustidan faqat sudga shikoyat qilinadi"
+   ],
+   "c": 0,
+   "izoh": "Alohida maqomga ega bo‘lmagan qo‘mita vazirlikning tashkiliy bo‘ysunuvida faoliyat yuritadi, demak vazirlik unga nisbatan yuqori turuvchi organ hisoblanadi.",
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 4-modda 3-qism, 6-qism"
+  },
+  {
+   "id": "mah1-03-S5",
+   "vaziyat": "Shahar hokimining fuqarolar uchun majburiy qoidalar belgilagan normativ-huquqiy tusdagi qarori rasmiy e’lon qilinmagan, qarorning o‘zida esa kuchga kirish muddati ko‘rsatilmagan. Shu qaror asosida hokimlik bo‘limi Ibragimova Lola zimmasiga uyi oldidagi yo‘lakni o‘z hisobidan ta’mirlash majburiyatini yukladi. Lola bu talabni nizolamoqda.",
+   "variantlar": [
+    "Talabni rad etish: hokim qarori imzolangan kundan majburiy",
+    "Talabni rad etish: qaror hududdagi barcha fuqarolar uchun majburiy",
+    "Talabni qanoatlantirish: e’lon qilinmagan normativ qaror kuchga kirmagan"
+   ],
+   "c": 2,
+   "izoh": "Mahalliy hokimiyat organlarining normativ tusdagi hujjatlari, agar ularda kechroq muddat ko‘rsatilmagan bo‘lsa, rasmiy e’lon qilingan kundan kuchga kiradi; kuchga kirmagan hujjat majburiyat yuklashga asos bo‘la olmaydi.",
+   "daraja": 3,
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 6-modda 5-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-03-M1",
+   "topshiriq": "Vazirlar Mahkamasining vakolatini qonunda u kiritilgan soha bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Davlat qarzini boshqarish strategiyasini tasdiqlaydi",
+     "Budjet, moliya va soliq sohasi"
+    ],
+    [
+     "O‘zbekiston Respublikasining to‘lov balansini ishlab chiqadi",
+     "Investitsiyalar va tashqi iqtisodiy faoliyat sohasi"
+    ],
+    [
+     "Fuqaro muhofazasiga rahbarlikni amalga oshiradi",
+     "Jamoat tartibi, davlat xavfsizligi va mudofaa sohasi"
+    ],
+    [
+     "Davlat tilining har tomonlama rivojlantirilishini ta’minlaydi",
+     "Madaniy-gumanitar soha"
+    ],
+    [
+     "Orolbo‘yi mintaqasining ekologik tizimini tiklash choralarini ko‘radi",
+     "Ekologiya va atrof-muhitni muhofaza qilish sohasi"
+    ]
+   ],
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 11, 13, 15, 17, 19-moddalar"
+  },
+  {
+   "id": "mah1-03-M2",
+   "topshiriq": "Darslikdagi tasniflash mezonini u bo‘yicha ajratiladigan ijro etuvchi hokimiyat organlari turlari bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Faoliyat hududi",
+     "Respublika (markaziy) va mahalliy organlar"
+    ],
+    [
+     "Kompetensiya xususiyati",
+     "Umumiy, tarmoq va tarmoqlararo organlar"
+    ],
+    [
+     "Qaror qabul qilish tartibi",
+     "Yakkaboshchilik va kollegial organlar"
+    ],
+    [
+     "Asosiy vazifasi",
+     "Siyosat, muvofiqlashtirish, xizmat va nazorat organlari"
+    ],
+    [
+     "Bo‘ysunish tartibi",
+     "Vazirlik tizimidagi va alohida maqomli organlar"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-03-B1",
+   "matn": "Yuqori turuvchi davlat hokimiyati organlari o‘z vakolatlari doirasida qabul qilgan qarorlar quyi organlarning ___ uchun majburiydir.",
+   "javob": [
+    "ijrosi"
+   ],
+   "daraja": 1,
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 27-modda"
+  },
+  {
+   "id": "mah1-03-B2",
+   "matn": "Respublika ijro etuvchi hokimiyat organlari o‘zlari olib borayotgan davlat siyosatining sifatli va samarali amalga oshirilishi uchun ___ oldida javobgardir.",
+   "javob": [
+    "Vazirlar Mahkamasi"
+   ],
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 20-modda 2-qism"
+  },
+  {
+   "id": "mah1-03-B3",
+   "matn": "Bosh vazir o‘rinbosarlari o‘ziga ishonib topshirilgan faoliyat sohasida erishilgan natijalar uchun ___ javobgar bo‘ladi.",
+   "javob": [
+    "shaxsan"
+   ],
+   "daraja": 1,
+   "asos": "Vazirlar Mahkamasi to‘g‘risidagi Konstitutsiyaviy qonun 23-modda 2-qism"
+  },
+  {
+   "id": "mah1-03-B4",
+   "matn": "Markazlashtirish — qaror qabul qilish vakolatlarining ___ organlarda to‘planishi.",
+   "javob": [
+    "markaziy"
+   ],
+   "daraja": 1,
+   "asos": ""
+  },
+  {
+   "id": "mah1-03-B5",
+   "matn": "Mahalliy hokimiyat vakillik organlari va hokimlar O‘zbekiston Respublikasi Davlat ___ tasviri tushirilgan muhrga ega bo‘ladilar.",
+   "javob": [
+    "gerbi"
+   ],
+   "daraja": 1,
+   "asos": "Mahalliy davlat hokimiyati to‘g‘risidagi qonun 1-modda 4-qism"
+  }
+ ]
+}

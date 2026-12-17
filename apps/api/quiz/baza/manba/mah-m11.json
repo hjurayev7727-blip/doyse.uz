@@ -1,0 +1,1693 @@
+{
+ "fan": "Ma’muriy huquq 1",
+ "fan_kodi": "mah1",
+ "mavzu": "Ommaviy (davlat) xizmatlari: huquqiy tabiati, subyektlari va ko‘rsatish tartibi",
+ "mavzu_id": "m11",
+ "mavzu_id_izoh": "«Ma’muriy huquq 1» fan dasturining M11/S11 mavzusi va darslikning 11-bobiga mos. «Davlat xizmatlari to‘g‘risida»gi alohida qonun qabul qilinmagan (darslik ham tamoyillar yagona qonunda jamlanmaganini qayd etadi), shu sababli savollar «Elektron hukumat to‘g‘risida»gi Qonundagi ta’riflar, Ma’muriy tartib-taomillar to‘g‘risidagi qonun kafolatlari, PF-6269, PF-113-son Farmonlar va Vazirlar Mahkamasining 612-son qarori bilan tasdiqlangan yagona ma’muriy reglamentga tayanadi. Ma’muriy ish yuritish, ariza, muddat, shikoyat va reglament haqidagi a03, a05, a06, a09 savollari takrorlanmagan; raqamli transformatsiya (portal, sun’iy intellekt) chuqur tahlili keyingi mavzuga qoldirilgan.",
+ "dastur_mavzu_raqami": 11,
+ "manbalar": [
+  "«Elektron hukumat to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 09.12.2015, O‘RQ-395 (kuchga kirgan sana 11.06.2016), 3, 18, 21, 22, 23, 24-moddalar (amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan, o‘zbekcha matn mavjud emasligi sababli ruscha matn va darslikdagi o‘zbekcha iqtiboslar asosida): https://lex.uz/docs/2833855",
+  "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni, 08.01.2018, O‘RQ-457 (kuchga kirgan sana 10.01.2019), 9, 12, 13, 19, 54, 62-moddalar (amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-3492199",
+  "O‘zbekiston Respublikasi Prezidentining «Davlat xizmatlarini rivojlantirish va davlat boshqaruvining aholi bilan samarali hamkorligini yanada takomillashtirish chora-tadbirlari to‘g‘risida»gi Farmoni, 24.07.2021, PF-6269, 1, 3, 5, 7, 8, 9-bandlar (amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-5530487",
+  "O‘zbekiston Respublikasi Prezidentining 20.04.2022 yildagi PF-113-son Farmoni (davlat xizmatlari ko‘rsatish tizimini modernizatsiya qilishning 2022–2026-yillarga mo‘ljallangan Milliy strategiyasi bilan), 1, 4, 5, 6, 8, 9-bandlar, 1-ilova (lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-5971599",
+  "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori bilan tasdiqlangan Jismoniy va yuridik shaxslarga ma’lumotnomalar berish bo‘yicha davlat xizmatlarini ko‘rsatishning yagona ma’muriy reglamenti, 3–17, 91-bandlar, 1, 2, 5-ilovalar (amaldagi tahrir; lex.uz dan 2026-yil 17-dekabrda tekshirilgan): https://lex.uz/docs/-6671844",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 24.12.2019 yildagi 24-son qarori (ma’muriy sud ishlari bo‘yicha), 6-band — darslikdagi iqtibos asosida",
+  "O‘zbekiston Respublikasi Prezidentining 12.12.2017 yildagi PF-5278-son va 17.03.2022 yildagi PF-89-son Farmonlari — darslik bayoni asosida: https://lex.uz/docs/-3454462; https://lex.uz/docs/-5914998",
+  "Ma’muriy huquq darsligi (2-versiya), 11-bob: manba/darslik/mamuriy-darslik.txt",
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M11/S11"
+ ],
+ "savollar": [
+  {
+   "id": "mah1-11-01",
+   "tur": "test",
+   "q": "Darslikka ko‘ra O‘RQ-395 dagi «davlat xizmati» ta’rifining ikkinchi gapi qanday yondashuvni mustahkamlaydi?",
+   "o": [
+    "Funksional: ommaviy tabiatni yuklatilgan vakolat belgilaydi",
+    "Institutsional: ommaviy tabiatni tashkiliy shakl belgilaydi",
+    "Shartnomaviy: ommaviy tabiatni taraflar kelishuvi belgilaydi",
+    "Hududiy: ommaviy tabiatni xizmat ko‘rsatiladigan joy belgilaydi"
+   ],
+   "c": 0,
+   "e": "Ta’rifga ko‘ra qonunchilikda funksiya yuklatilgan boshqa tashkilotlar ham davlat xizmatini ko‘rsatishi mumkin, demak xizmatning ommaviyligi ko‘rsatuvchining shakliga emas, unga berilgan vakolatga bog‘liq.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-02",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlat xizmatining belgilaridan qaysi biri hal qiluvchi hisoblanadi?",
+   "o": [
+    "Ariza beruvchining so‘rovi asosida boshlanishi",
+    "Natijasining ariza beruvchi huquqiy holatini o‘zgartirishi",
+    "Davlat organining vazifasini bajarish doirasida ko‘rsatilishi",
+    "Belgilangan davlat boji yoki yig‘im evaziga ko‘rsatilishi"
+   ],
+   "c": 1,
+   "e": "Xizmat natijasi ko‘pincha litsenziya, ruxsatnoma yoki ro‘yxatdan o‘tkazish kabi ma’muriy hujjat bo‘lgani uchun unga ma’muriy tartib-taomillar kafolatlari tatbiq etiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-03",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlat xizmati ko‘rsatish munosabati nima sababdan ommaviy-huquqiy tabiatini yo‘qotmaydi?",
+   "o": [
+    "Xizmat shartlari, muddati va narxi taraflar shartnomasida kelishiladi",
+    "Xizmat davlat budjeti hisobidan to‘liq bepul ko‘rsatiladi",
+    "Xizmat shartlari, muddati va narxi normativ hujjatda belgilanadi",
+    "Xizmatni davlat fuqarolik xizmatchilarigina ko‘rsata oladi"
+   ],
+   "c": 2,
+   "e": "«Yangi davlat menejmenti» usullari qo‘llansa ham, xizmat munosabati kelishuvga emas, organ vakolati va normativ tartibga asoslanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-04",
+   "tur": "test",
+   "q": "Matnda shunday yozilgan: «Karimov Aziz 10 yildan beri davlat xizmatida, hozir vazirlikda bosh mutaxassis». Darslikka ko‘ra bu yerda «davlat xizmati» atamasi qaysi ma’noda qo‘llangan?",
+   "o": [
+    "Organning ariza beruvchiga ko‘rsatadigan xizmati ma’nosida",
+    "Davlat muassasasining pullik xizmati ma’nosida",
+    "Davlat buyurtmasi asosidagi xizmat ma’nosida",
+    "Fuqaroning davlat organidagi kasbiy faoliyati ma’nosida"
+   ],
+   "c": 3,
+   "e": "O‘zbek tilida bu atama ikki ma’noda ishlatiladi; matnda shaxsning lavozimdagi faoliyati haqida gap ketmoqda, bu davlat fuqarolik xizmatiga taalluqli.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-05",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ommaviy xizmat munosabati davlat fuqarolik xizmati munosabatidan qanday farqlanadi?",
+   "o": [
+    "Birinchisi tashqi munosabat, ikkinchisi ichki xizmat munosabati",
+    "Birinchisi ichki tashkiliy munosabat, ikkinchisi tashqi xizmat munosabati",
+    "Ikkalasi ham organlararo gorizontal munosabat hisoblanadi",
+    "Birinchisi xususiy, ikkinchisi ommaviy huquq munosabati"
+   ],
+   "c": 0,
+   "e": "Ommaviy xizmatda ma’muriy organ xususiy shaxs bilan munosabatga kirishadi, fuqarolik xizmatida esa davlat va uning xizmatchisi o‘rtasidagi munosabat yuzaga keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-06",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlatning buyruq beruvchi subyektdan xizmat ko‘rsatuvchi subyektga siljishi qaysi boshqaruv konsepsiyasi bilan bog‘liq?",
+   "o": [
+    "«Politsiya davlati» konsepsiyasi",
+    "«Yangi davlat menejmenti» konsepsiyasi",
+    "«Tungi qorovul davlat» liberal konsepsiyasi",
+    "«Hokimiyatlar birligi» konsepsiyasi"
+   ],
+   "c": 1,
+   "e": "XX asr oxiridagi islohotlar xususiy sektor boshqaruv uslublari, samaradorlik standartlari va natijaga yo‘naltirilgan nazoratni davlat sektoriga ko‘chirishni taklif qilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-07",
+   "tur": "test",
+   "q": "Murodov Bahodir tuman adliya bo‘limiga ro‘yxatdan o‘tkazish uchun qonunda talab qilingan barcha hujjatlarni to‘liq topshirdi. Bo‘lim «bizda ixtiyor bor» deb ro‘yxatga olishni paysalga solmoqda. Darslikka ko‘ra bunday xizmatda organning ixtiyoriyligi qanday?",
+   "o": [
+    "Keng: organ shartlarni baholab, rad etishga haqli",
+    "Cheklanmagan: organ maqsadga muvofiqlikni o‘zi to‘liq hal qiladi",
+    "Minimal: hujjatlar to‘liq bo‘lsa, ro‘yxatga olish majburiy",
+    "O‘rtacha: organ qo‘shimcha hujjatlarni o‘zi tanlab so‘ray oladi"
+   ],
+   "c": 2,
+   "e": "Ruxsat beruvchi xizmatlardan farqli ravishda ro‘yxatga oluvchi xizmatda qonundagi hujjatlar to‘liq taqdim etilsa, organ natijani berishga majbur.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-08",
+   "tur": "test",
+   "q": "Darslikdagi tasnifga ko‘ra «so‘rovga ko‘ra» va «proaktiv» xizmatlar qaysi mezon bo‘yicha ajratiladi?",
+   "o": [
+    "Ko‘rsatish shakli bo‘yicha",
+    "Xizmat tarkibi bo‘yicha",
+    "Huquqiy natijasi bo‘yicha",
+    "Boshlanish asosi bo‘yicha"
+   ],
+   "c": 3,
+   "e": "Bu mezon protsedura kimning tashabbusi bilan boshlanishini ko‘rsatadi: ariza beruvchining yoki davlat organining.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-09",
+   "tur": "test",
+   "q": "Ishmatova Zilola davlat xizmatlari markazida bitta so‘rovnoma to‘ldirib, ham ruhiy kasalliklar, ham narkologiya dispanseri hisobida turmasligi haqida ma’lumotnoma oldi va to‘lovni bir yo‘la to‘ladi. Bu qanday xizmat?",
+   "o": [
+    "Kompozit xizmat",
+    "Proaktiv xizmat",
+    "Eksterritorial xizmat",
+    "Tezlashtirilgan xizmat"
+   ],
+   "c": 0,
+   "e": "Bir murojaat doirasida o‘zaro bog‘liq bir nechta xizmat ko‘rsatiladi, to‘lovlar esa har bir ma’lumotnoma pasportidagi tartibda taqsimlanadi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilovaga 2-ilova, 7-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-10",
+   "tur": "test",
+   "q": "Davlat muassasasi ishga qabul qilishda Ergashev Bekzoddan oliy ma’lumot to‘g‘risidagi diplom ma’lumotlarini tasdiqlovchi ma’lumotnoma olib kelishni talab qildi. Farmonga ko‘ra qanday yo‘l tutilishi kerak?",
+   "o": [
+    "Bekzod ma’lumotnomani ta’lim muassasasidan olib keladi",
+    "Muassasa ma’lumotni idoralararo platforma orqali o‘zi oladi",
+    "Bekzod diplom nusxasini notarial idorada tasdiqlatib topshiradi",
+    "Bekzod ma’lumotnomani davlat xizmatlari markazidan oladi"
+   ],
+   "c": 1,
+   "e": "Diplom ma’lumotlari aholidan talab qilinishi bekor qilingan hujjatlar qatorida; ularni davlat organlari va tashkilotlari «Elektron hukumat» tizimi idoralararo integratsiyalashuv platformasidan mustaqil so‘rab oladi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 5-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-11",
+   "tur": "test",
+   "q": "PF-6269-son Farmonga ko‘ra Farmonda sanalgan hujjat va ma’lumotlarni davlat organlari tomonidan aholidan talab qilinishi qanday baholanadi?",
+   "o": [
+    "Mansabdor shaxs vakolati doirasidagi qonuniy harakat",
+    "Axloq qoidalarini buzish, lekin huquqbuzarlik emas",
+    "Davlat xizmatlari sohasidagi qonunchilik talablarini buzish",
+    "Arizachining yozma roziligi bo‘lsa yo‘l qo‘yiladigan qonuniy holat"
+   ],
+   "c": 2,
+   "e": "Bunday talab aniq qonunbuzarlik deb belgilangan, vazirlik va idoralar rahbarlariga esa ma’lumotlarni o‘z vaqtida berish uchun shaxsiy javobgarlik yuklangan.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 5-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-12",
+   "tur": "test",
+   "q": "Toshmatova Nilufar davlat xizmatlari markazi orqali xizmat uchun yig‘im to‘ladi. Xizmat qonunchilikda belgilangan muddatdan 5 ish kuni kechikib ko‘rsatildi. Nilufar murojaat qilsa, to‘lov qanday qaytariladi?",
+   "o": [
+    "100 foizi 1 ish kunida qaytariladi",
+    "25 foizi 10 ish kunida qaytariladi",
+    "50 foizi sud qarori bilan qaytariladi",
+    "50 foizi 1 ish kunida qaytariladi"
+   ],
+   "c": 3,
+   "e": "Muddat belgilangan chegaradan ortiq buzilganda ariza beruvchining murojaatiga asosan davlat boji, yig‘im va boshqa to‘lovlarning yarmi qaytariladi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «b» kichik bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-13",
+   "tur": "test",
+   "q": "Xizmat belgilangan muddatdan 2 ish kuni kechikib ko‘rsatildi. Arizachi Sobirov Ulug‘bek to‘langan yig‘imning bir qismini qaytarishni talab qilmoqda. Farmonga ko‘ra talab asoslimi?",
+   "o": [
+    "Yo‘q: qaytarish 3 ish kunidan ortiq kechikishda qo‘llanadi",
+    "Ha: kechikish muddatidan qat’i nazar to‘lov qismi qaytariladi",
+    "Ha: 1 ish kunidan ortiq kechikish qaytarish uchun yetarli",
+    "Yo‘q: qaytarish 10 ish kunidan ortiq kechikishda qo‘llanadi"
+   ],
+   "c": 0,
+   "e": "To‘lovni qaytarish mexanizmi kechikish belgilangan chegaradan oshgandagina ishga tushadi; 2 ish kunlik kechikish bu chegaraga yetmaydi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «b» kichik bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-14",
+   "tur": "test",
+   "q": "PF-6269-son Farmonga ko‘ra kechiktirilgan xizmat uchun ariza beruvchiga to‘lov qaysi mablag‘lar hisobidan qaytariladi?",
+   "o": [
+    "Kechiktirgan mansabdor shaxsning shaxsiy mablag‘lari",
+    "Adliya vazirligining Davlat xizmatlarini rivojlantirish jamg‘armasi",
+    "Respublika budjetining zaxira jamg‘armasi mablag‘lari",
+    "Davlat xizmatlari markazi va vakolatli organning ish haqi fondi mablag‘lari"
+   ],
+   "c": 1,
+   "e": "Qaytarilgan summa keyinchalik xizmatni kechiktirgan davlat organi yoki tashkilotining budjetdan tashqari va boshqa mablag‘laridan so‘zsiz tartibda undirib olinadi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «b» kichik bandi",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-15",
+   "tur": "test",
+   "q": "Xizmat 6 ish kuni kechikkani uchun Aliyev Sanjarga to‘lovning bir qismi qaytarildi. Kechikish tufayli u muhim shartnomadan mahrum bo‘lib, zarar ko‘rdi. Darslikka ko‘ra Sanjar yana nima qila oladi?",
+   "o": [
+    "To‘lov qaytarilgani sababli boshqa talab qo‘ya olmaydi",
+    "Qolgan to‘lov qismini qaytarishni talab qilish bilan cheklanadi",
+    "Sudga murojaat qilib, zararni qoplashni talab qila oladi",
+    "Ichki tekshiruv o‘tkazishni so‘rash bilan cheklanadi"
+   ],
+   "c": 2,
+   "e": "To‘lovning bir qismini qaytarish shikoyat qilish va yetkazilgan zararni qoplash huquqini istisno qilmaydi; zarar Konstitutsiyaga ko‘ra qoplanishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-16",
+   "tur": "test",
+   "q": "Xizmat pasportida 2 ish kuni muddat belgilangan. Organ 9 ish kunidan keyin ham hech qanday qaror qabul qilmadi. Usmonova Kamola ma’muriy sudga murojaat qilmoqchi. Darslikka ko‘ra u nimani nizolaydi?",
+   "o": [
+    "Organning rad etish qarorini",
+    "Markazning protsessual hujjatini",
+    "Xizmat pasportining qonuniyligini",
+    "Organning harakatsizligini"
+   ],
+   "c": 3,
+   "e": "Oliy sud Plenumining tushuntirishiga ko‘ra reglament bilan yuklatilgan majburiyatni bajarmaslik sudda nizolashiladi; qaror bo‘lmasa ham ariza beruvchi himoyasiz qolmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-17",
+   "tur": "test",
+   "q": "Qurbonov Dilshod ruxsatnoma so‘rab arizani davlat xizmatlari markazi orqali topshirdi; tuman qurilish bo‘limi uni asossiz rad etdi. Darslikka ko‘ra rad etishning qonuniyligi uchun kim javob beradi?",
+   "o": [
+    "Qarorni mazmunan qabul qilgan qurilish bo‘limi",
+    "Arizani qabul qilgan davlat xizmatlari markazi",
+    "Markaz va bo‘lim teng ulushda birgalikda",
+    "Markazlar faoliyatini muvofiqlashtiruvchi vazirlik"
+   ],
+   "c": 0,
+   "e": "Xizmat mazmunan kimning vakolatiga kirsa, o‘sha organ ma’muriy hujjat qabul qiladi va uning qonuniyligi uchun javob beradi; markaz esa arizani qabul qilib, natijani beradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-18",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlat xizmati munosabatida vositachi (front-ofis) vazifasini kimlar bajaradi?",
+   "o": [
+    "Xizmat bo‘yicha vakolatli vazirlik va hokimlik",
+    "Davlat xizmatlari markazi va yagona interaktiv portal",
+    "Ma’muriy sud va yuqori turuvchi organ",
+    "Adliya vazirligi va prokuratura organlari"
+   ],
+   "c": 1,
+   "e": "Vositachilar arizani qabul qiladi va natijani beradi, lekin xizmat bo‘yicha qaror qabul qilmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-19",
+   "tur": "test",
+   "q": "Darslikka ko‘ra xizmat ko‘rsatishda arizani qabul qiluvchi va qaror qabul qiluvchi bo‘g‘inlarning ajratilishi nima uchun korrupsiya xavfini kamaytiradi?",
+   "o": [
+    "Ariza beruvchi xizmat uchun yig‘im yoki boshqa to‘lov to‘lamaydi",
+    "Har bir qarorni ikki mansabdor shaxs birgalikda imzolaydi",
+    "Qaror qabul qiluvchi xodim ariza beruvchi bilan uchrashmaydi",
+    "Qarorlarni sun’iy intellekt tizimi avtomatik qabul qiladi"
+   ],
+   "c": 2,
+   "e": "Bevosita aloqa bo‘lmagani sababli xodim va ariza beruvchi o‘rtasida norasmiy kelishuv imkoniyati kamayadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-20",
+   "tur": "test",
+   "q": "Yagona ma’muriy reglamentga ko‘ra davlat xizmatlari markazi va vakolatli organ o‘rtasidagi axborot almashinuvi qanday amalga oshiriladi?",
+   "o": [
+    "ERIsiz idoralararo elektron pochta orqali",
+    "Qog‘oz hujjatlarni kuryer orqali yuborish yo‘li bilan",
+    "Ariza beruvchining hujjatlarni o‘zi olib borishi orqali",
+    "ERI qo‘llangan idoralararo elektron bog‘lanish orqali"
+   ],
+   "c": 3,
+   "e": "Elektron raqamli imzoni qo‘llash majburiy, axborot almashinuvi esa idoralararo elektron o‘zaro bog‘lanishdan boshqa yo‘l bilan amalga oshirilmaydi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 3-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-21",
+   "tur": "test",
+   "q": "Tuman markazida ma’lumotnoma berishni rad etish holatlari ko‘paygani aniqlandi. Yagona ma’muriy reglamentga ko‘ra reglament talablari bajarilishi ustidan doimiy nazorat va monitoringni kim olib boradi?",
+   "o": [
+    "Adliya vazirligi, uning hududiy boshqarmalari va markazlar",
+    "Prokuratura organlari va Inson huquqlari bo‘yicha vakil",
+    "Raqamli texnologiyalar vazirligi va tuman hokimliklari",
+    "Vazirlar Mahkamasi va Hisob palatasining hududiy bo‘linmalari"
+   ],
+   "c": 0,
+   "e": "Nazorat davlat xizmatlari ko‘rsatilishi davomida, shu jumladan yagona portal orqali doimiy olib boriladi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 17-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-22",
+   "tur": "test",
+   "q": "Hamidova Sevinch arizani yagona portal orqali shanba kuni soat 22:00 da yubordi. Yagona ma’muriy reglamentga ko‘ra ariza vakolatli organga qachon tushgan hisoblanadi?",
+   "o": [
+    "Yuborilgan kunning o‘zida, ya’ni shanba",
+    "Kalendar bo‘yicha navbatdagi ish kuni",
+    "Yuborilgandan keyin 3 ish kuni o‘tgach",
+    "Organ xodimi arizani ochib ko‘rgan kuni"
+   ],
+   "c": 1,
+   "e": "Portal orqali arizalar har kuni yuborilishi mumkin, ammo ish vaqtidan keyin yoki dam olish kunida tushganlari keyingi ish kuni qabul qilingan deb hisoblanadi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 4-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-23",
+   "tur": "test",
+   "q": "Keksa fuqaro Jo‘rayev Ravshan ma’lumotnoma olish uchun davlat xizmatlari markaziga shaxsan keldi. Yagona ma’muriy reglamentga ko‘ra so‘rovnomani elektron shaklda kim to‘ldiradi?",
+   "o": [
+    "Ravshanning o‘zi markazdagi kompyuterda",
+    "Vakolatli organ xodimi telefon orqali",
+    "Markaz xodimi Ravshanning nomidan",
+    "Ravshanning qarindoshi ishonchnoma bilan"
+   ],
+   "c": 2,
+   "e": "Shaxsan murojaat qilinganda so‘rovnomani markaz xodimi to‘ldiradi, portal orqali murojaatda esa ariza beruvchi uni mustaqil to‘ldiradi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 5-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-24",
+   "tur": "test",
+   "q": "Xizmat pasportida ko‘rsatilmagan bo‘lsa-da, vakolatli organ Sultonov Akmaldan ma’lumotnoma uchun ish joyidan tavsifnoma talab qildi. Bu talab qanday baholanadi?",
+   "o": [
+    "Qonuniy: organ ishni to‘g‘ri hal etish uchun so‘rashi mumkin",
+    "Qonuniy: organ rahbarining yozma roziligi bilan so‘rash mumkin",
+    "Noqonuniy: tavsifnomani ish beruvchi o‘zi yuborishi kerak",
+    "Noqonuniy: pasportda ko‘rsatilmagan hujjat talab qilinmaydi"
+   ],
+   "c": 3,
+   "e": "Talab qilinadigan ma’lumot va hujjatlar ro‘yxati pasportda yopiq belgilangan, undan tashqari talab taqiqlangan.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 7-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-25",
+   "tur": "test",
+   "q": "Vakolatli organ Ahmedova Malikaning so‘rovnomasini «siz shu ma’lumotnomani o‘tgan oy ham olgansiz» degan asos bilan rad etdi. Malika reglamentdagi barcha talablarni bajargan. Rad etish qanday baholanadi?",
+   "o": [
+    "Noqonuniy: rad etish asoslari reglamentda yopiq belgilangan",
+    "Qonuniy: takroriy ma’lumotnoma berish reglamentda taqiqlangan",
+    "Qonuniy: organ rad etish asosini o‘z ixtiyoriga ko‘ra belgilaydi",
+    "Noqonuniy: rad etish sud qarori bilan amalga oshirilishi kerak"
+   ],
+   "c": 0,
+   "e": "Rad etish uchun aniq asoslar sanalgan va boshqa asoslar bo‘yicha rad etish taqiqlangan; takroriy murojaat ular qatorida yo‘q.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 10-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-26",
+   "tur": "test",
+   "q": "Yagona ma’muriy reglamentga ko‘ra qaysi holat ma’lumotnoma berish xizmatini rad etish uchun asos bo‘ladi?",
+   "o": [
+    "Ariza ish vaqtidan keyin yuborilgani",
+    "So‘rovnomada noto‘g‘ri ma’lumot ko‘rsatilgani",
+    "Arizachi boshqa tumanda ro‘yxatda turgani",
+    "Arizachi natijani pochta orqali olishni so‘ragani"
+   ],
+   "c": 1,
+   "e": "Rad etish uchun noto‘g‘ri ma’lumot ko‘rsatish va yig‘imni to‘lamaslik asos bo‘ladi; qolgan holatlar xizmatni rad etishga imkon bermaydi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 10-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-27",
+   "tur": "test",
+   "q": "Davlat xizmatlari markazida yig‘im to‘lab, so‘rovnoma bergan Islomov Nodir ertasi kuni xizmatdan voz kechdi. Yagona ma’muriy reglamentga ko‘ra qanday oqibat yuzaga keladi?",
+   "o": [
+    "So‘rovnoma ko‘rilmay qoldiriladi, yig‘im to‘liq qaytariladi",
+    "So‘rovnoma baribir ko‘rib chiqilib, natija beriladi",
+    "So‘rovnoma ko‘rilmay qoldiriladi, yig‘im qaytarilmaydi",
+    "Voz kechish vakolatli organ roziligi bilan qabul qilinadi"
+   ],
+   "c": 2,
+   "e": "Voz kechish ariza beruvchining huquqi, ammo bu holda to‘langan summa unga qaytarilmaydi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 11-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-28",
+   "tur": "test",
+   "q": "Vakolatli organ Xolmatova Dilfuza taqdim etgan hujjatlarda kamchilik aniqladi va unga ularni bartaraf etish uchun muddat berdi. Yagona ma’muriy reglamentga ko‘ra xizmatni to‘xtatib turish haqidagi xabar Dilfuzaga qachon yuborilishi kerak?",
+   "o": [
+    "2 ish kuni ichida",
+    "3 ish kuni ichida",
+    "10 ish kuni ichida",
+    "1 ish kuni ichida"
+   ],
+   "c": 3,
+   "e": "Xabar kamchiliklar to‘liq ko‘rsatilgan holda tezkor yuboriladi, chunki shu davrda xizmat ko‘rsatish muddati o‘tishi to‘xtab turadi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-29",
+   "tur": "test",
+   "q": "Abdurazzoqov Jasur kamchiliklarni bartaraf etib, hujjatlarni vakolatli organga qayta taqdim etdi. Organ qayta ko‘rib chiqish uchun yana yig‘im to‘lashni talab qildi. Talab qanday baholanadi?",
+   "o": [
+    "Noqonuniy: qayta taqdim etilgan hujjatlar uchun to‘lov olinmaydi",
+    "Qonuniy: har bir ko‘rib chiqish uchun yig‘im har safar alohida to‘lanadi",
+    "Qonuniy: qayta ko‘rib chiqishda yig‘imning yarmi undiriladi",
+    "Noqonuniy: yig‘im Adliya vazirligi hisobiga undirilishi kerak"
+   ],
+   "c": 0,
+   "e": "Kamchiliklar bartaraf etilib qayta topshirilgan hujjatlarni ko‘rib chiqish dastlabki murojaat doirasida amalga oshiriladi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-30",
+   "tur": "test",
+   "q": "Vakolatli organ bergan ma’lumotnomada Rasulov Shohruhning tug‘ilgan sanasi xato yozilgan. Yagona ma’muriy reglamentga ko‘ra Shohruh qanday yo‘l tutishi mumkin?",
+   "o": [
+    "30 kun ichida yig‘imning yarmini to‘lab murojaat qiladi",
+    "15 kun ichida yig‘im to‘lamasdan qayta murojaat qiladi",
+    "Ma’lumotnomani tuzatish uchun ma’muriy sudga murojaat qiladi",
+    "Yangi yig‘im to‘lab, umumiy tartibda qayta murojaat qiladi"
+   ],
+   "c": 1,
+   "e": "Xato organ tomonidan yo‘l qo‘yilgani sababli ariza beruvchi qayta murojaat uchun qo‘shimcha to‘lov qilmaydi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 15-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-31",
+   "tur": "test",
+   "q": "Markazga shaxsan kelgan Ergasheva Mohira tayyor ma’lumotnomani qog‘oz shaklda, markaz muhri bilan berishni so‘radi. Yagona ma’muriy reglamentga ko‘ra markaz qanday yo‘l tutadi?",
+   "o": [
+    "Elektron shaklda beradi, muhr qo‘yishni rad etadi",
+    "Qog‘ozda beradi, lekin muhr qo‘yishni rad etadi",
+    "Qog‘ozda berib, muhr va mas’ul xodim imzosini qo‘yadi",
+    "Qog‘oz nusxa olish uchun Mohirani vakolatli organga yo‘naltiradi"
+   ],
+   "c": 2,
+   "e": "Shaxsan murojaat qilinganda markaz ma’lumotnomani ariza beruvchining tanloviga ko‘ra elektron yoki qog‘oz shaklda beradi, talabga ko‘ra muhr bosadi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 14-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-32",
+   "tur": "test",
+   "q": "Po‘latov Sherzod so‘rovnomada natijani olib ketishga mas’ul shaxs sifatida ukasini ko‘rsatdi. Ukasi markazga kelganda xodim notarial ishonchnoma talab qildi. Bu talab qanday baholanadi?",
+   "o": [
+    "Asosli: natija ishonchnoma bilangina uchinchi shaxsga beriladi",
+    "Asosli: natija ariza beruvchining o‘ziga topshirilishi shart",
+    "Asossiz: natija yaqin qarindoshga qarindoshlik hujjati bilan ham beriladi",
+    "Asossiz: so‘rovnomada ko‘rsatilgan shaxsdan ishonchnoma so‘ralmaydi"
+   ],
+   "c": 3,
+   "e": "2025-yilda kiritilgan qoida natijani olish uchun mas’ul shaxs oldindan ko‘rsatilgan bo‘lsa, unga topshirishni soddalashtiradi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 14-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-33",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy reglament qanday ikki vazifani bajaradi?",
+   "o": [
+    "Organ ixtiyorini cheklaydi va xizmatni oldindan ma’lum qiladi",
+    "Organ vakolatini kengaytiradi va xizmat narxini erkin belgilaydi",
+    "Sud nazoratini almashtiradi va shikoyat qilishni istisno qiladi",
+    "Xizmatni xususiylashtiradi va bozor raqobatini ta’minlaydi"
+   ],
+   "c": 0,
+   "e": "Xizmat tartibi, muddatlari, zarur hujjatlar va ishtirokchilar harakatlari ketma-ketligi oldindan belgilanib, ariza beruvchi uchun aniqlik yaratiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-34",
+   "tur": "test",
+   "q": "Darslikka ko‘ra tadbirkorlarga «yagona darcha» bo‘yicha xizmat ko‘rsatuvchi markazlar qaysi hujjat bilan tuman (shahar) davlat xizmatlari markazlariga aylantirilgan?",
+   "o": [
+    "PF-89-son Farmon (17.03.2022)",
+    "PF-5278-son Farmon (12.12.2017)",
+    "PF-113-son Farmon (20.04.2022)",
+    "PF-6269-son Prezident Farmoni (24.07.2021)"
+   ],
+   "c": 1,
+   "e": "Shu hujjat bilan xizmatlar tadbirkorlardan tashqari jismoniy shaxslarga ham kengaytirilgan; keyinchalik uning bir qator bandlari kuchini yo‘qotgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-35",
+   "tur": "test",
+   "q": "Darslikka ko‘ra 2022-yil 17-martdagi PF-89-son Farmon bilan Davlat xizmatlari agentligi tizimiga nisbatan qanday o‘zgarish qilindi?",
+   "o": [
+    "Vazirlar Mahkamasiga bevosita bo‘ysundirildi",
+    "Raqamli texnologiyalar vazirligiga qo‘shildi",
+    "Adliya vazirligi tarkibiga o‘tkazildi",
+    "Mustaqil davlat qo‘mitasi sifatida tuzildi"
+   ],
+   "c": 2,
+   "e": "Agentlik tizimi adliya organlari tarkibiga kiritilgani sababli to‘lovni qaytarish mablag‘lari ham shu vazirlik jamg‘armasidan to‘lanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-36",
+   "tur": "test",
+   "q": "Darslikka ko‘ra 2024-yil 24-maydagi PF-80-son Farmon davlat xizmatlari markazlarida nimani tashkil etishni nazarda tutdi?",
+   "o": [
+    "Ma’muriy sud qabulxonalarini",
+    "Notarial idoralar filiallarini",
+    "Prokuratura qabulxonalarini",
+    "Huquqiy maslahat byurolarini"
+   ],
+   "c": 3,
+   "e": "Shu hujjat bilan biometrik va mobil identifikatsiya hamda kompozit xizmatlarni kengaytirish ham nazarda tutilgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-37",
+   "tur": "test",
+   "q": "Hokimlik bir xizmat bo‘yicha arizalarni faqat portal orqali qabul qilishni joriy etdi, qonunda bunday talab yo‘q. 75 yoshli Tursunova Oydin internetdan foydalana olmaydi. Darslikka ko‘ra bu yondashuv qanday baholanadi?",
+   "o": [
+    "Teng foydalanish prinsipiga zid: onlayn kanal majburiyat emas",
+    "Qonuniy: raqamlashtirish arizachilar uchun umumiy majburiyatdir",
+    "Qonuniy: keksalar portaldan vakil orqali foydalanishi shart",
+    "«Bir darcha» prinsipiga zid: hujjatlarni organ o‘zi oladi"
+   ],
+   "c": 0,
+   "e": "Elektron kanal ariza beruvchining huquqi bo‘lishi kerak; markazlar an’anaviy kanalni saqlab qolish kafolati vazifasini ham bajaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-38",
+   "tur": "test",
+   "q": "Darslikka ko‘ra elektron xizmatlarga o‘tishda yuzaga keladigan raqamli tengsizlik muammosini yumshatishda davlat xizmatlari markazlari qanday rol o‘ynaydi?",
+   "o": [
+    "Elektron arizalarni mazmunan ko‘rib chiqib, qaror chiqaradi",
+    "An’anaviy kanalni saqlaydi va onlayn xizmatga ko‘maklashadi",
+    "Internetsiz fuqarolarni xizmatdan vaqtincha chetlashtiradi",
+    "Onlayn arizalar uchun qo‘shimcha yig‘im undirib, navbat tuzadi"
+   ],
+   "c": 1,
+   "e": "Markazlar raqamli savodxonligi yetarli bo‘lmagan fuqarolarga yordam beradi va arizalarni an’anaviy tartibda ham qabul qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-39",
+   "tur": "test",
+   "q": "Davlat xizmatlari ko‘rsatish tizimini modernizatsiya qilishning 2022–2026-yillarga mo‘ljallangan Milliy strategiyasiga ko‘ra qaysi biri uning tamoyillari qatoriga kirmaydi?",
+   "o": [
+    "Kam xarajat bilan yuqori ijtimoiy qiymat yaratish",
+    "Davlat xizmatlarini innovatsion rivojlantirish",
+    "Barcha davlat xizmatlarini bepul ko‘rsatish",
+    "Huquqiy aniqlik va xavfsizlikni ta’minlash"
+   ],
+   "c": 2,
+   "e": "Strategiya xizmatlarni bepul qilishni emas, foydalanuvchiga qulaylik, samaradorlik va qonuniylik kafolatlarini asos qilib oladi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-ilova",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-40",
+   "tur": "test",
+   "q": "Mirzayev Asilbek ERI olmagan, ammo Mobil-ID tizimi orqali identifikatsiyadan o‘tgan. PF-113-son Farmonga ko‘ra u qaysi xizmatlardan ERIsiz foydalana olmaydi?",
+   "o": [
+    "Litsenziyalash xizmatlaridan",
+    "Ma’lumotnoma berish xizmatlaridan",
+    "Ijtimoiy ta’minot xizmatlaridan",
+    "Moliyaviy davlat xizmatlaridan"
+   ],
+   "c": 3,
+   "e": "Mobil-ID foydalanuvchilariga elektron raqamli imzosiz barcha davlat xizmatlaridan foydalanish imkoni berilgan, bundan bir guruh xizmatlar mustasno.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-41",
+   "tur": "test",
+   "q": "PF-113-son Farmonga ko‘ra fuqaro Mobil-ID tizimida identifikatsiyadan qayerda o‘tishi mumkin?",
+   "o": [
+    "Markazda, notarial idorada yoki portal mobil ilovasida",
+    "Migratsiya bo‘linmasida yoki ichki ishlar bo‘limida",
+    "Tijorat banki filialida yoki mobil aloqa operatori ofisida",
+    "Mahalla fuqarolar yig‘inida yoki tuman hokimligida"
+   ],
+   "c": 0,
+   "e": "Identifikatsiya joyini fuqaro o‘z xohishiga ko‘ra tanlaydi; ilovada masofadan biometrik identifikatsiya yoki ID-kartadagi ERI qo‘llanadi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-42",
+   "tur": "test",
+   "q": "Xudoyberdiyeva Sabina telefon raqamini yagona portaldagi shaxsiy kabinetiga portalning mobil ilovasi orqali Face-ID usulida bog‘lamoqchi. PF-113-son Farmonga ko‘ra bu qanday amalga oshiriladi?",
+   "o": [
+    "BHMning 2 foizi to‘lanadi",
+    "Bepul amalga oshiriladi",
+    "BHMning 10 foizi to‘lanadi",
+    "BHMning 1 baravari to‘lanadi"
+   ],
+   "c": 1,
+   "e": "Ilova orqali bog‘lash fuqarolarni masofaviy identifikatsiyadan foydalanishga rag‘batlantirish uchun to‘lovsiz qilingan.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-43",
+   "tur": "test",
+   "q": "Markazda o‘ziga o‘zi xizmat ko‘rsatuvchi joylar tashkil etilgan, ammo hech bir operator mustaqil foydalanmoqchi bo‘lganlarga yordam bermayapti. Farmonga ko‘ra qaysi talab buzilgan?",
+   "o": [
+    "Har bir kompyuterga 1 operator biriktirilishi",
+    "Kamida 3 operator navbatchilik qilib turishi",
+    "Kamida 1 operator bevosita yordamga jalb etilishi",
+    "Markazdagi operatorlar navbatma-navbat yordam berib turishi"
+   ],
+   "c": 2,
+   "e": "O‘ziga o‘zi xizmat ko‘rsatish joylari elektron xizmatlardan mustaqil foydalanish ko‘nikmasini oshirish uchun mo‘ljallangan, shu sababli ularda yordamchi operator bo‘lishi lozim.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 9-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-44",
+   "tur": "test",
+   "q": "Gaz ta’minoti bo‘yicha davlat xizmatini ko‘rsatish yuklatilgan aksiyadorlik jamiyati xodimi Haydarov Farrux xizmat ko‘rsatish tartibini buzdi. U «men davlat xizmatchisi emasman» deb javobgarlikni rad etmoqda. PF-113-son Farmonga ko‘ra qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Javobgar emas: u davlat xizmatchisi hisoblanmaydi",
+    "Javobgar emas: javobni yuridik shaxsning o‘zi beradi",
+    "Javobgar: lekin bunda intizomiy javobgarlik istisno qilinadi",
+    "Javobgar: tashkilot shaklidan qat’i nazar javob beradi"
+   ],
+   "c": 3,
+   "e": "Davlat xizmatini ko‘rsatish yoki ma’muriy tartib-taomillarni amalga oshirish funksiyasi yuklatilgan tashkilotlarning mansabdor shaxslari va mas’ul xodimlari bu sohadagi qonunchilikni buzganlik uchun javobgar.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-45",
+   "tur": "test",
+   "q": "Markazdagi bank shoxobchasida xizmat yig‘imini to‘lagan Turg‘unov Alisherdan bank 1,5 foiz komissiyani alohida undirdi. PF-113-son Farmonga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Asossiz: 2 foizgacha komissiya alohida undirilmaydi",
+    "Asosli: bank xizmati davlat xizmati tarkibiga umuman kirmaydi",
+    "Asosli: komissiya 1 foizdan oshsa undiriladi",
+    "Asossiz: markazda yig‘im naqd qabul qilinmaydi"
+   ],
+   "c": 0,
+   "e": "Komissiya xizmat uchun to‘lanadigan summadan proporsional ravishda o‘tkazib beriladi; bu qoida davlat boji to‘lovlariga tatbiq etilmaydi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 9-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-46",
+   "tur": "test",
+   "q": "Xususiy klinika bemor Hasanov Jamshidning shaxsga doir ma’lumotlarini «Elektron hukumat» tizimi orqali olmoqchi. PF-113-son Farmonga ko‘ra bu qanday shartda mumkin?",
+   "o": [
+    "Klinikada tibbiy litsenziya bo‘lsa, roziliksiz ham",
+    "Jamshid shaxsiy kabineti yoki telefoni orqali tasdiqlasa",
+    "Hududiy sog‘liqni saqlash boshqarmasi ruxsat bergan taqdirda",
+    "Notarial tasdiqlangan ishonchnoma taqdim etilganda"
+   ],
+   "c": 1,
+   "e": "Nodavlat tashkilotlarga shaxsga doir ma’lumotlar subyektning roziligi bilan beriladi; rozilik portaldagi shaxsiy kabinet yoki identifikatsiyalangan telefon raqami orqali tasdiqlanadi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 8-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-47",
+   "tur": "test",
+   "q": "Darslikka ko‘ra davlat xizmatining konstitutsiyaviy asosi sifatida Konstitutsiyaning qaysi qoidalari qayd etiladi?",
+   "o": [
+    "Mulk daxlsizligi va tadbirkorlik erkinligining kafolatlanishi",
+    "Saylov huquqi va referendum o‘tkazish tartibining belgilanishi",
+    "Murojaat huquqi va noaniqliklarni inson foydasiga talqin qilish",
+    "Sud himoyasi huquqi va aybsizlik prezumpsiyasining to‘liq tan olinishi"
+   ],
+   "c": 2,
+   "e": "Har kimning davlat organlariga murojaat qilish huquqi xizmat olishning asosiy kafolati, noaniqlikni inson foydasiga talqin qilish esa organ bilan munosabatdagi umumiy qoida.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-48",
+   "tur": "test",
+   "q": "«Elektron hukumat to‘g‘risida»gi Qonunga ko‘ra «bir darcha» prinsipi qaysi holatda qo‘llanadi?",
+   "o": [
+    "Ariza beruvchi xizmatni tezlashtirilgan tartibda so‘rasa",
+    "Xizmat bir vaqtning o‘zida bir necha tumanda ko‘rsatilsa",
+    "Organ ariza beruvchidan qonunda nazarda tutilgan qo‘shimcha to‘lov undirsa",
+    "Xizmat uchun boshqa organlardagi hujjat va ma’lumotlar zarur bo‘lsa"
+   ],
+   "c": 3,
+   "e": "Bunday holda xizmat ko‘rsatuvchi organ zarur hujjat va ma’lumotlarni ariza beruvchining ishtirokisiz idoralararo elektron hamkorlik orqali o‘zi oladi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 8-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-49",
+   "tur": "test",
+   "q": "Portal orqali xizmat so‘ragan Fayzullayev Doniyor arizasi qaysi bosqichda ekanini bilmoqchi. Organ ishonch telefonida «natija chiqqach bilasiz» deb javob berdi. Qonunga ko‘ra Doniyorning qaysi huquqi buzildi?",
+   "o": [
+    "Xizmat ko‘rsatilishining borishi haqida axborot olish",
+    "Xizmat sifatini baholashda ishtirok etish",
+    "Elektron xizmatni takomillashtirish bo‘yicha taklif kiritish",
+    "Xizmat natijasini qog‘oz shaklda pochta orqali olish"
+   ],
+   "c": 0,
+   "e": "Ariza beruvchi rasmiy veb-sayt, telefon, elektron pochta, ishonch telefoni va boshqa shakllar orqali xizmat holati haqida ma’lumot olishga haqli.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 23-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-50",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Yevropa Ittifoqining 2018/1724 Reglamenti bilan nima tashkil etilgan?",
+   "o": [
+    "Yagona Yevropa ma’muriy sudi",
+    "Yagona raqamli shlyuz",
+    "Xizmatlar bo‘yicha ombudsman",
+    "Umumevropa imzo reyestri"
+   ],
+   "c": 1,
+   "e": "Bu shlyuz axborot, protseduralar va yordam xizmatlariga kirish uchun yagona nuqta vazifasini bajaradi; O‘zbekistonda bu rolni markazlar va portal birgalikda bajaradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-51",
+   "tur": "test",
+   "q": "Pardayev Ilhomning yagona portal orqali yuborgan arizasiga «rad etildi» degan xabar keldi. Darslikka ko‘ra Ilhom kimning qaroridan shikoyat qilishi kerak?",
+   "o": [
+    "Portal operatori bo‘lgan muassasaning",
+    "Raqamli texnologiyalar vazirligining",
+    "Xizmat bo‘yicha vakolatli organning",
+    "Davlat xizmatlari agentligining"
+   ],
+   "c": 2,
+   "e": "Portal arizani qabul qilib yo‘naltiradi va natijani yetkazadi, mazmunan qarorni esa vakolatli organ qabul qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-52",
+   "tur": "test",
+   "q": "Ijtimoiy reyestrning «davlat ta’minotidagi oila» toifasiga kiritilgan oila a’zosi Normatova Shoira davlat xizmatlari markazi orqali ma’lumotnoma olmoqda. Unga yig‘im bo‘yicha qanday chegirma qo‘llanadi?",
+   "o": [
+    "50 foizlik chegirma",
+    "25 foizlik chegirma",
+    "Chegirma qo‘llanmaydi",
+    "75 foiz miqdorida"
+   ],
+   "c": 3,
+   "e": "Bu toifa uchun «kambag‘al oila» toifasidagidan yuqoriroq chegirma belgilangan; tadbirkorlik maqsadidagi murojaatlar bundan mustasno.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «a» kichik bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-53",
+   "tur": "test",
+   "q": "I guruh nogironligi bo‘lgan yakka tartibdagi tadbirkor Saidov Komil tadbirkorlik faoliyati maqsadida davlat xizmatlari markazi orqali xizmatga murojaat qildi. PF-6269-son Farmonga ko‘ra unga to‘lov bo‘yicha chegirma qo‘llanadimi?",
+   "o": [
+    "Yo‘q: tadbirkorlik maqsadidagi murojaatga chegirma berilmaydi",
+    "Ha: nogironlik guruhining mavjudligi chegirma uchun yetarli asos",
+    "Ha: tadbirkorlarga chegirma kamaytirilgan miqdorda beriladi",
+    "Yo‘q: chegirma II guruh nogironligi bo‘lganlarga beriladi"
+   ],
+   "c": 0,
+   "e": "Chegirma shaxsning o‘z ehtiyoji uchun murojaatlariga qo‘llanadi; tadbirkorlik maqsadida yoki yuridik shaxs vakili sifatida murojaat qilinganda u tatbiq etilmaydi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «a» kichik bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-54",
+   "tur": "test",
+   "q": "Davlat maktabida mehnat shartnomasi asosida ishlayotgan o‘qituvchi Abdullayeva Dilorom markaz orqali reglament bo‘yicha ma’lumotnoma olmoqda. Pasportdagi to‘lovning qancha qismi undiriladi?",
+   "o": [
+    "To‘liq summa",
+    "50 foizi",
+    "25 foizi",
+    "10 foiz"
+   ],
+   "c": 1,
+   "e": "Ta’lim tashkilotida mehnat shartnomasi bo‘yicha ishlovchi pedagoglar uchun reglamentga 2026-yilda imtiyozli to‘lov qoidasi kiritilgan.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 91-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-55",
+   "tur": "test",
+   "q": "Malaka sertifikati olish uchun imtihon topshirgan Ro‘ziyev Bobur natijadan norozi. PF-6269-son Farmonga ko‘ra imtihon jarayonining videotasviri kamida qancha muddat saqlanadi?",
+   "o": [
+    "3 oy",
+    "6 oy",
+    "1 yil",
+    "10 yil"
+   ],
+   "c": 2,
+   "e": "Imtihon uzluksiz ovozli videotasvirga tushiriladi; bu nizolarni xolis hal etish va shaffoflikni ta’minlashga xizmat qiladi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 7-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-56",
+   "tur": "test",
+   "q": "Yagona ma’muriy reglamentga ko‘ra xizmat ko‘rsatish natijasida olingan ma’lumotlar sir saqlanishini kim ta’minlaydi?",
+   "o": [
+    "Vakolatli organning yuqori turuvchi organi",
+    "Adliya vazirligining hududiy boshqarmalari",
+    "Raqamli texnologiyalar vazirligi va tuman hokimliklari",
+    "Davlat xizmatlari markazlari va vakolatli organ"
+   ],
+   "c": 3,
+   "e": "Ariza beruvchining shaxsiy ma’lumotlari xizmatning har ikki bo‘g‘inida — qabul qilishda ham, qaror qabul qilishda ham muhofaza qilinadi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 16-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-57",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra davlat xizmatlari ko‘rsatish tamoyillari yagona qonunda jamlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tamoyillar ma’muriy tartib-taomillar to‘g‘risidagi qonun, elektron hukumat to‘g‘risidagi qonun va Prezident farmonlarida tarqoq mustahkamlangan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-58",
+   "tur": "tf",
+   "q": "Xizmat 4 ish kuni kechikkani uchun Jumayeva Lolaga to‘lovning bir qismi qaytarildi. Farmonga ko‘ra endi organ xizmatni ko‘rsatmaslikka haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "To‘lov qaytarilgach ham ariza beruvchiga tegishli davlat xizmati to‘liq hajmda ko‘rsatiladi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «b» kichik bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-59",
+   "tur": "tf",
+   "q": "PF-6269-son Farmonga ko‘ra davlat xizmatlari uchun to‘lovlarning mas’ul organ hisobiga tushadigan qismining kamida 20 foizi axborot texnologiyalari va hujjatlarni raqamlashtirishga yo‘naltiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu mablag‘lardan foydalanishni Moliya vazirligi monitoring qilib boradi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 6-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-60",
+   "tur": "tf",
+   "q": "PF-113-son Farmonga ko‘ra davlat organi «Elektron hukumat» tizimi orqali shaxsga doir ma’lumotlarni so‘rab olganda, bu haqda ma’lumot subyektiga xabarnoma yuboriladi (davlat siri bo‘lgan holatlar bundan mustasno).",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xabarnoma portaldagi shaxsiy kabinetga yoki identifikatsiyalangan telefon raqamiga yuboriladi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 8-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-61",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra Germaniyada ma’muriy xizmatlarga onlayn kirishni yaxshilash to‘g‘risidagi qonun (Onlinezugangsgesetz) 2017-yilda qabul qilingan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "2017-yil 14-avgustda qabul qilingan bu hujjat ommaviy organlar xizmatlarini portallar orqali elektron taqdim etishni tartibga soladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-62",
+   "tur": "tf",
+   "q": "PF-6269-son Farmonga ko‘ra QR-kod qo‘yilgan litsenziya yoki ruxsatnoma dublikatini berish uchun to‘lov undirilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "QR-kodsiz dublikatlar uchun to‘lov bazaviy hisoblash miqdorining 10 foizigacha miqdorda belgilanadi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 3-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-63",
+   "tur": "tf",
+   "q": "Narziyev Oybekning so‘rovnomasi vakolatli organga yuborilib bo‘lgan. Yagona ma’muriy reglamentga ko‘ra endi Oybek xizmatdan voz kechishga haqli emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ariza beruvchi xizmat ko‘rsatishning har qanday bosqichida undan bosh tortishi mumkin.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 11-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-64",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra «Elektron hukumat to‘g‘risida»gi Qonun «davlat xizmati» va «ariza beruvchi» tushunchalarini asosan elektron xizmatlar nuqtai nazaridan belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Darslik buni davlat xizmatlari sohasidagi tizimli kamchilik deb baholab, umumiy qoidalarni qonun darajasida jamlashni taklif qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-65",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra elektron davlat xizmatlari va ular uchun zarur hujjatlar ro‘yxati qayd etiladigan manba «elektron davlat xizmatlarining yagona ___» deb ataladi. (bitta so‘z)",
+   "w": "reyestri",
+   "len": 8,
+   "e": "Bu ro‘yxat elektron hukumat to‘g‘risidagi qonunda alohida moddada nazarda tutilgan va xizmatlarni tasniflashda ham ahamiyatga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-66",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra xizmatlarni fuqaro ehtiyoji atrofida qayta birlashtirish va raqamlashtirishni taklif qiluvchi yondashuv «raqamli davr ___» deb ataladi. (bitta so‘z)",
+   "w": "boshqaruvi",
+   "len": 10,
+   "e": "Bu yondashuv «yangi davlat menejmenti»ning tarqoqlik oqibatlarini tanqid qilishdan kelib chiqqan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-67",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra ommaviy xizmatni ko‘p tashkilotli jarayon deb, uning qiymati foydalanuvchi bilan birgalikda yaratiladi deb hisoblovchi nazariya «xizmat-___» nazariya deb ataladi. (bitta so‘z)",
+   "w": "dominant",
+   "len": 8,
+   "e": "Darslik muallifi boshqaruv nazariyalarini foydali deb hisoblaydi, ammo fuqaroni avvalo huquq subyekti sifatida ko‘radi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-68",
+   "tur": "yoz",
+   "q": "Yagona ma’muriy reglamentga ko‘ra arizaga ilova qilinadigan hujjatlar PDF, PNG yoki qaysi formatda bo‘lishi kerak? (bitta so‘z, lotin harflarida)",
+   "w": "JPEG",
+   "len": 4,
+   "e": "Pasportlarda arizaga ayrim hujjatlar ilova qilinishi nazarda tutilishi mumkin, ular elektron fayl ko‘rinishida yuboriladi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 6-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-69",
+   "tur": "yoz",
+   "q": "PF-6269-son Farmonga ko‘ra to‘lovni qaytarish qoidasi davlat xizmatlari markazlari, yagona portal va qaysi axborot tizimi orqali ko‘rsatiladigan xizmatlarga tatbiq etiladi? «___» axborot tizimi (bitta so‘z)",
+   "w": "Litsenziya",
+   "len": 10,
+   "e": "Bu tizim orqali litsenziya va ruxsat etish xususiyatiga ega hujjatlar bo‘yicha xizmatlar elektron ko‘rsatiladi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 1-band «b» kichik bandi",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-70",
+   "tur": "yoz",
+   "q": "Milliy strategiyaning maqsadi davlat xizmatini ko‘rsatishda barcha uchun teng sharoitlarni vujudga keltirish orqali qanday muhitni yaratishdan iborat? (bitta so‘z)",
+   "w": "inklyuziv",
+   "len": 9,
+   "e": "Strategiya jismoniy imkoniyati cheklangan va nogironligi bo‘lgan shaxslar uchun xizmatlardan foydalanish sharoitlarini yaratishni ham nazarda tutadi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-ilova",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-71",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra davlat xizmati munosabatida nechta guruh subyekt ishtirok etadi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 6,
+   "tol": 0,
+   "e": "Ular ariza beruvchi, xizmat bo‘yicha qaror qabul qiluvchi organ va arizani qabul qilib natijani beruvchi vositachidir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-72",
+   "tur": "sl",
+   "q": "Rahmatov Otabek ma’lumotnoma olish uchun yagona portal orqali murojaat qildi. Yagona ma’muriy reglamentga ko‘ra u pasportda belgilangan to‘lov summasining necha foizini to‘laydi?",
+   "v": 90,
+   "mn": 10,
+   "mx": 100,
+   "tol": 0,
+   "e": "Elektron murojaat uchun to‘lov kamaytirilgani ariza beruvchilarni onlayn kanaldan foydalanishga rag‘batlantiradi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 9-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-73",
+   "tur": "sl",
+   "q": "Markazga shaxsan kelgan Yusupova Gulnoraning so‘rovnomasi to‘ldirilib, u tomonidan tasdiqlandi. Yagona ma’muriy reglamentga ko‘ra hujjatlar vakolatli organga necha daqiqa ichida elektron yuboriladi?",
+   "v": 10,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Portal orqali murojaatda esa so‘rovnoma vakolatli organga avtomatik tarzda yuboriladi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 12-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-74",
+   "tur": "sl",
+   "q": "Vakolatli organ Tursunov Bobur taqdim etgan hujjatlarda kamchilik aniqladi. Yagona ma’muriy reglamentga ko‘ra Bobur kamchiliklarni bartaraf etish uchun necha ish kuni muddat oladi?",
+   "v": 5,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Bu davrda xizmat ko‘rsatish muddatining o‘tishi to‘xtatib turiladi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-75",
+   "tur": "sl",
+   "q": "2022–2026-yillarga mo‘ljallangan Milliy strategiyaning asosini nechta tamoyil tashkil etadi?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Strategiyaning tamoyillari fuqaro manfaatini markazga qo‘yish, samaradorlik, innovatsiya va huquqiy aniqlikka qaratilgan.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-ilova",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-11-76",
+   "tur": "sl",
+   "q": "Darslikdagi ta’rifdan davlat xizmatining nechta belgisi kelib chiqadi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "Belgilar xizmatning qanday boshlanishi, qaysi vazifa doirasida ko‘rsatilishi va natijasining huquqiy ta’siri bilan bog‘liq.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-77",
+   "tur": "tr",
+   "q": "Yagona ma’muriy reglamentdagi sxemaga ko‘ra markaz orqali ma’lumotnoma berish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ariza beruvchi markazga shaxsan keladi",
+    "Markaz xodimi so‘rovnomani to‘ldirib, vakolatli organga yuboradi",
+    "Vakolatli organ QR-kodli ma’lumotnomani rasmiylashtirib, markazga yuboradi",
+    "Markaz ma’lumotnomani ariza beruvchiga taqdim etadi"
+   ],
+   "e": "Sxemada har bir bosqich uchun mas’ul subyekt va bajarish muddati alohida ko‘rsatilgan.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilovaga 1-ilova",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-78",
+   "tur": "tr",
+   "q": "Yagona ma’muriy reglament tuzilmasini hujjatdagi tartibda joylashtiring.",
+   "o": [
+    "Umumiy qoidalar",
+    "Davlat xizmatlarini ko‘rsatish tartibi",
+    "Yakunlovchi qoidalar",
+    "Davlat xizmatlarini ko‘rsatish pasportlari (ilovalar)"
+   ],
+   "e": "Uch bobdan tashqari har bir xizmatning asosiy ma’lumotlari ilovalardagi pasportlarda jamlangan.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-79",
+   "tur": "tr",
+   "q": "PF-113-son Farmonga ko‘ra fuqaro markazga shaxsan murojaat qilganda Mobil-ID tizimida identifikatsiyadan o‘tish harakatlarini Farmondagi tartibda joylashtiring.",
+   "o": [
+    "Fuqaro shaxsini tasdiqlovchi hujjat aslini taqdim etadi",
+    "Xodim fuqaroning yuzini raqamli formatda rasmga tushiradi",
+    "Xodim elektron shaklda qo‘l barmog‘i izini oladi",
+    "Mobil telefon raqami portaldagi shaxsiy kabinetga bog‘lanadi"
+   ],
+   "e": "Markaz yoki notarial idora orqali identifikatsiya harakatlari aynan shu ketma-ketlikda sanalgan.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-11-80",
+   "tur": "tr",
+   "q": "Yagona ma’muriy reglamentdagi xizmat pasporti bandlarini tartib raqamiga ko‘ra joylashtiring.",
+   "o": [
+    "Davlat xizmati nomi",
+    "Davlat xizmatidan foydalanuvchilar toifasi",
+    "Davlat xizmatini ko‘rsatuvchi vakolatli organ",
+    "Foydalanish uchun talab etiladigan ma’lumotlar",
+    "Undiriladigan yig‘im miqdori",
+    "Davlat xizmatini ko‘rsatish muddati"
+   ],
+   "e": "Pasport xizmatning qisqa rasmiy tavsifi bo‘lib, oxirgi bandda izoh ham berilishi mumkin.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilovaga 2-ilova",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "mah1-11-K1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Karimova Shahnoza elektron raqamli imzoga ega emas, ammo Mobil-ID tizimida identifikatsiyadan o‘tgan. U yagona interaktiv davlat xizmatlari portali orqali arxivdan mehnat faoliyati to‘g‘risida ma’lumotnoma so‘radi va so‘rovnomani Mobil-ID orqali tasdiqladi. Vakolatli organ so‘rovnomani «elektron raqamli imzo bilan imzolanmagan» degan yagona sabab bilan rad etdi. Pasportda ERI bilan imzolash talabi yo‘q.",
+   "savollar": [
+    "So‘rovnomani Mobil-ID orqali tasdiqlash yetarlimi?",
+    "Rad etish qonuniymi va Shahnoza qanday himoyalanishi mumkin?"
+   ],
+   "irac": {
+    "muammo": "Ariza beruvchi so‘rovnomani elektron raqamli imzo o‘rniga Mobil-ID orqali tasdiqlaganda vakolatli organ faqat shu sababga ko‘ra xizmatni rad eta oladimi?",
+    "norma": "Yagona ma’muriy reglamentning 8-bandiga ko‘ra ariza beruvchi so‘rovnomadagi ma’lumotlarni imzolarni identifikatsiya qilishning zamonaviy vositalari bilan tasdiqlaydi va Mobil-ID shular qatorida nomma-nom ko‘rsatilgan. PF-113-son Farmonning 1-bandi Mobil-ID orqali identifikatsiyalangan fuqarolarga ERIsiz davlat xizmatlaridan foydalanish imkonini beradi. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 12-moddasi faqat rasmiy talablarga rioya etilishi maqsadida huquq berishni rad etishni taqiqlaydi; 62-moddaga ko‘ra ma’muriy hujjat va rad etish ustidan shikoyat qilinadi.",
+    "tahlil": "Shahnoza reglamentda ruxsat etilgan vositadan foydalangan, demak tasdiqlash talabini mazmunan bajargan. Pasportda ERI talabi bo‘lmagani sababli organ reglamentda yo‘q qo‘shimcha shartni qo‘ygan. Ma’lumotnoma berish Farmonda ERI talab qilinadigan istisno xizmatlar qatoriga kirmaydi. Rad etish xizmat mazmuniga emas, balki rasmiy talabga tayangan, bu byurokratik rasmiyatchilikka yo‘l qo‘yilmasligi prinsipini buzadi.",
+    "xulosa": "Mobil-ID orqali tasdiqlash yetarli; rad etish noqonuniy. Shahnoza rad etish ustidan yuqori turuvchi organga ma’muriy shikoyat yoki ma’muriy sudga murojaat qilib, ma’lumotnoma berilishini talab qila oladi."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Tasdiqlash vositasini tanlash va rad etish asosi masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Reglamentning 8-bandi, PF-113-son Farmonning 1-bandi va Qonunning 12, 62-moddalari ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Mobil-ID ruxsat etilgan vosita ekani va rad etish rasmiy talabga tayangani asoslangan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob va himoya yo‘li berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 8-band; Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 12-modda; 62-modda"
+  },
+  {
+   "id": "mah1-11-K2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "Tuman ijtimoiy himoya bo‘limi axborot tizimidagi ma’lumotlar asosida proaktiv tarzda, ya’ni ariza kutmasdan, Yo‘ldoshev Temur oilasiga to‘lanayotgan nafaqa miqdorini kamaytirdi. Qarorda faqat «tizim ma’lumotlari asosida» deb yozilgan, qaysi ma’lumot hisobga olingani ko‘rsatilmagan. Oila oldindan xabardor qilinmagan va fikr bildirish imkoniyatiga ega bo‘lmagan. Keyin ma’lum bo‘ldiki, tizim Temurning o‘g‘li ishga joylashganini qayd etgan, ammo u 1 oy oldin ishdan bo‘shagan.",
+   "savollar": [
+    "Proaktiv tarzda qabul qilingan qarorga ma’muriy tartib-taomillar kafolatlari tatbiq etiladimi?",
+    "Bo‘lim qarori qonuniymi va uning oqibati qanday?"
+   ],
+   "irac": {
+    "muammo": "Davlat organi ariza beruvchining so‘rovisiz, axborot tizimi ma’lumotlariga ko‘ra shaxs holatini yomonlashtiruvchi qaror qabul qilganda tinglanish va asoslash talablariga rioya qilishi shartmi?",
+    "norma": "Darslikka ko‘ra proaktiv xizmatlarda ham ma’muriy tartib-taomillar kafolatlari saqlanadi. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 9-moddasi tinglanish imkoniyatini, 54-moddasi ma’muriy hujjatda barcha haqiqiy va yuridik asoslar keltirilishini talab qiladi; 19-moddaga ko‘ra prinsiplarga nomuvofiqlik hujjatning bekor qilinishiga yoki qayta ko‘rib chiqilishiga olib keladi.",
+    "tahlil": "Nafaqani kamaytirish oila uchun salbiy huquqiy oqibat keltirib chiqaradigan ma’muriy hujjat. Protsedura organ tashabbusi bilan boshlangani kafolatlarni bekor qilmaydi: aksincha, ariza bo‘lmagani uchun shaxs o‘z pozitsiyasini bildira olmagan. Oila tinglanganida o‘g‘li ishdan bo‘shagani darhol aniqlanar edi. «Tizim ma’lumotlari asosida» degan umumiy ibora qaysi fakt hal qiluvchi bo‘lganini ko‘rsatmaydi, demak asoslash talabi bajarilmagan.",
+    "xulosa": "Kafolatlar proaktiv qarorlarga ham to‘liq tatbiq etiladi. Bo‘lim qarori tinglanish va asoslash prinsiplarini buzgani sababli noqonuniy; u bekor qilinishi yoki qayta ko‘rib chiqilishi, oila esa haqiqiy holatni ko‘rsatib shikoyat qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Proaktiv qarorga kafolatlar tatbiqi masalasi aniq qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Qonunning 9, 54, 19-moddalari va darslik pozitsiyasi ko‘rsatilgan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Salbiy oqibat, tinglanmaslik va asoslash yo‘qligi faktlarga bog‘lab tahlil qilingan",
+     "ball": 3
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Ikkala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 9-modda; 54-modda; 19-modda"
+  },
+  {
+   "id": "mah1-11-K3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Andijon viloyatida doimiy ro‘yxatda turgan Nurmatov Alisher Toshkent shahridagi shifoxonada vafot etdi. Shifoxona vafot etganlik to‘g‘risidagi tibbiyot ma’lumotnomasini belgilangan axborot tizimi orqali elektron shaklda FHDY organiga yubordi va o‘lim elektron arxivda qayd etildi. Marhumning qizi Nurmatova Zarina Andijondagi FHDY organiga guvohnoma so‘rab murojaat qildi. Organ «o‘lim Toshkentda qayd etilgan, guvohnomani o‘sha yerdan oling» dedi va shifoxonadan qog‘oz ma’lumotnoma olib kelishni talab qildi.",
+   "savollar": [
+    "Andijondagi FHDY organi guvohnoma berishga majburmi?",
+    "Qog‘ozdagi tibbiyot ma’lumotnomasini talab qilish qonuniymi?",
+    "Zarina qanday huquqiy yo‘ldan foydalanishi mumkin?"
+   ],
+   "dastlabki_xulosa": "Guvohnoma marhumning yaqin qarindoshiga u murojaat qilgan istalgan FHDY organida berilishi kerak; elektron tarzda kelgan ma’lumotnomani qog‘ozda talab qilish asossiz, rad etish ustidan shikoyat qilinadi.",
+   "irac": {
+    "muammo": "O‘lim elektron tarzda qayd etilganda FHDY organi guvohnoma berishni hududiy tegishlilikka va qog‘oz hujjat taqdim etilishiga bog‘lay oladimi?",
+    "norma": "PF-6269-son Farmonning 9-bandiga ko‘ra tibbiyot muassasasi vafot etganlik to‘g‘risidagi ma’lumotnomani elektron shaklda FHDY organiga yuboradi, u o‘limni elektron arxivda qayd etadi; guvohnoma yaqin qarindoshlarning arizasiga asosan eksterritorial tamoyil asosida rasmiylashtiriladi yoki pochta orqali yuboriladi; qog‘oz ma’lumotnoma faqat qarindoshlar arizasiga ko‘ra beriladi. «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning 12-moddasi byurokratik rasmiyatchilikni, 13-moddasi taqdim etilgan ma’lumotlarni qayta talab qilishni taqiqlaydi; 62-modda rad etish ustidan shikoyat qilish huquqini beradi.",
+    "tahlil": "Guvohnoma berish o‘lim qayd etilgan joyga bog‘lanmagan: eksterritorial tamoyil Zarinaga qulay FHDY organiga murojaat qilish imkonini beradi. Ma’lumotnoma organning o‘ziga elektron tarzda kelib tushgan va arxivda mavjud, shuning uchun uni qog‘ozda talab qilish qarindoshga ortiqcha yuk bo‘ladi. Qog‘oz shakl qarindoshlarning huquqi sifatida nazarda tutilgan, majburiyat sifatida emas. Organ harakati xizmatni rasmiy sabablar bilan rad etish bo‘lib, Qonunning 12, 13-moddalariga zid.",
+    "xulosa": "Andijondagi FHDY organi guvohnomani berishga majbur; qog‘oz ma’lumotnoma talabi noqonuniy. Zarina rad etish ustidan yuqori turuvchi organga ma’muriy shikoyat bilan yoki ma’muriy sudga murojaat qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Masala bo‘yicha dastlabki pozitsiya aniq bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Hududiy tegishlilik va qog‘oz hujjat talabi masalasi aniq qo‘yilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Farmonning 9-bandi va Qonunning 12, 13, 62-moddalari ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Eksterritorial tamoyil, elektron ma’lumotnoma va qog‘oz shaklning ixtiyoriyligi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Uchala savolga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 9-band; Ma’muriy tartib-taomillar to‘g‘risidagi qonun 12-modda; 13-modda; 62-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "atama": "So‘rov",
+   "tarif": "Ariza beruvchining davlat xizmatini ko‘rsatish haqidagi elektron yoki yozma shakldagi murojaati.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Elektron davlat xizmati",
+   "tarif": "Axborot-kommunikatsiya texnologiyalaridan foydalangan holda ko‘rsatiladigan davlat xizmati.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Axborot davlat xizmati",
+   "tarif": "Davlat organi faoliyati haqidagi axborotni e’lon qilish va tarqatish orqali ko‘rsatiladigan elektron xizmat.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 18-modda"
+  },
+  {
+   "atama": "Interaktiv davlat xizmati",
+   "tarif": "Ariza beruvchi va organ o‘rtasidagi ikki tomonlama elektron hamkorlik orqali ko‘rsatiladigan elektron xizmat.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 18-modda"
+  },
+  {
+   "atama": "Ma’muriy reglament",
+   "tarif": "Muayyan davlat xizmatini ko‘rsatish tartibi, muddatlari, hujjatlari va ishtirokchilar harakatlarini belgilovchi normativ-huquqiy hujjat (darslik).",
+   "asos": ""
+  },
+  {
+   "atama": "Yagona ma’muriy reglament",
+   "tarif": "Jismoniy va yuridik shaxslarga ma’lumotnomalar berish bo‘yicha davlat xizmatlarini ko‘rsatishning umumiy tartibini belgilovchi hujjat.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova"
+  },
+  {
+   "atama": "Davlat xizmati pasporti",
+   "tarif": "Reglamentga ilova qilinadigan, muayyan xizmatning asosiy shartlari jamlangan hujjat.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova"
+  },
+  {
+   "atama": "Vakolatli organ",
+   "tarif": "So‘rovnomani ko‘rib chiqib, ma’lumotnomani rasmiylashtiruvchi davlat organi yoki tashkiloti.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band"
+  },
+  {
+   "atama": "YIDXP",
+   "tarif": "Yagona interaktiv davlat xizmatlari portali — davlat xizmatlaridan elektron shaklda foydalanish uchun ro‘yxatdan o‘tiladigan platforma.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 4-band"
+  },
+  {
+   "atama": "Tezlashtirilgan tartib",
+   "tarif": "Pasportda nazarda tutilgan qo‘shimcha to‘lov evaziga xizmatni qisqaroq muddatda ko‘rsatish tartibi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 9-band"
+  },
+  {
+   "atama": "Mobil-ID",
+   "tarif": "Fuqaroni mobil qurilma orqali masofadan identifikatsiya qilish tizimi.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 1-band"
+  },
+  {
+   "atama": "OneID",
+   "tarif": "«Elektron hukumat» tizimi foydalanuvchilarini identifikatsiyalash yagona axborot tizimi.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 8-band"
+  },
+  {
+   "atama": "Yagona billing tizimi",
+   "tarif": "Davlat xizmatlari ko‘rsatilganligi uchun to‘langan davlat bojlari va yig‘imlar summasi hisobini yurituvchi tizim.",
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 7-band"
+  },
+  {
+   "atama": "Raqamli ma’lumotlar platformasi",
+   "tarif": "«Elektron hukumat» tizimi doirasida ishlovchi, tashkilotlarning axborot tizimlari integratsiya qilinadigan platforma.",
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 5-band"
+  },
+  {
+   "atama": "Elektron hukumat",
+   "tarif": "Davlat organlarining AKT qo‘llash yo‘li bilan davlat xizmatlari ko‘rsatishga doir faoliyatini hamda idoralararo elektron hamkorlikni ta’minlashga qaratilgan chora-tadbirlar va vositalar tizimi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "atama": "Xizmat sifatini baholash",
+   "tarif": "Elektron davlat xizmatlari sifatini vakolatli organ metodika va jamoatchilik fikrini o‘rganish asosida baholashi.",
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 24-modda"
+  },
+  {
+   "atama": "Ma’lumotnoma",
+   "tarif": "Vakolatli organ tomonidan QR-kod qo‘yilib, ERI bilan tasdiqlanadigan davlat xizmati natijasi.",
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "mah1-11-S1",
+   "vaziyat": "Ergashev Sardor yagona portal orqali ma’lumotnoma so‘rab elektron so‘rov yubordi. Pasportdagi muddat o‘tib ketgach, organ «ariza qog‘ozda, qo‘lda imzolab berilmagan, demak muddat boshlanmagan» deb javob berdi. Sardor muddat buzilganini e’tirof etishni so‘ramoqda.",
+   "variantlar": [
+    "Organni oqlash: muddat qog‘oz ariza berilgan kundan hisoblanadi",
+    "Sardorni qo‘llash: elektron so‘rov qog‘oz ariza bilan tenglashtiriladi",
+    "Organni oqlash: elektron so‘rov faqat ma’lumot uchun yuboriladi"
+   ],
+   "c": 1,
+   "izoh": "Qonunga ko‘ra elektron hujjat shaklida yuborilgan so‘rov qog‘oz shaklda yuborilgan so‘rovga tenglashtiriladi, shuning uchun muddat elektron so‘rov tushgan paytdan hisoblanadi.",
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 21-modda"
+  },
+  {
+   "id": "mah1-11-S2",
+   "vaziyat": "Tuman hokimligi qarori bilan markazda beriladigan bir turdagi ma’lumotnoma uchun pasportdagi yig‘imdan tashqari «texnik xizmat haqi» ham undirila boshlandi. Fuqaro Abdullayev Rustam haqni to‘lab, uni qaytarishni talab qilmoqda.",
+   "variantlar": [
+    "Talabni rad etish: hokimlik hududda qo‘shimcha to‘lov belgilay oladi",
+    "Talabni rad etish: to‘lov texnik xarajatlarni qoplaydi",
+    "Talabni qanoatlantirish: yig‘im faqat pasportdagi miqdorda undiriladi"
+   ],
+   "c": 2,
+   "izoh": "Ma’lumotnoma berish uchun yig‘im reglamentga ilova qilingan pasportda belgilangan miqdorda undiriladi; mahalliy organ unga qo‘shimcha to‘lov qo‘sha olmaydi.",
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 9-band"
+  },
+  {
+   "id": "mah1-11-S3",
+   "vaziyat": "Maktabgacha ta’lim tashkiloti ishga qabul qilishda Hasanova Muqaddasdan narkologiya dispanseri hisobida turmasligi to‘g‘risidagi ma’lumotnomani oldi. Ma’lumotnoma elektron, QR-kodli va organ ERIsi bilan tasdiqlangan edi. Tashkilot «ho‘l muhrli qog‘oz nusxa bo‘lmasa qabul qilmaymiz» deb uni rad etdi.",
+   "variantlar": [
+    "Tashkilot haqli emas: elektron ma’lumotnoma qog‘oz hujjatga teng kuchga ega",
+    "Tashkilot haqli: rasmiy hujjat faqat muhr bilan tasdiqlanadi",
+    "Tashkilot haqli: ish beruvchi hujjat shaklini o‘zi belgilaydi"
+   ],
+   "c": 0,
+   "izoh": "Vakolatli organ ma’lumotnomani QR-kod bilan rasmiylashtirib, o‘z ERIsi bilan tasdiqlaydi; elektron shakldagi javob qog‘ozdagi javobga tenglashtiriladi.",
+   "daraja": 2,
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 13-band; Elektron hukumat to‘g‘risidagi qonun 22-modda"
+  },
+  {
+   "id": "mah1-11-S4",
+   "vaziyat": "Fuqaro Qodirov Javlon davlat xizmatlarini modernizatsiya qilish strategiyasida proaktiv xizmatlarni kengaytirish vazifasi borligini aytib, hali proaktiv tartibga o‘tkazilmagan bir xizmatni unga ariza talab qilmasdan ko‘rsatishni organdan sud orqali talab qilmoqda.",
+   "variantlar": [
+    "Talabni qanoatlantirish: strategiya fuqaroga bevosita huquq beradi",
+    "Talabni rad etish: strategiya organ uchun vazifa, fuqaroga subyektiv huquq emas",
+    "Talabni qanoatlantirish: strategiya qonundan ustun hujjat hisoblanadi"
+   ],
+   "c": 1,
+   "izoh": "Strategik hujjatlar davlat organlari uchun vazifa va muddatlar belgilaydi, lekin qoida tariqasida sudda bevosita himoya qilinadigan subyektiv huquq yaratmaydi; fuqaro huquqlari qonun va reglamentlardan kelib chiqadi.",
+   "daraja": 3,
+   "asos": ""
+  },
+  {
+   "id": "mah1-11-S5",
+   "vaziyat": "Xorijdagi ish beruvchiga taqdim etish uchun Saidova Kamola markaz orqali sudlanmaganlik to‘g‘risida ma’lumotnoma so‘radi va so‘rovnomada ma’lumotnoma tili sifatida rus tilini tanladi. Organ «ma’lumotnoma davlat tilida beriladi» deb uni faqat o‘zbek tilida rasmiylashtirdi.",
+   "variantlar": [
+    "Organ haqli: rasmiy hujjat faqat davlat tilida beriladi",
+    "Organ haqli: tarjimani ariza beruvchi o‘zi qildirishi kerak",
+    "Organ haqli emas: pasportda nazarda tutilgan tilni ariza beruvchi tanlaydi"
+   ],
+   "c": 2,
+   "izoh": "Bu ma’lumotnoma pasportida so‘rovnomada ko‘rsatiladigan ma’lumotlar qatorida ma’lumotnoma tili ham bor; ariza beruvchi qonuniy tanlov qilgan bo‘lsa, organ ma’lumotnomani shu tilda berishi kerak.",
+   "daraja": 3,
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilovaga 5-ilova, 4-band"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "mah1-11-M1",
+   "topshiriq": "Darslikdagi tasnifga ko‘ra davlat xizmatini uning huquqiy natijasi bo‘yicha turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Qurilishga ruxsatnoma berish",
+     "Ruxsat beruvchi xizmat"
+    ],
+    [
+     "Mas’uliyati cheklangan jamiyatni davlat ro‘yxatidan o‘tkazish",
+     "Ro‘yxatga oluvchi xizmat"
+    ],
+    [
+     "Sudlanmaganlik to‘g‘risida ma’lumotnoma berish",
+     "Axborot beruvchi xizmat"
+    ],
+    [
+     "Bolalik nafaqasini tayinlash",
+     "Ijtimoiy xizmat"
+    ]
+   ],
+   "daraja": 2,
+   "asos": ""
+  },
+  {
+   "id": "mah1-11-M2",
+   "topshiriq": "Hujjatni davlat xizmatlari sohasidagi asosiy mazmuni bilan moslashtiring.",
+   "juftlar": [
+    [
+     "«Elektron hukumat to‘g‘risida»gi Qonun (O‘RQ-395)",
+     "«Davlat xizmati» tushunchasining qonuniy ta’rifi"
+    ],
+    [
+     "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun (O‘RQ-457)",
+     "Ma’muriy ish yuritishning umumiy kafolatlari"
+    ],
+    [
+     "Vazirlar Mahkamasining 612-son qarori",
+     "Ma’lumotnomalar berishning yagona reglamenti"
+    ],
+    [
+     "Prezidentning PF-6269-son Farmoni",
+     "Kechiktirilgan xizmat uchun to‘lovni qaytarish"
+    ]
+   ],
+   "daraja": 1,
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "mah1-11-B1",
+   "matn": "Davlat xizmati — ariza beruvchilarning ___ ko‘ra amalga oshiriladigan, davlat organlarining vazifalarini bajarish bo‘yicha ular tomonidan ko‘rsatiladigan xizmat.",
+   "javob": [
+    "so‘rovlariga"
+   ],
+   "daraja": 1,
+   "asos": "Elektron hukumat to‘g‘risidagi qonun 3-modda"
+  },
+  {
+   "id": "mah1-11-B2",
+   "matn": "Davlat xizmatlarini ko‘rsatish holati to‘g‘risida abonentlarga ___ yuborish imkoniyati yaratilishi belgilangan.",
+   "javob": [
+    "SMS-xabar",
+    "SMS xabar"
+   ],
+   "daraja": 2,
+   "asos": "Prezidentning 24.07.2021 yildagi PF-6269-son Farmoni, 8-band"
+  },
+  {
+   "id": "mah1-11-B3",
+   "matn": "2022-yil 1-sentabrdan tijorat banklari, telekommunikatsiya tashkilotlari, xususiy tibbiyot muassasalari, nodavlat ta’lim tashkilotlari va ___ tashkilotlariga «Elektron hukumat» tizimi orqali olinadigan ma’lumotlardan foydalanish imkoniyati yaratildi.",
+   "javob": [
+    "sug‘urta"
+   ],
+   "daraja": 3,
+   "asos": "Prezidentning 20.04.2022 yildagi PF-113-son Farmoni, 6-band"
+  },
+  {
+   "id": "mah1-11-B4",
+   "matn": "Arizalar yagona portal orqali dam olish va bayram kunlaridan qat’i nazar, har kuni ___ soat davomida yuborilishi mumkin.",
+   "javob": [
+    "24"
+   ],
+   "daraja": 1,
+   "asos": "Vazirlar Mahkamasining 20.11.2023 yildagi 612-son qarori, 1-ilova, 4-band"
+  },
+  {
+   "id": "mah1-11-B5",
+   "matn": "Davlat xizmatini ko‘rsatish — ma’muriy ish yuritishning ___ turi.",
+   "javob": [
+    "xususiy"
+   ],
+   "daraja": 2,
+   "asos": ""
+  }
+ ]
+}
