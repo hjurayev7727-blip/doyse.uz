@@ -19,7 +19,41 @@ export const onBaza = f => {
   if (st === 2) f();
 };
 export const bazaSet = apply; // testlar uchun
-export const bazaMavzu = (fan, t) => BAZA[fan]?.[t] || null;
+// 17.12: Ma'muriy (a01–a10) va Konstitutsiyaviy (k01–k13) mavzu kodlari fan dasturi tartibiga (m01–m17, q01–q15) o'tdi;
+// saqlangan darslar, tarix va havolalar eski kod bilan ishlashda davom etadi.
+export const ESKI_KOD = {
+  mah: {
+    a01: 'm01',
+    a02: 'm02',
+    a03: 'm09',
+    a04: 'm16',
+    a05: 'm10',
+    a06: 'm10',
+    a07: 'm10',
+    a08: 'm06',
+    a09: 'm10',
+    a10: 'm17',
+    a11: 'm13',
+  },
+  kh: {
+    k01: 'q01',
+    k02: 'q02',
+    k03: 'q03',
+    k04: 'q04',
+    k05: 'q02',
+    k06: 'q03',
+    k07: 'q05',
+    k08: 'q06',
+    k09: 'q06',
+    k10: 'q07',
+    k11: 'q08',
+    k12: 'q09',
+    k13: 'q05',
+    kq1: 'q10',
+  },
+};
+export const yangiKod = (fan, t) => ESKI_KOD[fan]?.[t] || t;
+export const bazaMavzu = (fan, t) => BAZA[fan]?.[yangiKod(fan, t)] || null;
 
 // Xato bo'lsa — so'rov bazasiz (eski banklar bilan) davom etadi, keyingi so'rov qayta urinadi.
 export function bazaReady(env) {

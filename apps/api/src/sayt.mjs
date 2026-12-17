@@ -4,7 +4,7 @@
 import { arenaOfFan } from './arena.mjs';
 import { TOPICS } from './game.mjs';
 import { OYIN } from './oyin_data.mjs';
-import { BAZA, onBaza } from './baza.mjs';
+import { BAZA, onBaza, yangiKod } from './baza.mjs';
 import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
@@ -125,8 +125,9 @@ async function bestSet(S, tg, id, n, ok) {
 
 export function oyinGet(id, n = 10) {
   // n — viktorinadagi savollar soni (jonli o'yin mavzu bankidan ko'proq oladi)
-  const [fan, t, type] = String(id || '').split('-');
+  const [fan, t0, type] = String(id || '').split('-');
   if (!FAN_DEF[fan] || !TYPES.includes(type)) return null;
+  const t = DASTUR.has(fan) ? yangiKod(fan, t0) : t0;
   const T = topics(fan).find(x => x.t === t);
   if (!T || !has(T, type)) return null;
   const base = { ok: 1, id, fan, t, type, title: T.name };
