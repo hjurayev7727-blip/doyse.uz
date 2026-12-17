@@ -611,3 +611,7 @@ button.dm-almash:hover { background: #fff4cc; }
 .dm-fayl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .dm-fayl img, .dm-fayl video { max-width: 220px; max-height: 124px; border-radius: 8px; background: #000; }
 .dm-slayd__ikki { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+
+/* 17.12: havola bloki */
+.dm-havola__qator { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 560px) { .dm-havola__qator { grid-template-columns: 1fr; } }

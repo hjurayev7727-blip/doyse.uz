@@ -10,9 +10,13 @@ export const tgUlash = (url, matn) => 'https://t.me/share/url?url=' + encodeURIC
 
 /** oldin — havola ishlashi uchun avval bajariladigan ish (masalan, darsni ulashilgan deb belgilash); false qaytarsa oyna ochilmaydi. */
 /** 16.12 (47 karta, 7B): «⋯» menyu ichidan ochish uchun — tugmasiz, faqat oynani ochadigan funksiya. */
-export function ulashishOch(nom, yol, { oldin } = {}) {
+export function ulashishOch(nom, yol0, { oldin } = {}) {
   return async () => {
-    if (oldin && (await oldin()) === false) return;
+    const o = oldin ? await oldin() : null;
+    if (o === false) return;
+    // 17.12: oldin {yol, matn} qaytarsa — havola va Telegram matni shundan olinadi (dars: doyse.uz/<fan>/<nom>)
+    const yol = o?.yol || yol0;
+    const tgMatn = o?.matn || nom;
     const url = saytHavola(yol);
     const kiritma = h('input.kiritma', { value: url, readOnly: true, 'aria-label': 'Havola', onclick: e => e.target.select() });
     const nusxa = async () => {
@@ -29,7 +33,7 @@ export function ulashishOch(nom, yol, { oldin } = {}) {
       { 'aria-label': 'Ulashish' },
       h('div.ulash__bosh', h('strong', nom), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
       kiritma,
-      h('div.ulash__amal', tugma('Havolani nusxalash', { ikonka: 'ulash', keng: true, onclick: nusxa }), tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', keng: true, onclick: () => (tashqiOch(tgUlash(botHavola(yol), nom)), d.close()) })),
+      h('div.ulash__amal', tugma('Havolani nusxalash', { ikonka: 'ulash', keng: true, onclick: nusxa }), tugma('Telegramda yuborish', { tur: 'oq', ikonka: 'telegram', keng: true, onclick: () => (tashqiOch(tgUlash(saytHavola(yol), tgMatn)), d.close()) })),
     );
     d.addEventListener('click', e => e.target === d && d.close());
     d.addEventListener('close', () => d.remove());
