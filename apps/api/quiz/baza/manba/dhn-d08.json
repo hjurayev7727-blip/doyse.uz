@@ -1,0 +1,1212 @@
+{
+ "fan": "Davlat va huquq nazariyasi 1",
+ "fan_kodi": "dhn1",
+ "mavzu": "Ijtimoiy munosabat va huquq",
+ "mavzu_id": "d08",
+ "dastur_mavzu_raqami": 8,
+ "manbalar": [
+  "Fan dasturi 2026-2027: M8/S8 «Ijtimoiy munosabat va huquq»",
+  "Ma’ruza M08, S.M. Jo‘rayev (Cyber university, 2026)",
+  "DHN darslik, 8-bob «Ijtimoiy munosabat va huquq»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 4, 35, 60, 75, 76-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi, 6, 8, 9, 12, 114, 116, 1135-moddalar (lex.uz/docs/-111189, amaldagi tahrir; 114-moddaning 3-qismi va 116-moddaning 2-qismi 05.06.2024 yildagi O‘RQ-931 tahririda)",
+  "O‘zbekiston Respublikasi Oila kodeksi, 14-modda; Mehnat kodeksi, 4-modda; Ma’muriy javobgarlik to‘g‘risidagi kodeks, 41, 212-moddalar (lex.uz, amaldagi tahrir)"
+ ],
+ "savollar": [
+  {
+   "id": "dhn1-08-01",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra ijtimoiy normalar asosan qanday munosabatlarni tartibga soladi?",
+   "o": [
+    "Kishilar va ular birlashmalari orasidagi munosabatlarni",
+    "Insonning tabiat bilan bevosita munosabatlarini",
+    "Faqat davlat organlari ichidagi xizmat munosabatlarini",
+    "Faqat inson va texnik qurilmalar o‘rtasidagi munosabatlarni"
+   ],
+   "c": 0,
+   "e": "Ijtimoiy normalar jamiyatda kishilar, ularning guruhlari va tashkilotlari o‘rtasidagi aloqalarni tartibga soladi; insonning tabiat ne’matlaridan yoki o‘zi yaratgan narsalardan foydalanishi o‘z-o‘zidan ijtimoiy aloqa emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-02",
+   "tur": "test",
+   "q": "Darslikka ko‘ra avlodlar o‘rtasidagi vorisiylikni ta’minlab, kattalar tajribasini yoshlarga uzatuvchi umumlashgan qoidalar qanday normalar?",
+   "o": [
+    "Korporativ normalar",
+    "Siyosiy normalar",
+    "An’ana normalari",
+    "Diniy normalar"
+   ],
+   "c": 2,
+   "e": "An’ana kattalar tajribasini yoshlarga uzatib, avlodlar vorisiyligini ta’minlaydi; u davlat majburlovi bilan emas, jamoatchilik e’tirofi bilan quvvatlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-03",
+   "tur": "test",
+   "q": "Talabalar Jo‘rayev Nodir va Sobirov Jasur 10 yildan beri do‘st. Darslikdagi tasnifga ko‘ra do‘stlik munosabati qaysi guruhga kiradi?",
+   "o": [
+    "Huquqiy tartibga solishga muhtoj va qodir munosabatlar",
+    "Huquq tartibga solishga qodir bo‘lmagan munosabatlar",
+    "Huquq qodir, ammo tartibga solishga muhtoj bo‘lmaganlar",
+    "Faqat korporativ normalar tartibga soladigan munosabatlar"
+   ],
+   "c": 1,
+   "e": "Do‘stlik, muhabbat va e’tiqod kishilarning ichki kechinmalariga asoslanadi, ularni tashqaridan nazorat qilib bo‘lmaydi; shu sababli huquq ularni tartibga sola olmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-04",
+   "tur": "test",
+   "q": "Mahalla faoli Qosimov Rustam yoshlarni kattalar bilan salomlashishga qonun orqali majburlashni taklif qildi. Darslikdagi tasnifga ko‘ra salomlashish qaysi guruhga kiradi?",
+   "o": [
+    "Huquq tartibga solishga qodir bo‘lmagan munosabatlar",
+    "Huquqiy tartibga solishga muhtoj va qodir munosabatlar",
+    "Faqat diniy normalar tartibga sola oladigan munosabatlar",
+    "Huquq qodir, ammo tartibga solishga muhtoj bo‘lmaganlar"
+   ],
+   "c": 3,
+   "e": "Salomlashish va mehmondo‘stlik tashqi xatti-harakatda namoyon bo‘ladi, ya’ni huquq ularni tartibga solishga qodir; biroq ularni axloq va odob normalari yetarli darajada tartibga solgani uchun huquqiy aralashuvga ehtiyoj yo‘q.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-05",
+   "tur": "test",
+   "q": "Tuman hokimi fermer Aliyev Sherzodga 10 gektar yer uchastkasini ijaraga berish to‘g‘risida qaror chiqardi. Darslik va ma’ruzaga ko‘ra bu qaror ijtimoiy munosabatlarni tartibga solishning qaysi turiga misol?",
+   "o": [
+    "Normativ tartibga solish",
+    "Odatiy tartibga solish",
+    "Diniy-axloqiy tartibga solish",
+    "Individual tartibga solish"
+   ],
+   "c": 3,
+   "e": "Qaror aniq shaxsga qaratilgan va bir martalik, u umumiy normani muayyan holatga tatbiq etadi. Bunday hujjat orqali amalga oshiriladigan ta’sir individual tartibga solishdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-06",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra normativ tartibga solishning individual tartibga solishdan asosiy farqi nimada?",
+   "o": [
+    "Uni amalga oshirish davlat organlariga tegishli",
+    "Noaniq doiradagi shaxslarga ko‘p marta qo‘llanadi",
+    "Og‘zaki shaklda ifodalanishi bilan ajralib turadi",
+    "Bir martalik vaziyatlarni tartibga solishga qaratiladi"
+   ],
+   "c": 1,
+   "e": "Normativ tartibga solish umumiy qoidalar orqali shaxslarning noaniq doirasiga va takrorlanadigan vaziyatlarga ta’sir qiladi; individual tartibga solish esa aniq shaxs va aniq holatga qaratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-07",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra normativ va individual tartibga solish o‘zaro qanday nisbatda bo‘ladi?",
+   "o": [
+    "Bir-birini to‘liq istisno etadi",
+    "Individual normativni siqib chiqaradi",
+    "Bir-birini to‘ldiradi va taqozo etadi",
+    "Normativ individualga umuman bog‘liq emas"
+   ],
+   "c": 2,
+   "e": "Umumiy norma aniq holatga individual hujjat orqali tatbiq etiladi, individual tartibga solish esa normativ asosga tayanadi; shuning uchun ikkalasi yagona tartibga solish tizimining bir-birini to‘ldiruvchi qismlaridir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-08",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ibtidoiy jamoada axloq, din va odat qorishiq holda bo‘lgan normalarga qaysi belgi xos emas?",
+   "o": [
+    "Rasmiy yozma hujjatlarda mustahkamlanganligi",
+    "Axloq, din va odatning bir-biridan ajralmasligi",
+    "Avloddan avlodga og‘zaki tarzda o‘tishi",
+    "Butun jamoa tomonidan qo‘llab-quvvatlanishi"
+   ],
+   "c": 0,
+   "e": "Bu normalar yozuv va davlat paydo bo‘lishidan oldin mavjud bo‘lgan, og‘zaki an’ana va jamoa obro‘si orqali yashagan. Rasmiy hujjatlarda mustahkamlanish keyingi, davlat va huquq bilan bog‘liq bosqichga xos.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-09",
+   "tur": "test",
+   "q": "Elektr montajchisi Ergashev Sanjar ishlab chiqarishdagi xavfsizlik qoidasini buzib, hamkasbining jarohatlanishiga sabab bo‘ldi va javobgarlikka tortildi. Darslikka ko‘ra bu qoida qanday norma sifatida namoyon bo‘ldi?",
+   "o": [
+    "Sof texnik norma",
+    "Texnik-huquqiy norma",
+    "Korporativ axloq normasi",
+    "Urf-odat normasi"
+   ],
+   "c": 1,
+   "e": "Texnik qoida inson va texnika munosabatini belgilaydi, lekin uning buzilishi boshqa shaxslar manfaatiga daxl qilib, qonun unga huquqiy oqibat bog‘laganda u texnik-huquqiy normaga aylanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-10",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra odat va an’ana normalarining kuchi asosan nimaga tayanadi?",
+   "o": [
+    "Tarixiy barqarorlik va jamoaviy e’tirofga",
+    "Davlat majburlovi va sud qarorlariga",
+    "Korxona ma’muriyatining buyruqlariga",
+    "Xalqaro shartnomalar va konvensiyalarga"
+   ],
+   "c": 0,
+   "e": "Odat ko‘p marta takrorlanib, kishilar odatiga aylangan qoida bo‘lib, uning kuchi rasmiy majburiylikda emas, uzoq vaqt barqaror amal qilgani va jamoa tomonidan tan olinganida.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-11",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra «inson — mashina» yoki «inson — mehnat quroli» tipidagi munosabatlarni qaysi normalar tartibga soladi?",
+   "o": [
+    "Korporativ normalar",
+    "Diniy normalar",
+    "Siyosiy normalar",
+    "Texnik normalar"
+   ],
+   "c": 3,
+   "e": "Bunday normalarning mazmuni tabiat qonunlari bilan belgilanadi, shuning uchun ular tor ma’noda ijtimoiy norma hisoblanmaydi; davlat ularga majburiy kuch berganda texnik-huquqiy norma vujudga keladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-12",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra ijtimoiy normani tabiat qonunidan ajratib turuvchi belgi qaysi?",
+   "o": [
+    "U kishilarning xohish-irodasidan qat’i nazar amal qiladi",
+    "U faqat moddiy olamdagi jarayonlarni tasvirlaydi",
+    "Uni buzish mumkin va bu ta’sir choralariga olib keladi",
+    "U har qanday sharoitda istisnosiz bajariladi"
+   ],
+   "c": 2,
+   "e": "Tabiat qonunlari obyektiv va muqarrar, ularni buzib bo‘lmaydi. Ijtimoiy norma esa kishilar irodasiga qaratilgan talab bo‘lib, undan chetga chiqish mumkin, shuning uchun u ta’sir choralari bilan ta’minlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-13",
+   "tur": "test",
+   "q": "Mahalla raisi Karimov Alisher shanba kuni Azizov Botirga 1 marta ko‘chani supurishni topshirdi. Darslikka ko‘ra bu topshiriq nima uchun ijtimoiy norma hisoblanmaydi?",
+   "o": [
+    "U faqat aniq shaxsga bir martalik qaratilgan",
+    "Mahalla raisi bunday topshiriq bera olmaydi",
+    "Topshiriq yozma shaklda rasmiylashtirilmagan",
+    "Topshiriq mahalla yig‘ini qarorisiz berilgan"
+   ],
+   "c": 0,
+   "e": "Ijtimoiy norma umumiy xulq qoidasi bo‘lib, shaxslarning noaniq doirasiga va takrorlanadigan vaziyatlarga qaratiladi. Muayyan shaxsga bir martalik topshiriq individual ko‘rsatma bo‘lib, norma emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-14",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy normalarning jamiyat to‘plagan tajribani avloddan avlodga yetkazish funksiyasi qanday ataladi?",
+   "o": [
+    "Baholovchi funksiya",
+    "Tartibga soluvchi funksiya",
+    "Transliyatsion funksiya",
+    "Muhofaza qiluvchi funksiya"
+   ],
+   "c": 2,
+   "e": "Normalar jamiyatning xulq-atvor borasidagi tajribasini saqlaydi va keyingi avlodlarga uzatadi; bu ularning transliyatsion funksiyasi deb ataladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-15",
+   "tur": "test",
+   "q": "Vazirlik buyrug‘i bilan barcha shahar avtobusi haydovchilari uchun har kuni reys oldidan tibbiy ko‘rikdan o‘tish tartibi belgilandi. Darslikka ko‘ra bu hujjat qaysi tartibga solish turiga kiradi?",
+   "o": [
+    "Individual tartibga solish",
+    "Normativ tartibga solish",
+    "Odatiy tartibga solish",
+    "Diniy-axloqiy tartibga solish"
+   ],
+   "c": 1,
+   "e": "Buyruq shaxslarning noaniq doirasiga, ya’ni barcha haydovchilarga qaratilgan va har bir reysda takror qo‘llanadi; bu umumiy qoida o‘rnatish, ya’ni normativ tartibga solishdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-16",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra muqaddas manbalar va ta’limotdan kelib chiqib, e’tiqod qiluvchilar uchun majburiy deb hisoblanadigan qoidalar qaysi normalar?",
+   "o": [
+    "Korporativ normalar",
+    "Texnik normalar",
+    "Siyosiy normalar",
+    "Diniy normalar"
+   ],
+   "c": 3,
+   "e": "Bunday normalar dindorlarning e’tiqodi va diniy jamoaning ta’siri orqali amal qiladi; dunyoviy davlatda ular huquq manbai hisoblanmaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-17",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra axloq kishilar xulq-atvorini qaysi mezonlar asosida baholaydi?",
+   "o": [
+    "Qonunga muvofiqlik va qonunga zidlik",
+    "Foydalilik va iqtisodiy samaradorlik darajasi",
+    "Go‘zallik va xunuklik, did va uslub",
+    "Ezgulik va yovuzlik, adolat va adolatsizlik"
+   ],
+   "c": 3,
+   "e": "Axloq xatti-harakatni yaxshi yoki yomon, ezgu yoki yovuz deb baholaydi. Qonuniylik mezoni huquqqa, go‘zallik mezoni estetikaga xos.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-18",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra axloq va huquqning tartibga solish doirasi qanday nisbatda?",
+   "o": [
+    "Huquqiy makon axloqiy makondan kengroq",
+    "Axloqiy makon huquqiy makondan kengroq",
+    "Ular bir-birini to‘liq qoplaydi",
+    "Ularning doirasi hech qayerda kesishmaydi"
+   ],
+   "c": 1,
+   "e": "Huquq tartibga soladigan munosabatlarning aksariyati axloqiy baho ham oladi, ammo axloq huquq aralashmaydigan ko‘plab sohalarni, masalan, do‘stlik va oilaviy samimiyatni ham qamrab oladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-19",
+   "tur": "test",
+   "q": "Bir davlatda qonun e’lon qilinmay, faqat amaldorlarga tarqatildi va fuqarolar unga zid xatti-harakati uchun jazolandi. Darslikda keltirilgan Lon Fuller talablari bo‘yicha qaysi talab buzilgan?",
+   "o": [
+    "Orqaga qaytmaslik talabi",
+    "Ziddiyatsizlik talabi",
+    "Oshkoralik talabi",
+    "Barqarorlik talabi"
+   ],
+   "c": 2,
+   "e": "Fuller qonuniylik talablari qatoriga qoidalarning e’lon qilinib, ular amal qiladigan shaxslarga ma’lum bo‘lishini kiritgan. E’lon qilinmagan qoida bo‘yicha jazolash ana shu oshkoralik talabini buzadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-20",
+   "tur": "test",
+   "q": "Tuman hokimligi masjid imom-xatibini tayinlash to‘g‘risida o‘z qarorini chiqarmoqchi. Konstitutsiyaga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: bu diniy tashkilotning ichki ishi",
+    "Mumkin, agar tashkilot a’zolari bunga rozilik bildirsa",
+    "Mumkin, chunki hokim o‘z hududida davlatni ifodalaydi",
+    "Faqat viloyat hokimi bunday qaror chiqara oladi"
+   ],
+   "c": 0,
+   "e": "Diniy tashkilotlar davlatdan ajratilgan va qonun oldida teng, davlat ularning faoliyatiga aralashmaydi. Imom-xatibni tayinlash tashkilotning ichki ishi bo‘lib, hokimlik vakolatiga kirmaydi.",
+   "asos": "Konstitutsiya 75-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-21",
+   "tur": "test",
+   "q": "«Samo Bank» AJ raqobatchi bank to‘lovga qodir emasligi haqida ataylab yolg‘on xabar tarqatib, uning mijozlarini o‘ziga og‘dirdi. FK ga ko‘ra tadbirkorlar huquqlarini amalga oshirishda yana nimaga rioya etishlari kerak?",
+   "o": [
+    "Diniy ko‘rsatmalarga",
+    "Ish odobi qoidalariga",
+    "Xalqaro bank odatlariga",
+    "Mahalliy an’analarga"
+   ],
+   "c": 1,
+   "e": "Barcha shaxslar huquqlarini amalga oshirishda jamiyatning ma’naviy tamoyillari va axloqiy normalarini hurmat qilishi, tadbirkorlar esa ish odobi qoidalariga ham rioya etishi kerak; buzilganda sud huquqni himoya qilishni rad etishi mumkin.",
+   "asos": "FK 9-modda 4-qism, 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-22",
+   "tur": "test",
+   "q": "Fuqaro Ismoilov Davron yangi yig‘im to‘g‘risidagi qonunni «axloqan adolatsiz» deb hisoblab, uni to‘lashdan bosh tortdi va javobgarlikka tortildi. Bu holat huquq va axloq nisbati haqida nimani ko‘rsatadi?",
+   "o": [
+    "Qonun shaxsiy axloqiy bahodan qat’i nazar majburiy",
+    "Axloqiy e’tiroz qonuniy majburiyatni to‘xtatib turadi",
+    "Yig‘im to‘g‘risidagi qonun axloq bilan tartibga solinadi",
+    "Shaxs axloqiy bahosiga ko‘ra qonunni rad eta oladi"
+   ],
+   "c": 0,
+   "e": "Fuqarolar Konstitutsiya va qonunlarga rioya etishga majbur; qonunga shaxsiy axloqiy e’tiroz uni bajarmaslikka asos bo‘lmaydi. Norozilik qonunni o‘zgartirish uchun belgilangan yo‘llar orqali bildiriladi.",
+   "asos": "Konstitutsiya 60-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-23",
+   "tur": "test",
+   "q": "Davlat qonun bilan muayyan odatga amal qilganlik uchun ma’muriy javobgarlik belgiladi. Darslik va ma’ruzaga ko‘ra davlatning bu odatga munosabati qanday shaklda?",
+   "o": [
+    "Odatni sanksiyalab, huquq manbaiga aylantirish",
+    "Odatga nisbatan betaraf, befarq munosabat",
+    "Odatni korporativ normaga aylantirish",
+    "Odatni jamiyatga zid deb taqiqlash"
+   ],
+   "c": 3,
+   "e": "Davlat foydali odatni sanksiyalaydi, huquqiy ahamiyatsiz odatga befarq qaraydi, jamiyat manfaatlariga zid odatni esa taqiqlaydi; javobgarlik belgilash taqiqlash shaklidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-24",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Gustav Radbrux 1946-yilda ilgari surgan formulada pozitiv qonunning adolatga zidligi chidab bo‘lmas darajaga yetsa, u qanday baholanadi?",
+   "o": [
+    "Shaklan to‘g‘ri qabul qilingani uchun so‘zsiz bajariladi",
+    "Faqat parlament bekor qilgach, uni rad etish mumkin",
+    "U huquq sifatida adolatga yo‘l bo‘shatishi kerak",
+    "Bu holda axloq va qonun teng kuchga ega bo‘ladi"
+   ],
+   "c": 2,
+   "e": "Radbrux formulasiga ko‘ra odatda pozitiv qonun adolatsiz bo‘lsa ham ustun turadi, biroq adolatsizlik chidab bo‘lmas darajaga yetganda qonun adolatga yo‘l bo‘shatadi va haqiqiy huquq sifatida qaralmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-25",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Lon Fuller sanab o‘tgan huquqning qonuniylik talablari qatoriga qaysi biri kirmaydi?",
+   "o": [
+    "Normaning diniy manbaga tayanishi",
+    "Qonunlarning orqaga qaytmasligi",
+    "Normalarning o‘zaro ziddiyatsizligi",
+    "Talablarning bajarib bo‘ladiganligi"
+   ],
+   "c": 0,
+   "e": "Fuller talablari qonunlarning shakliy sifatlariga, masalan umumiylik, aniqlik va barqarorlikka oid; normaning diniy manbaga tayanishi ular qatorida yo‘q.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-26",
+   "tur": "test",
+   "q": "Darslikka ko‘ra Herbert Xart qarashida huquq va axloq o‘rtasidagi bog‘liqlik qanday?",
+   "o": [
+    "Axloqqa zid qonun umuman huquq hisoblanmaydi",
+    "Huquq davlat yozib qo‘ygan axloq normalarining o‘zi",
+    "Ular o‘rtasida zaruriy mantiqiy bog‘liqlik yo‘q",
+    "Huquq faqat qonuniylik talablariga rioya qilsagina huquqdir"
+   ],
+   "c": 2,
+   "e": "Xart yuridik pozitivizm vakili sifatida huquqning mavjudligi uning axloqiy qadriga bog‘liq emasligini, ya’ni huquq va axloqni ajratish tezisini ilgari surgan, ammo ularning amalda o‘zaro ta’sirini inkor etmagan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-27",
+   "tur": "test",
+   "q": "Valiyev Jahongir ustozining tug‘ilgan kunini bilsa ham, uni tabriklamadi. Darslik va ma’ruzaga ko‘ra bu xatti-harakat qaysi norma nuqtai nazaridan baholanadi?",
+   "o": [
+    "Huquq normasi; ma’muriy jarima qo‘llanadi",
+    "Axloq normasi; huquqiy oqibat kelmaydi",
+    "Korporativ norma; tashkilotdan chiqariladi",
+    "Texnik norma; intizomiy javobgarlik keladi"
+   ],
+   "c": 1,
+   "e": "Tabriklash odob va hurmat ifodasi bo‘lib, huquqiy majburiyat emas. Bunday xatti-harakatga faqat axloqiy baho beriladi va u yuridik javobgarlikka olib kelmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-28",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra davlat hokimiyatini qo‘lga kiritish va amalga oshirish bilan bog‘liq munosabatlarni asosan qaysi normalar tartibga soladi?",
+   "o": [
+    "Diniy normalar",
+    "Estetik normalar",
+    "Texnik normalar",
+    "Siyosiy normalar"
+   ],
+   "c": 3,
+   "e": "Siyosiy normalar ijtimoiy guruhlar, millatlar, partiyalar va davlat o‘rtasidagi hokimiyat bilan bog‘liq munosabatlarni tartibga soladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-29",
+   "tur": "test",
+   "q": "Talaba Mirzayeva Shahnoza: «Huquq normasi axloq normasidan hech narsasi bilan farq qilmaydi», dedi. Darslik va ma’ruzaga ko‘ra quyidagilardan qaysi belgi aynan huquq normasini ajratib turadi?",
+   "o": [
+    "Ijtimoiy shartlanganligi",
+    "Takroriy qo‘llanilishi",
+    "Xulq-atvor namunasi bo‘lishi",
+    "Qat’iy rasmiy aniqlikka egaligi"
+   ],
+   "c": 3,
+   "e": "Takroriylik, ijtimoiy shartlanganlik va xulq namunasi bo‘lish barcha ijtimoiy normalarga xos; mazmunning rasmiy hujjat matnida qat’iy ifodalanishi esa huquq normasining o‘ziga xos belgisidir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-30",
+   "tur": "test",
+   "q": "Darslikka ko‘ra quyidagilardan qaysi biri ijtimoiy tartibga solish zaruratining sababi emas?",
+   "o": [
+    "Kishilar manfaatlarini muvofiqlashtirish",
+    "Davlat apparatini kengaytirishga intilish",
+    "Jamiyatda tartib va barqarorlikni ta’minlash",
+    "Mehnat va resurslar taqsimotini uyushtirish"
+   ],
+   "c": 1,
+   "e": "Ijtimoiy tartibga solish kishilar birgalikda yashashi, manfaatlarni muvofiqlashtirish va tartibni saqlash ehtiyojidan kelib chiqadi. U davlatdan ham oldin mavjud bo‘lgan, shuning uchun davlat apparatining o‘sishi uning sababi emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-31",
+   "tur": "test",
+   "q": "Mehnat kodeksi yillik ta’til muddatini umumiy belgilaydi, xodim Saidova Malika qachon ta’tilga chiqishini esa ish beruvchi buyrug‘i aniqlaydi. Darslik va ma’ruzaga ko‘ra bu misol nimani ko‘rsatadi?",
+   "o": [
+    "Individual hujjat normativ hujjatdan ustun turadi",
+    "Bu holatda normativ tartibga solish keraksiz bo‘ladi",
+    "Umumiy norma individual hujjat orqali konkretlashadi",
+    "Buyruq bilan yangi umumiy norma yaratiladi"
+   ],
+   "c": 2,
+   "e": "Qonun umumiy qoidani belgilaydi, buyruq esa uni aniq xodim va aniq muddatga tatbiq etadi. Individual hujjat normativ asosga tayanadi va undan chetga chiqa olmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-32",
+   "tur": "test",
+   "q": "Diniy tashkilot o‘z a’zolariga ro‘za tutishni buyuradi. Tashkilot a’zosi Rasulov Sanjar ro‘za tutmadi. Davlat bu holatga qanday munosabatda bo‘ladi?",
+   "o": [
+    "Aralashmaydi, bu shaxsning o‘z e’tiqod erkinligi masalasi",
+    "Tashkilot talabi bilan Sanjarga ma’muriy jarima soladi",
+    "Prokuratura orqali diniy talab bajarilishini ta’minlaydi",
+    "Sanjarni tashkilotdan majburan chiqarishni talab qiladi"
+   ],
+   "c": 0,
+   "e": "Har kim istalgan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega, davlat diniy tashkilotlar faoliyatiga aralashmaydi. Diniy normalar faqat e’tiqod va jamoa ta’siri bilan ta’minlanadi.",
+   "asos": "Konstitutsiya 35-modda; Konstitutsiya 75-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-08-33",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra quyidagi belgilardan qaysi biri barcha ijtimoiy normalarga xos?",
+   "o": [
+    "Faqat davlat tomonidan o‘rnatilganligi",
+    "Xulq-atvorning umumiy qoidasi bo‘lishi",
+    "Rasmiy hujjatlarda yozib qo‘yilganligi",
+    "Davlat majburlovi bilan ta’minlanganligi"
+   ],
+   "c": 1,
+   "e": "Har qanday ijtimoiy norma kishilar xulq-atvorining umumiy qoidasidir. Davlat tomonidan o‘rnatilish, rasmiy shakl va davlat majburlovi esa faqat huquq normalariga xos.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-34",
+   "tur": "test",
+   "q": "Mahalla yig‘inida oqsoqollar ayrim yoshlarning kattalarga hurmatsizligini «uyat» deb qoraladi. Ma’ruzaga ko‘ra bunda ijtimoiy normaning qaysi funksiyasi namoyon bo‘ldi?",
+   "o": [
+    "Baholovchi funksiya",
+    "Iqtisodiy funksiya",
+    "Tashkiliy funksiya",
+    "Muhofaza qiluvchi funksiya"
+   ],
+   "c": 0,
+   "e": "Norma xatti-harakatni maqbul yoki nomaqbul deb ko‘rsatish uchun mezon bo‘lib xizmat qiladi. Oqsoqollar xulqqa norma asosida salbiy baho berdi, bu baholovchi funksiyadir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-35",
+   "tur": "test",
+   "q": "Darslik va ma’ruzaga ko‘ra huquq normalari axloq normalaridan farqli ravishda qanday ifodalanadi?",
+   "o": [
+    "Kishilar ongida va jamoatchilik fikrida",
+    "Diniy kitoblar va rivoyatlar matnida",
+    "Og‘zaki an’analar, maqol va matallarda",
+    "Rasmiy manbalarda, avvalo qonunlarda"
+   ],
+   "c": 3,
+   "e": "Huquq normalari rasmiy shaklga ega bo‘lib, qonunlar va boshqa normativ-huquqiy hujjatlarda mustahkamlanadi. Axloq normalari esa asosan kishilar ongida va jamoatchilik fikrida yashaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-36",
+   "tur": "tf",
+   "q": "Darslik va ma’ruzaga ko‘ra barcha ijtimoiy munosabatlar huquq bilan tartibga solinishi kerak.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Huquq faqat ijtimoiy ahamiyatli va tashqi nazoratga qodir munosabatlarni tartibga soladi; do‘stlik, muhabbat kabi munosabatlar uning doirasidan tashqarida.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-37",
+   "tur": "tf",
+   "q": "Darslik va ma’ruzaga ko‘ra ijtimoiy tartibga solish faqat davlat paydo bo‘lgandan keyin vujudga kelgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ibtidoiy jamoada ham kishilar xulqi qorishiq ijtimoiy normalar bilan tartibga solingan; davlat bilan birga faqat huquqiy tartibga solish paydo bo‘lgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-38",
+   "tur": "tf",
+   "q": "«Bog‘bon» shirkati a’zolarining umumiy yig‘ilishi suvdan foydalanish navbatini belgiladi. Ma’ruzaga ko‘ra bu ichki qoida shirkat a’zosi bo‘lmagan qo‘shni fermer uchun ham majburiy hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tashkilot o‘z ichki qoidalari bilan faqat o‘z a’zolarining xulqini tartibga soladi; unga a’zo bo‘lmagan shaxsga bu qoidalar majburiy emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-39",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra Herbert Xart har qanday huquqiy tizim inson yashashi ehtiyojlaridan kelib chiquvchi tabiiy huquqning minimal mazmunini o‘z ichiga olishini tan olgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xart huquq va axloqni ajratsa ham, kishilar zaifligi va resurslar cheklanganligi tufayli har qanday tizimda hayot va mulkni himoya qiluvchi minimal qoidalar bo‘lishini tan olgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-40",
+   "tur": "tf",
+   "q": "Talaba Aliyeva Dilfuza professorga qo‘pol muomala qildi va universitet odob-axloq qoidalari asosida unga hayfsan berildi. Ma’ruzaga ko‘ra bu holatda tashkilotning ichki qoidasi bilan bir qatorda axloq normasi ham buzilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bir xatti-harakat bir vaqtning o‘zida bir necha turdagi normalarni buzishi mumkin: qo‘pollik umumiy axloqqa zid, odob qoidalari esa uni tashkilot ichida ham taqiqlaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-41",
+   "tur": "yoz",
+   "q": "Ibtidoiy jamoada axloq, din va odat qorishiq bo‘lgan yagona xulq qoidalari darslik va ma’ruzada qanday ataladi? (ko‘plikda, 1 so‘z)",
+   "w": "mononormalar",
+   "len": 12,
+   "e": "Bu normalarda turli ijtimoiy tartibga soluvchilar hali bir-biridan ajralmagan bo‘lib, ular jamoa hayotining barcha jihatlarini qamrab olgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-42",
+   "tur": "yoz",
+   "q": "Qo‘shnilar Hakimov Bobur va Rashidov Eldor uy ijarasi shartlarini o‘zaro kelishib, yozma shartnoma tuzdi. Ma’ruzaga ko‘ra taraflarning o‘zlari amalga oshiradigan individual tartibga solish shakli qanday ataladi? (1 so‘z)",
+   "w": "avtonom",
+   "len": 7,
+   "e": "Individual tartibga solish hokimiyatli shaklda vakolatli organ qarori bilan, avtonom shaklda esa taraflarning teng asosdagi kelishuvi bilan amalga oshiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-43",
+   "tur": "yoz",
+   "q": "Qishloqda har yili bahorda ariqlarni tozalash uchun hashar uyushtirish qoidasi shunday vaziyat har gal yuzaga kelganda qo‘llanadi. Darslik va ma’ruzaga ko‘ra ijtimoiy normaning bu belgisi qanday ataladi? (1 so‘z)",
+   "w": "takroriylik",
+   "len": 11,
+   "e": "Norma bir martalik ko‘rsatma emas, u tegishli vaziyat har safar yuzaga kelganda qayta-qayta qo‘llanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-44",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra Lon Fuller huquq tizimining qonuniylik talablarini huquqning qanday «axloqi» deb atagan? (1 so‘z)",
+   "w": "ichki",
+   "len": 5,
+   "e": "Fuller bu talablarni huquqning o‘z tabiatidan kelib chiquvchi «ichki axloq» deb atagan; ular buzilsa, tizim huquq sifatida muvaffaqiyatsiz bo‘ladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-45",
+   "tur": "sl",
+   "q": "Darslik va ma’ruzaga ko‘ra munosabat huquqiy tartibga solish predmetiga kirishi uchun nechta shartga javob berishi kerak?",
+   "v": 3,
+   "mn": 1,
+   "mx": 8,
+   "tol": 0,
+   "e": "Munosabat irodaviy, ijtimoiy ahamiyatli va tashqi nazoratga qodir bo‘lishi lozim.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-46",
+   "tur": "sl",
+   "q": "Darslikka ko‘ra Lon Fuller huquqning qonuniylik talablarini nechta deb ko‘rsatgan?",
+   "v": 8,
+   "mn": 2,
+   "mx": 15,
+   "tol": 0,
+   "e": "Umumiylik, oshkoralik, orqaga qaytmaslik, aniqlik, ziddiyatsizlik, bajarib bo‘ladiganlik, barqarorlik va rasmiy harakatlarning e’lon qilingan qoidaga mosligi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-47",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra ijtimoiy munosabat ta’rifida nechta muhim belgi ajratib ko‘rsatilgan?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Munosabat kamida 2 ishtirokchini taqozo etadi, ongli va irodaviy, nisbatan barqaror hamda takrorlanuvchi bo‘ladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-48",
+   "tur": "tr",
+   "q": "Darslikdagi normativ va individual tartibga solish nisbatiga ko‘ra oldi-sotdi munosabatini tartibga solish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qonun oldi-sotdi shartnomasining umumiy qoidalarini belgilaydi",
+    "Taraflar narx va topshirish muddatini kelishadi",
+    "Shartnoma imzolanadi",
+    "Sotuvchi tovarni topshiradi, xaridor haqini to‘laydi"
+   ],
+   "e": "Avval umumiy norma mavjud bo‘ladi, so‘ng taraflar uni o‘z kelishuvi bilan konkretlashtiradi va shartnoma asosida huquq hamda majburiyatlar amalga oshiriladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-49",
+   "tur": "tr",
+   "q": "Darslik va ma’ruzada sanalgan ijtimoiy norma belgilarining 4 tasini ular sanalgan tartibda joylashtiring.",
+   "o": [
+    "Umumiy xarakter",
+    "Xulq-atvor namunasi bo‘lish",
+    "Ijtimoiy shartlanganlik",
+    "Sanksiya bilan ta’minlanganlik"
+   ],
+   "e": "Ikkala manba avval normaning umumiyligi va takroriyligini, so‘ng uning xulq namunasi ekanini, ijtimoiy shartlanganligini va sanksiya bilan ta’minlanishini ko‘rsatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-08-50",
+   "tur": "tr",
+   "q": "Ma’ruza va darslikka ko‘ra ijtimoiy normalar tizimida yetakchi regulyatorning tarixiy almashinuvini tartiblang.",
+   "o": [
+    "Ajratilmagan yagona xulq qoidalari yetakchilik qiladi",
+    "Odat va diniy normalar yetakchi o‘rinni egallaydi",
+    "Huquq normalari markaziy o‘ringa chiqadi"
+   ],
+   "e": "Ibtidoiy jamoada odat, axloq va dinning boshlang‘ich shakllari ajratilmagan qoidalarda birlashgan; an’anaviy jamiyatda odat va din yetakchi bo‘lgan, zamonaviy davlatda esa huquq markaziy o‘ringa chiqqan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  }
+ ],
+ "kazuslar": [
+  {
+   "id": "dhn1-08-k1",
+   "daraja": 1,
+   "metod": "IRAC",
+   "fabula": "Samarqandlik Turg‘unov Sardor ko‘cha o‘rtasida, qo‘shnilar oldida keksa qo‘shnisi Xolmatova Mehrinisoni qo‘pol so‘zlar bilan haqorat qildi, uning sha’ni va qadr-qimmatini kamsitdi. Mahalla oqsoqollari Sardorni yig‘inda qoraladi. Mehriniso opa ichki ishlar organiga ariza berdi. Sardor «bu axloqiy masala, mahalla tanbehi yetarli, davlatning bunga aloqasi yo‘q» deb hisoblaydi.",
+   "savollar": [
+    "Sardorning xatti-harakati qaysi turdagi normalarni buzgan?",
+    "Ularga qanday ta’sir choralari to‘g‘ri keladi va Sardorning fikri asoslimi?"
+   ],
+   "irac": {
+    "muammo": "Bitta xatti-harakat ham axloq, ham huquq normasini buzganda qanday ta’sir choralari qo‘llanadi va jamoatchilik qoralashi yuridik javobgarlikni istisno etadimi?",
+    "norma": "Konstitutsiyaning 60-moddasiga ko‘ra fuqarolar boshqa insonlarning huquqlari, erkinliklari, sha’ni va qadr-qimmatini hurmat qilishga majbur. MJtK 41-moddasi haqorat qilishni, ya’ni shaxsning sha’ni va qadr-qimmatini qasddan kamsitishni BHMning 20 baravaridan 40 baravarigacha jarima bilan jazolaydi. MJtK 212-moddasiga ko‘ra bu huquqbuzarlik bo‘yicha jabrlanuvchi bilan yarashilganda ma’muriy javobgarlikdan ozod qilish mumkin.",
+    "tahlil": "Kattalarni hurmat qilish va qo‘pollikka yo‘l qo‘ymaslik axloq talabi, shuning uchun oqsoqollarning qoralashi axloqiy sanksiyadir. Ayni paytda sha’ni va qadr-qimmatni qasddan kamsitish qonunda huquqbuzarlik sifatida belgilangan, ya’ni huquq normasi ham buzilgan. Axloqiy sanksiya jamoatchilik fikri bilan, huquqiy sanksiya esa davlat majburlovi bilan ta’minlanadi; biri ikkinchisini istisno etmaydi. Mahalla tanbehi qonunda javobgarlikdan ozod qilish asosi sifatida nazarda tutilmagan; bu huquqbuzarlik bo‘yicha esa, masalan, jabrlanuvchi bilan yarashish shunday asos bo‘lishi mumkin.",
+    "xulosa": "Sardor bir vaqtda axloq va huquq normasini buzgan. Mahalla qoralashi ma’muriy javobgarlikni istisno etmaydi, shu sababli uning fikri asossiz: u MJtK 41-moddasi bo‘yicha jarimaga tortilishi mumkin, Mehriniso opa bilan yarashilgan taqdirda javobgarlikdan ozod etilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Bir qilmishda 2 tur normaning buzilishi masalasi qo‘yilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 60-modda, MJtK 41 va 212-moddalar ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Axloqiy va huquqiy sanksiyalarning manbai va mustaqilligi asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "Sardorning fikriga va javobgarlik imkoniyatiga aniq javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 60-modda; MJtK 41-modda; MJtK 212-modda"
+  },
+  {
+   "id": "dhn1-08-k2",
+   "daraja": 2,
+   "metod": "IRAC",
+   "fabula": "«Nur Savdo» MChJ direktori Nazarov Ilhom korxonaning ichki odob qoidalariga har kuni ish boshida barcha xodimlar qatnashadigan jamoaviy diniy duo o‘qishni kiritdi. Sotuvchi Qurbonova Sevara bunda qatnashmadi va o‘z e’tiqodi bunga yo‘l qo‘ymasligini aytdi. Direktor «jamoa qadriyatlariga zid xulq» deb Sevara bilan mehnat shartnomasini bekor qildi va bu ichki qoida hammaga majburiy ekanini ta’kidladi.",
+   "savollar": [
+    "Korxonaning ichki qoidasi diniy marosimni xodimlar uchun majburiy qila oladimi?",
+    "Sevara bilan mehnat shartnomasining bekor qilinishi qanday baholanadi?"
+   ],
+   "irac": {
+    "muammo": "Tashkilotning ichki qoidasi diniy normani xodimlar uchun majburiy qilishi va unga amal qilmaganlik uchun ishdan bo‘shatish konstitutsiyaviy va mehnat qonunchiligiga mos keladimi?",
+    "norma": "Konstitutsiyaning 35-moddasiga ko‘ra hamma uchun vijdon erkinligi kafolatlanadi, har kim istalgan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqiga ega, diniy qarashlarni majburan singdirishga yo‘l qo‘yilmaydi. Mehnat kodeksining 4-moddasi mehnat sohasida kamsitishni, shu jumladan dinga bo‘lgan munosabati va e’tiqodi bo‘yicha kamsitishni taqiqlaydi.",
+    "tahlil": "Tashkilotning ichki qoidalari faqat qonun doirasida amal qiladi va qonundan yuqori tura olmaydi. Diniy marosim e’tiqod masalasi bo‘lib, uni ish beruvchi o‘z hujjati bilan majburiy qilishi diniy qarashlarni majburan singdirishning bir ko‘rinishidir. Sevara mehnat majburiyatlarini buzmagan, uning shartnomasi faqat e’tiqodi sababli bekor qilingan; bu dinga munosabat bo‘yicha kamsitishdir. Ichki qoidaning «hammaga majburiyligi» uni qonuniy qilmaydi.",
+    "xulosa": "Ichki qoidaning diniy marosimni majburiy qilgan qismi Konstitutsiyaga zid va qo‘llanmaydi. Shartnomaning bekor qilinishi kamsituvchi va qonunga zid; Sevara ishga tiklanishni sud tartibida talab qilishi mumkin."
+   },
+   "baholash": [
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Ichki qoida va vijdon erkinligi to‘qnashuvi aniqlangan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "Konstitutsiya 35-modda va MK 4-modda ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Ichki qoida chegarasi, majburlash va kamsitish belgilari tahlil qilingan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "2 savolga asoslangan javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "Konstitutsiya 35-modda; MK 4-modda"
+  },
+  {
+   "id": "dhn1-08-k3",
+   "daraja": 3,
+   "metod": "CIRAC",
+   "fabula": "Tadbirkor Saidov Akmal qarindoshi Rahmatov Bahodir bilan notarial tasdiqlanmagan yozma shartnoma tuzdi: agar Bahodir 3 oy ichida rafiqasi bilan ajrashsa, Akmal unga 200 mln so‘m to‘laydi. Akmal avans sifatida 50 mln so‘m berdi. Bahodir ajrashish uchun ariza berdi, so‘ng fikridan qaytib, arizani qaytarib oldi. Akmal avansni qaytarishni talab qilib sudga murojaat qildi. Bahodir esa shartnomaga tayanib qolgan 150 mln so‘mni undirishni so‘rab qarshi da’vo qo‘ydi va «shartnoma erkinligi» tamoyilini keltirdi.",
+   "savollar": [
+    "Shartnoma haqiqiymi?",
+    "Bahodirning qarshi da’vosi qanoatlantiriladimi?",
+    "Avans masalasi qanday hal etiladi?"
+   ],
+   "dastlabki_xulosa": "Bitim axloq asoslariga atayin qarshi maqsadda tuzilgani uchun o‘z-o‘zidan haqiqiy emas; uning asosida summa undirib bo‘lmaydi, berilgan avans qaytarilishi kerak.",
+   "irac": {
+    "muammo": "Oilani buzishga undovchi maqsadda tuzilgan bitim axloq asoslariga zid bo‘lgani uchun haqiqiy emasmi va uning oqibatlari qanday?",
+    "norma": "FK 116-moddasiga ko‘ra qonunchilik talablariga muvofiq kelmaydigan mazmundagi bitim, shuningdek huquq-tartibot yoki axloq asoslariga atayin qarshi maqsadda tuzilgan bitim o‘z-o‘zidan haqiqiy emas va unga 114-moddaning 2-qismi qo‘llanadi. FK 114-moddasining 1-qismiga ko‘ra haqiqiy bo‘lmagan bitim tuzilgan paytidan boshlab haqiqiy emas, 2-qismiga ko‘ra taraflarning har biri olgan hamma narsani qaytarib berishi shart. Konstitutsiyaning 76-moddasiga ko‘ra oila jamiyat va davlat muhofazasida.",
+    "tahlil": "Shartnomaning predmeti nikohni pul evaziga bekor qildirish bo‘lib, bu oila qadriyatiga va jamiyatning axloq asoslariga atayin qarshi maqsaddir; taraflar buni bilgan. Bunday bitim sudning qarorisiz, tuzilgan paytidan haqiqiy emas, shuning uchun u hech qanday majburiyat tug‘dirmaydi. Shartnoma erkinligi qonun va axloq asoslari doirasida amal qiladi, uni oilani buzishni rag‘batlantirishga ishlatib bo‘lmaydi. Bahodir hech qanday shart bajarilishiga ham tayanmaydi, chunki bitimning o‘zi yuridik oqibat tug‘dirmaydi. Haqiqiy emaslik oqibati sifatida taraflar olgan narsalarni qaytaradi.",
+    "xulosa": "Shartnoma o‘z-o‘zidan haqiqiy emas. Bahodirning 150 mln so‘m undirish haqidagi qarshi da’vosi rad etiladi. U olingan 50 mln so‘mni Akmalga qaytarishi shart, chunki haqiqiy emaslik oqibati restitutsiyadir."
+   },
+   "baholash": [
+    {
+     "bosqich": "Dastlabki xulosa (C)",
+     "mezon": "Bitimning haqiqiyligi haqida qisqa dastlabki pozitsiya bildirilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Muammo (I)",
+     "mezon": "Axloq asoslariga zid bitim va uning oqibatlari masalasi ajratilgan",
+     "ball": 1
+    },
+    {
+     "bosqich": "Norma (R)",
+     "mezon": "FK 114-modda 1, 2-qismlar, 116-modda va Konstitutsiya 76-modda ko‘rsatilgan",
+     "ball": 2
+    },
+    {
+     "bosqich": "Tahlil (A)",
+     "mezon": "Bitim maqsadi, shartnoma erkinligi chegarasi va restitutsiya asoslangan",
+     "ball": 4
+    },
+    {
+     "bosqich": "Xulosa (C)",
+     "mezon": "3 savolga yakuniy javob berilgan",
+     "ball": 2
+    }
+   ],
+   "asos": "FK 114-modda 1-qism, 2-qism; FK 116-modda 1-qism; Konstitutsiya 76-modda"
+  }
+ ],
+ "kartochkalar": [
+  {
+   "id": "dhn1-08-kt01",
+   "atama": "Ijtimoiy munosabat",
+   "tarif": "Kishilar va ularning birlashmalari o‘rtasida jamiyat hayoti jarayonida vujudga keladigan aloqalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt02",
+   "atama": "Ijtimoiy norma",
+   "tarif": "Jamiyatda kishilar xulq-atvorini tartibga soluvchi umumiy, takroriy qo‘llanadigan qoida.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt03",
+   "atama": "Ijtimoiy tartibga solish",
+   "tarif": "Ijtimoiy normalar va boshqa vositalar yordamida kishilar xulqiga tartibli tus berish jarayoni.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt04",
+   "atama": "Normativ tartibga solish",
+   "tarif": "Shaxslarning noaniq doirasiga va takrorlanadigan vaziyatlarga qaratilgan umumiy qoidalar orqali ta’sir.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt05",
+   "atama": "Individual tartibga solish",
+   "tarif": "Aniq shaxs va aniq holatga qaratilgan, umumiy normani konkretlashtiruvchi ta’sir.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt06",
+   "atama": "Mononormalar",
+   "tarif": "Ibtidoiy jamoadagi axloq, din va odat ajralmagan holda birlashgan yagona xulq qoidalari.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt07",
+   "atama": "Texnik normalar",
+   "tarif": "Insonning tabiat, texnika va mehnat qurollari bilan munosabatini belgilovchi qoidalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt08",
+   "atama": "Texnik-huquqiy norma",
+   "tarif": "Buzilishiga huquqiy oqibat bog‘langan, qonunchilikda mustahkamlangan texnik qoida.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt09",
+   "atama": "Axloq",
+   "tarif": "Ezgulik va yovuzlik, adolat va adolatsizlik tasavvurlariga asoslangan, jamoatchilik fikri va vijdon bilan ta’minlanadigan normalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt10",
+   "atama": "Korporativ normalar",
+   "tarif": "Jamoat birlashmalari va boshqa tashkilotlar o‘z a’zolari uchun o‘rnatadigan ichki qoidalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt11",
+   "atama": "Urf-odat",
+   "tarif": "Ko‘p marta takrorlanib kishilar odatiga aylangan, odatlanish kuchi bilan ta’minlanadigan xulq qoidasi.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt12",
+   "atama": "Diniy normalar",
+   "tarif": "Muqaddas deb hisoblangan manbalardan kelib chiquvchi, dindorlar e’tiqodi bilan ta’minlanadigan qoidalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt13",
+   "atama": "Huquqiy tartibga solish predmeti",
+   "tarif": "Irodaviy, ijtimoiy ahamiyatli va tashqi nazoratga qodir ijtimoiy munosabatlar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt14",
+   "atama": "Radbrux formulasi",
+   "tarif": "Pozitiv qonunning adolatsizligi chidab bo‘lmas darajaga yetsa, u adolatga yo‘l bo‘shatadi degan qoida (1946).",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt15",
+   "atama": "Huquqning ichki axloqi",
+   "tarif": "Fullerning qonuniylik talablari: umumiylik, oshkoralik, orqaga qaytmaslik, aniqlik, ziddiyatsizlik va boshqalar.",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt16",
+   "atama": "Ajratish tezisi",
+   "tarif": "Huquqning mavjudligi uning axloqiy qadriga zaruriy bog‘liq emasligi haqidagi pozitivistik qarash (Xart).",
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-kt17",
+   "atama": "Vijdon erkinligi",
+   "tarif": "Har kimning istalgan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik huquqi; diniy qarashlarni majburan singdirish taqiqlanadi.",
+   "asos": "Konstitutsiya 35-modda"
+  },
+  {
+   "id": "dhn1-08-kt18",
+   "atama": "Axloq asoslariga zid bitim",
+   "tarif": "Huquq-tartibot yoki axloq asoslariga atayin qarshi maqsadda tuzilgan, o‘z-o‘zidan haqiqiy bo‘lmagan bitim.",
+   "asos": "FK 116-modda 1-qism"
+  }
+ ],
+ "sudya": [
+  {
+   "id": "dhn1-08-s1",
+   "vaziyat": "Mahalla yig‘ini hasharga chiqmagan fuqaro Hamroyev Odilga 500 ming so‘m «jarima» to‘lash majburiyatini yukladi va to‘lamasa, mahalla tavsiyanomasi berilmasligini e’lon qildi. Odil yig‘in qarorini sudda nizolashdi. Siz sudya sifatida qanday qaror qilasiz?",
+   "variantlar": [
+    "Qarorning jarima qismini haqiqiy emas deb topaman",
+    "Qarorni mahalla odatiga mosligi uchun o‘z kuchida qoldiraman",
+    "Odilni hasharga chiqishga majburlayman"
+   ],
+   "c": 0,
+   "izoh": "Hasharga chiqish ijtimoiy odat bo‘lib, uning bajarilishi jamoatchilik ta’siri bilan ta’minlanadi. Qonunda nazarda tutilmagan pul majburiyatini yuklovchi o‘zini o‘zi boshqarish organi hujjati sud tomonidan haqiqiy emas deb topilishi mumkin.",
+   "asos": "FK 12-modda 1-qism"
+  },
+  {
+   "id": "dhn1-08-s2",
+   "vaziyat": "Fuqarolik holati dalolatnomalarini yozish organi 19 yoshli kelin Yusupova Zarina majburlanayotganini aytgani uchun nikohni ro‘yxatga olishni rad etdi. Kelinning otasi «bizda ota roziligi yetarli, bu an’anamiz» deb rad etishni sudda nizolashdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Ota shikoyatini rad etaman",
+    "Ota shikoyatini qanoatlantirib, nikohni ro‘yxatga olishni majburlayman",
+    "Ishni mahalla yarashuv komissiyasiga yuboraman"
+   ],
+   "c": 0,
+   "izoh": "Nikoh ixtiyoriy tuziladi va bo‘lajak er-xotinning o‘z roziligini erkin ifodalashini talab qiladi, nikohga majburlash taqiqlanadi. Ota roziligi haqidagi an’ana qonunga zid holda qo‘llanmaydi.",
+   "asos": "Oila kodeksi 14-modda; Konstitutsiya 76-modda"
+  },
+  {
+   "id": "dhn1-08-s3",
+   "vaziyat": "Fuqaro Shermatov Ilyos qo‘shnisi o‘g‘lining to‘yiga taklif qilmagani uchun undan ma’naviy zarar kompensatsiyasi sifatida 10 mln so‘m undirishni so‘rab da’vo qo‘ydi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Da’voni rad etaman",
+    "Da’voni to‘liq qanoatlantiraman",
+    "Da’voni qisman, 5 mln so‘m miqdorida qanoatlantiraman"
+   ],
+   "c": 0,
+   "izoh": "To‘yga taklif qilish odob va urf masalasi bo‘lib, qonun bunday majburiyat belgilamaydi. Huquqiy majburiyat buzilmagan joyda fuqarolik huquqini himoya qilish uchun asos yo‘q.",
+   "asos": "FK 8-modda 1-qism"
+  },
+  {
+   "id": "dhn1-08-s4",
+   "vaziyat": "Rahimova Gulnoza va ukasi Rahimov Javlon vasiyatnoma qoldirmay vafot etgan otasining uyi bo‘yicha nizolashmoqda, onasi ilgari vafot etgan. Javlon «uy kenja o‘g‘ilga qoladi, bu qadimiy odat» deb uyni to‘liq o‘ziga olishni talab qilmoqda, Gulnoza esa teng ulush so‘ramoqda. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Uyni odatga ko‘ra Javlonga to‘liq beraman",
+    "Merosni qonun bo‘yicha teng ulushlarda taqsimlayman",
+    "Nizoni mahalla oqsoqollari hal qilishiga yuboraman"
+   ],
+   "c": 1,
+   "izoh": "Vasiyat bo‘lmaganda meros qonun bo‘yicha birinchi navbatdagi merosxo‘rlarga, jumladan bolalarga teng ulushlarda o‘tadi. Qonunning majburiy normasiga zid urf qo‘llanilmaydi.",
+   "asos": "FK 6-modda 3-qism; FK 1135-modda"
+  },
+  {
+   "id": "dhn1-08-s5",
+   "vaziyat": "Paxta tozalash sohasida keng qo‘llaniladigan, hech qayerda yozilmagan qoidaga ko‘ra xomashyo tortilgach 3 kun ichida qabul dalolatnomasi tuziladi. «Oq Oltin» MChJ va «Vodiy Tola» AJ shartnomasida bu muddat ko‘rsatilmagan. Xaridor «yozilmagan qoida huquq emas» deb muddatga rioya qilishdan bosh tortdi. Qanday qaror qilasiz?",
+   "variantlar": [
+    "Qoida yozma hujjatda yo‘qligi uchun uni qo‘llamayman",
+    "Muddatni sud o‘z ixtiyori bilan belgilaydi deb topaman",
+    "Nizoni sohada keng qo‘llaniladigan qoida bo‘yicha hal qilaman"
+   ],
+   "c": 2,
+   "izoh": "Tadbirkorlik sohasida keng qo‘llaniladigan, qonunchilikda nazarda tutilmagan xulq qoidasi yozilgan-yozilmaganidan qat’i nazar ish muomalasi odati hisoblanadi va shartnoma yoki majburiy normaga zid bo‘lmasa, taraflar munosabatini belgilaydi. Bu davlat tan olgan odatning namunasidir.",
+   "asos": "FK 6-modda 1-qism, 3-qism"
+  }
+ ],
+ "moslash": [
+  {
+   "id": "dhn1-08-m1",
+   "topshiriq": "Xulq qoidasini u mansub bo‘lgan ijtimoiy norma turi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Kasaba uyushmasi ustavidagi a’zolik badalini to‘lash qoidasi",
+     "Korporativ norma"
+    ],
+    [
+     "Har kim istalgan dinga e’tiqod qilish huquqiga ega",
+     "Huquq normasi"
+    ],
+    [
+     "Namozdan oldin tahorat olish talabi",
+     "Diniy norma"
+    ],
+    [
+     "Muhtojga beg‘araz yordam berish",
+     "Axloq normasi"
+    ]
+   ],
+   "asos": ""
+  },
+  {
+   "id": "dhn1-08-m2",
+   "topshiriq": "Uy ijarasi munosabatidagi unsurni uning nazariy tavsifi bilan moslashtiring.",
+   "juftlar": [
+    [
+     "Ijaraga beruvchi va ijarachi",
+     "Munosabat subyektlari"
+    ],
+    [
+     "Ijaraga berilgan kvartira",
+     "Munosabat obyekti"
+    ],
+    [
+     "Ijara haqini to‘lash va kvartirani topshirish majburiyati",
+     "Munosabat mazmuni"
+    ],
+    [
+     "Ijara shartnomasining imzolanishi",
+     "Yuridik fakt"
+    ]
+   ],
+   "asos": ""
+  }
+ ],
+ "bosh_joy": [
+  {
+   "id": "dhn1-08-b1",
+   "matn": "Diniy qarashlarni majburan ___ yo‘l qo‘yilmaydi.",
+   "javob": [
+    "singdirishga"
+   ],
+   "asos": "Konstitutsiya 35-modda"
+  },
+  {
+   "id": "dhn1-08-b2",
+   "matn": "Diniy tashkilotlar davlatdan ___ hamda qonun oldida tengdirlar.",
+   "javob": [
+    "ajratilgan"
+   ],
+   "asos": "Konstitutsiya 75-modda 1-qism"
+  },
+  {
+   "id": "dhn1-08-b3",
+   "matn": "Huquq-tartibot yoki axloq asoslariga atayin qarshi maqsadda tuzilgan bitim ___ haqiqiy emasdir.",
+   "javob": [
+    "o‘z-o‘zidan"
+   ],
+   "asos": "FK 116-modda 1-qism"
+  },
+  {
+   "id": "dhn1-08-b4",
+   "matn": "O‘zbekiston Respublikasi o‘z hududida istiqomat qiluvchi millat va elatlarning tillari, urf-odatlari va ___ hurmat qilinishini ta’minlaydi, ularning rivojlanishi uchun shart-sharoit yaratadi.",
+   "javob": [
+    "an’analari"
+   ],
+   "asos": "Konstitutsiya 4-modda 2-qism"
+  },
+  {
+   "id": "dhn1-08-b5",
+   "matn": "Fuqarolik qonunchiligida tegishli normalar bo‘lmagan taqdirda, bu munosabatlarni tartibga solishda mahalliy ___ va an’analar qo‘llaniladi.",
+   "javob": [
+    "odat"
+   ],
+   "asos": "FK 6-modda 2-qism"
+  }
+ ]
+}
