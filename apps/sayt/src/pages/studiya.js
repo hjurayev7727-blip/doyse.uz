@@ -141,18 +141,22 @@ function yangiDars(F, format, fanId) {
   const xabar = h('p.g-izoh', { role: 'status' });
 
   /* 17.12 (34 karta, 9/10/29): yangi dars boshida 2 katta tugma — Ma'ruza / Seminar, har biri 45 yoki 80 daqiqa. Eski qolip ro'yxati olib tashlandi. */
-  let qdur = Number(localStorage.getItem('dy_dars_dur')) === 45 ? 45 : 80;
+  let qdur = Math.min(240, Math.max(15, Number(localStorage.getItem('dy_dars_dur')) || 80));
   const turBtn = [];
   const qolipQoy = () => {
     if (!st.tur) return;
-    st.tpl = st.tur + qdur;
+    st.tpl = st.tur + (qdur <= 62 ? 45 : 80);
+    st.dq = qdur;
     st.oyin = yangiOyin(st.tpl, m.val());
     for (const b of turBtn) b.setAttribute('aria-pressed', String(b.dataset.tur === st.tur));
     for (const b of durBtn) b.setAttribute('aria-checked', String(+b.dataset.n === qdur));
+    if (document.activeElement !== qdKir) qdKir.value = qdur;
     saqla();
     chizOyin();
   };
-  const durBtn = [45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', dataset: { n }, 'aria-checked': String(qdur === n), onclick: () => ((qdur = n), localStorage.setItem('dy_dars_dur', n), qolipQoy()) }, n + ' daqiqa'));
+  const durOqi = n => ((qdur = Math.min(240, Math.max(15, Math.round(n) || 80))), localStorage.setItem('dy_dars_dur', qdur), qolipQoy());
+  const durBtn = [45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', dataset: { n }, 'aria-checked': String(qdur === n), onclick: () => durOqi(n) }, n + ' daqiqa'));
+  const qdKir = h('input.kiritma.kon-dur', { type: 'number', min: 15, max: 240, step: 5, value: qdur, inputMode: 'numeric', 'aria-label': 'Dars vaqti, daqiqa', onchange: e => durOqi(Number(e.target.value)) });
   const TURLAR2 = [
     ['maruza', 'Ma’ruza', 'Ustoz gapiradi: slaydlar va so‘rovlar, oxirida 1 ta o‘yin'],
     ['seminar', 'Seminar', 'Talabalar ishlaydi: o‘yinlar, sudya, kazus, so‘rov'],
@@ -160,7 +164,7 @@ function yangiDars(F, format, fanId) {
   const qolip = h(
     'div.kon-turlar',
     h('div.kon-tur-q', ...TURLAR2.map(([tur, nom, izoh]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom), h('small', izoh)); turBtn.push(b); return b; })),
-    h('div.g-dur', { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' }, ...durBtn),
+    h('div.g-dur', { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' }, ...durBtn, h('label.kon-dur-yoz', h('span', 'yoki o‘zingiz yozing:'), qdKir, h('span', 'daqiqa'))),
   );
 
   /* savollar manbasi — bir qatorli almashtirgich (24A) */
@@ -319,7 +323,7 @@ function yangiDars(F, format, fanId) {
     const nom = set ? m.nom() : erkin;
     if (st.manba === 'ai') return bor(kir('/studiya/dars/yangi?' + new URLSearchParams({ set, ai: maqsad.value.trim() || '-', mavzu: nom, dur, ...(boshla ? { boshla: 1 } : {}) })));
     if (!st.oyin.length) return void (xabar.textContent = 'Kamida bitta o‘yin tanlang.');
-    const q = { set, ...(set ? {} : { mavzu: nom }), tpl: st.tpl, kon: 1, oyin: st.oyin.join(','), tm: st.tm, mus: st.mus, uy: st.uy, ...(boshla ? { boshla: 1 } : {}) };
+    const q = { set, ...(set ? {} : { mavzu: nom }), tpl: st.tpl, ...(st.tur && st.dq ? { dq: st.dq } : {}), kon: 1, oyin: st.oyin.join(','), tm: st.tm, mus: st.mus, uy: st.uy, ...(boshla ? { boshla: 1 } : {}) };
     if (st.manba === 'oz') {
       const L = ozSavol?.tayyor() || [];
       if (L.length < 3) return void (xabar.textContent = 'Kamida 3 ta savol yozing.');

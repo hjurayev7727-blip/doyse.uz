@@ -103,7 +103,7 @@ async function yangi(q) {
       const o = {};
       for (const k of ['tm', 'lb']) if (q.get(k) != null && q.get(k) !== '') o[k] = Number(q.get(k));
       if (q.get('mus') != null) o.mus = q.get('mus');
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0' });
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0', daq: Number(q.get('dq')) || 0 });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));

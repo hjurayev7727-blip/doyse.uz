@@ -242,7 +242,28 @@ const aralash = q => {
   }
   return { ...q, o: o.map(x => x[0]), c: o.findIndex(x => x[1] === q.c) };
 };
-export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy }) {
+/** 17.12 (Sultan): dars vaqti ixtiyoriy — bosqich daqiqalari jamiga mutanosib moslanadi (yo'qlama va uy vazifasi o'zgarmaydi). */
+export function vaqtMosla(sg, maqsad) {
+  const M = Math.round(Number(maqsad));
+  if (!(M >= 15 && M <= 240)) return sg;
+  const sozlanadi = s => !['yoqlama', 'uy', 'sem'].includes(s.t);
+  const qat = sg.filter(s => !sozlanadi(s)).reduce((a, s) => a + daqiqa(s), 0);
+  const joriy = sg.filter(sozlanadi).reduce((a, s) => a + daqiqa(s), 0);
+  if (!joriy) return sg;
+  const k = Math.max(0.2, (M - qat) / joriy);
+  const yangi = sg.map(s => (sozlanadi(s) ? { ...s, n: Math.max(2, Math.round(s.n * k)) } : s));
+  // qoldiq farqni eng uzun bosqichga qo'shamiz
+  let farq = M - yangi.reduce((a, s) => a + daqiqa(s), 0);
+  const eng = yangi.filter(sozlanadi).sort((a, b) => b.n - a.n)[0];
+  for (let i = 0; eng && farq !== 0 && i < 40; i++) {
+    const oldin = daqiqa(eng);
+    eng.n = Math.max(2, eng.n + Math.sign(farq));
+    farq -= daqiqa(eng) - oldin;
+  }
+  return yangi;
+}
+
+export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy, daq }) {
   // 17.12: tayyor ma'ruza (slaydlar, video, sudya, daraxt, turnir) — o'yin savollari va variantlari aralash tartibda
   if (MARUZA[tpl]) {
     const d = structuredClone((await MARUZA[tpl]()).default);
@@ -300,7 +321,7 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
     .map(s => (s.t === 'sudya' && !s.txt ? (sudyalar.length ? { ...s, ...sudyaBosqich(sudyalar.shift()) } : null) : s))
     .filter(Boolean)
     .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
+  return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */
