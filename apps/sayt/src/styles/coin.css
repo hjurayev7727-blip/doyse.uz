@@ -523,7 +523,11 @@ button.qator {
   cursor: pointer;
 }
 .odam-varaq .ruyxat {
-  max-height: 50vh;
+  max-height: 60dvh;
   overflow: auto;
   margin-top: var(--s3);
+}
+/* 17.12: odam ro'yxati to'liq ekranda tepadan boshlanadi */
+.odam-varaq[open] {
+  align-content: start;
 }
