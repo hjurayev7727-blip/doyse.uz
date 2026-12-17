@@ -1,6 +1,6 @@
-// 17.12 (Sultan): yangi maskot — ko'zoynakli sariq papka («Doysecha»). Kodda chizilgan, shuning uchun har o'lchamda tiniq va jonli:
+// 17.12 (Sultan): maskot «Doysecha» — sariq yassi papka (22:10 dan ko'zoynaksiz, sodda). Kodda chizilgan, shuning uchun har o'lchamda tiniq va jonli:
 // ko'z qisadi, nafas oladi, ko'zlari barmoq/kursorga qaraydi, bosilsa sakraydi va gapiradi.
-// maskot({ kay: 'salom' | 'quvonch' | 'oylayapti' | 'xafa' | 'uyqu', libos: 'shapka' | 'sudya' | 'lupa' | 'tayoq' | 'qorbobo', o: 120 })
+// maskot({ kay: 'salom' | 'quvonch' | 'kuladi' | 'uyaladi' | 'qorqdi' | 'oylayapti' | 'xafa' | 'uyqu', libos: 'shapka' | 'sudya' | 'lupa' | 'tayoq' | 'qorbobo', o: 120 })
 import { h } from '../core/dom.js';
 
 const s = (tag, attrs = {}, ...kids) => h(tag, { ...attrs, __svg: 1 }, ...kids);
@@ -8,28 +8,42 @@ const QORA = '#1A1A1A';
 
 const GAPLAR = ['Salom! Men Doysecha 👋', 'Bugun bitta test ishlaymizmi?', 'Huquqni o‘ynab o‘rganamiz!', 'Seriyangni uzma 🔥', 'Qani, yana bittasi!', 'Bilim — eng zo‘r himoya ⚖️'];
 
+// 17.12 22:10 (Sultan karta: «A. Yassi dosye-papka», keyin «Gemini'da qayta chizdir, chiqib ketgan burchaklar»):
+// Gemini eskizi asosida — orqa panel old paneldan torroq (burchaklari chiqmaydi), orasidan varaq ko'rinadi,
+// old panel tepasida pog'ona, yuz kattaroq. Rang DOIM sariq (jahlda ham) — kayfiyatni yuz, bug', yonoq ko'rsatadi.
+const CX = 110;
+const CY = 128;
+const D = 22;
+const MY = CY + 21;
+const chiziq = (d, w = 4.8) => s('path', { d, fill: 'none', stroke: QORA, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+
 function kozlar(kay) {
-  const ko = cx =>
-    kay === 'quvonch'
-      ? s('path', { d: `M${cx - 9} 121q9-11 18 0`, fill: 'none', stroke: QORA, 'stroke-width': 6, 'stroke-linecap': 'round' })
-      : kay === 'uyqu'
-        ? s('path', { d: `M${cx - 8} 120q8 6 16 0`, fill: 'none', stroke: QORA, 'stroke-width': 5, 'stroke-linecap': 'round' })
-        : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx, cy: 120, rx: 6.5, ry: 8, fill: QORA }), s('circle', { cx: cx + 2.5, cy: 116.5, r: 2, fill: '#fff' })));
-  return [ko(84), ko(126)];
+  const ko = x =>
+    kay === 'quvonch' || kay === 'kuladi'
+      ? chiziq(`M${x - 9.5} ${CY + 3}q9.5-12 19 0`, 5.2)
+      : kay === 'uyaladi' || kay === 'uyqu'
+        ? chiziq(`M${x - 8} ${CY}q8 7.5 16 0`, 4.8)
+        : kay === 'qorqdi'
+          ? s('g', { class: 'maskot__qorachiq' }, s('circle', { cx: x, cy: CY, r: 10.5, fill: '#fff', stroke: QORA, 'stroke-width': 4 }), s('circle', { cx: x, cy: CY + 1, r: 4.2, fill: QORA }))
+          : s('g', { class: 'maskot__qorachiq' }, s('g', { class: 'maskot__ko' }, s('ellipse', { cx: x, cy: CY, rx: 7.5, ry: 9, fill: QORA }), s('circle', { cx: x + 2.6, cy: CY - 3.4, r: 2.6, fill: '#fff' })));
+  return [ko(CX - D), ko(CX + D)];
 }
 
 function qosh(kay) {
-  if (kay === 'xafa') return s('path', { d: 'M70 98l20-7M140 98l-20-7', stroke: QORA, 'stroke-width': 5, 'stroke-linecap': 'round' });
-  const y = kay === 'quvonch' || kay === 'oylayapti' ? 90 : 95;
-  return s('path', { class: 'maskot__qosh', d: `M70 ${y}q10-6 20 0M120 ${y}q10-6 20 0`, fill: 'none', stroke: QORA, 'stroke-width': 5, 'stroke-linecap': 'round' });
+  if (kay === 'xafa') return s('path', { class: 'maskot__qosh', d: `M${CX - D - 12} ${CY - 18}l19 8M${CX + D + 12} ${CY - 18}l-19 8`, stroke: QORA, 'stroke-width': 5.2, 'stroke-linecap': 'round' });
+  if (kay === 'oylayapti') return chiziq(`M${CX + D - 9} ${CY - 17}q9-6 18 0`, 4.4);
+  if (kay === 'qorqdi') return chiziq(`M${CX - D - 9} ${CY - 18}q9-6 16 2M${CX + D + 9} ${CY - 18}q-9-6-16 2`, 4.2);
+  return null;
 }
 
 function ogiz(kay) {
-  if (kay === 'quvonch') return s('path', { d: 'M95 146h20q-1 11-10 11t-10-11z', fill: QORA });
-  if (kay === 'xafa') return s('path', { d: 'M97 153q8-6 16 0', fill: 'none', stroke: QORA, 'stroke-width': 4.5, 'stroke-linecap': 'round' });
-  if (kay === 'oylayapti') return s('path', { d: 'M99 150h12', stroke: QORA, 'stroke-width': 4.5, 'stroke-linecap': 'round' });
-  if (kay === 'uyqu') return s('ellipse', { cx: 105, cy: 151, rx: 4, ry: 3, fill: QORA });
-  return s('path', { d: 'M96 147q9 7 18 0', fill: 'none', stroke: QORA, 'stroke-width': 4.5, 'stroke-linecap': 'round' });
+  if (kay === 'kuladi' || kay === 'quvonch') return s('path', { class: 'maskot__ogiz', d: kay === 'kuladi' ? `M${CX - 13} ${MY - 3}h26q0 18-13 18t-13-18z` : `M${CX - 10} ${MY - 2}h20q0 12-10 12t-10-12z`, fill: QORA });
+  if (kay === 'xafa') return chiziq(`M${CX - 10} ${MY + 5}q10-9 20 0`);
+  if (kay === 'oylayapti') return chiziq(`M${CX - 7} ${MY + 2}h14`, 4.5);
+  if (kay === 'qorqdi') return chiziq(`M${CX - 13} ${MY + 3}l4.3-4 4.3 4 4.4-4 4.3 4 4.3-4 4.4 4`, 3.8);
+  if (kay === 'uyaladi') return chiziq(`M${CX - 6} ${MY + 1}q6 5 12 0`, 4.2);
+  if (kay === 'uyqu') return s('ellipse', { class: 'maskot__ogiz', cx: CX, cy: MY + 1.5, rx: 4.5, ry: 3.3, fill: QORA });
+  return chiziq(`M${CX - 10} ${MY}q10 8.5 20 0`);
 }
 
 function libosi(libos) {
@@ -44,23 +58,22 @@ function libosi(libos) {
   return null;
 }
 
-/** Qo'llar: chap qo'l tanada, o'ng qo'l kayfiyatga qarab silkitadi yoki narsa ushlaydi. */
-function qollar(kay, libos) {
-  const qol = (cls, x, y, r) => s('g', { class: 'maskot__qol ' + cls, style: { transformOrigin: `${x}px ${y}px` } }, s('rect', { x: x - 7.5, y: y - 4, width: 15, height: 36, rx: 7.5, fill: '#E8A900', transform: `rotate(${r} ${x} ${y})` }));
-  const narsa =
-    libos === 'lupa'
-      ? s('g', { class: 'maskot__narsa' }, s('path', { d: 'M178 150l14 16', stroke: '#7a4a1d', 'stroke-width': 7, 'stroke-linecap': 'round' }), s('circle', { cx: 170, cy: 140, r: 14, fill: '#dff1ff', 'fill-opacity': 0.7, stroke: QORA, 'stroke-width': 5 }))
-      : libos === 'tayoq'
-        ? s('g', { class: 'maskot__narsa' }, s('path', { d: 'M180 158l22-40', stroke: '#6b3f1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('path', { d: 'M204 104l3 8 8 3-8 3-3 8-3-8-8-3 8-3z', class: 'maskot__uchqun', fill: '#FFC800' }))
-        : null;
-  return [qol('maskot__qol--ch', 40, 132, kay === 'quvonch' ? 140 : 62), qol('maskot__qol--o', 170, 132, kay === 'quvonch' ? -140 : -62), narsa];
+/** Qo'lida narsa (lupa, tayoq) — qo'llar endi yo'q (sodda uslub) */
+function narsasi(libos) {
+  if (libos === 'lupa') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M196 170l12 14', stroke: '#7a4a1d', 'stroke-width': 7, 'stroke-linecap': 'round' }), s('circle', { cx: 188, cy: 160, r: 14, fill: '#dff1ff', 'fill-opacity': 0.7, stroke: QORA, 'stroke-width': 5 }));
+  if (libos === 'tayoq') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M192 178l20-40', stroke: '#6b3f1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('path', { d: 'M214 124l3 8 8 3-8 3-3 8-3-8-8-3 8-3z', class: 'maskot__uchqun', fill: '#FFC800' }));
+  return null;
 }
 
 function qoshimcha(kay) {
   if (kay === 'quvonch') return s('g', { class: 'maskot__yulduz', fill: '#FFC800' }, s('path', { d: 'M24 64l4 10 10 4-10 4-4 10-4-10-10-4 10-4z' }), s('path', { d: 'M186 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' }));
   if (kay === 'oylayapti') return s('g', { class: 'maskot__fikr', fill: QORA, 'fill-opacity': 0.22 }, s('circle', { cx: 168, cy: 62, r: 5 }), s('circle', { cx: 182, cy: 44, r: 8 }));
-  if (kay === 'xafa') return s('ellipse', { class: 'maskot__yosh', cx: 146, cy: 132, rx: 3.5, ry: 5.5, fill: '#5ab4ff' });
-  if (kay === 'uyqu') return s('text', { class: 'maskot__z', x: 160, y: 66, 'font-size': 24, 'font-weight': 800, fill: QORA, 'fill-opacity': 0.5 }, 'z');
+  if (kay === 'xafa') {
+    const bug = (x, y) => s('path', { d: `M${x} ${y}a6 6 0 0 1 9-6a7 7 0 0 1 12 2a6 6 0 0 1-2 11h-15a6 6 0 0 1-4-7z`, fill: '#fff', stroke: QORA, 'stroke-width': 3, 'stroke-linejoin': 'round' });
+    return s('g', { class: 'maskot__bug' }, bug(-2, 80), bug(198, 72));
+  }
+  if (kay === 'qorqdi') return s('path', { class: 'maskot__ter', d: 'M210 84q-7 10-7 14a7 7 0 0 0 14 0q0-4-7-14z', fill: '#7cc6ff', stroke: QORA, 'stroke-width': 2.5 });
+  if (kay === 'uyqu') return s('text', { class: 'maskot__z', x: 178, y: 40, 'font-size': 24, 'font-weight': 800, fill: QORA, 'fill-opacity': 0.5 }, 'z');
   return null;
 }
 
@@ -69,26 +82,23 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cl
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
     qoshimcha(kay),
-    !sodda && s('ellipse', { class: 'maskot__soya', cx: 105, cy: 196, rx: 58, ry: 6, fill: '#000', 'fill-opacity': 0.08 }),
+    !sodda && s('ellipse', { class: 'maskot__soya', cx: 110, cy: 198, rx: 74, ry: 6, fill: '#000', 'fill-opacity': 0.08 }),
     s(
       'g',
       { class: 'maskot__tana' },
-      // 17.12 (Sultan karta «papka shaklini aniqroq»): orqa panel quloqchasi baland, ichida 2 varaq yaqqol ko'rinadi
-      s('path', { d: 'M34 62q0-18 16-18h32q8 0 12 6l7 9h59q16 0 16 16v24H34z', fill: '#E8A900' }),
-      !sodda && s('g', { class: 'maskot__qogoz' }, s('rect', { x: 62, y: 50, width: 98, height: 50, rx: 6, fill: '#EAF2FF', transform: 'rotate(5 111 75)' }), s('rect', { x: 50, y: 46, width: 102, height: 54, rx: 6, fill: '#fff', transform: 'rotate(-4 101 73)' }), s('path', { d: 'M62 60h52M62 70h68M62 80h44', stroke: '#D9D3C4', 'stroke-width': 4, 'stroke-linecap': 'round', transform: 'rotate(-4 101 73)' })),
-      !sodda && qollar(kay, libos),
-      s('rect', { x: 36, y: 74, width: 138, height: 114, rx: 30, fill: '#FFC800' }),
-      s('path', { d: 'M36 150v8q0 30 30 30h78q30 0 30-30v-8q0 24-30 24H66q-30 0-30-24z', fill: '#F2B200' }),
-      s('path', { d: 'M52 86q0-4 6-4h94', fill: 'none', stroke: '#fff', 'stroke-opacity': 0.5, 'stroke-width': 5, 'stroke-linecap': 'round' }),
+      // orqa panel (quloqchali) — old paneldan har tomondan 6px tor, burchaklari chiqib turmaydi
+      s('path', { class: 'maskot__quloq', d: 'M28 62q0-16 16-16h34q8 0 12 6l6 8h74q16 0 16 16v90H28z', fill: '#E8A900' }),
+      s('rect', { class: 'maskot__varaq', x: 40, y: 62, width: 140, height: 50, rx: 6, fill: '#FFF0B8', transform: 'rotate(-2 110 87)' }),
+      // old panel: tepasida yumshoq pog'ona (papka og'zi)
+      s('path', { class: 'maskot__badan', d: 'M22 98q0-12 12-12h58q7 0 11-5l5-6q4-5 11-5h67q12 0 12 12v86q0 24-24 24H46q-24 0-24-24z', fill: '#FFC800' }),
+      s('path', { d: 'M22 168q0 24 24 24h128q24 0 24-24v-6q0 18-24 18H46q-24 0-24-18z', fill: '#F2B800' }),
+      // yonoqlar doim och pushti; kulganda va uyalganda qizaradi
+      s('g', { class: 'maskot__yonoq', fill: '#FF6B7A' }, s('ellipse', { cx: CX - D - 14, cy: MY - 6, rx: 9.5, ry: 5.8 }), s('ellipse', { cx: CX + D + 14, cy: MY - 6, rx: 9.5, ry: 5.8 })),
       qosh(kay),
-      s('circle', { cx: 85, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
-      s('circle', { cx: 125, cy: 121, r: 15, fill: '#fff', stroke: QORA, 'stroke-width': 4 }),
-      s('path', { d: 'M100 119q5-4 10 0', fill: 'none', stroke: QORA, 'stroke-width': 3.5 }),
-      // 17.12 (Sultan): ko'p tegilsa qizaradi — yonoqlar (odatda ko'rinmaydi)
-      s('g', { class: 'maskot__yonoq', fill: '#FF6B7A' }, s('ellipse', { cx: 62, cy: 142, rx: 11, ry: 6.5 }), s('ellipse', { cx: 148, cy: 142, rx: 11, ry: 6.5 })),
       kozlar(kay),
       ogiz(kay),
-      libosi(libos),
+      narsasi(libos),
+      s('g', { transform: 'translate(5 -4)' }, libosi(libos)),
     ),
   );
   const el = h('span.maskot' + (cls ? '.' + cls : ''), { class: 'maskot--' + kay, style: { '--o': o + 'px' } }, svg);

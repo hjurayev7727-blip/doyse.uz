@@ -290,19 +290,37 @@ function kiyimOch() {
 
 
 // 17.12 21:49 (Sultan): «bossa ezilsin, joyiga qaytsin, ko'p tegsa gapirsin, qizarsin, oqarsin, qoraysin, zoom in / zoom out»
-// 1 marta — ezilib sakraydi; 2 — aqlli gap (sahifa, vaqt, seriya); 3-5 — uyalib qizaradi;
-// 6-8 — jahli chiqib qorayadi va shishadi; 9+ — qo'rqib oqaradi va kichrayadi. Tinch qo'yilsa asta asliga qaytadi.
+// 17.12 22:03 (Sultan): «robotdek qotib turmasin — jahli chiqsin, xursand bo'lsin, uyalsin, kulsin», ovoz bilan.
+// Har teginish — ezilib qaytadi va TASODIFIY reaksiya (oz tegilsa: xursand / kuladi / gapiradi; ko'proq: uyaladi / kuladi;
+// juda ko'p: jahli chiqadi va shishadi; undan ham ko'p: qo'rqib oqaradi va kichrayadi). Tinch qo'yilsa yarashadi.
 const GAP = {
-  qizil: ['Hi-hi, qitiq bo‘ldi! ☺️', 'Uyalib ketdim-ku 🙈', 'Voy, sekinroq!', 'Hihi, yana-yana! 😊'],
+  xursand: ['Yay! 🥳', 'Sen bilan o‘qish zo‘r! ✨', 'Kayfiyatim a‘lo! 😄', 'Oho, salom! 👋'],
+  kuladi: ['Ha-ha-ha! 😂', 'Qitiq bo‘ldi! 🤣', 'Hi-hi-hi, yana!', 'Kulgidan o‘laman 😆'],
+  qizil: ['Uyalib ketdim-ku 🙈', 'Voy, sekinroq... ☺️', 'Hammaning oldida-ya 😳', 'Hihi, uyaltirma'],
   qora: ['Bo‘ldi-da! 😤', 'Men tugma emasman!', 'Hozir arazlayman 😠', 'Jahlim chiqyapti-ya!'],
   oq: ['Boshim aylandi... 😵', 'Tinch qo‘y, iltimos 🥺', 'Qo‘rqib ketdim...', 'Yordam beringlar! 😱'],
   yarash: ['Mayli, kechirdim 😊', 'Endi do‘stmiz 🤝', 'Xo‘p, tinchlandim'],
 };
+// reaksiya: maskot kayfiyati, rang holati (pet--qizil/qora/oq), animatsiya klassi, ovoz ohangi
+const REAKSIYA = {
+  xursand: { kay: 'quvonch', rang: '', anim: 'pet--sakra', ovoz: 'quvonch' },
+  kuladi: { kay: 'kuladi', rang: '', anim: 'pet--kul', ovoz: 'kuladi' },
+  uyaladi: { kay: 'uyaladi', rang: 'qizil', anim: '', ovoz: 'uyaladi', gap: 'qizil' },
+  jahl: { kay: 'xafa', rang: 'qora', anim: '', ovoz: 'xafa', gap: 'qora' },
+  qorqdi: { kay: 'qorqdi', rang: 'oq', anim: '', ovoz: 'qorqdi', gap: 'oq' },
+};
 const tasodif = a => a[Math.floor(Math.random() * a.length)];
+// og'irlikli tasodif: [['kuladi', 3], ['xursand', 2]]
+const tanla = v => {
+  let r = Math.random() * v.reduce((s, [, w]) => s + w, 0);
+  for (const [k, w] of v) if ((r -= w) < 0) return k;
+  return v[0][0];
+};
 let tegSon = 0;
 let tegT;
 let sovuqT;
 let oxirgiGap = '';
+let oxirgiR = '';
 
 function aqlliGap() {
   const ism = (S.ism || '').trim().split(/\s+/)[0];
@@ -339,30 +357,56 @@ function rangQoy(r) {
   el.dataset.rang = r || '';
 }
 
+function reaksiyaTanla() {
+  if (tegSon >= 9) return 'qorqdi';
+  if (tegSon >= 6) return tanla([['jahl', 8], ['uyaladi', 1]]);
+  if (tegSon >= 3) return tanla([['uyaladi', 4], ['kuladi', 3], ['xursand', 1], ['jahl', 1]]);
+  if (tegSon === 2) return tanla([['gap', 5], ['kuladi', 2], ['xursand', 1]]);
+  return tanla([['xursand', 3], ['kuladi', 3], ['gap', 2]]);
+}
+
 function tegish() {
   clearTimeout(tegT);
   clearTimeout(sovuqT);
   tegSon++;
   tegT = setTimeout(() => (tegSon = 0), 1800);
-  el.classList.remove('pet--ezil');
+  el.classList.remove('pet--ezil', 'pet--sakra', 'pet--kul');
   void el.offsetWidth;
   el.classList.add('pet--ezil');
   navigator.vibrate?.(tegSon >= 6 ? [10, 20, 10] : 12);
-  const oldin = el.dataset.rang || '';
-  const r = tegSon >= 9 ? 'oq' : tegSon >= 6 ? 'qora' : tegSon >= 3 ? 'qizil' : '';
-  if (r) {
-    rangQoy(r);
-    if (r !== oldin || tegSon % 3 === 0) gapir(tasodif(GAP[r]));
-    if (r === 'qora') chiz('xafa');
-    else if (r === 'oq') chiz('oylayapti');
-    else chiz('quvonch');
-  } else if (tegSon === 2) gapir(aqlliGap(), 3200);
+  const nom = reaksiyaTanla();
+  const yangi = nom !== oxirgiR;
+  oxirgiR = nom;
+  if (nom === 'gap') {
+    rangQoy('');
+    chiz('salom');
+    const g = aqlliGap();
+    gapir(g, 3200);
+    petOvoz(g, 'salom');
+  } else {
+    const r = REAKSIYA[nom];
+    rangQoy(r.rang);
+    chiz(r.kay);
+    if (r.anim) setTimeout(() => el?.classList.add(r.anim), 120);
+    // bir xil reaksiya takrorlansa har safar emas, ba'zida gapiradi (jim ham qoladi — jonliroq)
+    if (yangi || Math.random() < 0.45) {
+      const g = tasodif(GAP[r.gap || nom]);
+      gapir(g);
+      petOvoz(g, r.ovoz);
+    }
+  }
   // tinch qo'yilsa: 4 s dan keyin asliga qaytadi (jahli chiqqan / qo'rqqan bo'lsa yarashadi)
   sovuqT = setTimeout(() => {
     const edi = el.dataset.rang;
     rangQoy('');
+    el.classList.remove('pet--kul');
+    oxirgiR = '';
     chiz(el.dataset.uxlaydi ? 'uyqu' : asosKay);
-    if (edi === 'qora' || edi === 'oq') gapir(tasodif(GAP.yarash));
+    if (edi === 'qora' || edi === 'oq') {
+      const g = tasodif(GAP.yarash);
+      gapir(g);
+      petOvoz(g, 'quvonch');
+    }
   }, 4000);
 }
 
