@@ -1,6 +1,6 @@
 // doyse.uz / mini.doyse.uz — kirish nuqtasi. Bitta kod, ikkala manzil (K4).
 import { holatPing } from './core/holat.js';
-import { yangilikKuzat } from './core/yangilik.js';
+import { bolakYangila, eskiBolakmi, yangilikKuzat } from './core/yangilik.js';
 import '@fontsource-variable/montserrat/wght.css';
 import '@fontsource-variable/inter/wght.css';
 import './styles/tokens.css';
@@ -242,7 +242,8 @@ async function chiz(r) {
     else if (!tabJoyQayt()) scrollTo({ top: 0 });
   } catch (e) {
     console.error(e);
-    if (meniki === navbat) mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => chiz(r)));
+    if (meniki !== navbat || bolakYangila(e)) return; // eski versiya fayli — sahifa o'zi yangilanadi
+    mount(asosiy, xato(navigator.onLine ? 'srv' : 'net', () => (eskiBolakmi(e) ? location.reload() : chiz(r))));
   } finally {
     if (meniki === navbat) asosiy.removeAttribute('aria-busy');
   }

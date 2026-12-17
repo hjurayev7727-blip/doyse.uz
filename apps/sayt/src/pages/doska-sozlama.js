@@ -115,6 +115,7 @@ export function sozlamaPanel(kod, s, { yopildi, ozgardi }) {
       almash('tz', 'Tezlik bonusi'),
       h('label.dz-almash', h('input', { type: 'checkbox', role: 'switch', checked: !!o.sr, onchange: e => yubor({ o: { sr: e.target.checked ? 1 : 0 } }) }), 'Seriya bonusi'),
       almash('pu', 'Kuchaytirgichlar'),
+      almash('ul', 'Talabalar transporti (do‘kondan)'), // 17.12 (Sultan, do'kon 7A): o'chirilsa hamma o'yinning o'z transportida
       almash('tel', 'Telefonda savol matni'),
       h('h3', ikon('kubok', { o: 18 }), 'To‘liq reyting'),
       h('div.dz-chiplar', chip('lb', 1, 'Har savol'), chip('lb', 2, 'Har 2 ta'), chip('lb', 3, 'Har 3 ta'), chip('lb', 5, 'Har 5 ta'), chip('lb', 0, 'Oxirida')),

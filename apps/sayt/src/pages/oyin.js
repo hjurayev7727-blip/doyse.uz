@@ -12,6 +12,7 @@ import { sarlavha, kirishUrl, bosh, tugma, xabarnoma } from '../ui/komponent.js'
 import { ikon } from '../ui/ikon.js';
 import { MEXANIKA } from '../data/katalog.js';
 import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
+import { oyinIchi, SAHNA_FON } from './doska-oyinjavob.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const mex = k => MEXANIKA.find(x => x.id === k);
@@ -289,7 +290,9 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
       if (boshlandi) return;
       boshlandi = true;
       tozala();
-      const sahna = h('div.o-sahna-ichi');
+      // 17.12 (23 karta, 2C/18A/19A): O'yinlar bo'limida ham o'yin o'z foni va javob tugmalarida o'z rasmi bilan
+      const ich = oyinIchi(key);
+      const sahna = h('div.o-sahna-ichi', ich ? { class: 'o-sahna-rasm oj-tel oj-tel--' + ich, style: { '--sahna-fon': 'url("' + SAHNA_FON[ich] + '")' } } : {});
       let tugadi = false;
       mount(maydon, sahna);
       const X = {

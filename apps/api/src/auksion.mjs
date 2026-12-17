@@ -20,7 +20,7 @@ const K = 'auk',
 const fail = e => ({ err: e, e });
 export const minBid = x => (x.c ? x.p + Math.max(5, Math.ceil(x.p * 0.05)) : x.p);
 const isOn = (x, t) => x.st === 'on' && x.end > t;
-const canSell = it => it?.cos && it.cos !== 'm6' && !it.ach; // bz.put qoidasi
+const canSell = it => it?.cos && it.cos !== 'm6' && it.cos !== 'ul' && !it.ach; // bz.put qoidasi
 const mkLot = (id, pk, u, n, s, ms, t = now()) => ({
   l: rnd(8),
   id,
