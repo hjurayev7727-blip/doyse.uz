@@ -5,7 +5,10 @@
 // Boshqa sahifalar kayfiyat beradi: petKayfiyat('quvonch' | 'xafa' | 'oylayapti' | 'uyqu' | 'salom', ms)
 import { h } from '../core/dom.js';
 import { gapirt, maskot } from './maskot.js';
-import { S } from '../core/sessiya.js';
+import { S, kirganmi } from '../core/sessiya.js';
+import { petOvoz } from './pet-ovoz.js';
+import { bor as bor0 } from '../core/router.js';
+import { bosqichOl, xislatUla, xislatGaplar, petGap, tezBosish, sayr, taymerBoshla, taymerBuz, taymerBormi, tugilganBugunmi } from './pet-xislat.js';
 
 const KALIT = 'dy_pet';
 const MIN = 56;
@@ -30,7 +33,9 @@ const saqla = () => {
 const chegara = (v, a, b) => Math.min(Math.max(v, a), b);
 
 function chiz(kay) {
-  ichi.replaceChildren(maskot({ kay, libos: holat.libos, o: holat.o, gapir: false, cls: 'pet__maskot', sodda: true }));
+  // 17.12 (Sultan karta 1, 14): o'sish bosqichi bezagi; tug'ilgan kunda kiyim tanlanmagan bo'lsa — bayram qalpog'i
+  const libos = holat.libos || (tugilganBugunmi() ? 'bayram' : null);
+  ichi.replaceChildren(maskot({ kay, libos, o: holat.o, gapir: false, cls: 'pet__maskot', sodda: true, bosqich: kirganmi() ? bosqichOl() : 1 }));
 }
 
 const TOSIQ = '.chat-qalam';
@@ -74,6 +79,13 @@ export function petKayfiyat(kay, ms) {
   if (ms) vaqtliT = setTimeout(() => chiz(asosKay), ms);
 }
 
+function salto() {
+  el.classList.remove('pet--salto');
+  void el.offsetWidth;
+  el.classList.add('pet--salto');
+  navigator.vibrate?.([15, 30, 15]);
+}
+
 function sakra() {
   el.classList.remove('pet--sakra');
   void el.offsetWidth;
@@ -99,7 +111,7 @@ function bekorchilik() {
   clearTimeout(harakatT);
   harakatT = setTimeout(
     () => {
-      if (el && !el.dataset.uxlaydi && !document.hidden) {
+      if (el && !el.dataset.uxlaydi && !document.hidden && !sayr()) {
         const r = Math.random();
         if (r < 0.4) el.classList.add('pet--qara');
         else if (r < 0.7) sakra();
@@ -251,7 +263,16 @@ export const KIYIMLAR = [
   { id: 'tayoq', nom: 'Sehrli tayoqcha', coin: 60 },
   { id: 'qorbobo', nom: 'Qorbobo qalpog‘i', coin: 30 },
 ];
-const ochiqmi = k => (k.seriya ? (S.seriya || 0) >= k.seriya : holat.sotib.includes(k.id));
+// 17.12 (Sultan karta 12): Do'konda coin bilan olingan «Doysecha» kiyimlari (dk_*) ham javonda
+const DOKON = { dk_kozoynak: 'Ko‘zoynak', dk_bolga: 'Sudya bolg‘achasi', dk_mantiya: 'Sudya mantiyasi', dk_toj: 'Doysecha toji', dk_shapka: 'Qorbobo shapkasi', dk_babochka: 'Babochka', dk_gul: 'Bahor guli', dk_sharf: 'Qishki sharf', dk_kepka: 'Talaba kepkasi', dk_naushnik: 'Quloqchin', dk_portfel: 'Advokat portfeli', dk_detektiv: 'Detektiv shlyapasi', dk_tarozi: 'Adolat tarozisi' };
+const dokonKiyim = () => Object.entries(DOKON).map(([id, nom]) => ({ id, nom, dokon: true }));
+const ochiqmi = k => (k.dokon ? (S.uy?.own || []).includes(k.id) : k.seriya ? (S.seriya || 0) >= k.seriya : holat.sotib.includes(k.id));
+/** Do'konda «Taqish» bosilganda pet ham o'sha kiyimni kiyadi */
+export function petLibos(id) {
+  holat.libos = id || null;
+  saqla();
+  if (el) chiz(asosKay);
+}
 function kiyimOch() {
   const yop = () => {
     oyna.classList.remove('pet-javon--ochiq');
@@ -267,14 +288,14 @@ function kiyimOch() {
   const royxat = h('div.pet-javon__ruyxat');
   const chizRoyxat = () =>
     royxat.replaceChildren(
-      ...KIYIMLAR.map(k => {
+      ...[...KIYIMLAR.filter(k => !k.coin), ...dokonKiyim()].sort((a, b) => ochiqmi(b) - ochiqmi(a)).map(k => {
         const bor = ochiqmi(k);
         return h(
           'button.pet-javon__k',
-          { type: 'button', class: (bor ? '' : 'pet-javon__k--yopiq') + (holat.libos === k.id ? ' pet-javon__k--kiygan' : ''), onclick: () => (bor ? kiy(k.id) : null), disabled: bor ? null : true },
+          { type: 'button', class: (bor ? '' : 'pet-javon__k--yopiq') + (holat.libos === k.id ? ' pet-javon__k--kiygan' : ''), onclick: () => (bor ? kiy(k.id) : k.dokon ? (yop(), bor0('/coin/shop')) : null), disabled: bor || k.dokon ? null : true },
           maskot({ kay: 'salom', libos: k.id, o: 64 }),
           h('strong', k.nom),
-          h('small', bor ? (holat.libos === k.id ? 'Kiyilgan ✓' : 'Kiyish') : k.seriya ? `🔒 ${k.seriya} kunlik seriya` : `🔒 ${k.coin} coin · do‘konda`),
+          h('small', bor ? (holat.libos === k.id ? 'Kiyilgan ✓' : 'Kiyish') : k.seriya ? `🔒 ${k.seriya} kunlik seriya` : '🔒 Do‘konda'),
         );
       }),
     );
@@ -282,7 +303,20 @@ function kiyimOch() {
   const oyna = h(
     'div.pet-javon',
     { onclick: e => e.target === oyna && yop() },
-    h('div.pet-javon__ichi', h('div.pet-javon__bosh', h('h3', 'Doysecha kiyimlari'), h('button.pet-javon__yop', { type: 'button', onclick: yop, 'aria-label': 'Yopish' }, '✕')), h('p.kichik', 'Seriyangni davom ettir — yangi kiyimlar ochiladi. Seriya: ' + (S.seriya || 0) + ' kun'), royxat),
+    h(
+      'div.pet-javon__ichi',
+      h('div.pet-javon__bosh', h('h3', 'Doysecha'), h('button.pet-javon__yop', { type: 'button', onclick: yop, 'aria-label': 'Yopish' }, '✕')),
+      // 17.12 (Sultan karta 9): 25 daqiqalik diqqat taymeri
+      h(
+        'button.pet-javon__taymer',
+        { type: 'button', onclick: () => (yop(), taymerBormi() ? taymerBuz() : taymerBoshla()) },
+        h('span', '⏱'),
+        h('span', h('strong', taymerBormi() ? 'Taymerni to‘xtatish' : '25 daqiqa diqqat'), h('small', taymerBormi() ? 'Coin berilmaydi' : 'Ilovadan chiqmasang — coin')),
+      ),
+      h('h4.pet-javon__sar', 'Kiyimlar'),
+      h('p.kichik', 'Seriya bilan ochiladi yoki Do‘konda coin bilan olinadi. Seriya: ' + (S.seriya || 0) + ' kun'),
+      royxat,
+    ),
   );
   document.body.append(oyna);
   requestAnimationFrame(() => oyna.classList.add('pet-javon--ochiq'));
@@ -374,10 +408,19 @@ function tegish() {
   void el.offsetWidth;
   el.classList.add('pet--ezil');
   navigator.vibrate?.(tegSon >= 6 ? [10, 20, 10] : 12);
+  // 17.12 (Sultan karta 10): 3 marta tez bosilsa — yashirin savol
+  if (tezBosish()) return void (tegSon = 0);
   const nom = reaksiyaTanla();
   const yangi = nom !== oxirgiR;
   oxirgiR = nom;
-  if (nom === 'gap') {
+  const xg = nom === 'gap' && Math.random() < 0.55 ? xislatGaplar() : [];
+  if (xg.length) {
+    // 17.12 (Sultan karta 3, 4, 14): xatolar, imtihon kunlari, tug'ilgan kun — gaplar orasida
+    rangQoy('');
+    const [m, o] = xg[Math.floor(Math.random() * xg.length)];
+    chiz(o.kay || 'salom');
+    petGap(m, o);
+  } else if (nom === 'gap') {
     rangQoy('');
     chiz('salom');
     const g = aqlliGap();
@@ -512,7 +555,11 @@ function boshqaruv() {
   el.addEventListener('pointerup', qoy);
   el.addEventListener('pointercancel', qoy);
   // 17.12 (Sultan karta 5): ikki marta bosish — o'z joyiga (pastki o'ng burchak) qaytadi, tik turadi
-  el.addEventListener('dblclick', () => {
+  // 17.12: uchinchi bosish (yashirin savol) kelishi mumkin — joyiga qaytish biroz kutib bajariladi
+  let dblT;
+  el.addEventListener('pointerdown', () => clearTimeout(dblT));
+  el.addEventListener('dblclick', () => (clearTimeout(dblT), (dblT = setTimeout(uyga, 380))));
+  const uyga = () => {
     otishToxtat();
     tur();
     holat.x = null;
@@ -522,7 +569,7 @@ function boshqaruv() {
     joylash();
     prujina();
     saqla();
-  });
+  };
   // kompyuterda g'ildirak bilan o'lcham
   el.addEventListener(
     'wheel',
@@ -558,9 +605,7 @@ function javobga(ok) {
   if (ok) {
     ketma++;
     if (ketma % 3 === 0) {
-      el.classList.remove('pet--salto');
-      void el.offsetWidth;
-      el.classList.add('pet--salto');
+      salto();
       chiz('quvonch');
       setTimeout(() => chiz(asosKay), 1400);
     } else sakra();
@@ -609,7 +654,9 @@ function giroUrnat() {
 
 export function petUrnat() {
   if (el || typeof window === 'undefined') return;
+  let yangi = false;
   try {
+    yangi = !localStorage.getItem(KALIT);
     holat = { ...holat, ...JSON.parse(localStorage.getItem(KALIT) || '{}') };
     if (holat.o === 84 && !holat.o56) ((holat.o = 56), (holat.o56 = 1)); // eski odatiy o'lcham → yangi kichik (karta 4)
     holat.o56 = 1;
@@ -650,6 +697,7 @@ export function petUrnat() {
     korinish();
   });
   for (const t of ['pointerdown', 'keydown', 'scroll']) addEventListener(t, uygot, { passive: true });
+  xislatUla({ el: () => el, chiz, asos: () => asosKay, sakra, salto, saqla, holat: () => holat, joylash, yangi });
   // SPA o'tishlari (pushState) — yengil tekshiruv
   let oxirgi = location.pathname;
   setInterval(() => {

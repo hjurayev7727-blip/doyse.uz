@@ -1,6 +1,6 @@
 // 17.12 (Sultan): maskot «Doysecha» — sariq yassi papka (22:10 dan ko'zoynaksiz, sodda). Kodda chizilgan, shuning uchun har o'lchamda tiniq va jonli:
 // ko'z qisadi, nafas oladi, ko'zlari barmoq/kursorga qaraydi, bosilsa sakraydi va gapiradi.
-// maskot({ kay: 'salom' | 'quvonch' | 'kuladi' | 'uyaladi' | 'qorqdi' | 'oylayapti' | 'xafa' | 'uyqu', libos: 'shapka' | 'sudya' | 'lupa' | 'tayoq' | 'qorbobo', o: 120 })
+// maskot({ kay: 'salom' | 'quvonch' | 'kuladi' | 'uyaladi' | 'qorqdi' | 'oylayapti' | 'xafa' | 'uyqu', libos: 'shapka' | 'sudya' | 'lupa' | 'tayoq' | 'qorbobo' | 'dk_…', bosqich: 1-5, o: 120 })
 import { h } from '../core/dom.js';
 
 const s = (tag, attrs = {}, ...kids) => h(tag, { ...attrs, __svg: 1 }, ...kids);
@@ -62,7 +62,25 @@ function ogiz(kay) {
   return chiziq(`M${CX - 10} ${MY}q10 8.5 20 0`);
 }
 
+// 17.12 (Sultan karta 12): Do'kondagi «dk_» kiyimlar ham shu nomlar bilan chiziladi (dk_toj → toj, dk_shapka → qorbobo)
+const DK = { dk_toj: 'toj', dk_shapka: 'qorbobo' };
+export const libosNomi = l => (l ? DK[l] || String(l).replace(/^dk_/, '') : null);
 function libosi(libos) {
+  if (libos === 'bayram')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M84 78l24-46 24 46z', fill: '#2F80ED' }), s('path', { d: 'M92 64l30 8M100 48l18 6', stroke: '#FFC800', 'stroke-width': 5 }), s('circle', { cx: 108, cy: 30, r: 7, fill: '#D6283A' }));
+  if (libos === 'kepka')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M62 80q2-36 44-38q42 2 46 38z', fill: '#2F80ED' }), s('path', { d: 'M140 76q30 0 44 10q-18 4-46 2z', fill: '#1F5FB8' }), s('circle', { cx: 106, cy: 44, r: 5, fill: '#1F5FB8' }), s('path', { d: 'M84 50q6 10 4 28', stroke: '#fff', 'stroke-opacity': 0.5, 'stroke-width': 3, fill: 'none' }));
+  if (libos === 'detektiv')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M60 82q4-40 46-42q40 2 46 42z', fill: '#8B6A3E' }), s('path', { d: 'M52 80h108q4 6-2 8H54q-6-2-2-8z', fill: '#6E5230' }), s('path', { d: 'M62 70h88', stroke: '#4A3720', 'stroke-width': 6 }), s('path', { d: 'M80 52l-6-12M132 52l6-12', stroke: '#6E5230', 'stroke-width': 5, 'stroke-linecap': 'round' }));
+  if (libos === 'gul')
+    return s(
+      'g',
+      { class: 'maskot__libos' },
+      ...[0, 72, 144, 216, 288].map(a => s('circle', { cx: 52 + 9 * Math.cos((a * Math.PI) / 180), cy: 46 + 9 * Math.sin((a * Math.PI) / 180), r: 7.5, fill: '#FF7D8C' })),
+      s('circle', { cx: 52, cy: 46, r: 6, fill: '#FFE592', stroke: '#F7B500', 'stroke-width': 2 }),
+    );
+  if (libos === 'naushnik')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M30 116q-4-74 78-76q82 2 78 76', fill: 'none', stroke: '#333', 'stroke-width': 8, 'stroke-linecap': 'round' }), s('rect', { x: 16, y: 102, width: 22, height: 36, rx: 10, fill: '#D6283A' }), s('rect', { x: 176, y: 102, width: 22, height: 36, rx: 10, fill: '#D6283A' }));
   if (libos === 'shapka')
     return s('g', { class: 'maskot__libos' }, s('path', { d: 'M105 40l52 16-52 16-52-16z', fill: QORA }), s('path', { d: 'M78 64v14q27 12 54 0V64l-27 8z', fill: '#2b2b2b' }), s('path', { d: 'M150 58v22', stroke: '#FFC800', 'stroke-width': 3 }), s('circle', { cx: 150, cy: 82, r: 4, fill: '#FFC800' }));
   if (libos === 'sudya')
@@ -76,9 +94,34 @@ function libosi(libos) {
 
 /** Qo'lida narsa (lupa, tayoq) — qo'llar endi yo'q (sodda uslub) */
 function narsasi(libos) {
+  if (libos === 'kozoynak')
+    return s('g', { class: 'maskot__narsa' }, s('circle', { cx: CX - D, cy: CY, r: 17, fill: '#dff1ff', 'fill-opacity': 0.25, stroke: QORA, 'stroke-width': 4.5 }), s('circle', { cx: CX + D, cy: CY, r: 17, fill: '#dff1ff', 'fill-opacity': 0.25, stroke: QORA, 'stroke-width': 4.5 }), chiziq(`M${CX - D + 17} ${CY - 2}q${D - 17} -7 ${2 * (D - 17)} 0`, 4));
+  if (libos === 'babochka') return s('g', { class: 'maskot__narsa' }, s('path', { d: `M${CX} 176l-20-11v22zM${CX} 176l20-11v22z`, fill: '#D6283A', stroke: '#9E1A2A', 'stroke-width': 2.5, 'stroke-linejoin': 'round' }), s('circle', { cx: CX, cy: 176, r: 5, fill: '#9E1A2A' }));
+  if (libos === 'sharf') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M24 168q86 16 172 0v14q-86 16-172 0z', fill: '#D6283A' }), s('path', { d: 'M150 178l10 26 14-4-8-24z', fill: '#D6283A' }), s('path', { d: 'M50 172v14M80 175v14M110 176v14M140 175v14M170 172v14', stroke: '#fff', 'stroke-width': 4, 'stroke-opacity': 0.7 }));
+  if (libos === 'mantiya') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M24 166q86 10 172 0l-0.5 9q-1 22-23 22H47q-22 0-23-22z', fill: '#222' }), s('path', { d: `M${CX - 16} 168l16 22 16-22z`, fill: '#fff' }), s('path', { d: `M${CX} 168v22`, stroke: '#ccc', 'stroke-width': 1.5 }));
+  if (libos === 'bolga') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M196 186l18-30', stroke: '#7a4a1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('rect', { x: 200, y: 134, width: 30, height: 16, rx: 4, fill: '#8B5A2B', stroke: '#5C3A1A', 'stroke-width': 2.5, transform: 'rotate(30 215 142)' }));
+  if (libos === 'portfel') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M184 166v-6q0-5 5-5h12q5 0 5 5v6', fill: 'none', stroke: '#5C3A1A', 'stroke-width': 4 }), s('rect', { x: 174, y: 165, width: 42, height: 30, rx: 5, fill: '#8B5A2B', stroke: '#5C3A1A', 'stroke-width': 3 }), s('rect', { x: 191, y: 176, width: 8, height: 6, rx: 1.5, fill: '#FFC800' }));
+  if (libos === 'tarozi')
+    return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M200 196v-56M184 140h32M184 140l-8 18M184 140l8 18M216 140l-8 18M216 140l8 18', stroke: '#C98600', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }), s('path', { d: 'M174 158h20q-2 8-10 8t-10-8zM206 158h20q-2 8-10 8t-10-8z', fill: '#FFB000' }), s('rect', { x: 190, y: 194, width: 20, height: 5, rx: 2, fill: '#C98600' }));
   if (libos === 'lupa') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M196 170l12 14', stroke: '#7a4a1d', 'stroke-width': 7, 'stroke-linecap': 'round' }), s('circle', { cx: 188, cy: 160, r: 14, fill: '#dff1ff', 'fill-opacity': 0.7, stroke: QORA, 'stroke-width': 5 }));
   if (libos === 'tayoq') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M192 178l20-40', stroke: '#6b3f1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('path', { d: 'M214 124l3 8 8 3-8 3-3 8-3-8-8-3 8-3z', class: 'maskot__uchqun', fill: '#FFC800' }));
   return null;
+}
+
+// 17.12 (Sultan karta 1): o'sish 5 bosqich — o'lcham emas, bezak boyib boradi
+// 1 yangi papka · 2 yulduz stiker · 3 qizil xatcho'p · 4 oq yorliq · 5 oltin hoshiya va uchqunlar
+function bezak(b) {
+  if (!b || b < 2) return null;
+  const L = [s('path', { class: 'maskot__bezak', d: 'M48 172l3 7 7 1-5 5 1.5 7-6.5-3.5-6.5 3.5 1.5-7-5-5 7-1z', fill: '#fff', stroke: '#E9A800', 'stroke-width': 2, 'stroke-linejoin': 'round' })];
+  if (b >= 3) L.unshift(s('path', { class: 'maskot__bezak', d: 'M150 58h14v36l-7-6-7 6z', fill: '#D6283A' }));
+  if (b >= 4) L.push(s('g', { class: 'maskot__bezak' }, s('rect', { x: 140, y: 170, width: 38, height: 16, rx: 4, fill: '#fff', 'fill-opacity': 0.9 }), s('path', { d: 'M146 176h24M146 181h16', stroke: '#C9C3B0', 'stroke-width': 2.2, 'stroke-linecap': 'round' })));
+  if (b >= 5)
+    L.push(
+      s('path', { class: 'maskot__bezak', d: 'M20 98q0-12 12-12h60q7 0 11-5l5-6q4-5 11-5h69q12 0 12 12l-3 88q-1 22-23 22H47q-22 0-23-22z', fill: 'none', stroke: '#FFB000', 'stroke-width': 4 }),
+      s('path', { class: 'maskot__uchqun', d: 'M10 120l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z', fill: '#FFB000' }),
+      s('path', { class: 'maskot__uchqun', d: 'M206 92l2 5 5 2-5 2-2 5-2-5-5-2 5-2z', fill: '#FFB000' }),
+    );
+  return s('g', {}, ...L);
 }
 
 function qoshimcha(kay) {
@@ -93,7 +136,8 @@ function qoshimcha(kay) {
   return null;
 }
 
-export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cls = '', gaplar = GAPLAR, ayt = false, sodda = false } = {}) {
+export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cls = '', gaplar = GAPLAR, ayt = false, sodda = false, bosqich = 0 } = {}) {
+  libos = libosNomi(libos);
   const svg = s(
     'svg',
     { viewBox: '0 0 220 210', width: o, height: Math.round((o * 210) / 220), 'aria-hidden': 'true', class: 'maskot__svg' },
@@ -115,6 +159,7 @@ export function maskot({ kay = 'salom', libos = null, o = 120, gapir = false, cl
       qosh(kay),
       kozlar(kay),
       ogiz(kay),
+      bezak(bosqich),
       narsasi(libos),
       s('g', { transform: 'translate(5 -4)' }, libosi(libos)),
     ),
@@ -207,6 +252,8 @@ function kuzat() {
 export function natijaMaskot(foiz, cls = 'imt-ball__maskot') {
   const kay = foiz >= 80 ? 'quvonch' : foiz >= 50 ? 'salom' : foiz >= 30 ? 'oylayapti' : 'xafa';
   const m = maskot({ kay, o: 132, cls });
+  // 17.12 (Sultan karta 5): pet natijani eslab qoladi — natija sahifasidan chiqqach munosabat bildiradi
+  dispatchEvent(new CustomEvent('dy:natija', { detail: { foiz } }));
   if (foiz >= 80) setTimeout(() => m.isConnected && konfetti(m), 350);
   return m;
 }

@@ -108,6 +108,7 @@ import { PUBLIC_PREMIUM, ADMIN_PREMIUM, paymeHandler, clickHandler, freeEndRemin
 import { tolov400 } from './tolov400.mjs';
 import { PUBLIC_STRIPE, stripeWebhook } from './stripe.mjs'; // 12.12: Stripe obunasi (S1–S11)
 import { PUBLIC_V33, v33Hourly } from './v33.mjs';
+import { PUBLIC_PET } from './pet.mjs';
 import { PUBLIC_AP } from './apbridge.mjs'; // 16.11: A+ → Doyse hamyon ko'prigi (server-server, APLUS_SSO_SECRET)
 import { ADMIN_APSYNC, apsyncRetry } from './apsync.mjs'; // 16.11: Doyse Premium/VIP → A+ (navbat :30 da, backfill apsync.all)
 import { PUBLIC_GLIGA } from './guruhliga.mjs'; // 16.12 (P5): haftalik guruh ligasi
@@ -151,6 +152,7 @@ const PUBLIC = {
   ...PUBLIC_DOSKA,
   ...PUBLIC_SHTAB21,
   ...PUBLIC_V33,
+  ...PUBLIC_PET,
   ...PUBLIC_S33,
   ...PUBLIC_OD,
   ...PUBLIC_SAYT,

@@ -2,7 +2,7 @@
 // brauzer localStorage'ni alohida saqlaydi. Kichik sozlamalar hisobga yoziladi (web.pref) va web.fans bilan qaytadi.
 import { api } from './api.js';
 
-const SINX = /^dy_(pet|yozuv|ovoz_yoq|maqsad|rek_.+)$/;
+const SINX = /^dy_(pet|pet_tk|yozuv|ovoz_yoq|maqsad|rek_.+)$/;
 const TS = 'dy_pref_ts';
 let navbat = {};
 let taymer = 0;

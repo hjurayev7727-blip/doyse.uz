@@ -12,6 +12,8 @@ import { tolovgaOt } from '../core/tolov.js';
 import { sarlavha, kirishKerak, bosh, xato, xabarnoma, skelet, tugma, qadamlar } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { transportOyna } from '../ui/transport.js';
+import { maskot } from '../ui/maskot.js';
+import { petLibos } from '../ui/pet.js';
 import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
 
 export const BOLIM = [
@@ -366,7 +368,7 @@ const QISM = {
     const ega = new Set(D.uy.own || []);
     const taqilgan = new Set(['fr', 'th', 'nc', 'un', 'dk', 'gb', 'ul'].map(f => D.uy[f]).filter(Boolean));
     const L = [
-      ...(D.uy.shop || []).filter(x => !x.ach && x.cur === 't' && x.cos !== 'm6' && x.cos !== 'ul').map(x => ({ tur: 'bezak', ...x, narx: x.p })),
+      ...(D.uy.shop || []).filter(x => !x.ach && x.cur === 't' && x.cos !== 'm6' && x.cos !== 'ul' && x.cos !== 'dk').map(x => ({ tur: 'bezak', ...x, narx: x.p })),
       ...(D.shop.items || []).filter(x => !x.grand && x.q > 0).map(x => ({ tur: 'sovga', id: x.id, n: x.n, d: x.d, narx: x.p, left: x.q })),
     ].sort((a, b) => a.narx - b.narx);
     const ol = async (x, e) => {
@@ -393,9 +395,12 @@ const QISM = {
       e.currentTarget.disabled = true;
       const r = await api('shop.equip', { stok: S.stok, [x.cos]: yech ? '' : x.id });
       if (r.err) return xatoAyt(r);
+      if (x.cos === 'dk') petLibos(yech ? null : x.id); // Doysecha shu zahoti kiyadi
       await qayta();
       mount(e.target.closest('.coin-ichi'), await QISM.shop(D, qayta));
     };
+    // 17.12 (Sultan karta 12): «Doysecha» bo'limi — maskot kiyimlari rasm bilan, alohida
+    const DK = (D.uy.shop || []).filter(x => x.cos === 'dk' && x.cur === 't' && !x.ach).map(x => ({ tur: 'bezak', ...x, narx: x.p })).sort((a, b) => a.narx - b.narx);
     const amal = x => {
       if (x.tur === 'sovga') return tugma('Buyurtma', { kichik: true, onclick: e => ol(x, e) });
       if (ega.has(x.id) && x.cos) return taqilgan.has(x.id) ? tugma('Yechish', { kichik: true, tur: 'oq', onclick: e => taq(x, true, e) }) : tugma('Taqish', { kichik: true, tur: 'oq', onclick: e => taq(x, false, e) });
@@ -404,6 +409,26 @@ const QISM = {
     };
     return h(
       'div',
+      DK.length > 0 &&
+        h(
+          'section.blok.shop-dk',
+          h('h2.h2', 'Doysecha'),
+          h('p.kichik', 'Kiyimni olgach «Taqish» bosing — Doysecha darhol kiyadi. Uni ekrandagi Doysechani uzoq bosib ham almashtirasiz.'),
+          h(
+            'div.shop-dk__panjara',
+            ...DK.map(x =>
+              h(
+                'div.shop-dk__k',
+                { class: ega.has(x.id) ? 'shop-dk__k--bor' : '' },
+                maskot({ kay: 'salom', libos: x.id, o: 76 }),
+                h('strong', x.n),
+                x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0]),
+                !ega.has(x.id) && narx(x.narx),
+                amal(x),
+              ),
+            ),
+          ),
+        ),
       h(
         'div.ruyxat.shop-royxat',
         ...L.map(x =>

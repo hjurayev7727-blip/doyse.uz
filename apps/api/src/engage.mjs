@@ -45,6 +45,9 @@ const TX = {
     freeOut: 'Bugungi {n} ta bepul savol tugadi. Ertaga 08:00 da yana ochiladi. Hozir davom etish uchun — Premium.',
     prem: '⭐ Premium',
     evening: '🔥 {n}, {s} kunlik seriyangiz uzilmasin: bugun {d}/10 savol, yana {r} ta qoldi.',
+    // 17.12 (Sultan karta 7): eslatma Doysecha tilidan, rasm bilan
+    eveningPet:
+      '🥺 {n}, men Doysecha. Seriyamiz {s} kun — uzilib qolishidan qo‘rqyapman!\nBugun {d}/10 savol, yana atigi {r} ta. Birga tugatamizmi? 📁',
     evening0: '🔥 {n}, bugun {d}/10 savol. 10 taga yetkazsangiz — seriya boshlanadi.',
     practice: '🎯 Mashq qilish',
     miss: '👋 {n}, sizni sog‘indik! Bugungi savol sizni kutyapti 👇',
@@ -73,6 +76,8 @@ const TX = {
       'Бесплатные вопросы на сегодня ({n}) закончились. Завтра в 08:00 они откроются снова. Продолжить сейчас — с Premium.',
     prem: '⭐ Premium',
     evening: '🔥 {n}, не прерывайте серию {s} дн.: сегодня {d}/10 вопросов, осталось {r}.',
+    eveningPet:
+      '🥺 {n}, это Дойсеча. Нашей серии {s} дн. — боюсь, что она прервётся!\nСегодня {d}/10, осталось всего {r}. Закончим вместе? 📁',
     evening0: '🔥 {n}, сегодня {d}/10 вопросов. Дойдите до 10 — начнётся серия.',
     practice: '🎯 Тренироваться',
     miss: '👋 {n}, мы скучали! Вопрос дня ждёт вас 👇',
@@ -100,6 +105,8 @@ const TX = {
     freeOut: 'Today’s {n} free questions are used up. They open again tomorrow at 08:00. To keep going now — Premium.',
     prem: '⭐ Premium',
     evening: '🔥 {n}, keep your {s}-day streak: today {d}/10 questions, {r} to go.',
+    eveningPet:
+      '🥺 {n}, it’s Doysecha. Our streak is {s} days — I’m scared it will break!\nToday {d}/10, only {r} to go. Shall we finish together? 📁',
     evening0: '🔥 {n}, today {d}/10 questions. Reach 10 to start a streak.',
     practice: '🎯 Practice',
     miss: '👋 {n}, we missed you! Today’s question is waiting 👇',
@@ -393,6 +400,13 @@ export async function award(S, pk, list, u) {
       );
   }
 }
+
+// 17.12: Doysecha rasmi bilan eslatma (sayt public/rasm/doysecha/eslatma.png); rasm yuborilmasa ham matn bilan bir xil
+export const PET_RASM = 'https://doyse.uz/rasm/doysecha/eslatma.png';
+export const petEslatma = (chat, caption, kb) => ({
+  m: 'sendPhoto',
+  p: { chat_id: chat, photo: PET_RASM, caption, parse_mode: 'HTML', ...(kb ? { reply_markup: kb } : {}) },
+});
 
 // ---------- xabar limiti ----------
 export const msgOf = (chat, text, kb) => ({
@@ -826,16 +840,15 @@ export async function engageHourly(S, force = null) {
     let n = 0;
     for (const u of due) {
       const s = (await streakOf(S, u.pk, u.rows)).streak;
-      const text =
-        s > 0
-          ? tx(u.lang, 'evening', { n: first(u.name), s, d: u.d, r: STREAK_N - u.d })
-          : tx(u.lang, 'evening0', { n: first(u.name), d: u.d });
+      // 17.12 (Sultan karta 7): faqat seriya uzilay desa (s > 0), kuniga ko'pi bilan 1 marta (en_ev_ belgisi), Doysecha rasmi bilan
+      if (s <= 0) continue;
+      const text = tx(u.lang, 'eveningPet', { n: first(u.name), s, d: u.d, r: STREAK_N - u.d });
       if (
         await capSend(
           S,
           u.tg,
           [
-            msgOf(u.tg, text, {
+            petEslatma(u.tg, text, {
               inline_keyboard: [[{ text: tx(u.lang, 'practice'), web_app: { url: appUrl(env, '?hub=daily') } }]],
             }),
           ],

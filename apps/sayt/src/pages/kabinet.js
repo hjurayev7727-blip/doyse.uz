@@ -7,6 +7,7 @@ import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
 import { petOchiq } from '../ui/pet.js';
+import { tugilganOl, tugilganQoy } from '../ui/pet-xislat.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
 import { kunlikMaqsad, MAQSADLAR, maqsadQoy } from '../core/maqsad.js';
@@ -209,6 +210,8 @@ const QISM = {
         // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
         h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),
+      // 17.12 (Sultan karta 14): tug'ilgan kun ixtiyoriy — o'sha kuni Doysecha tabriklaydi va sovg'a coin beradi
+      kirganmi() ? blok('Tug‘ilgan kun', { id: 's-tk', izoh: 'Ixtiyoriy. O‘sha kuni Doysecha tabriklaydi va sovg‘a coin beradi (sana kiritilgandan 30 kun keyin)' }, tugilganTanlov()) : null,
       blok('Kunlik maqsad', { id: 's-maqsad', izoh: 'Har kuni nechta savol ishlaysiz? Bosh sahifadagi halqa shunga qarab to‘ladi' }, h('div', chiplar(MAQSADLAR.map(n => ({ id: String(n), nom: n + ' savol' })), String(kunlikMaqsad()), v => maqsadQoy(+v), { nom: 'Kunlik maqsad' }))),
       blok('Yozuv', { id: 's-yoz', izoh: 'Butun sayt matni tanlangan yozuvda ko‘rinadi' }, h('div', { 'data-lotin': '' }, chiplar([{ id: 'lotin', nom: 'Lotin' }, { id: 'kiril', nom: 'Кирилл' }], yozuv(), v => yozuvQoy(v), { nom: 'Yozuv' }))),
       // 16.12 (Sultan kartasi 18): o'z musiqam — Sozlamalar ichida (mp3 yuklash + YouTube havola)
@@ -244,3 +247,19 @@ const QISM = {
     );
   },
 };
+
+// 17.12: tug'ilgan kun tanlovi (oy + kun), yil so'ralmaydi
+const OYLAR = ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'Iyun', 'Iyul', 'Avgust', 'Sentabr', 'Oktabr', 'Noyabr', 'Dekabr'];
+function tugilganTanlov() {
+  const [o0, k0] = (tugilganOl() || '-').split('-');
+  const oy = h('select.kiritma', { 'aria-label': 'Oy' }, h('option', { value: '' }, 'Oy'), ...OYLAR.map((n, i) => h('option', { value: String(i + 1).padStart(2, '0'), selected: o0 === String(i + 1).padStart(2, '0') || null }, n)));
+  const kun = h('select.kiritma', { 'aria-label': 'Kun' }, h('option', { value: '' }, 'Kun'), ...Array.from({ length: 31 }, (_, i) => String(i + 1).padStart(2, '0')).map(d => h('option', { value: d, selected: k0 === d || null }, String(+d))));
+  const saqla = async () => {
+    if (!!oy.value !== !!kun.value) return;
+    const r = await tugilganQoy(oy.value ? oy.value + '-' + kun.value : '');
+    xabarnoma(r.ok ? (oy.value ? 'Saqlandi 🎂' : 'O‘chirildi') : 'Saqlanmadi', r.ok ? '' : 'xato');
+  };
+  oy.onchange = saqla;
+  kun.onchange = saqla;
+  return h('div.s-tk', oy, kun);
+}
