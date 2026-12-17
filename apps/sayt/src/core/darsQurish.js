@@ -85,6 +85,50 @@ export const QOLIPLAR = {
     sg('uy', 'Uyga vazifa', 10),
   ],
 };
+/* 17.12 (Sultan, 34 karta): ikki katta tugma — Ma'ruza / Seminar, har biri 45 va 80 daqiqa. Tarkibni mavzu va vaqtga qarab logika tuzadi.
+   Ma'ruza: ustoz gapiradi — yo'qlama, slaydlar, so'rovlar (jami 12), oxirida 1 ta o'yin. Seminar: talabalar ishlaydi — slayd yo'q (o'yinlar, sudya, kazus, so'rov). */
+export const YANGI_QOLIP = ['maruza45', 'maruza80', 'seminar45', 'seminar80'];
+export const yangiQolipmi = t => YANGI_QOLIP.includes(t);
+/** Qolipning standart o'yinlari (zanjir bosqichlari tartibi bilan). */
+const OYIN_STD = { maruza45: ['quiz'], maruza80: ['quiz'], seminar45: ['quiz', 'court'], seminar80: ['quiz', 'court', 'bal', 'race'] };
+const MARUZA_OYIN = ['quiz', 'race', 'bal', 'court']; // ma'ruza oxiridagi o'yinni mavzuga qarab tanlash
+export const yangiOyin = (tpl, set = '') => (tpl.startsWith('maruza') ? [MARUZA_OYIN[[...String(set)].reduce((a, c) => a + c.charCodeAt(0), 0) % MARUZA_OYIN.length]] : OYIN_STD[tpl]);
+const so = n => sg('sorov', n, 3);
+Object.assign(QOLIPLAR, {
+  maruza45: () => [sg('yoqlama', "Yo'qlama", 3), so("Kirish so'rovi"), sg('taqdim', 'Ma’ruza: 1-qism', 12, { sl: [], son: 8 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 2-qism', 12, { sl: [], son: 7 }), so('Tekshiruv so‘rovi'), so('Yakuniy so‘rov'), sg('zanjir', 'Viktorina', 8, { k: 'quiz' })],
+  maruza80: () => [sg('yoqlama', "Yo'qlama", 3), so("Kirish so'rovi"), sg('taqdim', 'Ma’ruza: 1-qism', 19, { sl: [], son: 9 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 2-qism', 19, { sl: [], son: 9 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 3-qism', 19, { sl: [], son: 9 }), so('Yakuniy so‘rov'), sg('zanjir', 'Viktorina', 10, { k: 'quiz' })],
+  seminar45: () => [sg('yoqlama', "Yo'qlama", 3), sg('sorov', "Kirish so'rovi", 4), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('sudya', 'Siz sudyasiz', 7), sg('zanjir', 'Sud zali', 10, { k: 'court' }), sg('kazus', 'Kazus muhokamasi', 15), sg('uy', 'Uyga vazifa', 10)],
+  seminar80: () => [sg('yoqlama', "Yo'qlama", 3), sg('sorov', "Kirish so'rovi", 4), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('sudya', 'Siz sudyasiz: 1', 8), sg('zanjir', 'Sud zali', 10, { k: 'court' }), sg('zanjir', 'Sharlar', 10, { k: 'bal' }), sg('kazus', 'Kazus muhokamasi', 20), sg('sudya', 'Siz sudyasiz: 2', 8), sg('zanjir', 'Poyga', 10, { k: 'race' }), sg('sorov', 'Yakuniy so‘rov', 4), sg('uy', 'Uyga vazifa', 10)],
+});
+/** Ustoz tanlagan o'yinlar yangi qolip zanjirlariga tartib bilan quyiladi; ortig'i oxirgi bosqichlardan oldin qo'shiladi, yetmasa standart qoladi. */
+function yangiOyinQoy(L, K, tpl) {
+  const std = OYIN_STD[tpl];
+  const Z = L.map((s, i) => (s.t === 'zanjir' ? i : -1)).filter(i => i >= 0);
+  const juft = new Set(K);
+  const tanlov = [...K, ...std.filter(k => !juft.has(k))].slice(0, Math.max(Z.length, K.length));
+  const out = L.slice();
+  Z.forEach((i, j) => (out[i] = sg('zanjir', oyinNomi(tanlov[j]), out[i].n, { k: tanlov[j] })));
+  const ort = tanlov.slice(Z.length);
+  if (ort.length) out.splice(Z.length ? Z[Z.length - 1] + 1 : out.length, 0, ...ort.map(k => sg('zanjir', oyinNomi(k), 10, { k })));
+  return out;
+}
+/** Ma'ruza slaydlari: bazadagi tushuntirish va manbadan (mavzu bo'yicha) — ustoz xohlasa o'zining pptx'ini yuklab almashtiradi. */
+function slaydlar(son, sarlavha, qism, manba, bosh) {
+  const L = [];
+  manba = [...manba].filter(x => x.tur !== 'sl').sort((a, b) => String(b.e || '').length - String(a.e || '').length).slice((+qism - 1) * son);
+  if (bosh) L.push({ k: 't', no: 'MA’RUZA', h: sarlavha, txt: 'Mavzu bo‘yicha asosiy tushunchalar va qoidalar' });
+  for (const x of manba) {
+    if (L.length >= son) break;
+    const e = String(x.e || '').trim();
+    if (e.length < 40) continue;
+    const bosh = e.split(/[,:;—]/)[0].trim();
+    const h = bosh.length >= 12 && bosh.length <= 70 && bosh.length < e.length - 10 ? bosh : 'Eslab qoling';
+    L.push({ k: 't', no: qism + '-QISM', h: h[0].toUpperCase() + h.slice(1), txt: (h === 'Eslab qoling' ? e : e.slice(bosh.length).replace(/^[,:;—\s]+/, '')).slice(0, 320) });
+  }
+  while (L.length < Math.min(son, 3)) L.push({ k: 't', no: qism + '-QISM', h: 'Slayd', txt: 'Slaydlaringizni shu yerga qo‘shing yoki pptx yuklang.' });
+  return L;
+}
+
 /** 15.12: doska va telefonda to'liq tekshirilgan o'yinlar. Qolganlari ham ko'rinadi, «Sinovda» belgisi bilan (Sultan qarori). */
 const KORINADI = ['quiz', 'mill', 'race', 'bal', 'fish', 'plane', 'tower', 'court', 'yol'];
 export const sinovda = k => !KORINADI.includes(k);
@@ -233,7 +277,10 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   if (!qs?.length && bz?.qs?.length >= 10) qs = bz.qs.map(({ d, ...x }) => x);
   // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
   const jami = qs?.length || (q.items || []).length || 30;
-  const L = kon && tpl !== 'maruza12' // ma'ruza qolipi o'z tuzilmasi bilan (o'yin tanlansa — Viktorina o'rniga)
+  const YQ = yangiQolipmi(tpl);
+  const L = YQ
+    ? yangiOyinQoy(asos, K.length ? K : yangiOyin(tpl, set), tpl)
+    : kon && tpl !== 'maruza12' // ma'ruza qolipi o'z tuzilmasi bilan (o'yin tanlansa — Viktorina o'rniga)
     ? [...konstruktorBosqich(oyinlar, jami), ...(uy ? [sg('uy', 'Uyga vazifa', 10)] : [])]
     : sgAI?.length
       ? sgAI.map(s => (s.t === 'zanjir' && !KORINADI.includes(s.k) ? { ...s, k: 'quiz', name: oyinNomi('quiz') } : { ...s }))
@@ -246,7 +293,12 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const yt = v?.v?.[set]?.yt;
   // maruza12: ma'ruza qismlari — slaydlar, birinchi slaydda mavzu nomi (ustoz «Mazmuni»da o'z slaydlarini qo'shadi)
   const sarlavha = String(nom || G[0]?.title || 'Ma’ruza').slice(0, 120);
+  const sudyalar = [...(bz?.sds || [])];
+  const sudyaBosqich = d => ({ txt: d.txt, q: 'Sudya sifatida qanday qaror qilasiz?', o: d.o, c: d.c, e: d.e || '', tm: 30 });
   const sg2 = L.map(s => (s.t === 'taqdim' && Array.isArray(s.sl) && !s.sl.length ? { ...s, sl: [{ k: 't', no: s.name.split(': ')[1]?.toUpperCase() || '', h: sarlavha, txt: 'Slaydlaringizni shu yerga qo‘shing yoki PDF yuklang.' }] } : s))
+    .map(s => (s.t === 'taqdim' && s.son ? { ...s, sl: slaydlar(s.son, sarlavha, s.name.match(/(\d)-qism/)?.[1] || '1', qs || [], s.name.includes('1-qism')), son: undefined } : s))
+    .map(s => (s.t === 'sudya' && !s.txt ? (sudyalar.length ? { ...s, ...sudyaBosqich(sudyalar.shift()) } : null) : s))
+    .filter(Boolean)
     .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
   return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }

@@ -334,17 +334,20 @@ function muharrir(l, fans, query) {
   // 17.12 (Sultan, 15-karta): ma'ruza vositalari — alohida bo'lim, bir bosishda tayyor namunali bosqich
   const vosita = (ikonka, nom, izoh, yasa) =>
     h('button.dm-vosita', { type: 'button', onclick: () => (l.sg.length >= 20 ? (holat.textContent = 'Ko‘pi bilan 20 bosqich') : (l.sg.push(yasa()), ozgar(), setTimeout(() => node.querySelector('.dm-bosqich:last-child details.dm-mazmun')?.setAttribute('open', ''), 50))) }, ikon(ikonka, { o: 22 }), h('strong', nom), h('small', izoh));
+  const vositaBolim = (sar, izoh, ...tugmalar) => h('section.dm-karta.dm-vositalar', h('h2.dm-sar', sar), h('p.dm-meta-qator', izoh), h('div.dm-vositalar__q', ...tugmalar));
   const vositalar = h(
-    'section.dm-karta.dm-vositalar',
-    h('h2.dm-sar', 'Ma’ruza vositalari'),
-    h('p.dm-meta-qator', 'Bosing — darsning oxiriga namunali bosqich qo‘shiladi, «Mazmuni»da o‘zgartirasiz.'),
-    h(
-      'div.dm-vositalar__q',
+    'div.dm-vositalar-ikki',
+    vositaBolim(
+      'Ma’ruza vositalari',
+      'Bosing — darsning oxiriga namunali bosqich qo‘shiladi, «Mazmuni»da o‘zgartirasiz.',
       vosita('monitor', 'Slaydlar', 'M12 ko‘rinishi: rasm fon, vaqt chizig‘i, ag‘darma kartalar, jadval, iqtibos', () => ({ t: 'taqdim', name: 'Ma’ruza slaydlari', n: 15, sl: [{ k: 't', no: 'I QISM', h: 'Sarlavha', txt: 'Birinchi band\nIkkinchi band' }] })),
       vosita('video', 'Video (mp4)', 'Faylni yuklaysiz — saytning o‘zida, reklamasiz', () => ({ t: 'video', name: 'Video', n: 5 })),
-      vosita('bolga', 'Siz sudyasiz', 'Kazus, 30 soniya taymer, ovozlar foizi va hukm', () => ({ t: 'sudya', name: 'Siz sudyasiz', n: 3, txt: '', q: 'Qanday hukm chiqarasiz?', o: ['', ''], tm: 30, c: 0, e: '' })),
-      vosita('tasdiq', 'Shartlar ro‘yxati', 'Talaba bajarilgan shartlarni telefonda belgilaydi', () => ({ t: 'shart', name: 'Shartlar', n: 4, txt: '', q: 'Qaysi shartlar bajarilgan?', o: ['', ''], ok: [] })),
       vosita('kubok', 'Duel turnir', '12 savol, 4 bosqich: guruh → chorak → yarim final → final; chempionga sertifikat', () => ({ t: 'turnir', name: 'Duel turnir', n: 12 })),
+    ),
+    vositaBolim(
+      'Seminar vositalari',
+      'Talabalar ishlaydigan bosqichlar: bosing — darsning oxiriga qo‘shiladi.',
+      vosita('bolga', 'Siz sudyasiz', 'Kazus, 30 soniya taymer, ovozlar foizi va hukm', () => ({ t: 'sudya', name: 'Siz sudyasiz', n: 3, txt: '', q: 'Qanday hukm chiqarasiz?', o: ['', ''], tm: 30, c: 0, e: '' })),
       vosita('ustunlar', 'Qaror daraxti', 'Har tugunda Ha / Yo‘q ovozi, oxirida qaror', () => ({ t: 'daraxt', name: 'Qaror daraxti', n: 6, txt: '', q: 'Qaysi modda qo‘llanadi?', nd: [{ q: '', to: ['', ''] }] })),
     ),
   );

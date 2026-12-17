@@ -11,9 +11,8 @@ import { bolimBosh, sekSarlavha, ommabopQator, kirishKerak, bosh, tugma, chiplar
 import { ikon } from '../ui/ikon.js';
 import { api, apiGet } from '../core/api.js';
 import { bor } from '../core/router.js';
-import { OZ_K, oyinTanlovi, sinovda, DOSKA_NOM, KON_QOSHIMCHA, QOLIPLAR as DQ } from '../core/darsQurish.js';
+import { OZ_K, oyinTanlovi, sinovda, DOSKA_NOM, KON_QOSHIMCHA, yangiOyin } from '../core/darsQurish.js';
 import { KUYLAR, qoshiqlarYukla } from '../core/ovoz.js';
-import { QOLIPLAR } from '../data/fan-rang.js';
 import { mavzuQidiruv, mavzuSavollari } from './mavzu-select.js';
 import { ishlarim } from './studiya-ish.js';
 import { belgilar } from './toplam.js';
@@ -105,17 +104,6 @@ function yaratish(F, tanlangan, format, fanId) {
 
 /** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
 const FORMAT_QOLIP = { maruza: 'maruza', teskari: 'maruza', seminar: 'klassik', nazorat: 'nazorat', oyinli: 'toliq', maruza12: 'maruza12' };
-/** Qolip → generator formati (jazo — tayyor mavzu bilan to'g'ridan-to'g'ri yig'iladi). */
-const QOLIP_FORMAT = { maruza12: 'maruza12', tergov: 'tergov', 'maruza-savol': 'maruza', oyinli: 'oyinli', kazus: 'kazus', 'mini-sud': 'sud', nazorat: 'nazorat' };
-// 17.12: tayyor ma'ruza qoliplari (data/maruza-*.js): qolip id → mavzu
-const MARUZA_SET = { m13: 'jh-m13', kazus13: 'jh-m13', m11: 'jh-m11', m12: 'jh-m12', dhn13: 'dhn-d13' };
-const qolipUrl = q =>
-  q.id === 'jazo' || q.id === 'ozod' || MARUZA_SET[q.id]
-    ? (kirganmi() ? '/studiya/dars/yangi?set=' + (MARUZA_SET[q.id] ? MARUZA_SET[q.id] + '&tpl=' + q.id : q.id === 'ozod' ? 'jh-m13&tpl=ozod' : 'jh-m12&tpl=toliq') : '/kirish?qayt=' + encodeURIComponent('/studiya'))
-    : q.id === 'telefonsiz'
-      ? oyna('dars')
-      : '/studiya?tur=dars&format=' + (QOLIP_FORMAT[q.id] || 'maruza') + '#st-gen';
-
 /** H9: mavzusi yo'q fan — kulrang holat + «AI bilan tuzish» (60 coin, Premium/ustozga bepul). */
 function aiBosh(fanNom) {
   const tekin = S.premium || S.vip || S.ustoz;
@@ -139,15 +127,6 @@ const KON_GURUH = () => [
 ];
 const konNom = k => KON_GURUH().flatMap(g => g[1]).find(x => x.k === k);
 const savolliK = k => k.startsWith('dg:') || oyinTanlovi().some(([x]) => x === k);
-/** Qolip → katalogdagi tanlov (jazo va ozod — tayyor seminar, to'g'ridan-to'g'ri yig'iladi). */
-const qolipOyin = q => {
-  if (q.id === 'telefonsiz') return ['dg:omad', 'dg:arqon', 'dg:konvert'];
-  const tpl = FORMAT_QOLIP[QOLIP_FORMAT[q.id] || 'maruza'] || 'toliq';
-  return (DQ[tpl] || DQ.toliq)()
-    .map(s => (s.t === 'zanjir' ? s.k : ['kazus', 'sorov', 'notes'].includes(s.t) ? s.t : null))
-    .filter((k, i, L) => k && konNom(k) && L.indexOf(k) === i);
-};
-
 function yangiDars(F, format, fanId) {
   const q0 = (() => {
     try {
@@ -156,31 +135,32 @@ function yangiDars(F, format, fanId) {
       return {};
     }
   })();
-  const st = { manba: q0.manba || 'baza', oyin: Array.isArray(q0.oyin) && q0.oyin.length ? [...new Set(q0.oyin.filter(konNom))] : ['quiz'], tm: q0.tm ?? 20, mus: q0.mus ?? 'kutish', uy: q0.uy ?? 1, tpl: q0.tpl || FORMAT_QOLIP[format] || 'toliq' };
+  const st = { manba: q0.manba || 'baza', oyin: Array.isArray(q0.oyin) && q0.oyin.length ? [...new Set(q0.oyin.filter(konNom))] : ['quiz'], tm: q0.tm ?? 20, mus: q0.mus ?? 'kutish', uy: q0.uy ?? 1, tpl: q0.tpl || FORMAT_QOLIP[format] || 'toliq', tur: /^(maruza|seminar)(45|80)$/.test(q0.tpl || '') ? q0.tpl.replace(/\d+/, '') : '' };
   const saqla = () => localStorage.setItem(QORALAMA, JSON.stringify({ ...st, set: m.val() }));
   const m = mavzuQidiruv(F, { bosh: q0.set || (fanId ? '' : ''), ozgar: () => (saqla(), sanoq(), korish()) });
   const xabar = h('p.g-izoh', { role: 'status' });
 
-  /* qolipdan boshlash (15A, 16A: filtrsiz) */
+  /* 17.12 (34 karta, 9/10/29): yangi dars boshida 2 katta tugma — Ma'ruza / Seminar, har biri 45 yoki 80 daqiqa. Eski qolip ro'yxati olib tashlandi. */
+  let qdur = Number(localStorage.getItem('dy_dars_dur')) === 45 ? 45 : 80;
+  const turBtn = [];
+  const qolipQoy = () => {
+    if (!st.tur) return;
+    st.tpl = st.tur + qdur;
+    st.oyin = yangiOyin(st.tpl, m.val());
+    for (const b of turBtn) b.setAttribute('aria-pressed', String(b.dataset.tur === st.tur));
+    for (const b of durBtn) b.setAttribute('aria-checked', String(+b.dataset.n === qdur));
+    saqla();
+    chizOyin();
+  };
+  const durBtn = [45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', dataset: { n }, 'aria-checked': String(qdur === n), onclick: () => ((qdur = n), localStorage.setItem('dy_dars_dur', n), qolipQoy()) }, n + ' daqiqa'));
+  const TURLAR2 = [
+    ['maruza', 'Ma’ruza', 'Ustoz gapiradi: slaydlar va so‘rovlar, oxirida 1 ta o‘yin'],
+    ['seminar', 'Seminar', 'Talabalar ishlaydi: o‘yinlar, sudya, kazus, so‘rov'],
+  ];
   const qolip = h(
-    'select.kiritma.kon-qolip',
-    {
-      'aria-label': 'Qolipdan boshlash',
-      onchange: e => {
-        const q = QOLIPLAR.find(x => x.id === e.target.value);
-        if (!q) return;
-        if (q.id === 'jazo' || q.id === 'ozod' || MARUZA_SET[q.id]) return bor(qolipUrl(q));
-        st.oyin = qolipOyin(q);
-        st.tpl = FORMAT_QOLIP[QOLIP_FORMAT[q.id]] || 'toliq';
-        chizOyin();
-      },
-    },
-    h('option', { value: '' }, 'Qolipdan boshlash ▾'),
-    // 17.12 (Sultan karta): ro'yxatda faqat ikki guruh — Ma'ruza va Seminar
-    ...[
-      ['Ma’ruza', 'maruza'],
-      ['Seminar', 'seminar'],
-    ].map(([nom, tur]) => h('optgroup', { label: nom }, ...QOLIPLAR.filter(q => q.tur === tur).map(q => h('option', { value: q.id }, q.nom)))),
+    'div.kon-turlar',
+    h('div.kon-tur-q', ...TURLAR2.map(([tur, nom, izoh]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom), h('small', izoh)); turBtn.push(b); return b; })),
+    h('div.g-dur', { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' }, ...durBtn),
   );
 
   /* savollar manbasi — bir qatorli almashtirgich (24A) */
@@ -354,7 +334,7 @@ function yangiDars(F, format, fanId) {
   const usta = h(
     'form.g-forma.kon.kon--bir',
     { onsubmit: e => (e.preventDefault(), yubor(true)) },
-    h('div.kon-chap', h('div.kon-mavzu', m.node, qolip), manba, ozJoy, aiJoy, sanoqEl, h('div.st-korish', h('span.kichik', 'Doskada'), doska), sozlama, xabar),
+    h('div.kon-chap', qolip, h('div.kon-mavzu', m.node), manba, ozJoy, aiJoy, sanoqEl, h('div.st-korish', h('span.kichik', 'Doskada'), doska), sozlama, xabar),
     ong,
     h('div.kon-pastki', h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => yubor(false) }, 'Faqat saqlash'), h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('oyinlar', { o: 18 }), h('span', 'Yaratish va boshlash'))),
   );
