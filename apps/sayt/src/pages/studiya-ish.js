@@ -46,6 +46,28 @@ function guruhTanlov(G) {
   return sel;
 }
 
+/** 17.12: tayyor ma'ruzalar (M11, M12, M13) — «Boshlash» bosilganda ustoz hisobida saqlanadi va darhol doska ochiladi. */
+const TAYYOR = [
+  { tpl: 'm13', set: 'jh-m13', nm: "Jinoiy javobgarlikdan ozod qilish · ma'ruza", iz: '4 video · 37 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
+  { tpl: 'm12', set: 'jh-m12', nm: "Jazo tayinlash · ma'ruza", iz: '4 video · 24 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
+  { tpl: 'm11', set: 'jh-m11', nm: "Jazoning tushunchasi va jazolar tizimi · ma'ruza", iz: '8 video · 22 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
+];
+function tayyorKarta(m, G) {
+  const url = (o = {}) => '/studiya/dars/yangi?' + new URLSearchParams({ set: m.set, tpl: m.tpl, ...o });
+  const gSel = guruhTanlov(G);
+  return h(
+    'article.ish',
+    h('a.ish__bosh', { href: url(), 'aria-label': m.nm + ' — ochish' }, miniRasm(m.r), h('span.ish__matn', h('strong', m.nm), h('small', m.iz))),
+    h('span.ish__belgi', { dataset: { b: 'yangi' } }, 'Tayyor ma’ruza'),
+    h(
+      'div.ish__amal',
+      gSel,
+      tugma('Boshlash', { onclick: () => bor(url({ boshla: 1, ...(gSel ? { cls: gSel.value } : {}) })), kichik: true, ikonka: 'oyinlar' }),
+      kop(band('Tahrir', 'qalam', { href: url() })),
+    ),
+  );
+}
+
 function darsKarta(l, d, G, qayta) {
   const ot = d.ot?.[l.id];
   const live = d.live?.id === l.id && !d.live.sinov && d.live.codes?.length ? d.live : null;
@@ -135,6 +157,8 @@ export function ishlarim({ son, bosh: boshEkran } = {}) {
       const L = [
         ...(d.les || []).map(l => ({ ts: Math.max(l.ts || 0, d.ot?.[l.id]?.ts || 0, d.live?.id === l.id ? 9e15 : 0), node: () => darsKarta(l, d, G, yukla) })),
         ...(o.list || []).map(g => ({ ts: g.ts || 0, node: () => oyinKarta(g, yukla) })),
+        // 17.12 (Sultan karta): tayyor ma'ruzalar ustozning Ishlarim'ida o'zi turadi — hali o'zida nusxasi bo'lmasa
+        ...(S.ustoz || S.rol === 'admin' ? TAYYOR.filter(m => !(d.les || []).some(l => l.nm === m.nm)).map(m => ({ ts: 5e15, node: () => tayyorKarta(m, G) })) : []),
       ].sort((a, b) => b.ts - a.ts);
       if (!L.length) return boshEkran ? joy.closest('section')?.remove() : mount(joy, bosh({ ikonka: 'studiya', nom: 'Hali ish yo‘q', amal: tugma('Yangi dars', { href: '/studiya?tur=dars', ikonka: 'plus' }) }));
       mount(joy, ...(son ? L.slice(0, son) : L).map(x => x.node()));

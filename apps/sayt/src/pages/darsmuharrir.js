@@ -104,7 +104,7 @@ async function yangi(q) {
     const r = await api('web.dars.save', { token: S.token, les: l });
     if (!r.ok) return qayt('Dars saqlanmadi', xm(r.err));
     // 16.12 (47 karta, 30A): «Yaratish va boshlash» — saqlangach darhol doska
-    bor('/studiya/dars/' + r.les.id + (q.get('boshla') === '1' ? '/efir' : ''), { almashtir: true });
+    bor('/studiya/dars/' + r.les.id + (q.get('boshla') === '1' ? '/efir' + (q.get('cls') ? '?cls=' + encodeURIComponent(q.get('cls')) : '') : ''), { almashtir: true });
   })();
   return { title: "Dars yig'ilmoqda", node: kut };
 }

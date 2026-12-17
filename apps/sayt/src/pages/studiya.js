@@ -176,7 +176,11 @@ function yangiDars(F, format, fanId) {
       },
     },
     h('option', { value: '' }, 'Qolipdan boshlash ▾'),
-    ...QOLIPLAR.map(q => h('option', { value: q.id }, q.nom)),
+    // 17.12 (Sultan karta): ro'yxatda faqat ikki guruh — Ma'ruza va Seminar
+    ...[
+      ['Ma’ruza', 'maruza'],
+      ['Seminar', 'seminar'],
+    ].map(([nom, tur]) => h('optgroup', { label: nom }, ...QOLIPLAR.filter(q => q.tur === tur).map(q => h('option', { value: q.id }, q.nom)))),
   );
 
   /* savollar manbasi — bir qatorli almashtirgich (24A) */
