@@ -1071,3 +1071,22 @@
 .ef-dar .ef-ustun { grid-template-rows: clamp(60px, 11vh, 130px) auto auto auto; }
 .ef-dar .ef-ustun b { font-size: 20px; }
 .ef-dar__tugun { gap: var(--s2); }
+
+/* 17.12 (Sultan): yo'qlamada QR doim chapda ko'rinib tursin, ismlar o'ngda o'z ro'yxatida aylansin (pastga tushib QRni yo'qotmasin) */
+.ef-yoq { align-items: start; }
+.ef-yoq__chap { position: sticky; top: 16px; align-self: start; }
+.ef-yoq__ong { min-width: 0; max-height: calc(100vh - 200px); overflow-y: auto; padding-right: 6px; }
+.ef-yoq h1 { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .ef-yoq { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .ef-yoq__chap { position: static; }
+  .ef-yoq__qr { width: min(60vw, 280px); }
+  .ef-yoq__ong { max-height: none; }
+}
+
+/* 17.12 (Sultan, 4/5-kartalar): doskada faqat «Keyingi/Oldingi» — bosqichga sakrash ro'yxati va ekran o'lchami tugmalari yo'q (ekranga o'zi moslashadi) */
+.ef-rels, .ef-rel-tugma, .ef--rel-ochiq .ef-rels { display: none !important; }
+.ef-bosqich { pointer-events: none; }
+.ef-bosqich svg { display: none; }
+.ef-deck__butun { display: none !important; }
+.ef-ikon .jl-chiq[title='To‘liq ekran'] { display: none; }

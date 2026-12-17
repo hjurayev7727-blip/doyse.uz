@@ -615,3 +615,15 @@ button.dm-almash:hover { background: #fff4cc; }
 /* 17.12: havola bloki */
 .dm-havola__qator { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 @media (max-width: 560px) { .dm-havola__qator { grid-template-columns: 1fr; } }
+.dm-ck { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 15px; }
+
+/* 17.12 (Sultan): muharrir oddiy — faqat bosqichlar tartibi va o'chirish; «Batafsil» bossa hamma narsa ochiladi */
+.dm--oddiy .dm-son,
+.dm--oddiy .dm-qalam,
+.dm--oddiy details.dm-mazmun,
+.dm--oddiy details.dm-savollar,
+.dm--oddiy .dm-vositalar-ikki,
+.dm--oddiy .dm-karta.dm-oz-blok,
+.dm--oddiy .dm-bosqich__nom + .kichik { display: none; }
+.dm--oddiy section.dm-karta:has(details.dm-oz) { display: none; }
+.dm-batafsil { margin: 4px 0 12px; }

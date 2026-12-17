@@ -405,11 +405,12 @@ function muharrir(l, fans, query) {
   const OC = { ochiq: 'Ochiq — hamma ko‘radi, qidiruvda chiqadi', havola: 'Faqat havola — havolasi borlar ko‘radi', yopiq: 'Yopiq — faqat o‘zingiz' };
   const ocTanla = h('select.kiritma', { 'aria-label': 'Ochiqlik', onchange: e => ((l.oc = e.target.value), saqla()) }, ...Object.entries(OC).map(([k, v]) => h('option', { value: k, selected: k === l.oc }, v)));
   havolaYangila();
-  const havolaBlok = h('section.dm-karta.dm-havola', h('div.dm-havola__qator', maydon('Ochiqlik', ocTanla), maydon('Havola nomi', slKir)), slOld);
+  const ckKat = h('input', { type: 'checkbox', checked: !!l.ck, onchange: e => ((l.ck = e.target.checked ? 1 : 0), saqla()) });
+  const havolaBlok = h('section.dm-karta.dm-havola', h('div.dm-havola__qator', maydon('Ochiqlik', ocTanla), maydon('Havola nomi', slKir)), slOld, h('label.dm-ck', ckKat, h('span', 'Muallif (Creator) ismini ko‘rsatish')));
   const ozBlok = h('section.dm-karta', h('details.dm-oz', { open: !!l.qs?.length }, h('summary.dm-sar', 'O‘z savollarim (ixtiyoriy)'), ozSavol.node));
   chiz();
   const node = h(
-    'div.sahifa.dm',
+    'div.sahifa.dm' + (localStorage.getItem('dy_dm_batafsil') === '1' ? '' : '.dm--oddiy'),
     sarlavha({ yol: [...YOL, { nom: 'Ishlarim', url: '/studiya?tab=mening' }], nom: l.nm }),
     h(
       'section.dm-bosh',
@@ -435,6 +436,7 @@ function muharrir(l, fans, query) {
     ),
     tek,
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
+    h('button.btn.btn--oq.btn--kichik.dm-batafsil', { type: 'button', onclick: e => { const y = !node.classList.toggle('dm--oddiy'); localStorage.setItem('dy_dm_batafsil', y ? '1' : '0'); e.currentTarget.textContent = y ? 'Oddiy ko‘rinish' : 'Batafsil'; } }, localStorage.getItem('dy_dm_batafsil') === '1' ? 'Oddiy ko‘rinish' : 'Batafsil'),
     vositalar,
     havolaBlok,
     ozBlok,

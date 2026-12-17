@@ -441,6 +441,7 @@ export function cleanLes(b, old) {
     ...darsO(b?.o),
     ...(old?.sl ? { sl: old.sl, fk: old.fk } : {}),
     oc: OC.includes(b?.oc) ? b.oc : old?.oc || 'ochiq',
+    ck: b && 'ck' in b ? (b.ck ? 1 : 0) : old?.ck ? 1 : 0, // 17.12: muallif ismi faqat ustoz xohlasa ko'rinadi
     ts: now(),
     c0: old?.c0 || now(),
   };
@@ -726,7 +727,7 @@ export async function darsOchiq(S, fan, sl, id) {
     sl: les.sl || '',
     fanN: les.fanN || '',
     oc: les.oc || 'ochiq',
-    by: str(await creatorIsmi(S, tg, (await getUser(S, tg))?.name), 60),
+    by: les.ck ? str(await creatorIsmi(S, tg, (await getUser(S, tg))?.name), 60) : '',
     min: les.sg.reduce((a, x) => a + minOf(x), 0),
     qs: les.qs?.length || 0,
     sg: les.sg.map(x => ({ t: x.t, name: x.name, n: x.n, min: minOf(x) })),
@@ -794,7 +795,7 @@ export const PUBLIC_DARS = {
     return {
       ok: 1,
       ozi: u.tg === r.s.tg ? 1 : 0,
-      by: str(await nameOfTg(S, u.tg, (await getUser(S, u.tg))?.name), 60),
+      by: u.les.ck ? str(await nameOfTg(S, u.tg, (await getUser(S, u.tg))?.name), 60) : '',
       fk: u.les.fk,
       sl: u.les.sl,
       les: { nm, fanN, sg: sg.map(x => ({ t: x.t, name: x.name, n: x.n })), qs: qs?.length || 0 },

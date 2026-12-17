@@ -141,22 +141,16 @@ function yangiDars(F, format, fanId) {
   const xabar = h('p.g-izoh', { role: 'status' });
 
   /* 17.12 (34 karta, 9/10/29): yangi dars boshida 2 katta tugma — Ma'ruza / Seminar, har biri 45 yoki 80 daqiqa. Eski qolip ro'yxati olib tashlandi. */
-  let qdur = Math.min(240, Math.max(15, Number(localStorage.getItem('dy_dars_dur')) || 80));
+  let qdur = 80; // 17.12: vaqt tanlanmaydi — qolip o'zi to'liq (80 daqiqalik) dars yig'adi, vaqtni ustoz muharrirda ko'radi
   const turBtn = [];
   const qolipQoy = () => {
     if (!st.tur) return;
     st.tpl = st.tur + (qdur <= 62 ? 45 : 80);
-    st.dq = qdur;
     st.oyin = yangiOyin(st.tpl, m.val());
     for (const b of turBtn) b.setAttribute('aria-pressed', String(b.dataset.tur === st.tur));
-    for (const b of durBtn) b.setAttribute('aria-checked', String(+b.dataset.n === qdur));
-    if (document.activeElement !== qdKir) qdKir.value = qdur;
     saqla();
     chizOyin();
   };
-  const durOqi = n => ((qdur = Math.min(240, Math.max(15, Math.round(n) || 80))), localStorage.setItem('dy_dars_dur', qdur), qolipQoy());
-  const durBtn = [45, 80].map(n => h('button.chip', { type: 'button', role: 'radio', dataset: { n }, 'aria-checked': String(qdur === n), onclick: () => durOqi(n) }, n + ' daqiqa'));
-  const qdKir = h('input.kiritma.kon-dur', { type: 'number', min: 15, max: 240, step: 5, value: qdur, inputMode: 'numeric', 'aria-label': 'Dars vaqti, daqiqa', onchange: e => durOqi(Number(e.target.value)) });
   const TURLAR2 = [
     ['maruza', 'Ma’ruza'],
     ['seminar', 'Seminar'],
@@ -164,7 +158,6 @@ function yangiDars(F, format, fanId) {
   const qolip = h(
     'div.kon-turlar',
     h('div.kon-tur-q', ...TURLAR2.map(([tur, nom]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom)); turBtn.push(b); return b; })),
-    h('div.g-dur', { role: 'radiogroup', 'aria-label': 'Dars davomiyligi' }, ...durBtn, h('label.kon-dur-yoz', h('span', 'yoki o‘zingiz yozing:'), qdKir, h('span', 'daqiqa'))),
   );
 
   /* savollar manbasi — bir qatorli almashtirgich (24A) */
@@ -338,10 +331,11 @@ function yangiDars(F, format, fanId) {
   const usta = h(
     'form.g-forma.kon.kon--bir',
     { onsubmit: e => (e.preventDefault(), yubor(true)) },
-    h('div.kon-chap', qolip, h('div.kon-mavzu', m.node), manba, ozJoy, aiJoy, sanoqEl, h('div.st-korish', h('span.kichik', 'Doskada'), doska), sozlama, xabar),
-    ong,
+    h('div.kon-chap', qolip, h('div.kon-mavzu', m.node), manba, ozJoy, aiJoy, xabar),
     h('div.kon-pastki', h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => yubor(false) }, 'Faqat saqlash'), h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('oyinlar', { o: 18 }), h('span', 'Yaratish va boshlash'))),
   );
+  if (!st.tur) st.tur = 'maruza';
+  qolipQoy();
   manbaQoy(st.manba);
   chizOyin();
   return h('section#st-gen.g-usta', usta);
