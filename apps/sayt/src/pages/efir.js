@@ -668,7 +668,7 @@ function doska(l, EF) {
     ildiz.style.setProperty('--sahna-rasm', 'url(/rasm/oyin/' + mk + '.webp)');
     ildiz.style.setProperty('--sahna-rang', sahnaRangi(mk) || '#14213d');
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
-    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : h('span.ef-oyoq__ong', tugma('Yakunlash', { tur: 'oq', kichik: true, ikonka: 'tasdiq', onclick: () => yakunla(false) }), tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
+    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : h('span.ef-oyoq__ong', tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
   }
 
   // S12 (13.12): ustoz telefoni pult — doskadagi QR → /studiya/pult; buyruqlar har 2 soniyada o'qiladi
