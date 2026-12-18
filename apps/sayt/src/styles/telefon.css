@@ -368,6 +368,14 @@
   .sarlavha .h1 {
     font-size: 28px;
   }
+  /* 18.12 (Sultan): pastda tab bor — tepada «Studio», «Fanlar», «Sertifikat»… katta sarlavhasi yozilmaydi */
+  .bb__nom,
+  .sarlavha--tab {
+    display: none;
+  }
+  .st-ish > .bb {
+    display: none;
+  }
   /* 41A: telefonda sarlavha yonidagi katta rasm yo'q */
   .sarlavha__rasm {
     display: none;
@@ -412,31 +420,14 @@
     filter: drop-shadow(0 10px 14px rgb(120 80 0 / 22%));
   }
 
-  /* Kutubxona va Natijalar — 2 ta katta tugma */
-  .st-tez {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin: 12px 0 4px;
-  }
-  .st-tez a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 52px;
-    border-radius: 16px;
-    background: var(--yuza, #fff);
-    color: var(--matn);
-    font-weight: 700;
-    box-shadow: var(--soya);
-  }
-  .st-tez a:hover {
-    text-decoration: none;
-  }
-  .st-tez .ikon {
-    color: #e0a800;
-  }
+  /* Kutubxona va Natijalar — 18.12 (Sultan «oddiy»): to'q ko'k kartalar, sariq ikonka plitkasi, o'q */
+  .st-tez { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 4px; }
+  .st-tez a { position: relative; display: flex; align-items: center; gap: 10px; min-height: 62px; padding: 10px 12px; border-radius: 18px; overflow: hidden; background: linear-gradient(150deg, #1b2540, #0f172a); color: #fff; font: 800 15px/1.1 var(--f-sarlavha); box-shadow: 0 12px 24px -12px rgb(15 23 42 / 0.7), inset 0 0 0 1px rgb(255 200 0 / 0.18); transition: transform 0.2s; }
+  .st-tez a::after { content: '›'; margin-left: auto; color: #ffc800; font-size: 22px; line-height: 1; }
+  .st-tez a::before { content: ''; position: absolute; right: -30px; top: -30px; width: 80px; height: 80px; border-radius: 50%; background: rgb(255 200 0 / 0.22); filter: blur(18px); }
+  .st-tez a:active { transform: scale(0.97); }
+  .st-tez a:hover { text-decoration: none; }
+  .st-tez .ikon { flex: none; box-sizing: content-box; padding: 8px; border-radius: 12px; color: #0f172a; background: #ffc800; box-shadow: 0 0 14px rgb(255 200 0 / 0.45); }
 
   /* Ishlarim: ixcham qator — rasm, nom, son | sariq ▶ | ⋯ */
   .st-ish .ishlar {

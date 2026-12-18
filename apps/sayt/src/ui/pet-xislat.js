@@ -257,7 +257,7 @@ async function taymerTugat() {
 
 // ---------- 11. Bir martalik tanishtiruv (3 qadam) ----------
 const TANISH = [
-  ['Salom! Men Doysecha — sening o‘quv do‘sting 📁', 'quvonch'],
+  ['Salom! Men Doysecha. Birga o‘qiymiz! 📚', 'quvonch'],
   ['Meni bos — gaplashaman. Sur — ko‘chaman. Uzoq bos — menyu: test, AI ustoz, taymer, kiyim, ovqat 👆', 'salom'],
 ];
 function tanishtir() {

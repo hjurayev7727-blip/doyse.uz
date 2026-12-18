@@ -112,6 +112,12 @@ export default async function chat({ p = {}, query }) {
   );
 
   const maxsus = MAXSUS_Q.find(x => x.room === tanlangan);
+  // 18.12 (Sultan 3/9-punkt): AI ustoz — o'z sahnasi, kompyuterda butun ekran (chat ro'yxatisiz)
+  if (maxsus?.room === 'ai') {
+    const { aiUstozSahifa } = await import('../ui/ai-ustoz.js');
+    korildi('ai');
+    return { title: 'AI ustoz', desc: 'Doyse AI ustoz: qonun moddasi, kazus va sertifikat savollariga darhol javob.', node: h('div.chat.chat--ochiq.chat--ai', chap, aiUstozSahifa({ odamga: () => bor('/chat/yordam'), q: query?.get('q') || '' })) };
+  }
   if (maxsus) {
     const ongM = await maxsusXona(maxsus);
     return { title: maxsus.title + ' — Chat', node: h('div.chat.chat--ochiq', chap, ongM) };

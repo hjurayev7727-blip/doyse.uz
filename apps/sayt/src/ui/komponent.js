@@ -26,14 +26,14 @@ const BANNER = {
   '/musobaqa': ['/rasm/oyin/race.webp', 'Haftalik musobaqa: eng yaxshilar reytingi'],
   '/kurslar': ['/rasm/muqova/k-kelajak-yuristi.webp', 'Yuristlar uchun amaliy kurslar va video darslar'],
 };
-export function sarlavha({ yol = [], nom, izoh, amal } = {}) {
+export function sarlavha({ yol = [], nom, izoh, amal, tab } = {}) {
   const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];
   // yol: ota sahifalar; «Bosh sahifa» va joriy sahifa nomi o'zi qo'shiladi
   // M20: faqat ichki sahifalarda (kamida bitta ota bo'lim bo'lsa)
   yol = yol.filter(y => y.url && y.url !== '/' && y.nom !== nom);
   yol = yol.length ? [...yol, { nom }] : [];
   return h(
-    ban ? 'div.sarlavha.sarlavha--rasm' : 'div.sarlavha',
+    (ban ? 'div.sarlavha.sarlavha--rasm' : 'div.sarlavha') + (tab ? '.sarlavha--tab' : ''), // tab: telefonda pastki tabda bor bo'lim — sarlavha yashiriladi
     yol.length > 0 &&
       h(
         'nav.nonyol',

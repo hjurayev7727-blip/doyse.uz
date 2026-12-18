@@ -7,6 +7,7 @@ import { apiGet } from '../core/api.js';
 import { fanlar, songgiQosh } from '../core/malumot.js';
 import { xato, bosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { aiPlitka } from '../ui/ai-ustoz.js';
 import { bor } from '../core/router.js';
 import { muqova } from './fanlar.js';
 import './fan.css';
@@ -81,7 +82,7 @@ export default async function fanSahifa({ p, query }) {
       h('h2.fh-oyin__sar', { id: 'fh-oy' }, 'O‘ynab o‘rgan', h('small', keyingiI + 1 + '-mavzu savollari bilan')),
       h(
         'div.fh-oyin__qator',
-        h('a.fh-oyin__k.fh-oyin__k--ai', { href: '/chat/ai' }, h('span.fh-oyin__ai', ikon('uchqun', { o: 34 })), h('strong', 'AI ustoz')),
+        aiPlitka({ kichik: true }),
         ...oyinlar.map(x => h('a.fh-oyin__k', { href: '/oyin/' + x.id + '?set=' + f.id + '-' + keyingi.t + '&go=1' }, h('img', { src: x.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', x.nom))),
       ),
     );

@@ -106,7 +106,7 @@ export default async function sertifikat({ p }) {
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
-      sarlavha({ nom: 'Sertifikat' }),
+      sarlavha({ nom: 'Sertifikat', tab: true }),
       // 18.12 (Sultan): tepada FAQAT imtihon formatidagi test — yorqin, vau. 40 qonun pastda o'z bo'limida.
       imtihonHero({ best: r.bestRasmiy, kun }),
       kunlikYol({ kun, zaif }),
