@@ -1,5 +1,6 @@
 // Dars (L1–L25, J14): kod bilan kirish tepada; guruh a'zosiga ichki tablar Bugun · Notes · Reyting · Guruh (L8),
 // bir nechta guruh bo'lsa almashtirgich chiplar (L14); guruhsizga — qanday ishlaydi, ochiq guruhlar, bepul sinab ko'rish (M17).
+import '@fontsource-variable/fredoka/wght.css';
 import { h, sana } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
@@ -92,8 +93,8 @@ export default async function dars({ p, query }) {
   const forma = kodForma();
   const kod = h(
     'section.dars-kod.dars-kod--vau',
-    h('span.dars-kod__nur', { 'aria-hidden': 'true' }),
-    h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!')),
+    ...['⚖️', '🎓', '📚', '⭐'].map((b, i) => h('span.dars-kod__belgi', { class: 'dars-kod__belgi--' + (i + 1), 'aria-hidden': 'true' }, b)),
+    h('h2.dars-kod__nom', 'Darsga', h('br'), 'qo‘shil!'),
     forma,
   );
   // 18.12 15:51 (Sultan): sarlavha markazda, QR skaner «Kirish»dan oldin va ko'zga tashlanadigan
