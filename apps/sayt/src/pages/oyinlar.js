@@ -144,7 +144,7 @@ async function oyinSahifa(o) {
     taklif.replaceChildren(
       ikon('qulf', { o: 16 }),
       h('span', keyingi.son === Infinity ? 'VIP bilan bu ' + (m?.val() ? 'mavzudagi' : 'fandagi') + ' hammasi — ' + n + ' ta' : n + ' tagacha — Premium bilan'),
-      h('a.oyp-taklif__btn', { href: keyingi.url }, keyingi.nom + ' olish'),
+      h('a.oyp-taklif__btn.oyp-taklif__btn--' + keyingi.sinf, { href: keyingi.url }, keyingi.nom + ' olish'),
     );
   };
   const sonChiz = () => {
