@@ -1065,7 +1065,10 @@ ok(
   const pp = await A({ a: 'pay.new', stok: use.stok, method: 'payme', site: 1 }),
     q1 = dec(pp.url);
   ok(
-    pp.ok && /paycom\.uz/.test(pp.url) && q1.includes('ac.order_id=' + pp.id) && q1.includes('/kabinet/tolovlar?paid=' + pp.id),
+    pp.ok &&
+      /paycom\.uz/.test(pp.url) &&
+      q1.includes('ac.order_id=' + pp.id) &&
+      q1.includes('/kabinet/tolovlar?paid=' + pp.id),
     'Payme: Premium saytdan, qaytish saytga',
     { id: pp.id, q1, err: pp.err },
   );
