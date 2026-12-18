@@ -21,6 +21,11 @@ const yagona = L => [...new Set(L.filter(Boolean))];
 
 // 17.12 (Sultan karta 8/13): har ishning O'Z rasmi — bitta katta rasm (ma'ruzada 1-slayd, darsda birinchi o'yin), 3 ta bir xil kollaj emas
 const miniRasm = src => h('span.ish__rasm.ish__rasm--bir', { 'aria-hidden': 'true' }, h('img', { src, alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => (e.target.src = '/rasm/oyin/quiz.webp') }));
+// 18.12 (Sultan): karta fan rangi + belgisi va Ma'ruza/Seminar yorlig'i bilan farqlanadi
+const FAN_HUE = { jh: 6, dhn: 218, fh: 280, kh: 32, mah: 152 };
+const fanHue = f => FAN_HUE[f] ?? [...f].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
+const darsTur = l => ((l.sg || []).some(s => s.t === 'taqdim') || /ma['’‘]?ruza/i.test(l.nm || '') ? 'maruza' : 'seminar');
+const fanTile = (f, tur) => h('span.ish__rasm.ish__fan', { 'aria-hidden': 'true', style: { '--h': String(fanHue(f)) } }, h('b', (f || '?').toUpperCase()), h('i', tur === 'maruza' ? 'MA’RUZA' : 'SEMINAR'));
 const OYIN_T = new Set(['zanjir', 'doska']);
 const darsRasm = sg => '/rasm/oyin/' + bosqichRasm(sg.find(s => OYIN_T.has(s.t)) || sg.find(s => s.t !== 'taqdim' && s.t !== 'notes') || sg[0] || { t: 'sorov' }) + '.webp';
 
@@ -60,8 +65,8 @@ function tayyorKarta(m, G) {
   const url = (o = {}) => '/studiya/dars/yangi?' + new URLSearchParams({ set: m.set, tpl: m.tpl, ...o });
   const gSel = guruhTanlov(G);
   return h(
-    'article.ish',
-    h('a.ish__bosh', { href: url(), 'aria-label': m.nm + ' — ochish' }, miniRasm('/rasm/maruza/' + m.dir + '/s1.webp'), h('span.ish__matn', h('strong', m.nm), h('small', m.iz))),
+    'article.ish', { dataset: { tur: 'maruza' } },
+    h('a.ish__bosh', { href: url(), 'aria-label': m.nm + ' — ochish' }, fanTile(m.set.split('-')[0], 'maruza'), h('span.ish__matn', h('strong', m.nm), h('small', m.iz))),
     h('span.ish__belgi', { dataset: { b: 'yangi' } }, 'Tayyor ma’ruza'),
     h(
       'div.ish__amal',
@@ -101,7 +106,8 @@ function darsKarta(l, d, G, qayta) {
   };
   return h(
     'article.ish' + (live ? '.ish--jonli' : ''),
-    h('a.ish__bosh', { href: '/studiya/dars/' + l.id, 'aria-label': l.nm + ' — tahrirlash' }, miniRasm(darsRasm(sg)), h('span.ish__matn', h('strong', l.nm), h('small', [sg.length + ' bosqich', oyinlar.join(', '), l.ts ? sana(l.ts) : ''].filter(Boolean).join(' · ')))),
+    { dataset: { tur: darsTur(l) } },
+    h('a.ish__bosh', { href: '/studiya/dars/' + l.id, 'aria-label': l.nm + ' — tahrirlash' }, fanTile((l.set || l.fk || '').split('-')[0], darsTur(l)), h('span.ish__matn', h('strong', l.nm), h('small', [sg.length + ' bosqich', oyinlar.join(', '), l.ts ? sana(l.ts) : ''].filter(Boolean).join(' · ')))),
     h('span.ish__belgi', { dataset: { b: live ? 'jonli' : ot?.n ? 'otdi' : 'yangi' } }, belgi),
     h(
       'div.ish__amal',
