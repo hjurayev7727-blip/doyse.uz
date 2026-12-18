@@ -234,11 +234,11 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
 }
 
 /** Plitka (O'yinlar, Fan, Sertifikat): jonli shar + o'zi yozilayotgan savol. kichik — fan sahifasidagi tor variant. */
-export function aiPlitka({ href = '/chat/ai', kichik = false, cls = '' } = {}) {
+export function aiPlitka({ href = '/chat/ai', kichik = false, tik = false, cls = '' } = {}) {
   const savol = h('span.aip__savol');
   yozibAlmash(savol, AI_MISOL, { attr: null, boshla: 900 });
   return h(
-    'a.aip' + (kichik ? '.aip--kichik' : '') + cls,
+    'a.aip' + (kichik ? '.aip--kichik' : '') + (tik ? '.aip--tik' : '') + cls,
     { href, 'aria-label': 'AI ustoz — savol bering' },
     h('span.aip__fon', { 'aria-hidden': 'true' }, h('i'), h('i')),
     aiShar('.aiu-shar--plitka'),

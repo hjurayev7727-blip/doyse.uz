@@ -180,3 +180,17 @@
   .aiu-soz { opacity: 1; filter: none; transition: none; }
 }
 .aik__rasm { width: 100%; border-radius: 14px; box-shadow: 0 10px 30px rgb(15 23 42 / 0.25); }
+/* 18.12 (Sultan: «enli karta kerak emas — ensiz, tepada AI, tagida AI USTOZ va yozish namunasi») */
+.aip--tik { flex-direction: column; align-items: center; justify-content: flex-end; gap: 8px; aspect-ratio: auto; min-height: 100%; padding: 12px 12px 14px; text-align: center; }
+.aip--tik .aiu-shar { position: relative; right: auto; bottom: auto; top: auto; --d: 128px; margin: -4px 0 -6px; }
+.aip--tik .aip__mt { max-width: 100%; justify-items: center; gap: 6px; }
+.aip--tik strong { font-size: 22px; letter-spacing: 0.02em; text-transform: uppercase; }
+.aip--tik .aip__qator { max-width: 100%; }
+.aip--tik .aip__tugma { display: none; }
+.aip--tik::after { -webkit-mask-image: linear-gradient(180deg, #000 10%, transparent 70%); mask-image: linear-gradient(180deg, #000 10%, transparent 70%); }
+@media (max-width: 1023px) {
+  .aip--tik { padding: 10px 8px 12px; gap: 6px; }
+  .aip--tik .aiu-shar--plitka { --d: 86px; right: auto; }
+  .aip--tik strong { font-size: 17px; }
+  .aip--tik .aip__qator { min-height: 26px; padding: 4px 8px; font-size: 11.5px; }
+}

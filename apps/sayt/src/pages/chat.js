@@ -118,6 +118,12 @@ export default async function chat({ p = {}, query }) {
     korildi('ai');
     return { title: 'AI ustoz', desc: 'Doyse AI ustoz: qonun moddasi, kazus va sertifikat savollariga darhol javob.', node: h('div.chat.chat--ochiq.chat--ai', chap, aiUstozSahifa({ odamga: () => bor('/chat/yordam'), q: query?.get('q') || '' })) };
   }
+  // 18.12 (Sultan «odamga yozish yana musor»): Doyse yordam — AI ustoz uslubidagi o'z sahnasi
+  if (maxsus?.room === 'yordam') {
+    const { yordamSahifa } = await import('../ui/yordam.js');
+    korildi('yordam');
+    return { title: 'Doyse jamoasi — Chat', node: h('div.chat.chat--ochiq.chat--ai', chap, yordamSahifa({ aiga: () => bor('/chat/ai') })) };
+  }
   if (maxsus) {
     const ongM = await maxsusXona(maxsus);
     return { title: maxsus.title + ' — Chat', node: h('div.chat.chat--ochiq', chap, ongM) };
