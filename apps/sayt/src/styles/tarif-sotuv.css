@@ -4,8 +4,9 @@
   --ts-oltin: #ffc800;
   --ts-oltin-2: #fff1a8;
   --ts-oltin-3: #ff9d00;
-  --ts-binafsha: #7c3aed;
-  --ts-pushti: #ec4899;
+  --ts-kok: #2563eb; /* fon bezagi (aurora) */
+  --ts-qizgish: #ffb000;
+  --ts-vip: #0f172a; /* 18.12 (Sultan): VIP — to'q ko'k + sariq, 💎 */
   --ts-moviy: #06b6d4;
   position: relative;
   display: grid;
@@ -45,7 +46,7 @@
   animation: ts-suz 12s ease-in-out infinite alternate;
 }
 .ts-aurora i:nth-child(1) {
-  background: var(--ts-binafsha);
+  background: var(--ts-kok);
   left: 5%;
   top: 40px;
 }
@@ -56,7 +57,7 @@
   animation-delay: -4s;
 }
 .ts-aurora i:nth-child(3) {
-  background: var(--ts-pushti);
+  background: var(--ts-qizgish);
   left: 35%;
   top: 220px;
   width: 200px;
@@ -81,7 +82,7 @@
   position: absolute;
   inset: 8px 18px;
   border-radius: 50%;
-  background: conic-gradient(from 0deg, transparent, var(--ts-oltin) 20%, transparent 40%, var(--ts-binafsha) 65%, transparent 85%);
+  background: conic-gradient(from 0deg, transparent, var(--ts-oltin) 20%, transparent 40%, var(--ts-kok) 65%, transparent 85%);
   mask: radial-gradient(closest-side, transparent 86%, #000 88%);
   animation: ts-aylan 8s linear infinite;
   opacity: 0.9;
@@ -299,8 +300,37 @@
   transition: border-color 0.3s, box-shadow 0.3s;
 }
 .ts-tanla--vip {
-  border-color: rgba(236, 72, 153, 0.55);
-  box-shadow: 0 0 0 6px rgba(236, 72, 153, 0.08), 0 24px 60px rgba(124, 58, 237, 0.35);
+  border-color: var(--ts-oltin);
+  background: linear-gradient(180deg, #111a33, #0b1226);
+  box-shadow: 0 0 0 6px rgba(255, 200, 0, 0.12), 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+.ts-tanla--vip .ts-yolar {
+  display: none;
+}
+.ts-yolar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.ts-yo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font: 800 16px/1 Inter, system-ui, sans-serif;
+  cursor: pointer;
+}
+.ts-yo span {
+  font-size: 22px;
+}
+.ts-yo[aria-checked='true'] {
+  border-color: var(--ts-oltin);
+  background: rgba(255, 200, 0, 0.14);
 }
 .ts-pillar {
   display: grid;
@@ -335,8 +365,9 @@
   transform: translateY(-2px);
 }
 .ts-tanla--vip .ts-pill[aria-checked='true'] {
-  border-color: var(--ts-pushti);
-  background: rgba(236, 72, 153, 0.16);
+  border-color: var(--ts-oltin);
+  background: var(--ts-vip);
+  color: var(--ts-oltin);
 }
 .ts-pill__nishon {
   position: absolute;
@@ -351,8 +382,9 @@
   color: #052e16;
 }
 .ts-pill[data-k='v'] .ts-pill__nishon {
-  background: linear-gradient(90deg, var(--ts-binafsha), var(--ts-pushti));
-  color: #fff;
+  background: var(--ts-vip);
+  border: 1px solid var(--ts-oltin);
+  color: var(--ts-oltin);
 }
 .ts-narx {
   display: flex;
@@ -380,7 +412,7 @@
   color: #86efac;
 }
 .ts-tanla--vip .ts-narx__oy {
-  color: #f9a8d4;
+  color: var(--ts-oltin);
 }
 .ts-vip-plus {
   display: none;
@@ -399,7 +431,7 @@
   padding: 10px 12px;
   border-radius: 14px;
   font-weight: 700;
-  background: rgba(236, 72, 153, 0.12);
+  background: rgba(255, 200, 0, 0.1);
 }
 .ts-vip-plus li span {
   font-size: 22px;
@@ -420,9 +452,10 @@
   animation: ts-urin 2.4s ease-in-out infinite;
 }
 .ts-tanla--vip .ts-cta {
-  color: #fff;
-  background: linear-gradient(90deg, var(--ts-binafsha), var(--ts-pushti));
-  box-shadow: 0 12px 32px rgba(236, 72, 153, 0.45), inset 0 -3px 0 rgba(0, 0, 0, 0.2);
+  color: var(--ts-oltin);
+  background: var(--ts-vip);
+  border: 2px solid var(--ts-oltin);
+  box-shadow: 0 12px 32px rgba(255, 200, 0, 0.25);
 }
 .ts-cta:active {
   scale: 0.98;
@@ -583,4 +616,9 @@
     animation: none !important;
     transition: none !important;
   }
+}
+/* birinchi plitka keng — oxirgisi yolg'iz qolmasin */
+.ts-plitka:last-child:nth-child(even) {
+  grid-column: span 2;
+  min-height: 84px;
 }

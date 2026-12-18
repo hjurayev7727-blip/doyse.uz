@@ -22,11 +22,13 @@ const PLITKA = [
   ['📚', 'Konspekt + GIPER', 'e'],
   ['🎮', 'Cheksiz o‘yin', 'f'],
 ];
+// 18.12 (Sultan, 15 karta): Premium — bitta yo'nalish; VIP — ikkalasi + AI cheksiz + AI shaxsiy reja (ustoz darslari — A+, alohida)
 const VIP_PLUS = [
-  ['👨‍🏫', 'Ustoz bilan jonli dars'],
-  ['🎯', 'Shaxsiy reja'],
-  ['🛡️', 'Ustoz nazorati'],
+  ['🎓', 'Sertifikat + Fanlar'],
+  ['🤖', 'AI ustoz cheksiz'],
+  ['🎯', 'AI shaxsiy reja'],
 ];
+const YO_NOM = { s: 'Sertifikat', f: 'Fanlar' };
 const FAQ = [
   ['Avtomatik yechiladimi?', 'Yo‘q. Bir marta to‘laysiz, xohlasangiz o‘zingiz uzaytirasiz.'],
   ['Qachon ochiladi?', 'To‘lovdan keyin bir necha soniyada, avtomatik.'],
@@ -66,7 +68,7 @@ export default async function tarifSotuv() {
     if (band) return;
     band = true;
     btn?.classList.add('ts-yuklanmoqda');
-    const r = k === 'v' ? await api('web.vip.buy', { token: S.token, method: 'payme' }) : await api('pay.new', { stok: S.stok, plan: k, method: 'payme', site: 1 });
+    const r = k === 'v' ? await api('web.vip.buy', { token: S.token, method: 'payme' }) : await api('pay.new', { stok: S.stok, plan: k, yo, method: 'payme', site: 1 });
     band = false;
     btn?.classList.remove('ts-yuklanmoqda');
     if (r.url) return tolovgaOt(r);
@@ -78,7 +80,7 @@ export default async function tarifSotuv() {
     const r = await api('sub.trial', { stok: S.stok });
     if (r.ok) {
       konfetti(btn);
-      xabarnoma('Premium ' + trialKun + ' kunga ochildi! 🎉', 'ok');
+      xabarnoma('VIP ' + trialKun + ' kunga ochildi! 🎉', 'ok');
       return setTimeout(() => location.reload(), 1400);
     }
     btn.disabled = false;
@@ -101,7 +103,7 @@ export default async function tarifSotuv() {
     ),
     h('div.ts-brend', h('span', 'Doyse'), h('b.ts-oltin-matn', 'PREMIUM')),
     h('p.ts-shior', 'Imtihonga ', h('em', 'tayyor'), ' bo‘l.'),
-    premiumda && h('div.ts-faol', '✓ ', S.vip ? 'VIP' : 'Premium', ' faol', qoldi != null ? ' · ' + qoldi + ' kun' : ''),
+    premiumda && h('div.ts-faol', '✓ ', S.vip ? '💎 VIP' : 'Premium' + (S.yo ? ' · ' + YO_NOM[S.yo] : ''), ' faol', qoldi != null ? ' · ' + qoldi + ' kun' : ''),
     kun != null && kun <= 365 && h('div.ts-sanoq', h('b', String(kun)), h('span', 'kun qoldi')),
   );
 
@@ -116,7 +118,7 @@ export default async function tarifSotuv() {
   const variant = [
     narx.m > 0 && { k: 'm', nom: '1 oy', narx: narx.m, oyiga: narx.m },
     narx.q > 0 && { k: 'q', nom: '3 oy', narx: narx.q, oyiga: Math.round(narx.q / 3), nishon: tejash > 0 ? '−' + tejash + '%' : 'Foydali' },
-    narx.v > 0 && { k: 'v', nom: 'VIP', narx: narx.v, oyiga: narx.v, nishon: '👑' },
+    narx.v > 0 && { k: 'v', nom: 'VIP', narx: narx.v, oyiga: narx.v, nishon: '💎' },
   ].filter(Boolean);
   let tanlangan = variant.find(v => v.k === (qs.get('tarif') === 'vip' ? 'v' : 'q')) || variant[0];
 
@@ -124,6 +126,13 @@ export default async function tarifSotuv() {
   const oyigaEl = h('span.ts-narx__oy');
   const tugmaMatn = h('span');
   const cta = h('button.ts-cta', { type: 'button', onclick: e => ol(tanlangan.k, e.currentTarget) }, tugmaMatn, h('span.ts-cta__nur', { 'aria-hidden': 'true' }));
+  let yo = S.yo || (qs.get('yo') === 's' ? 's' : 'f');
+  const yoTugma = v => h('button.ts-yo', { type: 'button', 'data-y': v, onclick: () => ((yo = v), yoChiz()) }, h('span', { 'aria-hidden': 'true' }, v === 's' ? '🎓' : '📚'), YO_NOM[v]);
+  const yoQism = h('div.ts-yolar', { role: 'radiogroup', 'aria-label': 'Premium yo‘nalishi' }, yoTugma('s'), yoTugma('f'));
+  const yoChiz = () => {
+    for (const b of yoQism.children) b.setAttribute('aria-checked', String(b.dataset.y === yo));
+  };
+  yoChiz();
   const vipQism = h('ul.ts-vip-plus', ...VIP_PLUS.map(([e, t]) => h('li', h('span', { 'aria-hidden': 'true' }, e), t)));
   const pillar = variant.map(v =>
     h(
@@ -138,12 +147,13 @@ export default async function tarifSotuv() {
     'section.ts-tanla#ts-narx',
     { 'aria-label': 'Tarifni tanlang' },
     h('div.ts-pillar', { role: 'radiogroup' }, ...pillar),
+    yoQism,
     h('div.ts-narx', narxEl, h('span.ts-narx__som', 'so‘m'), oyigaEl),
     vipQism,
     variant.length ? cta : h('p.ts-yoq', 'Tariflar hozircha yopiq'),
     h('div.ts-kafolat', h('span', '🔒 Payme'), h('span', '⚡ Darhol ochiladi'), h('span', '↺ Avto-yechim yo‘q')),
-    sinovBor && h('button.ts-sinov', { type: 'button', onclick: sinovOl }, '🎁 ', trialKun + ' kun bepul sinash'),
-    !kirgan && h('a.ts-sinov', { href: kirishUrl('/tariflar') }, '🎁 Kirish va ' + trialKun + ' kun bepul'),
+    sinovBor && h('button.ts-sinov', { type: 'button', onclick: sinovOl }, '🎁 ', trialKun + ' kun VIP bepul'),
+    !kirgan && h('a.ts-sinov', { href: kirishUrl('/tariflar') }, '🎁 Kirish va ' + trialKun + ' kun VIP bepul'),
     h('a.ts-karta-yol', { href: kirgan ? '/kabinet/tolovlar?tarif=premium' : kirishUrl('/kabinet/tolovlar?tarif=premium') }, 'Kartaga o‘tkazma bilan'),
   );
   function tanla(v) {
@@ -151,7 +161,7 @@ export default async function tarifSotuv() {
     for (const b of pillar) b.setAttribute('aria-checked', String(b.dataset.k === v.k));
     tanlagich.classList.toggle('ts-tanla--vip', v.k === 'v');
     sana(narxEl, v.narx, 500);
-    oyigaEl.textContent = v.k === 'q' ? 'oyiga ' + son(v.oyiga) : v.k === 'v' ? '30 kun' : '30 kun';
+    oyigaEl.textContent = v.k === 'q' ? '90 kun · oyiga ' + son(v.oyiga) : v.k === 'v' ? '30 kun · hammasi' : '30 kun · bitta yo‘nalish';
     const uzayt = (v.k === 'v' && S.vip) || (v.k !== 'v' && premiumda && !S.vip);
     tugmaMatn.textContent = (uzayt ? 'Uzaytirish' : v.k === 'v' ? 'VIP olish' : 'Premium olish') + ' →';
   }

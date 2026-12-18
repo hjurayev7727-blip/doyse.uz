@@ -506,6 +506,44 @@ ok(
 }
 
 Date.now = realNow;
+
+// --- 18.12 (Sultan, 15 karta): Premium — bitta yo'nalish (Sertifikat 's' / Fanlar 'f'), oyda bir marta almashtirish; sinov — 3 kun VIP ---
+{
+  Date.now = () => T;
+  const Y = await user(8901, 'Yo Nalish');
+  const n = await pub('pay.new', { stok: Y.stok, plan: 'm', yo: 's', method: 'payme', site: 1 });
+  ok(n.ok && n.id, "yo: pay.new yo'nalish bilan", n);
+  const o = await orderGet(mkS(), n.id);
+  ok(o?.note === 'yo:s', "yo: buyurtmada note 'yo:s'", o);
+  await orderPaid(mkS(), o);
+  let p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.on && p.yo === 's' && !p.vip, "yo: to'langach Premium faqat Sertifikat", p);
+  ok(P.yoOchiq(p, 's') && !P.yoOchiq(p, 'f'), 'yo: yoOchiq s=ochiq, f=yopiq', p);
+  r = await pub('sub.yo', { stok: Y.stok, y: 'f' });
+  ok(r.err === 'soon' && r.at > T, "yo: oyda bir marta — darhol almashtirib bo'lmaydi", r);
+  await mkS().set('yo_' + Y.pk, { y: 's', t: T - 31 * DAY });
+  r = await pub('sub.yo', { stok: Y.stok, y: 'f' });
+  ok(r.ok && r.yo === 'f', 'yo: 30 kundan keyin almashtiriladi', r);
+  p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.yo === 'f' && P.yoOchiq(p, 'f') && !P.yoOchiq(p, 's'), 'yo: endi faqat Fanlar', p);
+  await mkS().set('vip_' + Y.tg, { until: T + 5 * DAY });
+  p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.vip && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: VIP olgan — ikkalasi ochiq', p);
+  // eski obuna (yo yozuvi yo'q) — muddat tugaguncha ikkalasi
+  const E = await user(8902, 'Eski Obuna');
+  await grantDays(mkS(), E.pk, 30, 'payme');
+  p = await premiumOf(mkS(), 'MEHMON', E.pk);
+  ok(p.on && p.yo === '' && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: eski obuna — ikkalasi ochiq', p);
+  ok((await pub('sub.yo', { stok: E.stok, y: 's' })).err === 'none', "yo: eski obunada almashtirish yo'q");
+  // sinov — 3 kun VIP
+  const V = await user(8903, 'Sinov Vip');
+  r = await pub('sub.trial', { stok: V.stok });
+  p = await premiumOf(mkS(), 'MEHMON', V.pk);
+  ok(r.ok && p.trial && p.vip && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: sinov — VIP (ikkalasi)', p);
+  ok((await pub('sub.yo', { stok: Y.stok, y: 'x' })).err === 'y', "yo: noto'g'ri yo'nalish rad");
+  Date.now = realNow;
+}
+
 if (bad.length) {
   console.error('XATO:\n ✗ ' + bad.join('\n ✗ '));
   process.exit(1);

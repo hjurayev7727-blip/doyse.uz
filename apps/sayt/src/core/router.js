@@ -29,6 +29,9 @@ export function moslash(path) {
   return null;
 }
 
+let qulfTutqich = null;
+export const qulfUlash = fn => (qulfTutqich = fn);
+
 export function boshla(fn) {
   ishlovchi = fn;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -41,6 +44,8 @@ export function boshla(fn) {
     if (u.origin !== location.origin || !ichki(u.pathname)) return;
     if (yangiVersiyaBormi(u.href)) return e.preventDefault();
     e.preventDefault();
+    // 18.12 (Sultan, 9-karta): qulf yoki «Premium olish» — sahifadan chiqmay, pastdan to'lov oynasi
+    if (qulfTutqich && location.pathname !== '/tariflar' && (u.pathname === '/tariflar' || a.classList.contains('qator--qulf')) && qulfTutqich(u, a)) return;
     bor(u.pathname + u.search + u.hash);
   });
   const eski = eskiHash(location.hash);

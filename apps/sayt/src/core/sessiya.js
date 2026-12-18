@@ -27,6 +27,7 @@ export const S = {
   ism: '',
   rol: 'mehmon', // mehmon | talaba | ustoz | admin
   premium: false,
+  yo: '', // 18.12: Premium yo'nalishi — 's' (Sertifikat) | 'f' (Fanlar); '' — ikkalasi (VIP, sinov, eski obuna)
   vip: false,
   fanlarim: [], // [{ fan, gr, sgr }]
   joriyFan: ol(K_FAN) || '',
@@ -52,7 +53,7 @@ const xabar = () => tinglovchi.forEach(f => f(S));
 // 12.12 (Y1): mini app tezligi — oxirgi holat (ism, fan, stok, coin…) saqlanadi; keyingi ochilishda sahifa darhol chiziladi,
 // server javobi orqadan keladi. Muhim narsa o'zgarsa (rol, fan, stok, Premium) — sahifa qayta chiziladi, aks holda faqat tepa panel.
 const K_SNAP = 'dy_s';
-const SNAP = ['ism', 'premium', 'vip', 'fanlarim', 'rol', 'ustoz', 'guruhlar', 'stok', 'joriyFan', 'xp', 'tanga', 'seriya', 'orin', 'aniq', 'uy'];
+const SNAP = ['ism', 'premium', 'yo', 'vip', 'fanlarim', 'rol', 'ustoz', 'guruhlar', 'stok', 'joriyFan', 'xp', 'tanga', 'seriya', 'orin', 'aniq', 'uy'];
 const MUHIM = ['rol', 'stok', 'joriyFan', 'premium', 'vip', 'ism'];
 const jimTinglovchi = new Set();
 /** Faqat tepa panel uchun: sahifani qayta chizmasdan coin, seriya kabi raqamlarni yangilash. */
@@ -74,6 +75,8 @@ function snapYoz() {
 }
 
 export const kirganmi = () => !!S.token && S.rol !== 'mehmon';
+// 18.12 (Sultan, 15 karta): Premium — bitta yo'nalish; VIP va ustoz/admin — hammasi
+export const ochiq = y => S.rol === 'admin' || S.vip || (S.premium && (!S.yo || S.yo === y));
 
 export async function yuklash() {
   // Telegram ichida, kirilmagan bo'lsa: initData orqali kirish (qayta so'ramasdan)
@@ -106,6 +109,7 @@ export async function yuklash() {
   S.ism = f.name || '';
   S.ism1 = !!f.ism1; // Q7: familiya yo'q — bir marta so'raladi
   S.premium = !!f.prem;
+  S.yo = f.yo === 's' || f.yo === 'f' ? f.yo : '';
   S.vip = !!f.vip;
   S.fanlarim = f.my || [];
   S.rol = f.staff ? (f.r === 'a' ? 'admin' : 'ustoz') : 'talaba';
@@ -152,7 +156,7 @@ export function tokenQoy(t) {
   S.token = t || null;
   yoz(K_TOKEN, t || null);
   if (!t) yoz(K_SNAP, null);
-  if (!t) Object.assign(S, { rol: 'mehmon', ism: '', stok: null, uy: null, fanlarim: [], premium: false, vip: false });
+  if (!t) Object.assign(S, { rol: 'mehmon', ism: '', stok: null, uy: null, fanlarim: [], premium: false, yo: '', vip: false });
 }
 
 export async function fanTanla(fan) {

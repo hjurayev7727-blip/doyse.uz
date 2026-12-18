@@ -10,7 +10,7 @@
 import { webWho } from './sayt.mjs';
 import { earnCoins, giveCoins } from './v33.mjs';
 import { dayTK, kvUpdate } from './util.mjs';
-import { ugPremium } from './sayt3.mjs';
+import { ugYo } from './sayt3.mjs'; // 18.12: sertifikat materiallari — Premium «Sertifikat» yo'nalishi yoki VIP
 
 const KUN_COIN = 5,
   SERIYA_BONUS = 20,
@@ -259,7 +259,7 @@ export const PUBLIC_SERTPLUS = {
     if (!Number.isInteger(n) || n < 1 || n > 28) return { err: 'args' };
     const who = await webWho(S, b);
     if (!who?.tg) return { err: 'auth' };
-    if (n !== 1 && !(await ugPremium(S, who.tg))) return { err: 'premium' };
+    if (n !== 1 && !(await ugYo(S, who.tg, 's'))) return { err: 'premium' };
     const o = await S.env.VID?.get('giper/' + String(n).padStart(2, '0') + '.html');
     return o ? { ok: 1, html: await o.text() } : { err: 'none' };
   },
@@ -270,7 +270,7 @@ export const PUBLIC_SERTPLUS = {
     let full = NAMUNA.includes(m);
     if (!full) {
       const who = await webWho(S, b);
-      full = !!(who?.tg && (await ugPremium(S, who.tg)));
+      full = !!(who?.tg && (await ugYo(S, who.tg, 's')));
     }
     const o = await S.env.VID?.get(`notes/${m}.html`);
     if (!o) return { err: 'none' };

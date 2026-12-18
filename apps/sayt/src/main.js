@@ -16,7 +16,8 @@ import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
 
 import { h, mount } from './core/dom.js';
-import { yol, boshla, bor } from './core/router.js';
+import { yol, boshla, bor, qulfUlash } from './core/router.js';
+import { qulfTutqich } from './ui/tolov-oyna.js'; // 18.12: qulf bosilsa — pastdan to'lov oynasi
 import { S, kuzat, jimKuzat, yuklash, tayyorKut } from './core/sessiya.js';
 import { tgBoshlash, orqagaTugma, startParam } from './core/tg.js';
 import { QISQA, startYoli, ulashYoli } from './core/havola.js';
@@ -293,6 +294,7 @@ async function ishga() {
     if (!birinchi && !oyinda) chiz(window.__joriy); // kirish holati o'zgardi — sahifa yangi ma'lumot bilan
     birinchi = false;
   });
+  qulfUlash(qulfTutqich);
   boshla(r => {
     window.__joriy = r;
     chiz(r);

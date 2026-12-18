@@ -10,7 +10,7 @@ import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
 import { now, sha, kvUpdate, safeEq } from './util.mjs';
-import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
+import { onPlay, ugPremium, premiumOwn, premiumTgP } from './sayt3.mjs';
 import { extPrem } from './premium.mjs'; // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
@@ -399,6 +399,7 @@ export const PUBLIC_SAYT = {
     let u = await getUser(S, s.tg);
     const pro = {
       prem: (await ugPremium(S, s.tg)) ? 1 : 0,
+      yo: (await premiumTgP(S, s.tg)).yo, // 18.12: Premium yo'nalishi — 's' | 'f'; '' — ikkalasi
       vip: (await extPrem(S, s.tg, true)) ? 1 : 0,
       ob: (await obGet(S, s.tg)) || null,
       fio: (await fioUsed(S, s.tg)) ? 1 : 0,

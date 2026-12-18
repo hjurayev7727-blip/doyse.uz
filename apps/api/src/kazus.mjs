@@ -2,7 +2,7 @@
 // Namuna yechim serverda — AI shu bilan solishtiradi. Byudjet va limitlar AI o'yin yaratish bilan umumiy (aib_<oy>).
 // kv: kzb_<tg> — talabaning oxirgi 10 ta bahosi.
 import { who } from './sayt.mjs';
-import { ugPremium, ugTeacher } from './sayt3.mjs';
+import { ugYo, ugTeacher } from './sayt3.mjs'; // 18.12: kazus — «Fanlar» yo'nalishi
 import { ask, cost, month, rl } from './sayt4.mjs';
 
 const str = (v, n) =>
@@ -48,7 +48,7 @@ export const PUBLIC_KAZUS = {
     if (!K) return { err: 'kz' };
     if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz')))
       return { err: 'off' };
-    if (!(await ugTeacher(S, s.tg)) && !(await ugPremium(S, s.tg))) return { err: 'prem' };
+    if (!(await ugTeacher(S, s.tg)) && !(await ugYo(S, s.tg, 'f'))) return { err: 'prem' };
     const a = b.jv || {},
       txt = PARTS.map(([k, n]) => `${n.toUpperCase()}: ${str(a[k], 2500).replace(/[<>]/g, ' ') || '(bo‘sh)'}`).join(
         '\n\n',

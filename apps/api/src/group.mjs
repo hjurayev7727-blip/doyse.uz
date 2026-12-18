@@ -19,7 +19,7 @@ import { openRoomOf, notify } from './room.mjs';
 import { canonName } from './names.mjs';
 import { stokGet } from './stok.mjs';
 import { notifyMission } from './tg.mjs';
-import { whoAuth, premiumOf } from './premium.mjs';
+import { whoAuth, yoOchiq, premiumOf } from './premium.mjs';
 import { IZ2 } from './izoh_data.mjs';
 import { rosterTeam } from './roster.mjs';
 
@@ -271,7 +271,7 @@ export const PUBLIC_GROUP = {
     const g = String(b.gr || '');
     if (!isGroup(g)) return { err: 'gr' };
     const w = b.stok || b.pin ? await whoAuth(S, b) : null;
-    if (!(await premiumOf(S, g, w && w.gr === g ? w.pk : null)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, g, w && w.gr === g ? w.pk : null), 'f')) return { err: 'premium' };
     const ids = (Array.isArray(b.ids) ? b.ids : [])
       .slice(0, 80)
       .map(String)

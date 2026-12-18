@@ -10,7 +10,7 @@ import { getUser } from './tg.mjs';
 import { issueToken, siteAdmin } from './auth.mjs';
 import { enqueue } from './outbox.mjs';
 import { JK } from './jk_data.mjs';
-import { UTYPES, ugTeacher, ugPremium, ustOpen } from './sayt3.mjs';
+import { UTYPES, ugTeacher, ugPremium, ustOpen, premiumTgP } from './sayt3.mjs';
 import { LIM } from './sinf.mjs';
 import { kvUpdate, now, rateOk, sha } from './util.mjs';
 import { lexModda } from './lexuz.mjs';
@@ -608,8 +608,9 @@ export const PUBLIC_SAYT4 = {
     let key, max;
     if (s) {
       key = 'gaiu_' + day + '_' + s.tg;
-      // P97 (12.12): Premium — kuniga 100 ta savol, bepul — 10 ta
-      max = (await ugPremium(S, s.tg)) ? 100 : 10;
+      // P97 (12.12): bepul — kuniga 10 ta. 18.12 (Sultan, 4–6-karta): Premium — kuniga 20 ta (xarajat nazorati), VIP — cheklovsiz (300 — suiiste'mol to'sig'i)
+      const P = await premiumTgP(S, s.tg);
+      max = P.vip ? 300 : P.on ? 20 : 10;
     } else {
       const gid = String(b.gid || '')
         .replace(/[^a-zA-Z0-9]/g, '')

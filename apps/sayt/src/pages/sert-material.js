@@ -10,7 +10,7 @@
 import './sertifikat.css';
 import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { S, kirganmi, ochiq } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sertUy } from '../core/malumot.js';
 import { sarlavha, blok, qator, bosh, tugma, kirishKerak, kirishUrl, xato } from '../ui/komponent.js';
@@ -92,7 +92,7 @@ function darslik(sinf) {
     h(
       'div.ruyxat',
       ...d.darslar.map((x, i) =>
-        qator({ url: '/sertifikat/dars/' + x.m, nom: x.t, izoh: BEPUL.includes(x.m) ? 'bepul namuna' : `${i + 1}-mavzu`, ikonka: 'maqola', rang: '#C99400', qulf: !BEPUL.includes(x.m) && !S.premium }),
+        qator({ url: '/sertifikat/dars/' + x.m, nom: x.t, izoh: BEPUL.includes(x.m) ? 'bepul namuna' : `${i + 1}-mavzu`, ikonka: 'maqola', rang: '#C99400', qulf: !BEPUL.includes(x.m) && !ochiq('s') }),
       ),
     ),
   );
@@ -156,12 +156,12 @@ async function qonun(id) {
           qator({ url: '/sertifikat/oyin-tanla?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
         // P47 (12.12): «O'qish» — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
         qator({
-          url: S.premium || S.rol === 'admin' ? '/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n : '/tariflar',
+          url: ochiq('s') ? '/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n : '/tariflar',
           nom: "O'qish",
           izoh: 'Qonunchilik to‘plami, ' + (q.n <= 17 ? '1' : '2') + '-qism',
           ikonka: 'maqola',
           rang: '#0E7C66',
-          qulf: !(S.premium || S.rol === 'admin'),
+          qulf: !(ochiq('s')),
         }),
       ),
     ),
@@ -216,7 +216,7 @@ async function giper(n) {
       'GIPER dasturi',
       yol,
       h('p.kichik', 'Imtihonga ' + GIPER.length + ' kunlik tayyorlov: har kuni bitta material. 1-kun bepul namuna, qolgani Premium.'),
-      h('div.ruyxat', ...GIPER.map(k => qator({ url: '/sertifikat/giper/' + k.n, nom: k.n + '-kun · ' + k.t, ikonka: 'kalendar', rang: '#C99400', qulf: k.n !== 1 && !S.premium }))),
+      h('div.ruyxat', ...GIPER.map(k => qator({ url: '/sertifikat/giper/' + k.n, nom: k.n + '-kun · ' + k.t, ikonka: 'kalendar', rang: '#C99400', qulf: k.n !== 1 && !ochiq('s') }))),
     );
   const k = GIPER.find(x => String(x.n) === String(n));
   if (!k) return (await import('./topilmadi.js')).default();
