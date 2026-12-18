@@ -531,3 +531,20 @@ button.qator {
 .odam-varaq[open] {
   align-content: start;
 }
+/* 18.12 (Sultan karta 4–7): Hamyon bitta sahifa — bloklar orasida chiziq, sakrashda sarlavha tepada qolsin */
+.coin-bitta .coin-blok {
+  scroll-margin-top: 96px;
+}
+.coin-bitta .coin-qism {
+  display: grid;
+  gap: var(--s4);
+  min-width: 0;
+}
+.coin-bitta .coin-qism > div {
+  display: grid;
+  gap: var(--s4);
+}
+.coin-bitta .coin-blok + .coin-blok {
+  border-top: 1px solid var(--chiziq, #eceef2);
+  padding-top: var(--s5);
+}

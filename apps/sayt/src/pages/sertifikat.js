@@ -246,7 +246,7 @@ export async function sertNatijaBlok() {
       )
     : null;
   return h(
-    'div.sahifa',
+    'div',
     h(
       'div.vidjetlar.vidjetlar--2',
       natijaBand('Sinov imtihoni', r.bestRasmiy != null ? r.bestRasmiy + '%' : '—', 'eng yaxshi natija'),
