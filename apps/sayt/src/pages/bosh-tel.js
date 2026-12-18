@@ -76,14 +76,16 @@ function asosiyKarta(ish) {
   const qildi = Math.min(dt.answered || 0, n);
   const davom = songgilar().find(y => y.url && !['/sertifikat', '/dars', '/fanlar', '/studiya'].includes(y.url));
   let k;
-  if (v) k = { belgi: 'Ustoz vazifasi', nom: v.nom, iz: [v.guruh, v.n && v.n + ' savol', v.muddat && sana(v.muddat) + ' gacha'].filter(Boolean).join(' · '), url: v.url, tug: 'Davom etish' };
-  else if (qildi > 0 && qildi < n) k = { belgi: 'Davom ettirish', nom: `Kunlik test — ${n} savol`, iz: `${qildi} / ${n} bajarildi`, url: '/sertifikat/kunlik', tug: 'Davom etish', p: [qildi, n] };
-  else if (davom && qildi >= n) k = { belgi: 'Davom ettirish', nom: davom.nom, iz: 'Oxirgi ochganingiz', url: davom.url, tug: 'Davom etish' };
-  else if (qildi >= n) k = { belgi: 'Bugun bajarildi', nom: 'Xatolar ustida ishlang', iz: 'Kunlik test tugadi — zo‘r!', url: '/sertifikat/aqlli', tug: 'Boshlash' };
-  else k = { belgi: 'Bugungi vazifa', nom: `Kunlik test — ${n} savol`, iz: davom ? 'Oxirgi: ' + davom.nom : '5 daqiqa · coin va seriya', url: '/sertifikat/kunlik', tug: 'Boshlash', p: [qildi, n] };
+  if (v) k = { belgi: 'Ustoz vazifasi', nom: v.nom, iz: [v.guruh, v.n && v.n + ' savol', v.muddat && sana(v.muddat) + ' gacha'].filter(Boolean).join(' · '), url: v.url, tug: 'Davom etish', r: 'kampus/auditoriya' };
+  else if (qildi > 0 && qildi < n) k = { belgi: 'Davom ettirish', nom: `Kunlik test — ${n} savol`, iz: `${qildi} / ${n} bajarildi`, url: '/sertifikat/kunlik', tug: 'Davom etish', p: [qildi, n], r: 'mashq/kun' };
+  else if (davom && qildi >= n) k = { belgi: 'Davom ettirish', nom: davom.nom, iz: 'Oxirgi ochganingiz', url: davom.url, tug: 'Davom etish', r: 'kampus/kutubxona' };
+  else if (qildi >= n) k = { belgi: 'Bugun bajarildi', nom: 'Xatolar ustida ishlang', iz: 'Kunlik test tugadi — zo‘r!', url: '/sertifikat/aqlli', tug: 'Boshlash', r: 'mashq/aqlli' };
+  else k = { belgi: 'Bugungi vazifa', nom: `Kunlik test — ${n} savol`, iz: davom ? 'Oxirgi: ' + davom.nom : '5 daqiqa · coin va seriya', url: '/sertifikat/kunlik', tug: 'Boshlash', p: [qildi, n], r: 'mashq/kun' };
   return h(
-    'a.ut-asosiy',
+    'a.ut-asosiy.ut-asosiy--rasm',
     { href: k.url },
+    // 18.12 (Sultan): «buni ham kreativ qil» — to'q fon + o'ng tomonda rasm
+    h('img.ut-asosiy__rasm', { src: '/rasm/' + k.r + '.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }),
     h(
       'div.ut-asosiy__m',
       h('span.ut-belgi', k.belgi),

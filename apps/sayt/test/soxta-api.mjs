@@ -246,7 +246,7 @@ const POST = {
       w('2026-11-22', [{ cid: 'c2026-11-22', fan: 'jh', nom: 'Jinoyat huquqi', k: 24, n: 20, top: T(['Ziyayev Shavkat', 18, 552000], ['Axmedova Amira', 16, 554000]) }]),
     ];
     const c = weeks[0].list[0];
-    const open = H === 'open' ? t - 300e3 : H === 'bugun' ? t + 3 * 3600e3 + 125e3 : t + 2 * 864e5 + 5 * 3600e3 + 61e3;
+    const open = H === 'open' ? t - 300e3 : H === 'bugun' ? t + 3 * 3600e3 + 125e3 : Date.parse('2026-12-20T15:00:00Z') > t ? Date.parse('2026-12-20T15:00:00Z') : t + 2 * 864e5 + 5 * 3600e3 + 61e3;
     return { ok: 1, now: t, st: H === 'open' ? 'open' : 'soon', cid: 'chemp20261220', open, close: H === 'open' ? t + 85 * 60e3 : open + 90 * 60e3, min: 90, n: 45, fmt: 'sert', my: { k: 'chemp20261213', togri: 33, jami: 45, orin: 4 }, ...(H === 'open' ? { cnt: 143 } : {}), weeks, champ: { ...c.top[0], n: c.n, k: c.k, d: weeks[0].d, fan: 'jh', nom: c.nom } };
   },
   'contest.submit': () => ({ ok: 1, score: 2.5, n: 4, ms: 312000, ex: 0 }),

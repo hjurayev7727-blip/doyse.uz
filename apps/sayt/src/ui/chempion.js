@@ -80,7 +80,7 @@ export function chempionLenta() {
         const bugun = kunNom(r.open) === kunNom(Date.now()) && r.open - Date.now() < 86400e3;
         a.classList.toggle('chm-uy--bugun', bugun);
         a.replaceChildren(
-          h('span.chm-uy__av', tojBelgi(26), h('b', c ? bosHarf(c.name) : '?')),
+          h('img.chm-uy__kubok', { src: '/rasm/chempion/fon.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }),
           h('span.chm-uy__m', h('small', c ? 'Doyse chempioni' : 'Yakshanba chempionati'), h('strong', c ? c.name : 'Birinchi chempion bo‘ling')),
           h('span.chm-uy__vaqt', h('small', bugun ? 'Bugun ' + soatMatn(r.open) + ' da' : 'Keyingisiga'), chSanoq(r, { tugadi: () => ((kesh = null), a.replaceWith(chempionLenta())) })),
         );
@@ -122,6 +122,31 @@ export async function rasmUlash(d, matn) {
     x.fill();
   }
   x.restore();
+  const chmp = d.tur === 'chempion';
+  if (chmp) {
+    // 18.12 (Sultan): chempion kartasi — Gemini kubok sahnasi
+    const im = await new Promise(r => {
+      const i = new Image();
+      i.onload = () => r(i);
+      i.onerror = () => r(null);
+      i.src = '/rasm/chempion/fon.webp';
+    });
+    if (im) {
+      const k = Math.max(W / im.width, H / im.height);
+      x.drawImage(im, (W - im.width * k) / 2, 0, im.width * k, im.height * k);
+      const q = x.createLinearGradient(0, 620, 0, H);
+      q.addColorStop(0, 'rgba(6,10,28,0)');
+      q.addColorStop(0.35, 'rgba(6,10,28,0.85)');
+      q.addColorStop(1, 'rgba(6,10,28,0.97)');
+      x.fillStyle = q;
+      x.fillRect(0, 620, W, H - 620);
+      const t = x.createLinearGradient(0, 0, 0, 260);
+      t.addColorStop(0, 'rgba(6,10,28,0.85)');
+      t.addColorStop(1, 'rgba(6,10,28,0)');
+      x.fillStyle = t;
+      x.fillRect(0, 0, W, 260);
+    }
+  }
   x.textAlign = 'center';
   // yuqori yozuv
   x.fillStyle = '#ffc800';
@@ -130,6 +155,7 @@ export async function rasmUlash(d, matn) {
   x.fillStyle = 'rgba(255,255,255,0.7)';
   x.font = shr(600, 32);
   x.fillText(d.sana + ' · A+ sertifikat formati', W / 2, 196);
+  if (!chmp) {
   // medal / doira
   const R = 170;
   const mg = x.createLinearGradient(W / 2 - R, 300, W / 2 + R, 640);
@@ -175,18 +201,21 @@ export async function rasmUlash(d, matn) {
     x.font = shr(700, 40);
     x.fillText('o‘rin', W / 2, 600);
   }
+  }
   // ism va ball
   x.fillStyle = '#ffe27a';
   let s = 84;
   x.font = shr(800, s);
   while (x.measureText(d.ism).width > W - 120 && s > 40) x.font = shr(800, (s -= 4));
-  x.fillText(d.ism, W / 2, 800);
+  x.fillText(d.ism, W / 2, chmp ? 880 : 800);
   x.fillStyle = '#fff';
   x.font = shr(800, 110);
-  x.fillText(d.ball, W / 2, 940);
-  x.fillStyle = 'rgba(255,255,255,0.7)';
-  x.font = shr(600, 36);
-  x.fillText(d.k ? d.k + ' ishtirokchi orasida 1-o‘rin' : 'ball', W / 2, 1000);
+  x.fillText(d.ball, W / 2, chmp ? 1010 : 940);
+  if (!chmp) {
+    x.fillStyle = 'rgba(255,255,255,0.7)';
+    x.font = shr(600, 36);
+    x.fillText('ball', W / 2, 1000);
+  }
   // pastki chaqiruv
   x.fillStyle = '#ffc800';
   x.beginPath();

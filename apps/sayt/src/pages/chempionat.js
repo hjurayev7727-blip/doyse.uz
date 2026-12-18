@@ -47,46 +47,93 @@ function ulashTugma(nom, matn) {
   return h('button.chm-ulash', { type: 'button', 'aria-label': 'Ulashish', onclick: ulashishOch(nom, YOL, { oldin: async () => ({ yol: YOL, matn }) }) }, ikon('ulash', { o: 18 }), h('span', 'Ulashish'));
 }
 
-/* ---- keyingi chempionat: katta sanoq ---- */
+/* ---- keyingi chempionat: tungi stadion hero (18.12 Sultan: mayda belgilar ko'p, vau emas) ---- */
+const SOVRIN = [
+  ['1', 100],
+  ['2', 90],
+  ['3', 80],
+];
+function kubokRasm() {
+  return h(
+    'svg.chm-hero__kubok',
+    { __svg: 1, viewBox: '0 0 120 140', 'aria-hidden': 'true' },
+    h('defs', { __svg: 1 }, h('linearGradient', { __svg: 1, id: 'chmK', x1: 0, y1: 0, x2: 1, y2: 1 }, h('stop', { __svg: 1, offset: 0, 'stop-color': '#fff3b0' }), h('stop', { __svg: 1, offset: 0.45, 'stop-color': '#ffc400' }), h('stop', { __svg: 1, offset: 1, 'stop-color': '#b97800' }))),
+    h('path', { __svg: 1, d: 'M28 14h64v30a32 32 0 0 1-64 0z', fill: 'url(#chmK)', stroke: '#7a4f00', 'stroke-width': 3 }),
+    h('path', { __svg: 1, d: 'M28 22H12v8a18 18 0 0 0 18 18M92 22h16v8a18 18 0 0 1-18 18', fill: 'none', stroke: '#ffc400', 'stroke-width': 7, 'stroke-linecap': 'round' }),
+    h('path', { __svg: 1, d: 'M52 76h16v22H52z', fill: '#e6a800', stroke: '#7a4f00', 'stroke-width': 3 }),
+    h('rect', { __svg: 1, x: 32, y: 98, width: 56, height: 14, rx: 4, fill: 'url(#chmK)', stroke: '#7a4f00', 'stroke-width': 3 }),
+    h('rect', { __svg: 1, x: 24, y: 112, width: 72, height: 18, rx: 5, fill: '#2a1f08', stroke: '#7a4f00', 'stroke-width': 3 }),
+    h('path', { __svg: 1, d: 'M60 26l5 10 11 1.5-8 7.5 2 11-10-5.5-10 5.5 2-11-8-7.5 11-1.5z', fill: '#fff8d6' }),
+    h('path', { __svg: 1, d: 'M38 20c-2 10-1 20 4 28', fill: 'none', stroke: '#fff', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: 0.55 }),
+  );
+}
 function sanoq(r) {
   const bugun = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10) === new Date(r.open + 5 * 3600e3).toISOString().slice(0, 10);
   const vaqt = soatMatn(r.open);
   return h(
-    'section.chm-keyingi',
-    { class: bugun ? 'chm-keyingi--bugun' : '' },
-    h('div.chm-keyingi__ust', h('span.chm-teg', ikon('kalendar', { o: 14 }), bugun ? 'Bugun' : 'Keyingi chempionat'), h('strong.chm-keyingi__sana', kunNom(r.open) + ', ' + sanaMatn(new Date(r.open + 5 * 3600e3).toISOString().slice(0, 10)), h('b', vaqt))),
-    chSanoq(r, { katta: true, tugadi: () => bor(YOL, { qayta: true }) }),
-    h('ul.chm-qoida', h('li', ikon('sertifikat', { o: 16 }), 'Sertifikat formati'), h('li', ikon('tasdiq', { o: 16 }), r.n + ' savol'), h('li', ikon('soat', { o: 16 }), r.min + ' daqiqa'), h('li', ikon('kubok', { o: 16 }), 'Bitta urinish'), h('li', ikon('tanga', { o: 16 }), 'TOP-3 ga coin')),
+    'section.chm-hero',
+    { class: bugun ? 'chm-hero--bugun' : '' },
+    h('span.chm-hero__nur', { 'aria-hidden': 'true' }),
+    h('span.chm-hero__nur.chm-hero__nur--2', { 'aria-hidden': 'true' }),
+    h('div.chm-hero__yulduz', { 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('i', { style: '--x:' + ((i * 37) % 100) + '%;--y:' + ((i * 53) % 70) + '%;--k:' + (i % 5) * 0.6 + 's' }))),
     h(
-      'div.chm-keyingi__amal',
+      'div.chm-hero__ust',
+      h('div.chm-hero__mat', h('span.chm-hero__teg', bugun ? h('i') : null, bugun ? 'BUGUN' : 'KEYINGI CHEMPIONAT'), h('strong.chm-hero__kun', bugun ? 'Bugun' : kunNom(r.open)), h('span.chm-hero__sana', sanaMatn(new Date(r.open + 5 * 3600e3).toISOString().slice(0, 10)) + ' · ', h('b', vaqt))),
+      kubokRasm(),
+    ),
+    chSanoq(r, { katta: true, tugadi: () => bor(YOL, { qayta: true }) }),
+    h('p.chm-hero__format', 'A+ sertifikat formati · ' + r.n + ' savol · ' + r.min + ' daqiqa'),
+    h('div.chm-hero__sovrin', h('small', 'Sovrin'), ...SOVRIN.map(([o, n]) => h('span.chm-medal.chm-medal--' + o, h('b', o), h('span', String(n), h('small', ' coin'))))),
+    h(
+      'div.chm-hero__amal',
       kirganmi() ? null : tugma('Kirish va qatnashish', { href: '/kirish', ikonka: 'telegram' }),
-      h('button.btn.btn--oq.chm-chaqir', { type: 'button', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), 'Yakshanba ' + vaqt + ' da Doyse chempionatida bellashamiz! A+ sertifikat formati, 45 savol. Kim chempion bo‘ladi?')) }, ikon('odamlar', { o: 18 }), 'Do‘stlarni chaqirish'),
+      h('button.chm-hero__chaqir', { type: 'button', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), 'Yakshanba ' + vaqt + ' da Doyse chempionatida bellashamiz! A+ sertifikat formati, 45 savol. Kim chempion bo‘ladi?')) }, ikon('odamlar', { o: 20 }), 'Do‘stlarni chaqirish'),
     ),
   );
 }
 
-/* ---- jonli: qizil yonib turadi ---- */
+/* ---- jonli: qizil efir, tungi arena ---- */
 function jonli(r) {
   return h(
     'section.chm-jonli',
-    h('span.chm-live', h('i'), 'JONLI'),
-    h('h2', 'Chempionat ketmoqda!'),
-    h('p.chm-jonli__son', h('b', son(r.cnt || 0)), ' kishi bellashmoqda'),
-    h('div.chm-jonli__tugash', h('span', 'Tugashiga'), chSanoq({ ...r, open: r.close }, { tugadi: () => bor(YOL, { qayta: true }) })),
-    h('a.chm-jonli__tug', { href: kirganmi() ? '/imtihon/chempionat' : '/kirish' }, 'Qatnashish', ikon('strelka', { o: 20 })),
+    h('span.chm-hero__nur.chm-jonli__nur', { 'aria-hidden': 'true' }),
+    h('span.chm-hero__nur.chm-hero__nur--2.chm-jonli__nur', { 'aria-hidden': 'true' }),
+    h(
+      'div.chm-jonli__ust',
+      h('span.chm-jonli__efir', h('i'), 'JONLI EFIR'),
+      h('span.chm-jonli__tolqin', { 'aria-hidden': 'true' }, ...Array.from({ length: 5 }, () => h('i'))),
+    ),
+    h('h2', 'Chempionat', h('br'), 'ketmoqda!'),
+    h('div.chm-jonli__son', h('b', son(r.cnt || 0)), h('span', 'kishi hozir', h('br'), 'bellashmoqda')),
+    h('div.chm-jonli__tugash', h('small', 'Tugashiga'), chSanoq({ ...r, open: r.close }, { katta: true, tugadi: () => bor(YOL, { qayta: true }) })),
+    h('a.chm-jonli__tug', { href: kirganmi() ? '/imtihon/chempionat' : '/kirish' }, 'Hoziroq qatnashish', ikon('strelka', { o: 22 })),
   );
 }
 
-/* ---- o'z natijam: o'rin va rasmli ulashish ---- */
+/* ---- o'z natijam: foiz halqasi, o'rin medali va rasmli ulashish ---- */
 function menNatija(r) {
   const m = r.my;
   const kun = m.k === 'chemp2911' ? '2026-11-29' : m.k.slice(5, 9) + '-' + m.k.slice(9, 11) + '-' + m.k.slice(11, 13);
   const matn = 'Doyse yakshanba chempionatida ' + (m.orin ? m.orin + '-o‘rin, ' : '') + m.togri + ' / ' + m.jami + ' ball! Sen-chi? Keyingi yakshanba 20:00 da.';
+  const f = m.jami ? Math.round((m.togri / m.jami) * 100) : 0;
+  const R = 34, C = 2 * Math.PI * R;
+  const halqa = h(
+    'div.chm-men__halqa',
+    h('svg', { __svg: 1, viewBox: '0 0 80 80', 'aria-hidden': 'true' }, h('circle', { __svg: 1, cx: 40, cy: 40, r: R, fill: 'none', stroke: 'rgba(255,255,255,.14)', 'stroke-width': 7 }), h('circle', { __svg: 1, cx: 40, cy: 40, r: R, fill: 'none', stroke: '#ffc400', 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-dasharray': C, 'stroke-dashoffset': C * (1 - f / 100), transform: 'rotate(-90 40 40)' })),
+    h('b', f + '%'),
+  );
+  const medal = m.orin && m.orin <= 3;
   return h(
     'section.chm-men',
-    h('div.chm-men__o', m.orin ? h('b', String(m.orin)) : ikon('soat', { o: 28 }), h('small', m.orin ? 'o‘rin' : 'kutilmoqda')),
-    h('div.chm-men__m', h('small', 'Sizning natijangiz · ' + sanaMatn(kun)), h('strong', m.togri + ' / ' + m.jami + ' ball')),
-    m.orin ? h('button.chm-men__ul', { type: 'button', onclick: () => rasmUlash({ tur: 'men', ism: S.ism || 'Men', ball: m.togri + ' / ' + m.jami, sana: sanaMatn(kun), orin: m.orin }, matn) }, ikon('ulash', { o: 18 }), 'Ulashish') : null,
+    { class: medal ? 'chm-men--medal' : '' },
+    halqa,
+    h(
+      'div.chm-men__m',
+      h('small', 'Sizning natijangiz · ' + sanaMatn(kun)),
+      h('strong', m.orin ? m.orin + '-o‘rin' : 'Natija kutilmoqda'),
+      h('span', h('b', String(m.togri)), ' / ' + m.jami + ' to‘g‘ri javob'),
+    ),
+    m.orin ? h('button.chm-men__ul', { type: 'button', 'aria-label': 'Natijani rasm bilan ulashish', onclick: () => rasmUlash({ tur: 'men', ism: S.ism || 'Men', ball: m.togri + ' / ' + m.jami, sana: sanaMatn(kun), orin: m.orin }, matn) }, ikon('ulash', { o: 20 })) : null,
   );
 }
 
@@ -96,11 +143,10 @@ function chempion(c) {
   return h(
     'section.chm-champ',
     { 'aria-label': 'Doyse chempioni' },
-    h('div.chm-champ__nur', { 'aria-hidden': 'true' }),
-    h('span.chm-champ__teg', 'Doyse chempioni'),
-    h('div.chm-champ__avatar', tojBelgi(), h('span', bosHarf(c.name))),
+    h('img.chm-champ__fon', { src: '/rasm/chempion/fon.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }),
+    h('span.chm-champ__teg', tojBelgi(22), 'Doyse chempioni'),
     h('strong.chm-champ__ism', c.name),
-    h('div.chm-champ__stat', h('span', h('b', ball(c.score)), ' / ' + c.n + ' ball'), h('span', sanaMatn(c.d)), h('span', son(c.k) + ' ishtirokchi')),
+    h('div.chm-champ__ball', h('b', ball(c.score)), h('span', '/ ' + c.n)),
     h('div.chm-champ__amal', h('button.chm-champ__ulash', { type: 'button', onclick: () => rasmUlash({ tur: 'chempion', ism: c.name, ball: ball(c.score) + ' / ' + c.n, sana: sanaMatn(c.d), k: c.k }, matn) }, ikon('ulash', { o: 18 }), 'Rasm bilan ulashish'), h('button.chm-champ__tg', { type: 'button', 'aria-label': 'Telegramda yuborish', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), matn)) }, ikon('telegram', { o: 18 }))),
   );
 }
@@ -112,7 +158,7 @@ function shohsupa(w, m) {
   const boshqa = w.list.filter(x => x !== m);
   return h(
     'section.chm-sek',
-    h('div.chm-sek__bosh', h('h2', sanaMatn(w.d) + ' natijalari'), h('span.chm-sek__iz', son(m.k) + ' ishtirokchi')),
+    h('div.chm-sek__bosh', h('h2', sanaMatn(w.d) + ' natijalari')),
     h('ol.chm-ss', ustun(T[1], 2), ustun(T[0], 1), ustun(T[2], 3)),
     T.length > 3 ? h('ol.chm-roy', { start: 4 }, ...T.slice(3).map((x, i) => qator(x, i + 4))) : null,
     boshqa.length ? h('div.chm-fanlar', ...boshqa.map(f => fanBlok(f))) : null,
@@ -133,7 +179,7 @@ function arxiv(W) {
         const g = m.top[0];
         return h(
           'details.chm-hafta',
-          h('summary', h('span.chm-hafta__sana', h('b', sanaMatn(w.d).split('-')[0]), sanaMatn(w.d).split('-')[1]), h('span.chm-hafta__g', tojBelgi(16), h('strong', g.name), h('small', ball(g.score) + ' / ' + m.n + ' · ' + son(m.k) + ' kishi')), ikon('ong', { o: 18, sinf: 'chm-hafta__s' })),
+          h('summary', h('span.chm-hafta__sana', h('b', sanaMatn(w.d).split('-')[0]), sanaMatn(w.d).split('-')[1]), h('span.chm-hafta__g', tojBelgi(16), h('strong', g.name), h('small', ball(g.score) + ' / ' + m.n + ' ball')), ikon('ong', { o: 18, sinf: 'chm-hafta__s' })),
           h('div.chm-hafta__ichi', h('ol.chm-roy', ...m.top.map((x, i) => qator(x, i + 1))), ...w.list.filter(x => x !== m).map(fanBlok)),
         );
       }),

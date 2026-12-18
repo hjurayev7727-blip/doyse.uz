@@ -583,3 +583,39 @@
 .ut-lenta__m { flex: 1; display: grid; gap: 2px; }
 .ut-lenta__m strong { font: 800 15px/1.2 var(--f-sarlavha); }
 .ut-lenta__m small { font-size: 12px; color: rgb(26 21 5 / 60%); }
+
+/* 18.12 (Sultan: «buni ham kreativ qil»): asosiy karta — to'q ko'k, o'ngda rasm, oltin tugma */
+.ut-asosiy--rasm {
+  min-height: 188px;
+  padding: 18px;
+  background: radial-gradient(90% 120% at 0% 0%, #1d3a78 0%, transparent 60%), linear-gradient(150deg, #13284f 0%, #0b1733 100%);
+  color: #fff;
+  box-shadow: 0 16px 34px -14px rgb(10 20 48 / 60%);
+}
+.ut-asosiy__rasm {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 48%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
+  opacity: 0.95;
+}
+.ut-asosiy--rasm .ut-asosiy__m { max-width: 66%; }
+.ut-asosiy--rasm .ut-belgi {
+  background: rgb(255 200 0 / 18%);
+  color: #ffd54a;
+}
+.ut-asosiy--rasm h2 {
+  font-size: 22px;
+  color: #fff;
+}
+.ut-asosiy--rasm p { color: rgb(255 255 255 / 72%); }
+.ut-asosiy--rasm .progress { background: rgb(255 255 255 / 16%); }
+.ut-asosiy--rasm .ut-asosiy__tug {
+  background: linear-gradient(180deg, #ffd54a, #ffb800);
+  color: #1a1200;
+  box-shadow: 0 4px 0 #a87400;
+}
