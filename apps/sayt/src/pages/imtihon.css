@@ -1684,3 +1684,204 @@ i.imt-n {
 .imt-ball--yangi .imt-ball__matn { justify-items: center; }
 .imt-ball--yangi .imt-ball__amal { justify-content: center; }
 .imt-bayram--yangi { margin-top: var(--s3); padding: 0; background: none; box-shadow: none; }
+
+/* ---------- 18.12: test savoli — Studiodek (Sultan: kreativroq, lekin o'qish va belgilash oson) ----------
+   Savol sarlavhasi qalin, fikrlar chap chiziqli kartada raqam belgilari bilan,
+   variantlar — jonli o'yin ranglaridagi to'liq rangli harf kvadratlari va chap rang chizig'i. */
+.imt-savol {
+  position: relative;
+  overflow: hidden;
+}
+.imt-savol::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--dt-j0) 0 25%, var(--dt-j1) 0 50%, var(--dt-j2) 0 75%, var(--dt-j3) 0);
+  opacity: 0.85;
+}
+.imt-savol__n {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--matn, #0f172a);
+  color: var(--sariq, #ffc800);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.imt-savol__matn {
+  font-family: var(--f-sarlavha);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--matn);
+  padding-left: 14px;
+  border-left: 4px solid var(--sariq, #ffc800);
+}
+.imt-fikrlar {
+  list-style: none;
+  margin: -4px 0 var(--s4);
+  padding: 4px 0;
+  display: grid;
+  gap: 2px;
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--sariq, #ffc800) 7%, var(--yuza));
+  border: 1px solid color-mix(in srgb, var(--sariq, #ffc800) 30%, var(--chiziq));
+}
+.imt-fikrlar__i {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 14px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.imt-fikrlar__i + .imt-fikrlar__i {
+  border-top: 1px dashed color-mix(in srgb, var(--sariq, #ffc800) 35%, var(--chiziq));
+}
+.imt-fikrlar__b {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: var(--matn, #0f172a);
+  color: #fff;
+  font-family: var(--f-sarlavha);
+  font-weight: 800;
+  font-size: 14px;
+}
+.imt-savol__manba {
+  margin: 0 0 var(--s4);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--yuza-2);
+  line-height: 1.45;
+}
+.imt-v {
+  position: relative;
+  align-items: center;
+  border-left-width: 5px;
+  border-left-color: var(--h, var(--chiziq));
+  font-weight: 500;
+}
+.imt-v__harf {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--h, var(--matn-3));
+  color: #fff;
+  font-family: var(--f-sarlavha);
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.18);
+}
+.imt-v:hover:not(:disabled) {
+  border-color: var(--h, var(--sariq-bos));
+  background: color-mix(in srgb, var(--h, var(--sariq)) 6%, var(--yuza));
+}
+.imt-v--togri,
+.imt-v--togri:hover {
+  border-left-color: var(--ok);
+}
+.imt-v--xato,
+.imt-v--xato:hover {
+  border-left-color: var(--xato);
+}
+.imt-v--sokin {
+  opacity: 0.5;
+}
+.imt-v--tanlangan,
+.imt-v--tanlangan:hover {
+  border-left-width: 5px;
+}
+@media (max-width: 559px) {
+  .imt-fikrlar__i {
+    font-size: 15px;
+    padding: 8px 12px;
+  }
+  .imt-savol__matn {
+    padding-left: 12px;
+  }
+}
+
+/* 18.12 (Sultan): A–D ranglarida qizil/yashil yo'q — ular faqat «to'g'ri/xato» belgisi bo'lib qoladi.
+   Ko'k, binafsha, to'q sariq, to'q kulrang. Telefonda ixcham: qisqa variantlar 2×2 to'r. */
+.imt-savol {
+  --tj0: #1f6fd6;
+  --tj1: #7b4dd6;
+  --tj2: #d98200;
+  --tj3: #475569;
+}
+.imt-v:where(:nth-child(4n + 1)) { --h: var(--tj0); }
+.imt-v:where(:nth-child(4n + 2)) { --h: var(--tj1); }
+.imt-v:where(:nth-child(4n + 3)) { --h: var(--tj2); }
+.imt-v:where(:nth-child(4n)) { --h: var(--tj3); }
+.imt-savol::after {
+  background: linear-gradient(90deg, var(--tj0) 0 25%, var(--tj1) 0 50%, var(--tj2) 0 75%, var(--tj3) 0);
+}
+.imt-variant--qisqa {
+  grid-template-columns: 1fr 1fr;
+}
+.imt-variant--qisqa .imt-v {
+  min-height: 56px;
+}
+@media (max-width: 559px) {
+  .imt-savol {
+    padding: 16px 14px 18px;
+  }
+  .imt-savol__bosh {
+    margin-bottom: 10px;
+  }
+  .imt-savol__matn,
+  .imt-tana--yakka .imt-savol__matn {
+    font-size: 17px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+  }
+  .imt-fikrlar {
+    margin-bottom: 10px;
+    padding: 2px 0;
+  }
+  .imt-fikrlar__i {
+    gap: 10px;
+    padding: 6px 10px;
+    font-size: 14.5px;
+    line-height: 1.4;
+  }
+  .imt-fikrlar__b {
+    min-width: 24px;
+    height: 24px;
+    font-size: 13px;
+    border-radius: 7px;
+  }
+  .imt-savol__manba {
+    margin-bottom: 10px;
+    font-size: 11.5px;
+  }
+  .imt-variant,
+  .imt-tana--yakka .imt-variant {
+    gap: 8px;
+  }
+  .imt-v,
+  .imt-tana--yakka .imt-v {
+    min-height: 50px;
+    padding: 8px 12px;
+  }
+  .imt-v__harf {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+}
+
+/* 18.12: bayramda .imt-savol z-index 36 (qor orqada qolsin, bayram.css) — telefondagi qotgan «Oldingi/Keyingi» paneli savoldan ustun turadi */
+@media (max-width: 559px) {
+  .imt-pastki {
+    z-index: 37;
+  }
+}

@@ -1,5 +1,6 @@
 -- P14 (12.12, Sultan: «hamma mavzuda testlar bor edi, shunchaki ulanmagan»): A+ savollar banki (questions, topics)
 -- dagi chop etilgan bir javobli testlarni Sertifikat qonunlariga ulash. Faqat 30 tadan kam savolli qonunlar.
+-- DIQQAT (18.12): bu fayl fikrlar (statements) va kazusni ko'chirmaydi — undan keyin migrate_p14b_bandlar.sql ni yurgizing.
 -- Qo'shimcha (INSERT OR IGNORE, UNIQUE(qonun, q)) — mavjud savollar o'zgarmaydi. Qaytarish: DELETE FROM sert_savol WHERE manba LIKE 'aplus-bank:%';
 WITH m(topic, qonun) AS (VALUES
   (7,'bayroq'),(8,'gerb'),(9,'madhiya'),(11,'partiya'),(12,'vm'),(13,'advokat'),(16,'fuqarolik'),(17,'istemol'),

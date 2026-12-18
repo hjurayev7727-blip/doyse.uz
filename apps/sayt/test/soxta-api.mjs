@@ -193,9 +193,12 @@ const POST = {
       const o = i % 9 === 8;
       return { i, tur: o ? 'o' : i % 7 === 3 ? 'y2' : 'y1', q: o ? `${i + 1}. Konstitutsiyaning qaysi moddasi so'z erkinligini kafolatlaydi? (raqam bilan)` : `${i + 1}. O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, quyidagilardan qaysi biri Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi?`, o: o ? null : ["Konstitutsiyaga o'zgartish kiritish", 'Hukumatni tuzish', "Sudyalarni lavozimga tayinlash", 'Prokurorni saylash'] };
     });
+    // 18.12: raqamlangan fikrli savol namunasi (bazadagi Senat savoli kabi)
+    sv[0] = { i: 0, tur: 'y1', q: 'Quyidagilardan qaysilari Senatning mutlaq vakolatlariga kiradi?\n1) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash\n2) Prezidentning taqdimiga binoan Markaziy bank boshqaruvi raisini tayinlash va lavozimidan ozod etish\n3) Prezidentning taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish\n4) Vazirlar Mahkamasining taqdimiga binoan Davlat byudjetini qabul qilish\n5) mahalliy vakillik organlarining qonunchilikka mos bo‘lmagan qarorlarini bekor qilish\n(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonunning 9-moddasi)', o: ['1, 2, 4', '2, 3, 5', '1, 3, 5', '3, 4, 5'] };
     SERT_T = sv;
     return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
   },
+  'sert.check': b => ({ ok: b.j === 1 ? 1 : 0, c: 1, e: '9-modda: Markaziy bank raisini tayinlash, amnistiya va mahalliy vakillik organlari qarorlarini bekor qilish — Senatning mutlaq vakolatlari.', s: 'Senat to‘g‘risidagi Konstitutsiyaviy qonun, 9-modda' }),
   'sert.finish': b => {
     const res = (SERT_T || []).map((s, i) => {
       const a = b.javoblar?.[i];
