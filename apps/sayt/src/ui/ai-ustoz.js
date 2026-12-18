@@ -37,7 +37,7 @@ export const AI_KARTA = [
 /** Maydonda o'zi yozilib almashadigan misollar (placeholder). */
 export const AI_MISOL = ['JK 97-modda nima deydi?', 'Jinoyat tarkibi elementlari qaysilar?', 'Ma’muriy jazo turlari qanday?', 'Konstitutsiyaning 1-moddasi nima haqida?', 'Shartnoma qachon haqiqiy emas?'];
 
-/** 18.12 (Sultan): shar o‘rniga AI boshi — yon profil, mikrosxema va neyron to‘r (umumiy, real odam emas). */
+/** 18.12 (Sultan): shar o‘rniga AI boshi — old tomondan, mikrosxema va neyron to‘r (umumiy, real odam emas). */
 export const aiShar = (cls = '') =>
   h(
     'span.aiu-shar' + cls,
