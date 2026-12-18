@@ -1,81 +1,74 @@
-// 18.12 (Sultan: «Premium va VIP sahifalari kreativ, vau, sotuvchi bo'lsin»; 14 karta, tavsiyalar bo'yicha):
-// /tariflar — bitta sotuv sahifasi: to'q ko'k + oltin hero, toj kiygan maskot, haqiqiy raqamlar, 3 kunlik sinov,
-// Oylik / 3 oylik («Eng foydali») / VIP kartalari — Payme shu yerning o'zida, solishtirish jadvali, FAQ, pastda yopishqoq tugma.
-// Narxlar faqat serverdan (stats.p, sub.status.plans) — sahifada narx yozib qo'yilmaydi.
+// 18.12 (Sultan: «Premium va VIP sahifalari kreativ, vau, sotuvchi bo'lsin»; 2-variant: «juda oddiy, matn ko'p» —
+// matn keskin kamaytirildi): /tariflar — qorong'i aurora hero, toj kiygan maskot, katta oltin «PREMIUM»,
+// 6 rangli imkoniyat plitkasi (2-3 so'z), tarif tanlagich (Oylik / 3 oylik / VIP) + bitta katta Payme tugmasi,
+// jonli raqamlar, 3 qisqa savol, pastda yopishqoq tugma. Narxlar faqat serverdan (stats.p, sub.status.plans).
 import '../styles/tarif-sotuv.css';
 import { h, son } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
-import { api, apiGet } from '../core/api.js';
+import { api } from '../core/api.js';
 import { statistika, imtihongacha } from '../core/malumot.js';
 import { tolovgaOt } from '../core/tolov.js';
-import { tugma, qator, kirishUrl, xabarnoma } from '../ui/komponent.js';
+import { kirishUrl, xabarnoma } from '../ui/komponent.js';
 import { maskot, konfetti } from '../ui/maskot.js';
-import { tariflar as TARIF_MATN } from '../data/tariflar.js';
 
-const SOM = n => son(n) + ' so‘m';
+const HARAKAT = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Solishtirish: [nom, bepul, premium, vip] — true = ✓, false = —, matn = o'zi
-const JADVAL = [
-  ['Barcha fanlar va mavzular', true, true, true],
-  ['Kunlik test', true, true, true],
-  ['O‘yinlar', 'kuniga 3 ta', 'cheksiz', 'cheksiz'],
-  ['Mashq va sinov imtihonlari', 'cheklangan', 'cheksiz', 'cheksiz'],
-  ['Xatolar jildi (1, 3, 7 kun takrori)', false, true, true],
-  ['AI ustoz va AI generator', false, true, true],
-  ['Konspektlar, 28 variant, GIPER', false, true, true],
-  ['Batafsil statistika va zaif mavzular', false, true, true],
-  ['Ustoz bilan guruh darslari', false, false, true],
-  ['Shaxsiy reja va ustoz nazorati', false, false, true],
+// Imkoniyat plitkalari: [emoji, nom, rang-sinfi]
+const PLITKA = [
+  ['♾️', 'Cheksiz test', 'a'],
+  ['🤖', 'AI ustoz', 'b'],
+  ['🔁', 'Xatolar jildi', 'c'],
+  ['📊', 'Zaif mavzular', 'd'],
+  ['📚', 'Konspekt + GIPER', 'e'],
+  ['🎮', 'Cheksiz o‘yin', 'f'],
 ];
-
+const VIP_PLUS = [
+  ['👨‍🏫', 'Ustoz bilan jonli dars'],
+  ['🎯', 'Shaxsiy reja'],
+  ['🛡️', 'Ustoz nazorati'],
+];
 const FAQ = [
-  ['To‘lov qanday qilinadi?', 'Kartadagi «Payme» tugmasini bosing — Payme sahifasida Uzcard yoki Humo karta bilan to‘laysiz. Telegram ilovasida to‘lov havolasi bot chatiga keladi.'],
-  ['Premium qachon ochiladi?', 'To‘lov o‘tishi bilan avtomatik, odatda bir necha soniyada. Bot sizga xabar yuboradi.'],
-  ['Avtomatik yechib olinadimi?', 'Yo‘q. Payme orqali bir marta to‘laysiz, muddat tugagach o‘zingiz xohlasangiz uzaytirasiz.'],
-  ['Kartaga o‘tkazma bilan to‘lasa bo‘ladimi?', 'Ha. «Karta orqali» ni tanlab, chek rasmini yuboring — tekshirilgach Premium ochiladi.'],
-  ['VIP Premiumdan nimasi bilan farq qiladi?', 'VIP — Premiumdagi hammasi va ustoz bilan jonli guruh darslari, shaxsiy reja va nazorat.'],
-  ['Savolim bor, kimga yozaman?', 'Profil → Murojaat yoki Telegram botimizga yozing, tez javob beramiz.'],
+  ['Avtomatik yechiladimi?', 'Yo‘q. Bir marta to‘laysiz, xohlasangiz o‘zingiz uzaytirasiz.'],
+  ['Qachon ochiladi?', 'To‘lovdan keyin bir necha soniyada, avtomatik.'],
+  ['Qanday to‘layman?', 'Payme: Uzcard yoki Humo. Yoki kartaga o‘tkazma.'],
 ];
+
+// Raqamni 0 dan sanab chiqarish
+function sana(el, n, ms = 900) {
+  if (!HARAKAT || !n) return void (el.textContent = son(n));
+  const t0 = performance.now();
+  const qadam = t => {
+    const k = Math.min(1, (t - t0) / ms);
+    el.textContent = son(Math.round(n * (1 - (1 - k) ** 3)));
+    if (k < 1) requestAnimationFrame(qadam);
+  };
+  requestAnimationFrame(qadam);
+}
 
 export default async function tarifSotuv() {
   const kirgan = kirganmi();
-  const [s, st, gr, ak] = await Promise.all([
-    statistika(),
-    kirgan && S.stok ? api('sub.status', { stok: S.stok }).catch(() => null) : null,
-    kirgan ? api('web.aplus', { token: S.token, x: 'dars.home' }).catch(() => null) : null,
-    apiGet('ak', {}, { ttl: 600_000 }).catch(() => null),
-  ]);
+  const [s, st] = await Promise.all([statistika(), kirgan && S.stok ? api('sub.status', { stok: S.stok }).catch(() => null) : null]);
   const p = s.p || {};
   const reja = Object.fromEntries((st?.plans || []).map(x => [x.k, x]));
-  const narx = {
-    m: reja.m?.price || p.m || 0,
-    q: reja.q?.price || p.q || 0,
-    v: p.v || 0,
-  };
-  const qOy = narx.q ? Math.round(narx.q / 3) : 0;
+  const narx = { m: reja.m?.price || p.m || 0, q: reja.q?.price || p.q || 0, v: p.v || 0 };
   const tejash = narx.m && narx.q ? Math.round((1 - narx.q / (narx.m * 3)) * 100) : 0;
   const premiumda = !!(S.premium || st?.on);
   const qoldi = st?.until ? Math.max(0, Math.ceil((st.until - Date.now()) / 864e5)) : null;
   const sinovBor = kirgan && st && !st.on && !st.trialUsed && !st.trial && (p.trial || 0) > 0;
+  const trialKun = p.trial || 3;
   const kun = imtihongacha(s.exam);
   const qs = new URLSearchParams(location.search);
 
   // --- to'lov ---
-  const band = new Set();
-  const premiumOl = k => async e => {
+  let band = false;
+  const ol = async (k, btn) => {
     if (!kirgan) return location.assign(kirishUrl('/tariflar'));
-    if (band.has(k)) return;
-    band.add(k);
-    e.currentTarget.classList.add('ts-yuklanmoqda');
-    const r = await api('pay.new', { stok: S.stok, plan: k, method: 'payme', site: 1 });
-    band.delete(k);
-    e.currentTarget?.classList.remove('ts-yuklanmoqda');
-    if (r.url) return tolovgaOt(r);
-    xabarnoma(r.err === 'slow' ? 'Biroz kutib, qayta urinib ko‘ring' : 'To‘lov ochilmadi, qayta urinib ko‘ring', 'xato');
-  };
-  const vipOl = async () => {
-    if (!kirgan) return location.assign(kirishUrl('/tariflar'));
-    const r = await api('web.vip.buy', { token: S.token, method: 'payme' });
+    if (band) return;
+    band = true;
+    btn?.classList.add('ts-yuklanmoqda');
+    const r = k === 'v' ? await api('web.vip.buy', { token: S.token, method: 'payme' }) : await api('pay.new', { stok: S.stok, plan: k, method: 'payme', site: 1 });
+    band = false;
+    btn?.classList.remove('ts-yuklanmoqda');
     if (r.url) return tolovgaOt(r);
     xabarnoma(r.err === 'slow' ? 'Biroz kutib, qayta urinib ko‘ring' : 'To‘lov ochilmadi, qayta urinib ko‘ring', 'xato');
   };
@@ -85,168 +78,126 @@ export default async function tarifSotuv() {
     const r = await api('sub.trial', { stok: S.stok });
     if (r.ok) {
       konfetti(btn);
-      xabarnoma('Premium 3 kunga ochildi! Omad 🎉', 'ok');
+      xabarnoma('Premium ' + trialKun + ' kunga ochildi! 🎉', 'ok');
       return setTimeout(() => location.reload(), 1400);
     }
     btn.disabled = false;
     xabarnoma(r.err === 'used' ? 'Bepul sinov avval ishlatilgan' : r.err === 'tgonly' ? 'Sinov uchun Telegram bilan kiring' : 'Bo‘lmadi, qayta urinib ko‘ring', 'xato');
   };
-  const kartaOrqali = h('a.ts-karta-yol', { href: kirgan ? '/kabinet/tolovlar?tarif=premium' : kirishUrl('/kabinet/tolovlar?tarif=premium') }, 'Kartaga o‘tkazma bilan to‘lash');
 
-  // --- hero ---
-  const mask = maskot({ kay: 'quvonch', libos: 'toj', o: 150, gapir: true, cls: 'ts-maskot', ayt: true, gaplar: ['Premium — eng qisqa yo‘l!', 'Imtihonga birga tayyorlanamiz 💪', 'Toj sizga ham yarashadi 👑', 'Xatolaringizni eslab qolaman'] });
-  const raqam = (n, nom) => h('div.ts-raqam', h('b', { 'data-son': n }, son(n)), h('span', nom));
+  // --- 1. hero ---
+  const mask = maskot({ kay: 'quvonch', libos: 'toj', o: 168, gapir: true, cls: 'ts-maskot', ayt: true, gaplar: ['Toj sizga ham yarashadi 👑', 'Imtihonga birga tayyorlanamiz 💪', 'Xatolaringizni eslab qolaman'] });
   const hero = h(
     'header.ts-hero',
-    h('div.ts-nur', { 'aria-hidden': 'true' }),
+    h('div.ts-aurora', { 'aria-hidden': 'true' }, h('i'), h('i'), h('i')),
     h(
-      'div.ts-hero__matn',
-      h('span.ts-ust', '👑 Doyse Premium'),
-      h('h1.ts-h1', 'Milliy sertifikatga ', h('em', 'ishonch bilan'), ' tayyorlaning'),
-      h('p.ts-hero__izoh', 'Cheksiz mashq, AI ustoz va xatolaringizni eslab qoladigan takrorlash. Kuniga 15 daqiqa — aynan zaif mavzularingizga.'),
-      kun != null && kun <= 365 && h('div.ts-sanoq', h('b', String(kun)), h('span', 'kun qoldi', h('small', 'Milliy sertifikat imtihonigacha'))),
-      h(
-        'div.ts-hero__amal',
-        premiumda
-          ? h('div.ts-faol', '✓ ', S.vip ? 'VIP' : 'Premium', ' faol', qoldi != null ? ' · ' + qoldi + ' kun qoldi' : '')
-          : sinovBor
-            ? tugma((p.trial || 3) + ' kun bepul sinab ko‘rish', { tur: 'sariq', onclick: sinovOl })
-            : !kirgan
-              ? tugma('Kirish va ' + (p.trial || 3) + ' kun bepul', { tur: 'sariq', href: kirishUrl('/tariflar') })
-              : null,
-        h('a.ts-pastga', { href: '#ts-narx' }, 'Tariflarni ko‘rish ↓'),
-      ),
-      s.n && h('div.ts-raqamlar', raqam(s.n.talaba || 0, 'talaba'), raqam(s.n.javob || 0, 'javob berilgan'), raqam((s.fans || []).length, 'fan')),
+      'div.ts-sahna',
+      h('div.ts-halqa', { 'aria-hidden': 'true' }),
+      mask,
+      h('span.ts-uchar.ts-uchar--1', { 'aria-hidden': 'true' }, '♾️'),
+      h('span.ts-uchar.ts-uchar--2', { 'aria-hidden': 'true' }, '🤖'),
+      h('span.ts-uchar.ts-uchar--3', { 'aria-hidden': 'true' }, '🔥'),
+      h('span.ts-uchar.ts-uchar--4', { 'aria-hidden': 'true' }, '⭐'),
     ),
-    h('div.ts-hero__maskot', mask),
+    h('div.ts-brend', h('span', 'Doyse'), h('b.ts-oltin-matn', 'PREMIUM')),
+    h('p.ts-shior', 'Imtihonga ', h('em', 'tayyor'), ' bo‘l.'),
+    premiumda && h('div.ts-faol', '✓ ', S.vip ? 'VIP' : 'Premium', ' faol', qoldi != null ? ' · ' + qoldi + ' kun' : ''),
+    kun != null && kun <= 365 && h('div.ts-sanoq', h('b', String(kun)), h('span', 'kun qoldi')),
   );
 
-  // --- narx kartalari ---
-  const foyda = L => h('ul.ts-foyda', ...L.map(x => h('li', x)));
-  const T = TARIF_MATN(p);
-  const karta = ({ kod, nom, narxi, birlik, eski, izoh, nishon, L, amal, cls = '' }) =>
-    h(
-      'article.ts-karta' + cls,
-      { 'data-kod': kod },
-      nishon && h('span.ts-nishon', nishon),
-      h('h3.ts-karta__nom', nom),
-      h('div.ts-karta__narx', h('b', narxi ? son(narxi) : '—'), h('span', ' so‘m', h('small', birlik))),
-      eski && h('div.ts-karta__eski', eski),
-      izoh && h('p.ts-karta__izoh', izoh),
-      foyda(L),
-      amal,
-    );
-  const payme = (matn, onclick, tur = 'sariq') => tugma(matn, { tur, keng: true, onclick });
-  const kartalar = h(
-    'section.ts-narxlar#ts-narx',
-    { 'aria-label': 'Tariflar' },
-    h('h2.ts-h2', 'O‘zingizga mosini tanlang'),
-    h('p.ts-h2-izoh', 'Bir marta to‘lov, avtomatik yechib olinmaydi. Payme yoki kartaga o‘tkazma.'),
-    h(
-      'div.ts-kartalar',
-      narx.m > 0 &&
-        karta({
-          kod: 'm',
-          nom: 'Premium · Oylik',
-          narxi: narx.m,
-          birlik: '/ 30 kun',
-          izoh: 'Sinab ko‘rish uchun qulay',
-          L: T[1].L,
-          amal: payme(premiumda && !S.vip ? 'Uzaytirish · Payme' : 'Payme orqali olish', premiumOl('m'), 'oq'),
-        }),
-      narx.q > 0 &&
-        karta({
-          kod: 'q',
-          nom: 'Premium · 3 oylik',
-          narxi: narx.q,
-          birlik: '/ 90 kun',
-          eski: qOy ? 'oyiga atigi ' + SOM(qOy) + (tejash > 0 ? ' · ' + tejash + '% tejaysiz' : '') : null,
-          izoh: 'Imtihongacha butun tayyorgarlik',
-          nishon: '⭐ Eng foydali',
-          cls: '.ts-karta--asosiy',
-          L: [...T[1].L, 'Imtihon mavsumiga yetadi'],
-          amal: payme('Payme orqali olish', premiumOl('q')),
-        }),
-      narx.v > 0 &&
-        karta({
-          kod: 'v',
-          nom: 'VIP',
-          narxi: narx.v,
-          birlik: '/ 30 kun',
-          izoh: 'Natijani jiddiy oshirmoqchilar uchun',
-          nishon: '👑 VIP',
-          cls: '.ts-karta--vip',
-          L: T[2].L,
-          amal: payme(S.vip ? 'VIP ni uzaytirish' : 'VIP olish · Payme', vipOl, 'oltin'),
-        }),
-    ),
-    kartaOrqali,
+  // --- 2. imkoniyat plitkalari ---
+  const plitkalar = h(
+    'section.ts-plitkalar',
+    { 'aria-label': 'Premium imkoniyatlari' },
+    ...PLITKA.map(([e, nom, r], i) => h('div.ts-plitka.ts-plitka--' + r, { style: { '--i': i } }, h('span.ts-plitka__e', { 'aria-hidden': 'true' }, e), h('b', nom))),
   );
 
-  // --- solishtirish ---
-  const belgi = v => (v === true ? h('span.ts-ha', { 'aria-label': 'bor' }, '✓') : v === false ? h('span.ts-yoq', { 'aria-label': 'yo‘q' }, '—') : h('span.ts-matn', v));
-  const jadval = h(
-    'section.ts-solish',
-    h('h2.ts-h2', 'Nima ochiladi?'),
+  // --- 3. tarif tanlagich ---
+  const variant = [
+    narx.m > 0 && { k: 'm', nom: '1 oy', narx: narx.m, oyiga: narx.m },
+    narx.q > 0 && { k: 'q', nom: '3 oy', narx: narx.q, oyiga: Math.round(narx.q / 3), nishon: tejash > 0 ? '−' + tejash + '%' : 'Foydali' },
+    narx.v > 0 && { k: 'v', nom: 'VIP', narx: narx.v, oyiga: narx.v, nishon: '👑' },
+  ].filter(Boolean);
+  let tanlangan = variant.find(v => v.k === (qs.get('tarif') === 'vip' ? 'v' : 'q')) || variant[0];
+
+  const narxEl = h('b.ts-narx__son', '0');
+  const oyigaEl = h('span.ts-narx__oy');
+  const tugmaMatn = h('span');
+  const cta = h('button.ts-cta', { type: 'button', onclick: e => ol(tanlangan.k, e.currentTarget) }, tugmaMatn, h('span.ts-cta__nur', { 'aria-hidden': 'true' }));
+  const vipQism = h('ul.ts-vip-plus', ...VIP_PLUS.map(([e, t]) => h('li', h('span', { 'aria-hidden': 'true' }, e), t)));
+  const pillar = variant.map(v =>
     h(
-      'div.ts-jadval-ramka',
-      h(
-        'table.ts-jadval',
-        h('thead', h('tr', h('th', ''), h('th', 'Bepul'), h('th.ts-ust-p', 'Premium'), h('th.ts-ust-v', 'VIP'))),
-        h('tbody', ...JADVAL.map(([nom, ...v]) => h('tr', h('th', { scope: 'row' }, nom), ...v.map(x => h('td', belgi(x)))))),
-      ),
+      'button.ts-pill',
+      { type: 'button', role: 'radio', 'data-k': v.k, onclick: () => tanla(v) },
+      v.nishon && h('span.ts-pill__nishon', v.nishon),
+      h('b', v.nom),
+      h('small', son(v.narx)),
     ),
   );
-
-  // --- FAQ ---
-  const faq = h('section.ts-faq', h('h2.ts-h2', 'Ko‘p beriladigan savollar'), ...FAQ.map(([q, j]) => h('details.ts-savol', h('summary', q), h('p', j))));
-
-  // --- qo'shimcha: A+ guruhlar va kurslar (avvalgi Tariflar sahifasidan) ---
-  const G = gr?.join?.groups || [];
-  const K = (Array.isArray(ak?.kurslar) ? ak.kurslar : Object.values(ak?.kurslar || {})).filter(k => k && !k.hidden && k.tayyor !== false && k.tayyor !== 0);
-  const qoshimcha = h(
-    'section.ts-qoshimcha',
-    h('h2.ts-h2', 'Yana'),
-    h(
-      'div.ruyxat',
-      G.length
-        ? G.map(g => qator({ url: '/dars/yozilish?g=' + g.id, nom: g.name, izoh: [g.teacher_name, 'A+ guruh darsi'].filter(Boolean).join(' · '), ikonka: 'odamlar' }))
-        : qator({ url: '/dars/yozilish', nom: 'A+ guruh darslari', izoh: 'Ustoz bilan jonli guruh, to‘lov alohida', ikonka: 'odamlar' }),
-      ...(K.length ? K.slice(0, 6).map(k => qator({ url: '/kurslar/' + k.kod, nom: k.nom, izoh: k.davomiylik || 'Kurs', ikonka: 'fanlar' })) : [qator({ url: '/kurslar', nom: 'Barcha kurslar', ikonka: 'fanlar' })]),
-    ),
+  const tanlagich = h(
+    'section.ts-tanla#ts-narx',
+    { 'aria-label': 'Tarifni tanlang' },
+    h('div.ts-pillar', { role: 'radiogroup' }, ...pillar),
+    h('div.ts-narx', narxEl, h('span.ts-narx__som', 'so‘m'), oyigaEl),
+    vipQism,
+    variant.length ? cta : h('p.ts-yoq', 'Tariflar hozircha yopiq'),
+    h('div.ts-kafolat', h('span', '🔒 Payme'), h('span', '⚡ Darhol ochiladi'), h('span', '↺ Avto-yechim yo‘q')),
+    sinovBor && h('button.ts-sinov', { type: 'button', onclick: sinovOl }, '🎁 ', trialKun + ' kun bepul sinash'),
+    !kirgan && h('a.ts-sinov', { href: kirishUrl('/tariflar') }, '🎁 Kirish va ' + trialKun + ' kun bepul'),
+    h('a.ts-karta-yol', { href: kirgan ? '/kabinet/tolovlar?tarif=premium' : kirishUrl('/kabinet/tolovlar?tarif=premium') }, 'Kartaga o‘tkazma bilan'),
   );
-
-  // --- pastdagi yopishqoq panel (telefon) ---
-  const asosiy = narx.q ? { nom: '3 oylik', n: narx.q, k: 'q' } : { nom: 'Oylik', n: narx.m, k: 'm' };
-  const panel =
-    !S.vip && asosiy.n
-      ? h(
-          'div.ts-panel',
-          h('div.ts-panel__matn', h('small', premiumda ? 'Uzaytirish' : 'Premium · ' + asosiy.nom), h('b', SOM(asosiy.n))),
-          tugma(premiumda ? 'Uzaytirish' : 'Olish', { tur: 'sariq', onclick: premiumOl(asosiy.k) }),
-        )
-      : null;
-
-  const node = h('div.sahifa.ts', hero, kartalar, jadval, faq, qoshimcha, panel);
-
-  // panel faqat kartalar ko'rinmay qolganda chiqadi
-  if (panel && 'IntersectionObserver' in window) {
-    const kor = new Map();
-    const ko = new IntersectionObserver(
-      L => {
-        for (const x of L) kor.set(x.target, x.isIntersecting);
-        panel.classList.toggle('ts-panel--ochiq', !kor.get(hero) && !kor.get(kartalar));
-      },
-      { threshold: 0 },
-    );
-    requestAnimationFrame(() => (ko.observe(hero), ko.observe(kartalar)));
+  function tanla(v) {
+    tanlangan = v;
+    for (const b of pillar) b.setAttribute('aria-checked', String(b.dataset.k === v.k));
+    tanlagich.classList.toggle('ts-tanla--vip', v.k === 'v');
+    sana(narxEl, v.narx, 500);
+    oyigaEl.textContent = v.k === 'q' ? 'oyiga ' + son(v.oyiga) : v.k === 'v' ? '30 kun' : '30 kun';
+    const uzayt = (v.k === 'v' && S.vip) || (v.k !== 'v' && premiumda && !S.vip);
+    tugmaMatn.textContent = (uzayt ? 'Uzaytirish' : v.k === 'v' ? 'VIP olish' : 'Premium olish') + ' →';
   }
-  // to'lovdan qaytganda — bayram
+  if (tanlangan) tanla(tanlangan);
+
+  // --- 4. jonli raqamlar ---
+  const r1 = h('b', '0');
+  const r2 = h('b', '0');
+  const raqamlar = s.n?.talaba ? h('section.ts-raqamlar', h('div', r1, h('span', 'talaba')), h('div', r2, h('span', 'javob')), h('div', h('b', String((s.fans || []).length || 29)), h('span', 'fan'))) : null;
+
+  // --- 5. 3 qisqa savol ---
+  const faq = h('section.ts-faq', ...FAQ.map(([q, j]) => h('details.ts-savol', h('summary', q), h('p', j))));
+
+  // --- yopishqoq tugma ---
+  const panel = variant.length && !S.vip ? h('button.ts-panel', { type: 'button', onclick: e => ol(tanlangan.k, e.currentTarget) }, h('span', '👑 ', premiumda ? 'Uzaytirish' : 'Premium olish'), h('b')) : null;
+  const panelYangila = () => panel && (panel.querySelector('b').textContent = son(tanlangan.narx) + ' so‘m');
+  for (const b of pillar) b.addEventListener('click', panelYangila);
+  panelYangila();
+
+  const node = h('div.sahifa.ts', hero, plitkalar, tanlagich, raqamlar, faq, h('a.ts-aplus', { href: '/dars/yozilish' }, '👥 A+ guruh darslari →'), panel);
+
+  if ('IntersectionObserver' in window) {
+    if (panel) {
+      const kor = new Map();
+      const ko = new IntersectionObserver(
+        L => {
+          for (const x of L) kor.set(x.target, x.isIntersecting);
+          panel.classList.toggle('ts-panel--ochiq', !kor.get(hero) && !kor.get(tanlagich));
+        },
+        { threshold: 0 },
+      );
+      requestAnimationFrame(() => (ko.observe(hero), ko.observe(tanlagich)));
+    }
+    if (raqamlar) {
+      const ro = new IntersectionObserver(L => {
+        if (!L.some(x => x.isIntersecting)) return;
+        sana(r1, s.n.talaba, 1400);
+        sana(r2, s.n.javob || 0, 1400);
+        ro.disconnect();
+      });
+      requestAnimationFrame(() => ro.observe(raqamlar));
+    }
+  } else if (raqamlar) {
+    r1.textContent = son(s.n.talaba);
+    r2.textContent = son(s.n.javob || 0);
+  }
   if (qs.get('paid')) setTimeout(() => konfetti(mask), 400);
-  // kartalar silliq chiqishi
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const ch = new IntersectionObserver(L => L.forEach(x => x.isIntersecting && (x.target.classList.add('ts-korindi'), ch.unobserve(x.target))), { threshold: 0.15 });
-    requestAnimationFrame(() => node.querySelectorAll('.ts-karta, .ts-solish, .ts-faq').forEach(e => (e.classList.add('ts-yashir'), ch.observe(e))));
-  }
   return { title: 'Premium va VIP', node };
 }
