@@ -10,6 +10,7 @@ import { kodForma } from './kod.js';
 import { qrTugma } from '../core/qr.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
+import { komp, fanMuqova, darsTur, GURUH_RANG } from '../ui/komp.js';
 import './dars.css';
 
 
@@ -112,11 +113,30 @@ export default async function dars({ p, query }) {
   forma.insertBefore(h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)), forma.querySelector('button[type=submit]'));
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
+  // 17A (komp-vau): kompyuterda har guruh o'z rangida va a'zolar soni bilan
+  const K = komp();
+  const gR = i => (K ? GURUH_RANG[i % GURUH_RANG.length] : null);
+  const aSoni = g => Number(g?.members ?? g?.n ?? g?.soni ?? g?.count) || null;
   const guruhlarim = [
-    ...(aplus?.student?.group?.name ? [qator({ url: '/dars/guruh', nom: aplus.student.group.name, izoh: 'A+ Huquq · o‘quvchi', ikonka: 'odamlar', rang: '#0E7C66' })] : []),
+    ...(aplus?.student?.group?.name ? [qator({ url: '/dars/guruh', nom: aplus.student.group.name, izoh: 'A+ Huquq · o‘quvchi', ikonka: 'odamlar', rang: '#0E7C66', soni: K ? aSoni(aplus.student.group) : null })] : []),
     ...sinflar.map(c => qator({ url: '/dars', nom: c.nom, izoh: [c.ustoz, 'o‘quvchi'].filter(Boolean).join(' · '), ikonka: 'odamlar' })),
-    ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · ustoz', ikonka: 'ustoz', rang: '#0E7C66' })),
-  ];
+    ...ustozG.map(g => qator({ url: '/ustoz/aplus/' + g.id, nom: g.name, izoh: 'A+ Huquq · ustoz', ikonka: 'ustoz', rang: '#0E7C66', soni: K ? aSoni(g) : null })),
+  ].map((el, i) => {
+    const r = gR(i);
+    if (r) {
+      el.classList.add('kv-guruh');
+      el.style.setProperty('--gr', r);
+      el.querySelector('.qator__ikon')?.style.setProperty('--r', r);
+    }
+    return el;
+  });
+  // 16A (komp-vau): kompyuterda Darslarim — fan rangidagi muqovali grid
+  const dlKarta = l =>
+    h(
+      'div.kv-dl',
+      h('a.kv-dl__bosh', { href: '/studiya/dars/' + l.id }, fanMuqova((l.set || l.fk || '').split('-')[0], darsTur(l)), h('strong', l.nm), h('small', [l.fanN, (l.sg || []).length + ' qadam'].filter(Boolean).join(' · '))),
+      tugma('Doskada boshlash', { kichik: true, ikonka: 'oyna', href: '/studiya/dars/' + l.id + '/efir' }),
+    );
 
   // ustoz bloklari (avvalgi «Ustoz sahifasi»)
   const ustozQism = kirganmi() && ustozmi ? [
@@ -125,7 +145,9 @@ export default async function dars({ p, query }) {
         'Darslarim',
         { id: 'd-dl', barchasi: '/studiya?t=ishlar' },
         darslarim.length
-          ? h('div.ruyxat', ...darslarim.slice(0, 6).map(l => h('div.qator.dl-qator', h('span.qator__matn', h('strong', l.nm), h('small', [l.fanN, (l.sg || []).length + ' qadam'].filter(Boolean).join(' · '))), tugma('Doskada boshlash', { kichik: true, ikonka: 'oyna', href: '/studiya/dars/' + l.id + '/efir' }))))
+          ? K
+            ? h('div.kv-dl-grid', ...darslarim.slice(0, 6).map(dlKarta))
+            : h('div.ruyxat', ...darslarim.slice(0, 6).map(l => h('div.qator.dl-qator', h('span.qator__matn', h('strong', l.nm), h('small', [l.fanN, (l.sg || []).length + ' qadam'].filter(Boolean).join(' · '))), tugma('Doskada boshlash', { kichik: true, ikonka: 'oyna', href: '/studiya/dars/' + l.id + '/efir' }))))
           : bosh({ ikonka: 'studiya', nom: 'Hali dars yo‘q', amal: tugma('Dars yaratish', { href: '/studiya' }) }),
       ),
     ] : [];

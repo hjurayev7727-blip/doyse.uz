@@ -15,6 +15,7 @@ import { transportOyna } from '../ui/transport.js';
 import { maskot } from '../ui/maskot.js';
 import { petLibos } from '../ui/pet.js';
 import { coinYangila, tangaBelgi, harflar } from '../ui/qobiq.js';
+import { komp } from '../ui/komp.js';
 
 export const BOLIM = [
   { id: '', nom: 'Hamyon', ikon: 'hamyon', izoh: 'Balans, tarix va bepul topish' },
@@ -123,7 +124,8 @@ export default async function coin({ p = {} }) {
   else if (location.hash === '#tarix') setTimeout(() => document.getElementById('tarix')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
   return {
     title: 'Hamyon — Doyse coin',
-    node: h('div.sahifa.coin-bitta', sarlavha({ yol, nom: 'Hamyon' }), hero, ...bloklar),
+    // 19.12 (karta 2A, 12A): kompyuterda balans — to'q ko'k bank kartasi, hero banner ichida
+    node: komp() ? h('div.sahifa.coin-bitta', sarlavha({ yol, nom: 'Hamyon', ichi: hero }), ...bloklar) : h('div.sahifa.coin-bitta', sarlavha({ yol, nom: 'Hamyon' }), hero, ...bloklar),
   };
 }
 
@@ -136,6 +138,11 @@ function poygaQisqa(s) {
   return h('a.coin-hero__poyga', { href: '/coin/sovgalar' }, ikon('kubok', { o: 16 }), s.place ? `${s.name}: ${s.place}-o‘rin · ${son(s.mine)} coin topdingiz` : `${s.name} — poygaga qo‘shiling`);
 }
 
+const UYUM = [1, 3, 6, 10];
+const uyum = (i, n) => {
+  const k = UYUM[Math.min(UYUM.length - 1, Math.round((i / Math.max(1, n - 1)) * (UYUM.length - 1)))];
+  return h('span.paket__uyum', { dataset: { k: String(k) }, 'aria-hidden': 'true' }, k >= 10 ? h('span.paket__sandiq', '🎁') : null, ...Array.from({ length: k >= 10 ? 6 : k }, (_, j) => h('span', { style: { '--j': String(j) } }, tangaBelgi(k === 1 ? 52 : 38))));
+};
 const narx = (n, birlik = 'coin') => h('span.narx', birlik === 'coin' ? tangaBelgi(16) : null, h('strong', son(n)), birlik === 'coin' ? '' : " so'm");
 const belgi = ic => h('span.coin-ik', /^\p{Extended_Pictographic}|\p{Emoji_Presentation}/u.test(ic || '') ? ic : tangaBelgi(26));
 
@@ -264,12 +271,13 @@ const QISM = {
       izoh,
       h(
         'div.paketlar',
-        ...P.map(p =>
+        ...P.map((p, i) =>
           h(
             'button.paket',
             { type: 'button', class: p.k === '5k' ? 'paket--tavsiya' : '', onclick: e => ol(p.k, e) },
             p.b && h('em.paket__bonus', '+' + p.b + '%'),
-            h('span.paket__tanga', tangaBelgi(36)),
+            // 19.12 (karta 13A): kompyuterda tanga uyumi o'sib boradi — 1 tanga, uyum, xalta, sandiq
+            komp() ? uyum(i, P.length) : h('span.paket__tanga', tangaBelgi(36)),
             h('strong', son(p.n) + ' coin'),
             h('span.kichik', son(p.p) + " so'm"),
             p.k === '5k' && h('span.paket__teg', 'Ko‘p olinadi'),
@@ -405,7 +413,8 @@ const QISM = {
         ...L.map(x =>
           h(
             'div.qator.shop-q',
-            { class: ega.has(x.id) ? 'shop-q--bor' : '' },
+            // 19.12 (karta 11A): noyoblik ramkasi kompyuterda grid kartada (shop-q--r-*)
+            { class: [ega.has(x.id) ? 'shop-q--bor' : '', 'shop-q--r-' + (x.tur === 'sovga' ? 's' : x.r || 'o')].filter(Boolean).join(' ') },
             x.tur === 'sovga' ? h('span.coin-ik', ikon('kubok', { o: 24 })) : belgi(x.ic),
             h(
               'span.qator__matn',

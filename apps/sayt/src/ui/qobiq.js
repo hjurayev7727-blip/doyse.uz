@@ -107,8 +107,28 @@ export function qobiqYasash(ildiz) {
   // P27 (12.12): suzuvchi «Murojaat» tugmasi yo'q — Murojaat va AI ustoz Chat ichida
   // Footer: bitta qator (Sultan 16.12: "hamma saytda 1 qator")
   const fa = (href, t) => h('a', href.startsWith('http') ? { href, target: '_blank', rel: 'noopener' } : { href }, t);
+  // 26A (komp-vau, 19.12): kompyuterda katta to'q futer — logo, bo'limlar, Telegram, mini app QR va Doysecha. Pastki qator saqlanadi.
+  const qr = h('span.futer__qr', { 'aria-hidden': 'true' });
+  const ust = (nom, ...a) => h('div.futer__ustun', h('strong', nom), ...a);
+  const katta = h(
+    'div.futer__katta',
+    h('div.futer__brend', h('a.logo.futer__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(36), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))), h('p', 'Huquqshunos talabalar uchun: testlar, kazuslar, o‘yinlar va sertifikatga tayyorlov.'), h('img.futer__doysecha', { src: '/rasm/kampus/doysecha.webp', alt: '', loading: 'lazy', decoding: 'async' })),
+    ust('O‘qish', fa('/fanlar', 'Fanlar'), fa('/sertifikat', 'Sertifikat'), fa('/kazus', 'Kazuslar'), fa('/kurslar', 'Kurslar'), fa('/oyinlar', 'O‘yinlar')),
+    ust('Ustoz va guruh', fa('/studiya', 'Studio'), fa('/dars', 'Dars'), fa('/chempionat', 'Chempionat'), fa('/chat', 'Chat')),
+    ust('Doyse', fa('/tariflar', 'Tariflar'), fa('/shartlar', 'Oferta'), fa('/maxfiylik', 'Maxfiylik'), fa('/chat/yordam', 'Murojaat')),
+    h('div.futer__ustun.futer__tg', h('strong', 'Telefonda'), h('a.futer__tg-b', { href: 'https://t.me/doyse_uz_bot', target: '_blank', rel: 'noopener' }, ikon('telegram', { o: 18 }), 'Telegram bot'), qr, h('small', 'Skanerlang — mini app ochiladi')),
+  );
+  if (typeof IntersectionObserver !== 'undefined') {
+    const io = new IntersectionObserver(e => {
+      if (!e[0].isIntersecting) return;
+      io.disconnect();
+      import('uqr').then(u => (qr.innerHTML = u.renderSVG('https://t.me/doyse_uz_bot', { border: 1 }))).catch(() => {});
+    });
+    io.observe(qr);
+  }
   const footer = h(
     'footer.futer',
+    katta,
     h('nav.futer__ichi', { 'aria-label': 'Sayt ostki menyusi' }, h('span', '© ' + new Date().getFullYear() + ' Doyse'), fa('/tariflar', 'Tariflar'), fa('/shartlar', 'Oferta'), fa('/maxfiylik', 'Maxfiylik'), fa('/chat/yordam', 'Murojaat'), fa('https://t.me/doyse_uz_bot', 'Telegram')),
   );
   mount(ildiz, panel, yuqori, h('div.sahna', asosiy, footer), tablar);

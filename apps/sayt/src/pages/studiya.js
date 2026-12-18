@@ -18,6 +18,7 @@ import { ishlarim } from './studiya-ish.js';
 import { belgilar } from './toplam.js';
 import { yozibAlmash } from '../ui/yozib.js';
 import './studiya-sehr.css';
+import { komp } from '../ui/komp.js';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '3 qadam: mavzu, savollar, o‘yin uslubi', rasm: '/rasm/oyin/byuro.webp' },
@@ -247,13 +248,16 @@ function yangiDars(F, format, fanId, boshMavzu = {}) {
     saqla();
     chizOyin();
   };
+  // 22A (komp-vau): kompyuterda Ma'ruza/Seminar — rasmli katta kartalar
+  const KOMP = komp();
+  const TUR_RASM = { maruza: ['/rasm/kampus/auditoriya.webp', 'Slaydlar doskada, ichida savollar'], seminar: ['/rasm/kampus/kutubxona.webp', 'Savol-javob, o‘yin va kazus'] };
   const TURLAR2 = [
     ['maruza', 'Ma’ruza'],
     ['seminar', 'Seminar'],
   ];
   const qolip = h(
     'div.kon-turlar',
-    h('div.kon-tur-q', ...TURLAR2.map(([tur, nom]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, h('strong', nom)); turBtn.push(b); return b; })),
+    h('div.kon-tur-q', { class: KOMP ? 'kv-tur-q' : '' }, ...TURLAR2.map(([tur, nom]) => { const b = h('button.kon-tur', { type: 'button', dataset: { tur }, 'aria-pressed': String(st.tur === tur), onclick: () => ((st.tur = tur), qolipQoy()) }, KOMP && h('img.kv-tur__rasm', { src: TUR_RASM[tur][0], alt: '', loading: 'lazy', decoding: 'async' }), h('strong', nom), KOMP && h('small.kv-tur__izoh', TUR_RASM[tur][1])); turBtn.push(b); return b; })),
   );
 
   /* savollar manbasi — bir qatorli almashtirgich (24A) */
@@ -416,7 +420,21 @@ function yangiDars(F, format, fanId, boshMavzu = {}) {
     const k = konNom(st.oyin[0]);
     mount(doska, h('div.st-doska__bosh', h('strong', set ? nomi(set) : 'Dars mavzusi'), h('span', k?.nom || '')), h('p.st-doska__q', x?.q || 'Birinchi savol shu yerda chiqadi'), h('div.st-doska__v', ...(x?.o || ['', '', '', '']).slice(0, 4).map(v => h('span', v))));
     doska.style.setProperty('--fr', k ? `url(/rasm/oyin/${k.rasm}.webp)` : 'none');
+    if (KOMP) jonliYangila(set);
   };
+  /* 21A (komp-vau): kompyuterda o'ngda jonli ko'rinish — doska + tanlanganlar xulosasi */
+  const jonliR = h('ul.kon-jonli__r');
+  const jonli = KOMP ? h('aside.kon-jonli', { 'aria-label': 'Jonli ko‘rinish' }, h('div.kon-jonli__bosh', h('span.kon-jonli__nuqta'), h('strong', 'Jonli ko‘rinish'), h('small', 'Doskada shunday chiqadi')), doska, jonliR) : null;
+  function jonliYangila(set) {
+    const qator2 = (n, ...q) => h('li', h('span', n), h('b', ...q));
+    mount(
+      jonliR,
+      qator2('Tur', st.tur === 'seminar' ? 'Seminar' : 'Ma’ruza'),
+      qator2('Mavzu', st.sets.length > 1 ? st.sets.length + ' ta mavzu' : set ? nomi(set) : '—'),
+      qator2('Savollar', st.manba === 'ai' ? 'AI tuzadi' : st.manba === 'oz' ? 'O‘zim yozaman' : 'Bazadan'),
+      h('li.kon-jonli__oyin', h('span', 'Bosqichlar'), h('span.kon-jonli__chip', ...st.oyin.slice(0, 8).map((k, i) => { const x = konNom(k); return x ? h('i', h('img', { src: '/rasm/oyin/' + x.rasm + '.webp', alt: '', loading: 'lazy' }), i + 1 + '. ' + x.nom) : null; }))),
+    );
+  }
 
   const yubor = boshla => {
     const set = birinchi();
@@ -443,6 +461,7 @@ function yangiDars(F, format, fanId, boshMavzu = {}) {
     'form.g-forma.kon.kon--bir',
     { onsubmit: e => (e.preventDefault(), yubor(true)) },
     h('div.kon-chap', qolip, h('div.kon-mavzu', m.node), h('div.kon-mv', h('label.kon-mv__fan', h('span', 'Yoki fandan ptichka bilan belgilang (bir nechta mavzu mumkin)'), fanTanla), mvRuyxat, mvChip), manba, svJoy, ozJoy, aiJoy, xabar),
+    jonli,
     h('div.kon-pastki', h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => yubor(false) }, 'Faqat saqlash'), h('button.btn.btn--sariq.g-tugma', { type: 'submit' }, ikon('oyinlar', { o: 18 }), h('span', 'Yaratish va boshlash'))),
   );
   if (!st.tur) st.tur = 'maruza';

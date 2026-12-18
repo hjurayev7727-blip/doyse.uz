@@ -7,6 +7,7 @@ import { S, kirganmi, ochiq as tarifOchiq } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, ishonch } from '../ui/ishonch.js';
+import { komp, fanHue } from '../ui/komp.js';
 
 const YOL = [{ nom: 'Fanlar', url: '/fanlar' }];
 let KESH = null;
@@ -24,7 +25,45 @@ export default async function kazus({ p }) {
   return sahifa(K);
 }
 
+/** 18A (komp-vau): qiyinlik — matn hajmi bo'yicha kazuslar orasida 1–3 daraja. */
+const hajm = K => sozlar([...K.sec.map(s => s.t), ...K.deep.map(([, m]) => m)].join(' '));
+const yechilgan = id => {
+  const d = lsOl('dy_yz_' + id);
+  return !!(d && Object.values(d.a || {}).some(v => String(v).trim().length > 20));
+};
+function kompKarta(K, daraja) {
+  const QN = ['', 'Oson', 'O‘rta', 'Qiyin'];
+  return h(
+    'a.kv-kz',
+    { href: '/kazus/' + K.id, style: { '--h': String(fanHue(K.fan)) } },
+    h('span.kv-kz__bosh', h('span.kv-kz__fan', K.fanN), yechilgan(K.id) ? h('span.kv-kz__yech', ikon('tasdiq', { o: 14 }), 'Yechilgan') : null),
+    h('strong.kv-kz__nom', K.title),
+    h('span.kv-kz__mavzu', K.mavzu),
+    h(
+      'span.kv-kz__pastki',
+      h('span.kv-kz__qiyin', { title: 'Qiyinlik: ' + QN[daraja], dataset: { d: String(daraja) } }, h('i'), h('i'), h('i'), h('em', QN[daraja])),
+      h('span', ikon('soat', { o: 14 }), K.min + ' daqiqa'),
+    ),
+  );
+}
+
 function royxat(L) {
+  if (komp()) {
+    const H = L.map(hajm).sort((a, b) => a - b);
+    const daraja = K => {
+      const x = hajm(K);
+      return x <= H[Math.floor(H.length / 3)] ? 1 : x <= H[Math.floor((H.length * 2) / 3)] ? 2 : 3;
+    };
+    return {
+      title: 'Kazuslar',
+      node: h(
+        'div.sahifa',
+        sarlavha({ yol: YOL, nom: 'Kazuslar', izoh: 'Real holat va aniq qoida: fakt, masala, yechim. Har birida seminar savollari va yozma javob.' }),
+        h('div.kv-kz-grid', ...L.map(K => kompKarta(K, daraja(K)))),
+        h('p.kz-izoh', L.length + ' ta kazus, har fandan.'),
+      ),
+    };
+  }
   return {
     title: 'Kazuslar',
     node: h(
@@ -41,7 +80,7 @@ function sahifa(K) {
   const alt = {};
   const oqildi = {};
   const savol = {};
-  const ildiz = h('div.sahifa.kz');
+  const ildiz = h('div.sahifa.kz', { class: komp() ? 'kv-papka' : '', style: { '--h': String(fanHue(K.fan)) }, dataset: { ish: K.id.toUpperCase() } });
   const tanaQ = h('div.kz-tana');
   const tablar = h('div.ichki-tab', { role: 'tablist', 'aria-label': 'O‘qish chuqurligi' });
   const op = () => ochiq.has(K.id);
@@ -112,8 +151,38 @@ function sahifa(K) {
       ),
     ];
   };
-  const seminar = () =>
+  // 19A (komp-vau): Faktlardagi vaqtlar — voqealar vaqt chizig'i (kamida 2 ta vaqt bo'lsa)
+  const vaqtChiziq = () => {
+    const t = K.sec[0]?.t || '';
+    const M = [...t.matchAll(/\b(\d{1,2}:\d{2}(?::\d{2})?)\b/g)];
+    if (M.length < 2) return null;
+    const V = M.map((m, i) => {
+      let g = t.slice(m.index + m[0].length, M[i + 1]?.index ?? t.length).replace(/^\s*(da|dan|gacha)\b[\s,]*/, '');
+      const oxir = g.search(/[a-zʻ’‘'ʼ]{3,}\.(\s|$)/);
+      if (oxir >= 0) g = g.slice(0, g.indexOf('.', oxir) + 1);
+      return [m[0], g.trim().replace(/[.,;]$/, '')];
+    });
+    return h('section.kv-vaqt', h('h2.kv-vaqt__s', ikon('soat', { o: 16 }), 'Voqealar vaqti'), h('ol', ...V.map(([v, g]) => h('li', h('b', v), h('span', g)))));
+  };
+  // 20A (komp-vau): kompyuterda seminar savollari aylanuvchi kartalar
+  const flip = () =>
     h(
+      'section.karta.kz-seminar.kv-flip-q',
+      h('h2.h3', 'Seminarga tayyorlaning'),
+      h('p.kz-izoh', 'Ustoz so‘raydigan 3 savol. Avval o‘ylang, keyin kartani bosib javobni ko‘ring.'),
+      h(
+        'div.kv-flip-grid',
+        K.cold.map(([q, a], i) =>
+          h(
+            'button.kv-flip',
+            { type: 'button', class: savol[i] ? 'ochiq' : '', 'aria-pressed': String(!!savol[i]), onclick: e => ((savol[i] = !savol[i]), e.currentTarget.classList.toggle('ochiq', !!savol[i]), e.currentTarget.setAttribute('aria-pressed', String(!!savol[i]))) },
+            h('span.kv-flip__ich', h('span.kv-flip__old', h('em', i + 1 + '-savol'), h('span', q), h('small', 'Bosing — javob')), h('span.kv-flip__orqa', h('em', 'Javob'), h('span', a))),
+          ),
+        ),
+      ),
+    );
+  const seminar = () =>
+    komp() ? flip() : h(
       'section.karta.kz-seminar',
       h('h2.h3', 'Seminarga tayyorlaning'),
       h('p.kz-izoh', 'Ustoz so‘raydigan 3 savol. Avval o‘zingiz javob bering, keyin oching.'),
@@ -125,7 +194,7 @@ function sahifa(K) {
 
   function chiz() {
     chizTab();
-    mount(tanaQ, d === 'q' ? [qisqa(), ochTugma()] : d === 'n' ? [qisqa(), ochTugma(), ...oddiy()] : chuqur(), seminar());
+    mount(tanaQ, d === 'q' ? [qisqa(), ochTugma()] : d === 'n' ? [qisqa(), komp() ? vaqtChiziq() : null, ochTugma(), ...oddiy()] : chuqur(), seminar());
   }
 
   mount(
