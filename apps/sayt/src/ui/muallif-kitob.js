@@ -37,7 +37,7 @@ const kitob = k =>
   h(
     'article.mk-k',
     h('a.mk-k__muq', { href: '/kitob/' + k.id, 'aria-label': k.nom + ' — o‘qib ko‘rish' }, h('img', { src: k.muqova, alt: '', decoding: 'async', width: 150, height: 212 })),
-    h('strong.mk-k__nom', k.nom),
+    h('strong.mk-k__nom', ...(([a, b]) => (b ? [a, h('span.mk-k__qism', b)] : [a]))(k.nom.split(' · '))),
     h('small.mk-k__iz', k.izoh),
     h(
       'div.mk-k__amal',

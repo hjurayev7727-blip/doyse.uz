@@ -108,3 +108,37 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* 18.12 (Sultan): to'q ko'k og'ir — oq karta; nom va qism alohida qatorda, markazda */
+.mk-k {
+  background: #fff;
+  color: #0f172a;
+  border: 1px solid #e3e8ef;
+  box-shadow: 0 8px 22px -16px rgb(15 23 42 / 0.35);
+  align-items: center;
+}
+.mk-k__muq {
+  background: #f1f4f8;
+}
+.mk-k__nom,
+.mk-k__iz {
+  text-align: center;
+}
+.mk-k__nom {
+  display: grid;
+  gap: 2px;
+}
+.mk-k__qism {
+  font-size: 14px;
+  color: #8a6a00;
+}
+.mk-k__iz {
+  color: var(--matn-3, #64748b);
+}
+.mk-b {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+.mk-b b {
+  color: #0f172a;
+}
