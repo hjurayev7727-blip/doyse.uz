@@ -178,8 +178,8 @@ ok(c['subscription_data[metadata][pk]'] === A.pk && c['metadata[tarif]'] === 'pr
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'y' });
 ok(
   calls.at(-1).q['line_items[0][price_data][recurring][interval]'] === 'year' &&
-    calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '9900000',
-  'yillik 99 000',
+    calls.at(-1).q['line_items[0][price_data][unit_amount]'] === '8990000',
+  'yillik 89 900',
   calls.at(-1).q,
 );
 r = await pub('stripe.new', { stok: A.stok, tarif: 'premium', plan: 'q' });
