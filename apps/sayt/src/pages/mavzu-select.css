@@ -9,3 +9,5 @@
 .mq--soni .mq__ruyxat li { grid-template-columns: 1fr auto; align-items: center; gap: 10px; }
 .mq--soni .mq__ruyxat small { white-space: nowrap; font-weight: 700; color: #a07800; }
 .mq--soni .mq__fan { display: none; }
+/* 18.12: «Aralash: butun fandan» — ro'yxat boshida ajralib turadi */
+.mq__aralash { font-weight: 700; background: var(--sariq-och, #FFF6D6); }
