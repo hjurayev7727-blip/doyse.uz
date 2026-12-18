@@ -20,8 +20,8 @@ const TUR_NOM = { y1: 'Bir javobli', y2: 'Murakkab', o: 'Ochiq javob' }; // faqa
 const XATO = {
   kam: "Bu bo'limda savollar hali yetarli emas. Boshqa qonunni tanlang.",
   qonun: 'Bunday qonun topilmadi.',
-  soon: 'Chempionat hali boshlanmadi. Yakshanba 21:00 da ochiladi.',
-  closed: 'Chempionat yakunlangan. Natijalarni Sertifikat bo‘limida ko‘ring.',
+  soon: 'Chempionat hali boshlanmadi. Yakshanba 20:00 da ochiladi.',
+  closed: 'Chempionat yakunlangan. Natijalarni /chempionat sahifasida ko‘ring.',
   done: 'Siz bu chempionatda qatnashib bo‘lgansiz. Har kishiga bitta urinish.',
   id: 'Bu test topilmadi. Yangisini boshlang.',
 };
@@ -330,7 +330,7 @@ function natijaEkran(t, A, r, tur) {
         r.kech ? h('p.imt-ogoh', 'Javoblar vaqt tugagandan keyin yuborildi.') : null,
         turlar.length > 1 && h('ul.imt-ball__tur', turlar.map(([k, v]) => h('li', h('span', TUR_NOM[k] || k), h('strong', v.togri + ' / ' + v.jami)))),
         (r.xp || r.coin) && h('p.imt-ball__mukofot', ikon('yulduz', { o: 16 }), '+' + son(r.xp) + ' XP · +' + son(r.coin) + ' coin'),
-        h('div.imt-ball__amal', xatoBor && tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', ikonka: 'strelka' }), qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), tur: xatoBor ? 'oq' : 'sariq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tur === 'sinov' ? tugma('Boshqa variant', { href: '/sertifikat/sinov', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
+        h('div.imt-ball__amal', xatoBor && tugma('Xatolar ustida ishlash', { href: fan ? '/mashq/xatolar' : '/sertifikat/aqlli', ikonka: 'strelka' }), qayta && tugma('Qayta topshirish', { onclick: () => bor(qayta, { qayta: true }), tur: xatoBor ? 'oq' : 'sariq' }), fan ? tugma('Fanlarga qaytish', { href: '/fanlar', tur: 'oq' }) : tur === 'sinov' ? tugma('Boshqa variant', { href: '/sertifikat/sinov', tur: 'oq' }) : tur === 'chempionat' ? tugma('Chempionat sahifasi', { href: '/chempionat', tur: 'oq' }) : tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
       ),
     ),
     zaif,
