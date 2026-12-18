@@ -7,10 +7,20 @@ import { tugma, kirganda, xabarnoma } from './komponent.js';
 import { ikon } from './ikon.js';
 
 /** Doyse'ning o'z kontenti muallifi (egasining matni — o'zgartirilmaydi). */
-export const DOYSE_MUALLIF = 'Huquq Juraev';
+// 18.12 (Sultan): «Tuzgan: Sulton Juraev», bosilsa Telegram kanali
+export const DOYSE_MUALLIF = 'Sulton Juraev';
+const MUALLIF_KANAL = 'https://t.me/huquq_juraev';
 
 /** «Tuzgan: … · Tekshirgan: …». Nom berilmasa qator chiqmaydi: ustoz darsida ustozning ismi noma'lum bo'lsa, boshqa odam nomi yozilmasin. */
-export const muallif = ({ tuzgan, tekshirgan } = {}) => (tuzgan ? h('p.ish-muallif', 'Tuzgan: ' + tuzgan + (tekshirgan ? ' · Tekshirgan: ' + tekshirgan : '')) : null);
+export const muallif = ({ tuzgan, tekshirgan } = {}) =>
+  tuzgan
+    ? h(
+        'p.ish-muallif',
+        'Tuzgan: ',
+        tuzgan === DOYSE_MUALLIF ? h('a.ish-muallif__kanal', { href: MUALLIF_KANAL, target: '_blank', rel: 'noopener' }, tuzgan) : tuzgan,
+        tekshirgan ? ' · Tekshirgan: ' + tekshirgan : '',
+      )
+    : null;
 
 /** Mavzu bog'lanishi (P6, server: mavzu.bog): «Darslikda: 3-bob», «Moddalar: JK 14, 15». Ma'lumot bo'lmagan qator chiqmaydi. */
 export function mavzuManba({ bob, moddalar = [] } = {}) {

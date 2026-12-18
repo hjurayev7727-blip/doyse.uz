@@ -302,3 +302,376 @@
   justify-content: space-between;
   gap: 12px;
 }
+
+/* 18.12 (Sultan: «fanni ochsa ham oddiy bo'lmasin») — hero, o'yin xaritasi, o'yinlar qatori */
+.fan-v {
+  display: grid;
+  gap: 28px;
+}
+.fh {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  min-height: 300px;
+  display: grid;
+  align-items: end;
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 18px 40px -18px rgb(15 23 42 / 0.55);
+}
+.fh__rasm {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fh::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(15 23 42 / 0) 20%, rgb(15 23 42 / 0.6) 55%, #0f172a 100%);
+}
+.fh__ich {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+.fh__chip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.fh__chip span {
+  padding: 5px 12px;
+  border-radius: 99px;
+  background: rgb(255 255 255 / 0.16);
+  backdrop-filter: blur(8px);
+  font: 600 13px/1.2 var(--f-matn);
+}
+.fh__chip .fh__tez {
+  background: #d6283a;
+}
+.fh__nom {
+  margin: 0;
+  font: 800 clamp(28px, 5vw, 44px) / 1.08 var(--f-sarlavha);
+  color: #fff;
+  text-wrap: balance;
+}
+.fh__past {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.fh__tugma {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 99px;
+  background: #ffc800;
+  color: #0f172a;
+  font: 800 17px/1 var(--f-sarlavha);
+  text-decoration: none;
+  box-shadow: 0 6px 0 #c99d00;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.fh__tugma small {
+  font: 600 13px/1 var(--f-matn);
+  opacity: 0.7;
+}
+.fh__tugma:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #c99d00;
+}
+.fh__foiz {
+  display: inline-grid;
+  grid-template-columns: 52px auto;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  align-items: center;
+}
+.fh__halqa {
+  grid-row: span 2;
+  width: 52px;
+  height: 52px;
+}
+.fh__halqa svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.fh__iz {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.2);
+  stroke-width: 9;
+}
+.fh__yoy {
+  fill: none;
+  stroke: #ffc800;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+.fh__foiz b {
+  font: 800 22px/1 var(--f-sarlavha);
+}
+.fh__foiz small {
+  font-size: 12px;
+  opacity: 0.75;
+}
+@media (min-width: 900px) {
+  .fh {
+    min-height: 380px;
+  }
+  .fh__ich {
+    padding: 40px;
+  }
+}
+
+/* O'yin xaritasi */
+.xr {
+  position: relative;
+  list-style: none;
+  margin: 36px auto 0;
+  padding: 0;
+  width: 100%;
+  max-width: 560px;
+}
+.xr__yol {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.xr__yol svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.xr__iz,
+.xr__otgan {
+  fill: none;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.xr__iz {
+  stroke: #e2e8f0;
+  stroke-width: 14;
+  stroke-dasharray: 2 22;
+}
+.xr__otgan {
+  stroke: #ffc800;
+  stroke-width: 14;
+}
+.xr__bekat {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.xr__bekat > * {
+  position: absolute;
+}
+.xr__tugun {
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+  flex: none;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 800 24px/1 var(--f-sarlavha);
+  text-decoration: none;
+  background: #fff;
+  color: #0f172a;
+  border: 3px solid #e2e8f0;
+  box-shadow: 0 6px 0 #e2e8f0;
+  transition: transform 0.15s;
+}
+.xr__tugun:active {
+  transform: translate(-50%, calc(-50% + 4px));
+}
+.xr__bekat--tayyor .xr__tugun {
+  background: #0f172a;
+  color: #ffc800;
+  border-color: #0f172a;
+  box-shadow: 0 6px 0 #000;
+}
+.xr__bekat--joriy .xr__tugun {
+  width: 84px;
+  height: 84px;
+  background: #ffc800;
+  border-color: #fff;
+  box-shadow: 0 7px 0 #c99d00, 0 0 0 8px rgb(255 200 0 / 0.25);
+  animation: xr-puls 1.8s ease-in-out infinite;
+}
+@keyframes xr-puls {
+  50% {
+    box-shadow: 0 7px 0 #c99d00, 0 0 0 16px rgb(255 200 0 / 0);
+  }
+}
+.xr__bayroq {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: #d6283a;
+  color: #fff;
+  font: 700 12px/1 var(--f-matn);
+}
+.xr__bayroq::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border: 6px solid transparent;
+  border-top-color: #d6283a;
+}
+.xr__nom {
+  top: 0;
+  left: 50px;
+  transform: translateY(-50%);
+  width: min(170px, 38vw);
+  display: grid;
+  gap: 2px;
+  font: 700 14px/1.25 var(--f-matn);
+  color: var(--matn);
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.xr__bekat--chap .xr__nom {
+  left: auto;
+  right: 50px;
+  text-align: right;
+}
+.xr__bekat--joriy .xr__nom {
+  left: 58px;
+}
+.xr__bekat--joriy.xr__bekat--chap .xr__nom {
+  left: auto;
+  right: 58px;
+}
+.fh__ulash,
+.qs .fh__ulash {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+}
+.xr__nom small {
+  display: block;
+  color: var(--matn-2);
+  font-weight: 600;
+  font-size: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .xr__bekat--joriy .xr__tugun {
+    animation: none;
+  }
+}
+
+/* O'ynab o'rgan */
+.fh-oyin {
+  display: grid;
+  gap: 14px;
+}
+.fh-oyin__sar {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  font: 800 24px/1.1 var(--f-sarlavha);
+}
+.fh-oyin__sar small {
+  font: 600 14px/1 var(--f-matn);
+  color: var(--matn-2);
+}
+.fh-oyin__qator {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 168px;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  scrollbar-width: none;
+}
+.fh-oyin__k {
+  scroll-snap-align: start;
+  display: grid;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--yuza, #fff);
+  box-shadow: var(--soya);
+  color: var(--matn);
+  text-decoration: none;
+}
+.fh-oyin__k img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.fh-oyin__k strong {
+  padding: 10px 12px 12px;
+  font: 700 15px/1.2 var(--f-sarlavha);
+}
+.fh-oyin__k--ai {
+  background: #0f172a;
+  color: #fff;
+}
+.fh-oyin__ai {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  color: #ffc800;
+  background: radial-gradient(circle at 50% 60%, rgb(255 200 0 / 0.3), transparent 65%);
+}
+.fh-yop {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .fh-yop {
+    position: sticky;
+    bottom: calc(var(--tab-h, 76px) + 12px);
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 99px;
+    background: #ffc800;
+    color: #0f172a;
+    font: 800 16px/1 var(--f-sarlavha);
+    text-decoration: none;
+    box-shadow: 0 6px 0 #c99d00, 0 14px 30px -10px rgb(15 23 42 / 0.4);
+  }
+}
+
+/* Mavzu oynasida «Mavzuni o'qish» */
+.mt-oqish {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #0f172a;
+  color: #fff;
+  font: 700 16px/1 var(--f-sarlavha);
+  text-decoration: none;
+}
+.mt-oqish svg {
+  color: #ffc800;
+}

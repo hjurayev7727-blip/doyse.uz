@@ -65,3 +65,7 @@
   flex: none;
   margin-top: 2px;
 }
+
+/* 18.12: muallif nomi — Telegram kanaliga havola */
+.ish-muallif__kanal { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: #ffc800; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ish-muallif__kanal:hover { color: #0f172a; }

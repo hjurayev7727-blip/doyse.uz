@@ -1,9 +1,11 @@
-// Fanlar (M8): rangli kartalar 1–4 kurs bo'yicha guruhlangan; tepada «Mening fanlarim». Karta: belgi, nom, mavzular soni, o'zlashtirish.
+// Fanlar (18.12 Sultan): tepada boshlangan fanlar foiz bilan (sarlavhasiz), pastda 1–4 kurs rasmli qatorlar, Premium tasma, rasmli Mashqlar.
 import '../styles/bolimlar.css';
-import { h, mount, son } from '../core/dom.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { h, son } from '../core/dom.js';
+import { S, kirganmi, ochiq as yoOchiq } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
-import { xato, bosh, bolimBosh, sekSarlavha, progress, ommabopQator } from '../ui/komponent.js';
+import { xato, bolimBosh, progress } from '../ui/komponent.js';
+import './fanlar.css';
+import { imkonBolim, FAN_IMKON } from '../ui/imkon.js';
 import { ikon } from '../ui/ikon.js';
 import { fanBelgi } from '../data/fan-rang.js';
 import { fanFoiz } from '../core/ozlash.js';
@@ -27,68 +29,70 @@ export function fanKarta(f) {
   );
 }
 
+/** 18.12 (Sultan): boshlangan fan — katta rasmli karta, foiz halqasi, «Davom etish». Sarlavha yo'q («Mening fanlarim» tushunchasi yo'q). */
+function boshlanganKarta(f) {
+  const p = fanFoiz(f.id, f.q);
+  const C = 2 * Math.PI * 22;
+  const halqa = h('span.fb-halqa', { 'aria-hidden': 'true' });
+  halqa.innerHTML = `<svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" class="fb-halqa__iz"/><circle cx="26" cy="26" r="22" class="fb-halqa__yoy" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - p / 100)).toFixed(1)}"/></svg>`;
+  return h(
+    'a.fb',
+    { href: '/fanlar/' + f.id, 'aria-label': `${f.n}: ${p}% o‘zlashtirildi, davom etish` },
+    h('img.fb__rasm', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 358 }),
+    h('span.fb__foiz', halqa, h('b', p + '%')),
+    h('span.fb__past', h('strong.fb__nom', f.n), h('span.fb__tugma', 'Davom etish', ikon('strelka', { o: 16 }))),
+  );
+}
+
+/** 18.12: kurslardagi fan kartasi — muqova rasmi, nom, hajm, o'zlashtirish chizig'i. */
+function fanRasmKarta(f) {
+  const ochiq = f.st !== 'soon';
+  const p = ochiq ? fanFoiz(f.id, f.q) : 0;
+  return h(
+    ochiq ? 'a.fr' : 'div.fr.fr--tez',
+    ochiq ? { href: '/fanlar/' + f.id } : { 'aria-label': f.n + ': tez kunda' },
+    h('span.fr__rasm', h('img', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 358 }), !ochiq && h('span.fr__tez', 'Tez kunda'), ochiq && p > 0 && h('span.fr__p', p + '%'), ochiq && !yoOchiq('f') && h('span.fr__qulf', { title: 'Premium' }, ikon('qulf', { o: 14 }), 'Premium')),
+    h('span.fr__mt', h('strong.fr__nom', f.n), h('span.fr__meta', ochiq ? fanMeta(f) : '\u00a0')),
+    ochiq && h('span.fr__chiziq', h('i', { style: { width: p + '%' } })),
+  );
+}
+
+
 export default async function fanlarSahifa() {
   const r = await fanlar();
   if (r.err) return xato(r.err, () => location.reload());
   const F = r.fans;
-  let soz = '';
-  const mening = kirganmi() ? S.fanlarim.map(m => F.find(f => f.id === m.fan)).filter(Boolean) : [];
-  // 17.12 03:30 (Sultan karta): «Mening fanlarim» bo'lsa hamma kurs yopiq (takror yo'q); mehmonda 1-kurs ochiq
-  const ochiqKurs = mening.length ? 0 : 1;
+  // 18.12 (Sultan): tepada boshlangan fanlar foizi bilan — server ro'yxati (o'qilganlar) + shu qurilmada savol ishlangan fanlar
+  const boshId = new Set(kirganmi() ? S.fanlarim.map(m => m.fan) : []);
+  for (const f of F) if (f.st !== 'soon' && fanFoiz(f.id, f.q) > 0) boshId.add(f.id);
+  const boshlangan = F.filter(f => boshId.has(f.id) && f.st !== 'soon').sort((a, b) => fanFoiz(b.id, b.q) - fanFoiz(a.id, a.q));
+  const ochiqSoni = F.filter(f => f.st !== 'soon').length;
 
-  // my.gov tartibi: filtr chiplari yo'q — 1–4 kurs alohida guruh bo'lib ketma-ket, qidiruv tepada
-  const ruyxat = h('div');
-  const chiz = () => {
-    const q = soz.toLowerCase();
-    const L = F.filter(f => !q || f.n.toLowerCase().includes(q));
-    if (!L.length) return mount(ruyxat, bosh({ ikonka: 'qidiruv', nom: 'Fan topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." }));
-    // U20 (13.12): kurslar yig'iladigan guruh; o'z kursingiz (yoki qidiruvda hammasi) ochiq
-    mount(
-      ruyxat,
-      ...[1, 2, 3, 4].map(k => {
-        const G = L.filter(f => f.kurs === k).sort((a, b) => (a.st === 'soon' ? 1 : 0) - (b.st === 'soon' ? 1 : 0));
-        if (!G.length) return null;
-        return h(
-          'details.fan-kurs',
-          { open: q || k === ochiqKurs ? '' : undefined },
-          h('summary', h('span.fan-kurs__nom', k + '-kurs'), h('span.kichik', G.length + ' ta fan'), ikon('ong', { o: 18, sinf: 'fan-kurs__belgi' })),
-          h('div.fan-tor', ...G.map(fanKarta)),
-        );
-      }),
-    );
-  };
-
-  chiz();
+  const kurslar = [1, 2, 3, 4].map(k => {
+    const G = F.filter(f => f.kurs === k).sort((a, b) => (a.st === 'soon' ? 1 : 0) - (b.st === 'soon' ? 1 : 0));
+    if (!G.length) return null;
+    return h('section.fk', { 'aria-labelledby': 'fk-' + k }, h('h2.fk__nom', { id: 'fk-' + k }, h('span.fk__raqam', k + '-kurs'), h('small', G.length + ' ta fan')), h('div.fk__qator', ...G.map(fanRasmKarta)));
+  });
 
   return {
     title: 'Yuridik fanlar',
     desc: "29 ta yuridik fan 1–4 kurs bo'yicha: mavzular, mashqlar, testlar va o'yinlar.",
     node: h(
-      'div.sahifa',
-      bolimBosh({
-        nom: 'Fanlar',
-        izoh: `${F.length} ta yuridik fan, 1–4 kurs`,
-        rasm: '/rasm/kampus/kutubxona.webp',
-        qidiruv: 'Fan nomini yozing',
-        izla: v => ((soz = v), chiz()),
-      }),
-      // P64 + P65 (12.12): bitta «Mening fanlarim» (o'qilganlar), hammasi ixcham my.gov qatorlari; fan tanlash shart emas
-      mening.length > 0 && h('section', sekSarlavha('Mening fanlarim', { id: 'mening' }), h('div.fan-tor', ...mening.map(fanKarta))),
-      // 17.12: «Mening fanlarim» bo'lsa — kurslar «Barcha fanlar» sarlavhasi ostida (bo'sh oraliq o'rniga)
-      mening.length ? h('section', sekSarlavha('Barcha fanlar', { id: 'barcha' }), ruyxat) : ruyxat,
-      // 16.12 (Sultan): fan mashqlari O'yinlardan shu yerga ko'chdi
-      h(
-        'section',
-        { 'aria-labelledby': 'mashqlar' },
-        sekSarlavha('Mashqlar', { id: 'mashqlar' }),
+      'div.sahifa.fanlar-v',
+      bolimBosh({ nom: 'Fanlar', izoh: `${F.length} ta yuridik fan, 1–4 kurs`, rasm: '/rasm/kampus/kutubxona.webp' }),
+      boshlangan.length > 0 && h('div.fb-qator', { role: 'list', 'aria-label': 'Boshlangan fanlar' }, ...boshlangan.map(boshlanganKarta)),
+      // 18.12 (karta 8): Premium yo'nalishi «Fanlar» — barcha fanlar ochiladi (VIP/Premium-F egalarida ko'rinmaydi)
+      !yoOchiq('f') &&
         h(
-          'div.omq-tor',
-          ommabopQator({ url: '/kazus', nom: 'Kazuslar', ikonka: 'tarozi', izoh: 'Real holatlar bo‘yicha yechim yozish' }),
-          ommabopQator({ url: '/kartochka', nom: 'Kartochkalar', ikonka: 'fanlar', izoh: 'Atama va tushunchalarni yodlash' }),
-          ommabopQator({ url: '/mashq/blits', nom: 'Blits', ikonka: 'olov', izoh: 'Tez va aniq javob bering' }),
-          ommabopQator({ url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', ikonka: 'xato', izoh: 'Xatolaringiz va zaif mavzularingiz' }),
+          'a.fp',
+          { href: '/tariflar?yo=f' },
+          h('span.fp__toj', '👑'),
+          h('span.fp__mt', h('strong', `${son(ochiqSoni)} ta fan — bitta obunada`), h('small', 'Premium: barcha mavzu, test va o‘yinlar')),
+          h('span.fp__tugma', 'Ochish'),
         ),
-      ),
+      ...kurslar,
+      // 16.12 (Sultan): fan mashqlari; 18.12: rasmli plitkalar + boshqa imkoniyatlar (AI ustoz, o'yinlar, duel, musobaqa…)
+      imkonBolim(FAN_IMKON),
     ),
   };
 }

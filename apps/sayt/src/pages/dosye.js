@@ -32,7 +32,9 @@ export default async function dosye({ p }) {
     const x = runs.find(y => y.id === p.id);
     return x ? bitta(x) : (await import('./topilmadi.js')).default();
   }
-  return royxat(runs, new URLSearchParams(location.search).get('t') === 'yopilgan');
+  // 18.12 (Sultan karta 5): «Dosyelarim» ro'yxati hamma joydan olindi — vazifalar Profilda
+  (await import('../core/router.js')).bor('/kabinet/vazifalar', { almashtir: true });
+  return { title: 'Vazifalar', node: h('div') };
 }
 
 function royxat(runs, yopiq) {
@@ -55,7 +57,7 @@ function royxat(runs, yopiq) {
 }
 
 function bitta(x) {
-  const yol = [...YOL, { nom: 'Dosyelarim', url: '/dosye' }];
+  const yol = [...YOL, { nom: 'Vazifalar', url: '/kabinet/vazifalar' }];
   const bosqich = (x.sgL || []).filter(s => s.t !== 'uy');
   return {
     title: x.nm,
@@ -85,8 +87,8 @@ function bitta(x) {
 
 async function xulosa(id) {
   const r = await api('web.dosye.run', { token: S.token, id });
-  const yol = [...YOL, { nom: 'Dosyelarim', url: '/dosye' }];
-  if (r.err) return { title: 'Dars xulosasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars xulosasi' }), bosh({ ikonka: 'grafik', nom: 'Natija hali yo‘q', matn: 'Ustoz darsni yakunlagach chiqadi. Javob bermagan bo‘lsangiz, natija yozilmaydi.', amal: tugma('Dosyelarim', { href: '/dosye' }) })) };
+  const yol = [...YOL, { nom: 'Vazifalar', url: '/kabinet/vazifalar' }];
+  if (r.err) return { title: 'Dars xulosasi', node: h('div.sahifa', sarlavha({ yol, nom: 'Dars xulosasi' }), bosh({ ikonka: 'grafik', nom: 'Natija hali yo‘q', matn: 'Ustoz darsni yakunlagach chiqadi. Javob bermagan bo‘lsangiz, natija yozilmaydi.', amal: tugma('Vazifalar', { href: '/kabinet/vazifalar' }) })) };
   const R = r.run;
   const top = R.top || [];
   const tartib = [top[1], top[0], top[2]].map((x, k) => x && { ...x, o: [2, 1, 3][k] }).filter(Boolean);
@@ -115,7 +117,7 @@ async function xulosa(id) {
 async function xatolar(id) {
   const r = await api('web.dosye.run', { token: S.token, id, xato: 1 });
   const nom = 'Xatolarim';
-  const yol = [...YOL, { nom: 'Dosyelarim', url: '/dosye' }, ...(r.run ? [{ nom: r.run.nm, url: '/dosye/' + id }] : [])];
+  const yol = [...YOL, { nom: 'Vazifalar', url: '/kabinet/vazifalar' }, ...(r.run ? [{ nom: r.run.nm, url: '/dosye/' + id }] : [])];
   if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), xato(r.err)) };
   const L = r.xato || [];
   if (!L.length) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), bosh({ ikonka: 'tasdiq', nom: 'Bu darsda xato yo‘q', matn: 'Boshqa darslardagi xatolaringizni ham takrorlashingiz mumkin.', amal: tugma('Barcha xatolarim', { href: '/mashq/xatolar' }) })) };
