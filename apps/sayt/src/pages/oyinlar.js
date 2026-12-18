@@ -143,7 +143,7 @@ async function oyinSahifa(o) {
     taklif.className = 'oyp-taklif' + (qulfga ? ' oyp-taklif--faol' : '');
     taklif.replaceChildren(
       ikon('qulf', { o: 16 }),
-      h('span', keyingi.son === Infinity ? 'VIP bilan bu ' + (m?.val() ? 'mavzudagi' : 'fandagi') + ' hammasi — ' + n + ' ta' : n + ' tagacha — Premium bilan'),
+      h('span', keyingi.son === Infinity ? 'VIP bilan bu ' + (m?.val() ? 'mavzudagi' : 'fandagi') + ' hamma savollar' : n + ' tagacha — Premium bilan'),
       h('a.oyp-taklif__btn.oyp-taklif__btn--' + keyingi.sinf, { href: keyingi.url }, keyingi.nom + ' olish'),
     );
   };
@@ -163,7 +163,7 @@ async function oyinSahifa(o) {
       ...TARIF.filter(t => t.son === Infinity || t.son < maks).map(t => {
         const x = t.son === Infinity ? maks : t.son;
         const ochiq = LIMIT >= x;
-        return h('span.oyp-belgi.oyp-belgi--' + t.sinf, { class: ochiq ? 'ochiq' : 'yopiq', style: { left: `calc(${foiz(x)}% + ${15 - foiz(x) * 0.3}px)` } }, h('i'), h('b', t.nom), h('small', String(x)));
+        return h('span.oyp-belgi.oyp-belgi--' + t.sinf, { class: ochiq ? 'ochiq' : 'yopiq', style: { left: `calc(${foiz(x)}% + ${15 - foiz(x) * 0.3}px)` } }, h('i'), h('b', t.nom), t.son === Infinity ? null : h('small', String(x)));
       }),
     );
     // yorliqlar ustma-ust tushsa (masalan Bepul 5 va Premium 20 yaqin) — keyingisi ikkinchi qatorga
