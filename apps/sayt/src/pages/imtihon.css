@@ -2040,3 +2040,60 @@ i.imt-n {
   color: #94a3b8;
   display: grid;
 }
+
+/* 19.12 (Sultan): Imtihon formati tepasidagi karta — oq, tartibli */
+.iv-bosh {
+  gap: 14px;
+  padding: 16px;
+  background: #fff;
+  color: #0f172a;
+  border: 1px solid #e3e8ef;
+  box-shadow: 0 10px 24px -18px rgb(15 23 42 / 0.4);
+}
+.iv-bosh__stat {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+.iv-bosh__stat > div {
+  display: grid;
+  gap: 2px;
+}
+.iv-bosh__stat > div + div {
+  border-left: 1px solid #e3e8ef;
+}
+.iv-bosh__stat b {
+  font: 800 24px/1.1 var(--f-sarlavha);
+}
+.iv-bosh__stat small {
+  font-size: 13px;
+  color: var(--matn-3, #64748b);
+}
+.iv-bosh__chiziq {
+  height: 6px;
+  border-radius: 999px;
+  background: #eef2f7;
+  overflow: hidden;
+}
+.iv-bosh__chiziq i {
+  display: block;
+  height: 100%;
+  min-width: 6px;
+  border-radius: inherit;
+  background: var(--sariq, #ffc800);
+}
+.iv-bosh__amal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.iv-bosh__amal > * {
+  width: 100%;
+  justify-content: center;
+  min-width: 0;
+  padding-inline: 10px;
+  white-space: nowrap;
+}
+.iv-bosh__amal > :only-child {
+  grid-column: 1 / -1;
+}

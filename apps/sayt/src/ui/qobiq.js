@@ -16,6 +16,7 @@ import { bor } from '../core/router.js';
 
 let el = {};
 const tabJoy = {}; // K5: tab → oxirgi sahifa
+const ESLANMAS = /^\/sertifikat\/(kunlik|natija|natijalar|testlar|kitoblar|darsliklar|chempionat|oyin)\/?$/;
 const K_MENYU = 'dy_menyu'; // 'yigiq' | 'ochiq' (kompyuterda foydalanuvchi tanlovi)
 const ol = k => {
   try {
@@ -178,7 +179,8 @@ export function qobiqYangila(path) {
   }
   // K5: har tab oxirgi ochilgan joyini eslaydi; faol tabni yana bosish — bo'lim boshiga
   const joy = TABLAR.find(x => x.mos(path));
-  if (joy) tabJoy[joy.url] = path + location.search;
+  // 19.12 (Sultan): yo'naltiruvchi/test manzillari eslanmaydi — aks holda Sertifikat tabi «Bugungi vazifa» testini ochardi
+  if (joy && !ESLANMAS.test(path)) tabJoy[joy.url] = path + location.search;
   for (const a of el.tablar.querySelectorAll('.tab')) {
     const t = TABLAR.find(x => x.url === a.dataset.url);
     const faol = t.mos(path);
