@@ -151,10 +151,7 @@ export async function rasmUlash(d, matn) {
   // yuqori yozuv
   x.fillStyle = '#ffc800';
   x.font = shr(800, 40);
-  x.fillText(d.tur === 'chempion' ? 'DOYSE CHEMPIONI' : 'YAKSHANBA CHEMPIONATI', W / 2, 140);
-  x.fillStyle = 'rgba(255,255,255,0.7)';
-  x.font = shr(600, 32);
-  x.fillText(d.sana + ' · A+ sertifikat formati', W / 2, 196);
+  x.fillText(d.tur === 'chempion' ? 'DOYSE CHEMPIONI' : 'YAKSHANBA CHEMPIONATI', W / 2, 150);
   if (!chmp) {
   // medal / doira
   const R = 170;
