@@ -11,6 +11,7 @@ import { ikon } from '../ui/ikon.js';
 import { ulashishOch } from '../ui/ulashish.js';
 import { darsUlashOldin } from '../ui/dars-ulash.js';
 import { DOSKA_NOM, oyinNomi } from '../core/darsQurish.js';
+import { fanHue, darsTur } from '../ui/komp.js';
 
 const CLS_K = 'dy_ef_cls';
 /** Bosqich → rasm kaliti (/rasm/oyin/<k>.webp) va qisqa nom. */
@@ -22,9 +23,6 @@ const yagona = L => [...new Set(L.filter(Boolean))];
 // 17.12 (Sultan karta 8/13): har ishning O'Z rasmi — bitta katta rasm (ma'ruzada 1-slayd, darsda birinchi o'yin), 3 ta bir xil kollaj emas
 const miniRasm = src => h('span.ish__rasm.ish__rasm--bir', { 'aria-hidden': 'true' }, h('img', { src, alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => (e.target.src = '/rasm/oyin/quiz.webp') }));
 // 18.12 (Sultan): karta fan rangi + belgisi va Ma'ruza/Seminar yorlig'i bilan farqlanadi
-const FAN_HUE = { jh: 6, dhn: 218, fh: 280, kh: 32, mah: 152 };
-const fanHue = f => FAN_HUE[f] ?? [...f].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
-const darsTur = l => ((l.sg || []).some(s => s.t === 'taqdim') || /ma['’‘]?ruza/i.test(l.nm || '') ? 'maruza' : 'seminar');
 const fanTile = (f, tur) => h('span.ish__rasm.ish__fan', { 'aria-hidden': 'true', style: { '--h': String(fanHue(f)) } }, h('b', (f || '?').toUpperCase()), h('i', tur === 'maruza' ? 'MA’RUZA' : 'SEMINAR'));
 const OYIN_T = new Set(['zanjir', 'doska']);
 const darsRasm = sg => '/rasm/oyin/' + bosqichRasm(sg.find(s => OYIN_T.has(s.t)) || sg.find(s => s.t !== 'taqdim' && s.t !== 'notes') || sg[0] || { t: 'sorov' }) + '.webp';

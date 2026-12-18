@@ -8,6 +8,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { apiGet } from '../core/api.js';
+import { komp } from '../ui/komp.js';
 import { sarlavha, blok, bosh, tugma, xabarnoma, progress, bolimBosh, sekSarlavha, kirishUrl } from '../ui/komponent.js';
 
 // Manba: GET /api?action=ak → { kurslar: [{ kod, nom, turi, yonalish, tayyor, davomiylik, hidden }] } (eski Akademiya).
@@ -17,7 +18,7 @@ async function royxat() {
   return L.filter(k => k && !k.hidden).map(k => ({
     id: k.kod,
     nom: k.nom,
-    ustoz: k.turi || 'Doyse Akademiya',
+    ustoz: /akademiya/i.test(k.turi || '') ? '' : k.turi || '', // 19.12 (Sultan): «Doyse Akademiya» yozuvi ko'rsatilmaydi
     yonalish: k.yonalish || 'Boshqa',
     holat: k.tayyor === false || k.tayyor === 0 ? 'tez' : '',
     davom: k.davomiylik,
@@ -29,7 +30,7 @@ function kursKarta(k) {
   return h(
     'a.kurs-karta',
     { href: '/kurslar/' + k.id },
-    h('span.kurs-karta__muqova', k.rasm ? h('img', { src: k.rasm, alt: '', loading: 'lazy' }) : null, h('span.kurs-karta__nom', k.nom), h('span.kichik', k.ustoz)),
+    h('span.kurs-karta__muqova', k.rasm ? h('img', { src: k.rasm, alt: '', loading: 'lazy' }) : null, h('span.kurs-karta__nom', k.nom), k.ustoz ? h('span.kichik', k.ustoz) : null),
     k.holat === 'tez' && h('span.belgi', 'Tez kunda'),
   );
 }
@@ -57,7 +58,31 @@ export default async function kurslar({ p = {} }) {
         : [bosh({ ikonka: 'kurslar', nom: 'Kurs topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." })]),
     );
   };
-  chiz();
+  // 19.12 (karta 14A): kompyuterda birinchi ochiq kurs — butun enli hero, qolganlari 3 ustunli grid, «Tez kunda» — qulfli muqovali grid (yopiq emas)
+  const kompChiz = () => {
+    const q = soz.toLowerCase();
+    const mos = k => !q || k.nom.toLowerCase().includes(q);
+    const ochiq = L.filter(k => k.holat !== 'tez' && mos(k));
+    const tez = L.filter(k => k.holat === 'tez' && mos(k));
+    const [bir, ...qolgan] = ochiq;
+    joy.replaceChildren(
+      ...(ochiq.length || tez.length
+        ? [
+            bir &&
+              h(
+                'a.kv-kurs-hero',
+                { href: '/kurslar/' + bir.id },
+                h('img', { src: bir.rasm, alt: '', loading: 'eager', decoding: 'async' }),
+                h('span.kv-kurs-hero__matn', h('span.kv-kurs-hero__teg', ikon('yulduz', { o: 14 }), bir.yonalish), h('strong', bir.nom), [bir.ustoz, bir.davom].filter(Boolean).length ? h('span', [bir.ustoz, bir.davom].filter(Boolean).join(' · ')) : null, h('span.btn.btn--sariq', ikon('strelka', { o: 18 }), h('span', 'Boshlash'))),
+              ),
+            qolgan.length > 0 && h('section', sekSarlavha('Boshqa kurslar · ' + qolgan.length + ' ta', { id: 'k-boshqa' }), h('div.kv-kurs-grid', ...qolgan.map(kursKarta))),
+            tez.length > 0 && h('section.kv-kurs-tez', sekSarlavha('Tez kunda · ' + tez.length + ' ta kurs', { id: 'k-tez' }), h('div.kv-kurs-grid.kv-kurs-grid--4', ...tez.map(k => h('div.kv-kurs-qulf', kursKarta(k), h('span.kv-kurs-qulf__ik', ikon('qulf', { o: 22 })))))),
+          ]
+        : [bosh({ ikonka: 'kurslar', nom: 'Kurs topilmadi', matn: "Boshqa so'z bilan qidirib ko'ring." })]),
+    );
+  };
+  const kp = komp();
+  kp ? kompChiz() : chiz();
   return {
     title: 'Kurslar',
     desc: "Yuristlar uchun kasbiy rivojlanish kurslari: advokatlik, shartnoma, notariat, sud nutqi.",
@@ -68,7 +93,7 @@ export default async function kurslar({ p = {} }) {
         izoh: 'Kasbiy rivojlanish — amaliyotchi yuristlardan',
         rasm: '/rasm/kampus/auditoriya.webp',
         qidiruv: 'Kurs nomini yozing',
-        izla: v => ((soz = v), chiz()),
+        izla: v => ((soz = v), kp ? kompChiz() : chiz()),
         vidjet: { nom: 'Kurslar', qiymat: L.length + ' ta' },
         kartalar: L.filter(k => k.holat !== 'tez').slice(0, 10).map(k => ({ nom: k.nom, url: '/kurslar/' + k.id, rasm: k.rasm })),
       }),
@@ -110,7 +135,7 @@ async function kursSahifa(L, kod) {
     h('img.kurs-bosh__rasm', { src: k.rasm, alt: '', width: 480, height: 270, decoding: 'async', loading: 'eager', onerror: e => e.target.remove() }),
     h(
       'div.kurs-bosh__matn',
-      h('span.kichik', k.yonalish + ' · ' + k.ustoz),
+      h('span.kichik', [k.yonalish, k.ustoz].filter(Boolean).join(' · ')),
       h(
         'ul.fan-bosh__meta',
         modullar.length > 0 && h('li', ikon('kurslar', { o: 16 }), modullar.length + ' modul'),

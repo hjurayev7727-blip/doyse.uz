@@ -13,6 +13,7 @@ import { xabarnoma } from '../ui/komponent.js';
 import { holatPing, holatYashirin } from '../core/holat.js';
 import { bor } from '../core/router.js';
 import { duelChaqir } from '../ui/odamtanla.js';
+import { komp } from '../ui/komp.js';
 import './chat.css';
 
 const KOD = r => (r === '' ? 'umumiy' : encodeURIComponent(r));
@@ -135,12 +136,15 @@ export default async function chat({ p = {}, query }) {
     xona = { room: tanlangan, title: kim?.kim?.n || 'Suhbat', ...(kim?.kim?.onl ? { onl: 1 } : {}), d: kim?.kim?.d || '' };
   }
   if (xona?.room.startsWith('f:') && !xona.d) xona.d = [...O.onlayn, ...O.tavsiya, ...O.dostlar].find(x => 'f:' + x.id === xona.room)?.d || '';
+  // 15A (komp-vau): kompyuterda o'ng panel bo'sh turmaydi — suhbat tanlanmagan bo'lsa Umumiy chat o'zi ochiladi.
+  const avto = !xona && komp() ? R.find(x => x.room === '') : null;
+  if (avto) xona = avto;
   const ong = xona ? suhbat(xona) : h('section.chat-ong.chat-ong--bosh', h('span.chat-ong__belgi', ikon('chat', { o: 40 })), h('p', 'Suhbatni tanlang'), h('a.btn.btn--oq.btn--kichik', { href: '/chat?k=odamlar' }, 'Yangi odam topish'));
 
   return {
     title: xona ? xona.title + ' — Chat' : 'Chat',
     desc: 'Doyse chat: umumiy, guruh, jamoa va do‘stlar bilan yozishma.',
-    node: h('div.chat', { class: xona ? 'chat--ochiq' : '' }, chap, ong),
+    node: h('div.chat', { class: xona && !avto ? 'chat--ochiq' : '' }, chap, ong),
   };
 }
 

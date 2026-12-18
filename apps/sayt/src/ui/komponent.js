@@ -26,7 +26,13 @@ const BANNER = {
   '/musobaqa': ['/rasm/oyin/race.webp', 'Haftalik musobaqa: eng yaxshilar reytingi'],
   '/kurslar': ['/rasm/muqova/k-kelajak-yuristi.webp', 'Yuristlar uchun amaliy kurslar va video darslar'],
 };
-export function sarlavha({ yol = [], nom, izoh, amal, tab } = {}) {
+// 19.12 (karta 2A): kompyuterda sarlavha — bo'lim rangidagi hero banner (data-b), o'ngda katta bezak ikonka, ichida ixtiyoriy «ichi» (raqamlar, balans).
+const BEZAK = { kabinet: 'profil', coin: 'hamyon', kazus: 'tarozi', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'yulduz', duel: 'kubok', musobaqa: 'kubok', kitob: 'kitob' };
+// 19.12 (Sultan): kompyuter bannerida Gemini'da chizilgan bo'lim rasmi (faqat brend ranglarida), telefonda ko'rinmaydi
+// 19.12: Gemini bezak rasmlari (faqat brend ranglari)
+const BEZAK_RASM = { kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'tariflar', duel: 'chempionat', musobaqa: 'chempionat', chempionat: 'chempionat' };
+export function sarlavha({ yol = [], nom, izoh, amal, tab, ichi } = {}) {
+  const bk = typeof location !== 'undefined' ? location.pathname.split('/')[1] || 'bosh' : 'bosh';
   const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];
   // yol: ota sahifalar; «Bosh sahifa» va joriy sahifa nomi o'zi qo'shiladi
   // M20: faqat ichki sahifalarda (kamida bitta ota bo'lim bo'lsa)
@@ -34,6 +40,10 @@ export function sarlavha({ yol = [], nom, izoh, amal, tab } = {}) {
   yol = yol.length ? [...yol, { nom }] : [];
   return h(
     (ban ? 'div.sarlavha.sarlavha--rasm' : 'div.sarlavha') + (tab ? '.sarlavha--tab' : ''), // tab: telefonda pastki tabda bor bo'lim — sarlavha yashiriladi
+    { dataset: { b: bk } },
+    BEZAK_RASM[bk]
+      ? h('img.sarlavha__bezak.sarlavha__bezak--rasm', { src: '/rasm/bezak/' + BEZAK_RASM[bk] + '.webp', alt: '', 'aria-hidden': 'true', loading: 'lazy', decoding: 'async', width: 220, height: 220 })
+      : h('span.sarlavha__bezak', { 'aria-hidden': 'true' }, ikon(BEZAK[bk] || 'uchqun', { o: 120 })),
     yol.length > 0 &&
       h(
         'nav.nonyol',
@@ -52,6 +62,7 @@ export function sarlavha({ yol = [], nom, izoh, amal, tab } = {}) {
       amal,
       ban && h('img.sarlavha__rasm', { src: ban[0], alt: '', width: 280, height: 120, decoding: 'async' }),
     ),
+    ichi,
   );
 }
 

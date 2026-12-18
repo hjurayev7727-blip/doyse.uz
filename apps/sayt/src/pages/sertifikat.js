@@ -13,6 +13,7 @@ import { muallifKitoblar } from '../ui/muallif-kitob.js';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
 import { petKayfiyat } from '../ui/pet.js';
+import { komp, halqa } from '../ui/komp.js';
 
 
 export const SERT_XIZMAT = [
@@ -218,6 +219,18 @@ function qonunVaraq(q, n) {
 
 // 12.12 (Sultan): qator avval qonun sahifasiga (qisqa oyna: savollar soni, natija, Boshlash); savoli yo'q qonun — «Tez orada», bosilmaydi
 const savolSoni = q => (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
+// 19.12 (karta 10A): kompyuterda zaif qonun — foiz halqasi (qizil/sariq/yashil) + «Mashq qilish» darhol testni ochadi
+function zaifQator(q) {
+  const n = savolSoni(q);
+  const url = '/sertifikat/qonun?id=' + encodeURIComponent(q.id);
+  return h(
+    'div.qator.kv-zaif',
+    halqa(q.best ?? 0, { o: 56 }),
+    h('a.qator__matn', { href: url }, h('span.qator__nom', q.nom), h('span.qator__meta', h('span', son(n) + ' ta savol'), h('span', q.best >= 70 ? 'yaxshi' : q.best >= 40 ? "o'rtacha" : 'zaif'))),
+    tugma('Mashq qilish', { href: url, kichik: true, ikonka: 'strelka' }),
+  );
+}
+
 function qonunQator(q) {
   const n = savolSoni(q),
     bor = n >= 5;
@@ -278,7 +291,7 @@ export async function sertNatijaBlok() {
     ),
     grafik && blok('Bu hafta', { id: 'k-sh' }, grafik),
     zaif.length
-      ? blok('Zaif qonunlar', { id: 'k-sz' }, h('div.ruyxat', ...zaif.map(qonunQator)))
+      ? blok('Zaif qonunlar', { id: 'k-sz' }, h('div.ruyxat', ...zaif.map(komp() ? zaifQator : qonunQator)))
       : bosh({ ikonka: 'grafik', nom: 'Hali natija yo‘q', matn: 'Birinchi testni ishlang — natijalar shu yerda chiqadi.', amal: tugma('Kunlik testni boshlash', { href: '/sertifikat/kunlik' }) }),
     tugma('Barcha urinishlar tarixi', { tur: 'oq', href: '/sertifikat/tarix' }),
   );

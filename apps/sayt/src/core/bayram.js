@@ -96,7 +96,8 @@ function qorBoshla() {
     H = innerHeight;
     cv.width = W * D;
     cv.height = H * D;
-    const k = Math.round(Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2: jami 20-30 ta)
+    const k = Math.round((W >= 1024 ? 0.4 : 1) * Math.min(sekin ? 10 : 18, (W * H) / (sekin ? 70000 : 50000))); // kristallar (Q2: jami 20-30 ta)
+    // 25A (komp-vau, 19.12): kompyuterda qor 2,5 baravar kam — matn ustida kamroq; chiroqlar qoladi
     const n = k + Math.round(k * 0.6); // + mayda zarralar
     while (P.length < n) P.push(zarra(true, P.length < k));
     P.length = n;
