@@ -541,6 +541,18 @@ Date.now = realNow;
   p = await premiumOf(mkS(), 'MEHMON', V.pk);
   ok(r.ok && p.trial && p.vip && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: sinov — VIP (ikkalasi)', p);
   ok((await pub('sub.yo', { stok: Y.stok, y: 'x' })).err === 'y', "yo: noto'g'ri yo'nalish rad");
+  // Premium yillik (Sultan, 8-karta) — ikkala yo'nalish ochiq, keyingi oylik buni yopmaydi
+  const Yl = await user(8904, 'Yil Lik');
+  const ny = await pub('pay.new', { stok: Yl.stok, plan: 'y', method: 'payme', site: 1 });
+  const oy = await orderGet(mkS(), ny.id);
+  ok(oy?.days === 365 && oy.amount === 89900, 'yil: 365 kun, 89 900', oy);
+  await orderPaid(mkS(), oy);
+  p = await premiumOf(mkS(), 'MEHMON', Yl.pk);
+  ok(p.on && p.yo === '' && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yil: ikkalasi ochiq', p);
+  const nm = await pub('pay.new', { stok: Yl.stok, plan: 'm', yo: 'f', method: 'payme', site: 1 });
+  await orderPaid(mkS(), await orderGet(mkS(), nm.id));
+  p = await premiumOf(mkS(), 'MEHMON', Yl.pk);
+  ok(P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), "yil: yil davomida oylik qo'shilsa ham ikkalasi", p);
   Date.now = realNow;
 }
 

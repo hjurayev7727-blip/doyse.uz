@@ -107,7 +107,7 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     tabV.setAttribute('aria-pressed', String(vip));
     for (const b of yoQator.children) b.setAttribute('aria-pressed', String(b.dataset.y === y));
     kartalar();
-    yoQator.hidden = vip;
+    yoQator.hidden = vip || k === 'y'; // Premium yillik — ikkala yo'nalish (Sultan, 8-karta)
     sarlavha.textContent = boshqaYo ? 'Bu ' + YO_NOM[y] + ' bo‘limi' : vip ? 'VIP' : 'Premium';
     ostSarlavha.textContent = boshqaYo ? 'VIP bilan ikkalasi ochiladi' : '';
     ostSarlavha.hidden = !boshqaYo;
@@ -127,7 +127,7 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     if (band) return;
     band = true;
     cta.classList.add('to-yuklanmoqda');
-    const r = vip ? await api('web.vip.buy', { token: S.token, method: 'payme', plan: k }) : await api('pay.new', { stok: S.stok, plan: k, yo: y, method: 'payme', site: 1 });
+    const r = vip ? await api('web.vip.buy', { token: S.token, method: 'payme', plan: k }) : await api('pay.new', { stok: S.stok, plan: k, yo: k === 'y' ? '' : y, method: 'payme', site: 1 });
     band = false;
     cta.classList.remove('to-yuklanmoqda');
     if (r.url) return tolovgaOt(r);

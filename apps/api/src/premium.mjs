@@ -142,7 +142,7 @@ export const yoOchiq = (p, y) => !!p?.on && (!!p.vip || !p.yo || p.yo === y);
 // yo'nalish + VIP: bitta yo'nalishli Premium egasi VIP ham olgan bo'lsa — ikkalasi ochiq
 const yoOf = async (S, pk) => {
   const v = pk ? await S.get('yo_' + pk) : null;
-  if (!YO.includes(v?.y)) return { yo: '' };
+  if (Number(v?.yil) > now() || !YO.includes(v?.y)) return { yo: '' }; // 18.12 (Sultan, 8-karta): Premium yillik — ikkala yo'nalish ochiq
   const tg = (await S.db.prepare('SELECT tg FROM mem WHERE pk = ?').bind(pk).first())?.tg;
   return (await vipOf(S, tg)) ? { yo: '', vip: 1 } : { yo: v.y };
 };
@@ -653,10 +653,15 @@ export async function orderPaid(S, o, ext) {
     return { ...(c || o), dup: 1 };
   }
   apSyncPk(S, o.pk, false, o.id);
-  const yo = /^yo:([sf])$/.exec(o.note || '')?.[1];
-  if (yo) await S.set('yo_' + o.pk, { y: yo, t: now() }); // 18.12: Premium yo'nalishi (to'lov bilan tanlangan)
+  const yo = /^yo:([sf])$/.exec(o.note || '')?.[1],
+    yil = Number(o.days) >= 365;
   await S.del('tp_' + o.pk).catch(() => {}); // v21: vaqtinchalik Premium — to'lov tasdiqlandi
   const until = await subUntil(S, o.pk);
+  // 18.12: Premium yo'nalishi (to'lov bilan tanlangan); yillik — obuna tugaguncha ikkalasi ochiq (yil = tugash vaqti)
+  if (yo || yil) {
+    const c = (await S.get('yo_' + o.pk)) || {};
+    await S.set('yo_' + o.pk, yil ? { ...c, y: c.y || '', t: c.t || now(), yil: until } : { ...c, y: yo, t: now() });
+  }
   await S.del('of_' + o.pk).catch(() => {});
   const u = await S.db
     .prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0')
