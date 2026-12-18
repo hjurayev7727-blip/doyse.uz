@@ -4,7 +4,7 @@
 /* ---------- Ustoz yuzi (neyron chiziqlar, 18.12 Sultan: «mani yuzimga o'xshasin») ---------- */
 .aiu-shar { --d: 150px; position: relative; display: inline-block; flex: none; width: var(--d); height: var(--d); isolation: isolate; overflow: visible; animation: aiu-nafas 4.2s ease-in-out infinite; }
 /* 18.12 (Sultan): doira yo'q, foto emas — faqat neyron chiziqlar */
-.aiu-shar__yuz { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 calc(var(--d) * 0.05) rgb(255 200 0 / 0.45)); animation: aiu-yuz 3.6s ease-in-out infinite; pointer-events: none; user-select: none; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+.aiu-shar__yuz { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: none; animation: aiu-yuz 3.6s ease-in-out infinite; pointer-events: none; user-select: none; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
 .aiu-shar__skan, .aiu-shar__halqa { display: none; }
 @keyframes aiu-nafas { 50% { transform: scale(1.035); } }
 @keyframes aiu-aylan { to { transform: rotate(360deg); } }
