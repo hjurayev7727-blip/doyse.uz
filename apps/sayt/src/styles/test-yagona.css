@@ -427,3 +427,51 @@
   flex: 1;
   accent-color: var(--sariq, #ffc800);
 }
+
+/* 18.12 (Sultan): raqam matn bilan bir qatorda; savol raqami, fikr raqamlari va A–D harflari bir xil «banner» bo'lib chalg'itmasin.
+   Savol raqami — oddiy qalin «1.», fikrlar — «1)» matn ko'rinishida, faqat A–D javob harflari to'q ko'k kvadrat. */
+:root .ix-s {
+  grid-template-columns: minmax(0, 1fr);
+}
+:root .ix-s__n {
+  display: inline;
+  min-width: 0;
+  height: auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #0f172a;
+  font: inherit;
+  font-weight: 800;
+}
+:root .imt-fikrlar__b {
+  min-width: 22px;
+  height: auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 800;
+  display: block;
+  white-space: nowrap;
+}
+:root .imt-fikrlar__b::after {
+  content: ")";
+}
+/* (a)/(b) — A–D kvadratlaridan farqli: yumaloq, chiziqli */
+:root .ab-chip {
+  border-radius: 999px;
+  font-style: italic;
+}
+:root .ab-chip--a {
+  background: #fff;
+  color: #0f172a;
+  box-shadow: inset 0 0 0 2px #0f172a;
+}
+:root .ab-chip--b {
+  background: #fff;
+  color: #8a6a00;
+  box-shadow: inset 0 0 0 2px #ffc800;
+}

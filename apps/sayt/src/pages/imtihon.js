@@ -191,7 +191,10 @@ export function testEkran(t, tur) {
       });
       javobQism = ta;
     }
-    mount(sec, h('span.ix-s__n', String(i + 1)), h('div.ix-s__ich', ...savolMatn(s.q), javobQism));
+    // 18.12 (Sultan): savol raqami matn bilan bir qatorda boshlanadi («1. Quyidagilardan…»)
+    const bloklar = savolMatn(String(s.q || '').replace(/^\s*\d{1,3}\s*[.)]\s+/, ''));
+    bloklar[0].prepend(h('b.ix-s__n', i + 1 + '.'), ' ');
+    mount(sec, h('div.ix-s__ich', ...bloklar, javobQism));
   }
 
   // ko'rinib turgan savol — katakda sariq halqa
