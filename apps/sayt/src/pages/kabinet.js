@@ -7,7 +7,9 @@ import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
 import { petOchiq } from '../ui/pet.js';
-import { tugilganOl, tugilganQoy } from '../ui/pet-xislat.js';
+import { tugilganOl, tugilganQoy, petStat, petIsm, petIsmQoy, bosqichOl, BOSQICH, kitobXp } from '../ui/pet-xislat.js';
+import { maskot } from '../ui/maskot.js';
+import { KIYIMLAR } from '../ui/pet.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
 import { kunlikMaqsad, MAQSADLAR, maqsadQoy } from '../core/maqsad.js';
@@ -136,6 +138,7 @@ const QISM = {
               },
             }),
       ),
+      petOchiq() ? birgaKarta() : null,
       blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/dars' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
       // U32 (13.12): «Mening fanlarim/guruhlarim/Yaratganlarim» Fanlar, Dars, Studiyada bor — bu yerdan olib tashlandi
     );
@@ -210,6 +213,8 @@ const QISM = {
         // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
         h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),
+      // 18.12 (karta 19): foydalanuvchi Doysechaga o'zi ism qo'yadi
+      blok('Doysechaning ismi', { id: 's-ism', izoh: 'Pet gaplarida va menyuda shu ism chiqadi (16 harfgacha)' }, ismTanlov()),
       // 17.12 (Sultan karta 14): tug'ilgan kun ixtiyoriy — o'sha kuni Doysecha tabriklaydi va sovg'a coin beradi
       kirganmi() ? blok('Tug‘ilgan kun', { id: 's-tk', izoh: 'Ixtiyoriy. O‘sha kuni Doysecha tabriklaydi va sovg‘a coin beradi (sana kiritilgandan 30 kun keyin)' }, tugilganTanlov()) : null,
       blok('Kunlik maqsad', { id: 's-maqsad', izoh: 'Har kuni nechta savol ishlaysiz? Bosh sahifadagi halqa shunga qarab to‘ladi' }, h('div', chiplar(MAQSADLAR.map(n => ({ id: String(n), nom: n + ' savol' })), String(kunlikMaqsad()), v => maqsadQoy(+v), { nom: 'Kunlik maqsad' }))),
@@ -250,6 +255,35 @@ const QISM = {
 
 // 17.12: tug'ilgan kun tanlovi (oy + kun), yil so'ralmaydi
 const OYLAR = ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'Iyun', 'Iyul', 'Avgust', 'Sentabr', 'Oktabr', 'Noyabr', 'Dekabr'];
+function ismTanlov() {
+  const k = h('input.kiritma', { type: 'text', maxlength: 16, placeholder: 'Doysecha', value: petIsm() === 'Doysecha' ? '' : petIsm(), 'aria-label': 'Doysechaning ismi' });
+  k.onchange = () => {
+    const ism = petIsmQoy(k.value);
+    xabarnoma(`Endi ismi: ${ism} 📁`);
+  };
+  return h('div.s-ism', k);
+}
+
+// 18.12 (karta 25): Profil — «Doysecha bilan birga»: birga o'tgan vaqt, bosqich, ochilgan kiyimlar, yutuqlar
+function birgaKarta() {
+  const st = petStat();
+  const b = bosqichOl();
+  const kel = BOSQICH[b];
+  const xp = (Number(S.xp) || 0) + kitobXp();
+  const soat = Math.floor(st.daq / 60);
+  const vaqt = soat ? `${soat} soat ${st.daq % 60} daq` : `${st.daq} daq`;
+  const own = (S.uy?.own || []).filter(x => /^dk_/.test(x)).length;
+  const kiyim = KIYIMLAR.filter(k => k.seriya && (S.seriya || 0) >= k.seriya).length + own;
+  const yutuq = [st.kitob >= 7 && '📚 Kitobxon', st.taymer >= 5 && '⏱ Diqqat ustasi', st.savol >= 10 && '🔐 Sirli savollar', st.ovqat >= 10 && '🍎 G‘amxo‘r', st.silash >= 20 && '🤗 Mehribon', st.daq >= 600 && '🕰 10 soat birga'].filter(Boolean);
+  const sat = (s, n) => h('div.k-birga__s', h('strong', String(s)), h('span', n));
+  return h(
+    'section.karta.blok.k-birga',
+    h('div.k-birga__bosh', maskot({ kay: 'quvonch', o: 72, sodda: true, bosqich: b, libos: (() => { try { return JSON.parse(localStorage.getItem('dy_pet') || '{}').libos; } catch { return null; } })() }), h('div', h('h2.h3', `${petIsm()} bilan birga`), h('p.kichik', `${b}-bosqich · ${BOSQICH[b - 1].nom}`), kel ? progress(xp - BOSQICH[b - 1].xp, kel.xp - BOSQICH[b - 1].xp, { nom: 'Keyingi bosqich' }) : h('p.kichik', 'Eng yuqori bosqich ✨'))),
+    h('div.k-birga__sonlar', sat(vaqt, 'birga'), sat(st.kitob, 'kitob'), sat(st.taymer, 'taymer'), sat(kiyim, 'kiyim')),
+    yutuq.length ? h('div.k-birga__yutuq', ...yutuq.map(y => h('span.chip', y))) : h('p.kichik', 'Yutuqlar: kitob ber, taymer bilan o‘qi, sirli savollarga javob ber'),
+  );
+}
+
 function tugilganTanlov() {
   const [o0, k0] = (tugilganOl() || '-').split('-');
   const oy = h('select.kiritma', { 'aria-label': 'Oy' }, h('option', { value: '' }, 'Oy'), ...OYLAR.map((n, i) => h('option', { value: String(i + 1).padStart(2, '0'), selected: o0 === String(i + 1).padStart(2, '0') || null }, n)));

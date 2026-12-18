@@ -3,7 +3,7 @@
 //  pet.taymer — 25 daqiqalik diqqat taymeri (Forest kabi); oxirigacha chidasa coin.
 // Suiste'molga qarshi: har savolga bitta javob (javobni server o'zi taqqoslaydi), kunlik tavan, taymer vaqtini server o'lchaydi.
 import { BAZA } from './baza.mjs';
-import { earnCoins } from './v33.mjs';
+import { earnCoins, coinSpend } from './v33.mjs';
 import { whoAuth } from './premium.mjs';
 import { isKo } from './panel.mjs';
 import { now, dayTK } from './util.mjs';
@@ -16,6 +16,8 @@ export const PET = {
   taymerMs: 25 * 60e3,
   sovgaCoin: 20,
   sovgaKutish: 30 * 864e5,
+  ovqatNarx: 5,
+  ovqatKun: 3,
 };
 const FANLAR = ['jh', 'dhn', 'fh', 'kh', 'mah'];
 const kalit = pk => 'petg_' + pk;
@@ -120,5 +122,17 @@ export const PUBLIC_PET = {
     const coin = (await earnCoins(S, w.pk, PET.sovgaCoin, 'Tug‘ilgan kun sovg‘asi')) || 0;
     await S.set(k, { ...x, y: bugun.slice(0, 4) });
     return { ok: 1, bugun: true, coin };
+  },
+  // 18.12 (Sultan karta 18 «ikkalasi ham»): coin bilan ovqat — 5 coin, kuniga ko'pi bilan 3 marta (adashib ko'p sarflanmasin)
+  async 'pet.ovqat'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    if (isKo(w.pk)) return { err: 'ko' };
+    const h = await holatOl(S, w.pk);
+    if ((h.oc || 0) >= PET.ovqatKun) return { err: 'toq' };
+    const r = await coinSpend(S, w.pk, PET.ovqatNarx, 'Doysecha uchun ovqat');
+    if (!r.ok) return { err: 'coin' };
+    await S.set(kalit(w.pk), { ...h, oc: (h.oc || 0) + 1 });
+    return { ok: 1, coins: r.coin, qoldi: PET.ovqatKun - (h.oc || 0) - 1 };
   },
 };

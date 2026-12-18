@@ -17,4 +17,6 @@ for (let i = 0; i < 200; i++) {
 }
 assert.equal(petSavolOl('yoq:x:tn:0'), null);
 assert.equal(PET.taymerMs, 25 * 60e3);
+assert.equal(PET.ovqatNarx, 5, '18.12 karta 18: ovqat 5 coin');
+assert.equal(PET.ovqatKun, 3, 'kuniga 3 martagacha');
 console.log('pet.unit: ok');

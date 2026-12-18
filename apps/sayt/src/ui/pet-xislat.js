@@ -24,12 +24,39 @@ const yoz = (k, v) => {
   } catch {}
 };
 
+// ---------- 25. Birga statistikasi ----------
+export function petStat() {
+  try {
+    return { daq: 0, kitob: 0, ovqat: 0, taymer: 0, savol: 0, silash: 0, ...JSON.parse(ol('dy_pet_st') || '{}') };
+  } catch {
+    return { daq: 0, kitob: 0, ovqat: 0, taymer: 0, savol: 0, silash: 0 };
+  }
+}
+export function statQosh(k, n = 1) {
+  const s = petStat();
+  s[k] = (Number(s[k]) || 0) + n;
+  yoz('dy_pet_st', JSON.stringify(s));
+}
+// ---------- 19. O'z ismi ----------
+export const petIsm = () => (ol('dy_pet_ism') || '').trim() || 'Doysecha';
+export const petIsmQoy = v => {
+  const t = String(v || '')
+    .replace(/[<>]/g, '')
+    .trim()
+    .slice(0, 16);
+  t ? yoz('dy_pet_ism', t) : localStorage.removeItem('dy_pet_ism');
+  return t || 'Doysecha';
+};
+/** Gaplardagi «Doysecha» → foydalanuvchi qo'ygan ism */
+export const ismli = matn => (petIsm() === 'Doysecha' ? matn : String(matn).replace(/Doysecha/g, petIsm()));
+
 /** Pufak: matn + ixtiyoriy tugma (masalan, «Xatolarni ko'rish») */
 export function petGap(matn, { ms = 3400, kay = 'salom', tugma = null } = {}) {
   const el = P?.el();
   if (!el || el.hidden) return;
   const m = el.querySelector('.maskot');
   if (!m) return;
+  matn = ismli(matn);
   gapirt(m, matn, tugma ? Math.max(ms, 5600) : ms);
   const pufak = document.querySelector('.maskot__pufak');
   pufak?.classList.toggle('maskot__pufak--tugma', !!tugma);
@@ -61,7 +88,9 @@ export const BOSQICH = [
   { xp: 5000, nom: 'Advokat papkasi' },
   { xp: 15000, nom: 'Oltin dosye' },
 ];
-export const bosqichOl = (xp = S.xp) => BOSQICH.reduce((b, x, i) => ((Number(xp) || 0) >= x.xp ? i + 1 : b), 1);
+// 18.12 (karta 18): kitob berish o'sish ochkosi qo'shadi (har kitob 50)
+export const kitobXp = () => (Number(ol('dy_pet_ob', 0)) || 0) * 50;
+export const bosqichOl = (xp = (Number(S.xp) || 0) + kitobXp()) => BOSQICH.reduce((b, x, i) => ((Number(xp) || 0) >= x.xp ? i + 1 : b), 1);
 function osishTekshir() {
   if (!kirganmi() || !S.xp) return;
   const b = bosqichOl();
@@ -211,6 +240,7 @@ async function yashirinSavol() {
             if (!to && Number.isInteger(j.c)) tugmalar.children[j.c]?.classList.add('pet-savol__j--togri');
             izoh.textContent = (to ? (j.coin ? `To‘g‘ri! +${j.coin} coin 🪙 ` : 'To‘g‘ri! ') : 'Afsus, noto‘g‘ri. ') + (j.e || '');
             if (to) {
+              statQosh('savol');
               P.salto();
               P.chiz('quvonch');
               if (j.coin) S.tanga = (S.tanga || 0) + j.coin;
@@ -297,13 +327,14 @@ async function taymerTugat() {
   taymerTozala();
   const r = await api('pet.taymer', { stok: S.stok, amal: 'tugat' }).catch(() => ({}));
   if (r.coin) S.tanga = (S.tanga || 0) + r.coin;
+  statQosh('taymer');
   bayram(r.coin ? `25 daqiqa! Sen zo‘rsan! +${r.coin} coin 🪙` : '25 daqiqa! Sen zo‘rsan! 🎉');
 }
 
 // ---------- 11. Bir martalik tanishtiruv (3 qadam) ----------
 const TANISH = [
   ['Salom! Men Doysecha — sening o‘quv do‘sting 📁', 'quvonch'],
-  ['Meni bos — gaplashaman. Sur — ko‘chaman. Uzoq bos — kiyimlarim va taymer 👆', 'salom'],
+  ['Meni bos — gaplashaman. Sur — ko‘chaman. Uzoq bos — menyu: test, AI ustoz, taymer, kiyim, ovqat 👆', 'salom'],
   ['Tez-tez 3 marta bossang — sirli savol beraman, to‘g‘ri javobga coin 🪙', 'kuladi'],
 ];
 function tanishtir() {

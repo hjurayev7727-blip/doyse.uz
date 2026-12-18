@@ -68,6 +68,9 @@ export const libosNomi = l => (l ? DK[l] || String(l).replace(/^dk_/, '') : null
 function libosi(libos) {
   if (libos === 'bayram')
     return s('g', { class: 'maskot__libos' }, s('path', { d: 'M84 78l24-46 24 46z', fill: '#2F80ED' }), s('path', { d: 'M92 64l30 8M100 48l18 6', stroke: '#FFC800', 'stroke-width': 5 }), s('circle', { cx: 108, cy: 30, r: 7, fill: '#D6283A' }));
+  // 18.12 (karta 24): Ramazon hayiti — chust do'ppi
+  if (libos === 'doppi')
+    return s('g', { class: 'maskot__libos' }, s('path', { d: 'M70 78q-2-30 8-36h54q10 6 8 36q-35 8-70 0z', fill: '#1d1d1d' }), s('path', { d: 'M78 42h54', stroke: '#1d1d1d', 'stroke-width': 4 }), ...[84, 105, 126].map(x => s('path', { d: `M${x} 70q-7-10 0-20q7 10 0 20z`, fill: '#fff' })), s('path', { d: 'M71 74q34 8 68 0', stroke: '#fff', 'stroke-width': 2.5, fill: 'none', 'stroke-dasharray': '3 4' }));
   if (libos === 'kepka')
     return s('g', { class: 'maskot__libos' }, s('path', { d: 'M62 80q2-36 44-38q42 2 46 38z', fill: '#2F80ED' }), s('path', { d: 'M140 76q30 0 44 10q-18 4-46 2z', fill: '#1F5FB8' }), s('circle', { cx: 106, cy: 44, r: 5, fill: '#1F5FB8' }), s('path', { d: 'M84 50q6 10 4 28', stroke: '#fff', 'stroke-opacity': 0.5, 'stroke-width': 3, fill: 'none' }));
   if (libos === 'detektiv')
@@ -103,6 +106,9 @@ function narsasi(libos) {
   if (libos === 'portfel') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M184 166v-6q0-5 5-5h12q5 0 5 5v6', fill: 'none', stroke: '#5C3A1A', 'stroke-width': 4 }), s('rect', { x: 174, y: 165, width: 42, height: 30, rx: 5, fill: '#8B5A2B', stroke: '#5C3A1A', 'stroke-width': 3 }), s('rect', { x: 191, y: 176, width: 8, height: 6, rx: 1.5, fill: '#FFC800' }));
   if (libos === 'tarozi')
     return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M200 196v-56M184 140h32M184 140l-8 18M184 140l8 18M216 140l-8 18M216 140l8 18', stroke: '#C98600', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }), s('path', { d: 'M174 158h20q-2 8-10 8t-10-8zM206 158h20q-2 8-10 8t-10-8z', fill: '#FFB000' }), s('rect', { x: 190, y: 194, width: 20, height: 5, rx: 2, fill: '#C98600' }));
+  // 18.12 (karta 24): Mustaqillik kuni — O'zbekiston bayroqchasi
+  if (libos === 'bayroq')
+    return s('g', { class: 'maskot__narsa maskot__bayroq' }, s('path', { d: 'M182 196V120', stroke: '#8B5A2B', 'stroke-width': 4, 'stroke-linecap': 'round' }), s('rect', { x: 184, y: 120, width: 40, height: 9, fill: '#1EB5E5' }), s('rect', { x: 184, y: 129, width: 40, height: 1.6, fill: '#D6283A' }), s('rect', { x: 184, y: 130.6, width: 40, height: 7, fill: '#fff' }), s('rect', { x: 184, y: 137.6, width: 40, height: 1.6, fill: '#D6283A' }), s('rect', { x: 184, y: 139.2, width: 40, height: 9, fill: '#1EAE57' }), s('circle', { cx: 191, cy: 124.5, r: 2.6, fill: '#fff' }), s('circle', { cx: 192.2, cy: 124.5, r: 2.3, fill: '#1EB5E5' }));
   if (libos === 'lupa') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M196 170l12 14', stroke: '#7a4a1d', 'stroke-width': 7, 'stroke-linecap': 'round' }), s('circle', { cx: 188, cy: 160, r: 14, fill: '#dff1ff', 'fill-opacity': 0.7, stroke: QORA, 'stroke-width': 5 }));
   if (libos === 'tayoq') return s('g', { class: 'maskot__narsa' }, s('path', { d: 'M192 178l20-40', stroke: '#6b3f1d', 'stroke-width': 6, 'stroke-linecap': 'round' }), s('path', { d: 'M214 124l3 8 8 3-8 3-3 8-3-8-8-3 8-3z', class: 'maskot__uchqun', fill: '#FFC800' }));
   return null;

@@ -376,3 +376,92 @@
 .shop-dk__k--bor { background: #fff3c4; }
 .s-tk { display: flex; gap: 8px; }
 .s-tk .kiritma { flex: 1; }
+
+/* ===== 18.12 (Sultan, 16–28 kartalar) ===== */
+/* 16: AI ustoz o'ylayotganda — boshida uch nuqta */
+.pet--oylaydi .pet__ichi { animation: pet-oyla 1.6s ease-in-out infinite; }
+.pet--oylaydi::after {
+  content: '•••';
+  position: absolute; right: -22px; top: -8px; z-index: 2;
+  padding: 0 8px; border-radius: 10px; background: #fff; box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+  font-size: 14px; letter-spacing: 2px; color: #7a6a2a; animation: pet-nuqta 1s steps(3) infinite;
+}
+@keyframes pet-oyla { 0%, 100% { transform: rotate(0) } 50% { transform: rotate(-6deg) translateY(-2px) } }
+@keyframes pet-nuqta { 0% { clip-path: inset(0 66% 0 0) } 100% { clip-path: inset(0 0 0 0) } }
+/* 17: yozganda birga «yozadi» — mayda chertish */
+.pet--yozadi .pet__ichi { animation: pet-yoz 0.32s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes pet-yoz { 0%, 100% { transform: translateY(0) scale(1) } 50% { transform: translateY(-2px) scale(1.03, 0.97) } }
+/* 18a: kitob */
+.pet-kitob {
+  position: fixed; left: 0; top: 0; z-index: 901; width: 52px; height: 52px; border: 0; border-radius: 16px;
+  background: #fff; box-shadow: 0 6px 18px rgb(0 0 0 / 0.18); font-size: 30px; line-height: 52px; cursor: grab;
+  touch-action: none; transition: transform 0.3s cubic-bezier(0.3, 1.3, 0.5, 1); animation: pet-kitob-chaq 1.4s ease-in-out infinite;
+}
+.pet-kitob--ushlandi { transition: none; animation: none; cursor: grabbing; box-shadow: 0 10px 26px rgb(0 0 0 / 0.25); }
+@keyframes pet-kitob-chaq { 0%, 100% { translate: 0 0 } 50% { translate: 0 -6px } }
+.pet__kitob { position: absolute; left: 50%; bottom: 4%; translate: -50% 0; pointer-events: none; animation: pet-kitob-varaq 0.8s ease-in-out infinite; }
+.pet__kitob { font-size: 24px; }
+@keyframes pet-kitob-varaq { 0%, 100% { transform: rotate(-4deg) } 50% { transform: rotate(4deg) translateY(-2px) } }
+.pet--oqiyapti .maskot__qorachiq { transform: translateY(4px); }
+/* 18b: ovqat uchib kirib, chaynaydi */
+.pet__ovqat { position: absolute; left: 50%; top: -40px; translate: -50% 0; font-size: 24px; pointer-events: none; animation: pet-ovqat 0.7s cubic-bezier(0.5, 0, 0.8, 0.6) forwards; }
+@keyframes pet-ovqat { 0% { transform: translateY(0) scale(1); opacity: 1 } 100% { transform: translateY(64px) scale(0.3); opacity: 0 } }
+.pet--yeydi .pet__ichi { transform-origin: 50% 100%; animation: pet-chayna 0.32s ease-in-out 4; }
+@keyframes pet-chayna { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.08, 0.92) } }
+/* 22: tepadan osilib tebranadi */
+.pet--osilgan .pet__ichi { transform-origin: 50% -12px; animation: pet-osil 2.8s ease-in-out infinite; }
+.pet--osilgan::before { content: ''; position: absolute; left: 50%; top: -14px; width: 2px; height: 16px; background: #c9a227; border-radius: 1px; }
+@keyframes pet-osil { 0%, 100% { transform: rotate(-9deg) } 50% { transform: rotate(9deg) } }
+/* 23: silash — ko'zlarini yumib, yumshab ketadi */
+.pet--silandi .pet__ichi { transform-origin: 50% 100%; animation: pet-silan 0.9s ease-in-out 2; }
+@keyframes pet-silan { 0%, 100% { transform: scale(1) rotate(0) } 50% { transform: scale(1.06, 0.94) rotate(-4deg) } }
+/* 20: aylana menyu */
+.pet-menyu { position: fixed; inset: 0; z-index: 1000; background: rgb(255 255 255 / 0); transition: background 0.2s; }
+.pet-menyu--ochiq { background: rgb(255 250 235 / 0.55); backdrop-filter: blur(2px); }
+.pet-menyu__b {
+  position: absolute; translate: -50% -50%; display: grid; justify-items: center; gap: 2px; width: 66px; padding: 0;
+  border: 0; background: none; cursor: pointer; scale: 0.3; opacity: 0;
+  transition: scale 0.32s cubic-bezier(0.3, 1.5, 0.5, 1) calc(var(--i) * 30ms), opacity 0.2s calc(var(--i) * 30ms);
+}
+.pet-menyu--ochiq .pet-menyu__b { scale: 1; opacity: 1; }
+.pet-menyu__ikon { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: #fff; border: 2px solid #ffc800; box-shadow: 0 6px 16px rgb(0 0 0 / 0.14); font-size: 24px; }
+.pet-menyu__b:active .pet-menyu__ikon { scale: 0.9; }
+.pet-menyu__nom { font-size: 11.5px; font-weight: 700; color: #2b2b2b; background: #fff; padding: 1px 6px; border-radius: 8px; white-space: nowrap; }
+/* 27: sahifa sekin yuklansa — Doysecha yuguradi */
+.pet-yugur { position: fixed; left: 0; right: 0; bottom: calc(110px + env(safe-area-inset-bottom)); z-index: 899; height: 70px; pointer-events: none; opacity: 0; transition: opacity 0.25s; }
+.pet-yugur--bor { opacity: 1; }
+.pet-yugur__m { position: absolute; bottom: 6px; left: -70px; animation: pet-yugur 1.6s linear infinite; }
+.pet-yugur__m .maskot { animation: pet-yugur-sakra 0.3s ease-in-out infinite; }
+.pet-yugur__iz { position: absolute; left: 10%; right: 10%; bottom: 4px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, transparent, #ffc800, transparent); opacity: 0.6; }
+@keyframes pet-yugur { 0% { left: -70px } 100% { left: 100% } }
+@keyframes pet-yugur-sakra { 0%, 100% { transform: translateY(0) rotate(4deg) } 50% { transform: translateY(-8px) rotate(-4deg) } }
+@media (min-width: 1024px) { .pet-yugur { bottom: 24px; } }
+@media (prefers-reduced-motion: reduce) { .pet-yugur__m { animation-duration: 4s; } }
+/* 26: Duelda ikki Doysecha */
+.duel-pet { display: flex; align-items: flex-end; gap: 6px; }
+.duel-pet__m--raqib .maskot { transform: scaleX(-1); }
+.duel-pet__m { transform-origin: 50% 100%; }
+.duel-pet--sakra { animation: duel-sakra 0.6s cubic-bezier(0.3, 0.6, 0.4, 1); }
+.duel-pet--xafa { animation: duel-xafa 0.6s ease-in-out; filter: saturate(0.6); }
+.duel-pet--raqs { animation: duel-raqs 0.9s ease-in-out infinite; }
+@keyframes duel-sakra { 0%, 100% { transform: translateY(0) } 40% { transform: translateY(-16px) scale(1.05) } 70% { transform: scale(1.08, 0.92) } }
+@keyframes duel-xafa { 0%, 100% { transform: rotate(0) } 25% { transform: rotate(-8deg) } 75% { transform: rotate(6deg) } }
+@keyframes duel-raqs { 0%, 100% { transform: rotate(-10deg) translateY(0) } 25% { transform: rotate(0) translateY(-10px) } 50% { transform: rotate(10deg) translateY(0) } 75% { transform: rotate(0) translateY(-10px) } }
+.duel-tablo__vs { display: grid; justify-items: center; gap: 2px; font-weight: 700; color: var(--sariq-bos); }
+.duel-yakun { display: flex; justify-content: center; margin: 8px 0 -4px; }
+.duel-yakun .maskot__svg { width: 84px; height: auto; }
+.imt-yuqori__duel { flex: none; }
+.imt-yuqori__duel .maskot__svg { width: 36px; height: auto; }
+/* 25: Profil — «Doysecha bilan birga» */
+.k-birga { display: grid; gap: 14px; }
+.k-birga__bosh { display: flex; align-items: center; gap: 14px; }
+.k-birga__bosh > div { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.k-birga__bosh h2 { margin: 0; }
+.k-birga__sonlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.k-birga__s { display: grid; justify-items: center; padding: 10px 4px; border-radius: 14px; background: #fff8e1; }
+.k-birga__s strong { font-size: 17px; line-height: 1.2; text-align: center; }
+.k-birga__s span { font-size: 12px; color: var(--matn-2); }
+.k-birga__yutuq { display: flex; flex-wrap: wrap; gap: 6px; }
+.s-ism .kiritma { max-width: 260px; }
+.pet--menyu { z-index: 1001; }
+.duel-pet .maskot__svg { width: 54px; height: auto; }

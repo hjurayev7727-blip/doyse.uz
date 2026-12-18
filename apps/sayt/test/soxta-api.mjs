@@ -172,6 +172,7 @@ const POST = {
   'pet.taymer': b => (b.amal === 'boshla' ? { ok: 1, ms: Number(process.env.PET_MS) || 25 * 60e3, coin: 5 } : b.amal === 'tugat' ? { ok: 1, coin: 5 } : { ok: 1 }),
   'pet.tugilgan': b => ({ ok: 1, md: b.md || '' }),
   'pet.sovga': () => ({ ok: 1, bugun: true, coin: 20 }),
+  'pet.ovqat': (() => { let n = 0; return () => (++n > 3 ? { err: 'toq' } : { ok: 1, coins: 250 - n * 5, qoldi: 3 - n }); })(),
   'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 }, shop: SHOP, fr: 'fr_oltin', ul: 'ul_raketa', own: ['nc_kok', 'fr_oltin', 'ul_raketa', 'ul_velosiped', 'ul_ot', 'dk_kepka', 'dk_babochka'], dk: 'dk_kepka', lk: { fr: 'fr_oltin' } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
   // 12.12: Notes / GIPER / qonun o'yini (namunaviy — haqiqiy matn R2 va D1 da)
