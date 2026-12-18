@@ -1,7 +1,7 @@
 // Mashq rejimlari — yangi dizaynda, to'liq ekran (11.12.2026, eski #/mashq-* va #/kunlik o'rniga).
 // /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
-import { savolMatn } from '../ui/savol-matn.js';
+import { savolMatn, qisqaVariant } from '../ui/savol-matn.js';
 import { manbaAjrat } from '../core/manba.js';
 import { raund, ozlashYoz, ozlashFoiz } from '../core/ozlash.js';
 import { tangaBelgi } from '../ui/qobiq.js';
@@ -196,7 +196,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       ...savolMatn(q.q),
       h(
         'div.imt-variant',
-        { role: 'radiogroup', 'aria-label': 'Javob variantlari' },
+        { role: 'radiogroup', 'aria-label': 'Javob variantlari', class: qisqaVariant(q.o) ? 'imt-variant--qisqa' : '' },
         (q.o || []).map((v, j) =>
           h(
             'button.imt-v',

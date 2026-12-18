@@ -1808,3 +1808,73 @@ i.imt-n {
     padding-left: 12px;
   }
 }
+
+/* 18.12 (Sultan): A–D ranglarida qizil/yashil yo'q — ular faqat «to'g'ri/xato» belgisi bo'lib qoladi.
+   Ko'k, binafsha, to'q sariq, to'q kulrang. Telefonda ixcham: qisqa variantlar 2×2 to'r. */
+.imt-savol {
+  --tj0: #1f6fd6;
+  --tj1: #7b4dd6;
+  --tj2: #d98200;
+  --tj3: #475569;
+}
+.imt-v:where(:nth-child(4n + 1)) { --h: var(--tj0); }
+.imt-v:where(:nth-child(4n + 2)) { --h: var(--tj1); }
+.imt-v:where(:nth-child(4n + 3)) { --h: var(--tj2); }
+.imt-v:where(:nth-child(4n)) { --h: var(--tj3); }
+.imt-savol::after {
+  background: linear-gradient(90deg, var(--tj0) 0 25%, var(--tj1) 0 50%, var(--tj2) 0 75%, var(--tj3) 0);
+}
+.imt-variant--qisqa {
+  grid-template-columns: 1fr 1fr;
+}
+.imt-variant--qisqa .imt-v {
+  min-height: 56px;
+}
+@media (max-width: 559px) {
+  .imt-savol {
+    padding: 16px 14px 18px;
+  }
+  .imt-savol__bosh {
+    margin-bottom: 10px;
+  }
+  .imt-savol__matn,
+  .imt-tana--yakka .imt-savol__matn {
+    font-size: 17px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+  }
+  .imt-fikrlar {
+    margin-bottom: 10px;
+    padding: 2px 0;
+  }
+  .imt-fikrlar__i {
+    gap: 10px;
+    padding: 6px 10px;
+    font-size: 14.5px;
+    line-height: 1.4;
+  }
+  .imt-fikrlar__b {
+    min-width: 24px;
+    height: 24px;
+    font-size: 13px;
+    border-radius: 7px;
+  }
+  .imt-savol__manba {
+    margin-bottom: 10px;
+    font-size: 11.5px;
+  }
+  .imt-variant,
+  .imt-tana--yakka .imt-variant {
+    gap: 8px;
+  }
+  .imt-v,
+  .imt-tana--yakka .imt-v {
+    min-height: 50px;
+    padding: 8px 12px;
+  }
+  .imt-v__harf {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+}

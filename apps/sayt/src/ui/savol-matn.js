@@ -39,3 +39,6 @@ export function savolMatn(matn) {
     manba ? h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manba) : null,
   ];
 }
+
+/** Variantlar qisqa bo'lsa («1, 2, 4», «5 yil») telefonda 2×2 to'r — ekran uzun cho'zilmaydi. */
+export const qisqaVariant = o => Array.isArray(o) && o.length >= 2 && o.length <= 4 && o.every(v => String(v).length <= 14);

@@ -2,7 +2,7 @@
 // /imtihon/sinov — rasmiy format (45 savol, 90 daqiqa); /imtihon/qonun?id=<qonun> — mavzu testi; /imtihon/chempionat — haftalik musobaqa.
 // Server o'zgarmaydi: sert.test → savollar (javobsiz), sert.finish → serverda tekshirish va izohlar.
 import './imtihon.css';
-import { savolMatn } from '../ui/savol-matn.js';
+import { savolMatn, qisqaVariant } from '../ui/savol-matn.js';
 import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -200,7 +200,7 @@ export function testEkran(t, tur) {
     if (s.o) {
       javobQism = h(
         'div.imt-variant',
-        { role: 'radiogroup', 'aria-label': 'Javob variantlari' },
+        { role: 'radiogroup', 'aria-label': 'Javob variantlari', class: qisqaVariant(s.o) ? 'imt-variant--qisqa' : '' },
         s.o.map((v, k) =>
           h(
             'button.imt-v',
