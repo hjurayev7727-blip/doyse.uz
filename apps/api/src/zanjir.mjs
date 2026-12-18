@@ -35,7 +35,7 @@ const PUK = ['ff', 'x2', 'sc']; // 50/50, ikki karra, ikkinchi imkon
 export const cleanChain = c =>
   (Array.isArray(c) ? c : [])
     .slice(0, 40)
-    .map(x => ({ k: String(x?.k || ''), n: Math.max(1, Math.min(30, Math.round(Number(x?.n)) || 5)) }))
+    .map(x => ({ k: String(x?.k || ''), n: Math.max(1, Math.min(200, Math.round(Number(x?.n)) || 5)) }))
     .filter(x => ZK.includes(x.k));
 export const teamsOf = v => ([2, 4].includes(Number(v)) ? Number(v) : 0);
 export const total = R => R.chain.reduce((a, x) => a + x.n, 0);

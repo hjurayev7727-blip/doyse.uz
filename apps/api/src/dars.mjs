@@ -19,7 +19,7 @@ import { savolTekshir } from './jonli-sozlama.mjs';
 import { suratYasa, suratOl, suratlar, savollar, testmi, nazoratYarat, darsNazorati, togri } from './nazorat.mjs';
 
 export const MAX = 120,
-  SG_MAX = 20,
+  SG_MAX = 40, // 18.12: raundlar (20 savoldan) bosqich sonini oshiradi
   DAY = 864e5,
   RUNS = 80;
 // bosqich turlari: n — o'yin, so'rov va nazoratda savol soni; kazus, metodika, video va notesda daqiqa

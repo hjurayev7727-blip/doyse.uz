@@ -9,7 +9,7 @@ import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { DOSKA_NOM, MARUZA_T, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila, savolliJami, savolSoniMosla, savolYig } from '../core/darsQurish.js';
+import { DOSKA_NOM, MARUZA_T, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila, savolliJami, savolSoniMosla, savolYig, raundlarga } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
 import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
@@ -24,6 +24,20 @@ const YOL = [
 ];
 const XATO = { noust: 'Hisobingiz bloklangan. Admin bilan bog‘laning.', max: 'Darslar soni chegaraga yetdi (120). Keraksizini o‘chiring.', mavzu: 'Bu mavzuda savollar topilmadi. Boshqa mavzuni tanlang.' };
 const xm = e => XATO[e] || xatoMatni(e);
+
+// takror bo'lmasin: bazada yetmasa AI yangi savol yozadi (18.12, 1-karta); xato bo'lsa — xato kodi
+async function aiToldirQ(l, kerak) {
+  const t = (l.nm || '').replace(/\s\+\s\d+\s*mavzu$/, '') || l.fanN || 'Huquq';
+  for (let u = 0; u < 5 && kerak > 0; u++) {
+    const g = await api('web.ug.ai', { token: S.token, type: 'quiz', src: 'free', topic: t, n: Math.min(15, kerak) });
+    if (g.err || !g.items?.length) return g.err || 'ai';
+    const bor = new Set((l.qs || []).map(x => x.q));
+    const yangi = g.items.filter(x => x.q && x.o?.length >= 2 && !bor.has(x.q)).map(x => ({ q: x.q, o: x.o, c: x.c | 0, ...(x.e ? { e: x.e } : {}) }));
+    l.qs = [...(l.qs || []), ...yangi].slice(0, 400);
+    kerak -= yangi.length;
+  }
+  return '';
+}
 
 export default async function darsMuharrir({ p, query }) {
   if (!kirganmi()) return { title: 'Darslarim', node: h('div.sahifa', sarlavha({ yol: YOL, nom: 'Darslarim' }), kirishKerak('Dars tuzish')) };
@@ -105,6 +119,12 @@ async function yangi(q) {
       if (q.get('mus') != null) o.mus = q.get('mus');
       l = await darsYasash({ set, sets: (q.get('sets') || '').split(',').filter(x => /^[a-z0-9]+-[a-z0-9]+$/.test(x)), sn: Number(q.get('sn')) || 0, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0', daq: Number(q.get('dq')) || 0 });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
+      // ustoz so'ragan son bazadagidan ko'p bo'lsa — yetmagan savollarni AI yozadi (takror bo'lmasin), AI bo'lmasa son bazadagicha qoladi
+      const sn0 = Number(q.get('sn')) || 0;
+      if (sn0 && l.qs?.length && l.qs.length < sn0) {
+        await aiToldirQ(l, sn0 - l.qs.length);
+        l.sg = raundlarga(savolSoniMosla(l.sg, Math.min(sn0, l.qs.length)));
+      }
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
     l.fanN = (F.fans || []).find(f => f.id === l.set.split('-')[0])?.n || '';
@@ -217,8 +237,15 @@ function muharrir(l, fans, query) {
   const yoz = () => {
     clearTimeout(vaqt);
     return (oqim = oqim.then(async () => {
-      const r = await api('web.dars.save', { token: S.token, les: l });
-      holat.textContent = r.ok ? 'Saqlandi' : 'Saqlanmadi: ' + (r.err === 'band' ? 'bu havola nomi band' : xm(r.err));
+      // 18.12 (5-karta): vaqtinchalik xatoda o'zi qayta urinadi; oxirida xato kodi ham ko'rsatiladi
+      let r = await api('web.dars.save', { token: S.token, les: l });
+      for (let u = 1; !r.ok && u <= 3 && !['band', 'max', 'noust', 'auth', 'yopiq'].includes(r.err); u++) {
+        holat.textContent = 'Saqlanmadi, qayta urinilmoqda…';
+        await new Promise(y => setTimeout(y, 900 * u));
+        r = await api('web.dars.save', { token: S.token, les: l });
+      }
+      holat.textContent = r.ok ? 'Saqlandi' : 'Saqlanmadi: ' + (r.err === 'band' ? 'bu havola nomi band' : xm(r.err)) + (r.err ? ' (kod: ' + r.err + ')' : '');
+      if (!r.ok) try { localStorage.setItem('dy_zaxira_' + l.id, JSON.stringify(l)); } catch {}
       holat.classList.toggle('dm-holat--xato', !r.ok);
       if (r.ok && r.les) {
         l.sl = r.les.sl;
@@ -341,7 +368,7 @@ function muharrir(l, fans, query) {
   // 16.12 (47 karta 33A): bitta «+ Bosqich qo'shish» — Yaratishdagi rasmli katalog ochiladi
   // 17.12 (Sultan, 15-karta): ma'ruza vositalari — alohida bo'lim, bir bosishda tayyor namunali bosqich
   const vosita = (ikonka, nom, izoh, yasa) =>
-    h('button.dm-vosita', { type: 'button', onclick: () => (l.sg.length >= 20 ? (holat.textContent = 'Ko‘pi bilan 20 bosqich') : (l.sg.push(yasa()), ozgar(), setTimeout(() => node.querySelector('.dm-bosqich:last-child details.dm-mazmun')?.setAttribute('open', ''), 50))) }, ikon(ikonka, { o: 22 }), h('strong', nom), h('small', izoh));
+    h('button.dm-vosita', { type: 'button', onclick: () => (l.sg.length >= 40 ? (holat.textContent = 'Ko‘pi bilan 40 bosqich') : (l.sg.push(yasa()), ozgar(), setTimeout(() => node.querySelector('.dm-bosqich:last-child details.dm-mazmun')?.setAttribute('open', ''), 50))) }, ikon(ikonka, { o: 22 }), h('strong', nom), h('small', izoh));
   const vositaBolim = (sar, izoh, ...tugmalar) => h('section.dm-karta.dm-vositalar', h('h2.dm-sar', sar), h('p.dm-meta-qator', izoh), h('div.dm-vositalar__q', ...tugmalar));
   const vositalar = h(
     'div.dm-vositalar-ikki',
@@ -365,7 +392,7 @@ function muharrir(l, fans, query) {
       tur: 'oq',
       ikonka: 'plus',
       onclick: () => {
-        if (l.sg.length >= 20) return (holat.textContent = 'Ko‘pi bilan 20 bosqich');
+        if (l.sg.length >= 40) return (holat.textContent = 'Ko‘pi bilan 40 bosqich');
         katalogOyna(x => (l.sg.push(x), ozgar()));
       },
     }),
@@ -412,21 +439,33 @@ function muharrir(l, fans, query) {
   const svEl = h('span.dm-sv__jami', { 'aria-live': 'polite' });
   const svHolat = h('small.kichik');
   const svYoz = h('input.kiritma.dm-sv__in', { type: 'number', min: 1, max: 2000, inputmode: 'numeric', placeholder: 'Boshqa son', 'aria-label': 'Savollar soni' });
+  // takror bo'lmasin: bazada yetmasa AI yangi savol yozadi (18.12, 1-karta); AI ishlamasa dars bazadagi son bilan qoladi
+  const aiToldir = kerak => aiToldirQ(l, kerak);
   const svQoy = async N => {
     N = Math.max(1, Math.min(2000, Math.round(+N) || 0));
     if (!N) return;
     svHolat.textContent = 'Savollar tayyorlanmoqda…';
-    if (N > (l.qs?.length || 0) && l.set) {
+    const eski = (l.qs || []).length;
+    if (N > eski && l.set) {
       const Y = await savolYig(l.ss?.length ? l.ss : [l.set], N).catch(() => null);
       if (Y?.qs?.length) {
         const bor = new Set((l.qs || []).map(x => x.q));
         l.qs = [...(l.qs || []), ...Y.qs.filter(x => !bor.has(x.q))].slice(0, 400);
       }
     }
+    let ai = '';
+    const yet = N - (l.qs || []).length;
+    if (yet > 0 && (l.qs || []).length) {
+      svHolat.textContent = 'Bazada ' + (l.qs || []).length + ' ta savol bor, yetmagan ' + yet + ' tasini AI yozmoqda…';
+      ai = await aiToldir(yet);
+    }
+    const jami = (l.qs || []).length;
     const min = (l.sg || []).filter(x => x.t === 'zanjir' || x.t === 'doska').length;
-    savolSoniMosla(l.sg, Math.max(N, min));
+    // takror bo'lmasligi uchun savol soni ustoz tuzgan savollardan oshmaydi
+    const Q = jami ? Math.min(N, jami) : N;
+    l.sg = raundlarga(savolSoniMosla(l.sg, Math.max(Q, min)));
     ozgar();
-    svHolat.textContent = N > (l.qs?.length || 0) ? 'Bazada ' + (l.qs?.length || 0) + ' ta savol bor — qolgani takrorlanadi.' : '';
+    svHolat.textContent = Q < N ? 'Savollar ' + Q + (ai ? ' tada to‘xtadi: AI yozolmadi. Takror bo‘lmasligi uchun shuncha qoldi.' : ' tada to‘xtadi.') : '';
   };
   svYang = () => (svEl.textContent = savolliJami(l.sg) + ' savol · ' + jamiDaqiqa(l) + ' daqiqa');
   const svBlok = h(
