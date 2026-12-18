@@ -506,3 +506,29 @@
 :root .ab-chip--b {
   color: #0f172a;
 }
+
+/* 18.12 23:22 (Sultan): bitta savolda 3 xil fon (oq, sariq, ko'k) didsiz — rasmiy varaqdek:
+   savol va fikrlar oq kartada oddiy matn, rangli fon faqat javob variantlarida. */
+:root .imt-savol__matn {
+  padding-left: 0;
+  border-left: 0;
+}
+:root .imt-fikrlar {
+  margin: 0 0 12px;
+  padding: 0;
+  gap: 4px;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+:root .imt-fikrlar__i {
+  padding: 0;
+  gap: 8px;
+}
+:root .imt-fikrlar__i + .imt-fikrlar__i {
+  border-top: 0;
+}
+:root .imt-savol__manba {
+  background: none;
+  padding: 0;
+}

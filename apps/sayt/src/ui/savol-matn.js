@@ -35,7 +35,8 @@ export function abMatn(t) {
   const out = [];
   let last = 0;
   for (const m of s.matchAll(AB)) {
-    if (m.index > last) out.push(s.slice(last, m.index));
+    // (a)/(b) oldingi so'zdan ajralib keyingi qatorga tushmasin — oraliq bo'shliq bo'linmas
+    if (m.index > last) out.push(s.slice(last, m.index).replace(/\s+$/, '\u00a0'));
     out.push(h('b.ab-chip', { class: 'ab-chip--' + m[1] }, m[1]));
     last = m.index + m[0].length;
   }
@@ -53,10 +54,8 @@ export function abNomlar(savol) {
 /** Savol bloki: sarlavha, fikrlar ro'yxati, manba. */
 export function savolMatn(matn) {
   const { savol, fikrlar, manba } = savolBolak(matn);
-  const ab = abNomlar(savol);
   return [
     h('p.imt-savol__matn', abMatn(savol)),
-    ab.length ? h('p.ab-izoh', ab.map(([k, n]) => h('span', h('b.ab-chip', { class: 'ab-chip--' + k }, k), ' — ' + n))) : null,
     fikrlar.length
       ? h(
           'ol.imt-fikrlar',
