@@ -52,7 +52,7 @@
 .aiu__ich { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.2) transparent; }
 .aiu__sahna { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 760px; margin: 0 auto; padding: clamp(24px, 6vh, 64px) 20px 24px; }
 .aiu--suhbat .aiu__sahna { display: none; }
-.aiu__sahna .aiu-shar { --d: 300px; margin-bottom: -6px; animation: aiu-nafas 4.2s ease-in-out infinite, aiu-kir 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+.aiu__sahna .aiu-shar { --d: 240px; margin-bottom: -6px; animation: aiu-nafas 4.2s ease-in-out infinite, aiu-kir 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
 @keyframes aiu-kir { from { opacity: 0; transform: scale(0.3) translateY(30px); } }
 .aiu__nuqta { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 10px #ffc800; animation: aiu-miltilla 1.6s infinite; }
 .aiu__sar { margin: 0; font: 800 clamp(26px, 4.2vw, 42px) / 1.15 var(--f-sarlavha); letter-spacing: -0.02em; color: #fff; animation: aiu-chiq 0.7s 0.25s both; }
