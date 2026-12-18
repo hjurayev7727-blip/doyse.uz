@@ -357,7 +357,7 @@ function tanishtir() {
 export function sayr() {
   const el = P.el();
   const ho = P.holat();
-  if (location.pathname !== '/' || !el || el.hidden || ho.yashirin || taymer || el.matches('.pet--otirgan, .pet--suril, .pet--uchmoqda')) return false;
+  if (location.pathname !== '/' || !el || el.hidden || ho.yashirin || ho.uyda || taymer || el.matches('.pet--otirgan, .pet--suril, .pet--uchmoqda')) return false;
   if (Math.random() > 0.45 || ho.x == null) return false;
   const qadam = (Math.random() < 0.5 ? -1 : 1) * (50 + Math.random() * 70);
   const yangi = Math.min(Math.max(ho.x + qadam, 8), innerWidth - ho.o - 8);

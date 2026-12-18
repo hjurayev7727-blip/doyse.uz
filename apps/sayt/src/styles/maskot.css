@@ -469,3 +469,23 @@
 .pet .pet__ichi { transition: transform 0.25s, opacity 0.3s, filter 0.3s; }
 .pet--shaffof .pet__ichi { opacity: 0.28; filter: saturate(0.6) drop-shadow(0 0 1px rgb(255 255 255 / 0.9)); }
 .pet--shaffof:hover .pet__ichi, .pet--shaffof.pet--ushlandi .pet__ichi { opacity: 1; filter: none; }
+
+/* 18.12 (Sultan): uychaga qaytish — yoy bo'ylab sakrab kiradi; uyda turganda tab ustida, eshik oldida */
+.pet--uyga {
+  transition: transform 0.85s cubic-bezier(0.45, -0.35, 0.3, 1.35);
+}
+.pet--uyga .pet__ichi {
+  animation: pet-uyga 0.85s ease-in-out;
+}
+@keyframes pet-uyga {
+  0% { transform: scale(1); }
+  35% { transform: translateY(-18px) scale(0.9, 1.1); }
+  80% { transform: scale(1.15, 0.85); }
+  100% { transform: scale(1); }
+}
+.pet--uyda {
+  cursor: pointer;
+}
+.pet--uyda .pet__olcham {
+  display: none;
+}

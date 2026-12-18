@@ -90,128 +90,267 @@
     color: var(--matn);
     font-weight: 800;
   }
-  .tab.faol .tab__ik {
-    color: #e0a800;
-  }
   .tab.faol .ikon path {
     fill-opacity: 0.55;
   }
 
-  /* markaziy Studiya tugmasi */
+  /* 18.12 (Sultan): markazda Doysecha uychasi — ✦ doirasi o'rniga. Bosilsa Studio (havola o'zgarmagan). */
   .tab--markaz {
     position: relative;
     align-self: end;
     height: auto;
     padding-bottom: 7px;
-    gap: 4px;
+    gap: 3px;
     color: var(--matn);
     font-weight: 800;
   }
-  .markaz__doira {
+  .uy {
     position: relative;
-    margin-top: -26px;
-    width: 58px;
-    height: 58px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    color: var(--ustida-sariq);
-    background: radial-gradient(circle at 32% 28%, #ffe27a 0, #ffc800 48%, #f2a900 100%);
+    display: block;
+    width: 80px;
+    height: 70px;
+    margin-top: -40px;
+    transition: transform 0.18s var(--ease);
+    filter: drop-shadow(0 8px 12px rgb(15 23 42 / 18%));
+  }
+  .tab--markaz:active .uy {
+    transform: scale(0.93);
+  }
+  .uy__tom {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 38px;
+    overflow: visible;
+  }
+  /* liquid glass devor: orqadagi kartalar xiralashib, yorug'lik sinib ko'rinadi */
+  .uy__devor {
+    position: absolute;
+    left: 11px;
+    right: 11px;
+    top: 32px;
+    bottom: 0;
+    border-radius: 5px 5px 15px 15px;
+    background:
+      radial-gradient(70% 55% at 22% 18%, rgb(255 200 0 / 22%), transparent 70%),
+      radial-gradient(120% 60% at 30% 0%, rgb(255 255 255 / 85%), transparent 60%),
+      linear-gradient(180deg, rgb(255 255 255 / 45%), rgb(226 232 240 / 35%));
+    -webkit-backdrop-filter: blur(8px) saturate(190%) brightness(1.06);
+    backdrop-filter: blur(8px) saturate(190%) brightness(1.06);
     box-shadow:
-      0 0 0 4px rgb(255 255 255 / 90%),
-      0 10px 22px -6px rgb(230 160 0 / 65%),
-      inset 0 2px 0 rgb(255 255 255 / 55%);
-    overflow: hidden;
-    transition: transform 160ms var(--ease);
+      inset 0 1px 0 rgb(255 255 255 / 95%),
+      inset 0 -2px 4px rgb(255 255 255 / 55%),
+      inset 0 0 0 1px rgb(255 255 255 / 70%),
+      inset 0 -8px 14px -8px rgb(15 23 42 / 14%),
+      0 0 0 1px rgb(15 23 42 / 10%);
   }
-  .markaz__doira > span {
-    grid-area: 1 / 1;
-    display: grid;
-    transition:
-      transform 260ms var(--ease),
-      opacity 200ms;
+  /* kamar eshik — qizil, sariq tutqich; pet uyda bo'lsa uning orqasida qoladi */
+  .uy__eshik {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 22px;
+    height: 27px;
+    translate: -50% 0;
+    border-radius: 11px 11px 2px 2px;
+    background: linear-gradient(180deg, #e8475a, #d6283a 60%, #b51f2f);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 35%);
   }
-  /* 17.12 (Sultan karta): faol tab ostida suyuq sariq pufak — tab almashganda oqib o'tadi */
+  .uy__eshik::after {
+    content: '';
+    position: absolute;
+    right: 4px;
+    top: 14px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #ffc800;
+  }
+  /* dumaloq deraza — chiroq yoniq (sariq), pet uxlasa o'chadi */
+  .uy__deraza {
+    position: absolute;
+    left: 5px;
+    top: 6px;
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    background: radial-gradient(circle at 40% 35%, #fff3c4, #ffc800 70%);
+    box-shadow:
+      0 0 0 1.5px #0f172a,
+      0 0 10px 2px rgb(255 200 0 / 55%);
+    transition: background 0.6s, box-shadow 0.6s;
+  }
+  .uy__deraza::before,
+  .uy__deraza::after {
+    content: '';
+    position: absolute;
+    background: #0f172a;
+  }
+  .uy__deraza::before { left: 50%; top: 0; bottom: 0; width: 1.2px; translate: -50% 0; }
+  .uy__deraza::after { top: 50%; left: 0; right: 0; height: 1.2px; translate: 0 -50%; }
+  html.pet-uxlaydi .uy__deraza {
+    background: radial-gradient(circle at 40% 35%, #475569, #0f172a 80%);
+    box-shadow: 0 0 0 1.5px #0f172a;
+  }
+  .uy__z {
+    position: absolute;
+    left: 8px;
+    top: -6px;
+    font: 800 11px/1 var(--f-sarlavha);
+    color: #0f172a;
+    opacity: 0;
+    pointer-events: none;
+  }
+  html.pet-uxlaydi.pet-uyda .uy__z { animation: uy-z 3s ease-in infinite; }
+  html.pet-uxlaydi.pet-uyda .uy__z + .uy__z { animation-delay: 1.5s; }
+  /* tom tepasida qizil bayroqcha */
+  .uy__bayroq {
+    position: absolute;
+    left: 39px;
+    top: -8px;
+    width: 1.5px;
+    height: 12px;
+    background: #0f172a;
+    border-radius: 1px;
+    z-index: 1;
+  }
+  .uy__bayroq::after {
+    content: '';
+    position: absolute;
+    left: 1.5px;
+    top: 0;
+    width: 9px;
+    height: 6px;
+    background: #d6283a;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    transform-origin: 0 50%;
+    animation: uy-bayroq 2.4s ease-in-out infinite;
+  }
+  /* mo'ridan tutun */
+  .uy__tutun {
+    position: absolute;
+    left: 55px;
+    top: -3px;
+    width: 10px;
+    height: 10px;
+    pointer-events: none;
+  }
+  .uy__tutun i {
+    position: absolute;
+    left: 1px;
+    bottom: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgb(241 245 249 / 95%);
+    box-shadow: 0 0 0 1px rgb(15 23 42 / 14%);
+    opacity: 0;
+    animation: uy-tutun 3.6s ease-out infinite;
+  }
+  .uy__tutun i:nth-child(2) { animation-delay: 1.2s; }
+  .uy__tutun i:nth-child(3) { animation-delay: 2.4s; }
+  /* shisha ustidan har 7 soniyada nur o'tadi */
+  .uy__yalt {
+    position: absolute;
+    left: 11px;
+    right: 11px;
+    top: 32px;
+    bottom: 0;
+    border-radius: 5px 5px 15px 15px;
+    background: linear-gradient(115deg, transparent 35%, rgb(255 255 255 / 80%) 50%, transparent 65%) no-repeat;
+    background-size: 250% 100%;
+    background-position: 160% 0;
+    animation: uy-yalt 7s ease-in-out infinite;
+    pointer-events: none;
+  }
+  /* Studio'da turganda — uycha ostida yumshoq sariq nur */
+  .tab--markaz.faol .uy__devor {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 95%),
+      inset 0 -2px 4px rgb(255 255 255 / 55%),
+      inset 0 0 0 1px rgb(255 255 255 / 70%),
+      0 0 0 2px rgb(255 200 0 / 70%),
+      0 6px 16px -4px rgb(255 200 0 / 60%);
+  }
+  @keyframes uy-tutun {
+    0% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+    20% { opacity: 0.95; }
+    100% { opacity: 0; transform: translate(6px, -16px) scale(1.5); }
+  }
+  @keyframes uy-bayroq {
+    0%, 100% { transform: skewY(0) scaleX(1); }
+    50% { transform: skewY(-8deg) scaleX(0.85); }
+  }
+  @keyframes uy-yalt {
+    0%, 80% { background-position: 160% 0; }
+    95%, 100% { background-position: -60% 0; }
+  }
+  @keyframes uy-z {
+    0% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+    25% { opacity: 1; }
+    100% { opacity: 0; transform: translate(10px, -18px) scale(1.3); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .uy__tutun i,
+    .uy__bayroq::after,
+    .uy__yalt,
+    .uy__z { animation: none !important; }
+  }
+
+  /* 18.12 (Sultan): faol tab — sariq bo'yoq emas, liquid glass tomchi: shaffof, yorug'likni sindiradi, chetlari yaltiraydi */
   .tablar > .sirpan {
     display: block;
     top: 0;
     box-sizing: border-box;
-    border: 5px solid transparent;
+    border: 4px solid transparent;
     border-radius: 24px;
-    background: linear-gradient(180deg, #fff3c4, #ffe58a) padding-box;
-    box-shadow: none;
-    transition: transform 0.5s cubic-bezier(0.3, 1.45, 0.5, 1), width 0.5s cubic-bezier(0.3, 1.45, 0.5, 1), opacity 0.2s;
+    background:
+      radial-gradient(90% 55% at 50% 0%, rgb(255 255 255 / 95%), rgb(255 255 255 / 0%) 70%) padding-box,
+      linear-gradient(180deg, rgb(15 23 42 / 3%), rgb(15 23 42 / 7%)) padding-box;
+    -webkit-backdrop-filter: blur(6px) saturate(200%) brightness(1.05);
+    backdrop-filter: blur(6px) saturate(200%) brightness(1.05);
+    box-shadow:
+      inset 0 1.5px 0 rgb(255 255 255 / 100%),
+      inset 0 -1px 0 rgb(255 255 255 / 70%),
+      inset 1px 0 0 rgb(255 255 255 / 60%),
+      inset -1px 0 0 rgb(255 255 255 / 60%),
+      inset 0 0 0 0.5px rgb(15 23 42 / 10%),
+      inset 0 -6px 12px -6px rgb(15 23 42 / 12%),
+      0 6px 14px -6px rgb(15 23 42 / 22%);
+    background-clip: padding-box;
+    transition:
+      transform 0.55s cubic-bezier(0.3, 1.45, 0.5, 1),
+      width 0.55s cubic-bezier(0.3, 1.45, 0.5, 1),
+      opacity 0.2s;
+  }
+  /* yorug'lik sinishi: yuqori chap burchakda yaltiroq yoy */
+  .tablar > .sirpan::before {
+    content: '';
+    position: absolute;
+    inset: 2px 8px auto 8px;
+    height: 40%;
+    border-radius: 18px 18px 40% 40%;
+    background: linear-gradient(180deg, rgb(255 255 255 / 90%), rgb(255 255 255 / 0%));
+    opacity: 0.7;
+    pointer-events: none;
   }
   .tablar:has(.tab--markaz.faol) > .sirpan {
     opacity: 0;
   }
   .tab.faol .tab__ik {
+    color: var(--matn);
     animation: tab-sakra 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
   }
-  .tab--markaz .markaz__uchqun .ikon path {
-    fill: currentColor;
-    fill-opacity: 1;
-    stroke-width: 1.2;
+  .tab.faol .tab__ik .ikon path {
+    fill-opacity: 0.14;
   }
-  .markaz__plus {
-    opacity: 0;
-    transform: rotate(-90deg) scale(0.4);
+  /* lupa effekti: tomchi ostida ikonka biroz kattalashadi (shisha linzadek) */
+  .tab:not(.tab--markaz) .tab__ik {
+    transition: scale 0.35s cubic-bezier(0.3, 1.45, 0.5, 1);
   }
-  .tab--markaz .markaz__plus .ikon {
-    stroke-width: 2.6;
-  }
-  .tab--markaz .markaz__plus .ikon path {
-    fill: none;
-  }
-  /* bosilganda yoki Studiyada turganda ✦ → + */
-  .tab--markaz:active .markaz__doira {
-    transform: scale(0.92);
-  }
-  .tab--markaz:is(:active, .faol) .markaz__uchqun {
-    opacity: 0;
-    transform: rotate(90deg) scale(0.4);
-  }
-  .tab--markaz:is(:active, .faol) .markaz__plus {
-    opacity: 1;
-    transform: none;
-  }
-  /* yengil yaltirash: har 6 soniyada bir marta nur o'tadi va uchqun bir oz kattalashadi */
-  .markaz__nur {
-    position: absolute;
-    inset: -20%;
-    background: linear-gradient(115deg, transparent 38%, rgb(255 255 255 / 75%) 50%, transparent 62%);
-    transform: translateX(-120%);
-    animation: markaz-nur 6s ease-in-out infinite;
-    pointer-events: none;
-  }
-  .markaz__uchqun {
-    animation: markaz-uchqun 6s ease-in-out infinite;
-  }
-  @keyframes markaz-nur {
-    0%,
-    78% {
-      transform: translateX(-120%);
-    }
-    92%,
-    100% {
-      transform: translateX(120%);
-    }
-  }
-  @keyframes markaz-uchqun {
-    0%,
-    80%,
-    100% {
-      scale: 1;
-    }
-    88% {
-      scale: 1.18;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .markaz__nur,
-    .markaz__uchqun {
-      animation: none;
-    }
+  .tab.faol:not(.tab--markaz) .tab__ik {
+    scale: 1.08;
   }
 }
 
@@ -370,9 +509,15 @@
 /* 17.12 (Sultan karta): tab panel — kuchliroq xiralashgan shisha, orqadagi kartalar deyarli ko'rinmaydi */
 @media (max-width: 1023px) {
   nav.tablar.shisha {
-    background: linear-gradient(180deg, rgb(255 255 255 / 95%), rgb(255 255 255 / 90%));
-    -webkit-backdrop-filter: blur(28px) saturate(180%);
-    backdrop-filter: blur(28px) saturate(180%);
+    /* 18.12: liquid glass — oq tuman, kuchli xiralashtirish, yuqori chetda yorug'lik chizig'i */
+    background: linear-gradient(180deg, rgb(255 255 255 / 84%), rgb(255 255 255 / 74%));
+    -webkit-backdrop-filter: blur(26px) saturate(200%);
+    backdrop-filter: blur(26px) saturate(200%);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 100%),
+      inset 0 -1px 0 rgb(255 255 255 / 50%),
+      0 0 0 0.5px rgb(15 23 42 / 8%),
+      0 14px 34px -12px rgb(15 23 42 / 28%);
   }
   /* 17.12 (Sultan karta): bayramda faqat gulchambar — avatar qalpoqlari telefonda yo'q (logo prod'dagidek, Sultan 03:22) */
   html.bayram .avatar::before,
