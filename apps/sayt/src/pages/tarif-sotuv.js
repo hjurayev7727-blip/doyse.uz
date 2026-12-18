@@ -168,8 +168,8 @@ export default async function tarifSotuv() {
   if (tanlangan) tanla(tanlangan);
 
   // --- 4. jonli raqamlar ---
-  const r1 = h('b', '0');
-  const r2 = h('b', '0');
+  const r1 = h('b', son(s.n?.talaba || 0)); // sanash ko'ringanda 0 dan boshlanadi
+  const r2 = h('b', son(s.n?.javob || 0));
   const raqamlar = s.n?.talaba ? h('section.ts-raqamlar', h('div', r1, h('span', 'talaba')), h('div', r2, h('span', 'javob')), h('div', h('b', String((s.fans || []).length || 29)), h('span', 'fan'))) : null;
 
   // --- 5. 3 qisqa savol ---
