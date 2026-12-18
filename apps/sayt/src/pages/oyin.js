@@ -60,7 +60,7 @@ export default async function oyin({ p, query }) {
   if (!zanjir.length) zanjir = ['quiz'];
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
   // 18.12 (Sultan): O'yinlar sahifasidan — ?n= (savollar soni), ?aralash=<fan> (mavzusiz: butun fandan aralash)
-  // 18.12 14:39: tarif chegarasi (VIP — cheksiz, Premium 20, bepul 10) — havola qo'lda o'zgartirilsa ham
+  // 18.12 14:39: tarif chegarasi (VIP — cheksiz, Premium 20, bepul 5) — havola qo'lda o'zgartirilsa ham
   const son = Number(query.get('n')) >= 1 ? Math.min(oyinSonLimit(), Math.round(Number(query.get('n')))) : 0;
   const aralashF = query.get('aralash') || '';
   if (aralashF && !setId) setId = [...MAV.keys()].find(k => k.startsWith(aralashF + '-') && MAV.get(k).tur.has('quiz')) || '';

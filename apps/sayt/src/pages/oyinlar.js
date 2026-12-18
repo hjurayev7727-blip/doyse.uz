@@ -95,7 +95,7 @@ function oyinXizmat(id) {
 }
 
 /** 18.12 (Sultan 14 karta): o'yin sahifasi — katta rasm ustida nom va shior (+ rekord), ostida bitta karta:
-    fan (18.12 Sultan: «mening fanim» yo'q — ro'yxatdagi birinchi fan, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich: VIP — bazadagi hammasi, Premium — 20, bepul — 10), Boshlash. */
+    fan (18.12 Sultan: «mening fanim» yo'q — ro'yxatdagi birinchi fan, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich: VIP — bazadagi hammasi, Premium — 20, bepul — 5), Boshlash. */
 async function oyinSahifa(o) {
   const [r, L] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))]);
   const MAV = new Map();
@@ -112,7 +112,7 @@ async function oyinSahifa(o) {
   const kirgan = kirganmi();
   // savollar soni faqat test (q) o'yinlarida — Juftlash/Xotira/Tasnif o'z hajmida qoladi
   const testmi = TALAB_Q.has(o.id);
-  // 18.12 14:39 (Sultan): bir ishlashda — VIP bazadagi hammasi, Premium 20, bepul 10
+  // 18.12 14:39 (Sultan): bir ishlashda — VIP bazadagi hammasi, Premium 20, bepul 5
   const LIMIT = oyinSonLimit();
   const izoh = h('p.oyp-izoh', { role: 'status' });
   let son = Number(localStorage.getItem('dy_oy_son')) || 10;
@@ -132,6 +132,7 @@ async function oyinSahifa(o) {
     const eslangan = Number(localStorage.getItem('dy_oy_son')) || son;
     son = Math.max(5, Math.min(maks, eslangan));
     surgich.max = String(maks);
+    surgich.disabled = maks <= 5; // bepulda surgich qotib turadi (5 ta)
     surgich.step = String(qadam);
     surgich.value = String(son);
     sonRaqam.textContent = String(son);
@@ -140,7 +141,7 @@ async function oyinSahifa(o) {
     tarifIzoh.replaceChildren(
       ...(LIMIT === Infinity
         ? []
-        : [LIMIT === 20 ? 'Premium: bir ishlashda 20 tagacha. ' : 'Bepul: bir ishlashda 10 tagacha. ', h('a', { href: '/tariflar' }, 'VIP — bazadagi hamma savollar')]),
+        : [LIMIT === 20 ? 'Premium: bir ishlashda 20 tagacha. ' : 'Bepul: bir ishlashda 5 ta. ', h('a', { href: '/tariflar' }, 'VIP — bazadagi hamma savollar')]),
     );
     izoh.textContent = m?.val() ? (bor_ ? 'Bu mavzuda bazada ' + bor_ + ' ta savol.' : '') : 'Mavzu tanlanmasa — butun fandan aralash savollar' + (bor_ ? ' (bazada ' + bor_ + ' ta).' : '.');
   };
