@@ -1,7 +1,7 @@
 // Fanlar (18.12 Sultan): tepada boshlangan fanlar foiz bilan (sarlavhasiz), pastda 1–4 kurs rasmli qatorlar, Premium tasma, rasmli Mashqlar.
 import '../styles/bolimlar.css';
 import { h, son } from '../core/dom.js';
-import { S, kirganmi, ochiq } from '../core/sessiya.js';
+import { S, kirganmi, ochiq as yoOchiq } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { xato, bolimBosh, sekSarlavha, progress } from '../ui/komponent.js';
 import './fanlar.css';
@@ -50,7 +50,7 @@ function fanRasmKarta(f) {
   return h(
     ochiq ? 'a.fr' : 'div.fr.fr--tez',
     ochiq ? { href: '/fanlar/' + f.id } : { 'aria-label': f.n + ': tez kunda' },
-    h('span.fr__rasm', h('img', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 358 }), !ochiq && h('span.fr__tez', 'Tez kunda'), ochiq && p > 0 && h('span.fr__p', p + '%')),
+    h('span.fr__rasm', h('img', { src: muqova(f.id), alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 358 }), !ochiq && h('span.fr__tez', 'Tez kunda'), ochiq && p > 0 && h('span.fr__p', p + '%'), ochiq && !yoOchiq('f') && h('span.fr__qulf', { title: 'Premium' }, ikon('qulf', { o: 14 }), 'Premium')),
     h('span.fr__mt', h('strong.fr__nom', f.n), h('span.fr__meta', ochiq ? fanMeta(f) : '\u00a0')),
     ochiq && h('span.fr__chiziq', h('i', { style: { width: p + '%' } })),
   );
@@ -87,7 +87,7 @@ export default async function fanlarSahifa() {
       bolimBosh({ nom: 'Fanlar', izoh: `${F.length} ta yuridik fan, 1–4 kurs`, rasm: '/rasm/kampus/kutubxona.webp' }),
       boshlangan.length > 0 && h('div.fb-qator', { role: 'list', 'aria-label': 'Boshlangan fanlar' }, ...boshlangan.map(boshlanganKarta)),
       // 18.12 (karta 8): Premium yo'nalishi «Fanlar» — barcha fanlar ochiladi (VIP/Premium-F egalarida ko'rinmaydi)
-      !ochiq('f') &&
+      !yoOchiq('f') &&
         h(
           'a.fp',
           { href: '/tariflar?yo=f' },

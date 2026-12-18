@@ -57,6 +57,7 @@ a.fr:active { transform: scale(0.98); }
 a.fr:hover .fr__rasm img { transform: scale(1.06); }
 .fr__p { position: absolute; top: 10px; right: 10px; padding: 5px 10px; border-radius: 99px; background: #ffc800; color: #0f172a; font: 800 13px var(--f-sarlavha); }
 .fr__tez { position: absolute; top: 10px; left: 10px; padding: 5px 10px; border-radius: 99px; background: #0f172a; color: #fff; font: 700 12px var(--f-sarlavha); }
+.fr__qulf { position: absolute; left: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 99px; background: #0f172a; color: #ffc800; font: 800 11px var(--f-sarlavha); }
 .fr--tez .fr__rasm img { filter: grayscale(1) brightness(0.9); opacity: 0.7; }
 .fr--tez { opacity: 0.85; }
 .fr__mt { display: grid; align-content: start; gap: 4px; padding: 12px 14px 10px; }
