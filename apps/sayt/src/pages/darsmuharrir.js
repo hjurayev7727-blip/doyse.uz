@@ -464,7 +464,7 @@ function muharrir(l, fans, query) {
     ),
     tek,
     svBlok,
-    h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
+    h('section.dm-karta', h('h2.dm-sar', 'Dars'), ro, qosh),
     h('button.btn.btn--oq.btn--kichik.dm-batafsil', { type: 'button', onclick: e => { const y = !node.classList.toggle('dm--oddiy'); localStorage.setItem('dy_dm_batafsil', y ? '1' : '0'); e.currentTarget.textContent = y ? 'Oddiy ko‘rinish' : 'Batafsil'; } }, localStorage.getItem('dy_dm_batafsil') === '1' ? 'Oddiy ko‘rinish' : 'Batafsil'),
     vositalar,
     havolaBlok,

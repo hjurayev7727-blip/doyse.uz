@@ -1090,3 +1090,10 @@
 .ef-bosqich svg { display: none; }
 .ef-deck__butun { display: none !important; }
 .ef-ikon .jl-chiq[title='To‘liq ekran'] { display: none; }
+
+/* 18.12 (Sultan): bitta uzluksiz oqim — bosqich nuqtalari o'rniga umumiy yo'l chizig'i */
+.ef-bo.ef-bo--iz,
+.ef--vau .ef-bo.ef-bo--iz { display: block; height: 8px; border-radius: 99px; background: #e3e7f0; overflow: hidden; align-self: center; }
+.ef--vau .ef-bo.ef-bo--iz i,
+.ef-bo--iz i { display: block; height: 100%; border-radius: inherit; background: var(--sariq, #ffc800); transition: width 0.3s ease; }
+@media (max-width: 480px) { .ef--vau .ef-bo.ef-bo--iz { display: block; } }

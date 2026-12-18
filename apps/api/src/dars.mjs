@@ -117,7 +117,7 @@ export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval', 'su
   RASM_RE = /^\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)$/,
   // slayd rasmi: yuklangan fayl yoki saytdagi qolip rasmi
   SL_IMG_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/rasm\/[a-z0-9_/-]{1,80}\.(png|jpg|webp))$/,
-  SL_MAX = 30;
+  SL_MAX = 120; // 18.12: ma'ruza bitta uzluksiz bosqich
 const opts = (L, a, b, n) => {
   const o = (Array.isArray(L) ? L : [])
     .map(v => str(v, n))
