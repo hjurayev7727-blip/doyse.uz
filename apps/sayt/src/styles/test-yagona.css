@@ -556,3 +556,59 @@
     width: 32px;
   }
 }
+
+/* 18.12 23:29 (Sultan): A–D to'q ko'k kvadrat «banner»dek og'ir — savol qismidek tekis:
+   harf oddiy qalin «A)», variant qatori yengil, ixcham (joy tejaladi). */
+:root {
+  --tv-fon: #f5f7fa;
+  --tv-chiziq: #e3e8ef;
+}
+:root .imt-v,
+:root .imt-tana--yakka .imt-v {
+  gap: 8px;
+  padding: 9px 12px;
+  min-height: 0;
+  border-width: 1px;
+  border-left-width: 1px;
+  border-radius: 10px;
+}
+:root .imt-v__harf,
+:root .imt-v__h,
+:root .imt-v--tanlangan .imt-v__harf,
+:root .imt-v--tanlangan .imt-v__h,
+:root .imt-v--togri .imt-v__harf,
+:root .imt-v--togri .imt-v__h,
+:root .imt-v--xato .imt-v__harf,
+:root .imt-v--xato .imt-v__h {
+  display: inline-block;
+  width: auto;
+  min-width: 22px;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 800;
+  line-height: inherit;
+}
+:root .imt-v__harf::after,
+:root .imt-v__h::after {
+  content: ")";
+}
+:root .imt-v--togri .imt-v__harf,
+:root .imt-v--togri .imt-v__h {
+  color: var(--ok);
+}
+:root .imt-v--xato .imt-v__harf,
+:root .imt-v--xato .imt-v__h {
+  color: var(--xato);
+}
+:root .imt-variant {
+  gap: 6px;
+}
+:root .ix .imt-v,
+:root .ix .imt-variant--qisqa .imt-v {
+  padding: 9px 12px;
+  min-height: 0;
+}
