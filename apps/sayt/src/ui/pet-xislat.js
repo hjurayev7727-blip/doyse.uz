@@ -333,9 +333,9 @@ async function taymerTugat() {
 
 // ---------- 11. Bir martalik tanishtiruv (3 qadam) ----------
 const TANISH = [
-  ['Salom! Men Doysecha — sening o‘quv do‘sting 📁', 'quvonch'],
-  ['Meni bos — gaplashaman. Sur — ko‘chaman. Uzoq bos — menyu: test, AI ustoz, taymer, kiyim, ovqat 👆', 'salom'],
-  ['Tez-tez 3 marta bossang — sirli savol beraman, to‘g‘ri javobga coin 🪙', 'kuladi'],
+  ['Salom! Men Doysecha. Birga o‘qiymiz! 📚', 'quvonch'],
+  ['Bossang — gaplashaman, sudrasang — joyimni o‘zgartiraman, bosib tursang — menyu ochiladi 👆', 'salom'],
+  ['3 marta tez bossang — sirli savol beraman. To‘g‘ri javob — coin 🪙', 'kuladi'],
 ];
 function tanishtir() {
   if (ol('dy_pet_tanish')) return false;

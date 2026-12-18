@@ -4,10 +4,11 @@
 import { h, mount } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S } from '../core/sessiya.js';
+import { bor } from '../core/router.js';
 import { ikon } from './ikon.js';
 import { xabarnoma } from './komponent.js';
 import { formatla } from './murojaat.js';
-import { ulashishOch } from './ulashish.js';
+import { ulashKarta } from './ai-karta.js';
 import { yozibAlmash } from './yozib.js';
 import '../styles/ai-ustoz.css';
 
@@ -36,8 +37,18 @@ export const AI_KARTA = [
 /** Maydonda o'zi yozilib almashadigan misollar (placeholder). */
 export const AI_MISOL = ['JK 97-modda nima deydi?', 'Jinoyat tarkibi elementlari qaysilar?', 'Ma’muriy jazo turlari qanday?', 'Konstitutsiyaning 1-moddasi nima haqida?', 'Shartnoma qachon haqiqiy emas?'];
 
-/** Tirik sariq shar (sahifa va plitkalarda bir xil). */
-export const aiShar = (cls = '') => h('span.aiu-shar' + cls, { 'aria-hidden': 'true' }, h('i.aiu-shar__ich'), h('i.aiu-shar__yal'), h('i.aiu-shar__halqa'), h('i.aiu-shar__halqa'));
+/** 18.12 (Sultan): shar o'rniga neyron chiziqli ustoz yuzi (Sulton Juraev portretidan), skaner nuri va halqalar bilan. */
+export const aiShar = (cls = '') =>
+  h(
+    'span.aiu-shar' + cls,
+    { 'aria-hidden': 'true' },
+    h('img.aiu-shar__yuz', { src: /kichik|mini/.test(cls) ? '/rasm/ai/ustoz-neyro-kichik.webp' : '/rasm/ai/ustoz-neyro.webp', alt: '', loading: /katta/.test(cls) ? 'eager' : 'lazy', draggable: 'false' }),
+    h('i.aiu-shar__skan'),
+    h('i.aiu-shar__halqa'),
+    h('i.aiu-shar__halqa'),
+  );
+/** Nusxa olish faqat Premium/VIP (Sultan 18.12). */
+const nusxaMumkin = () => !!(S.premium || S.vip || S.ustoz || S.rol === 'admin');
 
 /** Matn tugunlarida «97-modda», «JK 97-m.» kabilarni sariq chipga o'raydi. */
 const MODDA = /((?:JK|FK|MJtK|MJ|KXK|OK|SK|Konstitutsiya(?:ning)?)\s*)?\d{1,4}(?:[-‐‑ ]?(?:modda|moddasi|moddaning|moddada|m\.))(?![\p{L}])/giu;
@@ -103,7 +114,7 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
   const shar = aiShar('.aiu-shar--katta');
   const sharKichik = aiShar('.aiu-shar--kichik');
   const lenta = h('div.aiu__lenta', { 'aria-live': 'polite' });
-  const izoh = h('p.aiu__izoh', 'AI xato qilishi mumkin — muhim joyni lex.uz’da tekshiring.');
+  const izoh = h('p.aiu__izoh');
   const matn = h('textarea.aiu__kirit', {
     rows: 1,
     maxlength: 1500,
@@ -122,25 +133,27 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
   const sahna = h(
     'div.aiu__sahna',
     shar,
-    h('p.aiu__kicker', h('span.aiu__nuqta'), 'Doyse AI · qonunlar, darsliklar va sertifikat bazasi'),
     h('h2.aiu__sar', ism ? `Salom, ${ism}!` : 'Salom!', h('br'), h('span', 'Qaysi huquqiy savolni yechamiz?')),
     h(
       'div.aiu__kartalar',
       ...AI_KARTA.map((k, i) =>
-        h('button.aiu-karta', { type: 'button', style: { '--i': i }, onclick: () => yubor(k.q) }, h('span.aiu-karta__ik', ikon(k.ik, { o: 22 })), h('strong', k.nom), h('small', k.misol), h('span.aiu-karta__strelka', ikon('ong', { o: 16 }))),
+        h('button.aiu-karta', { type: 'button', style: { '--i': i }, onclick: () => yubor(k.q) }, h('span.aiu-karta__ik', ikon(k.ik, { o: 22 })), h('strong', k.nom), h('span.aiu-karta__strelka', ikon('ong', { o: 16 }))),
       ),
     ),
   );
 
   const xabar = (x, i, yangi) => {
     if (x.r === 'u') return h('div.aiu-x.aiu-x--men', h('p', x.t));
-    const tana = h('div.aiu-x__tana', ...formatla(x.t));
+    const ochiq = nusxaMumkin();
+    const tana = h('div.aiu-x__tana', { class: ochiq ? '' : 'aiu-x__tana--yopiq', oncopy: e => ochiq || (e.preventDefault(), xabarnoma('Nusxa olish — Premium va VIP uchun')), oncontextmenu: e => ochiq || e.preventDefault() }, ...formatla(x.t));
     moddaChip(tana);
     const amal = h(
       'div.aiu-x__amal',
       { hidden: !!yangi },
-      h('button.aiu-amal', { type: 'button', onclick: () => nusxa(x.t) }, ikon('oyna', { o: 16 }), 'Nusxa'),
-      h('button.aiu-amal', { type: 'button', onclick: () => ulash(tarix[i - 1]?.t || '') }, ikon('ulash', { o: 16 }), 'Ulashish'),
+      h('button.aiu-amal.aiu-amal--asosiy', { type: 'button', onclick: () => ulashKarta(tarix[i - 1]?.t || '', x.t, x.m) }, ikon('ulash', { o: 16 }), 'Ulashish'),
+      ochiq
+        ? h('button.aiu-amal', { type: 'button', onclick: () => nusxa(x.t) }, ikon('oyna', { o: 16 }), 'Nusxa')
+        : h('button.aiu-amal.aiu-amal--qulf', { type: 'button', onclick: () => (xabarnoma('Nusxa olish — Premium va VIP uchun'), bor('/tariflar')) }, ikon('qulf', { o: 16 }), 'Nusxa · Premium'),
       x.m && h('small.aiu-x__manba', 'Manba: ' + x.m),
     );
     const el = h('div.aiu-x.aiu-x--ai', h('span.aiu-x__av', aiShar('.aiu-shar--mini')), h('div.aiu-x__ich', tana, amal));
@@ -178,7 +191,7 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
     tarix.push({ r: 'a', t: r.answer || '', m: r.m });
     saqla(tarix);
     izoh.classList.remove('aiu__izoh--xato');
-    izoh.textContent = (r.left != null ? `Bugun yana ${r.left} ta savol · ` : '') + 'AI xato qilishi mumkin — muhim joyni lex.uz’da tekshiring.';
+    izoh.textContent = r.left != null && r.left <= 3 ? `Bugun yana ${r.left} ta savol qoldi` : '';
     chiz(true);
     pastga();
   }
@@ -190,7 +203,6 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
       xabarnoma('Nusxalab bo‘lmadi', 'xato');
     }
   };
-  const ulash = q => ulashishOch('AI ustoz: ' + (q.length > 60 ? q.slice(0, 57) + '…' : q), '/chat/ai' + (q ? '?q=' + encodeURIComponent(q.slice(0, 300)) : ''))();
   const yangiSuhbat = () => {
     tarix.length = 0;
     saqla(tarix);
@@ -205,9 +217,9 @@ export function aiUstozSahifa({ odamga, q: q0 = '' } = {}) {
     h(
       'header.aiu__bosh',
       sharKichik,
-      h('div.aiu__nom', h('strong', 'AI ustoz'), h('small', h('i'), 'onlayn · darhol javob')),
-      h('button.aiu__yangi', { type: 'button', onclick: yangiSuhbat, title: 'Yangi suhbat' }, ikon('plus', { o: 18 }), h('span', 'Yangi suhbat')),
-      odamga && h('button.aiu__yangi.aiu__odam', { type: 'button', onclick: odamga, title: 'Mutaxassisga yozish' }, ikon('naushnik', { o: 18 }), h('span', 'Odamga yozish')),
+      h('div.aiu__nom', h('strong', 'AI ustoz'), h('i.aiu__jonli', { title: 'Onlayn' })),
+      h('button.aiu__tug.aiu__tug--yangi', { type: 'button', onclick: yangiSuhbat, title: 'Yangi suhbat' }, ikon('plus', { o: 18 }), h('span', 'Yangi suhbat')),
+      odamga && h('button.aiu__tug.aiu__tug--odam', { type: 'button', onclick: odamga, title: 'Mutaxassisga yozish' }, h('i.aiu__tug-nuqta'), ikon('naushnik', { o: 18 }), h('span', 'Odamga yozish')),
     ),
     h('div.aiu__ich', sahna, lenta),
     h(

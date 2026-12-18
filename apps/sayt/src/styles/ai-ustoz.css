@@ -1,25 +1,29 @@
 /* 18.12 (Sultan): AI ustoz — to'q ko'k sahna, tirik sariq shar, shisha kartalar. Faqat brend ranglari: #FFC800, #0F172A, #D6283A (+ oq). */
 @property --aiu-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 
-/* ---------- Shar ---------- */
-.aiu-shar { --d: 150px; position: relative; display: inline-block; flex: none; width: var(--d); height: var(--d); border-radius: 50%; isolation: isolate;
-  background: radial-gradient(circle at 34% 28%, #fffbe6 0 7%, #ffe27a 20%, #ffc800 45%, #e6a400 72%, #a86d00 100%);
-  box-shadow: 0 0 calc(var(--d) * 0.4) rgb(255 200 0 / 0.55), 0 0 calc(var(--d) * 0.95) rgb(255 200 0 / 0.22), inset calc(var(--d) * -0.08) calc(var(--d) * -0.12) calc(var(--d) * 0.25) rgb(214 40 58 / 0.4);
+/* ---------- Ustoz yuzi (neyron chiziqlar, 18.12 Sultan: «mani yuzimga o'xshasin») ---------- */
+.aiu-shar { --d: 150px; position: relative; display: inline-block; flex: none; width: var(--d); height: var(--d); border-radius: 50%; isolation: isolate; overflow: visible;
+  background: radial-gradient(circle at 50% 42%, #1e2a4a 0%, #0f172a 70%);
+  box-shadow: 0 0 0 1.5px rgb(255 200 0 / 0.55), 0 0 calc(var(--d) * 0.35) rgb(255 200 0 / 0.35), inset 0 0 calc(var(--d) * 0.25) rgb(255 200 0 / 0.12);
   animation: aiu-nafas 4.2s ease-in-out infinite; }
-.aiu-shar__ich { position: absolute; inset: 6%; border-radius: 50%; background: conic-gradient(from 0deg, transparent 0 12%, rgb(255 255 255 / 0.55) 20%, transparent 32%, rgb(214 40 58 / 0.4) 52%, transparent 66%, rgb(255 255 255 / 0.35) 82%, transparent 92%); filter: blur(calc(var(--d) * 0.04)); mix-blend-mode: soft-light; animation: aiu-aylan 7s linear infinite; }
-.aiu-shar__yal { position: absolute; left: 22%; top: 14%; width: 30%; height: 18%; border-radius: 50%; background: rgb(255 255 255 / 0.75); filter: blur(calc(var(--d) * 0.035)); transform: rotate(-24deg); }
+.aiu-shar__yuz { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 18%; filter: drop-shadow(0 0 calc(var(--d) * 0.02) rgb(255 200 0 / 0.9)); animation: aiu-yuz 3.6s ease-in-out infinite; pointer-events: none; user-select: none; }
+.aiu-shar__skan { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; pointer-events: none; }
+.aiu-shar__skan::before { content: ''; position: absolute; left: 0; right: 0; height: 22%; top: -22%; background: linear-gradient(180deg, transparent, rgb(255 200 0 / 0.28) 70%, rgb(255 226 122 / 0.75) 96%, transparent); animation: aiu-skan 3.2s cubic-bezier(0.5, 0, 0.5, 1) infinite; }
 .aiu-shar__halqa { position: absolute; inset: -2px; border-radius: 50%; border: 1.5px solid rgb(255 200 0 / 0.55); animation: aiu-halqa 3.6s ease-out infinite; z-index: -1; }
 .aiu-shar__halqa + .aiu-shar__halqa { animation-delay: 1.8s; }
-@keyframes aiu-nafas { 50% { transform: scale(1.045); } }
+@keyframes aiu-nafas { 50% { transform: scale(1.035); } }
 @keyframes aiu-aylan { to { transform: rotate(360deg); } }
+@keyframes aiu-yuz { 50% { opacity: 0.82; } }
+@keyframes aiu-skan { 0% { top: -22%; } 60%, 100% { top: 100%; } }
 @keyframes aiu-halqa { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.55); opacity: 0; } }
-.aiu[data-holat='oyla'] .aiu-shar__ich { animation-duration: 1.1s; }
+.aiu[data-holat='oyla'] .aiu-shar__skan::before { animation-duration: 1s; }
 .aiu[data-holat='oyla'] .aiu-shar { animation-duration: 1.2s; }
 .aiu[data-holat='oyla'] .aiu-shar__halqa { animation-duration: 1.2s; border-color: rgb(214 40 58 / 0.6); }
-.aiu-shar--kichik { --d: 34px; }
-.aiu-shar--mini { --d: 30px; }
-.aiu-shar--mini .aiu-shar__halqa, .aiu-shar--kichik .aiu-shar__halqa { display: none; }
+.aiu-shar--kichik { --d: 38px; }
+.aiu-shar--mini { --d: 32px; }
+.aiu-shar--mini .aiu-shar__halqa, .aiu-shar--kichik .aiu-shar__halqa, .aiu-shar--mini .aiu-shar__skan, .aiu-shar--kichik .aiu-shar__skan { display: none; }
 .aiu-shar--plitka { --d: 96px; }
+@media (prefers-reduced-motion: reduce) { .aiu-shar, .aiu-shar__yuz, .aiu-shar__skan::before, .aiu-shar__halqa { animation: none !important; } }
 
 /* ---------- Sahifa ---------- */
 .aiu { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; height: 100%; min-height: 0; color: #fff; background: #0f172a; border-radius: var(--r); font-family: var(--f-matn); }
@@ -37,18 +41,24 @@
 .aiu--suhbat .aiu__bosh .aiu-shar--kichik { opacity: 1; transform: none; }
 .aiu__nom { flex: 1; display: grid; min-width: 0; }
 .aiu__nom strong { font: 800 17px/1.2 var(--f-sarlavha); }
-.aiu__nom small { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: rgb(255 255 255 / 0.65); }
-.aiu__nom small i { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 8px #ffc800; animation: aiu-miltilla 2s infinite; }
+.aiu__nom { grid-auto-flow: column; justify-content: start; align-items: center; gap: 8px; }
+.aiu__jonli { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 8px #ffc800; animation: aiu-miltilla 2s infinite; }
 @keyframes aiu-miltilla { 50% { opacity: 0.35; } }
-.aiu__yangi { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border: 1px solid rgb(255 255 255 / 0.14); border-radius: 999px; background: rgb(255 255 255 / 0.06); color: #fff; font: 600 13px/1 var(--f-matn); cursor: pointer; transition: background 0.2s; }
-.aiu__yangi:hover { background: rgb(255 255 255 / 0.14); }
+.aiu__tug { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border: 0; border-radius: 999px; font: 800 14px/1 var(--f-matn); cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; white-space: nowrap; }
+.aiu__tug:hover { transform: translateY(-2px); }
+.aiu__tug:active { transform: scale(0.97); }
+.aiu__tug--yangi { color: #0f172a; background: linear-gradient(180deg, #ffe27a, #ffc800); box-shadow: 0 6px 18px rgb(255 200 0 / 0.35), inset 0 -2px 0 rgb(0 0 0 / 0.12); }
+.aiu__tug--yangi:hover { box-shadow: 0 10px 26px rgb(255 200 0 / 0.5), inset 0 -2px 0 rgb(0 0 0 / 0.12); }
+.aiu__tug--odam { color: #0f172a; background: #fff; box-shadow: 0 6px 18px rgb(0 0 0 / 0.3), 0 0 0 2px rgb(214 40 58 / 0.55); }
+.aiu__tug--odam:hover { box-shadow: 0 10px 26px rgb(0 0 0 / 0.35), 0 0 0 3px #d6283a; }
+.aiu__tug-nuqta { position: absolute; top: -2px; right: -2px; width: 12px; height: 12px; border-radius: 50%; background: #d6283a; border: 2px solid #0f172a; }
+.aiu__tug-nuqta::after { content: ''; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid #d6283a; animation: aiu-halqa 1.8s ease-out infinite; }
 
 .aiu__ich { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.2) transparent; }
 .aiu__sahna { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 760px; margin: 0 auto; padding: clamp(24px, 6vh, 64px) 20px 24px; }
 .aiu--suhbat .aiu__sahna { display: none; }
 .aiu__sahna .aiu-shar { margin-bottom: 10px; animation: aiu-nafas 4.2s ease-in-out infinite, aiu-kir 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
 @keyframes aiu-kir { from { opacity: 0; transform: scale(0.3) translateY(30px); } }
-.aiu__kicker { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgb(255 200 0 / 0.3); background: rgb(255 200 0 / 0.08); color: #ffe27a; font: 600 12.5px/1.2 var(--f-matn); animation: aiu-chiq 0.7s 0.15s both; }
 .aiu__nuqta { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 10px #ffc800; animation: aiu-miltilla 1.6s infinite; }
 .aiu__sar { margin: 0; font: 800 clamp(26px, 4.2vw, 42px) / 1.15 var(--f-sarlavha); letter-spacing: -0.02em; color: #fff; animation: aiu-chiq 0.7s 0.25s both; }
 .aiu__sar span { background: linear-gradient(90deg, #fff 0%, #ffe27a 40%, #ffc800 60%, #fff 100%) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: aiu-yalt 6s linear infinite; }
@@ -72,7 +82,8 @@
 .aiu-x--ai { align-self: stretch; }
 .aiu-x__av { flex: none; padding-top: 2px; }
 .aiu-x__ich { flex: 1; min-width: 0; display: grid; gap: 10px; }
-.aiu-x__tana { font-size: 15.5px; line-height: 1.65; color: rgb(255 255 255 / 0.92); }
+.aiu-x__tana { font-size: 15.5px; line-height: 1.65; color: rgb(255 255 255 / 0.92); text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.aiu-x__tana--yopiq { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .aiu-x__tana p + p, .aiu-x__tana p + ul, .aiu-x__tana p + ol { margin-top: 8px; }
 .aiu-x__tana .mur__sar { margin: 14px 0 6px; font: 700 16px/1.3 var(--f-sarlavha); color: #ffe27a; }
 .aiu-x__tana ul, .aiu-x__tana ol { margin: 6px 0 8px; padding-left: 22px; list-style: disc; }
@@ -86,6 +97,8 @@
 .aiu-x__amal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; animation: aiu-chiq 0.3s both; }
 .aiu-amal { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px solid rgb(255 255 255 / 0.12); border-radius: 999px; background: transparent; color: rgb(255 255 255 / 0.75); font: 600 12.5px/1 var(--f-matn); cursor: pointer; }
 .aiu-amal:hover { color: #0f172a; background: #ffc800; border-color: #ffc800; }
+.aiu-amal--asosiy { color: #0f172a; background: #ffc800; border-color: #ffc800; font-weight: 800; }
+.aiu-amal--qulf { color: rgb(255 255 255 / 0.55); border-style: dashed; }
 .aiu-x__manba { color: rgb(255 255 255 / 0.5); font-size: 12px; }
 .aiu-oyla { display: inline-flex; align-items: center; gap: 5px; color: #ffe27a; font-weight: 600; font-size: 14px; }
 .aiu-oyla span { background: linear-gradient(90deg, #ffe27a, #fff, #ffe27a) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: aiu-yalt 1.6s linear infinite; }
@@ -121,8 +134,9 @@
   .aiu-karta { min-height: 112px; padding: 12px; }
   .aiu__sahna { gap: 10px; padding-top: 24px; }
   .aiu__sahna .aiu-shar { --d: 112px; }
-  .aiu__yangi span { display: none; }
-  .aiu__yangi { width: 36px; padding: 0; justify-content: center; }
+  .aiu__tug--yangi span { display: none; }
+  .aiu__tug--yangi { width: 42px; padding: 0; justify-content: center; }
+  .aiu__tug--odam { padding: 0 14px; }
 }
 @media (min-width: 1024px) { .aiu__past { padding-right: 96px; padding-left: 96px; } }
 
@@ -134,17 +148,28 @@
 .aip__fon i { position: absolute; border-radius: 50%; filter: blur(40px); animation: aiu-suz 12s ease-in-out infinite alternate; }
 .aip__fon i:nth-child(1) { width: 200px; height: 200px; right: -30px; top: -60px; background: rgb(255 200 0 / 0.4); }
 .aip__fon i:nth-child(2) { width: 160px; height: 160px; left: -40px; bottom: -70px; background: rgb(214 40 58 / 0.4); animation-delay: -5s; }
-.aip .aiu-shar { position: absolute; right: 8%; top: 50%; margin-top: calc(var(--d) / -2 - 10px); }
+.aip .aiu-shar { position: absolute; right: 7%; top: 50%; margin-top: calc(var(--d) / -2); }
+.aip--keng .aiu-shar--plitka, .fm__k--keng .aiu-shar--plitka { --d: 180px; }
+/* 18.12 (Sultan «oddiy»): aylanib yonadigan chegara + neyron to'r fon */
+.aip::before { content: ''; position: absolute; inset: 0; z-index: 3; padding: 1.5px; border-radius: inherit; pointer-events: none;
+  background: conic-gradient(from var(--aiu-a), transparent 0 55%, #ffc800 70%, #d6283a 80%, transparent 92%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: aip-chegara 4s linear infinite; }
+@keyframes aip-chegara { to { --aiu-a: 360deg; } }
+.aip::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.35;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg stroke='%23ffc800' stroke-width='.6' fill='none' opacity='.6'%3E%3Cpath d='M10 20L60 8L110 30L90 80L40 100L10 20L90 80M60 8L40 100M110 30L40 100'/%3E%3C/g%3E%3Cg fill='%23ffc800'%3E%3Ccircle cx='10' cy='20' r='2'/%3E%3Ccircle cx='60' cy='8' r='2'/%3E%3Ccircle cx='110' cy='30' r='2'/%3E%3Ccircle cx='90' cy='80' r='2'/%3E%3Ccircle cx='40' cy='100' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 120px 120px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000 75%); mask-image: linear-gradient(90deg, transparent 20%, #000 75%); animation: aip-tor 30s linear infinite; }
+@keyframes aip-tor { to { background-position: 120px 120px; } }
+.aip:hover .aiu-shar { transform: scale(1.06); }
 .aip__mt { position: relative; display: grid; gap: 6px; min-width: 0; max-width: 62%; }
-.aip strong { font: 800 24px/1.1 var(--f-sarlavha); }
+.aip strong { font: 800 28px/1.05 var(--f-sarlavha); background: linear-gradient(90deg, #fff, #ffe27a 60%, #ffc800); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .aip__qator { display: inline-flex; align-items: center; gap: 2px; min-height: 30px; padding: 6px 10px; border-radius: 12px; background: rgb(255 255 255 / 0.1); border: 1px solid rgb(255 255 255 / 0.12); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-size: 13px; color: rgb(255 255 255 / 0.9); white-space: nowrap; overflow: hidden; }
 .aip__savol { overflow: hidden; text-overflow: clip; }
 .aip__kursor { flex: none; width: 2px; height: 15px; background: #ffc800; animation: aiu-miltilla 0.9s steps(1) infinite; }
-.aip__tugma { position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #ffc800; color: #0f172a; box-shadow: 0 0 16px rgb(255 200 0 / 0.5); }
+.aip__tugma { position: absolute; z-index: 2; right: 14px; bottom: 14px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #ffc800; color: #0f172a; box-shadow: 0 0 16px rgb(255 200 0 / 0.5); }
 .aip--kichik { flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 0; aspect-ratio: auto; padding: 14px 10px; border-radius: 16px; text-align: center; }
-.aip--kichik .aiu-shar { position: relative; right: auto; top: auto; margin: 4px 0 0; --d: 64px; }
+.aip--kichik .aiu-shar { position: relative; right: auto; top: auto; margin: 4px 0 0; --d: 72px; }
+.aip--kichik strong { font-size: 18px; }
 .aip--kichik .aip__mt { max-width: 100%; justify-items: center; }
-.aip--kichik strong { font-size: 16px; }
 .aip--kichik .aip__tugma { display: none; }
 .aip--kichik .aip__qator { max-width: 148px; min-height: 26px; padding: 4px 8px; font-size: 11.5px; }
 .aip--kichik { scroll-snap-align: start; }
@@ -156,6 +181,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .aiu-shar, .aiu-shar__ich, .aiu-shar__halqa, .aiu__fon i, .aip__fon i, .aiu__kompozer, .aiu__sar span, .aiu-karta, .aiu__kicker, .aiu__sar { animation: none !important; }
+  .aip::before, .aip::after, .aiu-shar, .aiu-shar__halqa, .aiu__fon i, .aip__fon i, .aiu__kompozer, .aiu__sar span, .aiu-karta, .aiu__kicker, .aiu__sar { animation: none !important; }
   .aiu-soz { opacity: 1; filter: none; transition: none; }
 }
+.aik__rasm { width: 100%; border-radius: 14px; box-shadow: 0 10px 30px rgb(15 23 42 / 0.25); }

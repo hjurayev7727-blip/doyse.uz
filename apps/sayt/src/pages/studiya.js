@@ -136,18 +136,8 @@ function sehrliSahna(F) {
     ),
     h(
       'div.st-sehr__matn',
-      h('p.st-sehr__kicker', ikon('uchqun', { o: 14 }), 'Studio · mo‘jizalar ustaxonasi'),
       h('h2#st-sehr-sar', 'Bugun qanday ', h('span', 'dars'), ' yaratamiz?'),
-      h('p.st-sehr__izoh', 'Mavzuni yozing — savollar, o‘yinlar va doska bir zumda tayyor bo‘ladi.'),
       h('form.st-sehr__forma', { onsubmit: yubor }, h('span.st-sehr__ik', ikon('qidiruv', { o: 20 })), m.node, h('button.st-sehr__tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', 'Yaratish'))),
-      h(
-        'ol.st-sehr__qadam',
-        ...[
-          ['qalam', 'Mavzu'],
-          ['oyinlar', 'O‘yinlar'],
-          ['monitor', 'Doskada jonli'],
-        ].map(([ik, n], i) => h('li', { style: { '--i': i } }, ikon(ik, { o: 16 }), n)),
-      ),
     ),
   );
 }
