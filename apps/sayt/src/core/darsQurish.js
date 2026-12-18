@@ -4,7 +4,7 @@ import { apiGet } from './api.js';
 
 /** Bosqich turlari: [nom, birlik, min, maks] — server dars.mjs TUR bilan bir xil chegaralar. */
 export const TURLAR = {
-  zanjir: ["O'yin", 'savol', 1, 30],
+  zanjir: ["O'yin", 'savol', 1, 200],
   sorov: ["So'rov", 'savol', 1, 10],
   nazorat: ['Nazorat testi', 'savol', 10, 10],
   kazus: ['Kazus', 'daqiqa', 3, 40],
@@ -20,7 +20,7 @@ export const TURLAR = {
   belgi: ['Belgilash', 'daqiqa', 1, 15],
   jadval: ['Jadval', 'daqiqa', 1, 15],
   yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
-  doska: ["Doska o'yini", 'savol', 1, 30],
+  doska: ["Doska o'yini", 'savol', 1, 200],
   // 17.12: ma'ruza vositalari
   sudya: ['Siz sudyasiz', 'daqiqa', 1, 10],
   shart: ['Shartlar ro‘yxati', 'daqiqa', 1, 15],
@@ -263,7 +263,52 @@ export function vaqtMosla(sg, maqsad) {
   return yangi;
 }
 
-export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy, daq }) {
+/** 18.12 (Sultan): o'yinlardagi savollar soni = zanjir + doska bosqichlari n yig'indisi. */
+export const savolliJami = sg => (sg || []).reduce((a, s) => a + (s.t === 'zanjir' || s.t === 'doska' ? s.n : 0), 0);
+/** Savollar sonini N ga keltiradi: har o'yinga proporsional (kamida 1, ko'pi bilan 200); vaqt daqiqa() orqali o'zi o'zgaradi. */
+export function savolSoniMosla(sg, N) {
+  const L = (sg || []).filter(s => s.t === 'zanjir' || s.t === 'doska');
+  const S0 = L.reduce((a, s) => a + s.n, 0);
+  N = Math.max(L.length, Math.min(200 * L.length, Math.round(N)));
+  if (!L.length || !S0) return sg;
+  for (const s of L) s.n = Math.max(1, Math.min(200, Math.round((s.n * N) / S0)));
+  let farq = N - L.reduce((a, s) => a + s.n, 0);
+  for (let i = 0; farq && i < 2000; i++) {
+    const s = L[i % L.length];
+    const d = Math.sign(farq);
+    if (s.n + d < 1 || s.n + d > 200) continue;
+    s.n += d;
+    farq -= d;
+  }
+  return sg;
+}
+const aralashQ = a => {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+/** 18.12: bir nechta mavzudan savol yig'ish — teng bo'linadi (mavzuda yetmasa, qolgan mavzulardan to'ldiriladi). */
+export async function savolYig(sets, P) {
+  const R = await Promise.all(sets.map(set => apiGet('baza', { set, n: 300 }).catch(() => ({}))));
+  const havza = R.map(r => aralashQ(r.qs || []));
+  const olingan = havza.map(() => []);
+  const q = Math.floor(P / Math.max(1, sets.length));
+  havza.forEach((H, i) => olingan[i].push(...H.splice(0, q)));
+  let kerak = P - olingan.reduce((a, x) => a + x.length, 0);
+  for (let t = 0; kerak > 0 && havza.some(H => H.length) && t < 5000; t++) {
+    const i = t % havza.length;
+    if (havza[i].length) (olingan[i].push(havza[i].shift()), kerak--);
+  }
+  // mavzular aralash tartibda ketsin
+  const seen = new Set();
+  const qs = aralashQ(olingan.flat()).filter(x => !seen.has(x.q) && seen.add(x.q));
+  return { qs, kz: R.map(r => r.kz).find(Boolean) || null, sds: aralashQ(R.flatMap(r => r.sds || [])).slice(0, 3), jami: R.reduce((a, r) => a + (r.jami || 0), 0) };
+}
+
+export async function darsYasash({ set, sets, sn, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy, daq }) {
   // 17.12: tayyor ma'ruza (slaydlar, video, sudya, daraxt, turnir) — o'yin savollari va variantlari aralash tartibda
   if (MARUZA[tpl]) {
     const d = structuredClone((await MARUZA[tpl]()).default);
@@ -293,7 +338,7 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const [q, v, bz] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     !kon && !sgAI?.length && asos.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
-    qs?.length || !G.length ? {} : apiGet('baza', { set, n: 40 }).catch(() => ({})),
+    qs?.length || !G.length ? {} : sets?.length > 1 || sn ? savolYig(sets?.length ? sets : [set], Math.max(sn || 0, 40)).catch(() => ({})) : apiGet('baza', { set, n: 40 }).catch(() => ({})),
   ]);
   if (!qs?.length && bz?.qs?.length >= 10) qs = bz.qs.map(({ d, ...x }) => x);
   // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
@@ -313,6 +358,7 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const matn = bzKazus || kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
   const yt = v?.v?.[set]?.yt;
   // maruza12: ma'ruza qismlari — slaydlar, birinchi slaydda mavzu nomi (ustoz «Mazmuni»da o'z slaydlarini qo'shadi)
+  const ko = sets?.length > 1 ? ' + ' + (sets.length - 1) + ' mavzu' : '';
   const sarlavha = String(nom || G[0]?.title || 'Ma’ruza').slice(0, 120);
   const sudyalar = [...(bz?.sds || [])];
   const sudyaBosqich = d => ({ txt: d.txt, q: 'Sudya sifatida qanday qaror qilasiz?', o: d.o, c: d.c, e: d.e || '', tm: 30 });
@@ -321,7 +367,9 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
     .map(s => (s.t === 'sudya' && !s.txt ? (sudyalar.length ? { ...s, ...sudyaBosqich(sudyalar.shift()) } : null) : s))
     .filter(Boolean)
     .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
+  const sgY = YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2;
+  if (sn) savolSoniMosla(sgY, sn); // 18.12: ustoz tanlagan savollar soni (vaqt o'zi mos keladi)
+  return { nm: (String(nom || G[0]?.title || 'Dars').slice(0, 80 - ko.length) + ko).slice(0, 80), set, ...(sets?.length > 1 ? { ss: sets } : {}), fanN: '', tags: [], sg: sgY, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

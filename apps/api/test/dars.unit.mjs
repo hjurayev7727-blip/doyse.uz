@@ -26,7 +26,7 @@ let sg = cleanSg([
   null,
 ]);
 ok(sg.length === 5, 'begona tur va null tashlanadi', sg);
-ok(sg[0].n === 30 && sg[0].k === 'bal', 'savol soni 30 dan oshmaydi', sg[0]);
+ok(sg[0].n === 99 && sg[0].k === 'bal', 'savol soni 200 gacha (18.12)', sg[0]);
 ok(sg[1].k === 'quiz' && sg[1].n === 1 && sg[1].name === 'Bosqich', "noma'lum o'yin → quiz, bo'sh nom", sg[1]);
 ok(
   sg[2].n === 3 && sg[2].txt.length === 1500 && sg[2].name === 'A B',

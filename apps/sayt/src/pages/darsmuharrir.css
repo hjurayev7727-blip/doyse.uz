@@ -618,7 +618,7 @@ button.dm-almash:hover { background: #fff4cc; }
 .dm-ck { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 15px; }
 
 /* 17.12 (Sultan): muharrir oddiy — faqat bosqichlar tartibi va o'chirish; «Batafsil» bossa hamma narsa ochiladi */
-.dm--oddiy .dm-son,
+.dm--oddiy .dm-son:not(.dm-son--sv),
 .dm--oddiy .dm-qalam,
 .dm--oddiy details.dm-mazmun,
 .dm--oddiy details.dm-savollar,
@@ -627,3 +627,9 @@ button.dm-almash:hover { background: #fff4cc; }
 .dm--oddiy .dm-bosqich__nom + .kichik { display: none; }
 .dm--oddiy section.dm-karta:has(details.dm-oz) { display: none; }
 .dm-batafsil { margin: 4px 0 12px; }
+
+/* 18.12: savollar soni (oddiy ko'rinishda ham ko'rinadi) */
+.dm-sv__qator { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dm-sv__jami { font-weight: 700; margin-right: 6px; }
+.dm-sv__in { width: 150px; }
+.dm-son__in { width: 64px; text-align: center; font: inherit; font-weight: 700; border: 1px solid var(--chiz, #d7dbe6); border-radius: 8px; padding: 4px 6px; }

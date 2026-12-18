@@ -91,7 +91,7 @@ export function bazaDars(set, n = 40) {
   const [fan, t] = String(set || '').split('-');
   const T = bazaMavzu(fan, t);
   if (!T) return null;
-  n = Math.max(5, Math.min(80, +n || 40));
+  n = Math.max(5, Math.min(300, +n || 40));
   // jonli xonada savol matni 240 belgigacha (jonli-sozlama.mjs savolTekshir) — uzunroqlari Studiyaga berilmaydi
   const qs = shuf(T.qs.filter(x => x.q.length <= 240)).slice(0, n);
   const kz = shuf(T.kz)[0] || null;

@@ -9,7 +9,7 @@ import { fanlar } from '../core/malumot.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishKerak, bosh, xato, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
-import { DOSKA_NOM, MARUZA_T, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila } from '../core/darsQurish.js';
+import { DOSKA_NOM, MARUZA_T, TURLAR, OZ_K, oyinTanlovi, oyinNomi, sinovda, daqiqa, jamiDaqiqa, darsYasash, nomYangila, savolliJami, savolSoniMosla, savolYig } from '../core/darsQurish.js';
 import { coinYangila } from '../ui/qobiq.js';
 import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
@@ -103,7 +103,7 @@ async function yangi(q) {
       const o = {};
       for (const k of ['tm', 'lb']) if (q.get(k) != null && q.get(k) !== '') o[k] = Number(q.get(k));
       if (q.get('mus') != null) o.mus = q.get('mus');
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0', daq: Number(q.get('dq')) || 0 });
+      l = await darsYasash({ set, sets: (q.get('sets') || '').split(',').filter(x => /^[a-z0-9]+-[a-z0-9]+$/.test(x)), sn: Number(q.get('sn')) || 0, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0', daq: Number(q.get('dq')) || 0 });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
@@ -271,7 +271,8 @@ function muharrir(l, fans, query) {
     tek.scrollIntoView({ block: 'center' });
   };
   const meta = h('p.dm-meta');
-  const metaYangila = () => meta.replaceChildren([l.fanN || fans.find(f => f.id === l.set.split('-')[0])?.n, l.sg.length + ' bosqich', jamiDaqiqa(l) + ' daqiqa'].filter(Boolean).join(' · '));
+  let svYang = () => {};
+  const metaYangila = () => (svYang(), meta.replaceChildren([l.fanN || fans.find(f => f.id === l.set.split('-')[0])?.n, l.sg.length + ' bosqich', jamiDaqiqa(l) + ' daqiqa'].filter(Boolean).join(' · ')));
   const nom = h('input.kiritma.dm-nom', { value: l.nm, maxlength: 80, 'aria-label': 'Dars nomi', oninput: e => ((l.nm = e.target.value.trim() || 'Nomsiz dars'), saqla()) });
 
   const ro = h('ol.dm-bosqichlar');
@@ -304,7 +305,7 @@ function muharrir(l, fans, query) {
           : h('span.dm-almash.dm-almash--tur', h('img', { src: '/rasm/oyin/' + bosqichRasm(s) + '.webp', alt: '', width: 64, height: 36 }), h('input.kiritma.dm-bosqich__nom', { value: s.name, maxlength: 60, 'aria-label': i + 1 + '-bosqich nomi', oninput: e => ((s.name = e.target.value.trim() || tnom), saqla()) })),
       ),
       birlik
-        ? h('div.dm-son', kichik('−', 'Kamaytirish', qadam(-1), s.n <= min), h('span', h('b', String(s.n)), ' ' + birlik), kichik('+', 'Ko‘paytirish', qadam(1), s.n >= maks))
+        ? h('div.dm-son' + (birlik === 'savol' ? '.dm-son--sv' : ''), kichik('−', 'Kamaytirish', qadam(-1), s.n <= min), h('span', birlik === 'savol' && maks > 30 ? h('input.dm-son__in', { type: 'number', inputmode: 'numeric', min, max: maks, value: s.n, 'aria-label': 'Savollar soni', onchange: e => ((s.n = Math.max(min, Math.min(maks, Math.round(+e.target.value) || min))), ozgar()) }) : h('b', String(s.n)), ' ' + birlik), kichik('+', 'Ko‘paytirish', qadam(1), s.n >= maks))
         : h('div.dm-son', h('span', daqiqa(s) + ' daqiqa')),
       h(
         'div.dm-amallar',
@@ -407,6 +408,33 @@ function muharrir(l, fans, query) {
   havolaYangila();
   const ckKat = h('input', { type: 'checkbox', checked: !!l.ck, onchange: e => ((l.ck = e.target.checked ? 1 : 0), saqla()) });
   const havolaBlok = h('section.dm-karta.dm-havola', h('div.dm-havola__qator', maydon('Ochiqlik', ocTanla), maydon('Havola nomi', slKir)), slOld, h('label.dm-ck', ckKat, h('span', 'Muallif (Creator) ismini ko‘rsatish')));
+  // 18.12 (Sultan): savollar soni — tayyor tugmalar va raqam; vaqt o'zi mos keladi; yetmasa mavzu(lar) bazasidan to'ldiriladi
+  const svEl = h('span.dm-sv__jami', { 'aria-live': 'polite' });
+  const svHolat = h('small.kichik');
+  const svYoz = h('input.kiritma.dm-sv__in', { type: 'number', min: 1, max: 2000, inputmode: 'numeric', placeholder: 'Boshqa son', 'aria-label': 'Savollar soni' });
+  const svQoy = async N => {
+    N = Math.max(1, Math.min(2000, Math.round(+N) || 0));
+    if (!N) return;
+    svHolat.textContent = 'Savollar tayyorlanmoqda…';
+    if (N > (l.qs?.length || 0) && l.set) {
+      const Y = await savolYig(l.ss?.length ? l.ss : [l.set], N).catch(() => null);
+      if (Y?.qs?.length) {
+        const bor = new Set((l.qs || []).map(x => x.q));
+        l.qs = [...(l.qs || []), ...Y.qs.filter(x => !bor.has(x.q))].slice(0, 400);
+      }
+    }
+    const min = (l.sg || []).filter(x => x.t === 'zanjir' || x.t === 'doska').length;
+    savolSoniMosla(l.sg, Math.max(N, min));
+    ozgar();
+    svHolat.textContent = N > (l.qs?.length || 0) ? 'Bazada ' + (l.qs?.length || 0) + ' ta savol bor — qolgani takrorlanadi.' : '';
+  };
+  svYang = () => (svEl.textContent = savolliJami(l.sg) + ' savol · ' + jamiDaqiqa(l) + ' daqiqa');
+  const svBlok = h(
+    'section.dm-karta.dm-sv',
+    h('h2.dm-sar', 'Savollar soni'),
+    h('div.dm-sv__qator', svEl, ...[20, 40, 80, 160].map(n => h('button.chip', { type: 'button', onclick: () => svQoy(n) }, String(n))), svYoz, h('button.btn.btn--oq.btn--kichik', { type: 'button', onclick: () => svQoy(svYoz.value) }, 'Qo‘llash')),
+    svHolat,
+  );
   const ozBlok = h('section.dm-karta', h('details.dm-oz', { open: !!l.qs?.length }, h('summary.dm-sar', 'O‘z savollarim (ixtiyoriy)'), ozSavol.node));
   chiz();
   const node = h(
@@ -435,6 +463,7 @@ function muharrir(l, fans, query) {
       ),
     ),
     tek,
+    svBlok,
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
     h('button.btn.btn--oq.btn--kichik.dm-batafsil', { type: 'button', onclick: e => { const y = !node.classList.toggle('dm--oddiy'); localStorage.setItem('dy_dm_batafsil', y ? '1' : '0'); e.currentTarget.textContent = y ? 'Oddiy ko‘rinish' : 'Batafsil'; } }, localStorage.getItem('dy_dm_batafsil') === '1' ? 'Oddiy ko‘rinish' : 'Batafsil'),
     vositalar,

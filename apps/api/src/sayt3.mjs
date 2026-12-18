@@ -1160,7 +1160,7 @@ export const PUBLIC_SAYT3 = {
         : null; // 15.12: bitta xonada 11 doska o'yini — mavzuning hamma savoli
     let qs = g && LIVE_T.includes(g.type) ? liveQs(g) : [];
     // N6/N9: yaratuvchining o'z savollari (7 tur) — tayyor to'plamga qo'shiladi yoki o'zi yetarli
-    const oz = (Array.isArray(b.qs) ? b.qs : []).slice(0, 80).map(JS.savolTekshir).filter(Boolean);
+    const oz = (Array.isArray(b.qs) ? b.qs : []).slice(0, 300).map(JS.savolTekshir).filter(Boolean);
     qs = b.faqatOz ? oz : [...qs, ...oz];
     if (qs.length < (oz.length ? 1 : 3)) return { err: 'type' };
     if (!(await rl(S, 'ln:' + s.tg, 30, 3600))) return { err: 'slow' };
