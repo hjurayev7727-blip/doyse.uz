@@ -7,6 +7,7 @@ import { h, mount } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
+import { oyinSonLimit } from '../core/tarif-son.js';
 import { bor } from '../core/router.js';
 import { sarlavha, kirishUrl, bosh, tugma, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
@@ -58,8 +59,9 @@ export default async function oyin({ p, query }) {
   }
   if (!zanjir.length) zanjir = ['quiz'];
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
-  // 18.12 (Sultan): O'yinlar sahifasidan — ?n=5..50 (savollar soni), ?aralash=<fan> (mavzusiz: butun fandan aralash)
-  const son = Number(query.get('n')) >= 5 && Number(query.get('n')) <= 50 ? Math.round(Number(query.get('n'))) : 0;
+  // 18.12 (Sultan): O'yinlar sahifasidan — ?n= (savollar soni), ?aralash=<fan> (mavzusiz: butun fandan aralash)
+  // 18.12 14:39: tarif chegarasi (VIP — cheksiz, Premium 20, bepul 5) — havola qo'lda o'zgartirilsa ham
+  const son = Number(query.get('n')) >= 1 ? Math.min(oyinSonLimit(), Math.round(Number(query.get('n')))) : 0;
   const aralashF = query.get('aralash') || '';
   if (aralashF && !setId) setId = [...MAV.keys()].find(k => k.startsWith(aralashF + '-') && MAV.get(k).tur.has('quiz')) || '';
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith('jh-')) || [...MAV.keys()][0] || '';
@@ -192,12 +194,12 @@ export async function yukla(m, MAV, zanjir, kerakSon = 0) {
   const kerak = new Set(zanjir.map(k => TALAB[k][0]));
   const D = { q: [], p: [], t: [], w: [], o: [], i: {} };
   const ish = [];
-  // 18.12: aralash — butun fanning tasodifiy mavzularidan (kerakli songacha, ko'pi bilan 8 so'rov)
+  // 18.12: aralash — butun fanning tasodifiy mavzularidan (kerakli songacha)
   if (m.aralash && kerak.has('q')) {
     const need = kerakSon || zanjir.filter(k => TALAB[k][0] === 'q').reduce((a, k) => a + TALAB[k][1], 0);
-    const L = aralash([...MAV.values()].filter(x => x.fan === m.fan && x.tur.has('quiz'))).slice(0, 8);
+    const L = aralash([...MAV.values()].filter(x => x.fan === m.fan && x.tur.has('quiz')));
     for (const x of L) {
-      if (D.q.length >= need * 1.5) break;
+      if (D.q.length >= need + 5) break;
       const r = await apiGet('oyin', { id: x.id + '-quiz' }, { ttl: 0 });
       if (r?.items) D.q.push(...r.items);
     }
@@ -347,7 +349,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           if (tugadi) return;
           tugadi = true;
           const p = Math.max(0, Math.min(1, ulush || 0));
-          const nn = Math.max(1, Math.min(50, son || n));
+          const nn = Math.max(1, son || n);
           const ok = Math.round(p * nn);
           natija.push({ key, n: nn, ok });
           if (!tayyorD) api('web.result', { token: S.token, id: 'mix-' + key, fan: m.fan, n: nn, ok });

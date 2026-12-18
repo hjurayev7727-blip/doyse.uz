@@ -5,6 +5,7 @@ import './fan.css';
 import { h, mount } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
+import { oyinSonLimit } from '../core/tarif-son.js';
 import { fanlar } from '../core/malumot.js';
 import { bosh, tugma, bolimBosh, sarlavha, kirishUrl } from '../ui/komponent.js';
 import { songgiQosh } from '../core/malumot.js';
@@ -94,7 +95,7 @@ function oyinXizmat(id) {
 }
 
 /** 18.12 (Sultan 14 karta): o'yin sahifasi — katta rasm ustida nom va shior (+ rekord), ostida bitta karta:
-    fan (18.12 Sultan: «mening fanim» yo'q — ro'yxatdagi birinchi fan, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich 5–50), Boshlash. */
+    fan (18.12 Sultan: «mening fanim» yo'q — ro'yxatdagi birinchi fan, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich: VIP — bazadagi hammasi, Premium — 20, bepul — 5), Boshlash. */
 async function oyinSahifa(o) {
   const [r, L] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))]);
   const MAV = new Map();
@@ -111,26 +112,95 @@ async function oyinSahifa(o) {
   const kirgan = kirganmi();
   // savollar soni faqat test (q) o'yinlarida — Juftlash/Xotira/Tasnif o'z hajmida qoladi
   const testmi = TALAB_Q.has(o.id);
-  let son = Number(localStorage.getItem('dy_oy_son')) || 10;
-  if (!(son >= 5 && son <= 50)) son = 10;
+  // 18.12 14:39 (Sultan): bir ishlashda — VIP bazadagi hammasi, Premium 20, bepul 5
+  const LIMIT = oyinSonLimit();
   const izoh = h('p.oyp-izoh', { role: 'status' });
-  // 18.12 (karta 9C): surgich 5–50, katta raqam bilan
+  let son = Number(localStorage.getItem('dy_oy_son')) || 10;
+  if (!(son >= 5)) son = 10;
+  // 18.12 14:47 (Sultan + 5 karta): surgich mavzudagi HAMMA savolgacha, ustida tarif belgilari
+  // (Bepul 5 · Premium 20 · VIP hammasi); o'z chegarangizdan yuqorisi qulfli, u yerga surilsa — taklif.
   const sonRaqam = h('strong.oyp-surgich__son');
-  const surgich = h('input.oyp-surgich__kirit', { type: 'range', min: 5, max: 50, step: 5, value: son, 'aria-label': 'Savollar soni' });
-  const sonChiplar = h('div.oyp-surgich', h('div.oyp-surgich__bosh', sonRaqam, h('span', 'ta savol')), surgich, h('div.oyp-surgich__chet', h('span', '5'), h('span', '50')));
+  const surgich = h('input.oyp-surgich__kirit', { type: 'range', min: 5, max: 50, step: 1, value: son, 'aria-label': 'Savollar soni' });
+  const belgilar = h('div.oyp-belgilar', { 'aria-hidden': 'true' });
+  const taklif = h('div.oyp-taklif', { role: 'status' });
+  const sonChiplar = h('div.oyp-surgich', h('div.oyp-surgich__bosh', sonRaqam, h('span', 'ta savol')), h('div.oyp-surgich__iz', surgich, belgilar), taklif);
   let m;
-  const mavzuSoni = () => (m?.val() ? m.son?.() || 0 : 0);
+  // bazadagi savollar: mavzu tanlansa — shu mavzu, aralashda — butun fan
+  const bazada = () => (m?.val() ? m.son?.() || 0 : m?.jami?.() || 0);
+  const TARIF = [
+    { nom: 'Bepul', son: 5, sinf: 'bepul' },
+    { nom: 'Premium', son: 20, sinf: 'premium', url: '/tariflar?tarif=premium' },
+    { nom: 'VIP', son: Infinity, sinf: 'vip', url: '/tariflar?tarif=vip' },
+  ];
+  let maks = 50;
+  let qulfga = false; // oxirgi surishda qulfli qismga urindimi
+  const foiz = x => ((x - 5) / Math.max(1, maks - 5)) * 100;
+  const taklifChiz = () => {
+    // Bepul → Premium (20) VA VIP (hammasi) ikkalasi; Premium → VIP
+    if (LIMIT === Infinity || maks <= LIMIT) return taklif.replaceChildren();
+    const joy = m?.val() ? 'mavzudagi' : 'fandagi';
+    const btn = t => h('a.oyp-taklif__btn.oyp-taklif__btn--' + t.sinf, { href: t.url }, t.nom + ' olish');
+    const premBor = LIMIT < 20 && maks > LIMIT;
+    const vipBor = maks > Math.max(LIMIT, 20);
+    const matn = premBor && vipBor
+      ? 'Premium bilan 20 tagacha, VIP bilan bu ' + joy + ' hamma savollar'
+      : premBor ? Math.min(20, maks) + ' tagacha — Premium bilan' : 'VIP bilan bu ' + joy + ' hamma savollar';
+    taklif.className = 'oyp-taklif' + (qulfga ? ' oyp-taklif--faol' : '');
+    taklif.replaceChildren(
+      ikon('qulf', { o: 16 }),
+      h('span', matn),
+      h('div.oyp-taklif__tugmalar', premBor ? btn(TARIF[1]) : null, vipBor || !premBor ? btn(TARIF[2]) : null),
+    );
+  };
   const sonChiz = () => {
-    const bor_ = mavzuSoni();
+    const bor_ = bazada();
+    maks = Math.max(5, bor_ || (LIMIT === Infinity ? 50 : Math.max(LIMIT, 20)));
+    const chegara = Math.min(LIMIT, maks);
+    const eslangan = Number(localStorage.getItem('dy_oy_son')) || son;
+    son = Math.max(5, Math.min(chegara, eslangan));
+    surgich.max = String(maks);
+    surgich.step = String(maks > 200 ? 5 : 1);
+    surgich.value = String(son);
     sonRaqam.textContent = String(son);
-    surgich.style.setProperty('--f', ((son - 5) / 45) * 100 + '%');
-    izoh.textContent = m?.val() ? (bor_ && bor_ < son ? 'Bu mavzuda ' + bor_ + ' ta savol bor — hammasi beriladi.' : '') : 'Mavzu tanlanmasa — butun fandan aralash savollar.';
+    surgich.style.setProperty('--f', foiz(son) + '%');
+    surgich.style.setProperty('--q', (LIMIT === Infinity ? 100 : foiz(chegara)) + '%');
+    belgilar.replaceChildren(
+      ...TARIF.filter(t => t.son === Infinity || t.son < maks).map(t => {
+        const x = t.son === Infinity ? maks : t.son;
+        const ochiq = LIMIT >= x;
+        return h('span.oyp-belgi.oyp-belgi--' + t.sinf, { class: ochiq ? 'ochiq' : 'yopiq', style: { left: `calc(${foiz(x)}% + ${15 - foiz(x) * 0.3}px)` } }, h('i'), h('b', t.nom), t.son === Infinity ? null : h('small', String(x)));
+      }),
+    );
+    // yorliqlar ustma-ust tushsa (masalan Bepul 5 va Premium 20 yaqin) — keyingisi ikkinchi qatorga
+    requestAnimationFrame(() => {
+      let oldingi = null;
+      let ikki = false;
+      for (const b of belgilar.children) {
+        const r = b.getBoundingClientRect();
+        if (oldingi && !oldingi.past && r.left < oldingi.right + 6) {
+          b.classList.add('oyp-belgi--past');
+          ikki = true;
+          oldingi = { right: r.right, past: true };
+        } else oldingi = { right: r.right, past: false };
+      }
+      sonChiplar.classList.toggle('oyp-surgich--ikki', ikki);
+    });
+    taklifChiz();
+    izoh.textContent = m?.val() ? '' : 'Mavzu tanlanmasa — butun fandan aralash savollar.';
   };
   surgich.addEventListener('input', () => {
-    son = Number(surgich.value);
+    let v = Number(surgich.value);
+    qulfga = v > LIMIT;
+    if (qulfga) {
+      v = Math.min(LIMIT, maks);
+      surgich.value = String(v);
+      navigator.vibrate?.([10, 30, 10]);
+    } else navigator.vibrate?.(4);
+    son = v;
     localStorage.setItem('dy_oy_son', String(son));
-    navigator.vibrate?.(4);
-    sonChiz();
+    sonRaqam.textContent = String(son);
+    surgich.style.setProperty('--f', foiz(son) + '%');
+    taklifChiz();
   });
   const boshla = tugma('Boshlash', {
     ikonka: 'strelka',
@@ -146,7 +216,7 @@ async function oyinSahifa(o) {
   });
   const mqJoy = h('div.oyp-mavzu');
   const mqChiz = () => {
-    m = mavzuQidiruv(F.filter(f => f.id === fan), { filtr: x => mos.has(x.set), soni: true, limit: 60, placeholder: 'Butun fan yoki mavzuni yozing', aralash: 'Aralash: butun fandan', ozgar: sonChiz });
+    m = mavzuQidiruv(F.filter(f => f.id === fan), { filtr: x => mos.has(x.set), soni: true, limit: 60, placeholder: 'Butun fan yoki mavzuni yozing', aralash: 'Aralash: butun fandan', ozgar: sonChiz, yuklandi: sonChiz });
     mqJoy.replaceChildren(m.node);
     sonChiz();
   };

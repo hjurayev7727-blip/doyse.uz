@@ -31,7 +31,7 @@ export async function mavzuSavollari(set) {
 
 /** 16.12 (47 karta, 25A): bitta qidiruv maydoni «Mavzu yozing…» — fan o'zi aniqlanadi.
     Qaytaradi: { node, val() → set ('fan-t'), nom() → mavzu nomi, fan() → fan id, qoy(set) }. */
-export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit = 8, placeholder, aralash } = {}) {
+export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit = 8, placeholder, aralash, yuklandi } = {}) {
   let L = [];
   let tanlangan = null;
   const fanN = id => F.find(f => f.id === id)?.n || '';
@@ -82,12 +82,14 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit 
       if (soni) L = L.filter(x => x.n > 0);
       const x = L.find(y => y.set === set0);
       if (x) qoy(x);
+      yuklandi?.();
     });
   return {
     node: h('div.mq' + (soni ? '.mq--soni' : ''), kiritma, belgi, ruyxat),
     val: () => tanlangan?.set || '',
     nom: () => tanlangan?.nom || '',
     son: () => tanlangan?.n || 0, // 18.12: mavzudagi savollar soni (O'yinlar: savol soni tanlovi)
+    jami: () => L.reduce((a, x) => a + (x.n || 0), 0), // 18.12: ro'yxatdagi barcha mavzular savollari (aralash uchun)
     fan: () => tanlangan?.fan || '',
     matn: () => kiritma.value.trim(), // 17.12: ro'yxatda yo'q mavzu (AI va «O'zim yozaman» uchun)
     qoy: set => qoy(L.find(y => y.set === set) || null),

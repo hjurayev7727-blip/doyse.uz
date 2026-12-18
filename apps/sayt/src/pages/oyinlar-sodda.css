@@ -85,11 +85,16 @@
 .oyp-surgich__son { font: 800 34px/1 var(--f-sarlavha, 'Montserrat', sans-serif); min-width: 2ch; }
 .oyp-surgich__bosh span { font-size: 15px; color: var(--matn-2, #64748b); font-weight: 600; }
 .oyp-surgich__chet { display: flex; justify-content: space-between; font-size: 12px; color: var(--matn-2, #64748b); }
+.oyp-surgich__iz { position: relative; padding-bottom: 34px; }
 .oyp-surgich__kirit {
   --f: 11%;
+  --q: 100%;
   -webkit-appearance: none; appearance: none;
-  width: 100%; height: 10px; margin: 8px 0 2px; border-radius: 999px;
-  background: linear-gradient(90deg, var(--sariq, #FFC800) var(--f), var(--yuza-2, #ece8df) var(--f));
+  width: 100%; height: 10px; margin: 10px 0 2px; border-radius: 999px;
+  background:
+    linear-gradient(90deg, var(--sariq, #FFC800) var(--f), transparent var(--f)),
+    linear-gradient(90deg, var(--yuza-2, #ece8df) var(--q), transparent var(--q)),
+    repeating-linear-gradient(135deg, #e2e5ea 0 6px, #f1f3f6 6px 12px);
   outline-offset: 6px; touch-action: pan-y; cursor: pointer;
 }
 .oyp-surgich__kirit::-webkit-slider-thumb {
@@ -170,3 +175,36 @@
   animation: oyp-nafas 2.6s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) { .oyl-katta__tugma { animation: none; } }
+.oyp-tarif { margin: 4px 0 0; font-size: 12px; color: var(--matn-2, #64748b); }
+.oyp-tarif:empty { display: none; }
+.oyp-tarif a { font-weight: 700; color: #8a6a00; }
+
+/* Tarif belgilari surgich ostida (Bepul 5 · Premium 20 · VIP hammasi) */
+.oyp-belgilar { position: absolute; left: 0; right: 0; top: 24px; height: 34px; pointer-events: none; }
+.oyp-belgi { position: absolute; transform: translateX(-50%); display: grid; justify-items: center; gap: 1px; font-size: 11px; line-height: 1.1; white-space: nowrap; }
+.oyp-belgi i { width: 2px; height: 6px; border-radius: 2px; background: currentColor; opacity: .5; }
+.oyp-belgi b { font-weight: 800; }
+.oyp-belgi small { font-size: 10px; opacity: .8; }
+.oyp-belgi--bepul { color: #64748b; }
+.oyp-belgi--premium { color: #8a6a00; }
+.oyp-belgi--vip { color: #0F172A; }
+.oyp-taklif .oyp-taklif__btn--vip { background: #0F172A; color: #FFC800; }
+.oyp-belgi.yopiq b::after { content: ' 🔒'; font-size: 9px; }
+.oyp-belgi:first-child { transform: translateX(-20%); }
+.oyp-belgi:last-child:not(:first-child) { transform: translateX(-80%); }
+.oyp-belgi--past i { height: 30px; }
+.oyp-surgich--ikki .oyp-surgich__iz { padding-bottom: 60px; }
+
+/* Keyingi tarifga taklif */
+.oyp-taklif { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 4px; padding: 10px 12px; border-radius: 14px; background: #FFF6D6; color: #5b4500; font-size: 13px; font-weight: 600; transition: background-color 200ms ease, transform 200ms ease; }
+.oyp-taklif:empty { display: none; }
+.oyp-taklif span { flex: 1 1 140px; }
+.oyp-taklif__btn { flex: none; padding: 8px 12px; border-radius: 10px; background: var(--sariq, #FFC800); color: #0F172A; font-weight: 800; text-decoration: none; }
+.oyp-taklif__btn:hover { text-decoration: none; filter: brightness(.97); }
+.oyp-taklif--faol { background: #FFE58A; animation: oyp-silk 360ms ease; }
+@keyframes oyp-silk { 0%, 100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .oyp-taklif--faol { animation: none; } }
+/* 18.12 Sultan: VIP = olmos */
+.oyp-belgi--vip b::before { content: '💎 '; font-size: 10px; }
+.oyp-taklif__btn--vip::before { content: '💎 '; }
+.oyp-taklif__tugmalar { display: flex; gap: 8px; flex-wrap: wrap; }
