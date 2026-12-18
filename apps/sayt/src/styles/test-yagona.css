@@ -625,3 +625,19 @@
 :root .imt-savol__manba {
   font-size: calc(var(--tf, 16.5px) - 4px);
 }
+
+/* 18.12 (Sultan): mashqlar ham scroll — kataklarda to'g'ri/xato belgisi */
+.ix-k.ix-k--ok {
+  background: var(--ok, #16a34a);
+  border-color: var(--ok, #16a34a);
+  color: #fff;
+}
+.ix-k.ix-k--xato {
+  background: var(--xato, #d6283a);
+  border-color: var(--xato, #d6283a);
+  color: #fff;
+}
+.ix--mashq .ix-kataklar {
+  max-height: 104px;
+  overflow-y: auto;
+}

@@ -127,6 +127,8 @@ export default async function mashq({ p, query }) {
 const MAQTOV = ['Barakalla!', 'Zo‘r!', 'Aynan shunday!', 'Ajoyib!', 'Mana bu javob!'];
 
 function ijro({ R, rejim, nom, yol, r, qs, query }) {
+  // 18.12 (Sultan): testlar «Keyingi» bilan emas, scroll bilan — tepada nechta savol borligi ko'rinadi. Vaqtli rejimlar (blits, sprint, duel) avvalgidek.
+  if (!R.blits && !R.sprint && rejim !== 'duel') return ijroScroll({ R, rejim, nom, yol, r, qs, query });
   const N = qs.length;
   const res = []; // { id, ok, a }
   let i = 0;
@@ -307,29 +309,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     tugadi = true;
     clearInterval(taymer);
     mount(ildiz, h('div.imt-kutish', h('div.imt-kutish__aylana'), h('p', 'Natija hisoblanmoqda…')));
-    const n = res.length;
-    const ok = res.filter(x => x.ok).length;
-    const sorov = [];
-    const sertBank = sert(query);
-    if (rejim === 'diagnostika') sorov.push(api('diag.finish', { stok: S.stok, res, ...(sertBank ? { bank: 'sert' } : {}) }));
-    else if ((R.blits || R.sprint) && r.sid) sorov.push(api('blitz.done', { stok: S.stok, sid: r.sid, ans: qs.map((_, k) => res[k]?.a ?? null) }));
-    else if (rejim === 'duel') sorov.push(api('m6.duel.rand.done', { stok: S.stok, id: r.id, ans: qs.map((_, k) => res[k]?.a ?? null) }));
-    else if (rejim === 'qonun') {
-      sorov.push(api('sert.finish', { token: S.token, id: r.id, qism: 1, javoblar: [] }));
-      try {
-        localStorage.removeItem(r.kalit);
-      } catch {}
-    } else if (rejim === 'mavzu') sorov.push(api('web.result', { token: S.token, id: query.get('set') + '-quiz', n, ok }));
-    else if (rejim !== 'bugun' && rejim !== 'duel') sorov.push(api('act.add', { stok: S.stok, n, ok }));
-    if (rejim !== 'bugun' && rejim !== 'mavzu' && rejim !== 'qonun') sorov.push(api('xk.ans', { stok: S.stok, res, ...(sertBank ? { token: S.token, bank: 'sert' } : {}) }).then(x => takrorlashYangila(x, sertBank)));
-    if (rejim === 'bugun' && !fin) {
-      const x = await api('dt.ans', { stok: S.stok, ans: qs.map((_, k) => res[k]?.a ?? -1) });
-      if (x?.done) fin = x.res || {};
-    }
-    const [d] = await Promise.all(sorov);
-    document.documentElement.classList.remove('toliq-ekran');
-    mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, qs, res, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
-    scrollTo({ top: 0 });
+    fin = await natijaYoz({ R, rejim, nom, yol, r, qs, query, res, fin, ildiz });
   }
 
   mount(
@@ -348,6 +328,197 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
   chiz();
   vaqtBoshla();
   return ildiz;
+}
+
+/** 18.12 (Sultan): mashq — bitta uzun sahifa. Har savol o'z kartasida, javob darhol tekshiriladi (izoh shu kartada),
+ *  tepada yopishqoq panel: savollar kataklari (to'g'ri — yashil, xato — qizil), hisob, A− / A+, «Yakunlash». */
+function ijroScroll({ R, rejim, nom, yol, r, qs, query }) {
+  const N = qs.length;
+  const javob = new Array(N).fill(null); // tanlangan variant
+  const okl = new Array(N).fill(null); // 1 / 0
+  if (rejim === 'bugun' && Array.isArray(r.a)) r.a.forEach((x, k) => x !== null && k < N && ((javob[k] = x), (okl[k] = x === qs[k].c ? 1 : 0)));
+  if (Array.isArray(r.oldin)) r.oldin.forEach((x, k) => x != null && k < N && ((javob[k] = x), (okl[k] = r.oklar?.[k] ? 1 : 0)));
+  const kutish = new Set();
+  let fin = null;
+  let tugadi = false;
+
+  const ildiz = shriftUlash(h('div.imt.ix.ix--mashq'));
+  const hisob = h('span.ix-hisob');
+  const kataklar = h('div.ix-kataklar', { role: 'list', 'aria-label': 'Savollar' });
+  const katak = qs.map((_, k) => h('button.ix-k', { type: 'button', role: 'listitem', 'aria-label': k + 1 + '-savol', onclick: () => ot(k) }, String(k + 1)));
+  mount(kataklar, katak);
+  const bolim = qs.map((_, k) => h('article.ix-s', { id: 'ix-' + (k + 1), 'data-i': k, 'aria-label': k + 1 + '-savol' }));
+
+  function holat() {
+    let bor_ = 0;
+    let tog = 0;
+    katak.forEach((b, k) => {
+      b.classList.toggle('ix-k--ok', okl[k] === 1);
+      b.classList.toggle('ix-k--xato', okl[k] === 0);
+      if (okl[k] != null) bor_++;
+      if (okl[k] === 1) tog++;
+    });
+    hisob.textContent = bor_ + ' / ' + N + (bor_ ? ' · ' + tog + ' to‘g‘ri' : '');
+  }
+
+  function chiz(k) {
+    const q = qs[k];
+    const t = javob[k];
+    const javobBor = t !== null;
+    const tog = javobBor && t === q.c;
+    const bloklar = savolMatn(String(q.q || '').replace(/^\s*\d{1,3}\s*[.)]\s+/, ''));
+    bloklar[0].prepend(h('b.ix-s__n', k + 1 + '.'), ' ');
+    mount(
+      bolim[k],
+      h(
+        'div.ix-s__ich',
+        (q.why === 'x' || q.why === 'w') && h('div.imt-savol__bosh', h('span.imt-teg', q.why === 'x' ? 'Oldingi xato' : 'Zaif mavzu')),
+        ...bloklar,
+        h(
+          'div.imt-variant',
+          { role: 'radiogroup', 'aria-label': k + 1 + '-savol variantlari', class: qisqaVariant(q.o) ? 'imt-variant--qisqa' : '' },
+          (q.o || []).map((v, j) =>
+            h(
+              'button.imt-v',
+              {
+                type: 'button',
+                role: 'radio',
+                disabled: javobBor || kutish.has(k),
+                'aria-checked': t === j ? 'true' : 'false',
+                class: javobBor ? (j === q.c ? 'imt-v--togri' : j === t ? 'imt-v--xato' : 'imt-v--sokin') : '',
+                onclick: () => tanla(k, j),
+              },
+              h('span.imt-v__harf', 'ABCDEFGH'[j]),
+              h('span.imt-v__matn', abMatn(v)),
+            ),
+          ),
+        ),
+        javobBor &&
+          h(
+            'div.imt-fikr',
+            { class: tog ? 'imt-fikr--ok' : 'imt-fikr--xato' },
+            h('strong', ikon(tog ? 'tasdiq' : 'yop', { o: 18 }), tog ? MAQTOV[k % MAQTOV.length] : 'Noto‘g‘ri'),
+            q.e && h('p', q.e),
+            q.s && h('p.imt-tahlil__modda', ikon('maqola', { o: 14 }), q.s),
+          ),
+        javobBor && ishonch({ tuzgan: DOYSE_MUALLIF, id: q.id, fan: savolFani(rejim, query), q: q.q }),
+      ),
+    );
+  }
+
+  async function tanla(k, j) {
+    const q = qs[k];
+    if (javob[k] !== null || tugadi || kutish.has(k)) return;
+    if (R.tekshir) {
+      kutish.add(k);
+      bolim[k].setAttribute('aria-busy', 'true');
+      const x = await R.tekshir(r, k, j);
+      kutish.delete(k);
+      bolim[k].removeAttribute('aria-busy');
+      if (x.err) return xabarnomaYoz(x.err === 'done' ? 'Bu urinish yakunlangan. Yangisini boshlang.' : xatoMatni(x.err));
+      Object.assign(q, { c: x.c, e: x.e || q.e, s: x.s || q.s });
+    }
+    javob[k] = j;
+    const ok = j === q.c ? 1 : 0;
+    okl[k] = ok;
+    if (rejim === 'mavzu') ozlashYoz(query.get('set') || '', q.id, ok, r.jami);
+    if (rejim === 'bugun')
+      api('dt.ans', { stok: S.stok, i: k, j }).then(x => {
+        if (x?.done) fin = x.res || {};
+      });
+    if (rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
+    tebranish(ok ? 'light' : 'medium');
+    dispatchEvent(new CustomEvent('dy:javob', { detail: { ok: !!ok } }));
+    chiz(k);
+    holat();
+    if (ok) {
+      const b = bolim[k].querySelector('.imt-v--togri');
+      const kk = b?.getBoundingClientRect();
+      if (kk) konfetti(kk.left + 30, kk.top + kk.height / 2);
+    }
+  }
+
+  const kuz = new IntersectionObserver(
+    L => {
+      for (const x of L) if (x.isIntersecting) katak.forEach((b, k) => b.classList.toggle('ix-k--joriy', k === +x.target.dataset.i));
+    },
+    { rootMargin: '-35% 0px -60% 0px' },
+  );
+  bolim.forEach(b => kuz.observe(b));
+
+  function ot(k) {
+    const el = bolim[k];
+    if (!el) return;
+    const ust = panel.getBoundingClientRect().height + 8;
+    scrollTo({ top: el.getBoundingClientRect().top + scrollY - ust, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+
+  const tasdiq = h('dialog.imt-tasdiq', { 'aria-label': 'Yakunlash' });
+  function yakunSora() {
+    const qolgan = okl.filter(x => x == null).length;
+    if (!qolgan) return yakun();
+    mount(
+      tasdiq,
+      h('h2.h3', 'Yakunlaysizmi?'),
+      h('p', qolgan + ' ta savolga javob berilmagan.'),
+      h('div.imt-tasdiq__amal', tugma('Davom etish', { tur: 'oq', onclick: () => tasdiq.close() }), tugma('Yakunlash', { onclick: () => (tasdiq.close(), yakun()) })),
+    );
+    tasdiq.showModal();
+  }
+
+  async function yakun() {
+    if (tugadi) return;
+    tugadi = true;
+    kuz.disconnect();
+    mount(ildiz, h('div.imt-kutish', h('div.imt-kutish__aylana'), h('p', 'Natija hisoblanmoqda…')));
+    const res = [];
+    qs.forEach((q, k) => okl[k] != null && res.push({ id: q.id, ok: okl[k], a: javob[k] }));
+    fin = await natijaYoz({ R, rejim, nom, yol, r, qs, query, res, fin, ildiz, ans: javob.map(a => a ?? -1) });
+  }
+
+  const panel = h(
+    'header.ix-panel',
+    h(
+      'div.ix-panel__qator',
+      h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => chiqishSora(() => (kuz.disconnect(), orqagaQayt()), R.davomli ? { matn: 'Javoblaringiz saqlandi — keyin shu joydan davom etasiz.' } : {}) }, ikon('yop', { o: 20 })),
+      h('div.ix-nom', h('strong', nom), hisob),
+      shriftTugmalar(ildiz),
+      tugma('Yakunlash', { kichik: true, onclick: yakunSora }),
+    ),
+    kataklar,
+  );
+  qs.forEach((_, k) => chiz(k));
+  holat();
+  mount(ildiz, panel, h('main.ix-tana', ...bolim, h('div.ix-oxir', tugma('Yakunlash', { keng: true, onclick: yakunSora }), muallif({ tuzgan: DOYSE_MUALLIF }))), tasdiq);
+  return ildiz;
+}
+
+/** Yakun: natijani serverga yozish va natija ekrani (Keyingi va scroll rejimlari uchun umumiy). */
+async function natijaYoz({ R, rejim, nom, yol, r, qs, query, res, fin, ildiz, ans }) {
+  const n = res.length;
+  const ok = res.filter(x => x.ok).length;
+  const sorov = [];
+  const sertBank = sert(query);
+  if (rejim === 'diagnostika') sorov.push(api('diag.finish', { stok: S.stok, res, ...(sertBank ? { bank: 'sert' } : {}) }));
+  else if ((R.blits || R.sprint) && r.sid) sorov.push(api('blitz.done', { stok: S.stok, sid: r.sid, ans: qs.map((_, k) => res[k]?.a ?? null) }));
+  else if (rejim === 'duel') sorov.push(api('m6.duel.rand.done', { stok: S.stok, id: r.id, ans: qs.map((_, k) => res[k]?.a ?? null) }));
+  else if (rejim === 'qonun') {
+    sorov.push(api('sert.finish', { token: S.token, id: r.id, qism: 1, javoblar: [] }));
+    try {
+      localStorage.removeItem(r.kalit);
+    } catch {}
+  } else if (rejim === 'mavzu') sorov.push(api('web.result', { token: S.token, id: query.get('set') + '-quiz', n, ok }));
+  else if (rejim !== 'bugun' && rejim !== 'duel') sorov.push(api('act.add', { stok: S.stok, n, ok }));
+  if (rejim !== 'bugun' && rejim !== 'mavzu' && rejim !== 'qonun') sorov.push(api('xk.ans', { stok: S.stok, res, ...(sertBank ? { token: S.token, bank: 'sert' } : {}) }).then(x => takrorlashYangila(x, sertBank)));
+  if (rejim === 'bugun' && !fin) {
+    const x = await api('dt.ans', { stok: S.stok, ans: ans || qs.map((_, k) => res[k]?.a ?? -1) });
+    if (x?.done) fin = x.res || {};
+  }
+  const [d] = await Promise.all(sorov);
+  document.documentElement.classList.remove('toliq-ekran');
+  mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, qs, res, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
+  scrollTo({ top: 0 });
+  return fin;
 }
 
 // P56 (12.12): savol oxiridagi «('DHA' 8-sinf darsligi, 3-dars)» kabi manba matndan ajratiladi va savol ostida kichik qatorda ko'rinadi
