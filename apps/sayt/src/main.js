@@ -57,6 +57,9 @@ yol('/sertifikat/giper/:n?', SM('giper'), { ichki: true });
 yol('/sertifikat/oyin', darvozali(SM('oyin')), { ichki: true, toliq: true });
 yol('/sertifikat/oyin-tanla', SM('oyin-tanla'), { ichki: true });
 yol('/kitob/:id', () => import('./pages/kitob.js'), { ichki: true, toliq: true });
+// 18.12 (Sultan 5-punkt): chempionat — bitta sahifa; eski oraliq sahifa (/sertifikat/chempionat) shu yerga
+yol('/chempionat', () => import('./pages/chempionat.js'), { ichki: true });
+yol('/sertifikat/chempionat', () => Promise.resolve({ default: () => (bor('/chempionat', { almashtir: true }), { node: h('div') }) }));
 yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
 yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });

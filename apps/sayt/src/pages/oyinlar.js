@@ -5,6 +5,7 @@ import './fan.css';
 import { h, mount } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
 import { kirganmi } from '../core/sessiya.js';
+import { bor as borSahifa } from '../core/router.js';
 import { oyinSonLimit } from '../core/tarif-son.js';
 import { fanlar } from '../core/malumot.js';
 import { bosh, tugma, bolimBosh, sarlavha, kirishUrl } from '../ui/komponent.js';
@@ -42,7 +43,7 @@ function oyinKarta(o) {
 }
 
 
-const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus', musobaqa: '/musobaqa', chempionat: '/sertifikat/chempionat' };
+const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus', musobaqa: '/chempionat', chempionat: '/chempionat' };
 
 export default async function oyinlar({ p = {} }) {
   if (p.id) return oyinXizmat(p.id);
@@ -73,6 +74,8 @@ function oyinXizmat(id) {
   const o = [...MEXANIKA, ...MASHQLAR].find(x => x.id === id);
   if (!o) return import('./topilmadi.js').then(m => m.default());
   if (MEXANIKA.some(x => x.id === id)) return oyinSahifa(o);
+  // 18.12 (Sultan 5-punkt): mayda matnli oraliq sahifa yo'q — karta bosilsa to'g'ridan ish ochiladi
+  if (NATIV[id]) return (borSahifa(NATIV[id], { almashtir: true }), { title: o.nom, node: h('div') });
   return {
     title: o.nom,
     desc: o.tavsif,

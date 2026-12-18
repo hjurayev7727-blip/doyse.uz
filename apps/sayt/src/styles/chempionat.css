@@ -1,0 +1,1003 @@
+/* 18.12 (Sultan 5-punkt): Yakshanba chempionati — keyingi vaqt sanog'i, JONLI holat, «Doyse chempioni», shohsupa va arxiv. */
+.chm {
+  display: grid;
+  gap: var(--s5, 20px);
+  max-width: 760px;
+  margin-inline: auto;
+}
+.chm-nom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.chm-nom h1 {
+  margin: 0;
+  font-family: Montserrat Variable, Montserrat, sans-serif;
+  font-size: clamp(26px, 6vw, 36px);
+  line-height: 1.1;
+}
+.chm-ulash,
+.chm-chaqir {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 10px 16px;
+  border: 1px solid var(--chiziq);
+  border-radius: 999px;
+  background: var(--yuza);
+  color: var(--matn);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+  cursor: pointer;
+}
+.chm-ulash:hover,
+.chm-chaqir:hover {
+  border-color: var(--sariq-bos);
+}
+
+/* ---- keyingi chempionat: tungi stadion hero ---- */
+.chm-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  gap: 18px;
+  padding: 24px 20px 22px;
+  border-radius: 28px;
+  background: radial-gradient(120% 80% at 80% 0%, #2b4a8c 0%, transparent 60%), linear-gradient(165deg, #0c1a3a 0%, #0a1430 55%, #120c24 100%);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(10, 20, 48, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.chm-hero--bugun {
+  background: radial-gradient(120% 80% at 80% 0%, #8c2b2b 0%, transparent 60%), linear-gradient(165deg, #2a0c14 0%, #1a0a18 60%, #120c24 100%);
+}
+.chm-hero__nur {
+  position: absolute;
+  z-index: -1;
+  top: -40%;
+  left: 18%;
+  width: 46%;
+  height: 160%;
+  background: linear-gradient(180deg, rgba(255, 214, 90, 0.28), transparent 70%);
+  transform: rotate(24deg);
+  filter: blur(8px);
+  animation: chm-projektor 7s ease-in-out infinite alternate;
+}
+.chm-hero__nur--2 {
+  left: 52%;
+  transform: rotate(-22deg);
+  animation-delay: -3.5s;
+  background: linear-gradient(180deg, rgba(140, 190, 255, 0.22), transparent 70%);
+}
+@keyframes chm-projektor {
+  to {
+    translate: 18% 0;
+  }
+}
+.chm-hero__yulduz {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.chm-hero__yulduz i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.2;
+  animation: chm-yulduz 3s var(--k) ease-in-out infinite;
+}
+@keyframes chm-yulduz {
+  50% {
+    opacity: 0.9;
+    scale: 1.6;
+  }
+}
+.chm-hero__ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.chm-hero__mat {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.chm-hero__teg {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: max-content;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(255, 196, 0, 0.16);
+  color: #ffd54a;
+  font: 800 12px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.12em;
+}
+.chm-hero__teg i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff4d4d;
+  animation: chm-puls 1.2s ease-in-out infinite;
+}
+.chm-hero--bugun .chm-hero__teg {
+  background: #e5383b;
+  color: #fff;
+}
+.chm-hero__kun {
+  font: 900 clamp(38px, 11vw, 56px) / 0.95 Montserrat Variable, Montserrat, sans-serif;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #fff 30%, #ffd54a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.chm-hero__sana {
+  color: rgba(255, 255, 255, 0.75);
+  font: 600 17px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-hero__sana b {
+  color: #ffd54a;
+  font: 800 22px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-hero__kubok {
+  flex: none;
+  width: clamp(84px, 24vw, 120px);
+  height: auto;
+  margin: -6px -4px 0 0;
+  filter: drop-shadow(0 10px 24px rgba(255, 196, 0, 0.45));
+  animation: chm-suz 4s ease-in-out infinite;
+}
+@keyframes chm-suz {
+  50% {
+    translate: 0 -6px;
+    rotate: 3deg;
+  }
+}
+.chm-hero .chm-sn {
+  gap: 8px;
+}
+.chm-hero .chm-sn__p {
+  position: relative;
+  padding: 14px 4px 10px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 20px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+}
+.chm-hero .chm-sn__p::after {
+  content: '';
+  position: absolute;
+  inset: 50% 8px auto;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.35);
+}
+.chm-hero .chm-sn__p b {
+  font-size: clamp(34px, 10vw, 52px);
+  background: linear-gradient(180deg, #fff6c2 0%, #ffc400 60%, #e09a00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+.chm-hero .chm-sn__p small {
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.chm-hero__format {
+  margin: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.85);
+  font: 600 15px/1.3 Inter Variable, Inter, sans-serif;
+}
+.chm-hero__sovrin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+}
+.chm-hero__sovrin > small {
+  margin-right: 2px;
+  color: rgba(255, 255, 255, 0.55);
+  font: 700 11px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.chm-medal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 800 16px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-medal small {
+  color: rgba(255, 255, 255, 0.55);
+  font: 600 11px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-medal b {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #3a2600;
+  font-size: 13px;
+  background: linear-gradient(145deg, #fff1a8, #ffc400 55%, #b97800);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15);
+}
+.chm-medal--2 b {
+  background: linear-gradient(145deg, #ffffff, #c9d1dc 55%, #8a96a8);
+}
+.chm-medal--3 b {
+  color: #fff;
+  background: linear-gradient(145deg, #ffcf9e, #d9853b 55%, #8a4a17);
+}
+.chm-hero__amal {
+  display: grid;
+  gap: 10px;
+}
+.chm-hero__chaqir {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  border: 0;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ffd54a, #ffb800);
+  color: #1a1200;
+  font: 800 17px/1 Montserrat Variable, Montserrat, sans-serif;
+  box-shadow: 0 6px 0 #a87400, 0 14px 30px rgba(255, 184, 0, 0.35);
+  cursor: pointer;
+  transition: translate 0.12s, box-shadow 0.12s;
+}
+.chm-hero__chaqir:active {
+  translate: 0 4px;
+  box-shadow: 0 2px 0 #a87400;
+}
+@media (prefers-reduced-motion: reduce) {
+  .chm-hero__nur,
+  .chm-hero__yulduz i,
+  .chm-hero__kubok {
+    animation: none;
+  }
+}
+.chm-sn {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.chm-sn__p {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 12px 4px 10px;
+  border-radius: 16px;
+  background: #1a1712;
+  color: #fff;
+}
+.chm-sn__p b {
+  font: 800 clamp(28px, 8vw, 44px) / 1 Montserrat Variable, Montserrat, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--sariq);
+}
+.chm-sn__p small {
+  font: 600 12px/1 Inter Variable, Inter, sans-serif;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---- JONLI ---- */
+.chm-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: max-content;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--xato);
+  font: 800 13px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.08em;
+}
+.chm-live i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--xato);
+  animation: chm-puls 1.2s ease-out infinite;
+}
+@keyframes chm-puls {
+  0% {
+    box-shadow: 0 0 0 0 rgba(214, 40, 58, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(214, 40, 58, 0);
+  }
+}
+@keyframes chm-yon {
+  50% {
+    box-shadow: 0 0 0 6px rgba(214, 40, 58, 0.25), 0 18px 40px rgba(214, 40, 58, 0.45);
+  }
+}
+.chm-jonli {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: 16px;
+  padding: 22px 20px;
+  border-radius: 28px;
+  overflow: hidden;
+  color: #fff;
+  background: radial-gradient(90% 60% at 85% 0%, rgba(255, 60, 80, 0.55) 0%, transparent 70%), radial-gradient(70% 50% at 0% 100%, rgba(255, 40, 60, 0.35) 0%, transparent 70%), linear-gradient(170deg, #2a0610 0%, #16030a 60%, #0c0208 100%);
+  box-shadow: 0 0 0 2px rgba(255, 70, 90, 0.5), 0 18px 44px rgba(214, 40, 58, 0.45);
+  animation: chm-yon 2s ease-in-out infinite;
+}
+.chm-jonli__nur {
+  background: linear-gradient(180deg, rgba(255, 80, 100, 0.35), transparent 70%);
+}
+.chm-jonli__ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chm-jonli__efir {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #e5383b;
+  font: 900 13px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.14em;
+  box-shadow: 0 0 24px rgba(255, 60, 80, 0.8);
+}
+.chm-jonli__efir i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  animation: chm-miltil 1s steps(2) infinite;
+}
+@keyframes chm-miltil {
+  50% {
+    opacity: 0.2;
+  }
+}
+.chm-jonli__tolqin {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+}
+.chm-jonli__tolqin i {
+  width: 5px;
+  height: 100%;
+  border-radius: 3px;
+  background: #ff5a6a;
+  transform-origin: center;
+  animation: chm-tolqin 0.9s ease-in-out infinite;
+}
+.chm-jonli__tolqin i:nth-child(2) {
+  animation-delay: -0.2s;
+}
+.chm-jonli__tolqin i:nth-child(3) {
+  animation-delay: -0.45s;
+}
+.chm-jonli__tolqin i:nth-child(4) {
+  animation-delay: -0.1s;
+}
+.chm-jonli__tolqin i:nth-child(5) {
+  animation-delay: -0.6s;
+}
+@keyframes chm-tolqin {
+  0%,
+  100% {
+    scale: 1 0.3;
+  }
+  50% {
+    scale: 1 1;
+  }
+}
+.chm-jonli h2 {
+  margin: 0;
+  font: 900 clamp(36px, 10.5vw, 54px) / 0.98 Montserrat Variable, Montserrat, sans-serif;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #fff 35%, #ffb3ba 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.chm-jonli__son {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.chm-jonli__son b {
+  font: 900 clamp(48px, 14vw, 68px) / 1 Montserrat Variable, Montserrat, sans-serif;
+  color: #ffd54a;
+  text-shadow: 0 0 30px rgba(255, 196, 0, 0.55);
+  font-variant-numeric: tabular-nums;
+}
+.chm-jonli__son span {
+  color: rgba(255, 255, 255, 0.85);
+  font: 700 16px/1.25 Inter Variable, Inter, sans-serif;
+}
+.chm-jonli__tugash {
+  display: grid;
+  gap: 8px;
+}
+.chm-jonli__tugash small {
+  color: rgba(255, 255, 255, 0.6);
+  font: 800 11px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.chm-jonli .chm-sn {
+  grid-template-columns: repeat(3, 1fr);
+}
+.chm-jonli .chm-sn__p:first-child {
+  display: none;
+}
+.chm-jonli .chm-sn__p {
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+.chm-jonli .chm-sn__p b {
+  color: #fff;
+}
+.chm-jonli__tug {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 58px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ffd54a, #ffb800);
+  color: #1a1200;
+  font: 900 19px/1 Montserrat Variable, Montserrat, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 6px 0 #a87400, 0 0 30px rgba(255, 196, 0, 0.4);
+}
+@media (prefers-reduced-motion: reduce) {
+  .chm-jonli__tolqin i,
+  .chm-jonli__efir i {
+    animation: none;
+  }
+}
+
+/* ---- Doyse chempioni ---- */
+.chm-champ {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 8px;
+  min-height: min(132vw, 560px);
+  padding: 22px 20px 24px;
+  border-radius: 28px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: #0a1028;
+  box-shadow: 0 18px 44px rgba(10, 16, 40, 0.4);
+  isolation: isolate;
+}
+.chm-champ__fon {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+.chm-champ::after {
+  content: '';
+  position: absolute;
+  inset: 40% 0 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent, rgba(6, 10, 28, 0.82) 55%, rgba(6, 10, 28, 0.95));
+}
+@keyframes chm-aylan {
+  to {
+    transform: rotate(1turn);
+  }
+}
+.chm-champ__teg {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  translate: -50% 0;
+  padding: 8px 16px 8px 12px;
+  border-radius: 999px;
+  background: rgba(10, 14, 32, 0.65);
+  border: 1px solid rgba(255, 214, 90, 0.5);
+  backdrop-filter: blur(8px);
+  color: #ffd54a;
+  font: 800 13px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.chm-champ__ism {
+  font: 900 clamp(30px, 8.5vw, 44px) / 1.05 Montserrat Variable, Montserrat, sans-serif;
+  letter-spacing: -0.01em;
+  background: linear-gradient(180deg, #fffbe6 20%, #ffd54a 70%, #e6a000);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.6));
+}
+.chm-champ__ball {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-champ__ball b {
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 24px rgba(255, 214, 90, 0.6);
+}
+.chm-champ__ball span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 22px;
+  font-weight: 800;
+}
+.chm-champ__amal {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.chm-champ__tg {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  cursor: pointer;
+}
+.chm-champ__ulash {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: #1a1712;
+  font: 700 15px/1 Inter Variable, Inter, sans-serif;
+  cursor: pointer;
+}
+
+/* ---- bo'limlar ---- */
+.chm-sek {
+  display: grid;
+  gap: 14px;
+}
+.chm-sek__bosh {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.chm-sek__bosh h2 {
+  margin: 0;
+  font: 800 22px/1.2 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-sek__iz {
+  color: var(--matn-2);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+}
+
+/* shohsupa */
+.chm-ss {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  align-items: end;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chm-ss__u {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 0;
+  text-align: center;
+}
+.chm-ss__u strong {
+  max-width: 100%;
+  overflow: hidden;
+  font: 700 14px/1.2 Inter Variable, Inter, sans-serif;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.chm-ss__u small {
+  color: var(--matn-2);
+  font: 600 13px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-ss__harf {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  font: 800 18px/1 Montserrat Variable, Montserrat, sans-serif;
+  background: #e7ebf1;
+  color: #334155;
+}
+.chm-ss__pog {
+  display: grid;
+  place-items: start center;
+  width: 100%;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-radius: 14px 14px 4px 4px;
+  font: 800 28px/1 Montserrat Variable, Montserrat, sans-serif;
+  color: #fff;
+}
+.chm-ss__u--1 .chm-ss__pog {
+  height: 112px;
+  background: linear-gradient(180deg, #ffcf33, #e6a000);
+}
+.chm-ss__u--2 .chm-ss__pog {
+  height: 82px;
+  background: linear-gradient(180deg, #cfd6df, #9aa5b3);
+}
+.chm-ss__u--3 .chm-ss__pog {
+  height: 62px;
+  background: linear-gradient(180deg, #e8a46b, #b8692e);
+}
+.chm-ss__u--1 .chm-ss__harf {
+  width: 66px;
+  height: 66px;
+  background: linear-gradient(160deg, #ffd84d, #e69500);
+  color: #1a1712;
+  box-shadow: 0 0 0 4px #fff3c4;
+}
+.chm-ss__u--2 .chm-ss__harf {
+  background: #dfe4ea;
+}
+.chm-ss__u--3 .chm-ss__harf {
+  background: #f6dcc6;
+  color: #7a3f12;
+}
+
+/* ro'yxat 4–10 */
+.chm-roy {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chm-q {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--yuza-2);
+}
+.chm-q__o {
+  width: 26px;
+  color: var(--matn-3);
+  font: 800 15px/1 Montserrat Variable, Montserrat, sans-serif;
+  text-align: center;
+}
+.chm-q__ism {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 600 15px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-q strong {
+  font: 800 16px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+
+/* boshqa fanlar va arxiv */
+.chm-fanlar,
+.chm-arxiv {
+  display: grid;
+  gap: 8px;
+}
+.chm-fan,
+.chm-hafta {
+  border-radius: 16px;
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+}
+.chm-fan summary,
+.chm-hafta summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.chm-fan summary::-webkit-details-marker,
+.chm-hafta summary::-webkit-details-marker {
+  display: none;
+}
+.chm-fan summary > span:first-child {
+  flex: 1;
+  font: 700 15px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-fan__g {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--matn-2);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-fan[open] > summary svg:last-child,
+.chm-hafta[open] .chm-hafta__s {
+  transform: rotate(90deg);
+}
+.chm-fan > .chm-roy,
+.chm-hafta__ichi {
+  display: grid;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+.chm-hafta__sana {
+  display: grid;
+  justify-items: center;
+  width: 56px;
+  padding: 8px 0;
+  border-radius: 12px;
+  background: #1a1712;
+  color: rgba(255, 255, 255, 0.75);
+  font: 600 12px/1.1 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__sana b {
+  color: var(--sariq);
+  font: 800 22px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-hafta__g {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-hafta__g strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 700 16px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__g small {
+  grid-column: 2;
+  color: var(--matn-2);
+  font: 500 13px/1.3 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__g .chm-toj {
+  grid-row: span 2;
+}
+
+/* ---- bosh sahifa lentasi ---- */
+.chm-uy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 20px;
+  color: #fff;
+  text-decoration: none;
+  background: radial-gradient(120% 160% at 0% 0%, #3a2f12 0%, #14120d 70%);
+  box-shadow: 0 10px 24px rgba(26, 23, 18, 0.25);
+}
+.chm-uy[hidden] {
+  display: none;
+}
+.chm-uy__av {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: linear-gradient(160deg, #ffd84d, #e69500);
+  color: #1a1712;
+  font: 800 16px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-uy__av .chm-toj {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-8deg);
+}
+.chm-uy__m {
+  display: grid;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-uy__m small {
+  color: var(--sariq);
+  font: 700 11px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.chm-uy__m strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 800 17px/1.2 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-uy__vaqt {
+  display: grid;
+  justify-items: end;
+  gap: 3px;
+  flex: none;
+}
+.chm-uy__vaqt small {
+  color: rgba(255, 255, 255, 0.65);
+  font: 600 11px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-uy__vaqt .chm-sn-q {
+  color: var(--sariq);
+  font: 800 15px/1 Montserrat Variable, Montserrat, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.chm-uy--bugun .chm-uy__vaqt small {
+  color: #ff8a8f;
+}
+.chm-uy--jonli {
+  background: radial-gradient(120% 160% at 100% 0%, #ff5a5f 0%, #d6283a 50%, #8e0f1f 100%);
+  animation: chm-yon 2s ease-in-out infinite;
+}
+.chm-uy--jonli .chm-uy__m {
+  gap: 6px;
+}
+.chm-uy--jonli .chm-live {
+  padding: 4px 9px;
+  font-size: 11px;
+}
+.chm-uy--jonli .chm-uy__m strong {
+  font-size: 15px;
+}
+.chm-uy__tug {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--xato);
+  font: 800 14px/1 Inter Variable, Inter, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chm-jonli,
+  .chm-uy--jonli,
+  .chm-live i {
+    animation: none;
+  }
+}
+
+/* o'z natijam */
+.chm-men {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #13284f 0%, #0c1a3a 100%);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(10, 20, 48, 0.25);
+}
+.chm-men--medal {
+  background: linear-gradient(135deg, #3a2a00 0%, #1a1200 100%);
+  box-shadow: 0 0 0 2px #ffc400, 0 12px 28px rgba(255, 184, 0, 0.25);
+}
+.chm-men__halqa {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 84px;
+  height: 84px;
+}
+.chm-men__halqa svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.chm-men__halqa b {
+  font: 900 22px/1 Montserrat Variable, Montserrat, sans-serif;
+  color: #ffd54a;
+}
+.chm-men__m {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-men__m small {
+  color: rgba(255, 255, 255, 0.6);
+  font: 600 13px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-men__m strong {
+  font: 900 30px/1 Montserrat Variable, Montserrat, sans-serif;
+  background: linear-gradient(180deg, #fff 30%, #ffd54a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.chm-men__m span {
+  color: rgba(255, 255, 255, 0.8);
+  font: 600 14px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-men__m span b {
+  color: #fff;
+  font-weight: 800;
+}
+.chm-men__ul {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border: 0;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffd54a, #ffb800);
+  color: #1a1200;
+  box-shadow: 0 4px 0 #a87400;
+  cursor: pointer;
+}
+.chm-hero > *,
+.chm-jonli > * {
+  min-width: 0;
+}
+.chm-sn {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.chm-jonli .chm-sn {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.chm-hero__sovrin {
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.chm-uy__kubok {
+  flex: none;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: 50% 30%;
+  box-shadow: 0 0 0 2px rgba(255, 214, 90, 0.6), 0 6px 16px rgba(255, 184, 0, 0.35);
+}

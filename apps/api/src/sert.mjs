@@ -272,7 +272,7 @@ export const PUBLIC_SERT = {
 
   async 'sert.test'(S, b) {
     if (b._ip && !(await rl(S, 'serttest:' + b._ip, 30, 3600))) return { err: 'slow' };
-    if (b.tur === 'chemp') return chempStart(S, b);
+    if (b.tur === 'chemp') return (await import('./chemp-hafta.mjs')).chempBoshla(S, b); // 18.12: har yakshanba 20:00, 90 daqiqa
     const rasmiy = b.tur === 'rasmiy';
     const pick = (tur, k, qonun) =>
       S.db
