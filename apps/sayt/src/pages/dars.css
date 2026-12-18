@@ -158,9 +158,9 @@
   gap: 18px;
   padding: 34px 20px 24px;
   border-radius: 30px;
-  color: #0f172a;
-  background: radial-gradient(90% 70% at 80% 0%, #fff3b0 0, transparent 60%), linear-gradient(160deg, #ffd84a, #ffc800 55%, #f2b800);
-  box-shadow: 0 22px 44px -18px rgba(230, 180, 0, 0.7);
+  color: #fff;
+  background: radial-gradient(90% 70% at 80% 0%, #ffe27a 0, transparent 60%), linear-gradient(160deg, #ffb800, #ff7a00 60%, #ff5a3c);
+  box-shadow: 0 22px 44px -18px rgba(255, 106, 0, 0.6);
 }
 .dars-kod--vau > *,
 .dars-kod--vau .kod-forma > * {
@@ -186,8 +186,8 @@
   margin: 0;
   text-align: center;
   font: 700 40px/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
-  color: #0f172a;
-  text-shadow: 0 4px 0 #fff;
+  color: #fff;
+  text-shadow: 0 4px 0 #b84a00, 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 .dars-kod--vau .kod-forma {
   position: relative;
@@ -206,9 +206,9 @@
   border: 0;
   border-radius: 16px;
   background: #fff;
-  color: #0f172a;
+  color: #ff7a00;
   font: 800 30px/1 var(--f-sarlavha);
-  box-shadow: 0 6px 0 #d9a900, 0 12px 20px -8px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 0 #c94d00, 0 12px 20px -8px rgba(0, 0, 0, 0.35);
   transform: rotate(-2deg);
   transition: transform 0.15s, outline-color 0.15s;
 }
@@ -216,9 +216,9 @@
   transform: rotate(2deg) translateY(-4px);
 }
 .dars-kod--vau .kod-katak:focus {
-  outline: 4px solid #d6283a;
+  outline: 4px solid #fff;
   outline-offset: 3px;
-  box-shadow: 0 6px 0 #d9a900;
+  box-shadow: 0 6px 0 #c94d00;
   transform: scale(1.06);
 }
 .dars-kod__tugmalar {
@@ -233,9 +233,9 @@
   width: 100%;
   min-height: 58px;
   border-radius: 18px;
-  border: 2.5px solid #0f172a;
-  background: rgba(255, 255, 255, 0.45);
-  color: #0f172a;
+  border: 2.5px solid #fff;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
   font-size: 17px;
   font-weight: 800;
   justify-content: center;
@@ -251,26 +251,26 @@
   min-height: 64px;
   border: 0;
   border-radius: 20px;
-  background: #d6283a;
-  color: #fff;
+  background: #fff;
+  color: #ff5a00;
   font: 700 22px/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
   letter-spacing: 0.04em;
-  box-shadow: 0 7px 0 #9e1b2a, 0 0 0 6px rgba(255, 255, 255, 0.55);
+  box-shadow: 0 7px 0 #c94d00, 0 0 0 6px rgba(255, 255, 255, 0.25);
   animation: dk-puls 2.4s ease-in-out infinite;
 }
 .dars-kod--vau .kod-forma > .btn:active {
   transform: translateY(4px);
-  box-shadow: 0 3px 0 #9e1b2a;
+  box-shadow: 0 3px 0 #c94d00;
 }
 @keyframes dk-puls {
-  0%, 100% { box-shadow: 0 7px 0 #9e1b2a, 0 0 0 6px rgba(255, 255, 255, 0.55); }
-  50% { box-shadow: 0 7px 0 #9e1b2a, 0 0 0 12px rgba(255, 255, 255, 0.2); }
+  0%, 100% { box-shadow: 0 7px 0 #c94d00, 0 0 0 6px rgba(255, 255, 255, 0.25); }
+  50% { box-shadow: 0 7px 0 #c94d00, 0 0 0 12px rgba(255, 255, 255, 0.1); }
 }
 .dars-kod--vau .kiritma-izoh {
   margin: 0;
   text-align: center;
   font-weight: 800;
-  color: #0f172a;
+  color: #fff;
 }
 .dars-kod--vau .kiritma-izoh:empty {
   display: none;
@@ -280,7 +280,7 @@
   text-align: center;
   font-weight: 800;
   color: #fff;
-  background: #d6283a;
+  background: rgba(150, 20, 30, 0.55);
   border-radius: 12px;
   padding: 8px 10px;
 }
