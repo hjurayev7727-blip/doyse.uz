@@ -136,15 +136,20 @@ async function oyinSahifa(o) {
   let qulfga = false; // oxirgi surishda qulfli qismga urindimi
   const foiz = x => ((x - 5) / Math.max(1, maks - 5)) * 100;
   const taklifChiz = () => {
-    // keyingi tarif: Bepul → Premium (20), Premium → VIP (hammasi)
-    const keyingi = LIMIT === Infinity ? null : LIMIT < 20 && maks > LIMIT ? TARIF[1] : TARIF[2];
-    if (!keyingi || maks <= LIMIT) return taklif.replaceChildren();
-    const n = keyingi.son === Infinity ? maks : Math.min(keyingi.son, maks);
+    // Bepul → Premium (20) VA VIP (hammasi) ikkalasi; Premium → VIP
+    if (LIMIT === Infinity || maks <= LIMIT) return taklif.replaceChildren();
+    const joy = m?.val() ? 'mavzudagi' : 'fandagi';
+    const btn = t => h('a.oyp-taklif__btn.oyp-taklif__btn--' + t.sinf, { href: t.url }, t.nom + ' olish');
+    const premBor = LIMIT < 20 && maks > LIMIT;
+    const vipBor = maks > Math.max(LIMIT, 20);
+    const matn = premBor && vipBor
+      ? 'Premium bilan 20 tagacha, VIP bilan bu ' + joy + ' hamma savollar'
+      : premBor ? Math.min(20, maks) + ' tagacha — Premium bilan' : 'VIP bilan bu ' + joy + ' hamma savollar';
     taklif.className = 'oyp-taklif' + (qulfga ? ' oyp-taklif--faol' : '');
     taklif.replaceChildren(
       ikon('qulf', { o: 16 }),
-      h('span', keyingi.son === Infinity ? 'VIP bilan bu ' + (m?.val() ? 'mavzudagi' : 'fandagi') + ' hamma savollar' : n + ' tagacha — Premium bilan'),
-      h('a.oyp-taklif__btn.oyp-taklif__btn--' + keyingi.sinf, { href: keyingi.url }, keyingi.nom + ' olish'),
+      h('span', matn),
+      h('div.oyp-taklif__tugmalar', premBor ? btn(TARIF[1]) : null, vipBor || !premBor ? btn(TARIF[2]) : null),
     );
   };
   const sonChiz = () => {

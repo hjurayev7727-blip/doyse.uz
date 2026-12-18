@@ -207,3 +207,4 @@
 /* 18.12 Sultan: VIP = olmos */
 .oyp-belgi--vip b::before { content: '💎 '; font-size: 10px; }
 .oyp-taklif__btn--vip::before { content: '💎 '; }
+.oyp-taklif__tugmalar { display: flex; gap: 8px; flex-wrap: wrap; }
