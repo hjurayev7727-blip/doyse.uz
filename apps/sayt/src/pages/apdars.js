@@ -12,6 +12,7 @@ import { sarlavha, bosh, tugma, xato, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { manbaAjrat } from '../core/manba.js';
+import { savolMatn, abMatn, bandTozala, shriftUlash, shriftTugmalar } from '../ui/savol-matn.js';
 import { ushlab } from '../core/harakat.js';
 import { statistika } from '../core/malumot.js';
 
@@ -156,8 +157,8 @@ async function urinish(id, query = new URLSearchParams()) {
     const k = L.findIndex(q => !A[q.id]);
     i = k < 0 ? L.length - 1 : k;
   }
-  const joy = h('div.ap-test');
-  const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom, izoh: sinov ? 'Javoblar oxirida tekshiriladi.' : 'Javobdan keyin izoh va manba ko‘rinadi.' }), joy);
+  const joy = shriftUlash(h('div.ap-test'));
+  const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom }), joy);
   let taymer = 0;
 
   const javob = q => A[q.id]?.response;
@@ -189,13 +190,16 @@ async function urinish(id, query = new URLSearchParams()) {
       const tanlangan = kop ? r0?.indexes || [] : r0?.index != null ? [r0.index] : [];
       const fb = A[q.id]?.fb;
       return [
-        p.statements?.length ? h('ol.ap-band', p.statements.map(s => h('li', s))) : null,
+        // 18.12 (Sultan): «1. 1)» takror raqam yo'q — fikrlar imtihondagidek kartada, bitta raqam bilan
+        p.statements?.length
+          ? h('ol.imt-fikrlar', { role: 'list' }, p.statements.map((s, k) => h('li.imt-fikrlar__i', h('span.imt-fikrlar__b', { 'aria-hidden': 'true' }, (/^\s*([a-e])[).]/.exec(s) || [])[1] || String(k + 1)), h('span.imt-fikrlar__t', abMatn(bandTozala(s))))))
+          : null,
         h(
           'div.imt-v-guruh',
           (p.options || []).map((o, j) => {
             let sinf = tanlangan.includes(j) ? '.imt-v--tanlangan' : '';
             if (fb) sinf = ansIdx(fb.answer).includes(j) ? '.imt-v--togri' : tanlangan.includes(j) ? '.imt-v--xato' : '';
-            return h('button.imt-v' + sinf, { type: 'button', disabled: qulf, onclick: () => qoy(q, kop ? { indexes: tanlangan.includes(j) ? tanlangan.filter(x => x !== j) : [...tanlangan, j].sort() } : { index: j }) }, h('i.imt-v__h', kop ? (tanlangan.includes(j) ? ikon('tasdiq', { o: 14 }) : '') : 'ABCDEFGH'[j]), o);
+            return h('button.imt-v' + sinf, { type: 'button', disabled: qulf, onclick: () => qoy(q, kop ? { indexes: tanlangan.includes(j) ? tanlangan.filter(x => x !== j) : [...tanlangan, j].sort() } : { index: j }) }, h('i.imt-v__h', kop ? (tanlangan.includes(j) ? ikon('tasdiq', { o: 14 }) : '') : 'ABCDEFGH'[j]), h('span.imt-v__matn', abMatn(o)));
           }),
         ),
         kop ? h('p.kichik', 'Bir nechta javob tanlanadi.') : null,
@@ -272,10 +276,9 @@ async function urinish(id, query = new URLSearchParams()) {
         'div.ap-ustun',
         h(
           'section.karta.ap-savol',
-          h('span.kd-teg', i + 1 + ' / ' + L.length),
+          h('div.ap-bosh', h('span.kd-teg', i + 1 + ' / ' + L.length), shriftTugmalar(joy)),
           q.context ? h('p.kichik.ap-kontekst', q.context) : null,
-          h('p.imt-savol', manbaAjrat(q.stem)[0]),
-          manbaAjrat(q.stem)[1] ? h('p.imt-savol__manba', ikon('kitob', { o: 14 }), manbaAjrat(q.stem)[1]) : null,
+          ...savolMatn(q.stem),
           ...savolTana(q, qulf),
           fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : !fb.correct ? h('p', 'To‘g‘ri javobni darslikdan qayta o‘qing.') : null, fb.sourceNote || manbaAjrat(q.stem)[1] ? h('p.kichik', ikon('kitob', { o: 14 }), ' Manba: ' + (fb.sourceNote || manbaAjrat(q.stem)[1])) : null) : null,
           muallif({ tuzgan: DOYSE_MUALLIF }),

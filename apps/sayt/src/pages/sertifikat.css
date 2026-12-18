@@ -1116,3 +1116,120 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   right: 16px;
   z-index: 3;
 }
+
+/* 18.12 (Sultan): qonun sahifasida faqat «O'qish» plitkasi — bitta keng qator; qulfda xira */
+.qs-plitka--bir {
+  grid-template-columns: 1fr;
+}
+.qs-plitka--bir .qs-pl {
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  align-items: center;
+}
+.qs-plitka--bir .qs-pl svg {
+  grid-row: span 2;
+}
+.qs-pl--qulf {
+  background: #f4f6f9;
+}
+.qs-pl--qulf svg {
+  color: #8a6a00;
+}
+
+/* 18.12 (Sultan): darslik darslari — raqamli plitkalar (mayda izohsiz) */
+.dl-bosh {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #0f172a;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.dl-bosh__muq {
+  border-radius: 8px;
+  box-shadow: 0 10px 24px -10px rgb(0 0 0 / 0.6);
+  transform: rotate(-4deg);
+}
+.dl-bosh__m {
+  display: grid;
+  gap: 4px;
+}
+.dl-bosh__sinf {
+  font: 900 34px/1 var(--f-sarlavha);
+  color: var(--sariq, #ffc800);
+}
+.dl-bosh__m strong {
+  font: 700 16px/1.2 var(--f-sarlavha);
+}
+.dl-bosh__chip {
+  justify-self: start;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / 0.25);
+  font-size: 13px;
+}
+.dl-tor {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .dl-tor {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.dl-k {
+  display: grid;
+  grid-template-columns: 58px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px 8px 8px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  color: #0f172a;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.dl-k:hover {
+  transform: translateY(-1px);
+  border-color: #0f172a;
+}
+.dl-k__r {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--sariq, #ffc800);
+  font: 900 18px/1 var(--f-sarlavha);
+}
+.dl-k__r small {
+  font: 600 10px/1 var(--f-matn);
+  margin-top: 3px;
+  opacity: 0.75;
+}
+.dl-k__t {
+  font: 700 15.5px/1.25 var(--f-sarlavha);
+}
+.dl-k--qulf .dl-k__r {
+  background: #eef2f7;
+  color: #475569;
+}
+.dl-k__bep {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: var(--sariq, #ffc800);
+  font-size: 12px;
+  font-weight: 700;
+}
+.dl-k__q,
+.dl-k__o {
+  color: #94a3b8;
+  display: grid;
+}

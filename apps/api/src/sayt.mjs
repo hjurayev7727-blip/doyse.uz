@@ -485,6 +485,13 @@ export const PUBLIC_SAYT = {
     if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' }; // sinov: A+ prod bazasiga yozuv yo'q
     const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) }; // bitta Premium: Doyse obunasi A+ ni ham ochadi
     for (const k of APLUS_FORWARD_KEYS) if (b[k] !== undefined) body[k] = b[k];
+    // 18.12 (Sultan): darslik/mavzu testida bir ishlashdagi savollar soni tarifga bog'liq (O'yinlardagidek):
+    // VIP — mavzudagi hammasi, Premium — 20, bepul — 5. Son shu yerda (serverda) belgilanadi, mijozdan kelgani faqat kamaytiradi.
+    if (a === 'mashq.start') {
+      const lim = (await extPrem(S, s.tg, true)) ? 400 : (await ugPremium(S, s.tg)) ? 20 : 5;
+      const so = Math.floor(Number(b.n));
+      body.n = so >= 1 ? Math.min(so, lim) : lim;
+    }
     try {
       const r = await fetch(env.APLUS_URL.replace(/\/$/, '') + '/api/doyse', {
         method: 'POST',

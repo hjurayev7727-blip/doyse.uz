@@ -1885,3 +1885,158 @@ i.imt-n {
     z-index: 37;
   }
 }
+
+/* 18.12 (Sultan): imtihon formati — 40 ta variant sahifasi (sert-xizmat.js variantlar) */
+.iv-bosh {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #0f172a;
+  color: #fff;
+}
+.iv-bosh__chip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.iv-bosh__chip span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  font-size: 14px;
+}
+.iv-bosh__chip b {
+  color: var(--sariq, #ffc800);
+  font-family: var(--f-sarlavha);
+}
+.iv-bosh__amal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.iv-tor {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+@media (min-width: 560px) {
+  .iv-tor {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+.iv-k {
+  display: grid;
+  place-items: center;
+  gap: 2px;
+  aspect-ratio: 1 / 0.9;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  color: #0f172a;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.iv-k:hover {
+  transform: translateY(-2px);
+  border-color: #0f172a;
+}
+.iv-k strong {
+  font: 800 26px/1 var(--f-sarlavha);
+}
+.iv-k small {
+  font-size: 12px;
+  color: var(--matn-3);
+}
+.iv-k--bor {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #fff;
+}
+.iv-k--bor small {
+  color: var(--sariq, #ffc800);
+  font-weight: 700;
+}
+.iv-k--keyingi {
+  border-color: var(--sariq, #ffc800);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sariq, #ffc800) 35%, transparent);
+}
+.iv-k--keyingi small {
+  color: #8a6a00;
+  font-weight: 700;
+}
+/* 18.12 (Sultan karta 2-B): variantlar — ro'yxat */
+.iv-ruyxat {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+@media (min-width: 760px) {
+  .iv-ruyxat {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.iv-q {
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px 8px 8px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  color: #0f172a;
+  text-decoration: none;
+}
+.iv-q:hover {
+  border-color: #0f172a;
+}
+.iv-q__n {
+  display: grid;
+  place-items: center;
+  height: 46px;
+  border-radius: 11px;
+  background: #eef2f7;
+  font: 800 18px/1 var(--f-sarlavha);
+}
+.iv-q__m {
+  display: grid;
+  gap: 2px;
+}
+.iv-q__m strong {
+  font: 700 16px/1.2 var(--f-sarlavha);
+}
+.iv-q__m small {
+  font-size: 13px;
+  color: var(--matn-3);
+}
+.iv-q__p {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: var(--sariq, #ffc800);
+  font: 800 14px/1 var(--f-sarlavha);
+}
+.iv-q--bor .iv-q__n {
+  background: #0f172a;
+  color: var(--sariq, #ffc800);
+}
+.iv-q--keyingi {
+  border-color: var(--sariq, #ffc800);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sariq, #ffc800) 30%, transparent);
+}
+.iv-q--keyingi .iv-q__n {
+  background: var(--sariq, #ffc800);
+}
+.iv-q__k {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.iv-q__o {
+  color: #94a3b8;
+  display: grid;
+}

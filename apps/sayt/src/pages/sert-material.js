@@ -87,15 +87,33 @@ function darslik(sinf) {
   const d = DARSLIKLAR.find(x => x.sinf === sinf);
   if (!d) return import('./topilmadi.js').then(m => m.default());
   const nom = d.nom;
+  // 18.12 (Sultan): mayda izohlar («19 ta dars. Darsni bosing — 10 savollik test») yo'q; darslar — raqamli kreativ plitkalar
+  const ajrat = t => {
+    const m = /^([\d–-]+)-dars\.\s*(.+)$/.exec(String(t || ''));
+    return m ? [m[1], m[2]] : ['', t];
+  };
   return sahifa(
     nom,
     YOL,
-    h('p.kichik', son(d.darslar.length) + ' ta dars. Darsni bosing — shu dars bo‘yicha 10 savollik test.'),
     h(
-      'div.ruyxat',
-      ...d.darslar.map((x, i) =>
-        qator({ url: '/sertifikat/dars/' + x.m, nom: x.t, izoh: BEPUL.includes(x.m) ? 'bepul namuna' : `${i + 1}-mavzu`, ikonka: 'maqola', rang: '#C99400', qulf: !BEPUL.includes(x.m) && !ochiq('s') }),
-      ),
+      'header.dl-bosh',
+      h('img.dl-bosh__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', width: 84, height: 118 }),
+      h('div.dl-bosh__m', h('span.dl-bosh__sinf', d.sinf + '-sinf'), h('strong', 'Davlat va huquq asoslari'), h('span.dl-bosh__chip', son(d.darslar.length) + ' dars')),
+    ),
+    h(
+      'div.dl-tor',
+      ...d.darslar.map(x => {
+        const [r, t] = ajrat(x.t);
+        const bep = BEPUL.includes(x.m);
+        const qulf = !bep && !ochiq('s');
+        return h(
+          'a.dl-k',
+          { href: '/sertifikat/dars/' + x.m, class: qulf ? 'dl-k--qulf' : '' },
+          h('span.dl-k__r', r || '•', h('small', 'dars')),
+          h('strong.dl-k__t', t),
+          bep ? h('span.dl-k__bep', 'Bepul') : qulf ? h('span.dl-k__q', { 'aria-label': 'Premium' }, ikon('qulf', { o: 16 })) : h('span.dl-k__o', ikon('strelka', { o: 18 })),
+        );
+      }),
     ),
   );
 }
@@ -125,7 +143,6 @@ async function dars(m) {
   return sahifa(
     x.t,
     [...YOL, { nom: d.nom, url: '/sertifikat/darslik/' + d.sinf }],
-    h('p.kichik', d.nom + ' · 10 ta savol'),
     h('div.qator-amal', tugma('Testni boshlash', { ikonka: 'strelka', onclick: mashq }), xabar),
     h(
       'div.qator-amal',
@@ -178,22 +195,20 @@ async function qonun(id) {
     bor_
       ? h('a.qs-test', { href: testUrl }, h('span.qs-test__ik', ikon('vazifa', { o: 30 })), h('span', h('strong', 'Testni boshlash'), h('small', son(n) + ' savol')), ikon('strelka', { o: 24 }))
       : h('button.qs-test.qs-test--yoq', { type: 'button', onclick: ev => ((ev.currentTarget.disabled = true), (ev.currentTarget.textContent = 'Tayyor bo‘lganda xabar beramiz ✓'), localStorage.setItem('dy_qx_' + q.id, '1')) }, 'Tayyor bo‘lganda xabar bering'),
+    // 18.12 (Sultan): tepadagi «O'yin» plitkasi olindi (o'yinlar pastda bor); O'qish — faqat Premium va VIP, boshqalarga qulf
     h(
-      'div.qs-plitka',
-      bor_ && h('a.qs-pl', { href: '#qs-oy' }, ikon('oyinlar', { o: 26 }), h('strong', 'O‘yin'), h('small', '6 xil')),
-      h('a.qs-pl', { href: oqUrl }, ikon(ochiq('s') ? 'maqola' : 'qulf', { o: 26 }), h('strong', 'O‘qish'), h('small', ochiq('s') ? 'To‘liq matn' : 'Premium')),
+      'div.qs-plitka.qs-plitka--bir',
+      h('a.qs-pl', { href: oqUrl, class: ochiq('s') ? '' : 'qs-pl--qulf' }, ikon(ochiq('s') ? 'maqola' : 'qulf', { o: 26 }), h('strong', 'O‘qish'), h('small', ochiq('s') ? 'To‘liq matn' : 'Premium va VIP uchun')),
     ),
   );
 
   // 10: aqlli tavsiya — natijaga qarab
-  const keyin = L[i + 1];
   const tav =
     !bor_ ? null
     : best == null ? ['Avval test ishlang', 'Natijangizga qarab keyingi qadamni aytamiz.', 'Testni boshlash', testUrl]
     : best < 70 ? ['Xatolar ustida ishlang', best + '% — xato qilgan savollaringiz qayta beriladi.', 'Xatolar ustida', '/mashq/aqlli?bank=sert']
     : best < 80 ? ['Yana bir urinish', '80% dan oshsa — bu qonun tayyor.', 'Qayta test', testUrl]
-    : keyin ? ['Bu qonun tayyor!', 'Keyingisi: ' + keyin.nom, 'Keyingi qonun', '/sertifikat/qonun?id=' + encodeURIComponent(keyin.id)]
-    : ['Hammasi tayyor!', 'Endi imtihon formatida sinab ko‘ring.', 'Imtihon', '/imtihon'];
+    : ['Bu qonun tayyor!', 'Endi imtihon formatida sinab ko‘ring.', 'Imtihon', '/sertifikat/sinov'];
   const tavsiya = tav && h('a.qs-tav', { href: tav[3] }, h('span.qs-tav__ik', ikon('uchqun', { o: 24 })), h('span.qs-tav__m', h('strong', tav[0]), h('small', tav[1])), h('span.qs-tav__t', tav[2], ikon('strelka', { o: 18 })));
 
   // 9: 6 o'yin rasmli qator
@@ -207,14 +222,12 @@ async function qonun(id) {
       h('div.qs-oy__q', ...oyinlar.map(o => h('a.qs-oy__k', { href: '/sertifikat/oyin?id=' + e + '&k=' + o.id }, h('img', { src: o.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', o.nom)))),
     );
 
-  // 11: oldingi / keyingi
-  const qoshni = (x, yon) => x && h('a.qs-q', { href: '/sertifikat/qonun?id=' + encodeURIComponent(x.id), class: 'qs-q--' + yon }, h('small', yon === 'old' ? '‹ Oldingi' : 'Keyingi ›'), h('span.qs-q__n', String(x.n)), h('strong', x.nom));
-  const qoshnilar = h('nav.qs-qo', { 'aria-label': 'Qo‘shni qonunlar' }, qoshni(L[i - 1], 'old'), qoshni(keyin, 'key'));
-
+  // 18.12 (Sultan): «Keyingi qonun» bloki olindi
 
   return {
     title: q.nom,
-    node: h('div.sahifa.qs-v', hero, amallar, tavsiya, qator_, qoshnilar, !kirganmi() && kirishKerak('Natijani saqlash')),
+    // 18.12 (Sultan): «Xatolar ustida ishlash» (aqlli tavsiya) — eng pastda
+    node: h('div.sahifa.qs-v', hero, amallar, qator_, tavsiya, !kirganmi() && kirishKerak('Natijani saqlash')),
   };
 }
 
