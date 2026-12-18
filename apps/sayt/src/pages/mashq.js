@@ -192,8 +192,9 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     const tog = javobBor && tanlov === q.c;
     mount(
       karta,
-      h('div.imt-savol__bosh', h('span.imt-savol__n', i + 1 + '-savol'), q.why === 'x' && h('span.imt-teg', 'Oldingi xato'), q.why === 'w' && h('span.imt-teg', 'Zaif mavzu')),
-      ...savolMatn(q.q),
+      (q.why === 'x' || q.why === 'w') && h('div.imt-savol__bosh', q.why === 'x' && h('span.imt-teg', 'Oldingi xato'), q.why === 'w' && h('span.imt-teg', 'Zaif mavzu')),
+      // 18.12 (Sultan): «1-SAVOL» belgisi o'rniga raqam matn bilan bir qatorda
+      ...(b => (b[0].prepend(h('b.ix-s__n', i + 1 + '.'), ' '), b))(savolMatn(String(q.q || '').replace(/^\s*\d{1,3}\s*[.)]\s+/, ''))),
       h(
         'div.imt-variant',
         { role: 'radiogroup', 'aria-label': 'Javob variantlari', class: qisqaVariant(q.o) ? 'imt-variant--qisqa' : '' },

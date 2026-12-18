@@ -612,3 +612,16 @@
   padding: 9px 12px;
   min-height: 0;
 }
+
+/* 18.12 (Sultan): A− / A+ savol matnini ham kattalashtiradi (sahifa CSS'idagi qat'iy o'lchamlar ustidan) */
+:root .imt-savol__matn,
+:root .imt-tana--yakka .imt-savol__matn {
+  font-size: calc(var(--tf, 16.5px) + 2px);
+  line-height: 1.4;
+}
+:root .imt-fikrlar__i {
+  font-size: var(--tf, 16.5px);
+}
+:root .imt-savol__manba {
+  font-size: calc(var(--tf, 16.5px) - 4px);
+}
