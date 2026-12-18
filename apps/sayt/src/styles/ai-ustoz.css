@@ -2,15 +2,10 @@
 @property --aiu-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 
 /* ---------- Ustoz yuzi (neyron chiziqlar, 18.12 Sultan: «mani yuzimga o'xshasin») ---------- */
-.aiu-shar { --d: 150px; position: relative; display: inline-block; flex: none; width: var(--d); height: var(--d); border-radius: 50%; isolation: isolate; overflow: visible;
-  background: radial-gradient(circle at 50% 42%, #1e2a4a 0%, #0f172a 70%);
-  box-shadow: 0 0 0 1.5px rgb(255 200 0 / 0.55), 0 0 calc(var(--d) * 0.35) rgb(255 200 0 / 0.35), inset 0 0 calc(var(--d) * 0.25) rgb(255 200 0 / 0.12);
-  animation: aiu-nafas 4.2s ease-in-out infinite; }
-.aiu-shar__yuz { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 18%; filter: drop-shadow(0 0 calc(var(--d) * 0.02) rgb(255 200 0 / 0.9)); animation: aiu-yuz 3.6s ease-in-out infinite; pointer-events: none; user-select: none; }
-.aiu-shar__skan { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; pointer-events: none; }
-.aiu-shar__skan::before { content: ''; position: absolute; left: 0; right: 0; height: 22%; top: -22%; background: linear-gradient(180deg, transparent, rgb(255 200 0 / 0.28) 70%, rgb(255 226 122 / 0.75) 96%, transparent); animation: aiu-skan 3.2s cubic-bezier(0.5, 0, 0.5, 1) infinite; }
-.aiu-shar__halqa { position: absolute; inset: -2px; border-radius: 50%; border: 1.5px solid rgb(255 200 0 / 0.55); animation: aiu-halqa 3.6s ease-out infinite; z-index: -1; }
-.aiu-shar__halqa + .aiu-shar__halqa { animation-delay: 1.8s; }
+.aiu-shar { --d: 150px; position: relative; display: inline-block; flex: none; width: var(--d); height: var(--d); isolation: isolate; overflow: visible; animation: aiu-nafas 4.2s ease-in-out infinite; }
+/* 18.12 (Sultan): doira yo'q, foto emas — faqat neyron chiziqlar */
+.aiu-shar__yuz { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 calc(var(--d) * 0.05) rgb(255 200 0 / 0.45)); animation: aiu-yuz 3.6s ease-in-out infinite; pointer-events: none; user-select: none; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+.aiu-shar__skan, .aiu-shar__halqa { display: none; }
 @keyframes aiu-nafas { 50% { transform: scale(1.035); } }
 @keyframes aiu-aylan { to { transform: rotate(360deg); } }
 @keyframes aiu-yuz { 50% { opacity: 0.82; } }
@@ -21,7 +16,7 @@
 .aiu[data-holat='oyla'] .aiu-shar__halqa { animation-duration: 1.2s; border-color: rgb(214 40 58 / 0.6); }
 .aiu-shar--kichik { --d: 38px; }
 .aiu-shar--mini { --d: 32px; }
-.aiu-shar--mini .aiu-shar__halqa, .aiu-shar--kichik .aiu-shar__halqa, .aiu-shar--mini .aiu-shar__skan, .aiu-shar--kichik .aiu-shar__skan { display: none; }
+.aiu-shar--mini .aiu-shar__yuz, .aiu-shar--kichik .aiu-shar__yuz { -webkit-mask-image: none; mask-image: none; }
 .aiu-shar--plitka { --d: 96px; }
 @media (prefers-reduced-motion: reduce) { .aiu-shar, .aiu-shar__yuz, .aiu-shar__skan::before, .aiu-shar__halqa { animation: none !important; } }
 
@@ -40,7 +35,7 @@
 .aiu__bosh .aiu-shar--kichik { opacity: 0; transform: scale(0.4); transition: 0.4s cubic-bezier(0.3, 1.5, 0.5, 1); }
 .aiu--suhbat .aiu__bosh .aiu-shar--kichik { opacity: 1; transform: none; }
 .aiu__nom { flex: 1; display: grid; min-width: 0; }
-.aiu__nom strong { font: 800 17px/1.2 var(--f-sarlavha); }
+.aiu__nom strong { font: 800 17px/1.2 var(--f-sarlavha); white-space: nowrap; }
 .aiu__nom { grid-auto-flow: column; justify-content: start; align-items: center; gap: 8px; }
 .aiu__jonli { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 8px #ffc800; animation: aiu-miltilla 2s infinite; }
 @keyframes aiu-miltilla { 50% { opacity: 0.35; } }
@@ -57,7 +52,7 @@
 .aiu__ich { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.2) transparent; }
 .aiu__sahna { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 760px; margin: 0 auto; padding: clamp(24px, 6vh, 64px) 20px 24px; }
 .aiu--suhbat .aiu__sahna { display: none; }
-.aiu__sahna .aiu-shar { margin-bottom: 10px; animation: aiu-nafas 4.2s ease-in-out infinite, aiu-kir 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+.aiu__sahna .aiu-shar { --d: 230px; margin-bottom: -6px; animation: aiu-nafas 4.2s ease-in-out infinite, aiu-kir 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
 @keyframes aiu-kir { from { opacity: 0; transform: scale(0.3) translateY(30px); } }
 .aiu__nuqta { width: 7px; height: 7px; border-radius: 50%; background: #ffc800; box-shadow: 0 0 10px #ffc800; animation: aiu-miltilla 1.6s infinite; }
 .aiu__sar { margin: 0; font: 800 clamp(26px, 4.2vw, 42px) / 1.15 var(--f-sarlavha); letter-spacing: -0.02em; color: #fff; animation: aiu-chiq 0.7s 0.25s both; }
@@ -133,7 +128,7 @@
   .aiu__kartalar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
   .aiu-karta { min-height: 112px; padding: 12px; }
   .aiu__sahna { gap: 10px; padding-top: 24px; }
-  .aiu__sahna .aiu-shar { --d: 112px; }
+  .aiu__sahna .aiu-shar { --d: 170px; }
   .aiu__tug--yangi span { display: none; }
   .aiu__tug--yangi { width: 42px; padding: 0; justify-content: center; }
   .aiu__tug--odam { padding: 0 14px; }
@@ -148,8 +143,8 @@
 .aip__fon i { position: absolute; border-radius: 50%; filter: blur(40px); animation: aiu-suz 12s ease-in-out infinite alternate; }
 .aip__fon i:nth-child(1) { width: 200px; height: 200px; right: -30px; top: -60px; background: rgb(255 200 0 / 0.4); }
 .aip__fon i:nth-child(2) { width: 160px; height: 160px; left: -40px; bottom: -70px; background: rgb(214 40 58 / 0.4); animation-delay: -5s; }
-.aip .aiu-shar { position: absolute; right: 7%; top: 50%; margin-top: calc(var(--d) / -2); }
-.aip--keng .aiu-shar--plitka, .fm__k--keng .aiu-shar--plitka { --d: 180px; }
+.aip .aiu-shar { position: absolute; right: 6%; bottom: 0; top: auto; }
+.aip--keng .aiu-shar--plitka, .fm__k--keng .aiu-shar--plitka { --d: 230px; }
 /* 18.12 (Sultan «oddiy»): aylanib yonadigan chegara + neyron to'r fon */
 .aip::before { content: ''; position: absolute; inset: 0; z-index: 3; padding: 1.5px; border-radius: inherit; pointer-events: none;
   background: conic-gradient(from var(--aiu-a), transparent 0 55%, #ffc800 70%, #d6283a 80%, transparent 92%);
