@@ -3,7 +3,7 @@
 import './imtihon.css';
 import { h, mount } from '../core/dom.js';
 import { api } from '../core/api.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { S, kirganmi, ochiq as tarifOchiq } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, ishonch } from '../ui/ishonch.js';
@@ -53,7 +53,7 @@ function sahifa(K) {
         ['q', '1 daqiqa'],
         ['n', 'Oddiy'],
         ['d', 'Chuqur o‘qish'],
-      ].map(([v, n]) => h('button.ichki-tab__b', { type: 'button', role: 'tab', 'aria-selected': String(d === v), onclick: () => ((d = v), chiz()) }, n, v === 'd' && !S.premium ? ikon('qulf', { o: 14 }) : null)),
+      ].map(([v, n]) => h('button.ichki-tab__b', { type: 'button', role: 'tab', 'aria-selected': String(d === v), onclick: () => ((d = v), chiz()) }, n, v === 'd' && !tarifOchiq('f') ? ikon('qulf', { o: 14 }) : null)),
     );
 
   const qisqa = () =>
@@ -90,7 +90,7 @@ function sahifa(K) {
       );
     });
   const chuqur = () => {
-    if (!S.premium)
+    if (!tarifOchiq('f'))
       return h(
         'section.karta.kz-qulf',
         ikon('qulf', { o: 22 }),

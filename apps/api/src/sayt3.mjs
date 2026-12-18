@@ -23,7 +23,7 @@ import { wkey, liveOpen, MIN_Q, score100, idle } from './jonli.mjs';
 import * as JS from './jonli-sozlama.mjs';
 import { openRoomOf } from './room.mjs';
 import { PU, NARX, SERIYA, fresh, acc, activate, answer, oldingi, report, mistakes, right, hisob } from './shoh.mjs';
-import { whoAuth, premiumOf, extPrem } from './premium.mjs';
+import { whoAuth, premiumOf, extPrem, vipOf, yoOchiq } from './premium.mjs';
 import {
   cleanChain,
   teamsOf,
@@ -96,6 +96,21 @@ async function premiumTg(S, tg, own = false) {
     for (const g of new Set([e.gr, e.sgr].filter(Boolean))) if ((await premiumOf(S, g, e.pk, own)).on) return true; // fan guruhi va seminar guruhi (bepul guruh ikkalasida bo'lishi mumkin)
   return !!(await extPrem(S, tg, own));
 }
+// 18.12 (Sultan, 15 karta): akkauntning Premium darajasi — { on, vip, yo }. yo: 's' | 'f' — bitta yo'nalish; '' — ikkalasi (VIP, sinov, eski obuna, A+)
+export async function premiumTgP(S, tg) {
+  let best = null;
+  for (const e of await enrollments(S, tg))
+    for (const g of new Set([e.gr, e.sgr].filter(Boolean))) {
+      const p = await premiumOf(S, g, e.pk);
+      if (!p.on) continue;
+      if (p.vip || !p.yo) return { on: 1, vip: p.vip ? 1 : 0, yo: '' };
+      best = best && best.yo !== p.yo ? { on: 1, vip: 0, yo: '' } : { on: 1, vip: 0, yo: p.yo };
+    }
+  if (best) return (await vipOf(S, tg)) ? { on: 1, vip: 1, yo: '' } : best;
+  if (await extPrem(S, tg)) return { on: 1, vip: await vipOf(S, tg), yo: '' };
+  return { on: 0, vip: 0, yo: '' };
+}
+export const ugYo = async (S, tg, y) => yoOchiq(await premiumTgP(S, tg), y);
 async function teacherScope(S, b) {
   // sayt sessiyasi → Creator va uning guruhlari
   const s = await who(S, b.token);

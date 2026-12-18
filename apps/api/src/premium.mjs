@@ -38,9 +38,10 @@ export const PLAN_DEF = {
   stars_on: 1,
   manual_on: 1,
   // 16.11 (egasi): yillik tarif doimiy turmaydi — faqat aksiyada admin «Yillik tarif yoqilgan» = 1 qiladi
-  yr_price: 99000,
+  // 18.12 (Sultan): yillik — ikkinchi tanlov sifatida doim, «6 oy narxida» (6 × 14 900 ≈ 89 900); prodda plan.set bilan
+  yr_price: 89900,
   yr_days: 365,
-  yr_on: 0,
+  yr_on: 1,
   // 28.11 (egasi 18-poll): 3 oylik Premium — 49 900 so'm
   q_price: 49900,
   q_days: 90,
@@ -54,7 +55,19 @@ export const PLAN_DEF = {
   // Narx manbasi — ulush.mjs VIP (web.vip.buy ham shuni oladi); m6.vip.buy shu yerdan o'qiydi
   vip_price: VIP.narx,
   vip_days: VIP.kun,
+  // 18.12 (Sultan): VIP ham Premium kabi 1 oy / 3 oy / yillik; 3 oy 119 900 (−20%), yillik — 6 oy narxida
+  vip_q_price: 119900,
+  vip_q_days: 90,
+  vip_y_price: 299900,
+  vip_y_days: 365,
 };
+// VIP muddati bo'yicha narx va kun: k — 'm' | 'q' | 'y'
+export const vipNarx = (plan, k) =>
+  k === 'q'
+    ? { k, amount: plan.vip_q_price, days: plan.vip_q_days || 90 }
+    : k === 'y'
+      ? { k, amount: plan.vip_y_price, days: plan.vip_y_days || 365 }
+      : { k: 'm', amount: plan.vip_price || VIP.narx, days: plan.vip_days || VIP.kun };
 export const planOf = async S => ({ ...PLAN_DEF, ...(await S.get('plan', {})) });
 // Tariflar: 'm' — oylik, 'q' — 3 oylik, 'y' — yillik. Eski 's' (semestr: bot tugmalari, kv pl_*) — yillikka
 export const PLAN_KEYS = ['m', 'q', 'y'];
@@ -120,6 +133,27 @@ export async function extPrem(S, tg, own = false) {
   if (Number(a?.until) > now()) return Number(a.until);
   return aplusOwn(S, tg);
 }
+// 18.12 (Sultan, 15 karta): Premium — BITTA yo'nalish: 's' (Milliy sertifikat) yoki 'f' (Fanlar); VIP — ikkalasi, cheklovsiz.
+// kv yo_<pk> = { y, t } — to'langan Premium buyurtmasi (pay.note 'yo:s' | 'yo:f') o'tganda yoziladi; oyda bir marta almashtiriladi (sub.yo).
+// Yozuv yo'q — eski obuna: muddat tugaguncha ikkalasi ochiq (14-karta). Sinov — 3 kun VIP (15-karta).
+export const YO = ['s', 'f'],
+  YO_ALMASH_MS = 30 * DAY;
+export const yoOchiq = (p, y) => !!p?.on && (!!p.vip || !p.yo || p.yo === y);
+// yo'nalish + VIP: bitta yo'nalishli Premium egasi VIP ham olgan bo'lsa — ikkalasi ochiq
+const yoOf = async (S, pk) => {
+  const v = pk ? await S.get('yo_' + pk) : null;
+  if (Number(v?.yil) > now() || !YO.includes(v?.y)) return { yo: '' }; // 18.12 (Sultan, 8-karta): Premium yillik — ikkala yo'nalish ochiq
+  const tg = (await S.db.prepare('SELECT tg FROM mem WHERE pk = ?').bind(pk).first())?.tg;
+  return (await vipOf(S, tg)) ? { yo: '', vip: 1 } : { yo: v.y };
+};
+// VIP (ustoz VIP si yoki akkaunt VIP si) — A+ obunasi emas
+export async function vipOf(S, tg) {
+  if (!tg) return 0;
+  const u = await S.get('ust_' + tg);
+  if (Number(u?.vip_until) > now()) return 1;
+  const v = await S.get('vip_' + tg);
+  return Number(v?.until) > now() ? 1 : 0;
+}
 // 26.11 (DOY-0027, 3-bosqich «bitta Premium»): A+ jadvallari shu D1 bazada — A+ ning O'Z obunasi (aplus_own_premium qoidasi:
 // source <> 'doyse' faol obuna yoki grants_premium guruh a'zoligi) to'g'ridan-to'g'ri o'qiladi. apr_ keshi faqat saytga kirganda yozilardi —
 // A+ dagi 32 faol obunadan 3 tasi Doyse da ko'rinardi. Jadvallar yo'q baza (sinov/unit) — 0.
@@ -152,9 +186,12 @@ export async function premiumOf(S, gr, pk, own = false) {
   const r = pk ? await S.db.prepare('SELECT until, trial, src FROM sub WHERE pk = ?').bind(pk).first() : null;
   const until = Number(r?.until || 0),
     trialUsed = r?.trial ? 1 : 0;
-  if (until > now()) return { on: 1, until, trial: r.src === 'trial' ? 1 : 0, trialUsed };
+  if (until > now())
+    return r.src === 'trial'
+      ? { on: 1, until, trial: 1, trialUsed, vip: 1, yo: '' } // 18.12 (15-karta): sinov — 3 kun VIP
+      : { on: 1, until, trial: 0, trialUsed, ...(await yoOf(S, pk)) };
   if (until && until > now() - GRACE_DAYS * DAY && PAID_SRC.includes(r.src))
-    return { on: 1, until, grace: 1, graceUntil: until + GRACE_DAYS * DAY, trialUsed };
+    return { on: 1, until, grace: 1, graceUntil: until + GRACE_DAYS * DAY, trialUsed, ...(await yoOf(S, pk)) };
   const tp = pk ? Number(await S.get('tp_' + pk)) || 0 : 0; // v21: chek yuklangach 24 soat vaqtinchalik Premium
   if (tp > now()) return { on: 1, until: tp, temp: 1, trialUsed };
   // 09.10 (ko'p fanli, poll #7): bitta obuna — barcha fanlar. Talabaning boshqa fandagi profilida faol obuna bo'lsa — shu fanda ham ochiq
@@ -167,11 +204,13 @@ export async function premiumOf(S, gr, pk, own = false) {
         .bind(pk, now())
         .first()
     : null;
-  if (o) return { on: 1, until: Number(o.until), trial: o.src === 'trial' ? 1 : 0, trialUsed: 1, via: o.pk };
-  const ex = pk
-    ? await extPrem(S, (await S.db.prepare('SELECT tg FROM mem WHERE pk = ?').bind(pk).first())?.tg, own)
-    : 0;
-  if (ex) return { on: 1, until: ex, trialUsed, ext: 1 };
+  if (o)
+    return o.src === 'trial'
+      ? { on: 1, until: Number(o.until), trial: 1, trialUsed: 1, via: o.pk, vip: 1, yo: '' }
+      : { on: 1, until: Number(o.until), trial: 0, trialUsed: 1, via: o.pk, ...(await yoOf(S, o.pk)) };
+  const tg = pk ? (await S.db.prepare('SELECT tg FROM mem WHERE pk = ?').bind(pk).first())?.tg : null;
+  const ex = tg ? await extPrem(S, tg, own) : 0;
+  if (ex) return { on: 1, until: ex, trialUsed, ext: 1, vip: await vipOf(S, tg), yo: '' };
   return { on: 0, until, trialUsed };
 }
 // v21 (poll #7): chek yuklangach — tasdiqlanguncha 24 soat Premium (bir marta rad etilgan talabaga boshqa berilmaydi)
@@ -614,8 +653,15 @@ export async function orderPaid(S, o, ext) {
     return { ...(c || o), dup: 1 };
   }
   apSyncPk(S, o.pk, false, o.id);
+  const yo = /^yo:([sf])$/.exec(o.note || '')?.[1],
+    yil = Number(o.days) >= 365;
   await S.del('tp_' + o.pk).catch(() => {}); // v21: vaqtinchalik Premium — to'lov tasdiqlandi
   const until = await subUntil(S, o.pk);
+  // 18.12: Premium yo'nalishi (to'lov bilan tanlangan); yillik — obuna tugaguncha ikkalasi ochiq (yil = tugash vaqti)
+  if (yo || yil) {
+    const c = (await S.get('yo_' + o.pk)) || {};
+    await S.set('yo_' + o.pk, yil ? { ...c, y: c.y || '', t: c.t || now(), yil: until } : { ...c, y: yo, t: now() });
+  }
   await S.del('of_' + o.pk).catch(() => {});
   const u = await S.db
     .prepare('SELECT tg, lang FROM tgu WHERE pk = ? AND blocked = 0')
@@ -748,7 +794,7 @@ export const paymeOn = (plan, env) => !!(plan.payme && env.PAYME_MERCHANT_ID && 
 export const starsOn = (plan, env) => !!(plan.stars_on && env.BOT_TOKEN && env.STARS_ON);
 // Onlayn buyurtma ("D" + 9) — Mini App (pay.new) va bot («Payme orqali to'lash» tugmasi) uchun umumiy.
 // w: { pk, gr, name }; k: 'm' | 'y'. Qaytaradi { ok, id, url, amount } | { err }.
-export async function onlineOrder(S, w, method, k, site = false) {
+export async function onlineOrder(S, w, method, k, site = false, yo = '') {
   const plan = await planOf(S),
     env = S.env || {};
   const pr = await priceFor(S, plan, w.pk, planKey(k) || 'm');
@@ -761,7 +807,7 @@ export async function onlineOrder(S, w, method, k, site = false) {
     amount: method === 'stars' ? pr.stars : pr.price,
     days: pr.days,
     status: 'new',
-    note: null,
+    note: YO.includes(yo) ? 'yo:' + yo : null, // 18.12: Premium yo'nalishi — to'lov o'tganda yo_<pk> ga yoziladi
     ts: now(),
   };
   await S.db
@@ -1070,6 +1116,22 @@ export const PUBLIC_PREMIUM = {
     return { ok: 1, until };
   },
 
+  // 18.12 (2-karta): Premium yo'nalishini almashtirish — oyda bir marta. Faqat to'langan, yo'nalishi bor Premium uchun
+  async 'sub.yo'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    const y = String(b.y || '');
+    if (!YO.includes(y)) return { err: 'y' };
+    const p = await premiumOf(S, w.gr, w.pk);
+    if (!p.on || p.vip || !p.yo) return { err: 'none' };
+    const pk = p.via || w.pk,
+      cur = await S.get('yo_' + pk);
+    if (cur?.y === y) return { ok: 1, yo: y };
+    if (cur?.t && now() - cur.t < YO_ALMASH_MS) return { err: 'soon', at: cur.t + YO_ALMASH_MS };
+    await S.set('yo_' + pk, { y, t: now() });
+    return { ok: 1, yo: y };
+  },
+
   // Buyurtma: method = click | payme | stars | manual
   async 'pay.new'(S, b) {
     const w = await whoAuth(S, b);
@@ -1086,7 +1148,7 @@ export const PUBLIC_PREMIUM = {
       const r = await manualOrder(S, w, b.note, null, k);
       return r.err ? r : { ok: 1, id: r.id, pending: 1, amount: r.amount, days: r.days };
     }
-    return onlineOrder(S, w, method, k, b.site === 1); // 12.11 28-poll: saytdan — to'lovdan keyin saytga qaytadi
+    return onlineOrder(S, w, method, k, b.site === 1, String(b.yo || '')); // 12.11 28-poll: saytdan — to'lovdan keyin saytga qaytadi
   },
 
   // v21 (poll #5–6): chek rasmi Mini App ichida — Telegram'ga yuklanadi (file_id), so'ng odatdagi qo'lda to'lov oqimi (ustozlarga ✅/❌)
@@ -1141,7 +1203,7 @@ export const PUBLIC_PREMIUM = {
   async tahlil(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
-    if (!(await premiumOf(S, w.gr, w.pk)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, w.gr, w.pk), 'f')) return { err: 'premium' };
     if (!rateOk('th:' + w.pk, 10)) return { err: 'slow' };
     return { ok: 1, ...(await analysis(S, w, b.lang)) };
   },
@@ -1587,6 +1649,8 @@ export const ADMIN_PREMIUM = {
       sale_until: int(x.sale_until, 0, 5e12, p.sale_until),
       was: int(x.was, 0, 10e6, p.was),
       vip_was: int(x.vip_was, 0, 10e6, p.vip_was),
+      vip_q_price: int(x.vip_q_price, 1000, 10e6, p.vip_q_price),
+      vip_y_price: int(x.vip_y_price, 1000, 10e6, p.vip_y_price),
     };
     await S.set('plan', np);
     return { ok: 1, plan: np };

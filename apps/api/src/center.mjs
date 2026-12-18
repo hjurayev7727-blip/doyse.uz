@@ -10,7 +10,7 @@ const QZ = QZ0.concat(DQ.map(q => ({ ...q, sd: 1 })));
 import { DK } from './darslik_data.mjs';
 const DCARDS = DK.map(c => ({ id: c.id, t: c.t, f: c.f, b: c.bk, s: '(Manba: ' + c.s + ')' })); // 13.10 darslik kartochkalari
 import { GAMES } from './games_data.mjs';
-import { whoAuth, premiumOf, grantDays } from './premium.mjs';
+import { whoAuth, yoOchiq, premiumOf, grantDays } from './premium.mjs';
 import { enqueue } from './outbox.mjs';
 import { quizMistakes } from './series.mjs';
 import {
@@ -451,7 +451,7 @@ export const PUBLIC_HUB = {
   async qmist(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
-    if (!(await premiumOf(S, w.gr, w.pk)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, w.gr, w.pk), 'f')) return { err: 'premium' };
     if (arenaOfW(w)) return { ok: 1, list: [], bot: botName(S.env || {}) }; // bot quizi — faqat JH savollari
     const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(w.pk).first();
     if (!u) return { ok: 1, list: [] };
@@ -469,7 +469,7 @@ export const PUBLIC_HUB = {
   async 'exam.start'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
-    if (!(await premiumOf(S, w.gr, w.pk)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, w.gr, w.pk), 'f')) return { err: 'premium' };
     const A = arenaOfW(w),
       topics = b.all || A ? [] : await topicsOf(S, w.gr),
       id = 'E' + rnd(10),
@@ -588,7 +588,8 @@ export const PUBLIC_HUB = {
       K = A
         ? A.K.map((c, i) => ({ id: A.idp + 'y.' + i, t: c.t, f: c.f, b: c.b, s: c.s || '' }))
         : CARDS.concat(DCARDS); // 11.10: arena talabasiga — o'z fani kartochkalari
-    if (!(await premiumOf(S, w.gr, w.pk)).on) return { err: 'premium', fan: A ? A.id : 'jh', sample: K.slice(0, 3) };
+    if (!yoOchiq(await premiumOf(S, w.gr, w.pk), 'f'))
+      return { err: 'premium', fan: A ? A.id : 'jh', sample: K.slice(0, 3) };
     return { ok: 1, fan: A ? A.id : 'jh', cards: K };
   },
   // Sertifikatni tekshirish (ochiq)
@@ -697,7 +698,7 @@ export const PUBLIC_HUB = {
   async 'duel.new'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
-    if (!(await premiumOf(S, w.gr, w.pk)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, w.gr, w.pk), 'f')) return { err: 'premium' };
     if (!rateOk('dn:' + w.pk, 10)) return { err: 'slow' };
     // v30: «qaysi fandan?» (standart — joriy fan). 11.10: faqat talaba yozilgan fan (aks holda — joriy fan)
     const bf = String(b.fan || ''),

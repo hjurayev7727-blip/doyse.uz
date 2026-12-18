@@ -1,7 +1,7 @@
 // doyse.uz — video ma'ruzalar (28-poll 15-savol): har videoning boshi bepul (Pages: /video/<k>-boshi.mp4), to'liq video — R2 (binding VID),
 // faqat Premium/ustozga 3 soatlik imzoli havola orqali. GET /api?action=vid&k=&e=&s= — Range (206) bilan oqim, video ichida o'tish ishlaydi.
 import { who, webWho } from './sayt.mjs';
-import { ugPremium, ugTeacher } from './sayt3.mjs';
+import { ugYo, ugTeacher } from './sayt3.mjs'; // 18.12: video va qonunchilik — «Sertifikat» yo'nalishi
 import { now } from './util.mjs';
 import { isAdminTg } from './auth.mjs';
 import { kitobOlinganmi, KITOB_NARX } from './kitobsot.mjs';
@@ -53,7 +53,7 @@ export const PUBLIC_VIDEO = {
     const k = String(b.k || '');
     if (!KEYS.has(k)) return { err: 'k' };
     if (!S.env?.VID || !S.env?.TG_SECRET) return { err: 'off' };
-    if (!(await ugPremium(S, s.tg)) && !(await ugTeacher(S, s.tg))) return { err: 'prem' };
+    if (!(await ugYo(S, s.tg, 's')) && !(await ugTeacher(S, s.tg))) return { err: 'prem' };
     const e = now() + TTL;
     return { ok: 1, url: '/api?action=vid&k=' + k + '&e=' + e + '&s=' + (await sig(S.env, k, e)) };
   },
@@ -69,7 +69,7 @@ export const PUBLIC_VIDEO = {
     if (b.qonun != null && m < KITOB[id]) {
       const q = qonunBet(b.qonun);
       if (!q || q.id !== id) return { err: 'k' };
-      if (!(await ugPremium(S, s.tg)) && !isAdminTg(S, s.tg)) return { err: 'premium' };
+      if (!(await ugYo(S, s.tg, 's')) && !isAdminTg(S, s.tg)) return { err: 'premium' };
       (a = q.a), (m = q.m);
     }
     return {

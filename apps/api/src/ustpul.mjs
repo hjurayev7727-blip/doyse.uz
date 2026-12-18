@@ -15,9 +15,11 @@ export const PUBLIC_USTPUL = {
     if (!s) return { err: 'auth' };
     const u = await S.get('ust_' + s.tg);
     if (u?.holat === 'blok') return { err: 'noust' }; // 12.11 28-poll: VIP hammaga (talaba ham) — Premiumni o'z ichiga oladi
-    const { planOf, teachersReceipt, paymeSiteOrder } = await import('./premium.mjs'); // premium ↔ ustpul halqasi: unit test (test/ustpul.unit.mjs) oddiy node da yuradi
+    const { planOf, teachersReceipt, paymeSiteOrder, vipNarx } = await import('./premium.mjs'); // premium ↔ ustpul halqasi: unit test (test/ustpul.unit.mjs) oddiy node da yuradi
     if (b.method === 'payme') {
       if (!(await rl(S, 'vb:' + s.tg, 5, 3600))) return { err: 'slow' };
+      // 18.12: VIP muddati — b.plan 'm' | 'q' | 'y' (standart oylik)
+      const vn = vipNarx(await planOf(S), ['q', 'y'].includes(b.plan) ? b.plan : 'm');
       return paymeSiteOrder(
         S,
         {
@@ -25,10 +27,10 @@ export const PUBLIC_USTPUL = {
           pk: 'tg:' + s.tg,
           gr: 'vip',
           name: String(u?.ism || s.name || 'Foydalanuvchi').slice(0, 80),
-          amount: VIP.narx,
-          note: 'vip:' + VIP.kun,
+          amount: vn.amount,
+          note: 'vip:' + vn.days,
         },
-        '/#/profil?paid=',
+        '/kabinet/tolovlar?paid=', // 18.12: yangi sayt (eski /#/profil o'qilmaydi)
       );
     }
     const plan = await planOf(S);

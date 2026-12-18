@@ -73,7 +73,7 @@ import { notifyLive, postMasof } from './tg.mjs';
 import { stokGet } from './stok.mjs';
 import { liveCloseGr } from './sayt3.mjs';
 import { ev } from './ph.mjs'; // 14.10: PostHog (serverdan)
-import { whoAuth, premiumOf } from './premium.mjs';
+import { whoAuth, yoOchiq, premiumOf } from './premium.mjs';
 import { openTopics, dhnSeminarEnd } from './dhn.mjs';
 import { arenaOfMid, arenaOfGr } from './arena.mjs';
 import { isObjPlan, normPlan, buildPlan, arAuto, estMin, ownerOf, semReportSend } from './sem33.mjs'; // v33: seminar konstruktori, arena bosqichlari, pult
@@ -312,7 +312,7 @@ async function who(S, b, r, forJoin) {
   if (forJoin && cfg.ponly === true) {
     const w = await whoAuth(S, { stok: b.stok, gr: r.gr, name: b.name, pin: b.pin });
     if (!w || w.gr !== r.gr) return { err: 'premium', need: 'id' };
-    if (!(await premiumOf(S, r.gr, w.pk)).on) return { err: 'premium' };
+    if (!yoOchiq(await premiumOf(S, r.gr, w.pk), 'f')) return { err: 'premium' };
   }
   return { sid, name, team };
 }

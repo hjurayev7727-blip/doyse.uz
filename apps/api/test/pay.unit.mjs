@@ -391,11 +391,11 @@ await orderCancel(mkS(), await orderGet(mkS(), r.id), 'x');
 // --- 8. grow: 9 900 taklifi va kechikkan chek ---
 const H = await user(8007, 'Taklifov Ali');
 await mkS().set('of_' + H.pk, { price: 9900, until: T + DAY, k: 'trial' });
-const plan = { ...(await planOf(mkS())), yr_on: 1 }; // 16.11: yillik standartda o'chiq (faqat aksiyada) — bu yerda aksiya holati sinaladi
-ok((await planOf(mkS())).yr_on === 0, 'yillik tarif standartda o‘chiq');
+const plan = { ...(await planOf(mkS())), yr_on: 1 }; // 18.12 (Sultan): yillik doim — 6 oy narxida
+ok((await planOf(mkS())).yr_on === 1 && (await planOf(mkS())).yr_price === 89900, 'yillik tarif doim, 89 900');
 r = await priceFor(mkS(), plan, H.pk, 'm');
 ok(r.price === 9900 && r.full === 19990, 'taklif narxi 9 900', r);
-ok((await priceFor(mkS(), plan, H.pk, 'y')).price === 99000, 'taklif faqat oylikka');
+ok((await priceFor(mkS(), plan, H.pk, 'y')).price === 89900, 'taklif faqat oylikka');
 T += DAY + 3600e3; // taklif 1 soat oldin tugadi
 r = await manualOrder(mkS(), H.w, 'chek', null, 'm');
 ok(r.amount === 9900, 'v14: kechikkan chek — ko‘rgan taklif narxi', r);
@@ -506,6 +506,56 @@ ok(
 }
 
 Date.now = realNow;
+
+// --- 18.12 (Sultan, 15 karta): Premium — bitta yo'nalish (Sertifikat 's' / Fanlar 'f'), oyda bir marta almashtirish; sinov — 3 kun VIP ---
+{
+  Date.now = () => T;
+  const Y = await user(8901, 'Yo Nalish');
+  const n = await pub('pay.new', { stok: Y.stok, plan: 'm', yo: 's', method: 'payme', site: 1 });
+  ok(n.ok && n.id, "yo: pay.new yo'nalish bilan", n);
+  const o = await orderGet(mkS(), n.id);
+  ok(o?.note === 'yo:s', "yo: buyurtmada note 'yo:s'", o);
+  await orderPaid(mkS(), o);
+  let p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.on && p.yo === 's' && !p.vip, "yo: to'langach Premium faqat Sertifikat", p);
+  ok(P.yoOchiq(p, 's') && !P.yoOchiq(p, 'f'), 'yo: yoOchiq s=ochiq, f=yopiq', p);
+  r = await pub('sub.yo', { stok: Y.stok, y: 'f' });
+  ok(r.err === 'soon' && r.at > T, "yo: oyda bir marta — darhol almashtirib bo'lmaydi", r);
+  await mkS().set('yo_' + Y.pk, { y: 's', t: T - 31 * DAY });
+  r = await pub('sub.yo', { stok: Y.stok, y: 'f' });
+  ok(r.ok && r.yo === 'f', 'yo: 30 kundan keyin almashtiriladi', r);
+  p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.yo === 'f' && P.yoOchiq(p, 'f') && !P.yoOchiq(p, 's'), 'yo: endi faqat Fanlar', p);
+  await mkS().set('vip_' + Y.tg, { until: T + 5 * DAY });
+  p = await premiumOf(mkS(), 'MEHMON', Y.pk);
+  ok(p.vip && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: VIP olgan — ikkalasi ochiq', p);
+  // eski obuna (yo yozuvi yo'q) — muddat tugaguncha ikkalasi
+  const E = await user(8902, 'Eski Obuna');
+  await grantDays(mkS(), E.pk, 30, 'payme');
+  p = await premiumOf(mkS(), 'MEHMON', E.pk);
+  ok(p.on && p.yo === '' && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: eski obuna — ikkalasi ochiq', p);
+  ok((await pub('sub.yo', { stok: E.stok, y: 's' })).err === 'none', "yo: eski obunada almashtirish yo'q");
+  // sinov — 3 kun VIP
+  const V = await user(8903, 'Sinov Vip');
+  r = await pub('sub.trial', { stok: V.stok });
+  p = await premiumOf(mkS(), 'MEHMON', V.pk);
+  ok(r.ok && p.trial && p.vip && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yo: sinov — VIP (ikkalasi)', p);
+  ok((await pub('sub.yo', { stok: Y.stok, y: 'x' })).err === 'y', "yo: noto'g'ri yo'nalish rad");
+  // Premium yillik (Sultan, 8-karta) — ikkala yo'nalish ochiq, keyingi oylik buni yopmaydi
+  const Yl = await user(8904, 'Yil Lik');
+  const ny = await pub('pay.new', { stok: Yl.stok, plan: 'y', method: 'payme', site: 1 });
+  const oy = await orderGet(mkS(), ny.id);
+  ok(oy?.days === 365 && oy.amount === 89900, 'yil: 365 kun, 89 900', oy);
+  await orderPaid(mkS(), oy);
+  p = await premiumOf(mkS(), 'MEHMON', Yl.pk);
+  ok(p.on && p.yo === '' && P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), 'yil: ikkalasi ochiq', p);
+  const nm = await pub('pay.new', { stok: Yl.stok, plan: 'm', yo: 'f', method: 'payme', site: 1 });
+  await orderPaid(mkS(), await orderGet(mkS(), nm.id));
+  p = await premiumOf(mkS(), 'MEHMON', Yl.pk);
+  ok(P.yoOchiq(p, 's') && P.yoOchiq(p, 'f'), "yil: yil davomida oylik qo'shilsa ham ikkalasi", p);
+  Date.now = realNow;
+}
+
 if (bad.length) {
   console.error('XATO:\n ✗ ' + bad.join('\n ✗ '));
   process.exit(1);

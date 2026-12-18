@@ -3,5 +3,5 @@
 export const tariflar = (p = {}) => [
   { nom: 'Bepul', narx: null, L: ['Barcha fanlar va mavzular', "O'yinlar va mashqlar", 'Kunlik test'] },
   { nom: 'Premium', narx: p.m, yil: p.y, L: ['AI ustoz va AI generator', 'Cheksiz sinov imtihonlari', 'Batafsil statistika'] },
-  { nom: 'VIP', narx: p.v, L: ['Premiumdagi hammasi', 'Ustoz bilan guruh darslari', 'Natija kafolati'] },
+  { nom: 'VIP', narx: p.v, L: ['Premiumdagi hammasi', 'Ustoz bilan guruh darslari', 'Shaxsiy reja va ustoz nazorati'] }, // 18.12: shartsiz «Natija kafolati» o'rniga (8-karta)
 ];

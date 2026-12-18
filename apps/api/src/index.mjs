@@ -277,6 +277,7 @@ const KO_BLOCK = new Set([
   'stripe.bekor',
   'stripe.davom',
   'sub.trial',
+  'sub.yo',
   'q.report',
   'hw.ans',
   'goal.set',
@@ -352,6 +353,7 @@ const RL_D1 = {
   'shr.put': [20, 3600],
   top: [120, 600],
   'sub.trial': [10, 3600],
+  'sub.yo': [10, 3600],
 };
 // 28.11 audit (DOY-0030): kirish/token va ochiq dars pulti — faqat IP bo'yicha (tanadagi token har so'rovda almashtirilishi mumkin)
 const RL_IP = { 'od.cmd': [900, 600], 'od.sv': [300, 600], 'od.st': [600, 600] },

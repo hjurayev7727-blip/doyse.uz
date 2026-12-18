@@ -2,7 +2,7 @@
 // Reja (Testlar takrori), chempionat va reyting olib tashlandi. Darsliklar (94 dars) va 40 qonun — mavjud Notes (sert.note) va
 // eski mini app katalogi (data/sert-notes.json); yangi matn yozilmaydi.
 import { h, son } from '../core/dom.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { S, kirganmi, ochiq } from '../core/sessiya.js';
 import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js';
 import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
@@ -180,7 +180,7 @@ function qonunVaraq(q, n) {
       n >= 5 && plitka('/imtihon/qonun?id=' + id, 'vazifa', 'Test', son(n) + ' savol', '#C99400'),
       n >= 5 && plitka('/sertifikat/oyin-tanla?id=' + id, 'oyinlar', "O'yin", '6 xil o‘yin', '#6A3FB5'),
       // P47: Lex.uz o'rniga — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
-      S.premium || S.rol === 'admin'
+      ochiq('s')
         ? plitka('/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n, 'maqola', "O'qish", 'Qonunchilik to‘plami', '#0E7C66')
         : plitka('/tariflar', 'qulf', "O'qish", 'Premium', '#8A8A8A'),
     ),

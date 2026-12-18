@@ -196,8 +196,10 @@ export async function growHourly(S, force = false, camp = false) {
         .first()
     )?.k || 0; // sovg'alar hisoblanmaydi
   const proof = L => (paidK >= 3 ? t(L, 'proof', { k: paidK }) : '');
+  // 18.12 (sotuv tahlili): kanal bonusi (src 'chn', 3 kun Premium) ham sinov kabi — tugashidan oldin eslatma va 24 soatlik taklif oladi.
+  // Ilgari faqat 'trial' olardi: ~180 kanal bonuschisi bepul Premium tugagach hech qanday taklif ko'rmasdi.
   const base =
-    "FROM sub s JOIN tgu u ON u.pk = s.pk AND u.r = 's' AND u.st = 'ok' AND u.blocked = 0 WHERE s.src = 'trial' AND s.trial = 1";
+    "FROM sub s JOIN tgu u ON u.pk = s.pk AND u.r = 's' AND u.st = 'ok' AND u.blocked = 0 WHERE ((s.src = 'trial' AND s.trial = 1) OR s.src = 'chn')";
 
   // 1) sinov ertaga tugaydi
   const { results: a } = await S.db
