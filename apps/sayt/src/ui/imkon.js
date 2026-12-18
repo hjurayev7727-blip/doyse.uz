@@ -13,7 +13,7 @@ export const FAN_IMKON = [
   { url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', rasm: 'mashq/aqlli' },
   { url: '/duel', nom: 'Duel', rasm: 'muqova/b-duel' },
   { url: '/chempionat', nom: 'Yakshanba chempionati', rasm: 'oyin/gold' },
-  { url: '/mashq/diagnostika', nom: 'Diagnostika', rasm: 'mashq/diagnostika' },
+  // 19.12 (Sultan): fan Diagnostikasi faqat Jinoyat huquqida ishlaydi, boshqa fanlarda «Boshlab bo'lmadi» — olib tashlandi (Sertifikatdagisi qoladi)
   { url: '/studiya', nom: 'Studio', rasm: 'muqova/b-seminar' },
 ];
 
