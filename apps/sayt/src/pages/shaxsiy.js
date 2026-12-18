@@ -126,6 +126,36 @@ export const QURUVCHI = {
       kartaJoy.scrollIntoView({ block: 'center', behavior: 'smooth' });
     };
     const usullar = Object.entries(st.methods || {}).filter(([k, v]) => v && k !== 'manual' && k !== 'stars').map(([k]) => k);
+    // 18.12 (sotuv tahlili): Tariflar → «Tanlash» ?tarif=vip|premium olib keladi. Avval VIP bu sahifada umuman yo'q edi
+    // (faqat bot orqali sotilardi). VIP — web.vip.buy (Payme), Premiumni o'z ichiga oladi.
+    const qs = new URLSearchParams(location.search);
+    const tanlov = qs.get('tarif');
+    if (qs.get('paid')) xabarnoma('To‘lov qabul qilinsa, tarif bir necha daqiqada ochiladi va botga xabar keladi.', 'ok');
+    const vipNarx = st.err ? 0 : (await statistika().catch(() => ({}))).p?.v || 0;
+    const vipOl = async () => {
+      const r = await api('web.vip.buy', { token: S.token, method: 'payme' });
+      if (r.url) return tolovgaOt(r);
+      xabarnoma(r.err === 'slow' ? 'Biroz kutib, qayta urinib ko‘ring' : "To'lov ochilmadi, qayta urinib ko'ring", 'xato');
+    };
+    const vipBlok =
+      !st.err && vipNarx && usullar.includes('payme')
+        ? blok(
+            S.vip ? 'VIP faol' : 'VIP olish',
+            { id: 't-vip' },
+            h(
+              'div.tariflar',
+              h(
+                'section.karta.tarif',
+                { 'data-asosiy': tanlov === 'vip' ? '' : null },
+                h('h3.h3', 'VIP · 30 kun'),
+                h('strong.h2', son(vipNarx) + " so'm"),
+                h('span.kichik', 'Premiumdagi hammasi + ustoz bilan guruh darslari'),
+                h('div.qator-amal', tugma(S.vip ? 'Uzaytirish' : 'Payme', { tur: 'sariq', kichik: true, onclick: vipOl })),
+              ),
+            ),
+          )
+        : null;
+    if (tanlov) setTimeout(() => document.getElementById(tanlov === 'vip' ? 't-vip' : 't-reja')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 50);
     return h(
       'div',
       h(
@@ -156,6 +186,7 @@ export const QURUVCHI = {
               ),
             ),
       kartaJoy,
+      vipBlok,
       kartaBlok,
       // P88 (12.12): to'lovlar tarixi (chek)
       !st.err &&
@@ -216,7 +247,7 @@ export const QURUVCHI = {
           h('ul', ...t.L.map(x => h('li', x))),
           i > 0 &&
             tugma(i === 1 && S.premium ? 'Uzaytirish' + (qoldi != null ? ' · ' + qoldi + ' kun qoldi' : '') : 'Tanlash', {
-              href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=/tariflar',
+              href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=' + encodeURIComponent('/kabinet/tolovlar?tarif=' + t.nom.toLowerCase()), // 18.12: kirgach to'g'ri to'lovga
               tur: i === 1 ? 'sariq' : 'oq',
               keng: true,
             }),

@@ -28,7 +28,7 @@ export const PUBLIC_USTPUL = {
           amount: VIP.narx,
           note: 'vip:' + VIP.kun,
         },
-        '/#/profil?paid=',
+        '/kabinet/tolovlar?paid=', // 18.12: yangi sayt (eski /#/profil o'qilmaydi)
       );
     }
     const plan = await planOf(S);
