@@ -10,12 +10,21 @@ export function telegramdami() {
 
 export async function tgBoshlash() {
   if (!telegramdami()) return null;
+  // 18.12 (Sultan: «bot ochilishi qiyin»): skript index.html dagi /tg-erta.js da sahifa bilan BIR VAQTDA yuklana boshlaydi —
+  // bu yerda faqat o'sha yuklashni kutamiz (oldin main.js tugagach ketma-ket yuklanardi).
   if (!window.Telegram?.WebApp) {
     await new Promise(ok => {
-      const s = document.createElement('script');
-      s.src = 'https://telegram.org/js/telegram-web-app.js?59';
-      s.onload = s.onerror = ok;
-      document.head.append(s);
+      let s = document.getElementById('tg-sdk');
+      if (!s) {
+        s = document.createElement('script');
+        s.id = 'tg-sdk';
+        s.src = 'https://telegram.org/js/telegram-web-app.js?59';
+        document.head.append(s);
+      }
+      s.addEventListener('load', ok, { once: true });
+      s.addEventListener('error', ok, { once: true });
+      setTimeout(ok, 4000); // telegram.org sekin bo'lsa ham sahifa kutib qolmasin
+      if (window.Telegram?.WebApp) ok();
     });
   }
   WA = window.Telegram?.WebApp || null;
@@ -26,9 +35,53 @@ export async function tgBoshlash() {
     WA.expand();
     WA.disableVerticalSwipes?.();
   } catch {}
+  kompyuterdaKeng();
   temaQo();
   WA.onEvent?.('themeChanged', temaQo);
   return WA;
+}
+
+// 18.12 (Sultan: «mini app komp versiyasida ham shunaqa tor ochiladimi — komp versiyasiga o't yoki enli bo'lsin»):
+// Telegram Desktop / Mac'da mini app o'zi to'liq oynaga kengayadi va saytning kompyuter ko'rinishi chiqadi.
+// Telegram tugmalari (yopish, ⋯) tepada turadi — ular uchun joy --tg-ust (contentSafeAreaInset) bilan qoldiriladi.
+const KOMPYUTER = new Set(['tdesktop', 'macos', 'unigram']);
+function ustQo() {
+  const r = document.documentElement;
+  const toliq = !!WA?.isFullscreen;
+  r.toggleAttribute('data-tg-toliq', toliq);
+  const t = (WA?.safeAreaInset?.top || 0) + (WA?.contentSafeAreaInset?.top || 0);
+  r.style.setProperty('--tg-ust', toliq ? t + 'px' : '0px');
+}
+function kompyuterdaKeng() {
+  if (!WA || !KOMPYUTER.has(WA.platform)) return;
+  for (const e of ['fullscreenChanged', 'safeAreaChanged', 'contentSafeAreaChanged']) WA.onEvent?.(e, ustQo);
+  try {
+    if (WA.isVersionAtLeast?.('8.0') && !WA.isFullscreen) WA.requestFullscreen();
+  } catch {}
+  ustQo();
+  brauzerTugma();
+}
+// 18.12 (Sultan karta «Ikkalasi birga»): to'liq oynadan tashqari — tepada «Brauzerda ochish»: doyse.uz shu hisob bilan ochiladi
+function brauzerTugma() {
+  const qoy = () => {
+    const joy = document.querySelector('.yuqori');
+    if (!joy) return requestAnimationFrame(qoy);
+    if (joy.querySelector('.tg-brauzer')) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tg-brauzer';
+    b.textContent = 'Brauzerda ochish';
+    b.title = 'doyse.uz ni kompyuter brauzerida shu hisob bilan ochish';
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      const [{ api }, { S }] = await Promise.all([import('./api.js'), import('./sessiya.js')]);
+      const r = S.token ? await api('web.login.brauzer', { token: S.token, yol: location.pathname }) : null;
+      b.disabled = false;
+      WA.openLink(r?.url || 'https://doyse.uz' + location.pathname);
+    });
+    joy.append(b);
+  };
+  qoy();
 }
 
 function temaQo() {
