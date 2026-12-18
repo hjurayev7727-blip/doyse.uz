@@ -612,6 +612,30 @@ function boshqaruv() {
   );
 }
 
+// 18.12 (Sultan, 13 kartaning 1-si): pet matn ustiga tushib qolsa — shaffof oynadek bo'ladi, matn o'qiladi.
+// Bosilsa yoki ustiga kelinsa yana to'liq ko'rinadi (oynani sezgandek).
+const MATNLI = /^(P|H[1-6]|LI|TD|TH|LABEL|A|BUTTON|STRONG|SPAN|SMALL|B|I|EM|BLOCKQUOTE|INPUT|TEXTAREA|SELECT|DD|DT|FIGCAPTION)$/;
+function matnUstidami() {
+  if (!el || el.hidden) return false;
+  const r = el.getBoundingClientRect();
+  const nuqtalar = [[0.5, 0.5], [0.25, 0.35], [0.75, 0.35], [0.25, 0.75], [0.75, 0.75]];
+  for (const [fx, fy] of nuqtalar) {
+    for (const e of document.elementsFromPoint(r.left + r.width * fx, r.top + r.height * fy)) {
+      if (el.contains(e) || e.closest?.('.maskot__pufak, .pet-menyu, .pet-javon')) continue;
+      if (e === document.body || e === document.documentElement || e.id === 'app') break;
+      const matn = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 1);
+      if ((matn && MATNLI.test(e.tagName)) || (matn && e.childElementCount === 0) || /^(INPUT|TEXTAREA)$/.test(e.tagName)) return true;
+      break; // faqat eng ustki (pet ostidagi) element tekshiriladi
+    }
+  }
+  return false;
+}
+function shaffofTekshir() {
+  if (!el) return;
+  const band = el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu') || el.matches(':hover');
+  el.classList.toggle('pet--shaffof', !band && matnUstidami());
+}
+
 function korinish() {
   if (!el) return;
   el.hidden = !holat.ochiq || YASHIR.test(location.pathname) || !!document.querySelector('.imt-natija');
@@ -730,8 +754,10 @@ export function petUrnat() {
   xislat2Ula(P);
   // SPA o'tishlari (pushState) — yengil tekshiruv
   let oxirgi = location.pathname;
+  addEventListener('scroll', () => requestAnimationFrame(shaffofTekshir), { passive: true });
   setInterval(() => {
     korinish();
+    shaffofTekshir();
     if (location.pathname !== oxirgi) {
       oxirgi = location.pathname;
       if (otirgan) {
