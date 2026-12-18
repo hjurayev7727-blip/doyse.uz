@@ -355,3 +355,47 @@
 .dars-kod__tugmalar {
   grid-template-columns: minmax(0, 1fr);
 }
+/* 18.12 15:51 (Sultan): sarlavha markazda, QR — Kirishdan oldin, ko'zga tashlanadi */
+.dars-kod--vau .dars-kod__bosh {
+  justify-content: center;
+  text-align: center;
+}
+.dars-kod__nom {
+  font-size: 32px;
+}
+.dars-kod__tugmalar .qr-skaner .btn {
+  min-height: 56px;
+  background: #fff;
+  border: 2.5px dashed #1d1a10;
+  font-size: 17px;
+  box-shadow: 0 4px 0 rgba(160, 110, 0, 0.35);
+}
+.dars-kod__tugmalar .qr-skaner .btn svg {
+  width: 24px;
+  height: 24px;
+}
+@media (min-width: 1024px) {
+  .dars-kod--vau {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  .dars-kod--vau .dars-kod__bosh {
+    grid-row: auto;
+  }
+  .dars-kod--vau .kod-forma {
+    max-width: 480px;
+  }
+}
+@media (min-width: 1024px) {
+  .dars-kod--vau .dars-kod__tugmalar {
+    display: none;
+  }
+  .dars-kod--vau .kod-forma {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 480px;
+  }
+  .dars-kod--vau .kod-forma > .btn {
+    width: 100%;
+  }
+}

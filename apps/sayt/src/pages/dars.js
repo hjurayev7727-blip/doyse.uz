@@ -95,8 +95,9 @@ export default async function dars({ p, query }) {
     h('span.dars-kod__nur', { 'aria-hidden': 'true' }),
     h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!')),
     forma,
-    h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)),
   );
+  // 18.12 15:51 (Sultan): sarlavha markazda, QR skaner «Kirish»dan oldin va ko'zga tashlanadigan
+  forma.insertBefore(h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)), forma.querySelector('button[type=submit]'));
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
   const guruhlarim = [
