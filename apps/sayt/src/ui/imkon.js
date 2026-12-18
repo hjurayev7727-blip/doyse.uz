@@ -26,9 +26,8 @@ export const SERT_IMKON = [
   { url: '/mashq/duel?bank=sert', nom: 'Duel', rasm: 'muqova/b-duel' },
   { url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', rasm: 'mashq/diagnostika' },
   { url: '/sertifikat/chempionat', nom: 'Yakshanba chempionati', rasm: 'oyin/gold' },
-  { url: '/kitob/qonunchilik-1', nom: 'Qonunchilik to‘plami', rasm: 'muqova/kh' },
+  // 18.12 (Sultan): «Qonunchilik to'plami» va «Darslik testlari» olindi (tepada bor) — o'rniga pastda «Muallif kitoblari» (ui/muallif-kitob.js)
   { url: '/mashq/bugun', nom: 'Kunlik test', rasm: 'mashq/kun' },
-  { url: '/sertifikat#s-d', nom: 'Darslik testlari', rasm: 'kampus/auditoriya' },
 ];
 
 const imkon = m =>

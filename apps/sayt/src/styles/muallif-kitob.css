@@ -1,0 +1,144 @@
+/* 18.12: Sertifikat › Muallif kitoblari — 3 muqova, elektron va bosma */
+.mk-tor {
+  display: grid;
+  gap: 12px;
+}
+.mk-k {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: 14px;
+  row-gap: 4px;
+  align-content: start;
+  padding: 12px;
+  border-radius: 18px;
+  background: #0f172a;
+  color: #fff;
+}
+.mk-k > * {
+  min-width: 0;
+}
+.mk-k__muq {
+  grid-row: span 3;
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 150 / 212;
+  background: #1e293b;
+  box-shadow: 0 10px 24px -12px rgb(0 0 0 / 0.6);
+}
+.mk-k__muq img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+.mk-k__muq:hover img {
+  transform: scale(1.04);
+}
+.mk-k__nom {
+  font: 800 15px/1.25 var(--f-sarlavha);
+  margin-top: 4px;
+}
+.mk-k__iz {
+  font-size: 12.5px;
+  color: #94a3b8;
+}
+.mk-k__amal {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+.mk-b {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1.5px solid rgb(255 255 255 / 0.25);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font: 600 13.5px/1 var(--f-matn, inherit);
+  cursor: pointer;
+}
+.mk-b b {
+  font-family: var(--f-sarlavha);
+  color: var(--sariq, #ffc800);
+  white-space: nowrap;
+}
+.mk-b--e {
+  background: var(--sariq, #ffc800);
+  border-color: var(--sariq, #ffc800);
+  color: #0f172a;
+}
+.mk-b--e b {
+  color: #0f172a;
+}
+.mk-oyna {
+  width: min(440px, calc(100vw - 24px));
+  padding: 16px;
+  border: 0;
+  border-radius: 18px;
+}
+.mk-oyna::backdrop {
+  background: rgb(15 23 42 / 0.55);
+}
+.mk-oyna__bosh {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.mk-oyna__bosh img {
+  border-radius: 6px;
+}
+.mk-oyna__bosh div {
+  display: grid;
+  gap: 2px;
+}
+.mk-oyna__bosh small {
+  color: var(--matn-3);
+}
+@media (min-width: 900px) {
+  .mk-tor {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 18.12 (Sultan): to'q ko'k og'ir — oq karta; nom va qism alohida qatorda, markazda */
+.mk-k {
+  background: #fff;
+  color: #0f172a;
+  border: 1px solid #e3e8ef;
+  box-shadow: 0 8px 22px -16px rgb(15 23 42 / 0.35);
+  align-items: center;
+}
+.mk-k__muq {
+  background: #f1f4f8;
+}
+.mk-k__nom,
+.mk-k__iz {
+  text-align: center;
+}
+.mk-k__nom {
+  display: grid;
+  gap: 2px;
+}
+.mk-k__qism {
+  font-size: 14px;
+  color: #8a6a00;
+}
+.mk-k__iz {
+  color: var(--matn-3, #64748b);
+}
+.mk-b {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+.mk-b b {
+  color: #0f172a;
+}
