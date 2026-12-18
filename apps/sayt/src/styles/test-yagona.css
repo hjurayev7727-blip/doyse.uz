@@ -532,3 +532,27 @@
   background: none;
   padding: 0;
 }
+.ap-hisob {
+  font: 600 13px/1 var(--f-matn, inherit);
+  color: var(--matn-3, #64748b);
+}
+.ix-shrift--ikki {
+  display: inline-flex;
+  border: 1px solid var(--chiziq, #e3e8ef);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+.ix-shrift--ikki .ix-sh small {
+  font-size: 13px;
+  font-weight: 800;
+}
+@media (max-width: 420px) {
+  :root .ix-soat {
+    padding-inline: 10px;
+    font-size: 15px;
+  }
+  :root .ix-shrift--ikki .ix-sh {
+    width: 32px;
+  }
+}

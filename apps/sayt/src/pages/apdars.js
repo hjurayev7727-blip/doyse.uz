@@ -158,7 +158,10 @@ async function urinish(id, query = new URLSearchParams()) {
     i = k < 0 ? L.length - 1 : k;
   }
   const joy = shriftUlash(h('div.ap-test'));
-  const node = h('div.sahifa.ap', sarlavha({ yol: yolU, nom }), joy);
+  const sar = sarlavha({ yol: yolU, nom });
+  // 18.12 (Sultan): «Topshiriq» sarlavhasi kerak emas — faqat ekran o'quvchi uchun qoladi
+  if (nom === 'Topshiriq') sar.querySelector('h1')?.classList.add('yashir');
+  const node = h('div.sahifa.ap', sar, joy);
   let taymer = 0;
 
   const javob = q => A[q.id]?.response;
@@ -276,9 +279,10 @@ async function urinish(id, query = new URLSearchParams()) {
         'div.ap-ustun',
         h(
           'section.karta.ap-savol',
-          h('div.ap-bosh', h('span.kd-teg', i + 1 + ' / ' + L.length), shriftTugmalar(joy)),
+          h('div.ap-bosh', h('span.ap-hisob', i + 1 + ' / ' + L.length), shriftTugmalar(joy)),
           q.context ? h('p.kichik.ap-kontekst', q.context) : null,
-          ...savolMatn(q.stem),
+          // 18.12 (Sultan): raqamdan keyin savol shu qatorda davom etadi («1. Quyidagilardan…»)
+          ...(b => (b[0].prepend(h('b.ix-s__n', i + 1 + '.'), ' '), b))(savolMatn(String(q.stem || '').replace(/^\s*\d{1,3}\s*[.)]\s+/, ''))),
           ...savolTana(q, qulf),
           fb ? h('div.imt-fikr' + (fb.correct ? '.imt-fikr--ok' : ''), h('strong', fb.correct ? 'To‘g‘ri!' : 'Noto‘g‘ri.'), fb.correct ? null : h('p', 'To‘g‘ri javob: ' + ansMatn(q, fb.answer)), fb.explanation ? h('p', fb.explanation) : !fb.correct ? h('p', 'To‘g‘ri javobni darslikdan qayta o‘qing.') : null, fb.sourceNote || manbaAjrat(q.stem)[1] ? h('p.kichik', ikon('kitob', { o: 14 }), ' Manba: ' + (fb.sourceNote || manbaAjrat(q.stem)[1])) : null) : null,
           muallif({ tuzgan: DOYSE_MUALLIF }),

@@ -84,29 +84,19 @@ export function shriftUlash(el) {
 }
 /** «Aa» tugmasi: bosilganda ostida surgich (14–24 px) ochiladi. */
 export function shriftTugmalar(el) {
-  const surgich = h('input.ix-surgich', { type: 'range', min: MIN, max: MAX, step: 0.5, value: shriftOl(), 'aria-label': 'Shrift kattaligi' });
-  const qiymat = h('b', Math.round(shriftOl()) + '');
-  surgich.addEventListener('input', () => {
+  // 18.12 23:28 (Sultan): «Aa» tushunarsiz — ochiq «A−» va «A+» tugmalari (har bosishda 1px, 14–24)
+  const ozgar = d => {
+    const v = Math.min(MAX, Math.max(MIN, Math.round(shriftOl()) + d));
     try {
-      localStorage.setItem('dy_test_shrift_px', surgich.value);
+      localStorage.setItem('dy_test_shrift_px', String(v));
     } catch {}
     shriftUlash(el);
-    qiymat.textContent = Math.round(+surgich.value) + '';
-  });
-  const oyna = h('div.ix-shrift__oyna', { hidden: true }, h('span.ix-shrift__k', 'A'), surgich, h('span.ix-shrift__kk', 'A'), qiymat);
-  const tugma_ = h(
-    'button.ix-sh',
-    { type: 'button', 'aria-label': 'Shrift kattaligi', 'aria-expanded': 'false', onclick: () => {
-      oyna.hidden = !oyna.hidden;
-      tugma_.setAttribute('aria-expanded', String(!oyna.hidden));
-    } },
-    'A',
-    h('small', 'a'),
-  );
-  addEventListener('pointerdown', function yop(e) {
-    if (!el.isConnected) return removeEventListener('pointerdown', yop);
-    if (!oyna.hidden && !quti.contains(e.target)) (oyna.hidden = true), tugma_.setAttribute('aria-expanded', 'false');
-  });
-  const quti = h('div.ix-shrift', tugma_, oyna);
-  return quti;
+    kich.disabled = v <= MIN;
+    kat.disabled = v >= MAX;
+  };
+  const kich = h('button.ix-sh', { type: 'button', 'aria-label': 'Shriftni kichraytirish', onclick: () => ozgar(-1) }, 'A', h('small', '−'));
+  const kat = h('button.ix-sh.ix-sh--katta', { type: 'button', 'aria-label': 'Shriftni kattalashtirish', onclick: () => ozgar(1) }, 'A', h('small', '+'));
+  kich.disabled = shriftOl() <= MIN;
+  kat.disabled = shriftOl() >= MAX;
+  return h('div.ix-shrift.ix-shrift--ikki', { role: 'group', 'aria-label': 'Shrift kattaligi' }, kich, kat);
 }
