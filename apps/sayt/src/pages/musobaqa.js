@@ -5,11 +5,14 @@ import { h, mount, sana } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishKerak, bosh, tugma, blok, qadamlar } from '../ui/komponent.js';
+import { sarlavha, bosh, tugma, blok } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
+import { tgUlash } from '../ui/ulashish.js';
+import { saytHavola } from '../core/havola.js';
+import { tashqiOch } from '../core/tg.js';
 
-const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
+const YOL = [{ nom: 'Yakshanba chempionati', url: '/chempionat' }];
 const FMT = { klassik: 'Klassik test', tasnif: 'Tasnif', aralash: 'Aralash (test, tasnif, juftlash)' };
 const vaqt = ms => {
   const s = Math.max(0, Math.floor(ms / 1000));
@@ -21,11 +24,14 @@ const vaqt = ms => {
 
 export default async function musobaqa() {
   const nom = 'Yakshanba chempionati: fanlar'; // P80 (12.12): bitta «Yakshanba chempionati»
-  if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), kirishKerak(nom), qadamlar("Qanday qatnashiladi", [{ rasm: '/rasm/mashq/imtihon.webp', nom: "Musobaqaga yoziling", izoh: "Bir tugma bilan" }, { rasm: '/rasm/oyin/quiz.webp', nom: "Savollarga javob bering", izoh: "Tez va to'g'ri javob ko'proq ball" }, { rasm: '/rasm/oyin/tower.webp', nom: "Reytingda ko'tariling", izoh: "Eng yaxshilarga coin va nishon" }])) };
+  // 18.12 (Sultan 5-punkt): bu faqat test ekrani — vaqt, g'oliblar va avvalgi natijalar /chempionat sahifasida (oraliq matn sahifasi yo'q)
+  const chm = () => (bor('/chempionat', { almashtir: true }), { title: nom, node: h('div') });
+  if (!kirganmi()) return chm();
   const r = await api('contest.get', { stok: S.stok });
   if (r.err) return { title: nom, node: h('div.sahifa', sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'kubok', nom: 'Musobaqa ochilmadi', matn: xatoMatni(r.err) })) };
   const title = r.title || nom;
   if (r.st === 'open' && r.qs?.length && !r.my?.done) return { title, node: oldi(r, title) };
+  if (r.st !== 'open') return chm();
   return { title, node: holat(r, title) };
 }
 
@@ -55,7 +61,7 @@ function holat(r, title) {
   const my = r.my?.done ? r.my : null;
   return h(
     'div.sahifa',
-    sarlavha({ yol: YOL, nom: title, izoh: 'Har yakshanba: bir xil savollar, bir xil vaqt. Eng yaxshi natijalarga coin va nishon.' }),
+    sarlavha({ yol: YOL, nom: title }),
     h(
       'section.karta.mus-holat',
       h('div', h('span.imt-teg', r.st === 'soon' ? 'Tez orada' : r.st === 'open' ? 'Ochiq' : 'Yakunlangan'), h('h2.h3', FMT[r.fmt] || 'Test'), h('p', r.n + ' ball · ' + r.min + ' daqiqa · ' + sana(r.open) + ' – ' + sana(r.close))),
@@ -151,7 +157,7 @@ function oldi(r, title) {
         h(
           'section.karta.imt-ball',
           h('div.imt-ball__halqa', { style: { '--f': foiz } }, h('strong', Math.round(x.score * 10) / 10 + ''), h('span', '/ ' + x.n)),
-          h('div.imt-ball__matn', h('h2.h2', x.late ? 'Vaqtdan keyin yuborildi' : 'Natijangiz qabul qilindi'), h('p', 'Sarflangan vaqt: ' + vaqt(x.ms || 0)), h('p.kz-izoh', 'Reyting musobaqa yopilgach e’lon qilinadi.'), h('div.imt-ball__amal', tugma('Reytingni ko‘rish', { onclick: () => bor('/musobaqa', { qayta: true }) }), tugma("O'yinlar", { href: '/oyinlar', tur: 'oq' }))),
+          h('div.imt-ball__matn', h('h2.h2', x.late ? 'Vaqtdan keyin yuborildi' : 'Natijangiz qabul qilindi'), h('p', 'Sarflangan vaqt: ' + vaqt(x.ms || 0)), h('p.kz-izoh', 'Reyting musobaqa yopilgach e’lon qilinadi.'), h('div.imt-ball__amal', tugma('Chempionat sahifasi', { href: '/chempionat' }), tugma('Natijamni ulashish', { tur: 'oq', ikonka: 'telegram', onclick: () => tashqiOch(tgUlash(saytHavola('/chempionat'), 'Doyse yakshanba chempionatida ' + Math.round(x.score * 10) / 10 + ' / ' + x.n + ' ball oldim! Sen-chi?')) }))),
         ),
       ),
     );
@@ -161,7 +167,7 @@ function oldi(r, title) {
   document.documentElement.classList.add('toliq-ekran');
   mount(
     ildiz,
-    h('header.imt-yuqori', h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => bor('/oyinlar') }, ikon('yop', { o: 20 })), h('div.imt-yuqori__nom', h('strong', title), h('span', N + ' ta savol · vaqt sizda birinchi ochilgandan boshlab')), soatQ, tugma('Yakunlash', { kichik: true, onclick: () => yubor() })),
+    h('header.imt-yuqori', h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => bor('/chempionat') }, ikon('yop', { o: 20 })), h('div.imt-yuqori__nom', h('strong', title), h('span', N + ' ta savol · vaqt sizda birinchi ochilgandan boshlab')), soatQ, tugma('Yakunlash', { kichik: true, onclick: () => yubor() })),
     h('div.imt-tana.imt-tana--yakka', h('div.imt-asosiy', h('div.imt-progress', { 'aria-hidden': 'true' }, chiziq), karta, pastki, h('p.kz-izoh', 'Javob berilgan: ', hisob))),
   );
   chiz();

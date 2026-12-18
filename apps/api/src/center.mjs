@@ -660,6 +660,46 @@ export const PUBLIC_HUB = {
     }
     return out;
   },
+  // 18.12 (Sultan 5-punkt): /chempionat sahifasi va bosh sahifa — joriy/keyingi chempionat, «Doyse chempioni»
+  // (eng oxirgi yopilgan yakshanbaning asosiy reytingi 1-o'rni; keyingisi aniqlanguncha turadi) va o'tgan haftalar TOP-10.
+  async 'contest.hall'(S, b) {
+    const t = tNow(S, b),
+      cur = contestId(t),
+      w0 = contestWin(cur),
+      st = t < w0.open ? 'soon' : t <= w0.close ? 'open' : 'closed',
+      nx = st === 'closed' ? contestId(t + 7 * DAY) : cur,
+      win = contestWin(nx);
+    const out = { ok: 1, now: t, st: nx === cur ? st : 'soon', cid: nx, open: win.open, close: win.close, min: ctMin(nx), n: 20 };
+    if (out.st === 'open') {
+      const c = await S.db.prepare('SELECT COUNT(*) AS n FROM cres WHERE cid >= ? AND cid < ?').bind(nx, nx + '~').first();
+      out.cnt = c?.n || 0;
+    }
+    const from = 'c' + dayTK(t - 16 * 7 * DAY),
+      { results } = await S.db
+        .prepare(
+          'SELECT cid, name, gr, score, ms, rk, k FROM (SELECT cid, name, gr, score, ms, ROW_NUMBER() OVER (PARTITION BY cid ORDER BY score DESC, ms ASC) AS rk, COUNT(*) OVER (PARTITION BY cid) AS k FROM cres WHERE done = 1 AND cid >= ?) WHERE rk <= 10 ORDER BY cid DESC, rk',
+        )
+        .bind(from)
+        .all();
+    const by = new Map();
+    for (const r of results || []) {
+      if (out.st === 'open' && r.cid.startsWith(nx)) continue; // jonli reyting yopilgunga qadar ko'rinmaydi
+      const d = r.cid.slice(1, 11),
+        fan = r.cid.slice(12) || 'jh';
+      if (!by.has(d)) by.set(d, new Map());
+      const W = by.get(d);
+      if (!W.has(r.cid))
+        W.set(r.cid, { cid: r.cid, fan, nom: fan === 'jh' ? 'Jinoyat huquqi' : ARENA[fan]?.n || fan.toUpperCase(), k: r.k, n: chList(r.cid)?.length || 20, top: [] });
+      W.get(r.cid).top.push({ name: r.name || 'Talaba', gr: r.gr || '', score: Math.round(r.score * 10) / 10, ms: r.ms });
+    }
+    out.weeks = [...by.entries()].map(([d, W]) => ({ d, open: contestWin('c' + d).open, list: [...W.values()].sort((a, c) => (a.fan === 'jh' ? -1 : c.fan === 'jh' ? 1 : c.k - a.k)) }));
+    const w = out.weeks[0];
+    if (w) {
+      const m = w.list.find(x => x.fan === 'jh') || w.list[0];
+      out.champ = { ...m.top[0], n: m.n, k: m.k, d: w.d, fan: m.fan, nom: m.nom };
+    }
+    return out;
+  },
   async 'contest.submit'(S, b) {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };

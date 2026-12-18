@@ -1,0 +1,617 @@
+/* 18.12 (Sultan 5-punkt): Yakshanba chempionati — keyingi vaqt sanog'i, JONLI holat, «Doyse chempioni», shohsupa va arxiv. */
+.chm {
+  display: grid;
+  gap: var(--s5, 20px);
+  max-width: 760px;
+  margin-inline: auto;
+}
+.chm-nom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.chm-nom h1 {
+  margin: 0;
+  font-family: Montserrat Variable, Montserrat, sans-serif;
+  font-size: clamp(26px, 6vw, 36px);
+  line-height: 1.1;
+}
+.chm-ulash,
+.chm-chaqir {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 10px 16px;
+  border: 1px solid var(--chiziq);
+  border-radius: 999px;
+  background: var(--yuza);
+  color: var(--matn);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+  cursor: pointer;
+}
+.chm-ulash:hover,
+.chm-chaqir:hover {
+  border-color: var(--sariq-bos);
+}
+
+/* ---- keyingi chempionat ---- */
+.chm-keyingi {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 24px;
+  background: #fff8e1;
+  border: 2px solid #ffe08a;
+}
+.chm-keyingi--bugun {
+  background: #fff1e6;
+  border-color: #ffb37a;
+}
+.chm-keyingi__ust {
+  display: grid;
+  gap: 6px;
+}
+.chm-teg {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #1a1712;
+  color: var(--sariq);
+  font: 700 12px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.chm-keyingi--bugun .chm-teg {
+  background: var(--xato);
+  color: #fff;
+}
+.chm-keyingi__sana {
+  font: 800 clamp(20px, 5vw, 26px) / 1.2 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-keyingi__sana b {
+  margin-left: 8px;
+  color: #b07800;
+}
+.chm-sn {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.chm-sn__p {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 12px 4px 10px;
+  border-radius: 16px;
+  background: #1a1712;
+  color: #fff;
+  box-shadow: 0 6px 0 #000, 0 12px 24px rgba(26, 23, 18, 0.2);
+}
+.chm-sn__p b {
+  font: 800 clamp(28px, 8vw, 44px) / 1 Montserrat Variable, Montserrat, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--sariq);
+}
+.chm-sn__p small {
+  font: 600 12px/1 Inter Variable, Inter, sans-serif;
+  color: rgba(255, 255, 255, 0.7);
+}
+.chm-qoida {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chm-qoida li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #fff;
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-keyingi__amal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---- JONLI ---- */
+.chm-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: max-content;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--xato);
+  font: 800 13px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.08em;
+}
+.chm-live i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--xato);
+  animation: chm-puls 1.2s ease-out infinite;
+}
+@keyframes chm-puls {
+  0% {
+    box-shadow: 0 0 0 0 rgba(214, 40, 58, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(214, 40, 58, 0);
+  }
+}
+@keyframes chm-yon {
+  50% {
+    box-shadow: 0 0 0 6px rgba(214, 40, 58, 0.25), 0 18px 40px rgba(214, 40, 58, 0.45);
+  }
+}
+.chm-jonli {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  padding: 24px;
+  border-radius: 24px;
+  overflow: hidden;
+  color: #fff;
+  background: radial-gradient(120% 140% at 100% 0%, #ff5a5f 0%, #d6283a 45%, #8e0f1f 100%);
+  box-shadow: 0 0 0 0 rgba(214, 40, 58, 0.2), 0 14px 30px rgba(214, 40, 58, 0.35);
+  animation: chm-yon 2s ease-in-out infinite;
+}
+.chm-jonli h2 {
+  margin: 0;
+  font: 800 clamp(26px, 7vw, 36px) / 1.1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-jonli__son {
+  margin: 0;
+  font: 500 17px/1.3 Inter Variable, Inter, sans-serif;
+}
+.chm-jonli__son b {
+  font-size: 22px;
+}
+.chm-jonli__tugash {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font: 600 15px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-jonli__tugash .chm-sn-q {
+  font: 800 24px/1 Montserrat Variable, Montserrat, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.chm-jonli__tug {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--xato);
+  font: 800 18px/1 Montserrat Variable, Montserrat, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* ---- Doyse chempioni ---- */
+.chm-champ {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 28px 20px 24px;
+  border-radius: 28px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(90% 70% at 50% 0%, #3a2f12 0%, #14120d 70%);
+  box-shadow: 0 16px 40px rgba(26, 23, 18, 0.35);
+  isolation: isolate;
+}
+.chm-champ__nur {
+  position: absolute;
+  inset: -40% -20% auto;
+  height: 120%;
+  z-index: -1;
+  background: conic-gradient(from 180deg at 50% 50%, transparent 0deg, rgba(255, 200, 0, 0.22) 20deg, transparent 40deg, rgba(255, 200, 0, 0.16) 70deg, transparent 95deg, rgba(255, 200, 0, 0.22) 130deg, transparent 160deg, rgba(255, 200, 0, 0.16) 200deg, transparent 230deg, rgba(255, 200, 0, 0.22) 270deg, transparent 300deg, rgba(255, 200, 0, 0.16) 330deg, transparent 360deg);
+  animation: chm-aylan 30s linear infinite;
+}
+@keyframes chm-aylan {
+  to {
+    transform: rotate(1turn);
+  }
+}
+.chm-champ__teg {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffe27a, #ffb800);
+  color: #1a1712;
+  font: 800 12px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.chm-champ__avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 108px;
+  height: 108px;
+  margin-top: 26px;
+  border-radius: 50%;
+  background: linear-gradient(160deg, #ffd84d, #e69500);
+  box-shadow: 0 0 0 5px rgba(255, 200, 0, 0.25), 0 0 40px rgba(255, 200, 0, 0.45);
+  color: #1a1712;
+  font: 800 38px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-champ__avatar .chm-toj {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  width: 62px;
+  height: auto;
+  transform: translateX(-50%) rotate(-8deg);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.4));
+}
+.chm-champ__ism {
+  font: 800 clamp(24px, 6.5vw, 34px) / 1.15 Montserrat Variable, Montserrat, sans-serif;
+  color: #ffe27a;
+}
+.chm-champ__stat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.chm-champ__stat span {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font: 500 14px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-champ__stat b {
+  font-weight: 800;
+  color: #ffe27a;
+}
+.chm-champ__ulash {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: #1a1712;
+  font: 700 15px/1 Inter Variable, Inter, sans-serif;
+  cursor: pointer;
+}
+
+/* ---- bo'limlar ---- */
+.chm-sek {
+  display: grid;
+  gap: 14px;
+}
+.chm-sek__bosh {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.chm-sek__bosh h2 {
+  margin: 0;
+  font: 800 22px/1.2 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-sek__iz {
+  color: var(--matn-2);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+}
+
+/* shohsupa */
+.chm-ss {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  align-items: end;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chm-ss__u {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 0;
+  text-align: center;
+}
+.chm-ss__u strong {
+  max-width: 100%;
+  overflow: hidden;
+  font: 700 14px/1.2 Inter Variable, Inter, sans-serif;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.chm-ss__u small {
+  color: var(--matn-2);
+  font: 600 13px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-ss__harf {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  font: 800 18px/1 Montserrat Variable, Montserrat, sans-serif;
+  background: #e7ebf1;
+  color: #334155;
+}
+.chm-ss__pog {
+  display: grid;
+  place-items: start center;
+  width: 100%;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-radius: 14px 14px 4px 4px;
+  font: 800 28px/1 Montserrat Variable, Montserrat, sans-serif;
+  color: #fff;
+}
+.chm-ss__u--1 .chm-ss__pog {
+  height: 112px;
+  background: linear-gradient(180deg, #ffcf33, #e6a000);
+}
+.chm-ss__u--2 .chm-ss__pog {
+  height: 82px;
+  background: linear-gradient(180deg, #cfd6df, #9aa5b3);
+}
+.chm-ss__u--3 .chm-ss__pog {
+  height: 62px;
+  background: linear-gradient(180deg, #e8a46b, #b8692e);
+}
+.chm-ss__u--1 .chm-ss__harf {
+  width: 66px;
+  height: 66px;
+  background: linear-gradient(160deg, #ffd84d, #e69500);
+  color: #1a1712;
+  box-shadow: 0 0 0 4px #fff3c4;
+}
+.chm-ss__u--2 .chm-ss__harf {
+  background: #dfe4ea;
+}
+.chm-ss__u--3 .chm-ss__harf {
+  background: #f6dcc6;
+  color: #7a3f12;
+}
+
+/* ro'yxat 4–10 */
+.chm-roy {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chm-q {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--yuza-2);
+}
+.chm-q__o {
+  width: 26px;
+  color: var(--matn-3);
+  font: 800 15px/1 Montserrat Variable, Montserrat, sans-serif;
+  text-align: center;
+}
+.chm-q__ism {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 600 15px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-q strong {
+  font: 800 16px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+
+/* boshqa fanlar va arxiv */
+.chm-fanlar,
+.chm-arxiv {
+  display: grid;
+  gap: 8px;
+}
+.chm-fan,
+.chm-hafta {
+  border-radius: 16px;
+  background: var(--yuza);
+  border: 1px solid var(--chiziq);
+}
+.chm-fan summary,
+.chm-hafta summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.chm-fan summary::-webkit-details-marker,
+.chm-hafta summary::-webkit-details-marker {
+  display: none;
+}
+.chm-fan summary > span:first-child {
+  flex: 1;
+  font: 700 15px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-fan__g {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--matn-2);
+  font: 600 14px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-fan[open] > summary svg:last-child,
+.chm-hafta[open] .chm-hafta__s {
+  transform: rotate(90deg);
+}
+.chm-fan > .chm-roy,
+.chm-hafta__ichi {
+  display: grid;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+.chm-hafta__sana {
+  display: grid;
+  justify-items: center;
+  width: 56px;
+  padding: 8px 0;
+  border-radius: 12px;
+  background: #1a1712;
+  color: rgba(255, 255, 255, 0.75);
+  font: 600 12px/1.1 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__sana b {
+  color: var(--sariq);
+  font: 800 22px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-hafta__g {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-hafta__g strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 700 16px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__g small {
+  grid-column: 2;
+  color: var(--matn-2);
+  font: 500 13px/1.3 Inter Variable, Inter, sans-serif;
+}
+.chm-hafta__g .chm-toj {
+  grid-row: span 2;
+}
+
+/* ---- bosh sahifa lentasi ---- */
+.chm-uy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 20px;
+  color: #fff;
+  text-decoration: none;
+  background: radial-gradient(120% 160% at 0% 0%, #3a2f12 0%, #14120d 70%);
+  box-shadow: 0 10px 24px rgba(26, 23, 18, 0.25);
+}
+.chm-uy[hidden] {
+  display: none;
+}
+.chm-uy__av {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: linear-gradient(160deg, #ffd84d, #e69500);
+  color: #1a1712;
+  font: 800 16px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-uy__av .chm-toj {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-8deg);
+}
+.chm-uy__m {
+  display: grid;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-uy__m small {
+  color: var(--sariq);
+  font: 700 11px/1 Inter Variable, Inter, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.chm-uy__m strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 800 17px/1.2 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-uy__vaqt {
+  display: grid;
+  justify-items: end;
+  gap: 3px;
+  flex: none;
+}
+.chm-uy__vaqt small {
+  color: rgba(255, 255, 255, 0.65);
+  font: 600 11px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-uy__vaqt .chm-sn-q {
+  color: var(--sariq);
+  font: 800 15px/1 Montserrat Variable, Montserrat, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.chm-uy--bugun .chm-uy__vaqt small {
+  color: #ff8a8f;
+}
+.chm-uy--jonli {
+  background: radial-gradient(120% 160% at 100% 0%, #ff5a5f 0%, #d6283a 50%, #8e0f1f 100%);
+  animation: chm-yon 2s ease-in-out infinite;
+}
+.chm-uy--jonli .chm-uy__m {
+  gap: 6px;
+}
+.chm-uy--jonli .chm-live {
+  padding: 4px 9px;
+  font-size: 11px;
+}
+.chm-uy--jonli .chm-uy__m strong {
+  font-size: 15px;
+}
+.chm-uy__tug {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--xato);
+  font: 800 14px/1 Inter Variable, Inter, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chm-champ__nur,
+  .chm-jonli,
+  .chm-uy--jonli,
+  .chm-live i {
+    animation: none;
+  }
+}

@@ -18,6 +18,7 @@ import { duelChaqir } from '../ui/odamtanla.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh.css';
 import { boshTel } from './bosh-tel.js';
+import { chempionLenta } from '../ui/chempion.js';
 import { lentaAylana } from '../ui/lenta.js';
 
 // P3 → P5 (16.12): «Bugun takrorlash» kartasi. glob — modul hali yo'q bo'lsa ham build yiqilmaydi, fayl qo'shilsa o'zi ulanadi.
@@ -117,6 +118,7 @@ export default async function bosh() {
     node: h(
       'div.sahifa.uy',
       hero,
+      chempionLenta(), // 18.12 (Sultan 5-punkt): «Doyse chempioni» / JONLI chempionat
       kirgan && takrorJoy(),
       // 15.12 (Sultan): tartib — imtihon testlari → davom ettirish → fanlar → o'yinlar
       h('section.uy-imt', { 'aria-labelledby': 'uy-imt' }, sekSarlavha('Imtihon formatidagi testlar', { id: 'uy-imt' }), imtihonKartalar()),

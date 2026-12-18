@@ -234,6 +234,21 @@ const POST = {
   'duel.cancel': () => ({ ok: 1 }),
   'web.kz.baho': () => ({ ok: 1, jami: 72, umumiy: 'Masala to‘g‘ri qo‘yilgan, qoida aniq. Qo‘llashda ikkinchi zarbani alohida tahlil qiling.', parts: [{ k: 'masala', ball: 22, izoh: 'Aniq.' }, { k: 'qoida', ball: 20, izoh: 'JK 37-modda to‘g‘ri.' }, { k: 'qollash', ball: 14, izoh: 'Ikkinchi zarba tahlili yetarli emas.' }, { k: 'xulosa', ball: 16, izoh: 'Malaka to‘g‘ri, asos qisqa.' }] }),
   'contest.get': () => ({ ok: 1, cid: 'C1', st: 'open', open: Date.now() - 3600e3, close: Date.now() + 7200e3, now: Date.now(), n: 22, min: 16, fmt: 'aralash', nfmt: 'klassik', my: null, t0: Date.now(), qs: [{ k: 'mc', q: 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', o: ['16 yosh', '14 yosh', '18 yosh', '13 yosh'] }, { k: 'ts', ttl: 'Jinoyat turlari', q: 'Qasddan odam o‘ldirish', o: ['Ijtimoiy xavfi katta bo‘lmagan', 'Og‘ir', 'O‘ta og‘ir', 'Unchalik og‘ir bo‘lmagan'] }, { k: 'jf', ttl: 'Modda va mazmun', L: ['JK 37', 'JK 38', 'JK 97', 'JK 104'], R: ['Qasddan odam o‘ldirish', 'Zaruriy mudofaa', 'Badanga og‘ir shikast', 'Oxirgi zarurat'] }] }),
+  // 18.12: chempionat sahifasi — SOXTA_CHM=soon|bugun|open
+  'contest.hall': () => {
+    const t = Date.now(), H = process.env.SOXTA_CHM || 'soon';
+    const T = (...L) => L.map(([name, score, ms]) => ({ name, gr: '', score, ms }));
+    const w = (d, list) => ({ d, open: Date.parse(d + 'T15:00:00Z'), list });
+    const weeks = [
+      w('2026-12-13', [{ cid: 'c2026-12-13', fan: 'jh', nom: 'Jinoyat huquqi', k: 27, n: 20, top: T(['Sabrina Husanova', 19, 381000], ['Abdumannonov Dilshod', 18, 402000], ['Samandar Qosimov', 18, 455000], ['Ilyasova Azima', 17, 300000], ['Shodiyev Umidjon', 16, 500000], ['Normatova Odina', 15, 420000], ['Artur Bakarov', 15, 600000], ['Davlatboyev Sarvarbek', 14, 380000], ['Raimjonova Durdonaxon', 13, 610000], ['Mr Bekali', 12, 700000]) }, { cid: 'c2026-12-13_dhn', fan: 'dhn', nom: 'Davlat va huquq nazariyasi', k: 6, n: 20, top: T(['Xakimov Jonibek', 17, 377000], ['Qurbonov Furqat', 13, 368000]) }]),
+      w('2026-12-06', [{ cid: 'c2026-12-06', fan: 'jh', nom: 'Jinoyat huquqi', k: 21, n: 20, top: T(['Abdumannonov Dilshod', 18, 586000], ['Yupiterlik Erkinova', 16, 309000], ['Samandar Qosimov', 16, 813000]) }]),
+      w('2026-11-29', [{ cid: 'c2026-11-29', fan: 'jh', nom: 'Jinoyat huquqi', k: 31, n: 30, top: T(['Ilyasova Azima', 22, 818000], ['Artur Bakarov', 12, 303000], ['Xoʻjaqulov Nurbek', 12, 701000]) }]),
+      w('2026-11-22', [{ cid: 'c2026-11-22', fan: 'jh', nom: 'Jinoyat huquqi', k: 24, n: 20, top: T(['Ziyayev Shavkat', 18, 552000], ['Axmedova Amira', 16, 554000]) }]),
+    ];
+    const c = weeks[0].list[0];
+    const open = H === 'open' ? t - 300e3 : H === 'bugun' ? t + 3 * 3600e3 + 125e3 : t + 2 * 864e5 + 5 * 3600e3 + 61e3;
+    return { ok: 1, now: t, st: H === 'open' ? 'open' : 'soon', cid: 'c2026-12-20', open, close: H === 'open' ? t + 15 * 60e3 : open + 20 * 60e3, min: 20, n: 20, ...(H === 'open' ? { cnt: 143 } : {}), weeks, champ: { ...c.top[0], n: c.n, k: c.k, d: weeks[0].d, fan: 'jh', nom: c.nom } };
+  },
   'contest.submit': () => ({ ok: 1, score: 2.5, n: 4, ms: 312000, ex: 0 }),
   // L7: doska sinovi uchun o'yinchilar
   ...((globalThis.ISMLAR = ['Jasur T.', 'Malika R.', 'Sardor', 'Bekzod', 'Dilnoza A.', 'Aziz', 'Madina', 'Shahzod', 'Nilufar', 'Otabek', 'Kamola', 'Javohir', 'Sevara', 'Bobur', 'Zarina', 'Umid', 'Feruza', 'Doniyor', 'Laylo', 'Ulug‘bek']), {}),

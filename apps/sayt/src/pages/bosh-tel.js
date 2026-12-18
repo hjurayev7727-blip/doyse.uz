@@ -8,6 +8,7 @@ import { S } from '../core/sessiya.js';
 import { songgilar } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { lentaAylana } from '../ui/lenta.js';
+import { chempionLenta } from '../ui/chempion.js';
 import { progress } from '../ui/komponent.js';
 import { tariflar } from '../data/tariflar.js';
 import './bosh-tel.css';
@@ -37,6 +38,7 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
   return h(
     'div.sahifa.ut',
     kirgan ? salom(kun) : mehmonHero(st, kun),
+    chempionLenta(), // 18.12 (Sultan 5-punkt): «Doyse chempioni» + keyingi chempionat; yakshanba 20:00 da qizil JONLI
     // 17.12 (Sultan karta): bento — turli o'lchamli, och pastel bloklar
     kirgan ? bento(ish, kun) : null,
     ichki?.takror,
