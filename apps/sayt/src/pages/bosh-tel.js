@@ -7,6 +7,7 @@ import { apiGet } from '../core/api.js';
 import { S } from '../core/sessiya.js';
 import { songgilar } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
+import { lentaAylana } from '../ui/lenta.js';
 import { progress } from '../ui/komponent.js';
 import { tariflar } from '../data/tariflar.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
@@ -45,7 +46,8 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
     tadbir(kirgan, kirgan && shop?.season && !shop.season.staff ? shop.season : null),
     !kirgan ? qandayIshlaydi() : null,
     // 17.12 03:28 (Sultan karta): do'stlar faolligi va ustoz kanali Chat → Lentada; bu yerda bitta qator
-    kirgan ? h('a.ut-lenta', { href: '/chat?k=lenta' }, h('span.ut-lenta__ik', ikon('odamlar', { o: 20 })), h('span.ut-lenta__m', h('strong', 'Lenta')), ikon('ong', { o: 18 })) : ichki?.kanal,
+    // 18.12 (Sultan): «Lenta nomiga mos, joyida aylanib tursin» — kanal yangiliklari almashadi + doim «A'zo bo'l»
+    lentaAylana({ ichkiUrl: kirgan ? '/chat?k=lenta' : 'https://t.me/huquq_juraev' }),
     !kirgan ? raqamlar(st) : null,
     !S.premium && !S.vip ? premium(st, kirgan) : null,
   );
