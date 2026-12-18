@@ -2,6 +2,7 @@
 // Oqim (eski real.js bilan bir xil): token → web.fans (fanlar, Premium/VIP) → web.use(fan) → stok → v33.home (XP, tanga, seriya).
 import { api } from './api.js';
 import { initData, telegramdami } from './tg.js';
+import { sinxBoshla } from './sinx.js';
 
 const K_TOKEN = 'dy_web';
 const K_FAN = 'dy_fan';
@@ -101,6 +102,7 @@ export async function yuklash() {
     return tugat();
   }
   if (f.err) return tugat(); // tarmoq: mehmon ko'rinishida, keyin qayta urinish (visibilitychange)
+  sinxBoshla(S.token, f.pref); // 17.12: sayt ⇄ mini app sozlamalari
   S.ism = f.name || '';
   S.ism1 = !!f.ism1; // Q7: familiya yo'q — bir marta so'raladi
   S.premium = !!f.prem;

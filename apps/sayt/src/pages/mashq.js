@@ -18,6 +18,7 @@ import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
 import { natijaMaskot } from '../ui/maskot.js';
+import { duelJuft } from '../ui/pet-xislat2.js';
 import { DOYSE_MUALLIF, ishonch, muallif } from '../ui/ishonch.js';
 
 const sert = q => q.get('bank') === 'sert';
@@ -233,6 +234,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     );
   }
 
+  const juft = rejim === 'duel' ? duelJuft() : null;
   async function javob(j) {
     const q = qs[i];
     if (tanlov !== null || tugadi || kutish) return;
@@ -259,6 +261,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     if (!R.blits && !R.sprint && rejim !== 'bugun' && rejim !== 'diagnostika' && rejim !== 'mavzu' && rejim !== 'qonun' && !(sert(query) && rejim === 'aqlli')) api('weak.ans', { stok: S.stok, id: q.id, ok });
     tebranish(ok ? 'light' : 'medium');
     dispatchEvent(new CustomEvent('dy:javob', { detail: { ok: !!ok } })); // 17.12: pet bayram qiladi / boshini chayqaydi
+    juft?.javob(!!ok); // 18.12 (karta 26): tasodifiy duelda ham ikki Doysecha
     chiz();
     if (ok) {
       const b = karta.querySelector('.imt-v--togri');
@@ -334,6 +337,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       'header.imt-yuqori',
       h('button.imt-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => chiqishSora(() => (clearInterval(taymer), orqagaQayt()), R.davomli ? { matn: 'Javoblaringiz saqlandi — keyin shu joydan davom etasiz.' } : {}) }, ikon('yop', { o: 20 })),
       h('div.imt-yuqori__nom', h('strong', nom), h('span', rejim === 'duel' && r.opp ? 'Raqib: ' + (r.opp.name || 'o‘yinchi') : R.izoh)),
+      juft ? h('div.imt-yuqori__duel', juft.el) : null,
       soatQuti,
       h('span.imt-yuqori__hisob', hisob),
     ),

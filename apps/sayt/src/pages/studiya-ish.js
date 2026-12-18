@@ -19,8 +19,10 @@ export const bosqichRasm = s => (s.t === 'zanjir' ? s.k || 'quiz' : s.t === 'dos
 const bosqichNom = s => (s.t === 'zanjir' ? oyinNomi(s.k) : s.t === 'doska' ? DOSKA_NOM.find(([g]) => g === s.g)?.[1] : null);
 const yagona = L => [...new Set(L.filter(Boolean))];
 
-const miniRasm = keys =>
-  h('span.ish__rasm', { 'aria-hidden': 'true' }, ...(keys.length ? keys : ['quiz']).slice(0, 3).map(k => h('img', { src: '/rasm/oyin/' + k + '.webp', alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => e.target.remove() })));
+// 17.12 (Sultan karta 8/13): har ishning O'Z rasmi — bitta katta rasm (ma'ruzada 1-slayd, darsda birinchi o'yin), 3 ta bir xil kollaj emas
+const miniRasm = src => h('span.ish__rasm.ish__rasm--bir', { 'aria-hidden': 'true' }, h('img', { src, alt: '', loading: 'lazy', width: 96, height: 54, onerror: e => (e.target.src = '/rasm/oyin/quiz.webp') }));
+const OYIN_T = new Set(['zanjir', 'doska']);
+const darsRasm = sg => '/rasm/oyin/' + bosqichRasm(sg.find(s => OYIN_T.has(s.t)) || sg.find(s => s.t !== 'taqdim' && s.t !== 'notes') || sg[0] || { t: 'sorov' }) + '.webp';
 
 /** «⋯» menyu: tashqarida bosilsa yopiladi; bir vaqtda bittasi ochiq. */
 function kop(...amallar) {
@@ -49,17 +51,17 @@ function guruhTanlov(G) {
 
 /** 17.12: tayyor ma'ruzalar (M11, M12, M13) — «Boshlash» bosilganda ustoz hisobida saqlanadi va darhol doska ochiladi. */
 const TAYYOR = [
-  { tpl: 'dhn13', set: 'dhn-d13', nm: "Huquqning shakli (manbalari) · ma'ruza", iz: '23 so‘rov · 45 slayd · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
-  { tpl: 'm13', set: 'jh-m13', nm: "Jinoiy javobgarlikdan ozod qilish · ma'ruza", iz: '4 video · 37 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
-  { tpl: 'm12', set: 'jh-m12', nm: "Jazo tayinlash · ma'ruza", iz: '4 video · 24 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
-  { tpl: 'm11', set: 'jh-m11', nm: "Jazoning tushunchasi va jazolar tizimi · ma'ruza", iz: '8 video · 22 so‘rov · Duel turnir', r: ['kodeks', 'court', 'quiz'] },
+  { tpl: 'dhn13', dir: 'dhn13', set: 'dhn-d13', nm: "Huquqning shakli (manbalari) · ma'ruza", iz: '23 so‘rov · 45 slayd · Duel turnir' },
+  { tpl: 'm13', dir: 'm13', set: 'jh-m13', nm: "Jinoiy javobgarlikdan ozod qilish · ma'ruza", iz: '4 video · 37 so‘rov · Duel turnir' },
+  { tpl: 'm12', dir: 'm12', set: 'jh-m12', nm: "Jazo tayinlash · ma'ruza", iz: '4 video · 24 so‘rov · Duel turnir' },
+  { tpl: 'm11', dir: 'm11', set: 'jh-m11', nm: "Jazoning tushunchasi va jazolar tizimi · ma'ruza", iz: '8 video · 22 so‘rov · Duel turnir' },
 ];
 function tayyorKarta(m, G) {
   const url = (o = {}) => '/studiya/dars/yangi?' + new URLSearchParams({ set: m.set, tpl: m.tpl, ...o });
   const gSel = guruhTanlov(G);
   return h(
     'article.ish',
-    h('a.ish__bosh', { href: url(), 'aria-label': m.nm + ' — ochish' }, miniRasm(m.r), h('span.ish__matn', h('strong', m.nm), h('small', m.iz))),
+    h('a.ish__bosh', { href: url(), 'aria-label': m.nm + ' — ochish' }, miniRasm('/rasm/maruza/' + m.dir + '/s1.webp'), h('span.ish__matn', h('strong', m.nm), h('small', m.iz))),
     h('span.ish__belgi', { dataset: { b: 'yangi' } }, 'Tayyor ma’ruza'),
     h(
       'div.ish__amal',
@@ -99,7 +101,7 @@ function darsKarta(l, d, G, qayta) {
   };
   return h(
     'article.ish' + (live ? '.ish--jonli' : ''),
-    h('a.ish__bosh', { href: '/studiya/dars/' + l.id, 'aria-label': l.nm + ' — tahrirlash' }, miniRasm(yagona(sg.map(bosqichRasm))), h('span.ish__matn', h('strong', l.nm), h('small', [sg.length + ' bosqich', oyinlar.join(', '), l.ts ? sana(l.ts) : ''].filter(Boolean).join(' · ')))),
+    h('a.ish__bosh', { href: '/studiya/dars/' + l.id, 'aria-label': l.nm + ' — tahrirlash' }, miniRasm(darsRasm(sg)), h('span.ish__matn', h('strong', l.nm), h('small', [sg.length + ' bosqich', oyinlar.join(', '), l.ts ? sana(l.ts) : ''].filter(Boolean).join(' · ')))),
     h('span.ish__belgi', { dataset: { b: live ? 'jonli' : ot?.n ? 'otdi' : 'yangi' } }, belgi),
     h(
       'div.ish__amal',

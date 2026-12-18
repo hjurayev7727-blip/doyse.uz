@@ -54,19 +54,19 @@ export default async function chat({ p = {}, query }) {
 
   // P27 + P33 (12.12): AI ustoz, Murojaat (yordam) va Bildirishnomalar — chat ichida, ro'yxat tepasida
   const MAXSUS_Q = [
-    { room: 'ai', title: 'AI ustoz', izoh: 'Fan, qonun yoki sayt haqida darhol javob', ik: 'ai', cls: 'chat-av--ai' },
-    { room: 'yordam', title: 'Murojaat · Doyse yordam', izoh: 'Mutaxassis Telegram orqali javob beradi', ik: 'naushnik', cls: 'chat-av--yordam' },
-    { room: 'bildirishnomalar', title: 'Bildirishnomalar', izoh: 'Tizim e’lonlari va eslatmalar', ik: 'qongiroq', cls: 'chat-av--bild' },
+    { room: 'ai', title: 'AI ustoz', qisqa: 'AI ustoz', izoh: 'Fan, qonun yoki sayt haqida darhol javob', ik: 'ai', cls: 'chat-av--ai' },
+    { room: 'yordam', title: 'Murojaat · Doyse yordam', qisqa: 'Murojaat', izoh: 'Mutaxassis Telegram orqali javob beradi', ik: 'naushnik', cls: 'chat-av--yordam' },
+    { room: 'bildirishnomalar', title: 'Bildirishnomalar', qisqa: 'E’lonlar', izoh: 'Tizim e’lonlari va eslatmalar', ik: 'qongiroq', cls: 'chat-av--bild' },
   ];
   const royxat = h(
     'div.chat-royxat',
     { role: 'list' },
-    ...MAXSUS_Q.map(x =>
-      h(
-        'a.chat-q.chat-q--maxsus',
-        { href: '/chat/' + x.room, role: 'listitem', class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null },
-        h('span.chat-av.' + x.cls, ikon(x.ik, { o: 22 })),
-        h('span.chat-q__matn', h('strong', x.title), h('span', x.izoh)),
+    // 17.12 (Sultan karta 9/13): uchtasi bitta ixcham qatorda — suhbatlar yuqoriroqdan boshlanadi
+    h(
+      'div.chat-tez',
+      { role: 'listitem' },
+      ...MAXSUS_Q.map(x =>
+        h('a.chat-tez__b', { href: '/chat/' + x.room, title: x.izoh, class: x.room === tanlangan ? 'faol' : '', 'aria-current': x.room === tanlangan ? 'page' : null }, h('span.chat-av.' + x.cls, ikon(x.ik, { o: 18 })), h('span', x.qisqa)),
       ),
     ),
     ...R.map(x =>

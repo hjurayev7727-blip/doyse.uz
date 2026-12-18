@@ -701,6 +701,9 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 a.ish-creator { text-decoration: none; font-weight: 600; }
 a.ish-creator:hover { text-decoration: underline; color: var(--matn); }
 
+/* 17.12 (karta 8/13): bitta o'z rasmi — 16:9 kichik muqova */
+.ish__rasm--bir img { width: 72px; height: 48px; border-radius: 10px; border: 0; box-shadow: 0 1px 4px rgb(15 23 42 / 16%); }
+
 /* 17.12: Ma'ruza / Seminar — ikki katta tugma */
 .kon-turlar { display: grid; gap: 10px; margin: 8px 0 12px; }
 .kon-tur-q { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

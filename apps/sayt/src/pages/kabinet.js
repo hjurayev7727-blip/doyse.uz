@@ -6,10 +6,13 @@ import { h, mount, son, sana } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
 import { api } from '../core/api.js';
 import { fanlar } from '../core/malumot.js';
-import { temaQoy } from '../core/harakat.js';
 import { petOchiq } from '../ui/pet.js';
+import { tugilganOl, tugilganQoy, petStat, petIsm, petIsmQoy, bosqichOl, BOSQICH, kitobXp } from '../ui/pet-xislat.js';
+import { maskot } from '../ui/maskot.js';
+import { KIYIMLAR } from '../ui/pet.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
+import { kunlikMaqsad, MAQSADLAR, maqsadQoy } from '../core/maqsad.js';
 import { sarlavha, blok, qator, kirishKerak, progress, bosh, xato, tugma, chiplar, xabarnoma, qadamlar } from '../ui/komponent.js';
 import { harflar, tangaBelgi } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
@@ -73,7 +76,7 @@ function ligaYol(r, st) {
   const xp = +(st.score ?? st.xp ?? 0),
     past = +(r.at || 0),
     yuqori = +r.next.at || 1;
-  return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp))} ball`));
+  return h('div.liga-yol', progress(Math.max(0, Math.min(xp, yuqori) - past), Math.max(1, yuqori - past), { nom: 'Keyingi ligagacha' }), h('span.kichik', `${r.next.name} ligasigacha ${son(Math.max(0, yuqori - xp)).replace(/ /g, '\u00a0')}\u00a0ball`));
 }
 
 // P5 (16.12): haftalik guruh ligasi (Dars guruhi yoki do'stlar) — guruh bo'lmasa blok umuman chiqmaydi; a'zolikni server tekshiradi
@@ -106,7 +109,7 @@ async function guruhLigasi() {
 const QISM = {
   // Umumiy (G10): bugungi maqsad + yaqin vazifalar; telefonda kabinet bo'limlari ro'yxati (H19)
   async ''() {
-    const maqsad = Math.max(5, +localStorage.getItem('dy_maqsad') || 20),
+    const maqsad = kunlikMaqsad(),
       bugun = S.uy?.streak?.today || 0;
     let vaz = null;
     try {
@@ -130,11 +133,12 @@ const QISM = {
               tur: 'oq',
               kichik: true,
               onclick: () => {
-                localStorage.setItem('dy_maqsad', String(maqsad + 10));
+                maqsadQoy(maqsad + 10);
                 location.reload();
               },
             }),
       ),
+      petOchiq() ? birgaKarta() : null,
       blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/dars' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
       // U32 (13.12): «Mening fanlarim/guruhlarim/Yaratganlarim» Fanlar, Dars, Studiyada bor — bu yerdan olib tashlandi
     );
@@ -191,7 +195,6 @@ const QISM = {
   bildirishnomalar: () => QURUVCHI.bildirishnomalar(),
   // Sozlamalar (G14, J5, G13): bitta sahifa
   async sozlamalar() {
-    const tema = localStorage.getItem('dy_tema') || 'avto';
     const [nf, mq] = await Promise.all([S.stok ? api('y9.ntf', { stok: S.stok }) : { err: 1 }, import('./musiqam.js')]);
     const kalit = (nom, izoh, yoq, ozgar) => {
       const i = h('input', { type: 'checkbox', role: 'switch', checked: yoq || null, onchange: () => ozgar(i.checked, i) });
@@ -207,13 +210,14 @@ const QISM = {
       blok(
         'Ko‘rinish',
         { id: 's-tema' },
-        chiplar([{ id: 'avto', nom: 'Avto' }, { id: 'kun', nom: 'Yorug‘' }, { id: 'tun', nom: 'Qorong‘i' }], tema, v => {
-          localStorage.setItem('dy_tema', v);
-          temaQoy(() => (v === 'avto' ? delete document.documentElement.dataset.tema : (document.documentElement.dataset.tema = v)));
-        }, { nom: 'Mavzu' }),
         // 17.12 (Sultan karta): Doysecha petini butunlay o'chirish
         h('div.ruyxat', kalit('Doysecha', 'Ekrandagi yordamchi pet', petOchiq(), v => petOchiq(v))),
       ),
+      // 18.12 (karta 19): foydalanuvchi Doysechaga o'zi ism qo'yadi
+      blok('Doysechaning ismi', { id: 's-ism', izoh: 'Pet gaplarida va menyuda shu ism chiqadi (16 harfgacha)' }, ismTanlov()),
+      // 17.12 (Sultan karta 14): tug'ilgan kun ixtiyoriy — o'sha kuni Doysecha tabriklaydi va sovg'a coin beradi
+      kirganmi() ? blok('Tug‘ilgan kun', { id: 's-tk', izoh: 'Ixtiyoriy. O‘sha kuni Doysecha tabriklaydi va sovg‘a coin beradi (sana kiritilgandan 30 kun keyin)' }, tugilganTanlov()) : null,
+      blok('Kunlik maqsad', { id: 's-maqsad', izoh: 'Har kuni nechta savol ishlaysiz? Bosh sahifadagi halqa shunga qarab to‘ladi' }, h('div', chiplar(MAQSADLAR.map(n => ({ id: String(n), nom: n + ' savol' })), String(kunlikMaqsad()), v => maqsadQoy(+v), { nom: 'Kunlik maqsad' }))),
       blok('Yozuv', { id: 's-yoz', izoh: 'Butun sayt matni tanlangan yozuvda ko‘rinadi' }, h('div', { 'data-lotin': '' }, chiplar([{ id: 'lotin', nom: 'Lotin' }, { id: 'kiril', nom: 'Кирилл' }], yozuv(), v => yozuvQoy(v), { nom: 'Yozuv' }))),
       // 16.12 (Sultan kartasi 18): o'z musiqam — Sozlamalar ichida (mp3 yuklash + YouTube havola)
       kirganmi() ? blok('Musiqam', { id: 's-mus', izoh: 'Doskadagi o‘yinlarda chalinadi: mp3 yuklang yoki YouTube havolasini qo‘ying' }, mq.musiqam()) : null,
@@ -248,3 +252,48 @@ const QISM = {
     );
   },
 };
+
+// 17.12: tug'ilgan kun tanlovi (oy + kun), yil so'ralmaydi
+const OYLAR = ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'Iyun', 'Iyul', 'Avgust', 'Sentabr', 'Oktabr', 'Noyabr', 'Dekabr'];
+function ismTanlov() {
+  const k = h('input.kiritma', { type: 'text', maxlength: 16, placeholder: 'Doysecha', value: petIsm() === 'Doysecha' ? '' : petIsm(), 'aria-label': 'Doysechaning ismi' });
+  k.onchange = () => {
+    const ism = petIsmQoy(k.value);
+    xabarnoma(`Endi ismi: ${ism} 📁`);
+  };
+  return h('div.s-ism', k);
+}
+
+// 18.12 (karta 25): Profil — «Doysecha bilan birga»: birga o'tgan vaqt, bosqich, ochilgan kiyimlar, yutuqlar
+function birgaKarta() {
+  const st = petStat();
+  const b = bosqichOl();
+  const kel = BOSQICH[b];
+  const xp = (Number(S.xp) || 0) + kitobXp();
+  const soat = Math.floor(st.daq / 60);
+  const vaqt = soat ? `${soat} soat ${st.daq % 60} daq` : `${st.daq} daq`;
+  const own = (S.uy?.own || []).filter(x => /^dk_/.test(x)).length;
+  const kiyim = KIYIMLAR.filter(k => k.seriya && (S.seriya || 0) >= k.seriya).length + own;
+  const yutuq = [st.kitob >= 7 && '📚 Kitobxon', st.taymer >= 5 && '⏱ Diqqat ustasi', st.savol >= 10 && '🔐 Sirli savollar', st.ovqat >= 10 && '🍎 G‘amxo‘r', st.silash >= 20 && '🤗 Mehribon', st.daq >= 600 && '🕰 10 soat birga'].filter(Boolean);
+  const sat = (s, n) => h('div.k-birga__s', h('strong', String(s)), h('span', n));
+  return h(
+    'section.karta.blok.k-birga',
+    h('div.k-birga__bosh', maskot({ kay: 'quvonch', o: 72, sodda: true, bosqich: b, libos: (() => { try { return JSON.parse(localStorage.getItem('dy_pet') || '{}').libos; } catch { return null; } })() }), h('div', h('h2.h3', `${petIsm()} bilan birga`), h('p.kichik', `${b}-bosqich · ${BOSQICH[b - 1].nom}`), kel ? progress(xp - BOSQICH[b - 1].xp, kel.xp - BOSQICH[b - 1].xp, { nom: 'Keyingi bosqich' }) : h('p.kichik', 'Eng yuqori bosqich ✨'))),
+    h('div.k-birga__sonlar', sat(vaqt, 'birga'), sat(st.kitob, 'kitob'), sat(st.taymer, 'taymer'), sat(kiyim, 'kiyim')),
+    yutuq.length ? h('div.k-birga__yutuq', ...yutuq.map(y => h('span.chip', y))) : h('p.kichik', 'Yutuqlar: kitob ber, taymer bilan o‘qi, sirli savollarga javob ber'),
+  );
+}
+
+function tugilganTanlov() {
+  const [o0, k0] = (tugilganOl() || '-').split('-');
+  const oy = h('select.kiritma', { 'aria-label': 'Oy' }, h('option', { value: '' }, 'Oy'), ...OYLAR.map((n, i) => h('option', { value: String(i + 1).padStart(2, '0'), selected: o0 === String(i + 1).padStart(2, '0') || null }, n)));
+  const kun = h('select.kiritma', { 'aria-label': 'Kun' }, h('option', { value: '' }, 'Kun'), ...Array.from({ length: 31 }, (_, i) => String(i + 1).padStart(2, '0')).map(d => h('option', { value: d, selected: k0 === d || null }, String(+d))));
+  const saqla = async () => {
+    if (!!oy.value !== !!kun.value) return;
+    const r = await tugilganQoy(oy.value ? oy.value + '-' + kun.value : '');
+    xabarnoma(r.ok ? (oy.value ? 'Saqlandi 🎂' : 'O‘chirildi') : 'Saqlanmadi', r.ok ? '' : 'xato');
+  };
+  oy.onchange = saqla;
+  kun.onchange = saqla;
+  return h('div.s-tk', oy, kun);
+}

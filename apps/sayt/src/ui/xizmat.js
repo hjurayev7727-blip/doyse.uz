@@ -6,14 +6,16 @@ import { songgiQosh } from '../core/malumot.js';
 import { sarlavha, tugma, kirishUrl } from './komponent.js';
 import { ikon } from './ikon.js';
 
-export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, qoshimcha, bloklar = [], url = location.pathname + location.search, kirishShart = true, amal = true }) {
+export function xizmatSahifa({ yol, nom, tavsif, rasm, ikonka = 'yana', vaqt, savollar, natija, soni, reyting, boshlash, bajarildi, qoshimcha, bloklar = [], url = location.pathname + location.search, kirishShart = true, amal = true, tepada = null }) {
   songgiQosh({ nom, url, ikonka });
   return h(
     'div.sahifa.xizmat',
     sarlavha({ yol, nom }),
+    // 17.12 (Sultan karta 11/13): kunlik testda tepada seriya halqasi, katta bo'sh belgi yo'q
+    tepada,
     h(
-      'section.xizmat__bosh.karta',
-      rasm ? h('img.xizmat__rasm', { src: rasm, alt: '', width: 220, height: 150, decoding: 'async', loading: 'eager' }) : h('span.xizmat__ikon', ikon(ikonka, { o: 34 })),
+      'section.xizmat__bosh.karta' + (tepada ? '.xizmat__bosh--ixcham' : ''),
+      tepada ? null : rasm ? h('img.xizmat__rasm', { src: rasm, alt: '', width: 220, height: 150, decoding: 'async', loading: 'eager' }) : h('span.xizmat__ikon', ikon(ikonka, { o: 34 })),
       h(
         'div.xizmat__matn',
         tavsif && h('p', tavsif),
