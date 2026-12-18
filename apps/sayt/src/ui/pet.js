@@ -8,7 +8,7 @@ import { gapirt, maskot } from './maskot.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { petOvoz } from './pet-ovoz.js';
 import { bor as bor0 } from '../core/router.js';
-import { bosqichOl, xislatUla, xislatGaplar, petGap, tezBosish, sayr, taymerBoshla, taymerBuz, taymerBormi, tugilganBugunmi, ismli, petIsm } from './pet-xislat.js';
+import { bosqichOl, xislatUla, xislatGaplar, petGap, sayr, taymerBoshla, taymerBuz, taymerBormi, tugilganBugunmi, ismli, petIsm } from './pet-xislat.js';
 import { xislat2Ula, menyuOch, silash, silashmi, bayramKun, bugun } from './pet-xislat2.js';
 
 const KALIT = 'dy_pet';
@@ -488,8 +488,6 @@ function tegish() {
   void el.offsetWidth;
   el.classList.add('pet--ezil');
   navigator.vibrate?.(tegSon >= 6 ? [10, 20, 10] : 12);
-  // 17.12 (Sultan karta 10): 3 marta tez bosilsa — yashirin savol
-  if (tezBosish()) return void (tegSon = 0);
   const nom = reaksiyaTanla();
   const yangi = nom !== oxirgiR;
   oxirgiR = nom;
@@ -705,27 +703,41 @@ function boshqaruv() {
 }
 
 // 18.12 (Sultan, 13 kartaning 1-si): pet matn ustiga tushib qolsa — shaffof oynadek bo'ladi, matn o'qiladi.
-// Bosilsa yoki ustiga kelinsa yana to'liq ko'rinadi (oynani sezgandek).
+// 18.12 kech (Sultan: «o'ziniyam yopib qolyapti»): bosiladigan narsa (tugma, havola, javob varianti, strelka) ustida ham shaffof,
+// va bosish pet orqali o'sha tugmaga o'tadi.
 const MATNLI = /^(P|H[1-6]|LI|TD|TH|LABEL|A|BUTTON|STRONG|SPAN|SMALL|B|I|EM|BLOCKQUOTE|INPUT|TEXTAREA|SELECT|DD|DT|FIGCAPTION)$/;
-function matnUstidami() {
+const BOSILADI = 'a[href], button, [role=button], input, select, textarea, label, summary, .btn';
+function ustidami() {
   if (!el || el.hidden) return false;
   const r = el.getBoundingClientRect();
   const nuqtalar = [[0.5, 0.5], [0.25, 0.35], [0.75, 0.35], [0.25, 0.75], [0.75, 0.75]];
   for (const [fx, fy] of nuqtalar) {
     for (const e of document.elementsFromPoint(r.left + r.width * fx, r.top + r.height * fy)) {
-      if (el.contains(e) || e.closest?.('.maskot__pufak, .pet-menyu, .pet-javon')) continue;
+      if (el.contains(e) || e.closest?.('.maskot__pufak, .pet-menyu, .pet-javon, .uy, .tablar')) continue;
       if (e === document.body || e === document.documentElement || e.id === 'app') break;
+      if (e.closest?.(BOSILADI)) return 'tugma';
       const matn = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 1);
-      if ((matn && MATNLI.test(e.tagName)) || (matn && e.childElementCount === 0) || /^(INPUT|TEXTAREA)$/.test(e.tagName)) return true;
+      if ((matn && MATNLI.test(e.tagName)) || (matn && e.childElementCount === 0)) return 'matn';
       break; // faqat eng ustki (pet ostidagi) element tekshiriladi
     }
   }
   return false;
 }
+// 18.12 kech (Sultan karta: «Surganda shaffof bo'lsin»): sahifa surilayotganda pet joyida qoladi, lekin xira va «o'tkazuvchan» —
+// ostidagi tugma bosiladi; surish to'xtagach 1,2 s o'tib yana to'liq. Tugma ustida turib qolsa — shaffof va o'tkazuvchan qoladi.
+let surishT = 0;
+function surildi() {
+  if (!el || el.hidden || holat.uyda || el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu')) return;
+  el.classList.add('pet--skroll');
+  clearTimeout(surishT);
+  surishT = setTimeout(() => (el.classList.remove('pet--skroll'), shaffofTekshir()), 1200);
+}
 function shaffofTekshir() {
   if (!el) return;
-  const band = holat.uyda || el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu') || el.matches(':hover');
-  el.classList.toggle('pet--shaffof', !band && matnUstidami());
+  const band = holat.uyda || holat.yashirin || el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu, .pet--osilgan') || el.matches(':hover');
+  const u = band ? '' : ustidami();
+  el.classList.toggle('pet--shaffof', !!u);
+  el.classList.toggle('pet--otkaz', u === 'tugma');
 }
 
 function korinish() {
@@ -849,7 +861,7 @@ export function petUrnat() {
   xislat2Ula(P);
   // SPA o'tishlari (pushState) — yengil tekshiruv
   let oxirgi = location.pathname;
-  addEventListener('scroll', () => requestAnimationFrame(shaffofTekshir), { passive: true });
+  addEventListener('scroll', () => (surildi(), requestAnimationFrame(shaffofTekshir)), { passive: true });
   setInterval(() => {
     korinish();
     shaffofTekshir();

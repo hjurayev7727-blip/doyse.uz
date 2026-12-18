@@ -93,6 +93,7 @@ export async function yuklash() {
     tugat();
   }
   // P3 (12.12): token bor — tarmoq xatosida darhol «mehmon» ko'rsatilmaydi: 3 marta qayta urinadi, shu payt skelet turadi
+  const wP = api('web.who', { token: S.token }); // 18.12 (bot sekin): web.fans bilan parallel — bitta tarmoq aylanishi kam
   let f = await api('web.fans', { token: S.token });
   for (const ms of [600, 1500, 3000]) {
     if (!f.err || f.err === 'auth') break;
@@ -115,7 +116,7 @@ export async function yuklash() {
   S.rol = f.staff ? (f.r === 'a' ? 'admin' : 'ustoz') : 'talaba';
   const fan = (S.fanlarim.find(m => m.fan === S.joriyFan) || S.fanlarim.find(m => m.fan === f.last) || S.fanlarim[0])?.fan;
   const [w, u] = await Promise.all([
-    api('web.who', { token: S.token }),
+    wP,
     fan ? api('web.use', { token: S.token, fan }) : Promise.resolve({}),
   ]);
   if (w.ok) {

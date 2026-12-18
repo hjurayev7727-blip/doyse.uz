@@ -388,6 +388,17 @@ export const PUBLIC_SAYT = {
       x = r && JSON.parse(r.v);
     return x && x.exp > now() ? session(S, x.tg, x.name) : { err: 'expired' };
   },
+  // 18.12 (Sultan karta: kompyuterdagi Telegramda «Brauzerda ochish»): kirgan sessiyadan 2 daqiqalik bir martalik havola —
+  // doyse.uz brauzerda shu hisob bilan ochiladi (web.login.once bilan bir xil kalit, faqat kirgan odamning o'zi oladi).
+  async 'web.login.brauzer'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    if (!(await rl(S, 'wb:' + s.tg, 20, 3600))) return { err: 'slow' };
+    const t = rnd(32);
+    await S.set(await onceKey(t), { tg: s.tg, name: s.name || '', exp: now() + 2 * MIN });
+    const yol = /^\/[a-z0-9/_-]*$/i.test(String(b.yol || '')) ? String(b.yol) : '/';
+    return { ok: 1, url: 'https://doyse.uz' + yol + '#wo=' + t };
+  },
   async 'web.login.tg'(S, b) {
     if (!(await tgWidgetOk(S.env, b.data))) return { err: 'sign' };
     return session(S, Number(b.data.id), [b.data.first_name, b.data.last_name].filter(Boolean).join(' '));

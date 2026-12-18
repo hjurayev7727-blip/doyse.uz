@@ -1,6 +1,6 @@
 // P8 (16.12): deploydan oldingi majburiy tekshiruv — yig'ilgan dist haqiqiy brauzerda, soxta API bilan (ci.yml; yiqilsa deploy.yml chiqarmaydi).
 // Tekshiradi (375 va 1440 px): asosiy marshrutlar ochiladi, konsol/sahifa xatosi yo'q, dist'da yo'q fayl so'ralmaydi, gorizontal surilish yo'q,
-// ichki havolalar «Sahifa topilmadi»ga tushmaydi, har /oyin/<id> va mashq birinchi savolgacha boshlanadi.
+// ichki havolalar «Sahifa topilmadi»ga tushmaydi, har /oyin/<id> (o'zi boshlanadi) va mashq birinchi savolgacha boshlanadi.
 //   node test/smoke.mjs                 — shu papkadagi dist (avval npm run build)
 //   DIST=<yo'l> node test/smoke.mjs     — boshqa papkadagi build (katalog va soxta API ham o'sha papkadan olinadi)
 //   CHROME=<yo'l>                       — brauzer; berilmasa Playwright chromium'i, lokalda puppeteer keshidagi headless-shell
@@ -303,7 +303,7 @@ if (kerak('oyin'))
       await urin(w, y, async p => {
         await p.och(y);
         await p.tekshir();
-        await p.locator('.oy-boshlash .btn').click();
+        // 18.12 (Sultan karta): «O'yin tayyorlash» sahifasi yo'q — /oyin/<id> o'yinni o'zi darhol boshlaydi, «Boshlash» bosilmaydi
         // savol (yoki karta, harf, qator) ko'rindi va bosiladigan narsa bor
         const tayyor = await p
           .waitForFunction(q => {
