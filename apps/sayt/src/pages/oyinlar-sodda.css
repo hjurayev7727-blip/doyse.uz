@@ -188,7 +188,7 @@
 .oyp-belgi--bepul { color: #64748b; }
 .oyp-belgi--premium { color: #8a6a00; }
 .oyp-belgi--vip { color: #7c3aed; }
-.oyp-taklif .oyp-taklif__btn--vip { background: linear-gradient(90deg, #7c3aed, #ec4899); color: #fff; }
+.oyp-taklif .oyp-taklif__btn--vip { background: #7c3aed; color: #fff; }
 .oyp-belgi.yopiq b::after { content: ' 🔒'; font-size: 9px; }
 .oyp-belgi:first-child { transform: translateX(-20%); }
 .oyp-belgi:last-child:not(:first-child) { transform: translateX(-80%); }
