@@ -9,7 +9,6 @@ import { songgilar } from '../core/malumot.js';
 import { ikon } from '../ui/ikon.js';
 import { progress } from '../ui/komponent.js';
 import { tariflar } from '../data/tariflar.js';
-import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh-tel.css';
 
 const R = id => `/rasm/oyin/${id}.webp`;
@@ -139,22 +138,13 @@ function karusel3d(ul) {
   return ul;
 }
 
-/* ---------- 6. tadbir (Sultan karta 03:23): marafon + mavsum poygasi BITTA kartada ---------- */
+/* ---------- 6. tadbir: faqat coin mavsum poygasi (18.12 Sultan: Yangi yil marafoni olib tashlandi) ---------- */
 function tadbir(kirgan, sez) {
-  const bayram = bayrammi();
-  if (!bayram && !sez) return null;
-  const ms = bayram ? yangiYilgacha() : 0;
-  const kunq = ms ? Math.ceil(ms / 864e5) : 0;
-  const nom = bayram ? (kunq ? 'Yangi yil marafoni' : 'Yangi yil muborak!') : sez.name;
-  const iz = sez?.place ? `Siz ${sez.place}-o‘rinda · ${son(sez.mine)} coin` : bayram ? 'Har kuni 10 savol — coin va sovg‘a' : 'Coin toping va sovg‘a yutib oling';
+  if (!sez) return null;
+  const iz = sez.place ? `Siz ${sez.place}-o‘rinda · ${son(sez.mine)} coin` : 'Coin toping va sovg‘a yutib oling';
   return h(
     'div.ut-marafon',
-    h(
-      'a.ut-marafon__asos',
-      { href: kirgan ? (bayram ? '/bayram' : '/coin/sovgalar') : '/kirish' },
-      bayram ? h('span.ut-marafon__kun', h('b', son(kunq)), h('small', 'kun')) : h('span.ut-poyga__ik', ikon('kubok', { o: 20 })),
-      h('span.ut-marafon__m', h('strong', nom), h('small', iz)),
-    ),
+    h('a.ut-marafon__asos', { href: kirgan ? '/coin/sovgalar' : '/kirish' }, h('span.ut-poyga__ik', ikon('kubok', { o: 20 })), h('span.ut-marafon__m', h('strong', sez.name), h('small', iz))),
     kirgan && h('a.ut-poyga__ok', { href: '/coin/sovgalar' }, 'Sovg‘alar'),
   );
 }

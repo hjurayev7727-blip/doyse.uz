@@ -603,3 +603,125 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
 /* 17.12: maskot pet'ga ko'chdi — olov belgisi matn tepasida, chap bo'sh joy yo'q */
 .sert-yol__q--maskot { padding-left: 18px !important; min-height: 0; }
 .sert-yol__q--maskot .sert-olov { position: static; justify-self: start; width: max-content; margin-bottom: 6px; }
+
+/* ===== 18.12 (Sultan): Sertifikat tepasi — imtihon kartasi (faqat brend ranglari: #0F172A, #FFC800, #D6283A, oq) ===== */
+.ih {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 34px 40px;
+  border-radius: 28px;
+  background: #0f172a;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 24px 48px -20px rgb(15 23 42 / 0.55);
+  transition: transform 0.25s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.ih:hover { transform: translateY(-4px); }
+.ih:active { transform: scale(0.985); }
+.ih__nur {
+  position: absolute;
+  z-index: -1;
+  inset: -40% -10% -40% 35%;
+  background: radial-gradient(closest-side, rgb(255 200 0 / 0.38), rgb(255 200 0 / 0) 70%),
+    radial-gradient(closest-side at 20% 90%, rgb(214 40 58 / 0.32), rgb(214 40 58 / 0) 70%);
+  animation: ih-nur 7s ease-in-out infinite alternate;
+}
+@keyframes ih-nur { to { transform: translate(-6%, 6%) scale(1.12); } }
+.ih__yulduz { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.ih__yulduz i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffc800;
+  left: calc(8% + var(--i) * 11.5%);
+  top: var(--y);
+  opacity: 0;
+  animation: ih-yulduz 3.2s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.4s);
+}
+.ih__yulduz i:nth-child(3n) { background: #fff; width: 4px; height: 4px; }
+.ih__yulduz i:nth-child(4n) { background: #d6283a; }
+@keyframes ih-yulduz { 40% { opacity: 0.9; transform: scale(1); } 0%, 100% { opacity: 0; transform: scale(0.2); } }
+.ih__chap { display: grid; justify-items: start; gap: 14px; min-width: 0; }
+.ih__belgi {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 10px;
+  border-radius: 99px;
+  background: #d6283a;
+  font: 800 12px/1 var(--f-sarlavha);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ih__belgi i { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: ih-puls 1.4s ease-in-out infinite; }
+@keyframes ih-puls { 50% { opacity: 0.25; } }
+.ih__nom { font: 900 clamp(30px, 4.2vw, 46px)/1.02 var(--f-sarlavha); letter-spacing: -0.02em; }
+.ih__chip { display: flex; flex-wrap: wrap; gap: 8px; }
+.ih__chip > span {
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.08);
+  border: 1px solid rgb(255 255 255 / 0.14);
+  font-size: 14px;
+  color: rgb(255 255 255 / 0.8);
+}
+.ih__chip b { color: #fff; font: 800 16px var(--f-sarlavha); }
+.ih__chip .ih__chip--natija { background: rgb(255 200 0 / 0.16); border-color: rgb(255 200 0 / 0.5); }
+.ih__chip--natija b { color: #ffc800; }
+.ih__tugma {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  padding: 15px 28px;
+  border-radius: 16px;
+  background: #ffc800;
+  color: #0f172a;
+  font: 800 18px var(--f-sarlavha);
+  box-shadow: 0 0 0 0 rgb(255 200 0 / 0.6);
+  animation: ih-tugma 2.2s ease-out infinite;
+}
+@keyframes ih-tugma { 70% { box-shadow: 0 0 0 16px rgb(255 200 0 / 0); } 100% { box-shadow: 0 0 0 0 rgb(255 200 0 / 0); } }
+.ih__ong { position: relative; display: grid; place-items: center; width: 200px; height: 200px; }
+.ih-halqa, .ih-halqa svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ih-halqa svg { transform: rotate(-90deg); }
+.ih-halqa__iz { fill: none; stroke: rgb(255 255 255 / 0.1); stroke-width: 10; }
+.ih-halqa__yoy {
+  fill: none;
+  stroke: #ffc800;
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: var(--L);
+  stroke-dashoffset: 0;
+  filter: drop-shadow(0 0 8px rgb(255 200 0 / 0.7));
+  animation: ih-yoy 9s ease-in-out infinite;
+}
+@keyframes ih-yoy { 0%, 12% { stroke-dashoffset: 0; } 88% { stroke-dashoffset: calc(var(--L) * 0.7); } 100% { stroke-dashoffset: 0; } }
+.ih-halqa__chiziq { stroke: rgb(255 255 255 / 0.35); stroke-width: 2; stroke-linecap: round; }
+.ih__vaqt { position: relative; display: grid; justify-items: center; gap: 2px; text-align: center; }
+.ih__vaqt b { font: 900 40px/1 var(--f-sarlavha); font-variant-numeric: tabular-nums; }
+.ih__vaqt small { font-size: 12px; color: rgb(255 255 255 / 0.65); max-width: 110px; }
+@media (max-width: 599px) {
+  .ih { grid-template-columns: minmax(0, 1fr) 118px; gap: 12px; padding: 22px 18px 22px 20px; border-radius: 24px; }
+  .ih__ong { width: 118px; height: 118px; align-self: start; }
+  .ih__vaqt b { font-size: 24px; }
+  .ih__vaqt small { display: none; }
+  .ih__nom { font-size: 27px; }
+  .ih__chap { grid-column: 1 / -1; grid-row: 1; }
+  .ih__ong { grid-column: 2; grid-row: 1; margin-top: -4px; }
+  .ih__chap > .ih__belgi, .ih__chap > .ih__nom { max-width: calc(100% - 124px); }
+  .ih__chip > span { padding: 6px 10px; font-size: 13px; }
+  .ih__chip b { font-size: 14px; }
+  .ih__tugma { width: 100%; justify-content: center; padding: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ih__nur, .ih__yulduz i, .ih__belgi i, .ih__tugma, .ih-halqa__yoy { animation: none; }
+  .ih__yulduz i { opacity: 0.6; }
+}

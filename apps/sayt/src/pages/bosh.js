@@ -150,7 +150,7 @@ export default async function bosh() {
   };
 }
 
-/** Y16/Y17 (15.12): Yangi yil banneri — 1-yanvargacha sanoq + marafon. Yanvarda (sanoq 0) — tabrik. */
+/** Y16/Y17 (15.12): Yangi yil banneri — 1-yanvargacha sanoq. Yanvarda (sanoq 0) — tabrik. 18.12 (Sultan): marafon musobaqasi tugadi — tugma olindi, bayram kayfiyati qoladi. */
 function bayramBanner(kirgan) {
   const qism = (q, n) => h('span', h('strong', q), h('small', n));
   const sanoq = h('div.bayram-sanoq', { 'aria-live': 'off' });
@@ -166,9 +166,8 @@ function bayramBanner(kirgan) {
   return h(
     'section.bayram-banner',
     { 'aria-label': 'Yangi yil' },
-    h('div', h('h2', keldi ? 'Yangi yil muborak!' : 'Yangi yil yaqin!'), h('p', keldi ? 'Doyse jamoasi sizga omad va bilim tilaydi' : 'Har kuni 10 ta savol yeching — coin va bayram nishonini oling')),
+    h('div', h('h2', keldi ? 'Yangi yil muborak!' : 'Yangi yil yaqin!'), h('p', keldi ? 'Doyse jamoasi sizga omad va bilim tilaydi' : 'Yangi yilni yangi bilimlar bilan kutib oling')),
     sanoq,
-    h('a.btn', { href: kirgan ? '/bayram' : '/kirish' }, ikon('kubok', { o: 18 }), 'Yangi yil marafoni'),
     h('img.bayram-banner__archa', { src: ARCHA, alt: '' }),
   );
 }

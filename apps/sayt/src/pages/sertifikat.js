@@ -7,7 +7,6 @@ import { statistika, sertUy, imtihongacha, songgiQosh } from '../core/malumot.js
 import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
-import { imtihonKartalar } from '../ui/imtihon-karta.js';
 import './sertifikat.css';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
@@ -100,23 +99,47 @@ export default async function sertifikat({ p }) {
         : kirishKerak("Qonunlar bo'yicha testlar");
   }
 
-  const tel = matchMedia('(max-width: 1023px)').matches;
   return {
     title: 'Huquq milliy sertifikati',
     desc: "Huquq milliy sertifikati imtihoniga tayyorlov: kunlik yo'l, 40 ta qonun bo'yicha testlar, sinov imtihoni va natijalar.",
     node: h(
       'div.sahifa',
       sarlavha({ nom: 'Sertifikat' }),
-      // 17.12 (telefon 20A): telefonda eng tepada imtihongacha kun + bugungi test, keyin kirishlar
-      tel && kunlikYol({ kun, zaif }),
-      imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
+      // 18.12 (Sultan): tepada FAQAT imtihon formatidagi test — yorqin, vau. 40 qonun pastda o'z bo'limida.
+      imtihonHero({ best: r.bestRasmiy, kun }),
+      kunlikYol({ kun, zaif }),
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
-      // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
-      !tel && kunlikYol({ kun, zaif }),
       ichi,
       qonunlar,
     ),
   };
+}
+
+/** 18.12 (Sultan): Sertifikat tepasi — to'liq sinov imtihoni, to'q ko'k karta + aylanuvchi sariq taymer halqasi. */
+function imtihonHero({ best, kun }) {
+  const R = 54,
+    L = +(2 * Math.PI * R).toFixed(1);
+  const halqa = h('span.ih-halqa', { 'aria-hidden': 'true' });
+  halqa.innerHTML = `<svg viewBox="0 0 128 128"><circle cx="64" cy="64" r="${R}" class="ih-halqa__iz"/><circle cx="64" cy="64" r="${R}" class="ih-halqa__yoy" style="--L:${L}"/>${Array.from({ length: 12 }, (_, i) => `<line x1="64" y1="6" x2="64" y2="${i % 3 ? 11 : 15}" transform="rotate(${i * 30} 64 64)" class="ih-halqa__chiziq"/>`).join('')}</svg>`;
+  return h(
+    'a.ih',
+    { href: '/sertifikat/sinov', 'aria-label': 'To‘liq sinov imtihonini boshlash: 45 savol, 90 daqiqa' },
+    h('span.ih__nur', { 'aria-hidden': 'true' }),
+    h('span.ih__yulduz', { 'aria-hidden': 'true' }, ...Array.from({ length: 8 }, (_, i) => h('i', { style: `--i:${i};--y:${[18, 70, 32, 84, 12, 58, 26, 76][i]}%` }))),
+    h(
+      'span.ih__chap',
+      h('span.ih__belgi', h('i'), 'Imtihon formati'),
+      h('strong.ih__nom', 'To‘liq sinov', h('br'), 'imtihoni'),
+      h(
+        'span.ih__chip',
+        h('span', h('b', '45'), ' savol'),
+        h('span', h('b', '90'), ' daqiqa'),
+        best != null ? h('span.ih__chip--natija', h('b', best + '%'), ' eng yaxshi') : kun != null ? h('span', h('b', son(kun)), ' kun qoldi') : null,
+      ),
+      h('span.ih__tugma', 'Boshlash', ikon('strelka', { o: 20 })),
+    ),
+    h('span.ih__ong', halqa, h('span.ih__vaqt', h('b', '90:00'), h('small', best != null ? 'Yana urinib ko‘ring' : 'Birinchi urinish'))),
+  );
 }
 
 /** M14 tepasi: imtihongacha kun, hafta yo'li (seriya bo'yicha), bugungi qadam, taxminiy natija. */
