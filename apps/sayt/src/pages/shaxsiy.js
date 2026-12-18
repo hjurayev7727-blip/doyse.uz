@@ -3,7 +3,7 @@ import { vazifaUrl } from './dosye.js';
 import '../styles/bolimlar.css';
 import { sana, h, son } from '../core/dom.js';
 import { S, kirganmi, chiqish } from '../core/sessiya.js';
-import { api, apiGet } from '../core/api.js';
+import { api } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
 import { sarlavha, blok, qator, kirishKerak, bosh, tugma, xato, xabarnoma } from '../ui/komponent.js';
 import { tashqiOch, telegramdami } from '../core/tg.js';
@@ -14,10 +14,9 @@ const NOM = {
   bildirishnomalar: 'Bildirishnomalar',
   tolovlar: "To'lovlar va hamyon",
   sozlamalar: 'Sozlamalar',
-  tariflar: 'Tariflar',
   maqolalar: 'Foydali maqolalar',
 };
-const OCHIQ = new Set(['tariflar', 'maqolalar']);
+const OCHIQ = new Set(['maqolalar']); // 18.12: Tariflar — pages/tarif-sotuv.js
 
 export default async function shaxsiy({ sahifa }) {
   const nom = NOM[sahifa];
@@ -213,65 +212,6 @@ export const QURUVCHI = {
       'div',
       blok('Hisob', { id: 's-his' }, h('div.ruyxat', qator({ url: '/kabinet', nom: 'Profilim', ikonka: 'profil' }), qator({ url: '/maxfiylik', nom: 'Maxfiylik siyosati', ikonka: 'maqola' }), qator({ url: '/shartlar', nom: 'Foydalanish shartlari', ikonka: 'maqola' }))),
       tugma('Chiqish', { tur: 'oq', ikonka: 'chiqish', onclick: () => chiqish() }),
-    );
-  },
-  async tariflar() {
-    // stats.p: { m (oylik Premium), y (yillik), v (VIP oylik), trial } — so'mda
-    const s = await statistika();
-    const pr = s.p || {};
-    const T = [
-      { nom: 'Bepul', narx: null, L: ['Barcha fanlar va mavzular', "O'yinlar va mashqlar", 'Kunlik test'] },
-      { nom: 'Premium', narx: pr.m, yil: pr.y, L: ['AI ustoz va AI generator', 'Cheksiz sinov imtihonlari', 'Batafsil statistika'] },
-      { nom: 'VIP', narx: pr.v, L: ['Premiumdagi hammasi', 'Ustoz bilan guruh darslari', 'Natija kafolati'] },
-    ];
-    // P75 (12.12): bitta «Tariflar» sahifasi — Premium, A+ guruh darslari va kurslar narxlari yonma-yon
-    const [gr, ak] = await Promise.all([
-      kirganmi() ? api('web.aplus', { token: S.token, x: 'dars.home' }).catch(() => null) : null,
-      apiGet('ak', {}, { ttl: 600_000 }).catch(() => null),
-    ]);
-    const G = gr?.join?.groups || [];
-    const gNarx = G.flatMap(g => (g.options || []).map(o => o.price_uzs)).filter(Boolean);
-    const K = (Array.isArray(ak?.kurslar) ? ak.kurslar : Object.values(ak?.kurslar || {})).filter(k => k && !k.hidden && k.tayyor !== false && k.tayyor !== 0);
-    const st = S.premium && kirganmi() ? await api('sub.status', { stok: S.stok }).catch(() => null) : null;
-    const qoldi = st?.until ? Math.max(0, Math.ceil((st.until - Date.now()) / 864e5)) : null;
-    const kartalar = h(
-      'div.tariflar',
-      ...T.map((t, i) =>
-        h(
-          'section.karta.tarif',
-          { 'data-asosiy': i === 1 ? '' : null },
-          h('h2.h3', t.nom),
-          h('strong.h2', t.narx ? son(t.narx) + " so'm" : i ? '—' : "0 so'm"),
-          h('span.kichik', i ? 'oyiga' : 'doim bepul'),
-          t.yil > 0 && h('span.kichik', 'Yillik: ' + son(t.yil) + " so'm"),
-          h('ul', ...t.L.map(x => h('li', x))),
-          i > 0 &&
-            tugma(i === 1 && S.premium ? 'Uzaytirish' + (qoldi != null ? ' · ' + qoldi + ' kun qoldi' : '') : 'Tanlash', {
-              href: kirganmi() ? '/kabinet/tolovlar?tarif=' + t.nom.toLowerCase() : '/kirish?qayt=' + encodeURIComponent('/kabinet/tolovlar?tarif=' + t.nom.toLowerCase()), // 18.12: kirgach to'g'ri to'lovga
-              tur: i === 1 ? 'sariq' : 'oq',
-              keng: true,
-            }),
-        ),
-      ),
-    );
-    return h(
-      'div',
-      blok('Obuna', { id: 'tr-o' }, kartalar),
-      blok(
-        'A+ guruh darslari',
-        { id: 'tr-g', izoh: 'Ustoz bilan jonli guruh, vazifalar va sertifikat formatidagi testlar. To‘lov alohida.' },
-        h(
-          'div.ruyxat',
-          G.length
-            ? G.map(g => qator({ url: '/dars/yozilish?g=' + g.id, nom: g.name, izoh: [g.teacher_name, (g.options || []).map(o => o.price_uzs).filter(Boolean).length ? son(Math.min(...g.options.map(o => o.price_uzs).filter(Boolean))) + ' so‘mdan' : null].filter(Boolean).join(' · '), ikonka: 'odamlar' }))
-            : qator({ url: '/dars/yozilish', nom: 'Guruhlar ro‘yxati', izoh: gNarx.length ? son(Math.min(...gNarx)) + ' so‘mdan' : 'ochiq guruhlar va narxlar', ikonka: 'odamlar' }),
-        ),
-      ),
-      blok(
-        'Kurslar',
-        { id: 'tr-k', izoh: 'Har kurs alohida sotib olinadi (Payme). Narx kurs sahifasida.' },
-        h('div.ruyxat', ...(K.length ? K.slice(0, 8).map(k => qator({ url: '/kurslar/' + k.kod, nom: k.nom, izoh: k.davomiylik || '', ikonka: 'fanlar' })) : [qator({ url: '/kurslar', nom: 'Barcha kurslar', ikonka: 'fanlar' })])),
-      ),
     );
   },
   maqolalar() {

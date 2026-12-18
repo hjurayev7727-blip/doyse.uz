@@ -117,8 +117,8 @@ yol('/kod', P.kod, { ichki: true });
 yol('/kirish', P.kirish, { ichki: true });
 for (const y of ['/ustoz', '/ustoz/guruh/:id/:bolim?', '/ustoz/aplus/:ag', '/sinf/:kod']) yol(y, () => import('./pages/ustoz.js'), { ichki: y !== '/ustoz' });
 for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol('/' + s, qayt('/kabinet/' + s)); // G8: kabinet ichiga ko'chdi
-for (const s of ['tariflar', 'maqolalar'])
-  yol('/' + s, () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: s }) })));
+yol('/tariflar', () => import('./pages/tarif-sotuv.js')); // 18.12: Premium/VIP sotuv sahifasi
+yol('/maqolalar', () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: 'maqolalar' }) })));
 yol('/yordam', P.yordam);
 yol('/aplus', () => import('./pages/aplus.js')); // 12.12: @aplushuquq_bot kirish nuqtasi (tanishuv → o'z joyi)
 yol('/diplom', () => import('./pages/diplom.js'), { ichki: true, toliq: true });

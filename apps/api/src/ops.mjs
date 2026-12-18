@@ -262,6 +262,7 @@ export async function pubStats(S, force = false) {
       m: P.price,
       mw: P.was || 0,
       y: P.yr_on ? P.yr_price : 0,
+      q: P.q_on ? P.q_price : 0, // 18.12: sotuv sahifasi — mehmonga ham 3 oylik narxi
       trial: P.trial || 0,
       v: P.vip_price || 0,
       vw: P.vip_was || 0,
