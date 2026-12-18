@@ -191,7 +191,12 @@ export const MEX = {
         const j = navbat[qadam++ % navbat.length];
         if (qadam % navbat.length === 0) navbat = shuf(navbat);
         const t = teshik[rnd(0, 5)];
-        t.textContent = q.o[j];
+        // 18.12 (Sultan): matn ko'rsichqon ko'targan qog'oz ichida qolsin — sig'guncha shrift kichrayadi
+        const yoz = h('span.o-teshik__yoz', q.o[j]);
+        t.replaceChildren(yoz);
+        requestAnimationFrame(() => {
+          for (let f = 15; f > 8 && (yoz.scrollHeight > yoz.clientHeight + 1 || yoz.scrollWidth > yoz.clientWidth + 1); f--) yoz.style.fontSize = f + 'px';
+        });
         t.classList.add('chiqdi', 'o-k' + (j % 4));
         t.onclick = () => {
           if (tamom) return;

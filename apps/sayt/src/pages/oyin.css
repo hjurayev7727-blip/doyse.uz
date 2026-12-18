@@ -1007,11 +1007,30 @@
   color: #14213d;
   box-shadow: none;
 }
+.o-sahna-rasm .o-teshik {
+  position: relative;
+  aspect-ratio: 328 / 438;
+  border-radius: 0;
+  min-height: 0;
+  background: radial-gradient(ellipse 46% 10% at 50% 89%, #3b2616 0 70%, #6b4a2f 72% 100%, transparent 101%);
+}
+.o-sahna-rasm .o-teshik.chiqdi { transform: none; }
 .o-sahna-rasm .o-teshik.chiqdi {
-  background: url('/rasm/oyin/el/korsichqon-0.webp') center bottom / contain no-repeat;
-  padding: 4% 14% 52%;
-  font-size: 13px;
+  background: url('/rasm/oyin/el/korsichqon-0.webp') center bottom / 100% 100% no-repeat;
+  padding: 0;
+  font-size: 15px;
   font-weight: 700;
+}
+/* 18.12 (Sultan): matn faqat qog'oz ichida (rasmning yuqori ~38% qismi), sig'masa JS shriftni kichraytiradi */
+.o-sahna-rasm .o-teshik__yoz {
+  position: absolute;
+  left: 10%; right: 6%; top: 6%; height: 29%;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  text-align: center;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 .o-sahna-rasm .o-teshik.chiqdi.o-k1 { background-image: url('/rasm/oyin/el/korsichqon-1.webp'); }
 .o-sahna-rasm .o-teshik.chiqdi.o-k2 { background-image: url('/rasm/oyin/el/korsichqon-2.webp'); }
