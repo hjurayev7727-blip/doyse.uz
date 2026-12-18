@@ -24,7 +24,7 @@ export const MAX = 120,
   RUNS = 80;
 // bosqich turlari: n — o'yin, so'rov va nazoratda savol soni; kazus, metodika, video va notesda daqiqa
 export const TUR = {
-  zanjir: [1, 30],
+  zanjir: [1, 200], // 18.12: savollar soni cheklanmaydi (Sultan) — telefonda 200 tagacha
   sorov: [1, 10],
   nazorat: [10, 10],
   kazus: [3, 40],
@@ -40,7 +40,7 @@ export const TUR = {
   belgi: [1, 15],
   jadval: [1, 15],
   yoqlama: [1, 15], // QR yo'qlama — kim ulansa ro'yxatda
-  doska: [1, 30], // doska o'yini (g) — n ta savol
+  doska: [1, 200], // doska o'yini (g) — n ta savol
   // 17.12 (ma'ruza vositalari): Siz sudyasiz (taymer + hukm), shartlar ro'yxati (bir nechtasini belgilash), qaror daraxti (bosqichli ovoz)
   sudya: [1, 10],
   shart: [1, 15],
@@ -117,7 +117,7 @@ export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval', 'su
   RASM_RE = /^\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)$/,
   // slayd rasmi: yuklangan fayl yoki saytdagi qolip rasmi
   SL_IMG_RE = /^(\d{1,15}\/[a-z0-9]{12}\.(png|jpg|webp)|\/rasm\/[a-z0-9_/-]{1,80}\.(png|jpg|webp))$/,
-  SL_MAX = 30;
+  SL_MAX = 120; // 18.12: ma'ruza bitta uzluksiz bosqich
 const opts = (L, a, b, n) => {
   const o = (Array.isArray(L) ? L : [])
     .map(v => str(v, n))
@@ -427,13 +427,15 @@ export async function topGuruhga(S, ustoz, nom, dars, rows) {
     .catch(() => null);
   return r?.ok ? 1 : 0;
 }
+const ssTozala = a => [...new Set((Array.isArray(a) ? a : []).map(String).filter(x => SET_RE.test(x)))].slice(0, 12);
 export function cleanLes(b, old) {
-  const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 80).map(savolTekshir).filter(Boolean); // o'z savollari (bo'sh bo'lsa — mavzu banki)
+  const qs = (Array.isArray(b?.qs) ? b.qs : []).slice(0, 400).map(savolTekshir).filter(Boolean); // o'z savollari (18.12: 80 → 400, bir nechta mavzudan) (bo'sh bo'lsa — mavzu banki)
   const set = SET_RE.test(String(b?.set || '')) ? String(b.set) : '';
   return {
     id: old?.id || rnd(8, ABC),
     nm: str(b?.nm, 80) || 'Nomsiz dars',
     set,
+    ...(ssTozala(b?.ss).length ? { ss: ssTozala(b.ss) } : {}), // 18.12: bir nechta mavzudan tuzilgan dars
     fanN: str(b?.fanN, 60),
     tags: cleanTags(b?.tags),
     sg: cleanSg(b?.sg),

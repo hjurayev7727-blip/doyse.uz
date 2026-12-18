@@ -4,7 +4,7 @@ import { apiGet } from './api.js';
 
 /** Bosqich turlari: [nom, birlik, min, maks] — server dars.mjs TUR bilan bir xil chegaralar. */
 export const TURLAR = {
-  zanjir: ["O'yin", 'savol', 1, 30],
+  zanjir: ["O'yin", 'savol', 1, 200],
   sorov: ["So'rov", 'savol', 1, 10],
   nazorat: ['Nazorat testi', 'savol', 10, 10],
   kazus: ['Kazus', 'daqiqa', 3, 40],
@@ -20,7 +20,7 @@ export const TURLAR = {
   belgi: ['Belgilash', 'daqiqa', 1, 15],
   jadval: ['Jadval', 'daqiqa', 1, 15],
   yoqlama: ["Yo'qlama", 'daqiqa', 1, 15],
-  doska: ["Doska o'yini", 'savol', 1, 30],
+  doska: ["Doska o'yini", 'savol', 1, 200],
   // 17.12: ma'ruza vositalari
   sudya: ['Siz sudyasiz', 'daqiqa', 1, 10],
   shart: ['Shartlar ro‘yxati', 'daqiqa', 1, 15],
@@ -95,8 +95,9 @@ const MARUZA_OYIN = ['quiz', 'race', 'bal', 'court']; // ma'ruza oxiridagi o'yin
 export const yangiOyin = (tpl, set = '') => (tpl.startsWith('maruza') ? [MARUZA_OYIN[[...String(set)].reduce((a, c) => a + c.charCodeAt(0), 0) % MARUZA_OYIN.length]] : OYIN_STD[tpl]);
 const so = n => sg('sorov', n, 3);
 Object.assign(QOLIPLAR, {
-  maruza45: () => [sg('yoqlama', "Yo'qlama", 3), so("Kirish so'rovi"), sg('taqdim', 'Ma’ruza: 1-qism', 12, { sl: [], son: 8 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 2-qism', 12, { sl: [], son: 7 }), so('Tekshiruv so‘rovi'), so('Yakuniy so‘rov'), sg('zanjir', 'Viktorina', 8, { k: 'quiz' })],
-  maruza80: () => [sg('yoqlama', "Yo'qlama", 3), so("Kirish so'rovi"), sg('taqdim', 'Ma’ruza: 1-qism', 19, { sl: [], son: 9 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 2-qism', 19, { sl: [], son: 9 }), so('Tekshiruv so‘rovi'), sg('taqdim', 'Ma’ruza: 3-qism', 19, { sl: [], son: 9 }), so('Yakuniy so‘rov'), sg('zanjir', 'Viktorina', 10, { k: 'quiz' })],
+  // 18.12 (Sultan): ma'ruza — bitta uzluksiz dars: yo'qlama, hammasi bitta oqimda (slaydlar orasida so'rovlar), oxirida bitta o'yin
+  maruza45: () => [sg('yoqlama', "Yo'qlama", 3), sg('taqdim', 'Ma’ruza', 34, { sl: [], son: 20, qson: 6 }), sg('zanjir', 'Viktorina', 8, { k: 'quiz' })],
+  maruza80: () => [sg('yoqlama', "Yo'qlama", 3), sg('taqdim', 'Ma’ruza', 67, { sl: [], son: 36, qson: 12 }), sg('zanjir', 'Viktorina', 10, { k: 'quiz' })],
   seminar45: () => [sg('yoqlama', "Yo'qlama", 3), sg('sorov', "Kirish so'rovi", 4), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('sudya', 'Siz sudyasiz', 7), sg('zanjir', 'Sud zali', 10, { k: 'court' }), sg('kazus', 'Kazus muhokamasi', 15), sg('uy', 'Uyga vazifa', 10)],
   seminar80: () => [sg('yoqlama', "Yo'qlama", 3), sg('sorov', "Kirish so'rovi", 4), sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sg('sudya', 'Siz sudyasiz: 1', 8), sg('zanjir', 'Sud zali', 10, { k: 'court' }), sg('zanjir', 'Sharlar', 10, { k: 'bal' }), sg('kazus', 'Kazus muhokamasi', 20), sg('sudya', 'Siz sudyasiz: 2', 8), sg('zanjir', 'Poyga', 10, { k: 'race' }), sg('sorov', 'Yakuniy so‘rov', 4), sg('uy', 'Uyga vazifa', 10)],
 });
@@ -112,10 +113,30 @@ function yangiOyinQoy(L, K, tpl) {
   if (ort.length) out.splice(Z.length ? Z[Z.length - 1] + 1 : out.length, 0, ...ort.map(k => sg('zanjir', oyinNomi(k), 10, { k })));
   return out;
 }
+/** 18.12: so'rovlar slaydlar orasiga teng joylashadi (alohida bosqich emas) — bazadagi test savollaridan. */
+function sorovlarQoy(sl, qs, k) {
+  const T = (qs || []).filter(x => Array.isArray(x.o) && x.o.length >= 2 && Number.isInteger(+x.c) && +x.c >= 0 && +x.c < x.o.length && String(x.q || '').length <= 300).slice(0, k);
+  if (!T.length) return sl;
+  const qadam = Math.max(2, Math.floor(sl.length / (T.length + 1)));
+  const out = [];
+  let t = 0;
+  sl.forEach((x, i) => {
+    out.push(x);
+    if ((i + 1) % qadam === 0 && t < T.length) {
+      const y = T[t++];
+      out.push({ k: 'q', q: y.q, o: y.o.slice(0, 4), c: +y.c });
+    }
+  });
+  while (t < T.length) {
+    const y = T[t++];
+    out.push({ k: 'q', q: y.q, o: y.o.slice(0, 4), c: +y.c });
+  }
+  return out;
+}
 /** Ma'ruza slaydlari: bazadagi tushuntirish va manbadan (mavzu bo'yicha) — ustoz xohlasa o'zining pptx'ini yuklab almashtiradi. */
 function slaydlar(son, sarlavha, qism, manba, bosh) {
   const L = [];
-  manba = [...manba].filter(x => x.tur !== 'sl').sort((a, b) => String(b.e || '').length - String(a.e || '').length).slice((+qism - 1) * son);
+  manba = [...manba].filter(x => x.tur !== 'sl').sort((a, b) => String(b.e || '').length - String(a.e || '').length).slice(((+qism || 1) - 1) * son);
   if (bosh) L.push({ k: 't', no: 'MA’RUZA', h: sarlavha, txt: 'Mavzu bo‘yicha asosiy tushunchalar va qoidalar' });
   for (const x of manba) {
     if (L.length >= son) break;
@@ -123,9 +144,9 @@ function slaydlar(son, sarlavha, qism, manba, bosh) {
     if (e.length < 40) continue;
     const bosh = e.split(/[,:;—]/)[0].trim();
     const h = bosh.length >= 12 && bosh.length <= 70 && bosh.length < e.length - 10 ? bosh : 'Eslab qoling';
-    L.push({ k: 't', no: qism + '-QISM', h: h[0].toUpperCase() + h.slice(1), txt: (h === 'Eslab qoling' ? e : e.slice(bosh.length).replace(/^[,:;—\s]+/, '')).slice(0, 320) });
+    L.push({ k: 't', no: qism ? qism + '-QISM' : 'MA’RUZA', h: h[0].toUpperCase() + h.slice(1), txt: (h === 'Eslab qoling' ? e : e.slice(bosh.length).replace(/^[,:;—\s]+/, '')).slice(0, 320) });
   }
-  while (L.length < Math.min(son, 3)) L.push({ k: 't', no: qism + '-QISM', h: 'Slayd', txt: 'Slaydlaringizni shu yerga qo‘shing yoki pptx yuklang.' });
+  while (L.length < Math.min(son, 3)) L.push({ k: 't', no: qism ? qism + '-QISM' : 'MA’RUZA', h: 'Slayd', txt: 'Slaydlaringizni shu yerga qo‘shing yoki pptx yuklang.' });
   return L;
 }
 
@@ -263,7 +284,52 @@ export function vaqtMosla(sg, maqsad) {
   return yangi;
 }
 
-export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy, daq }) {
+/** 18.12 (Sultan): o'yinlardagi savollar soni = zanjir + doska bosqichlari n yig'indisi. */
+export const savolliJami = sg => (sg || []).reduce((a, s) => a + (s.t === 'zanjir' || s.t === 'doska' ? s.n : 0), 0);
+/** Savollar sonini N ga keltiradi: har o'yinga proporsional (kamida 1, ko'pi bilan 200); vaqt daqiqa() orqali o'zi o'zgaradi. */
+export function savolSoniMosla(sg, N) {
+  const L = (sg || []).filter(s => s.t === 'zanjir' || s.t === 'doska');
+  const S0 = L.reduce((a, s) => a + s.n, 0);
+  N = Math.max(L.length, Math.min(200 * L.length, Math.round(N)));
+  if (!L.length || !S0) return sg;
+  for (const s of L) s.n = Math.max(1, Math.min(200, Math.round((s.n * N) / S0)));
+  let farq = N - L.reduce((a, s) => a + s.n, 0);
+  for (let i = 0; farq && i < 2000; i++) {
+    const s = L[i % L.length];
+    const d = Math.sign(farq);
+    if (s.n + d < 1 || s.n + d > 200) continue;
+    s.n += d;
+    farq -= d;
+  }
+  return sg;
+}
+const aralashQ = a => {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+/** 18.12: bir nechta mavzudan savol yig'ish — teng bo'linadi (mavzuda yetmasa, qolgan mavzulardan to'ldiriladi). */
+export async function savolYig(sets, P) {
+  const R = await Promise.all(sets.map(set => apiGet('baza', { set, n: 300 }).catch(() => ({}))));
+  const havza = R.map(r => aralashQ(r.qs || []));
+  const olingan = havza.map(() => []);
+  const q = Math.floor(P / Math.max(1, sets.length));
+  havza.forEach((H, i) => olingan[i].push(...H.splice(0, q)));
+  let kerak = P - olingan.reduce((a, x) => a + x.length, 0);
+  for (let t = 0; kerak > 0 && havza.some(H => H.length) && t < 5000; t++) {
+    const i = t % havza.length;
+    if (havza[i].length) (olingan[i].push(havza[i].shift()), kerak--);
+  }
+  // mavzular aralash tartibda ketsin
+  const seen = new Set();
+  const qs = aralashQ(olingan.flat()).filter(x => !seen.has(x.q) && seen.add(x.q));
+  return { qs, kz: R.map(r => r.kz).find(Boolean) || null, sds: aralashQ(R.flatMap(r => r.sds || [])).slice(0, 3), jami: R.reduce((a, r) => a + (r.jami || 0), 0) };
+}
+
+export async function darsYasash({ set, sets, sn, tpl = 'toliq', oyinlar = [], qs, sgAI, nom, kon, o, uy, daq }) {
   // 17.12: tayyor ma'ruza (slaydlar, video, sudya, daraxt, turnir) — o'yin savollari va variantlari aralash tartibda
   if (MARUZA[tpl]) {
     const d = structuredClone((await MARUZA[tpl]()).default);
@@ -293,7 +359,7 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const [q, v, bz] = await Promise.all([
     quiz ? apiGet('oyin', { id: quiz.id }, { ttl: 3600_000 }).catch(() => ({})) : {},
     !kon && !sgAI?.length && asos.some(s => s.t === 'video') ? apiGet('video', {}, { ttl: 3600_000 }).catch(() => ({})) : {},
-    qs?.length || !G.length ? {} : apiGet('baza', { set, n: 40 }).catch(() => ({})),
+    qs?.length || !G.length ? {} : sets?.length > 1 || sn ? savolYig(sets?.length ? sets : [set], Math.max(sn || 0, 40)).catch(() => ({})) : apiGet('baza', { set, n: 40 }).catch(() => ({})),
   ]);
   if (!qs?.length && bz?.qs?.length >= 10) qs = bz.qs.map(({ d, ...x }) => x);
   // konstruktor: faqat ustoz tanlagan bosqichlar (+ uyga vazifa), savollar soni — mavzu banki yoki o'z savollari
@@ -313,15 +379,18 @@ export async function darsYasash({ set, tpl = 'toliq', oyinlar = [], qs, sgAI, n
   const matn = bzKazus || kazusMatni(q.items) || (kon ? kazusMatni(qs) : '');
   const yt = v?.v?.[set]?.yt;
   // maruza12: ma'ruza qismlari — slaydlar, birinchi slaydda mavzu nomi (ustoz «Mazmuni»da o'z slaydlarini qo'shadi)
+  const ko = sets?.length > 1 ? ' + ' + (sets.length - 1) + ' mavzu' : '';
   const sarlavha = String(nom || G[0]?.title || 'Ma’ruza').slice(0, 120);
   const sudyalar = [...(bz?.sds || [])];
   const sudyaBosqich = d => ({ txt: d.txt, q: 'Sudya sifatida qanday qaror qilasiz?', o: d.o, c: d.c, e: d.e || '', tm: 30 });
   const sg2 = L.map(s => (s.t === 'taqdim' && Array.isArray(s.sl) && !s.sl.length ? { ...s, sl: [{ k: 't', no: s.name.split(': ')[1]?.toUpperCase() || '', h: sarlavha, txt: 'Slaydlaringizni shu yerga qo‘shing yoki PDF yuklang.' }] } : s))
-    .map(s => (s.t === 'taqdim' && s.son ? { ...s, sl: slaydlar(s.son, sarlavha, s.name.match(/(\d)-qism/)?.[1] || '1', qs || [], s.name.includes('1-qism')), son: undefined } : s))
+    .map(s => (s.t === 'taqdim' && s.son ? { ...s, sl: sorovlarQoy(slaydlar(s.son, sarlavha, s.name.match(/(\d)-qism/)?.[1] || '', qs || [], !/[23]-qism/.test(s.name)), qs || [], s.qson || 0), son: undefined, qson: undefined } : s))
     .map(s => (s.t === 'sudya' && !s.txt ? (sudyalar.length ? { ...s, ...sudyaBosqich(sudyalar.shift()) } : null) : s))
     .filter(Boolean)
     .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
-  return { nm: String(nom || G[0]?.title || 'Dars').slice(0, 80), set, fanN: '', tags: [], sg: YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
+  const sgY = YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2;
+  if (sn) savolSoniMosla(sgY, sn); // 18.12: ustoz tanlagan savollar soni (vaqt o'zi mos keladi)
+  return { nm: (String(nom || G[0]?.title || 'Dars').slice(0, 80 - ko.length) + ko).slice(0, 80), set, ...(sets?.length > 1 ? { ss: sets } : {}), fanN: '', tags: [], sg: sgY, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

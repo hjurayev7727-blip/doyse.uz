@@ -150,6 +150,38 @@ function doska(l, EF) {
     chiz();
   }
 
+  /* 18.12 (Sultan): bitta uzluksiz oqim — slayd, so'rov, o'yin ketma-ket; bo'lim nomi va chegaralar ko'rinmaydi.
+     «Keyingi/Oldingi» slaydlar orqali bosqichlardan ham o'tadi (qo'lda bo'limga o'tish kerak emas). */
+  const qadamJami = () => l.sg.reduce((a, y) => a + (y.t === 'taqdim' ? Math.max(1, (y.sl || []).length) : 1), 0);
+  const qadamHozir = () => l.sg.slice(0, EF.i).reduce((a, y) => a + (y.t === 'taqdim' ? Math.max(1, (y.sl || []).length) : 1), 0) + (s().t === 'taqdim' ? Math.min(EF.j || 0, Math.max(0, (s().sl || []).length - 1)) : 0) + 1;
+  const qadamKeyin = () => {
+    const x = s();
+    const n = (x.sl || []).length;
+    if (x.t === 'taqdim' && (EF.j || 0) < n - 1) {
+      EF.j = (EF.j || 0) + 1;
+      liveSet(EF);
+      return chiz();
+    }
+    if (oxirgiBosqich()) return;
+    keyingiBosqich();
+  };
+  const qadamOldin = () => {
+    const x = s();
+    if (x.t === 'taqdim' && (EF.j || 0) > 0) {
+      EF.j = EF.j - 1;
+      liveSet(EF);
+      return chiz();
+    }
+    if (EF.i <= 0) return;
+    go(EF.i - 1);
+    const y = s();
+    if (y.t === 'taqdim' && (y.sl || []).length > 1) {
+      EF.j = y.sl.length - 1;
+      liveSet(EF);
+      chiz();
+    }
+  };
+
   async function xona(o) {
     // S1 (12.12): butun dars — bitta PIN: oldingi xona kodi qayta ishlatiladi, talabalar chiqib ketmaydi
     const r = await api('web.live.new', { token: S.token, stok: S.stok, code: EF.codes.at(-1) || '', ...o });
@@ -167,11 +199,11 @@ function doska(l, EF) {
     const r = await doskaSahifa(c, {
       ichki: true,
       nomlar: [s().name], // doskada o'yin turi emas, dars bosqichining nomi (masalan «Kirish so'rovi»)
-      bosqich: { matn: EF.i + 1 + ' / ' + l.sg.length + ' · ' + s().name, och: () => ildiz.classList.toggle('ef--rel-ochiq') },
+      bosqich: { matn: qadamHozir() + ' / ' + qadamJami(), och: () => ildiz.classList.toggle('ef--rel-ochiq') },
       qayt: () => ((EF.ichki = ''), chiz()),
       bitta: s().t === 'doska',
       keyingi: opt.keyingi || keyingiBosqich,
-      keyingiNom: opt.keyingiNom || (oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim'),
+      keyingiNom: opt.keyingiNom || (oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi'),
     });
     if (EF.ichki !== c || EF.i !== i) return; // yuklanguncha boshqa bosqich tanlangan
     mount(asosiy, r.node);
@@ -294,7 +326,7 @@ function doska(l, EF) {
     },
     nazorat: () =>
       EF.naz?.i === EF.i
-        ? h('section.ef-katta', h('h1', s().name), EF.naz.el, h('div.ef-amal', kodQuti(), tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })))
+        ? h('section.ef-katta', h('h1', s().name), EF.naz.el, h('div.ef-amal', kodQuti(), tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi', { ikonka: 'strelka', onclick: keyingiBosqich })))
         : katta(s().name, s().n + ' savol · har kim o‘z telefonida · baho jurnalga', h('div.ef-amal', kodQuti(), tugma('Nazoratni boshlash', { ikonka: 'vazifa', onclick: xonaOch }))),
     sem: () => katta('Klassik seminar', 'Viktorina · javoblar doskada · 100 ball', EF.code ? h('div.ef-amal', kodQuti(), tugma('Doskaga qaytish', { onclick: () => doskagaOt(EF.code) })) : h('div.ef-amal', tugma('Seminarni ochish', { ikonka: 'oyinlar', onclick: xonaOch }))),
     kazus: () => {
@@ -350,14 +382,11 @@ function doska(l, EF) {
       const j = Math.min(EF.j || 0, Math.max(0, SL.length - 1));
       const g = SL[j];
       const kalit = EF.i + '_' + j;
-      const sl = d => () => {
-        EF.j = Math.max(0, Math.min(SL.length - 1, j + d));
-        liveSet(EF);
-        chiz();
-      };
+      const sl = d => () => (d > 0 ? qadamKeyin() : qadamOldin());
+      const oxirgiSlayd = j >= SL.length - 1 && oxirgiBosqich();
       if (!g) return katta(x.name, 'Slaydlar yo‘q — muharrirda «Taqdimot» bosqichini to‘ldiring.');
       // PDF — eski ko'rinishda (ramka ichida)
-      if (g.k === 'p') return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka', h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' })), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'), h('span', j + 1 + ' / ' + SL.length), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'), kodQuti()));
+      if (g.k === 'p') return h('section.ef-katta.ef-katta--slayd', h('div.ef-slayd-ramka', h('iframe.ef-pdf', { src: '/api/tq/' + g.f + '#toolbar=0&view=FitH', title: g.h || 'PDF' })), h('div.ef-amal', h('button.dm-kichik', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 && EF.i === 0 }, '‹'), h('span', j + 1 + ' / ' + SL.length), h('button.dm-kichik', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: oxirgiSlayd }, '›'), kodQuti()));
       // 17.12 (Sultan): slaydlar butun ekranda, pptx dagidek; so'rov ham shu ramkada
       let tana;
       if (g.k === 'q') {
@@ -376,9 +405,9 @@ function doska(l, EF) {
             'div.ef-deck__pult',
             h('button.ef-deck__butun', { type: 'button', 'aria-label': 'Butun ekran', title: 'Butun ekran (F)', onclick: butunEkran }, ildiz.classList.contains('ef--butun') ? '⤡' : '⛶'),
             g.k === 'q' ? h('button', { type: 'button', 'aria-label': EF.rv[kalit] ? 'Javobni yopish' : 'Javobni ochish', title: 'To‘g‘ri javob', style: { width: 'auto', padding: '0 1cqw', borderRadius: '99px', fontSize: '1cqw' }, onclick: () => ((EF.rv[kalit] = !EF.rv[kalit]), chiz()) }, EF.rv[kalit] ? 'Yopish' : 'Javob') : null,
-            h('button', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 }, '‹'),
+            h('button', { type: 'button', 'aria-label': 'Oldingi slayd', onclick: sl(-1), disabled: j === 0 && EF.i === 0 }, '‹'),
             h('span', j + 1 + ' / ' + SL.length),
-            h('button', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: j >= SL.length - 1 }, '›'),
+            h('button', { type: 'button', 'aria-label': 'Keyingi slayd', onclick: sl(1), disabled: oxirgiSlayd }, '›'),
           ),
         ),
       );
@@ -470,7 +499,7 @@ function doska(l, EF) {
     EF.tr ||= trOl() || { r: 0, qoldi: null, s0: {}, tarix: [] };
     const T = EF.tr;
     const Q = trSavol(x.n);
-    if (T.champ) return h('section.ef-katta', sertifikat(T.champ, l.nm), h('div.ef-amal', tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
+    if (T.champ) return h('section.ef-katta', sertifikat(T.champ, l.nm), h('div.ef-amal', tugma(oxirgiBosqich() ? 'Darsni yakunlash' : 'Keyingi', { ikonka: 'strelka', onclick: keyingiBosqich })));
     const oxirgi = T.tarix?.at(-1);
     return h(
       'section.ef-katta.ef-tr',
@@ -652,7 +681,7 @@ function doska(l, EF) {
     mount(
       sarl,
       h('button.jl-chiq', { type: 'button', 'aria-label': 'Doskadan chiqish', title: 'Chiqish', onclick: () => chiq('/studiya') }, ikon('yop', { o: 20 })),
-      h('button.ef-bosqich', { type: 'button', 'aria-expanded': String(ildiz.classList.contains('ef--rel-ochiq')), title: 'Bosqichlar', onclick: e => e.currentTarget.setAttribute('aria-expanded', String(ildiz.classList.toggle('ef--rel-ochiq'))) }, ikon('menyu', { o: 16 }), h('b', EF.i + 1 + ' / ' + l.sg.length), h('span', x.name)),
+      h('button.ef-bosqich', { type: 'button', 'aria-expanded': String(ildiz.classList.contains('ef--rel-ochiq')), title: 'Bosqichlar', onclick: e => e.currentTarget.setAttribute('aria-expanded', String(ildiz.classList.toggle('ef--rel-ochiq'))) }, ikon('menyu', { o: 16 }), h('b', qadamHozir() + ' / ' + qadamJami())),
       EF.sinov ? h('span.belgi', 'Repetitsiya') : null,
       EF.clsNom ? h('span.belgi.ef-guruh__belgi', EF.clsNom) : null,
       h(
@@ -668,7 +697,7 @@ function doska(l, EF) {
     ildiz.style.setProperty('--sahna-rasm', 'url(/rasm/oyin/' + mk + '.webp)');
     ildiz.style.setProperty('--sahna-rang', sahnaRangi(mk) || '#14213d');
     if (!EF.ichki) mount(asosiy, (KORINISH[x.t] || (() => katta(x.name, '')))());
-    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: () => go(EF.i - 1), disabled: EF.i === 0 }), h('span.ef-bo', l.sg.map((y, i) => h('i' + (i === EF.i ? '.faol' : i < EF.i ? '.otdi' : ''), { title: y.name }))), oxirgi ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : h('span.ef-oyoq__ong', tugma('Keyingi bo‘lim', { ikonka: 'strelka', onclick: keyingiBosqich })));
+    mount(oyoq, tugma('Oldingi', { tur: 'oq', onclick: qadamOldin, disabled: EF.i === 0 && !(EF.j > 0) }), h('span.ef-bo.ef-bo--iz', { role: 'progressbar', 'aria-valuemin': 1, 'aria-valuemax': qadamJami(), 'aria-valuenow': qadamHozir() }, h('i', { style: { width: (qadamHozir() * 100) / qadamJami() + '%' } })), oxirgiBosqich() && !(x.t === 'taqdim' && (EF.j || 0) < (x.sl || []).length - 1) ? (x.t === 'uy' ? null : tugma('Darsni yakunlash', { ikonka: 'tasdiq', onclick: () => yakunla(true) })) : h('span.ef-oyoq__ong', tugma('Keyingi', { ikonka: 'strelka', onclick: qadamKeyin })));
   }
 
   // S12 (13.12): ustoz telefoni pult — doskadagi QR → /studiya/pult; buyruqlar har 2 soniyada o'qiladi
@@ -706,8 +735,8 @@ function doska(l, EF) {
     if (!p || p.n <= EF.pl) return;
     EF.pl = p.n;
     if (Date.now() - p.ts > 30_000) return; // eski buyruq (sahifa yangilangan) — bajarilmaydi
-    if (p.cmd === 'next') keyingiBosqich();
-    else if (p.cmd === 'prev') go(EF.i - 1);
+    if (p.cmd === 'next') qadamKeyin();
+    else if (p.cmd === 'prev') qadamOldin();
     else if (p.cmd === 'go') go(p.i);
     else if (p.cmd === 'end') yakunla(true);
   }
@@ -742,12 +771,7 @@ function doska(l, EF) {
     const d = ['ArrowRight', 'PageDown', ' '].includes(e.key) ? 1 : ['ArrowLeft', 'PageUp'].includes(e.key) ? -1 : 0;
     if (!d) return;
     e.preventDefault();
-    const n = (s().sl || []).length;
-    const j = (EF.j || 0) + d;
-    if (j < 0 || j >= n) return;
-    EF.j = j;
-    liveSet(EF);
-    chiz();
+    return d > 0 ? qadamKeyin() : qadamOldin();
   };
   document.addEventListener('keydown', tugmaBos);
   mount(ildiz, h('div.ef-fon', { 'aria-hidden': 'true' }), h('header.ef-sarlavha', sarl), xabar, h('div.ef-tana', rels, asosiy), oyoq);

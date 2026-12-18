@@ -16,7 +16,7 @@ const matn = (v, n) =>
 const kalit = v => (/^[a-z0-9-]{1,20}$/.test(String(v || '')) ? String(v) : '');
 
 // N8: «N ta savoldan keyin» maqsadi — mavzu bankidan ham shuncha savol olinadi
-export const savolSoni = v => butun(v, 3, 40, 10);
+export const savolSoni = v => butun(v, 3, 200, 10);
 
 // N4: vaqt 0 (vaqtsiz) yoki 5-240 soniya
 export const vaqt = (v, d = 20) => (v === 0 || v === '0' ? 0 : butun(v, 5, 240, d));
