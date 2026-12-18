@@ -1878,3 +1878,10 @@ i.imt-n {
     font-size: 14px;
   }
 }
+
+/* 18.12: bayramda .imt-savol z-index 36 (qor orqada qolsin, bayram.css) — telefondagi qotgan «Oldingi/Keyingi» paneli savoldan ustun turadi */
+@media (max-width: 559px) {
+  .imt-pastki {
+    z-index: 37;
+  }
+}
