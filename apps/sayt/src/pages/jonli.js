@@ -812,7 +812,8 @@ export async function doskaSahifa(kod, o = {}) {
   let st = null;
   let kalitChiz = '';
   let soroq = null;
-  const stop = () => (clearInterval(soroq), musiqa(''));
+  const avto = { t: 0, sana: 0 }; // 18.12 (Sultan): dars ichida o'yin tugagach keyingisi 15 soniyada o'zi boshlanadi
+  const stop = () => (clearInterval(soroq), clearTimeout(avto.t), (avto.t = 0), clearInterval(avto.sana), musiqa(''));
   const havola = location.origin + '/jonli/' + kod;
   const dars = (new URLSearchParams(location.search).get('dars') || '').replace(/[^a-z0-9]/g, ''); // dars doskasidan ochilgan xona
   const qayt = dars ? '/studiya/dars/' + dars + '/efir' : '/studiya';
@@ -925,6 +926,19 @@ export async function doskaSahifa(kod, o = {}) {
         h('strong.jl-kirish__kod', kod.slice(0, 3), h('i'), kod.slice(3)),
         h('div.jl-qr-kichik', qrSvg(havola)),
       );
+    // 18.12: natija chiqqach 15 soniyadan keyin keyingi o'yin o'zi ochiladi (Keyingi bilan tezlatish mumkin); oxirgi bosqichda dars o'zi yakunlanmaydi
+    const avtoO = s.ph === 'end' && !matn && !!o.keyingi && o.keyingiNom !== 'Darsni yakunlash';
+    const avtoYoz = h('small.jl-avto-sanoq');
+    if (avtoO) {
+      if (!avto.t) {
+        const t0 = Date.now();
+        avto.t = setTimeout(() => ((avto.t = 0), ildiz.isConnected && (stop(), o.keyingi())), 15000);
+        avto.sana = setInterval(() => {
+          if (!avtoYoz.isConnected && Date.now() - t0 > 1500) return;
+          avtoYoz.textContent = 'Keyingisi ' + Math.max(0, 15 - Math.round((Date.now() - t0) / 1000)) + ' soniyada';
+        }, 500);
+      }
+    } else if (avto.t) (clearTimeout(avto.t), (avto.t = 0), clearInterval(avto.sana));
     const kop = h('div.jl-kop');
     const kopYop = e => {
       if (!kop.isConnected) return removeEventListener('pointerdown', kopYop, true);
@@ -961,7 +975,7 @@ export async function doskaSahifa(kod, o = {}) {
         ? s.ph === 'lobby' && !(s.board || []).length && !s.o?.tel0
           ? h('span.jl-kut', { title: 'Kamida 1 o‘yinchi qo‘shilsin' }, tugma(matn, { ikonka: 'strelka', disabled: true }), h('small', ikon('odamlar', { o: 14 }), ' 0'))
           : tugma(matn, { onclick: keyingi, ikonka: matn === 'Yakunlash' && (s.ph === 'dg' || s.ph === 'tx') ? 'kubok' : 'strelka', tur: matn === 'Yakunlash' && (s.ph === 'dg' || s.ph === 'tx') ? 'oq' : 'sariq' })
-        : o.keyingi ? tugma(o.keyingiNom || 'Keyingi bo‘lim', { onclick: () => (stop(), o.keyingi()), ikonka: 'strelka' }) : dars ? tugma('Darsga qaytish', { href: qayt, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
+        : o.keyingi ? h('span.jl-avto', tugma(o.keyingiNom || 'Keyingi', { onclick: () => (stop(), o.keyingi()), ikonka: 'strelka' }), avtoO ? avtoYoz : null) : dars ? tugma('Darsga qaytish', { href: qayt, ikonka: 'strelka' }) : tugma('Yangi o‘yin', { href: '/jonli/yangi' }),
     );
   }
 
