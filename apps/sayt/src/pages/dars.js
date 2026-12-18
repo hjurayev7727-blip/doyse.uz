@@ -10,12 +10,6 @@ import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
 
-const TABLAR = [
-  { id: '', nom: 'Bugun' },
-  { id: 'notes', nom: 'Notes' },
-  { id: 'reyting', nom: 'Reyting' },
-  // U23 (13.12): «Guruh» tabi olib tashlandi — pastdagi «Guruhlarim» ro'yxatidan ochiladi
-];
 
 // S41 (12.12): 3 ta katta plitka olib tashlandi — Bugun kartasi, kod maydoni va vazifalar to'g'ridan-to'g'ri sahifada.
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
@@ -126,16 +120,17 @@ export default async function dars({ p, query }) {
   } else if (!aplus && !sinflar.length && !vazifalar.length) {
     ichi = ustozmi ? [] : [guruhsiz(ap.join)];
   } else {
-    const ichkiTab = h(
-      'nav.ichki-tab',
-      { id: 'dars-tab', 'aria-label': 'Dars bo‘limlari' },
-      ...TABLAR.map(t => h('a', { href: '/dars' + (t.id ? '/' + t.id : ''), class: t.id === bolim ? 'faol' : '', 'aria-current': t.id === bolim ? 'page' : null }, t.nom)),
-    );
+    // 18.12 (Sultan karta 12): Bugun · Notes · Reyting tablari yo'q — hammasi bitta sahifada pastma-past
     const mod = await import('./dars-azo.js');
-    const mazmun = [await mod.default({ bolim, aplus, sinflar, vazifalar })].flat().filter(Boolean);
+    const ol = async b => [await mod.default({ bolim: b, aplus, sinflar, vazifalar })].flat().filter(Boolean);
+    const guruhda = bolim === 'guruh';
+    const [mazmun, notes, reyting] = await Promise.all([ol(guruhda ? 'guruh' : ''), guruhda ? [] : ol('notes'), guruhda ? [] : ol('reyting')]);
+    // reyting hali bo'lmasa bo'sh blok ko'rsatilmaydi
+    const reytingB = reyting.filter(x => x.matches?.('section.blok'));
     // Q25 (12.12): tepada bitta «Bugun» kartasi, kod maydoni darhol uning ostida
     const bugunK = mazmun[0]?.classList?.contains('bugun-karta') ? mazmun.shift() : null;
-    ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
+    ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ...mazmun, ...notes.filter(x => !x.querySelector?.('.bosh-holat')), ...reytingB];
+    if (bolim === 'notes' || bolim === 'reyting') setTimeout(() => document.getElementById(bolim === 'notes' ? 'dn' : 'dr')?.closest('section')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
   }
 
   // 17.12 03:30 (Sultan karta): telefonda Dars = kod + bugungi dars + vazifalar; guruhlar va dastur Profil → «Guruhlarim» (/dars?k=guruhlar)

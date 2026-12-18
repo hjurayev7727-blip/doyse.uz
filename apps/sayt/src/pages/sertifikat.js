@@ -26,8 +26,8 @@ export const SERT_XIZMAT = [
 /** my.gov soha sahifasi: tepadagi rasmli kartalar. */
 const SERT_KARTA = [
   // 12.12 (Sultan): tepada 4 ta karta — asosiy fishka, tablarni takrorlamaydi
-  { nom: 'Maktab darsliklari', url: '/sertifikat#sert-tab', rasm: '/rasm/kampus/auditoriya.webp' },
-  { nom: '40 ta qonun', url: '/sertifikat/qonunlar#sert-tab', rasm: '/rasm/muqova/kh.webp' },
+  { nom: 'Maktab darsliklari', url: '/sertifikat#s-d', rasm: '/rasm/kampus/auditoriya.webp' },
+  { nom: '40 ta qonun', url: '/sertifikat/qonunlar', rasm: '/rasm/muqova/kh.webp' },
   { nom: 'Kitoblar', url: '/sertifikat#kitoblar', rasm: '/rasm/kampus/kutubxona.webp' },
   { nom: 'Sinov imtihoni', url: '/sertifikat/sinov', rasm: '/rasm/muqova/b-aplus.webp' },
 ];
@@ -50,8 +50,11 @@ export default async function sertifikat({ p }) {
   // P42 (12.12): Natija tabi olib tashlandi — natijalar Kabinet › Natijalar › Sertifikat'da
   if (p.bolim === 'natija' || p.bolim === 'natijalar') return (bor('/kabinet/natijalar?t=sertifikat', { almashtir: true }), { node: h('div') });
   if (p.bolim === 'testlar' || p.bolim === 'kitoblar' || p.bolim === 'darsliklar') return (bor('/sertifikat', { almashtir: true }), { node: h('div') });
+  // 18.12 (Sultan karta 10): Kunlik test oraliq sahifasi yo'q — darhol test boshlanadi (seriya va tugma Sertifikat tepasida)
+  if (p.bolim === 'kunlik') return (bor('/mashq/bugun', { almashtir: true }), { node: h('div') });
+  // 18.12 (Sultan karta 9): Darsliklar va Qonunlar tabi yo'q — /sertifikat/qonunlar shu sahifani ochib, qonunlarga aylantiradi
+  if (p.bolim === 'qonunlar') setTimeout(() => document.getElementById('s-q')?.closest('section')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
   if (p.bolim && !TAB_ID.has(p.bolim)) return (await import('./sert-xizmat.js')).default({ id: p.bolim });
-  const tab = p.bolim || '';
 
   const [st, r] = await Promise.all([statistika(), sertUy()]);
   if (r.err && r.err !== 'auth') return xato(r.err, () => location.reload());
@@ -62,14 +65,8 @@ export default async function sertifikat({ p }) {
   // Bugungi qadam: hali ishlanmagan yoki eng past natijali qonun
   const zaif = [...Q].sort((a, b) => (a.best ?? -1) - (b.best ?? -1))[0];
 
-  const tabNav = h(
-    'nav.ichki-tab',
-    { id: 'sert-tab', 'aria-label': 'Sertifikat bo‘limlari' },
-    ...TABLAR.map(t => h('a', { href: '/sertifikat' + (t.id ? '/' + t.id : ''), class: t.id === tab ? 'faol' : '', 'aria-current': t.id === tab ? 'page' : null }, t.nom)),
-  );
-
   let ichi;
-  if (tab === '') {
+  {
     // Darsliklar (12.12, Sultan: qora katta muqovalar emas — my.gov kabi ixcham ro'yxat) — 8–11-sinf, har darsda test
     // Z9 (aralash): 4 darslik — oq plitkalar (telefonda 2×2; qora katta muqova emas, 12:38), GIPER — qator
     ichi = blok(
@@ -82,7 +79,9 @@ export default async function sertifikat({ p }) {
         ...DARSLIKLAR.map(d => h('a.sert-dq__q', { href: '/sertifikat/darslik/' + d.sinf }, h('img.sert-dq__muq', { src: '/rasm/darslik/dha-' + d.sinf + '.webp', alt: '', loading: 'lazy', width: 56, height: 78 }), h('span.sert-dq__matn', h('strong', d.nom), h('span.kichik', son(d.darslar.length) + ' ta dars · har darsda test')), ikon('ong', { o: 18 }))),
       ),
     );
-  } else if (tab === 'qonunlar') {
+  }
+  let qonunlar;
+  {
     // 40 qonun — bitta ro'yxat, 1 dan 40 gacha, tepada qidiruv (12.12, Sultan)
     const ruyxat = h('div.ruyxat');
     const chiz = soz => {
@@ -90,7 +89,7 @@ export default async function sertifikat({ p }) {
       ruyxat.replaceChildren(...(L.length ? L.map(qonunQator) : [h('p.kichik', 'Bunday qonun topilmadi.')]));
     };
     chiz('');
-    ichi = Q.length
+    qonunlar = Q.length
       ? blok(
           Q.length + ' ta qonun',
           { id: 's-q' },
@@ -110,12 +109,12 @@ export default async function sertifikat({ p }) {
       sarlavha({ nom: 'Sertifikat' }),
       // 17.12 (telefon 20A): telefonda eng tepada imtihongacha kun + bugungi test, keyin kirishlar
       tel && kunlikYol({ kun, zaif }),
-      tab === '' && imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
+      imtihonKartalar(), // 15.12 (Sultan): 3 ta katta kirish — Bosh sahifadagi blok bilan bir xil
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       // Z17 (12.12): tepada imtihongacha kun + bugungi qadam + taxminiy natija; kitoblar — «Kitoblar» tabida
       !tel && kunlikYol({ kun, zaif }),
-      tabNav,
       ichi,
+      qonunlar,
     ),
   };
 }
@@ -147,7 +146,7 @@ function kunlikYol({ kun, zaif }) {
       // 17.12 (Sultan kartasi): yolg'iz «Mashqlar → Diagnostika» bloki o'rniga shu kartada ikkinchi tugma
       h(
         'div.sert-yol__tugmalar',
-        tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/sertifikat/kunlik', ikonka: 'strelka', kichik: true }),
+        tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/mashq/bugun', ikonka: 'strelka', kichik: true }),
         tugma('Diagnostika', { tur: 'oq', href: '/mashq/diagnostika?bank=sert', ikonka: 'grafik', kichik: true }),
       ),
     ),
