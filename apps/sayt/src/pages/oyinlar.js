@@ -4,7 +4,7 @@ import '../styles/bolimlar.css';
 import './fan.css';
 import { h, mount } from '../core/dom.js';
 import { apiGet } from '../core/api.js';
-import { S, kirganmi } from '../core/sessiya.js';
+import { kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { bosh, tugma, bolimBosh, sarlavha, kirishUrl } from '../ui/komponent.js';
 import { songgiQosh } from '../core/malumot.js';
@@ -94,7 +94,7 @@ function oyinXizmat(id) {
 }
 
 /** 18.12 (Sultan 14 karta): o'yin sahifasi — katta rasm ustida nom va shior (+ rekord), ostida bitta karta:
-    fan (mening fanim, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich 5–50), Boshlash. */
+    fan (18.12 Sultan: «mening fanim» yo'q — ro'yxatdagi birinchi fan, «Almashtirish» pastdan ro'yxat), mavzu (bo'sh = butun fandan aralash), savollar soni (surgich 5–50), Boshlash. */
 async function oyinSahifa(o) {
   const [r, L] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 }).catch(() => ({}))]);
   const MAV = new Map();
@@ -107,9 +107,7 @@ async function oyinSahifa(o) {
   const bor = m => ({ q: m.tur.has('quiz'), p: m.tur.has('xotira'), t: m.tur.has('tasnif'), w: m.fan === 'jh' || m.fan === 'dhn', o: m.fan === 'xoh' })[talab];
   const mos = new Set([...MAV.values()].filter(m => (talab ? bor(m) : mavzuOyinlari(m).some(x => x.id === o.id))).map(m => m.id));
   const F = (r.fans || []).filter(f => [...mos].some(k => k.startsWith(f.id + '-')));
-  const mening = [S.joriyFan, ...(S.fanlarim || []).map(m => m.fan)].filter(id => F.some(f => f.id === id));
-  F.sort((a, b) => (mening.includes(a.id) ? mening.indexOf(a.id) : 99) - (mening.includes(b.id) ? mening.indexOf(b.id) : 99));
-  let fan = mening[0] || F[0]?.id;
+  let fan = F[0]?.id;
   const kirgan = kirganmi();
   // savollar soni faqat test (q) o'yinlarida — Juftlash/Xotira/Tasnif o'z hajmida qoladi
   const testmi = TALAB_Q.has(o.id);
@@ -148,7 +146,7 @@ async function oyinSahifa(o) {
   });
   const mqJoy = h('div.oyp-mavzu');
   const mqChiz = () => {
-    m = mavzuQidiruv(F.filter(f => f.id === fan), { filtr: x => mos.has(x.set), soni: true, limit: 60, placeholder: 'Butun fan yoki mavzuni yozing', ozgar: sonChiz });
+    m = mavzuQidiruv(F.filter(f => f.id === fan), { filtr: x => mos.has(x.set), soni: true, limit: 60, placeholder: 'Butun fan yoki mavzuni yozing', aralash: 'Aralash: butun fandan', ozgar: sonChiz });
     mqJoy.replaceChildren(m.node);
     sonChiz();
   };
@@ -172,7 +170,6 @@ async function oyinSahifa(o) {
             'button.oyp-sheet__f',
             { type: 'button', class: f.id === fan ? 'faol' : '', onclick: () => ((fan = f.id), fanChiz(), mqChiz(), d.close()) },
             h('span', f.n),
-            mening.includes(f.id) ? h('small', 'mening fanim') : null,
             f.id === fan ? ikon('tasdiq', { o: 18 }) : null,
           ),
         ),
@@ -225,7 +222,7 @@ async function mavzuTanla(o) {
   const mos = [...MAV.values()].filter(m => (talab ? bor(m) : mavzuOyinlari(m).some(x => x.id === o.id)));
   const fanN = new Map((r.fans || []).map(f => [f.id, f.n]));
   const fanlarR = [...new Set(mos.map(m => m.fan))];
-  let fan = fanlarR.includes(S.joriyFan) ? S.joriyFan : fanlarR[0];
+  let fan = fanlarR[0];
   const ruyxat = h('div.ruyxat');
   const chizM = () =>
     mount(

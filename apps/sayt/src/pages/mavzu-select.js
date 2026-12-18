@@ -31,7 +31,7 @@ export async function mavzuSavollari(set) {
 
 /** 16.12 (47 karta, 25A): bitta qidiruv maydoni «Mavzu yozing…» — fan o'zi aniqlanadi.
     Qaytaradi: { node, val() → set ('fan-t'), nom() → mavzu nomi, fan() → fan id, qoy(set) }. */
-export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit = 8, placeholder } = {}) {
+export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit = 8, placeholder, aralash } = {}) {
   let L = [];
   let tanlangan = null;
   const fanN = id => F.find(f => f.id === id)?.n || '';
@@ -49,8 +49,10 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit 
   const kichik = s => s.toLocaleLowerCase('uz').replace(/[‘’ʻʼ`']/g, "'");
   const izla = () => {
     const q = kichik(kiritma.value.trim());
-    const T = (q ? L.filter(x => kichik(x.nom + ' ' + fanN(x.fan)).includes(q)) : L).slice(0, limit);
-    ruyxat.replaceChildren(...(T.length ? T.map(x => h('li', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(x)) }, h('span', x.nom), h('small', soni ? (x.n ? x.n + ' savol' : '') : fanN(x.fan)))) : [h('li.mq__yoq', 'Topilmadi')]));
+    const T = (q && !(aralash && kiritma.value === aralash) ? L.filter(x => kichik(x.nom + ' ' + fanN(x.fan)).includes(q)) : L).slice(0, limit);
+    // 18.12 (O'yinlar karta 13): ro'yxat boshida «Aralash: butun fandan» — tanlansa val() bo'sh qaytadi
+    const ar = aralash ? [h('li.mq__aralash', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(null), (kiritma.value = aralash)) }, h('span', aralash), h('small', 'barcha mavzular'))] : [];
+    ruyxat.replaceChildren(...ar, ...(T.length ? T.map(x => h('li', { role: 'option', onpointerdown: e => (e.preventDefault(), qoy(x)) }, h('span', x.nom), h('small', soni ? (x.n ? x.n + ' savol' : '') : fanN(x.fan)))) : [h('li.mq__yoq', 'Topilmadi')]));
     ruyxat.hidden = false;
     kiritma.setAttribute('aria-expanded', 'true');
   };

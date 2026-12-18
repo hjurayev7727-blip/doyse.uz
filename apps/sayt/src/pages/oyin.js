@@ -62,7 +62,7 @@ export default async function oyin({ p, query }) {
   const son = Number(query.get('n')) >= 5 && Number(query.get('n')) <= 50 ? Math.round(Number(query.get('n'))) : 0;
   const aralashF = query.get('aralash') || '';
   if (aralashF && !setId) setId = [...MAV.keys()].find(k => k.startsWith(aralashF + '-') && MAV.get(k).tur.has('quiz')) || '';
-  if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
+  if (!setId) setId = [...MAV.keys()].find(k => k.startsWith('jh-')) || [...MAV.keys()][0] || '';
   const node = sozlash({ MAV, fanN, zanjir, setId, gid, son, aralashF: aralashF && setId.startsWith(aralashF + '-') ? aralashF : '' });
   // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
   // 15.12: mehmon avval sahifani ko'radi — o'zi boshlanmaydi
