@@ -725,3 +725,57 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   .ih__nur, .ih__yulduz i, .ih__belgi i, .ih__tugma, .ih-halqa__yoy { animation: none; }
   .ih__yulduz i { opacity: 0.6; }
 }
+
+/* ===== 18.12 (Sultan: «oddiy va quruq matn») — kunlik test bloki: yirtma kalendar, olov, hafta zanjiri ===== */
+.ky {
+  display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 22px;
+  padding: 22px 24px; border-radius: 26px; background: #fff; border: 2px solid #0f172a;
+  box-shadow: 6px 6px 0 #0f172a;
+}
+.ky__kal {
+  position: relative; display: grid; justify-items: center; width: 132px; padding: 0 0 12px; border-radius: 18px; overflow: hidden;
+  background: #fff; border: 2px solid #0f172a; transform: rotate(-3deg); box-shadow: 3px 4px 0 #ffc800;
+}
+.ky__kal-bosh { width: 100%; padding: 7px 0 6px; background: #d6283a; color: #fff; text-align: center; font: 800 11px var(--f-sarlavha); letter-spacing: 0.08em; text-transform: uppercase; }
+.ky__kal b { margin-top: 6px; font: 900 52px/1 var(--f-sarlavha); color: #0f172a; font-variant-numeric: tabular-nums; }
+.ky__kal small { font: 700 13px var(--f-sarlavha); color: #0f172a; opacity: 0.6; }
+.ky__olov { position: relative; display: grid; justify-items: center; width: 112px; }
+.ky__alanga { font-size: 64px; line-height: 1; filter: drop-shadow(0 6px 12px rgb(214 40 58 / 0.35)); transform-origin: 50% 90%; }
+.ky__olov--yonik .ky__alanga, .ky__olov--sonmoqda .ky__alanga { animation: ky-olov 1.6s ease-in-out infinite; }
+.ky__olov--sonmoqda .ky__alanga { filter: grayscale(0.5) drop-shadow(0 6px 12px rgb(15 23 42 / 0.2)); }
+.ky__olov--yoq .ky__alanga { filter: grayscale(1); opacity: 0.4; }
+@keyframes ky-olov { 50% { transform: scale(1.08) rotate(-3deg); } }
+.ky__olov b { position: absolute; top: 26px; font: 900 24px/1 var(--f-sarlavha); color: #fff; text-shadow: 0 2px 0 #d6283a, 0 0 6px #d6283a; }
+.ky__olov small { margin-top: 2px; font: 700 12px var(--f-sarlavha); color: #0f172a; opacity: 0.65; white-space: nowrap; }
+.ky__hafta { display: grid; gap: 16px; min-width: 0; }
+.ky__zanjir { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); margin: 0; padding: 0; list-style: none; }
+.ky__zanjir::before, .ky__zanjir::after { content: ''; position: absolute; top: 17px; left: 7%; height: 4px; border-radius: 4px; }
+.ky__zanjir::before { right: 7%; background: rgb(15 23 42 / 0.1); }
+.ky__zanjir::after { width: calc(86% * var(--t) / 100); background: #ffc800; }
+.ky__kun { position: relative; z-index: 1; display: grid; justify-items: center; gap: 6px; font: 700 12px var(--f-sarlavha); color: rgb(15 23 42 / 0.5); }
+.ky__munchoq { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 3px solid rgb(15 23 42 / 0.12); color: #0f172a; }
+.ky__kun--tayyor .ky__munchoq { background: #ffc800; border-color: #ffc800; }
+.ky__kun--tayyor { color: #0f172a; }
+.ky__kun--bugun .ky__munchoq { border-color: #0f172a; background: #0f172a; box-shadow: 0 0 0 0 rgb(255 200 0 / 0.7); animation: ky-bugun 1.8s ease-out infinite; }
+.ky__kun--bugun { color: #0f172a; }
+.ky__kun--otgan .ky__munchoq { border-color: rgb(214 40 58 / 0.35); background: rgb(214 40 58 / 0.06); }
+@keyframes ky-bugun { 70% { box-shadow: 0 0 0 10px rgb(255 200 0 / 0); } 100% { box-shadow: 0 0 0 0 rgb(255 200 0 / 0); } }
+.ky__tug { display: flex; gap: 10px; }
+.ky__boshla {
+  flex: 1; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; align-items: center; column-gap: 10px;
+  padding: 12px 18px; border-radius: 16px; background: #ffc800; color: #0f172a; text-decoration: none; font: 800 18px/1.1 var(--f-sarlavha);
+  box-shadow: 0 4px 0 #0f172a; transition: transform 0.15s, box-shadow 0.15s;
+}
+.ky__boshla small { grid-row: 2; font: 600 12px var(--f-matn, inherit); opacity: 0.75; }
+.ky__boshla svg { grid-column: 2; grid-row: 1 / 3; }
+.ky__boshla:active { transform: translateY(4px); box-shadow: 0 0 0 #0f172a; }
+.ky__diag { display: grid; place-items: center; flex: none; width: 58px; border-radius: 16px; background: #fff; border: 2px solid #0f172a; color: #0f172a; box-shadow: 0 4px 0 #0f172a; }
+.ky__diag:active { transform: translateY(4px); box-shadow: none; }
+@media (max-width: 599px) {
+  .ky { grid-template-columns: 1fr 1fr; gap: 16px; padding: 18px 16px; box-shadow: 4px 4px 0 #0f172a; }
+  .ky__kal, .ky__olov { justify-self: center; }
+  .ky__hafta { grid-column: 1 / -1; }
+  .ky__munchoq { width: 34px; height: 34px; }
+  .ky__zanjir::before, .ky__zanjir::after { top: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .ky__alanga, .ky__kun--bugun .ky__munchoq { animation: none !important; } }

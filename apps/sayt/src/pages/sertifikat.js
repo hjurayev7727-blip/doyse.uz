@@ -144,42 +144,40 @@ function imtihonHero({ best, kun }) {
   );
 }
 
-/** M14 tepasi: imtihongacha kun, hafta yo'li (seriya bo'yicha), bugungi qadam, taxminiy natija. */
+/** 18.12 (Sultan: «hali ham oddiy va quruq matn») — imtihongacha kun (yirtma kalendar), seriya olovi, hafta zanjiri, katta tugma. */
 function kunlikYol({ kun, zaif }) {
   const seriya = S.uy?.streak?.streak || 0;
   const dt = S.uy?.dt || {};
   const bugunTayyor = dt.n > 0 && dt.answered >= dt.n;
   const bugun = (new Date().getDay() + 6) % 7; // 0 = Dushanba
-  const kunlar = HAFTA.map((nom, i) => {
+  const holatlar = HAFTA.map((_, i) => {
     const farq = bugun - i;
-    const holat = i === bugun ? (bugunTayyor ? 'tayyor' : 'bugun') : farq > 0 && farq <= seriya - (bugunTayyor ? 1 : 0) ? 'tayyor' : farq > 0 ? 'otgan' : 'kelgusi';
-    return h('li.hafta__kun', { class: 'hafta__kun--' + holat, 'aria-label': `${nom}: ${{ tayyor: 'bajarildi', bugun: 'bugun', otgan: "o'tkazib yuborilgan", kelgusi: 'kelgusi' }[holat]}` }, h('span.hafta__nuqta', holat === 'tayyor' ? ikon('tasdiq', { o: 16 }) : ''), h('span', nom));
+    return i === bugun ? (bugunTayyor ? 'tayyor' : 'bugun') : farq > 0 && farq <= seriya - (bugunTayyor ? 1 : 0) ? 'tayyor' : farq > 0 ? 'otgan' : 'kelgusi';
   });
-  // Q19 (12.12): oq karta, 3 qism, rasmsiz; Q20: sana e'lon qilinmagan bo'lsa sanoq bloki ko'rinmaydi
-  const tayyorKun = kunlar.filter(k => k.classList.contains('hafta__kun--tayyor')).length;
+  const tayyorKun = holatlar.filter(x => x === 'tayyor').length;
+  // 17.12: maskot endi pet — seriya so'nayotgan bo'lsa pet uxlaydi, bajarilgan bo'lsa quvonadi
+  setTimeout(() => (bugunTayyor ? petKayfiyat('quvonch', 4000) : seriya > 0 ? petKayfiyat('uyqu', 30000) : null), 400);
+  const NOM = { tayyor: 'bajarildi', bugun: 'bugun', otgan: "o'tkazib yuborilgan", kelgusi: 'kelgusi' };
   return h(
-    'section.sert-yol.sert-yol--3',
-    { 'aria-label': 'Bugungi qadam' },
-    kun != null ? h('div.sert-yol__q', h('span.kichik', 'Imtihongacha'), h('span.sert-yol__kun', son(kun), h('small', ' kun'))) : null,
+    'section.ky',
+    { 'aria-label': 'Kunlik test', style: '--t:' + Math.round((Math.max(0, bugun) / 6) * 100) + '%' },
+    kun != null &&
+      h('div.ky__kal', { 'aria-label': 'Imtihongacha ' + kun + ' kun' }, h('span.ky__kal-bosh', 'Imtihongacha'), h('b', son(kun)), h('small', 'kun')),
     h(
-      'div.sert-yol__q.sert-yol__q--maskot',
-      // 17.12: maskot endi pet — seriya so'nayotgan bo'lsa pet uxlaydi, bajarilgan bo'lsa quvonadi
-      (setTimeout(() => (bugunTayyor ? petKayfiyat('quvonch', 4000) : seriya > 0 ? petKayfiyat('uyqu', 30000) : null), 400), null),
-      h('span.sert-olov', { class: seriya > 0 ? (bugunTayyor ? 'sert-olov--yonik' : 'sert-olov--sonmoqda') : '', title: 'Seriya: ' + seriya + ' kun', 'aria-label': 'Seriya: ' + seriya + ' kun' }, h('span.sert-olov__alanga', '🔥'), h('strong', son(seriya))),
-      // M8 (Sultan 13.12: «bo'sh joyni olib tashlash») — sarlavha yo'q, karta matn va tugmadan boshlanadi
-      h('p.sert-yol__qadam', bugunTayyor ? 'Ertaga yangi savollar.' : zaif ? `Kunlik test, keyin «${zaif.nom}»` : 'Kunlik testni ishlang'),
-      // 17.12 (Sultan kartasi): yolg'iz «Mashqlar → Diagnostika» bloki o'rniga shu kartada ikkinchi tugma
-      h(
-        'div.sert-yol__tugmalar',
-        tugma(bugunTayyor ? 'Yana mashq' : 'Boshlash', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/mashq/bugun', ikonka: 'strelka', kichik: true }),
-        tugma('Diagnostika', { tur: 'oq', href: '/mashq/diagnostika?bank=sert', ikonka: 'grafik', kichik: true }),
-      ),
+      'div.ky__olov',
+      { class: seriya > 0 ? (bugunTayyor ? 'ky__olov--yonik' : 'ky__olov--sonmoqda') : 'ky__olov--yoq', 'aria-label': 'Seriya: ' + seriya + ' kun' },
+      h('span.ky__alanga', { 'aria-hidden': 'true' }, '🔥'),
+      h('b', son(seriya)),
+      h('small', 'kun ketma-ket'),
     ),
     h(
-      'div.sert-yol__q',
-      // M9 (Sultan 13.12: «butunlay olib tashlash») — taxminiy natija ko'rsatilmaydi
-      h('ol.hafta', { 'aria-label': 'Bu hafta: ' + tayyorKun + '/7 kun' }, ...kunlar),
-      h('span.hafta__izoh', 'Bu hafta: ' + tayyorKun + '/7 kun'),
+      'div.ky__hafta',
+      h('ol.ky__zanjir', { 'aria-label': 'Bu hafta: ' + tayyorKun + '/7 kun' }, ...HAFTA.map((nom, i) => h('li', { class: 'ky__kun ky__kun--' + holatlar[i], 'aria-label': nom + ': ' + NOM[holatlar[i]] }, h('span.ky__munchoq', holatlar[i] === 'tayyor' ? ikon('tasdiq', { o: 16 }) : ''), h('span', nom)))),
+      h(
+        'div.ky__tug',
+        h('a.ky__boshla', { href: bugunTayyor && zaif ? '/sertifikat/qonun?id=' + encodeURIComponent(zaif.id) : '/mashq/bugun' }, bugunTayyor ? 'Yana mashq' : 'Kunlik test', h('small', bugunTayyor ? 'Bugungi bajarildi ✓' : '10 savol · 5 daqiqa'), ikon('strelka', { o: 20 })),
+        h('a.ky__diag', { href: '/mashq/diagnostika?bank=sert', 'aria-label': 'Diagnostika', title: 'Diagnostika' }, ikon('grafik', { o: 22 })),
+      ),
     ),
   );
 }
