@@ -228,8 +228,8 @@ export function foydalanuvchi() {
   el.coin.hidden = false;
   mount(
     el.coin,
-    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' }, onclick: coinVaraq }, tangaBelgi(20), h('strong', qisqaSon(S.tanga))),
-    h('a.coin__plus', { href: '/coin/olish', 'aria-label': 'Coin olish' }, ikon('plus', { o: 14 })),
+    h('a.coin__asos', { href: '/coin', 'aria-label': son(S.tanga) + ' coin — Doyse coin markazi', title: son(S.tanga) + ' coin', dataset: { coin: '' }, onclick: coinVaraq }, tangaBelgi(20), h('strong', qisqaSon(S.tanga)), h('span.coin__plus', { 'aria-hidden': 'true' }, ikon('plus', { o: 14 }))),
+    // 17.12 (Sultan karta 7/13): «+» alohida kichik tugma emas — butun coin bitta katta tugma
   );
   const tugma = h(
     'button.avatar.avatar--tugma',

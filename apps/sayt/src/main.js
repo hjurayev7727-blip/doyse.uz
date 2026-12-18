@@ -188,9 +188,17 @@ async function chiz(r) {
   } else if (!asosiy.firstChild || asosiy.dataset.yol !== r.path) mount(asosiy, h('div.sahifa', skelet('karta', 3)));
   asosiy.dataset.yol = r.path;
   try {
-    const [mod] = await Promise.all([yukla(), tayyorKut()]);
-    if (meniki !== navbat) return;
-    const natija = await mod.default({ p: r.p, query: r.query, path: r.path });
+    // 18.12 (karta 27): sahifa 1 soniyadan uzoq yuklansa — Doysecha yuguradi
+    const sekinT = setTimeout(() => meniki === navbat && dispatchEvent(new CustomEvent('dy:sekin', { detail: 1 })), 1000);
+    let mod, natija;
+    try {
+      [mod] = await Promise.all([yukla(), tayyorKut()]);
+      if (meniki !== navbat) return;
+      natija = await mod.default({ p: r.p, query: r.query, path: r.path });
+    } finally {
+      clearTimeout(sekinT);
+      if (meniki === navbat) dispatchEvent(new CustomEvent('dy:sekin', { detail: 0 }));
+    }
     if (meniki !== navbat) return;
     const { title, node, desc } = natija instanceof Node ? { node: natija } : natija;
     if (!r.y?.toliq) {
@@ -267,8 +275,8 @@ function startOch() {
 }
 
 async function ishga() {
-  const tema = localStorage.getItem('dy_tema');
-  if (tema === 'kun' || tema === 'tun') document.documentElement.dataset.tema = tema;
+  // 17.12 (Sultan karta): faqat yorug' ko'rinish — sayt ham, mini app ham telefon/Telegram tungi rejimida qorong'i bo'lmaydi
+  document.documentElement.dataset.tema = 'kun';
   await tgBoshlash();
   startOch();
   asosiy = qobiqYasash(document.getElementById('app'));

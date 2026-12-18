@@ -137,6 +137,15 @@ export const SHOP = [
   { id: 'dk_bolga', ic: '🔨', n: 'Sudya bolg‘achasi', d: 'maskot kiyimi', p: 180, cur: 't', cos: 'dk', r: 'n' },
   { id: 'dk_mantiya', ic: '🥋', n: 'Sudya mantiyasi', d: 'maskot kiyimi', p: 360, cur: 't', cos: 'dk', r: 'e' },
   { id: 'dk_toj', ic: '👑', n: 'Doysecha toji', d: 'maskot kiyimi', p: 2000, cur: 't', cos: 'dk', r: 'a', lim: 20 },
+  // 17.12 (Sultan karta 12): Do'kondagi «Doysecha» bo'limi — yana 8 kiyim (sayt ui/maskot.js da chiziladi)
+  { id: 'dk_babochka', ic: '🎀', n: 'Babochka', d: 'maskot kiyimi', p: 40, cur: 't', cos: 'dk', r: 'o' },
+  { id: 'dk_gul', ic: '🌸', n: 'Bahor guli', d: 'maskot kiyimi', p: 50, cur: 't', cos: 'dk', r: 'o' },
+  { id: 'dk_sharf', ic: '🧣', n: 'Qishki sharf', d: 'maskot kiyimi', p: 80, cur: 't', cos: 'dk', r: 'o' },
+  { id: 'dk_kepka', ic: '🧢', n: 'Talaba kepkasi', d: 'maskot kiyimi', p: 100, cur: 't', cos: 'dk', r: 'o' },
+  { id: 'dk_naushnik', ic: '🎧', n: 'Quloqchin', d: 'maskot kiyimi', p: 150, cur: 't', cos: 'dk', r: 'n' },
+  { id: 'dk_portfel', ic: '💼', n: 'Advokat portfeli', d: 'maskot kiyimi', p: 220, cur: 't', cos: 'dk', r: 'n' },
+  { id: 'dk_detektiv', ic: '🕵️', n: 'Detektiv shlyapasi', d: 'maskot kiyimi', p: 300, cur: 't', cos: 'dk', r: 'e' },
+  { id: 'dk_tarozi', ic: '⚖️', n: 'Adolat tarozisi', d: 'maskot kiyimi', p: 450, cur: 't', cos: 'dk', r: 'e' },
   {
     id: 'gb_konst',
     ic: '📜',

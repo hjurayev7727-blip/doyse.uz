@@ -11,6 +11,7 @@ import { tgUlash } from '../ui/ulashish.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, muallif } from '../ui/ishonch.js';
 import { duelChaqir } from '../ui/odamtanla.js';
+import { duelJuft } from '../ui/pet-xislat2.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
 const XATO = {
@@ -53,7 +54,7 @@ export default async function duel({ p }) {
         katta('Tasodifiy raqib', 'Bepul, hoziroq', 'olov', { href: '/mashq/duel', rasm: '/rasm/oyin/race.webp' }),
         katta('Do‘stni chaqirish', S.premium ? 'Ismini tanlang' : 'Premium', 'odamlar', { onclick: () => duelChaqir(), rasm: '/rasm/muqova/b-duel.webp' }),
       ),
-      kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
+      kutish.length ? blok('Kutilmoqda', {}, h('div.ruyxat', ...kutish.map(d => qator({ url: '/duel/' + d.id, nom: d.vs || 'Raqib kutilmoqda', izoh: d.vs ? HOLAT[d.st] : 'Havolani yuboring', vaqt: sana(d.ts), ikonka: 'soat' })))) : null,
       !L.length ? QADAM() : null,
       tugagan.length ? blok('Oxirgi duellar', {}, h('div.ruyxat', ...tugagan.map(d => qator({ url: '/duel/' + d.id, nom: d.vs ? 'Raqib: ' + d.vs : 'Duel', izoh: HOLAT[d.st], vaqt: sana(d.ts), ikonka: 'kubok' })))) : null,
     ),
@@ -80,10 +81,15 @@ async function jonli(id) {
   let kalit = '';
   let soatEl = null;
 
+  // 18.12 (karta 26): ikki Doysecha yuzma-yuz — to'g'ri javobda siznikisi sakraydi, raqibniki xafa; oxirida g'olib raqsga tushadi
+  const juft = duelJuft();
+  let raqibS = 0;
   const tablo = s => {
     const men = s[s.me] || {};
     const u = s[s.me === 'a' ? 'b' : 'a'];
-    return h('div.duel-tablo', h('div.duel-tablo__o', h('span', 'Siz'), h('strong', String(men.s ?? 0)), h('small', (men.n ?? 0) + '/10')), h('span.duel-tablo__vs', 'VS'), h('div.duel-tablo__o', h('span', u?.name || 'Raqib'), h('strong', u ? String(u.s) : '—'), h('small', u ? u.n + '/10' : 'kutilmoqda')));
+    if (u && (u.s || 0) > raqibS) juft.raqib();
+    raqibS = u?.s || 0;
+    return h('div.duel-tablo', h('div.duel-tablo__o', h('span', 'Siz'), h('strong', String(men.s ?? 0)), h('small', (men.n ?? 0) + '/10')), h('div.duel-tablo__vs', juft.el, h('span', 'VS')), h('div.duel-tablo__o', h('span', u?.name || 'Raqib'), h('strong', u ? String(u.s) : '—'), h('small', u ? u.n + '/10' : 'kutilmoqda')));
   };
 
   function chiz(s) {
@@ -160,6 +166,7 @@ async function jonli(id) {
     const r = await api('duel.ans', { stok: S.stok, id, i, v });
     kutish = false;
     javoblar[i] = { v, right: r.right || 0, c: r.c };
+    juft.javob(!!r.right);
     chiz(st);
   }
 
@@ -170,9 +177,11 @@ async function jonli(id) {
     const u = r[s.me === 'a' ? 'b' : 'a'] ?? 0;
     const g = r.win === s.me;
     const durang = !r.win;
+    juft.yakun(durang ? null : g ? 'men' : 'raqib');
     mount(
       ildiz,
       sarlavha({ yol, nom: 'Duel natijasi' }),
+      h('div.duel-yakun', juft.el),
       h(
         'section.karta.imt-ball',
         h('div.imt-ball__halqa', { style: { '--f': men * 10 } }, h('strong', men + ' : ' + u), h('span', 'to‘g‘ri javob')),

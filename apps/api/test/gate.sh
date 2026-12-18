@@ -21,6 +21,7 @@ run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run kanalpost.unit.mjs node test/kanalpost.unit.mjs   # Q35 (12.12): kanal postlari
 run eslatma.unit.mjs node --import ./test/_cfstub.mjs test/eslatma.unit.mjs   # S53 (13.12): vazifa muddati eslatmasi
 run baza.unit.mjs node --import ./test/_cfstub.mjs test/baza.unit.mjs   # 17.12: yangi savol bazasi (src/baza.mjs) — o'yinlar va Studiya
+run pet.unit.mjs node --import ./test/_cfstub.mjs test/pet.unit.mjs   # 17.12: Doysecha yashirin savol va taymer
 run savolbank.unit.mjs node --import ./test/_cfstub.mjs test/savolbank.unit.mjs   # S37 (12.12): savol banki avtotekshiruvi
 run raqam.unit.mjs node test/raqam.unit.mjs   # 15.12: savollarda son raqam bilan
 run bazajavob.unit.mjs node --import ./test/_cfstub.mjs test/bazajavob.unit.mjs   # 09.12 (DOY-0043): AI javob bermasa — bazadagi modda yoki savol

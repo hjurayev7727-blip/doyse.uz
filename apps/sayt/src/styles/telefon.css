@@ -450,10 +450,10 @@
 @media (max-width: 1023px) {
   .ishlar select.ish-guruh {
     -webkit-appearance: none; appearance: none;
-    width: auto; max-width: 100%; justify-self: start; height: 32px; min-height: 0;
-    padding: 0 30px 0 12px; border: 0; border-radius: 999px;
+    width: auto; max-width: 100%; justify-self: start; height: 28px; min-height: 0;
+    padding: 0 26px 0 10px; border: 0; border-radius: 999px;
     background: #fff4d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%23b07d00' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center;
-    color: #7a5600; font: 600 13px/32px inherit; font-family: inherit; box-shadow: none; cursor: pointer;
+    color: #7a5600; font: 600 12px/28px inherit; font-family: inherit; box-shadow: none; cursor: pointer;
   }
 }
 .sert-yol__tugmalar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -480,4 +480,12 @@
 @media (max-width: 1023px) {
   /* 17.12 karta: Studio ichki bo'limida faqat tepadagi «‹ Studio» — sahifadagi katta Studio boshi yo'q */
   body.ichkarida .st-ish > .bb { display: none; }
+}
+/* 17.12 (smoke «ustma-ust» topdi): Kutubxona kartasida «Nusxa» ▶ tugmasi ostida yashirin qolardi — 2-qatorga, matnli kichik tugma */
+@media (max-width: 1023px) {
+  .st-ish .ish__amal > .btn.btn--oq { grid-column: 3; grid-row: 2; width: auto; height: 32px; padding: 0 12px; border-radius: 999px; font-size: 13px; }
+  .st-ish .ish__amal > .btn.btn--oq::before { content: none; }
+  .st-ish .ish__amal > .btn.btn--oq > * { display: inline; }
+  .ishlar .ish-creator:has(~ .btn--oq) { grid-column: 1; }
+  .ishlar .ish-shk:has(~ .btn--oq) { grid-column: 2; }
 }

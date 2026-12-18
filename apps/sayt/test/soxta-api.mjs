@@ -53,6 +53,8 @@ const SHOP = [
   { id: 'nc_kok', n: 'Ko‘k ism', p: 120, r: 'n', ic: '🎨', cos: 'nc', cur: 't' },
   { id: 'un_bilimdon', n: '«Bilimdon» unvoni', p: 300, r: 'e', ic: '🏷️', cos: 'un', cur: 't' },
   { id: 'th_tun', n: 'Tungi mavzu', p: 80, r: 'o', ic: '🌙', cos: 'th', cur: 't' },
+  // 17.12: Doysecha kiyimlari (dk)
+  ...[['kozoynak', 90, 'o'], ['bolga', 180, 'n'], ['mantiya', 360, 'e'], ['toj', 2000, 'a'], ['babochka', 40, 'o'], ['gul', 50, 'o'], ['sharf', 80, 'o'], ['kepka', 100, 'o'], ['naushnik', 150, 'n'], ['portfel', 220, 'n'], ['detektiv', 300, 'e'], ['tarozi', 450, 'e']].map(([k, p, r]) => ({ id: 'dk_' + k, n: 'Doysecha: ' + k, p, r, ic: '📁', cos: 'dk', cur: 't' })),
 ];
 const AQ = [
   { id: 1, type: 'single', stem: 'Jinoyat tarkibining nechta elementi bor?', payload: { options: ['2', '3', '4', '5'] } },
@@ -162,14 +164,23 @@ const POST = {
   'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   // 17.12: SOXTA_ISM1=1 — ism-familiya hali tasdiqlanmagan (majburiy oyna); botdagi «Brauzerda davom etish» (#wo=) havolasi
-  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz' }),
+  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
   'web.fio': b => ((ISM1 = 0), { ok: 1, name: String(b.name || '') }),
   'web.login.start': () => ({ ok: 1, code: 'abcdefgh23', k: 'k'.repeat(24), num: 482193, bot: 'doyse_uz_bot' }),
   'web.login.poll': () => ({ ok: 1, wait: 1 }),
   'web.login.once': b => (/^[a-z0-9]{32}$/.test(String(b.t || '')) ? { ok: 1, token: 'w'.repeat(32), name: 'Sardor' } : { err: 'expired' }),
+  // 17.12: sayt ⇄ mini app sozlamalari (xotirada)
+  'web.pref': j => ((globalThis.PREF = { v: { ...(globalThis.PREF?.v || {}), ...j.v }, ts: Date.now() }), { ok: 1, ts: globalThis.PREF.ts }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
   'web.who': () => ({ ok: 1, name: 'Sardor Aliyev', creator: ROL === 'ustoz' || ROL === 'admin', staff: false, admin: ROL === 'admin', groups: [{ id: 'g1', n: 'A+ 3-guruh' }] }),
-  'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 }, shop: SHOP, fr: 'fr_oltin', ul: 'ul_raketa', own: ['nc_kok', 'fr_oltin', 'ul_raketa', 'ul_velosiped', 'ul_ot'], lk: { fr: 'fr_oltin' } }),
+  // 17.12: Doysecha pet o'yinlari (PET_MS — taymerni sinash uchun qisqa)
+  'pet.savol': () => ({ ok: 1, id: 'jh:m01:tn:0', q: 'Jinoyat qonuni orqaga qaytish kuchiga ega bo‘lishi mumkin, agar u qilmishning jinoiyligini bekor qilsa.', o: ['To‘g‘ri', 'Noto‘g‘ri'], fan: 'jh', mavzu: 'Jinoyat qonuni', coin: 1 }),
+  'pet.javob': b => ({ ok: 1, togri: Number(b.j) === 0, c: 0, e: 'JK 13-modda: qilmishning jinoiyligini bekor qiluvchi qonun orqaga qaytadi.', coin: Number(b.j) === 0 ? 1 : 0 }),
+  'pet.taymer': b => (b.amal === 'boshla' ? { ok: 1, ms: Number(process.env.PET_MS) || 25 * 60e3, coin: 5 } : b.amal === 'tugat' ? { ok: 1, coin: 5 } : { ok: 1 }),
+  'pet.tugilgan': b => ({ ok: 1, md: b.md || '' }),
+  'pet.sovga': () => ({ ok: 1, bugun: true, coin: 20 }),
+  'pet.ovqat': (() => { let n = 0; return () => (++n > 3 ? { err: 'toq' } : { ok: 1, coins: 250 - n * 5, qoldi: 3 - n }); })(),
+  'v33.home': () => ({ ok: 1, xp: 4820, coins: 315, streak: { streak: 12, today: 8 }, dt: { n: 20, answered: 8 }, shop: SHOP, fr: 'fr_oltin', ul: 'ul_raketa', own: ['nc_kok', 'fr_oltin', 'ul_raketa', 'ul_velosiped', 'ul_ot', 'dk_kepka', 'dk_babochka'], dk: 'dk_kepka', lk: { fr: 'fr_oltin' } }),
   'me.stats': () => ({ ok: 1, place: 87, gplace: 2, total: 1840, correct: 1422, best: 21, wk: 640, rank: { name: 'Kumush', next: { name: 'Oltin', at: 6000 } }, badges: [{ b: 'f', name: 'Birinchi qadam' }] }),
   // 12.12: Notes / GIPER / qonun o'yini (namunaviy — haqiqiy matn R2 va D1 da)
   'sert.note': b => (['konst', 'darslik-8-1-2', 'darslik-9-1'].includes(b.m) ? { ok: 1, html: '<h2>' + b.m + ' — konspekt (namuna)</h2><p>Haqiqiy konspekt R2 «notes/' + b.m + '.html» dan keladi.</p>' } : { ok: 1, locked: 1, html: '<h2>' + b.m + '</h2><p>Boshlanishi…</p>' }),

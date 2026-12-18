@@ -33,7 +33,7 @@ export async function tgBoshlash() {
 
 function temaQo() {
   if (!WA) return;
-  document.documentElement.dataset.tema = WA.colorScheme === 'dark' ? 'tun' : 'kun';
+  document.documentElement.dataset.tema = 'kun'; // 17.12 (Sultan): Telegram qorong'i bo'lsa ham mini app saytdek yorug'
   try {
     const fon = getComputedStyle(document.documentElement).getPropertyValue('--fon').trim();
     // 15.12 (Sultan): sarlavha brend rangida (sariq), fon — sahifa foni

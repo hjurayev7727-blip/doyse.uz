@@ -1,5 +1,6 @@
 // Sertifikat testi oldidan qisqa tanishtiruv (M7, N9). «Boshlash» — mavjud A+ test dvigateli, to'liq ekranda (K7, N4).
 import './imtihon.css';
+import { kunlikMaqsad } from '../core/maqsad.js';
 import { sertUy } from '../core/malumot.js';
 import { h, sana } from '../core/dom.js';
 import { api } from '../core/api.js';
@@ -9,7 +10,7 @@ import { xizmatSahifa } from '../ui/xizmat.js';
 import { SERT_XIZMAT } from './sertifikat.js';
 
 const MATN = {
-  kunlik: "Har kuni platforma siz uchun 10 ta savol tanlaydi: avval zaif qonunlaringizdan, keyin takrorlash uchun. Ketma-ket kunlar seriyangizni o'stiradi.",
+  kunlik: 'Har kuni 10 ta savol: avval zaif qonunlaringizdan, keyin takrorlash.',
   sinov: "Haqiqiy imtihon formatidagi variant: savollar soni, vaqt va baholash imtihondagidek. Yakunida ball, foiz va har savol bo'yicha izoh.",
   aqlli: "Xato qilgan savollaringiz qayta chiqadi — to'g'ri topguningizcha.",
   chempionat: "Har yakshanba umumiy musobaqa: bir xil savollar, bir xil vaqt. Eng yaxshi natijalarga coin va nishon beriladi.",
@@ -41,7 +42,8 @@ export default async function sertXizmat({ id }) {
       natija: natija != null ? natija + '%' : null,
       boshlash: { kunlik: '/mashq/bugun', aqlli: '/mashq/aqlli?bank=sert' }[id] || '/imtihon/' + id + location.search,
       bajarildi: id === 'kunlik' && S.uy?.dt?.n > 0 && S.uy.dt.answered >= S.uy.dt.n ? { izoh: S.uy.dt.answered + ' / ' + S.uy.dt.n + ' savol', korish: '/mashq/bugun' } : null,
-      qoshimcha: id === 'kunlik' || id === 'sinov' ? seriyaBlok(id, r) : null,
+      tepada: id === 'kunlik' ? seriyaBlok(id, r) : null,
+      qoshimcha: id === 'sinov' ? seriyaBlok(id, r) : null,
       // P60 (12.12): «Qanday ishlaydi» tepadagi tavsifni takrorlardi — olib tashlandi
       bloklar: [],
     }),
@@ -52,7 +54,7 @@ export default async function sertXizmat({ id }) {
 function seriyaBlok(id, r) {
   const seriya = S.uy?.streak?.streak ?? S.seriya ?? 0;
   const bugun = S.uy?.dt?.answered || 0;
-  const jami = S.uy?.dt?.n || 10;
+  const jami = kunlikMaqsad(); // 17.12 (karta 3/13): talabaning o'z kunlik maqsadi
   let kecha = null;
   try {
     const o = JSON.parse(localStorage.getItem('dy_dt_oxirgi') || 'null');

@@ -69,7 +69,9 @@ export function aiQism(odamga) {
     chizL();
     lenta.append(pufak('u', h('p.mur__yozmoqda', h('i'), h('i'), h('i'))));
     lenta.scrollTop = lenta.scrollHeight;
-    const r = await api('web.ai.ask', { token: S.token, q, h: tarix.slice(-8).map(x => ({ r: x.r, t: x.t })) });
+    dispatchEvent(new CustomEvent('dy:ai', { detail: { holat: 'boshla' } })); // 18.12 (karta 16): Doysecha ham o'ylaydi
+    const r = await api('web.ai.ask', { token: S.token, q, h: tarix.slice(-8).map(x => ({ r: x.r, t: x.t })) }).catch(() => ({ err: 'net' }));
+    dispatchEvent(new CustomEvent('dy:ai', { detail: { holat: r.err ? 'xato' : 'tayyor' } }));
     if (r.err) {
       tarix.pop();
       chizL();

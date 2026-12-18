@@ -40,6 +40,8 @@ export default async function fanSahifa({ p, query }) {
     }
     by.get(g.t).oyinlar.push(g);
     if (g.type === 'quiz') by.get(g.t).savol = g.n || 0;
+    // 17.12 (Sultan karta 2/13): ko'rsatiladigan son — bazadagi haqiqiy savollar (jami), viktorinadagi 10 ta emas
+    if (g.jami) by.get(g.t).jami = Math.max(by.get(g.t).jami || 0, g.jami);
   }
   const bolim = p.bolim || '';
   if (bolim === 'oyinlar' || bolim === 'mashq' || bolim === 'notes') {
@@ -124,7 +126,7 @@ function royxatKor(f, mavzular) {
         h(
           'div.mavzu__matn',
           h('h3.mavzu__nom', h('a.mavzu__havola', { href: mUrl(f, m), onclick: mOch(f, m) }, m.nom)),
-          h('span.kichik', [m.savol ? m.savol + ' ta savol' : null, foiz != null && foiz > 0 ? 'o‘zlashtirildi ' + foiz + '%' : 'hali boshlanmagan'].filter(Boolean).join(' · ')),
+          h('span.kichik', [m.savol ? (m.jami || m.savol) + ' ta savol' : null, foiz != null && foiz > 0 ? 'o‘zlashtirildi ' + foiz + '%' : 'hali boshlanmagan'].filter(Boolean).join(' · ')),
           foiz > 0 && h('span.mavzu__chiziq', h('i', { style: { width: foiz + '%' } })),
         ),
         mAmal(f, m),
@@ -149,7 +151,7 @@ function yolKor(f, mavzular) {
           'a.yol__nom',
           { href: mUrl(f, m), onclick: mOch(f, m) },
           m.nom,
-          h('small', holat === 'tayyor' ? 'O‘zlashtirildi' : foizlar[i] > 0 ? 'O‘zlashtirildi ' + foizlar[i] + '%' : m.savol ? m.savol + ' ta savol' : ''),
+          h('small', holat === 'tayyor' ? 'O‘zlashtirildi' : foizlar[i] > 0 ? 'O‘zlashtirildi ' + foizlar[i] + '%' : m.savol ? (m.jami || m.savol) + ' ta savol' : ''),
         ),
         mAmal(f, m),
       );
