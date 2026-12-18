@@ -6,13 +6,13 @@ import '../styles/chempionat.css';
 import { h, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { bor } from '../core/router.js';
-import { kirganmi } from '../core/sessiya.js';
+import { S, kirganmi } from '../core/sessiya.js';
 import { saytHavola } from '../core/havola.js';
 import { tashqiOch } from '../core/tg.js';
 import { bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { tgUlash, ulashishOch } from '../ui/ulashish.js';
-import { chSanoq, OY, kunNom, tojBelgi, bosHarf, soatMatn } from '../ui/chempion.js';
+import { chSanoq, OY, kunNom, tojBelgi, bosHarf, soatMatn, rasmUlash } from '../ui/chempion.js';
 
 const YOL = '/chempionat';
 const ball = x => String(Math.round(x * 10) / 10);
@@ -22,7 +22,7 @@ const sanaMatn = d => {
 };
 
 export default async function chempionat() {
-  const r = await api('contest.hall', {});
+  const r = await api('contest.hall', { token: S.token });
   const title = 'Yakshanba chempionati';
   if (r.err) return { title, node: h('div.sahifa', bosh({ ikonka: 'kubok', nom: 'Chempionat ochilmadi', matn: xatoMatni(r.err), amal: tugma('Qayta urinish', { onclick: () => bor(YOL, { qayta: true }) }) })) };
   const w = r.weeks?.[0];
@@ -32,8 +32,9 @@ export default async function chempionat() {
     desc: 'Har yakshanba 20:00 da Doyse chempionati: bir xil savollar, bir xil vaqt. Doyse chempioni va avvalgi g‘oliblar.',
     node: h(
       'div.sahifa.chm',
-      h('header.chm-nom', h('h1', title), ulashTugma('Yakshanba chempionati — Doyse', 'Yakshanba 20:00 da Doyse chempionatida bellashamiz! Kim chempion bo‘ladi?')),
+      h('header.chm-nom', h('h1', title), ulashTugma('Yakshanba chempionati — Doyse', 'Yakshanba 20:00 da Doyse chempionati: A+ sertifikat formatida 45 savol, 90 daqiqa. Kim chempion bo‘ladi?')),
       r.st === 'open' ? jonli(r) : sanoq(r),
+      r.my ? menNatija(r) : null,
       r.champ ? chempion(r.champ) : null,
       asosiy ? shohsupa(w, asosiy) : null,
       r.weeks?.length > 1 ? arxiv(r.weeks.slice(1)) : null,
@@ -55,11 +56,11 @@ function sanoq(r) {
     { class: bugun ? 'chm-keyingi--bugun' : '' },
     h('div.chm-keyingi__ust', h('span.chm-teg', ikon('kalendar', { o: 14 }), bugun ? 'Bugun' : 'Keyingi chempionat'), h('strong.chm-keyingi__sana', kunNom(r.open) + ', ' + sanaMatn(new Date(r.open + 5 * 3600e3).toISOString().slice(0, 10)), h('b', vaqt))),
     chSanoq(r, { katta: true, tugadi: () => bor(YOL, { qayta: true }) }),
-    h('ul.chm-qoida', h('li', ikon('tasdiq', { o: 16 }), r.n + ' savol'), h('li', ikon('soat', { o: 16 }), r.min + ' daqiqa'), h('li', ikon('tanga', { o: 16 }), 'G‘oliblarga coin')),
+    h('ul.chm-qoida', h('li', ikon('sertifikat', { o: 16 }), 'Sertifikat formati'), h('li', ikon('tasdiq', { o: 16 }), r.n + ' savol'), h('li', ikon('soat', { o: 16 }), r.min + ' daqiqa'), h('li', ikon('kubok', { o: 16 }), 'Bitta urinish'), h('li', ikon('tanga', { o: 16 }), 'TOP-3 ga coin')),
     h(
       'div.chm-keyingi__amal',
       kirganmi() ? null : tugma('Kirish va qatnashish', { href: '/kirish', ikonka: 'telegram' }),
-      h('button.btn.btn--oq.chm-chaqir', { type: 'button', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), 'Yakshanba ' + vaqt + ' da Doyse chempionatida bellashamiz! Kim chempion bo‘ladi?')) }, ikon('odamlar', { o: 18 }), 'Do‘stlarni chaqirish'),
+      h('button.btn.btn--oq.chm-chaqir', { type: 'button', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), 'Yakshanba ' + vaqt + ' da Doyse chempionatida bellashamiz! A+ sertifikat formati, 45 savol. Kim chempion bo‘ladi?')) }, ikon('odamlar', { o: 18 }), 'Do‘stlarni chaqirish'),
     ),
   );
 }
@@ -72,7 +73,20 @@ function jonli(r) {
     h('h2', 'Chempionat ketmoqda!'),
     h('p.chm-jonli__son', h('b', son(r.cnt || 0)), ' kishi bellashmoqda'),
     h('div.chm-jonli__tugash', h('span', 'Tugashiga'), chSanoq({ ...r, open: r.close }, { tugadi: () => bor(YOL, { qayta: true }) })),
-    h('a.chm-jonli__tug', { href: kirganmi() ? '/musobaqa' : '/kirish' }, 'Qatnashish', ikon('strelka', { o: 20 })),
+    h('a.chm-jonli__tug', { href: kirganmi() ? '/imtihon/chempionat' : '/kirish' }, 'Qatnashish', ikon('strelka', { o: 20 })),
+  );
+}
+
+/* ---- o'z natijam: o'rin va rasmli ulashish ---- */
+function menNatija(r) {
+  const m = r.my;
+  const kun = m.k === 'chemp2911' ? '2026-11-29' : m.k.slice(5, 9) + '-' + m.k.slice(9, 11) + '-' + m.k.slice(11, 13);
+  const matn = 'Doyse yakshanba chempionatida ' + (m.orin ? m.orin + '-o‘rin, ' : '') + m.togri + ' / ' + m.jami + ' ball! Sen-chi? Keyingi yakshanba 20:00 da.';
+  return h(
+    'section.chm-men',
+    h('div.chm-men__o', m.orin ? h('b', String(m.orin)) : ikon('soat', { o: 28 }), h('small', m.orin ? 'o‘rin' : 'kutilmoqda')),
+    h('div.chm-men__m', h('small', 'Sizning natijangiz · ' + sanaMatn(kun)), h('strong', m.togri + ' / ' + m.jami + ' ball')),
+    m.orin ? h('button.chm-men__ul', { type: 'button', onclick: () => rasmUlash({ tur: 'men', ism: S.ism || 'Men', ball: m.togri + ' / ' + m.jami, sana: sanaMatn(kun), orin: m.orin }, matn) }, ikon('ulash', { o: 18 }), 'Ulashish') : null,
   );
 }
 
@@ -87,7 +101,7 @@ function chempion(c) {
     h('div.chm-champ__avatar', tojBelgi(), h('span', bosHarf(c.name))),
     h('strong.chm-champ__ism', c.name),
     h('div.chm-champ__stat', h('span', h('b', ball(c.score)), ' / ' + c.n + ' ball'), h('span', sanaMatn(c.d)), h('span', son(c.k) + ' ishtirokchi')),
-    h('button.chm-champ__ulash', { type: 'button', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), matn)) }, ikon('telegram', { o: 18 }), 'Chempionni ulashish'),
+    h('div.chm-champ__amal', h('button.chm-champ__ulash', { type: 'button', onclick: () => rasmUlash({ tur: 'chempion', ism: c.name, ball: ball(c.score) + ' / ' + c.n, sana: sanaMatn(c.d), k: c.k }, matn) }, ikon('ulash', { o: 18 }), 'Rasm bilan ulashish'), h('button.chm-champ__tg', { type: 'button', 'aria-label': 'Telegramda yuborish', onclick: () => tashqiOch(tgUlash(saytHavola(YOL), matn)) }, ikon('telegram', { o: 18 }))),
   );
 }
 

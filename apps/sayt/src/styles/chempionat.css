@@ -283,11 +283,26 @@
   font-weight: 800;
   color: #ffe27a;
 }
+.chm-champ__amal {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.chm-champ__tg {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  cursor: pointer;
+}
 .chm-champ__ulash {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-top: 6px;
   padding: 12px 20px;
   border: 0;
   border-radius: 999px;
@@ -614,4 +629,59 @@
   .chm-live i {
     animation: none;
   }
+}
+
+/* o'z natijam */
+.chm-men {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: #fff8e1;
+  border: 2px solid #ffe08a;
+}
+.chm-men__o {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: #1a1712;
+  color: var(--sariq);
+}
+.chm-men__o b {
+  font: 800 28px/1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-men__o small {
+  margin-top: -8px;
+  color: rgba(255, 255, 255, 0.7);
+  font: 600 11px/1 Inter Variable, Inter, sans-serif;
+}
+.chm-men__m {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+.chm-men__m small {
+  color: var(--matn-2);
+  font: 600 13px/1.2 Inter Variable, Inter, sans-serif;
+}
+.chm-men__m strong {
+  font: 800 22px/1.1 Montserrat Variable, Montserrat, sans-serif;
+}
+.chm-men__ul {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sariq);
+  color: #1a1712;
+  font: 700 14px/1 Inter Variable, Inter, sans-serif;
+  cursor: pointer;
 }

@@ -42,6 +42,8 @@ import { freeUse } from './modes.mjs';
 import { getQZ } from './learn.mjs';
 import { seenOrder, seenAdd } from './gameq.mjs';
 import { ARENAS, ARENA, arenaOfGr, arenaOfW } from './arena.mjs'; // v30: Duel va Musobaqa arena fanlarida ham (o'z banki, 4 variantli savollar)
+import { chHafta, chTarix, chempMukofot, chempEloni, CH_SERT } from './chemp-hafta.mjs';
+import { webWho } from './sayt.mjs'; // 18.12: haftalik sertifikat chempionati
 import { contestCoins, ctNew, CT_MINSC, noCoinAct, coinSpend, giveCoins, coinLog, coinBanned } from './v33.mjs'; // musobaqa sovrini — coin (18.10 dan faqat coin)
 import { CH } from './chemp_data.mjs'; // 29.11 chempionati savollari (DOY-0038)
 
@@ -660,43 +662,59 @@ export const PUBLIC_HUB = {
     }
     return out;
   },
-  // 18.12 (Sultan 5-punkt): /chempionat sahifasi va bosh sahifa — joriy/keyingi chempionat, «Doyse chempioni»
-  // (eng oxirgi yopilgan yakshanbaning asosiy reytingi 1-o'rni; keyingisi aniqlanguncha turadi) va o'tgan haftalar TOP-10.
+  // 18.12 (Sultan 5-punkt): /chempionat sahifasi va bosh sahifa. 18.12 17:06 Sultan: chempionat — har yakshanba 20:00, 90 daqiqa,
+  // A+ sertifikat formatida (chemp-hafta.mjs). «Doyse chempioni» — eng oxirgi yopilgan chempionat 1-o'rni (keyingisi aniqlanguncha).
+  // Arxivda yangi sertifikat chempionatlari va eski haftalik fanlar musobaqalari (cres) birga, 16 hafta.
   async 'contest.hall'(S, b) {
     const t = tNow(S, b),
-      cur = contestId(t),
-      w0 = contestWin(cur),
-      st = t < w0.open ? 'soon' : t <= w0.close ? 'open' : 'closed',
-      nx = st === 'closed' ? contestId(t + 7 * DAY) : cur,
-      win = contestWin(nx);
-    const out = { ok: 1, now: t, st: nx === cur ? st : 'soon', cid: nx, open: win.open, close: win.close, min: ctMin(nx), n: 20 };
-    if (out.st === 'open') {
-      const c = await S.db.prepare('SELECT COUNT(*) AS n FROM cres WHERE cid >= ? AND cid < ?').bind(nx, nx + '~').first();
+      H = chHafta(t),
+      st = t < H.open ? 'soon' : 'open';
+    const out = { ok: 1, now: t, st, cid: H.k, open: H.open, close: H.close, min: CH_SERT.min, n: CH_SERT.y1 + CH_SERT.y2 + CH_SERT.o, fmt: 'sert' };
+    if (st === 'open') {
+      const c = await S.db.prepare('SELECT COUNT(*) AS n FROM sert_urinish WHERE qonun = ?').bind(H.k).first();
       out.cnt = c?.n || 0;
-    }
-    const from = 'c' + dayTK(t - 16 * 7 * DAY),
+    } else if (!b.tt) await chempMukofot(S, t).catch(e => console.error('chpz', e?.stack || e));
+    const from = dayTK(t - 16 * 7 * DAY),
       { results } = await S.db
         .prepare(
           'SELECT cid, name, gr, score, ms, rk, k FROM (SELECT cid, name, gr, score, ms, ROW_NUMBER() OVER (PARTITION BY cid ORDER BY score DESC, ms ASC) AS rk, COUNT(*) OVER (PARTITION BY cid) AS k FROM cres WHERE done = 1 AND cid >= ?) WHERE rk <= 10 ORDER BY cid DESC, rk',
         )
-        .bind(from)
+        .bind('c' + from)
         .all();
-    const by = new Map();
+    const by = new Map(),
+      hafta = d => (by.has(d) || by.set(d, new Map()), by.get(d));
+    for (const x of await chTarix(S, from, st === 'open' ? H.k : null)) hafta(x.kun).set(x.cid, x); // sertifikat chempionati — hafta boshida
     for (const r of results || []) {
-      if (out.st === 'open' && r.cid.startsWith(nx)) continue; // jonli reyting yopilgunga qadar ko'rinmaydi
       const d = r.cid.slice(1, 11),
-        fan = r.cid.slice(12) || 'jh';
-      if (!by.has(d)) by.set(d, new Map());
-      const W = by.get(d);
+        fan = r.cid.slice(12) || 'jh',
+        W = hafta(d);
       if (!W.has(r.cid))
         W.set(r.cid, { cid: r.cid, fan, nom: fan === 'jh' ? 'Jinoyat huquqi' : ARENA[fan]?.n || fan.toUpperCase(), k: r.k, n: chList(r.cid)?.length || 20, top: [] });
       W.get(r.cid).top.push({ name: r.name || 'Talaba', gr: r.gr || '', score: Math.round(r.score * 10) / 10, ms: r.ms });
     }
-    out.weeks = [...by.entries()].map(([d, W]) => ({ d, open: contestWin('c' + d).open, list: [...W.values()].sort((a, c) => (a.fan === 'jh' ? -1 : c.fan === 'jh' ? 1 : c.k - a.k)) }));
+    const ustun = x => (x.fan === 'sert' ? 2 : x.fan === 'jh' ? 1 : 0);
+    out.weeks = [...by.entries()]
+      .sort((a, c) => (a[0] < c[0] ? 1 : -1))
+      .map(([d, W]) => ({ d, open: contestWin('c' + d).open, list: [...W.values()].map(({ kun, ...x }) => x).sort((a, c) => ustun(c) - ustun(a) || c.k - a.k) }));
     const w = out.weeks[0];
     if (w) {
-      const m = w.list.find(x => x.fan === 'jh') || w.list[0];
+      const m = w.list[0];
       out.champ = { ...m.top[0], n: m.n, k: m.k, d: w.d, fan: m.fan, nom: m.nom };
+    }
+    // o'z natijasi (ulashish kartochkasi uchun): eng oxirgi tugatgan sertifikat chempionati va o'rni
+    const me = b.token || b.stok ? await webWho(S, b).catch(() => null) : null;
+    if (me?.tg) {
+      const u = await S.db
+        .prepare("SELECT qonun, togri, jami, tugadi - ts AS ms FROM sert_urinish WHERE tg = ? AND qonun LIKE 'chemp%' AND tugadi IS NOT NULL ORDER BY ts DESC LIMIT 1")
+        .bind(me.tg)
+        .first();
+      if (u && !(st === 'open' && u.qonun === H.k)) {
+        const o = await S.db
+          .prepare('SELECT COUNT(*) AS n FROM sert_urinish WHERE qonun = ? AND tugadi IS NOT NULL AND (togri > ? OR (togri = ? AND tugadi - ts < ?))')
+          .bind(u.qonun, u.togri, u.togri, u.ms)
+          .first();
+        out.my = { k: u.qonun, togri: u.togri, jami: u.jami, orin: (o?.n || 0) + 1 };
+      } else if (u) out.my = { k: u.qonun, togri: u.togri, jami: u.jami, kutish: 1 };
     }
     return out;
   },
@@ -1155,6 +1173,17 @@ export async function contestNudge(S, t = now()) {
 }
 
 export async function contestHourly(S, force = null) {
+  // 18.12 (Sultan): 20.12 dan yakshanba chempionati — A+ sertifikat formatida (chemp-hafta.mjs); eski fanlar musobaqasi e'lonlari to'xtaydi
+  if (!force && now() >= Date.parse('2026-12-19T00:00:00Z')) {
+    const out = {};
+    try {
+      out.el = await chempEloni(S);
+      out.pz = await chempMukofot(S);
+    } catch (e) {
+      console.error('chemp', e?.stack || e);
+    }
+    return out;
+  }
   const env = S.env || {},
     t = now(),
     h = force?.h ?? tkHour(t),

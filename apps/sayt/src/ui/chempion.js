@@ -71,7 +71,7 @@ export function chempionLenta() {
       const c = r.champ;
       if (r.st === 'open') {
         a.classList.add('chm-uy--jonli');
-        a.href = '/musobaqa';
+        a.href = '/imtihon/chempionat';
         a.replaceChildren(
           h('span.chm-uy__m', h('span.chm-live', h('i'), 'JONLI · CHEMPIONAT'), h('strong', (r.cnt || 0) + ' kishi bellashmoqda')),
           h('span.chm-uy__tug', 'Qatnashish', ikon('strelka', { o: 16 })),
@@ -89,4 +89,125 @@ export function chempionLenta() {
     })
     .catch(() => a.remove());
   return a;
+}
+
+/** 18.12 (Sultan karta: «Havola + rasm kartochka»): chempion yoki o'z natijasi uchun 1080×1350 rasm (story/post).
+    Telefonda — tizim «Ulashish» oynasi (Telegram, Instagram…), bo'lmasa rasm yuklab olinadi va Telegram havolasi ochiladi. */
+export async function rasmUlash(d, matn) {
+  const W = 1080,
+    H = 1350,
+    c = document.createElement('canvas');
+  c.width = W;
+  c.height = H;
+  const x = c.getContext('2d');
+  await document.fonts?.ready;
+  const shr = (w, s) => `${w} ${s}px "Montserrat Variable", Montserrat, sans-serif`;
+  // fon: to'q, markazdan oltin nur
+  const g = x.createRadialGradient(W / 2, 380, 40, W / 2, 520, 900);
+  g.addColorStop(0, '#4a3a10');
+  g.addColorStop(0.55, '#1a160d');
+  g.addColorStop(1, '#0c0a06');
+  x.fillStyle = g;
+  x.fillRect(0, 0, W, H);
+  x.save();
+  x.translate(W / 2, 470);
+  for (let i = 0; i < 18; i++) {
+    x.rotate((Math.PI * 2) / 18);
+    x.fillStyle = i % 2 ? 'rgba(255,200,0,0.07)' : 'rgba(255,200,0,0.13)';
+    x.beginPath();
+    x.moveTo(0, 0);
+    x.lineTo(-70, -900);
+    x.lineTo(70, -900);
+    x.closePath();
+    x.fill();
+  }
+  x.restore();
+  x.textAlign = 'center';
+  // yuqori yozuv
+  x.fillStyle = '#ffc800';
+  x.font = shr(800, 40);
+  x.fillText(d.tur === 'chempion' ? 'DOYSE CHEMPIONI' : 'YAKSHANBA CHEMPIONATI', W / 2, 140);
+  x.fillStyle = 'rgba(255,255,255,0.7)';
+  x.font = shr(600, 32);
+  x.fillText(d.sana + ' · A+ sertifikat formati', W / 2, 196);
+  // medal / doira
+  const R = 170;
+  const mg = x.createLinearGradient(W / 2 - R, 300, W / 2 + R, 640);
+  mg.addColorStop(0, '#ffe27a');
+  mg.addColorStop(1, '#e69500');
+  x.shadowColor = 'rgba(255,200,0,0.6)';
+  x.shadowBlur = 80;
+  x.fillStyle = mg;
+  x.beginPath();
+  x.arc(W / 2, 500, R, 0, Math.PI * 2);
+  x.fill();
+  x.shadowBlur = 0;
+  x.fillStyle = '#1a1712';
+  if (d.tur === 'chempion' || d.orin === 1) {
+    x.font = shr(800, 120);
+    x.fillText(bosHarf(d.ism), W / 2, 545);
+    // toj
+    x.save();
+    x.translate(W / 2, 300);
+    x.rotate(-0.12);
+    x.fillStyle = '#ffc800';
+    x.strokeStyle = '#8a5a00';
+    x.lineWidth = 6;
+    x.beginPath();
+    x.moveTo(-110, 40);
+    x.lineTo(-130, -70);
+    x.lineTo(-55, -10);
+    x.lineTo(0, -95);
+    x.lineTo(55, -10);
+    x.lineTo(130, -70);
+    x.lineTo(110, 40);
+    x.closePath();
+    x.fill();
+    x.stroke();
+    x.fillStyle = '#d6283a';
+    x.beginPath();
+    x.arc(0, 0, 14, 0, Math.PI * 2);
+    x.fill();
+    x.restore();
+  } else {
+    x.font = shr(800, 150);
+    x.fillText(String(d.orin), W / 2, 545);
+    x.font = shr(700, 40);
+    x.fillText('o‘rin', W / 2, 600);
+  }
+  // ism va ball
+  x.fillStyle = '#ffe27a';
+  let s = 84;
+  x.font = shr(800, s);
+  while (x.measureText(d.ism).width > W - 120 && s > 40) x.font = shr(800, (s -= 4));
+  x.fillText(d.ism, W / 2, 800);
+  x.fillStyle = '#fff';
+  x.font = shr(800, 110);
+  x.fillText(d.ball, W / 2, 940);
+  x.fillStyle = 'rgba(255,255,255,0.7)';
+  x.font = shr(600, 36);
+  x.fillText(d.k ? d.k + ' ishtirokchi orasida 1-o‘rin' : 'ball', W / 2, 1000);
+  // pastki chaqiruv
+  x.fillStyle = '#ffc800';
+  x.beginPath();
+  x.roundRect(140, 1110, W - 280, 110, 55);
+  x.fill();
+  x.fillStyle = '#1a1712';
+  x.font = shr(800, 40);
+  x.fillText('Har yakshanba 20:00 · doyse.uz', W / 2, 1180);
+  const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+  const fayl = new File([blob], 'doyse-chempionat.png', { type: 'image/png' });
+  const url = 'https://doyse.uz/chempionat';
+  if (navigator.canShare?.({ files: [fayl] })) {
+    try {
+      return await navigator.share({ files: [fayl], text: matn + ' ' + url });
+    } catch (e) {
+      if (e?.name === 'AbortError') return;
+    }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'doyse-chempionat.png';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
