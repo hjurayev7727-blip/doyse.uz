@@ -43,7 +43,7 @@ function oyinKarta(o) {
 }
 
 
-const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', duel: '/duel', kazus: '/kazus', musobaqa: '/chempionat', chempionat: '/chempionat' };
+const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika?bank=sert', kun: '/mashq/bugun', imtihon: '/imtihon/fan', duel: '/duel', kazus: '/kazus', musobaqa: '/chempionat', chempionat: '/chempionat' };
 
 export default async function oyinlar({ p = {} }) {
   if (p.id) return oyinXizmat(p.id);

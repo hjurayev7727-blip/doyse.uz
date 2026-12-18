@@ -136,8 +136,10 @@ async function variantlar() {
       sarlavha({ yol: [{ nom: 'Sertifikat', url: '/sertifikat' }], nom: 'Imtihon formati' }),
       h(
         'header.iv-bosh',
-        h('div.iv-bosh__chip', h('span', h('b', String(n)), ' savol'), h('span', h('b', String(daq)), ' daqiqa'), h('span', h('b', ishlangan + '/' + jami), ' ishlandi')),
-        h('div.iv-bosh__amal', keyingi ? tugma(keyingi + '-variantni boshlash', { href: url(keyingi), ikonka: 'strelka' }) : null, tugma('Tasodifiy variant', { href: kirganmi() ? '/imtihon/sinov' : kirishUrl('/imtihon/sinov'), tur: 'oq' })),
+        // 19.12 (Sultan): karta tartibli — 3 ta teng ustun (raqam + yozuv), progress chizig'i, ikki teng tugma
+        h('div.iv-bosh__stat', h('div', h('b', String(n)), h('small', 'savol')), h('div', h('b', String(daq)), h('small', 'daqiqa')), h('div', h('b', ishlangan + '/' + jami), h('small', 'ishlandi'))),
+        h('div.iv-bosh__chiziq', { 'aria-hidden': 'true' }, h('i', { style: 'width:' + Math.round((ishlangan / jami) * 100) + '%' })),
+        h('div.iv-bosh__amal', keyingi ? tugma(keyingi + '-variant', { href: url(keyingi), ikonka: 'strelka' }) : null, tugma('Tasodifiy', { href: kirganmi() ? '/imtihon/sinov' : kirishUrl('/imtihon/sinov'), tur: 'oq' })),
       ),
       h('nav.iv-ruyxat', { 'aria-label': 'Variantlar' }, ...Array.from({ length: jami }, (_, k) => qator_(k + 1))),
       !kirganmi() && kirishKerak('Variantlarni ishlash va natijani saqlash'),

@@ -7,7 +7,7 @@ export const KATALOG = [
       ['Sinov imtihoni', '/sertifikat/sinov', 'vazifa'],
       ['Xatolar ustida ishlash', '/sertifikat/aqlli', 'xato'],
       ['Qonunlar bo‘yicha testlar', '/sertifikat/qonunlar', 'tarozi'],
-      ['Diagnostika', '/oyinlar/diagnostika', 'grafik'],
+      ['Diagnostika', '/mashq/diagnostika?bank=sert', 'grafik'],
       ['Natijalarim', '/kabinet/natijalar?t=sertifikat', 'grafik'],
     ],
   },
