@@ -3,6 +3,7 @@ import '../styles/imkon.css';
 import { h } from '../core/dom.js';
 import { ikon } from './ikon.js';
 import { sekSarlavha } from './komponent.js';
+import { aiPlitka } from './ai-ustoz.js';
 
 export const FAN_IMKON = [
   { url: '/chat/ai', nom: 'AI ustoz', ai: true, keng: true },
@@ -31,7 +32,9 @@ export const SERT_IMKON = [
   { url: '/sertifikat#s-d', nom: 'Darslik testlari', rasm: 'kampus/auditoriya' },
 ];
 
+// 18.12 (Sultan 9-punkt): AI ustoz plitkasi — jonli shar + o'zi yozilayotgan savol (ui/ai-ustoz.js)
 const imkon = m =>
+  m.ai ? aiPlitka({ href: m.url, cls: m.keng ? '.fm__k--keng' : '' }) :
   h(
     'a.fm__k',
     { href: m.url, class: (m.keng ? 'fm__k--keng ' : '') + (m.ai ? 'fm__k--ai' : '') },

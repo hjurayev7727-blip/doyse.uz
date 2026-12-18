@@ -16,6 +16,8 @@ import { KUYLAR, qoshiqlarYukla } from '../core/ovoz.js';
 import { mavzuQidiruv, mavzuSavollari } from './mavzu-select.js';
 import { ishlarim } from './studiya-ish.js';
 import { belgilar } from './toplam.js';
+import { yozibAlmash } from '../ui/yozib.js';
+import './studiya-sehr.css';
 
 const TURLAR = [
   { id: 'dars', nom: 'Dars', tavsif: '3 qadam: mavzu, savollar, o‘yin uslubi', rasm: '/rasm/oyin/byuro.webp' },
@@ -55,7 +57,7 @@ export default async function studiya({ query }) {
   const r = await fanlar().catch(() => ({ fans: [] }));
   const F = (r.fans || []).filter(f => f.st !== 'soon');
 
-  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'), query?.get('fan'));
+  const ichi = tab === 'mening' ? mening() : tab === 'kutubxona' ? kutubxona(F) : tab === 'natijalar' ? natijalar() : yaratish(F, query?.get('tur'), query?.get('format'), query?.get('fan'), { set: query?.get('set') || '', mavzu: query?.get('mavzu') || '' });
 
   const node = h(
     'div.sahifa.st-ish',
@@ -78,18 +80,14 @@ export default async function studiya({ query }) {
   return { title: 'Studio', desc: "Uch qadamda dars yaratish, tayyor qoliplar, jonli o'yin va jonli ma'ruza. Bepul limit bilan hamma uchun.", node };
 }
 
-function yaratish(F, tanlangan, format, fanId) {
+function yaratish(F, tanlangan, format, fanId, boshMavzu = {}) {
   const tur = TURLAR.some(t => t.id === tanlangan) ? tanlangan : format || fanId ? 'dars' : null;
   // 16.12 (Sultan, 47 karta 22A): tur chiplari yo'q — hammasi «Dars»; Kazus, Ma'ruza katalogda «Dars qismlari»
-  if (tur) return [yangiDars(F, format, fanId), !kirganmi() && kirishKerak('Yaratish')];
+  if (tur) return [yangiDars(F, format, fanId, boshMavzu), !kirganmi() && kirishKerak('Yaratish')];
   // 16.12 (Sultan, 47 karta 5A, 10A, 15A, 17A-20A): bosh ekran — «+ Yangi dars» va bitta «Ishlarim» (oxirgi 4 ta + Barchasi).
   // Qoliplar Yaratish ichida; AI savol, Uyga vazifa, Takliflar havolalari yo'q (Yaratish, Natijalar va Kutubxona ichida).
   return [
-    h(
-      'section.st-hero',
-      h('div.st-hero__matn', h('h2', 'Yangi dars'), h('p', 'Mavzuni yozing, o‘yinlarni tanlang — dars tayyor.')),
-      h('a.btn.btn--sariq.st-hero__tugma', { href: kir('/studiya?tur=dars') }, ikon('plus', { o: 22 }), h('span', 'Yangi dars')),
-    ),
+    sehrliSahna(F),
     // 17.12 (telefon 42A): Kutubxona va Natijalar — «Yangi dars» ostida 2 tugma (faqat telefonda)
     h(
       'nav.st-tez',
@@ -100,6 +98,58 @@ function yaratish(F, tanlangan, format, fanId) {
     kirganmi() && h('section', sekSarlavha('Ishlarim', { id: 'st-men', barchasi: '/studiya?tab=mening' }), ishlarim({ son: 4, bosh: true })),
     !kirganmi() && kirishKerak('Yaratish'),
   ];
+}
+
+/* 18.12 (Sultan 10-punkt): «Studio oddiy boshlanmasin — u mo'jiza yaratadi». To'q ko'k sahna, suzuvchi o'yin kartalari,
+   mavzu shu yerning o'zida yoziladi (bazadan tanlansa — darhol o'sha mavzu bilan Yangi dars ochiladi). Faqat brend ranglari. */
+const SEHR_OYIN = [
+  ['race', 'Poyga'],
+  ['quiz', 'Viktorina'],
+  ['bal', 'Sharlar'],
+  ['plane', 'Samolyot'],
+  ['fish', 'Baliq ovi'],
+  ['yol', 'Poyezd'],
+];
+const SEHR_MISOL = ['Jinoyat tarkibi', 'Davlat xizmati', 'Jazo tayinlash', 'Mulk huquqi', 'Konstitutsiyaviy tuzum asoslari'];
+function sehrliSahna(F) {
+  const ket = u => bor(kir(u));
+  const m = mavzuQidiruv(F, {
+    placeholder: SEHR_MISOL[0],
+    ozgar: () => m.val() && ket('/studiya?tur=dars&set=' + encodeURIComponent(m.val())),
+  });
+  const kirit = m.node.querySelector('input');
+  yozibAlmash(kirit, SEHR_MISOL.map(x => x + '…'));
+  const yubor = e => {
+    e.preventDefault();
+    if (m.val()) return ket('/studiya?tur=dars&set=' + encodeURIComponent(m.val()));
+    const t = m.matn();
+    ket('/studiya?tur=dars' + (t ? '&mavzu=' + encodeURIComponent(t.slice(0, 120)) : ''));
+  };
+  return h(
+    'section.st-sehr',
+    { 'aria-labelledby': 'st-sehr-sar' },
+    h('div.st-sehr__fon', { 'aria-hidden': 'true' }, h('i'), h('i'), ...Array.from({ length: 14 }, (_, i) => h('b', { style: { '--i': i, '--t': 10 + ((i * 37) % 80) + '%' } }))),
+    h(
+      'div.st-sehr__oyinlar',
+      { 'aria-hidden': 'true' },
+      ...SEHR_OYIN.map(([r, nom], i) => h('figure.st-sehr__k', { style: { '--i': i } }, h('img', { src: '/rasm/oyin/' + r + '.webp', alt: '', loading: i < 3 ? 'eager' : 'lazy' }), h('figcaption', nom))),
+    ),
+    h(
+      'div.st-sehr__matn',
+      h('p.st-sehr__kicker', ikon('uchqun', { o: 14 }), 'Studio · mo‘jizalar ustaxonasi'),
+      h('h2#st-sehr-sar', 'Bugun qanday ', h('span', 'dars'), ' yaratamiz?'),
+      h('p.st-sehr__izoh', 'Mavzuni yozing — savollar, o‘yinlar va doska bir zumda tayyor bo‘ladi.'),
+      h('form.st-sehr__forma', { onsubmit: yubor }, h('span.st-sehr__ik', ikon('qidiruv', { o: 20 })), m.node, h('button.st-sehr__tugma', { type: 'submit' }, ikon('uchqun', { o: 18 }), h('span', 'Yaratish'))),
+      h(
+        'ol.st-sehr__qadam',
+        ...[
+          ['qalam', 'Mavzu'],
+          ['oyinlar', 'O‘yinlar'],
+          ['monitor', 'Doskada jonli'],
+        ].map(([ik, n], i) => h('li', { style: { '--i': i } }, ikon(ik, { o: 16 }), n)),
+      ),
+    ),
+  );
 }
 
 /** Format → eski konstruktor qolipi (TPL: toliq · maruza · nazorat · klassik; o'yinli — 3/5/7 o'yin zanjiri). */
@@ -127,7 +177,7 @@ const KON_GURUH = () => [
 ];
 const konNom = k => KON_GURUH().flatMap(g => g[1]).find(x => x.k === k);
 const savolliK = k => k.startsWith('dg:') || oyinTanlovi().some(([x]) => x === k);
-function yangiDars(F, format, fanId) {
+function yangiDars(F, format, fanId, boshMavzu = {}) {
   const q0 = (() => {
     try {
       return JSON.parse(localStorage.getItem(QORALAMA)) || {};
@@ -158,6 +208,14 @@ function yangiDars(F, format, fanId) {
       x.n = Math.max(x.n, g.jami || g.n || 0);
       mavzular.set(k, x);
       nomlar.set(k, x.nom);
+    }
+    // 18.12 (Studio sahnasi): ?set= yoki ?mavzu= bilan kelsa — mavzu darhol belgilanadi (nomi bo'yicha topilmasa qidiruvga yoziladi)
+    const kichik = t => String(t || '').toLocaleLowerCase('uz').replace(/[‘’ʻʼ`']/g, "'").trim();
+    const topil = boshMavzu.set && mavzular.has(boshMavzu.set) ? boshMavzu.set : boshMavzu.mavzu ? [...mavzular.values()].find(x => kichik(x.nom) === kichik(boshMavzu.mavzu))?.set || [...mavzular.values()].find(x => kichik(x.nom).includes(kichik(boshMavzu.mavzu)))?.set : '';
+    if (topil && !st.sets.includes(topil)) ((st.sets = [topil, ...st.sets.filter(x => x !== topil)]), (fanTanla.value = topil.split('-')[0]), saqla());
+    else if (!topil && boshMavzu.mavzu) {
+      const k = m.node.querySelector('input');
+      if (k) ((k.value = boshMavzu.mavzu), k.dispatchEvent(new Event('input')));
     }
     mavzuChiz();
     sanoq();
