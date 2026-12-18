@@ -1,5 +1,5 @@
 // 18.12 (Sultan, 9-karta): qulf yoki «Premium olish» bosilganda — sahifadan chiqmay, pastdan to'lov oynasi.
-// 2-variant (Sultan: «juda oddiy, yarim sahifa»): baland oyna, to'q ko'k hero + toj maskot, nima ochilishi, katta tarif kartalari.
+// 2-variant (Sultan: «juda oddiy, yarim sahifa»): baland oyna, to'q ko'k hero (maskotsiz — pet bor), nima ochilishi, katta tarif kartalari.
 // Faqat brend ranglari: sariq #FFC800, qizil #D6283A, to'q ko'k #0F172A, oq. Premium — bitta yo'nalish, VIP — hammasi.
 // Narxlar faqat serverdan (stats.p). To'lov — Payme (pay.new / web.vip.buy).
 import '../styles/tolov-oyna.css';
@@ -9,7 +9,6 @@ import { api } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
 import { tolovgaOt } from '../core/tolov.js';
 import { kirishUrl, xabarnoma } from './komponent.js';
-import { maskot } from './maskot.js';
 
 export const YO_NOM = { s: 'Milliy sertifikat', f: 'Fanlar' };
 // Joriy sahifadan yo'nalish: sertifikat bo'limi — 's', qolgani — 'f'
@@ -50,11 +49,10 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   let vip = tarif === 'vip' || !p.m || boshqaYo;
 
   // --- hero (to'q ko'k) ---
-  const mask = maskot({ kay: 'quvonch', libos: 'toj', o: 92, cls: 'to-maskot' });
   const sarlavha = h('strong.to-sarlavha');
   const ostSarlavha = h('span.to-ost');
   const royxat = h('ul.to-royxat');
-  const hero = h('div.to-hero', h('div.to-hero__maskot', mask), sarlavha, ostSarlavha, royxat);
+  const hero = h('div.to-hero', h('div.to-hero__belgi', { 'aria-hidden': 'true' }, '🔓'), sarlavha, ostSarlavha, royxat);
 
   // --- tanlovlar ---
   const tabP = h('button.to-tab', { type: 'button', onclick: () => ((vip = false), chiz()) }, '👑 Premium');
