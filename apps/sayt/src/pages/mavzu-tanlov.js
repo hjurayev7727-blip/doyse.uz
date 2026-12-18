@@ -12,12 +12,14 @@ export function mavzuOyinlari(m) {
   return MEXANIKA.filter(x => x.tur !== 'sinf' && bor[MEX_TALAB[x.id]]);
 }
 
-export function mavzuPanel(m, { savol = 0 } = {}) {
+export function mavzuPanel(m, { savol = 0, oqish } = {}) {
   const set = m.fan + '-' + m.t;
   const foiz = ozlashFoiz(set, savol);
   const L = mavzuOyinlari(m);
   return h(
     'div.mt',
+    // 18.12 (Sultan karta 3): mavzu qatorida tugma yo'q — O'qish shu oynada
+    oqish && h('a.mt-oqish', { href: oqish }, ikon('maqola', { o: 20 }), 'Mavzuni o‘qish'),
     h(
       'a.mt-mashq',
       { href: '/mashq/mavzu?set=' + set },
@@ -42,11 +44,11 @@ export function mavzuPanel(m, { savol = 0 } = {}) {
 }
 
 /** Ro'yxatdan mavzu bosilganda — pastdan chiqadigan oyna. */
-export function mavzuOyna(m, nom, savol) {
+export function mavzuOyna(m, nom, savol, oqish) {
   const d = h(
     'dialog.mt-oyna',
     h('div.mt-oyna__bosh', h('strong', nom), h('button.ibtn', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop'))),
-    mavzuPanel(m, { savol }),
+    mavzuPanel(m, { savol, oqish }),
   );
   d.addEventListener('click', e => (e.target === d || e.target.closest('a')) && d.close());
   d.addEventListener('close', () => d.remove());
