@@ -284,6 +284,7 @@ export function menyuOch() {
 }
 function yashir() {
   const ho = P.holat();
+  ho.uyda = false; // 18.12: uychadan chiqib chetga yashirinadi
   ho.yashirin = true;
   ho.tomon = ho.x + ho.o / 2 < innerWidth / 2 ? 'chap' : 'ong';
   P.joylash();

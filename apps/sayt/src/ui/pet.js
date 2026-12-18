@@ -15,16 +15,32 @@ const KALIT = 'dy_pet';
 const MIN = 56;
 const MAX = 180;
 const UYQU_MS = 45_000;
+// 18.12 (Sultan): qimirlatilmasa uychasida turadi — pastki tab markazidagi uycha (ui/uycha.js). Uyda kichik o'lchamda.
+const UY_O = 32;
+const UYGA_MS = 45_000;
 // to'liq ekranli joylar (doska, jonli o'yin, test ishlash) — pet xalaqit bermasin
 const YASHIR = /^\/(doska|jonli|efir|studiya\/dars\/[a-z0-9]+\/efir|kod\/|oyin\/|sertifikat\/oyin|kitob\/|maxfiylik|shartlar|tariflar)/; // 18.12: Tariflarda toj kiygan maskot heroda turadi — ikkinchi pet chiqmaydi
 
 let el;
 let ichi;
-let holat = { x: null, y: null, o: 56, yashirin: false, ochiq: true, libos: null, sotib: [] };
+let holat = { x: null, y: null, o: 56, yashirin: false, ochiq: true, libos: null, sotib: [], uyda: true };
 let asosKay = 'salom';
 let vaqtliT;
 let uyquT;
 let harakatT;
+let uygaT;
+let chizilganO = 0;
+
+/** Uycha ekranda ko'rinib turgan bo'lsa — uning o'lchamlari (telefon, tablar ko'rinadigan sahifa) */
+function uyRect() {
+  const u = document.querySelector('.tablar .tab--markaz .uy');
+  if (!u) return null;
+  const r = u.getBoundingClientRect();
+  return r.width && r.bottom > 0 && getComputedStyle(u.closest('.tablar')).display !== 'none' ? r : null;
+}
+const uydami = () => !!(holat.uyda && uyRect());
+const olch = () => (uydami() ? UY_O : holat.o);
+const hozirKay = () => (el?.dataset.uxlaydi ? 'uyqu' : asosKay);
 
 const saqla = () => {
   try {
@@ -38,12 +54,30 @@ function chiz(kay) {
   // 18.12 (karta 24): 5 bayramda o'z kiyimi — foydalanuvchi o'sha kuni o'zi kiyim almashtirmagan bo'lsa
   const bk = bayramKun();
   const libos = bk && holat.libosKun !== bugun() ? bk.libos : holat.libos || (tugilganBugunmi() ? 'bayram' : null);
-  ichi.replaceChildren(maskot({ kay, libos, o: holat.o, gapir: false, cls: 'pet__maskot', sodda: true, bosqich: kirganmi() ? bosqichOl() : 1 }));
+  chizilganO = olch();
+  document.documentElement.classList.toggle('pet-uxlaydi', kay === 'uyqu');
+  ichi.replaceChildren(maskot({ kay, libos, o: chizilganO, gapir: false, cls: 'pet__maskot', sodda: true, bosqich: kirganmi() ? bosqichOl() : 1 }));
 }
 
 const TOSIQ = '.chat-qalam';
 
 function joylash() {
+  if (chizilganO !== olch()) chiz(hozirKay());
+  const uy = holat.uyda && uyRect();
+  document.documentElement.classList.toggle('pet-uyda', !!uy && !el.hidden);
+  el.classList.toggle('pet--uyda', !!uy);
+  if (holat.uyda) {
+    // uyda: eshik oldida turadi; uycha ko'rinmasa (kompyuter, ichki sahifa) — pastki o'ng burchakda
+    const o = uy ? UY_O : holat.o;
+    const kH = Math.round((o * 210) / 220);
+    const x = uy ? uy.left + uy.width / 2 - o / 2 : innerWidth - o - 12;
+    const y = uy ? uy.bottom - kH - 1 : innerHeight - kH - (innerWidth <= 1023 ? 100 : 24);
+    el.style.transform = `translate(${x}px, ${y}px)`;
+    el.classList.remove('pet--yashirin', 'pet--osilgan');
+    el.dataset.tomon = '';
+    el.classList.toggle('pet--chap', false);
+    return;
+  }
   const o = holat.o;
   const kH = Math.round((o * 210) / 220);
   const pastBosh = innerWidth <= 1023 ? 100 : 24; // telefonda pastki tab panel ustida
@@ -109,6 +143,39 @@ function uygot() {
     el.dataset.uxlaydi = '1';
     chiz('uyqu');
   }, UYQU_MS);
+}
+
+// 18.12 (Sultan): «qimirlatmagan paytim uyda tursin» — 45 s tegilmasa sakrab uychasiga qaytadi
+function uygaTaymer() {
+  clearTimeout(uygaT);
+  if (holat.uyda) return;
+  uygaT = setTimeout(uygaQayt, UYGA_MS);
+}
+function uygaQayt() {
+  if (!el || holat.uyda) return;
+  const band = el.hidden || document.hidden || !uyRect() || el.matches('.pet--suril, .pet--uchmoqda, .pet--menyu, .pet--ushlandi') || taymerBormi?.();
+  if (band) return void (uygaT = setTimeout(uygaQayt, 5000));
+  otishToxtat();
+  tur();
+  holat.uyda = true;
+  holat.yashirin = false;
+  holat.tomon = null;
+  el.classList.add('pet--uyga');
+  joylash();
+  saqla();
+  setTimeout(() => el?.classList.remove('pet--uyga'), 900);
+}
+/** uyda turganda yangi tab tanlansa — o'sha tomonga qaraydi */
+function uydaQara() {
+  if (!uydami()) return;
+  const f = document.querySelector('.tablar .tab.faol:not(.tab--markaz)');
+  const m = el.querySelector('.maskot');
+  const u = uyRect();
+  if (!f || !m || !u) return;
+  const fr = f.getBoundingClientRect();
+  const d = Math.sign(fr.left + fr.width / 2 - (u.left + u.width / 2));
+  m.style.setProperty('--kx', d * 3 + 'px');
+  setTimeout(() => m.style.removeProperty('--kx'), 2500);
 }
 
 // bekorchilikda o'zicha kichik harakatlar: atrofga qarash, sakrash, qo'l silkitish
@@ -488,6 +555,7 @@ function boshqaruv() {
     if (!bosh || !nuqta.has(e.pointerId)) return;
     nuqta.set(e.pointerId, { x: e.clientX, y: e.clientY });
     const [a, b] = [...nuqta.values()];
+    if (b && holat.uyda) return; // uyda — kattalashtirilmaydi
     if (b) {
       // ikki barmoq: kattalashtirish/kichiklashtirish
       const d = Math.hypot(a.x - b.x, a.y - b.y);
@@ -503,7 +571,7 @@ function boshqaruv() {
     const dy = e.clientY - bosh.y;
     // 18.12 (karta 23): barmoq u yoq-bu yoqqa yursa — bu silash, surish emas: pet joyiga qaytadi
     (bosh.sil ||= []).push({ x: e.clientX, y: e.clientY, t: performance.now() });
-    if (silashmi(bosh.sil, holat.o) && Math.abs(dy) < holat.o * 0.6) {
+    if (!holat.uyda && silashmi(bosh.sil, holat.o) && Math.abs(dy) < holat.o * 0.6) {
       holat.x = bosh.hx;
       holat.y = bosh.hy;
       el.classList.remove('pet--suril', 'pet--ushlandi');
@@ -516,6 +584,15 @@ function boshqaruv() {
     }
     if (!bosh.surildi && Math.hypot(dx, dy) < 6) return;
     clearTimeout(bosibT);
+    if (holat.uyda) {
+      // uychadan surib olib chiqildi — odatiy o'lchamga qaytadi, barmoq ostida markazlashadi
+      holat.uyda = false;
+      el.classList.remove('pet--uyda');
+      chiz(hozirKay());
+      const kH = Math.round((holat.o * 210) / 220);
+      bosh.hx = bosh.x - holat.o / 2;
+      bosh.hy = bosh.y - kH * 0.6;
+    }
     bosh.surildi = true;
     holat.yashirin = false;
     holat.x = bosh.hx + dx;
@@ -531,6 +608,13 @@ function boshqaruv() {
     nuqta.delete(e.pointerId);
     if (!bosh || nuqta.size) return;
     el.classList.remove('pet--ushlandi', 'pet--suril');
+    uygaTaymer();
+    if (!bosh.surildi && uydami()) {
+      // 18.12 (Sultan): uychani bosish = Studio, ichida Doysecha tursa ham (Studio'ga kirish o'zgarmagan)
+      bosh = null;
+      document.querySelector('.tablar .tab--markaz')?.click();
+      return;
+    }
     const iz = bosh.iz;
     // to'xtab qo'yib yuborilsa — otilmaydi (17.12: o'zicha uchib ketmasin)
     const v = iz.length > 2 && performance.now() - iz.at(-1).t < 90 ? { x: (iz.at(-1).x - iz[0].x) / (iz.at(-1).t - iz[0].t || 1), y: (iz.at(-1).y - iz[0].y) / (iz.at(-1).t - iz[0].t || 1) } : null;
@@ -590,6 +674,8 @@ function boshqaruv() {
   const uyga = () => {
     otishToxtat();
     tur();
+    clearTimeout(uygaT);
+    holat.uyda = true;
     holat.x = null;
     holat.y = null;
     holat.yashirin = false;
@@ -632,13 +718,14 @@ function matnUstidami() {
 }
 function shaffofTekshir() {
   if (!el) return;
-  const band = el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu') || el.matches(':hover');
+  const band = holat.uyda || el.matches('.pet--suril, .pet--uchmoqda, .pet--ushlandi, .pet--menyu') || el.matches(':hover');
   el.classList.toggle('pet--shaffof', !band && matnUstidami());
 }
 
 function korinish() {
   if (!el) return;
   el.hidden = !holat.ochiq || YASHIR.test(location.pathname) || !!document.querySelector('.imt-natija');
+  if (el.hidden) document.documentElement.classList.remove('pet-uyda');
   if (!el.hidden && !el.matches('.pet--suril, .pet--uchmoqda, .pet--otirgan')) joylash();
 }
 
@@ -712,6 +799,7 @@ export function petUrnat() {
     holat = { ...holat, ...JSON.parse(localStorage.getItem(KALIT) || '{}') };
     if (holat.o === 84 && !holat.o56) ((holat.o = 56), (holat.o56 = 1)); // eski odatiy o'lcham → yangi kichik (karta 4)
     holat.o56 = 1;
+    if (!holat.uy1) ((holat.uyda = true), (holat.uy1 = 1)); // 18.12: hamma pet bir marta uychasiga ko'chadi
   } catch {}
   ichi = h('span.pet__ichi');
   // 17.12 (Sultan: «kattalashtirish, kichiklashtirish bo'lsin»): kompyuterda ustiga kelganda − / + tugmalari
@@ -730,6 +818,7 @@ export function petUrnat() {
   boshqaruv();
   korinish();
   uygot();
+  uygaTaymer();
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) bekorchilik();
   addEventListener('resize', joylash);
   addEventListener('dy:javob', e => javobga(e.detail?.ok));
@@ -760,6 +849,7 @@ export function petUrnat() {
     shaffofTekshir();
     if (location.pathname !== oxirgi) {
       oxirgi = location.pathname;
+      setTimeout(uydaQara, 120);
       if (otirgan) {
         tur();
         holat.x = null;

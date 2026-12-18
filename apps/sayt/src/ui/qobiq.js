@@ -10,6 +10,7 @@ import { api } from '../core/api.js';
 import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, faolmi } from './nav.js';
+import { uycha } from './uycha.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
 import { bor } from '../core/router.js';
 
@@ -87,8 +88,8 @@ export function qobiqYasash(ildiz) {
     { 'aria-label': 'Bo‘limlar' },
     ...TABLAR.map(t =>
       t.markaz
-        ? // 17.12 (Sultan 1, 2A, 27): markazda baland sariq doira — sehrli ✦, bosilganda «+» ga aylanadi
-          h('a.tab.tab--markaz', { href: t.url, dataset: { url: t.url }, 'aria-label': t.nom + ': yaratish' }, h('span.markaz__doira', h('span.markaz__uchqun', ikon('uchqun', { o: 26 })), h('span.markaz__plus', ikon('plus', { o: 26 })), h('i.markaz__nur')), h('span', t.nom))
+        ? // 18.12 (Sultan): markazda Doysecha uychasi — bosilsa Studio (havola o'zgarmagan), pet qimirlatilmasa shu yerda turadi
+          h('a.tab.tab--markaz', { href: t.url, dataset: { url: t.url }, 'aria-label': t.nom + ': yaratish' }, uycha(), h('span', t.nom))
         : h('a.tab', { href: t.url, dataset: { url: t.url } }, h('span.tab__ik', ikon(t.ikon, { o: 24 })), h('span', t.nom)),
     ),
   );
