@@ -1684,3 +1684,127 @@ i.imt-n {
 .imt-ball--yangi .imt-ball__matn { justify-items: center; }
 .imt-ball--yangi .imt-ball__amal { justify-content: center; }
 .imt-bayram--yangi { margin-top: var(--s3); padding: 0; background: none; box-shadow: none; }
+
+/* ---------- 18.12: test savoli — Studiodek (Sultan: kreativroq, lekin o'qish va belgilash oson) ----------
+   Savol sarlavhasi qalin, fikrlar chap chiziqli kartada raqam belgilari bilan,
+   variantlar — jonli o'yin ranglaridagi to'liq rangli harf kvadratlari va chap rang chizig'i. */
+.imt-savol {
+  position: relative;
+  overflow: hidden;
+}
+.imt-savol::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--dt-j0) 0 25%, var(--dt-j1) 0 50%, var(--dt-j2) 0 75%, var(--dt-j3) 0);
+  opacity: 0.85;
+}
+.imt-savol__n {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--matn, #0f172a);
+  color: var(--sariq, #ffc800);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.imt-savol__matn {
+  font-family: var(--f-sarlavha);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--matn);
+  padding-left: 14px;
+  border-left: 4px solid var(--sariq, #ffc800);
+}
+.imt-fikrlar {
+  list-style: none;
+  margin: -4px 0 var(--s4);
+  padding: 4px 0;
+  display: grid;
+  gap: 2px;
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--sariq, #ffc800) 7%, var(--yuza));
+  border: 1px solid color-mix(in srgb, var(--sariq, #ffc800) 30%, var(--chiziq));
+}
+.imt-fikrlar__i {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 14px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.imt-fikrlar__i + .imt-fikrlar__i {
+  border-top: 1px dashed color-mix(in srgb, var(--sariq, #ffc800) 35%, var(--chiziq));
+}
+.imt-fikrlar__b {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: var(--matn, #0f172a);
+  color: #fff;
+  font-family: var(--f-sarlavha);
+  font-weight: 800;
+  font-size: 14px;
+}
+.imt-savol__manba {
+  margin: 0 0 var(--s4);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--yuza-2);
+  line-height: 1.45;
+}
+.imt-v {
+  position: relative;
+  align-items: center;
+  border-left-width: 5px;
+  border-left-color: var(--h, var(--chiziq));
+  font-weight: 500;
+}
+.imt-v__harf {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--h, var(--matn-3));
+  color: #fff;
+  font-family: var(--f-sarlavha);
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.18);
+}
+.imt-v:hover:not(:disabled) {
+  border-color: var(--h, var(--sariq-bos));
+  background: color-mix(in srgb, var(--h, var(--sariq)) 6%, var(--yuza));
+}
+.imt-v--togri,
+.imt-v--togri:hover {
+  border-left-color: var(--ok);
+}
+.imt-v--xato,
+.imt-v--xato:hover {
+  border-left-color: var(--xato);
+}
+.imt-v--sokin {
+  opacity: 0.5;
+}
+.imt-v--tanlangan,
+.imt-v--tanlangan:hover {
+  border-left-width: 5px;
+}
+@media (max-width: 559px) {
+  .imt-fikrlar__i {
+    font-size: 15px;
+    padding: 8px 12px;
+  }
+  .imt-savol__matn {
+    padding-left: 12px;
+  }
+}

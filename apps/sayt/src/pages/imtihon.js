@@ -2,6 +2,7 @@
 // /imtihon/sinov — rasmiy format (45 savol, 90 daqiqa); /imtihon/qonun?id=<qonun> — mavzu testi; /imtihon/chempionat — haftalik musobaqa.
 // Server o'zgarmaydi: sert.test → savollar (javobsiz), sert.finish → serverda tekshirish va izohlar.
 import './imtihon.css';
+import { savolMatn } from '../ui/savol-matn.js';
 import { h, mount, son } from '../core/dom.js';
 import { api, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -230,7 +231,7 @@ export function testEkran(t, tur) {
       });
       javobQism = h('label.imt-ochiq-quti', h('span.imt-ochiq__yorliq', 'Javobingiz (qisqa: so‘z, son yoki modda)'), ta);
     }
-    mount(karta, sarl, h('p.imt-savol__matn', s.q), javobQism, muallif({ tuzgan: DOYSE_MUALLIF }));
+    mount(karta, sarl, ...savolMatn(s.q), javobQism, muallif({ tuzgan: DOYSE_MUALLIF }));
     oldingi.disabled = joriy === 0;
     keyingi.querySelector('span').textContent = joriy === N - 1 ? 'Yakunlash' : 'Keyingi';
   }
