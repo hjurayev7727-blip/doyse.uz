@@ -106,7 +106,7 @@
   text-decoration: none;
 }
 .mavzu__havola:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 /* U21 (13.12): o'quv yo'li — chapda bitta tik chiziq, nom o'ngda; holat ranglari */
 .yol { list-style: none; margin: 0; padding: var(--s2) 0; max-width: 640px; display: grid; gap: var(--s3); position: relative; }
@@ -119,7 +119,7 @@
 .yol__nom { display: grid; gap: 2px; color: var(--matn); text-decoration: none; font-weight: 600; line-height: 1.35; }
 .yol__nom small { font-weight: 400; font-size: 13px; color: var(--matn-2); }
 .yol__qadam--kutmoqda .yol__nom { color: var(--matn-2); }
-.yol__nom:hover { text-decoration: underline; }
+.yol__nom:hover { text-decoration: none; }
 .mavzu-bolim__iz { margin: var(--s4) 0 var(--s3); }
 /* fan ichidagi O'yinlar: mavzu bo'yicha tayyor o'yinlar */
 .oyin-mavzu {
