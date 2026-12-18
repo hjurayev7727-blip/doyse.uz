@@ -3,6 +3,7 @@
 const USTCLS = [{ id: 'c1aaaaaa', nom: '3-guruh JH', fan: 'jh', ochiq: 0, kod: 'abc123', on: 1, n: 3, t: 1, avg: 66 }, { id: 'c2bbbbbb', nom: 'Seminar: Konstitutsiya', fan: 'kh', ochiq: 1, kod: 'def456', on: 1, n: 0, t: 0, avg: null }, { id: 'c3cccccc', nom: 'Eski guruh', fan: 'fh', ochiq: 0, kod: 'ghi789', on: 0, n: 7 }];
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
+import { bazaDars } from '../../api/src/baza.mjs'; // 17.12: Studiya darsi — haqiqiy baza (prod bilan bir xil javob)
 
 const ROL = process.env.SOXTA_ROL || 'talaba';
 let ISM1 = process.env.SOXTA_ISM1 === '1';
@@ -364,6 +365,7 @@ createServer((q, s) => {
     if (a === 'musiqa') return yoz({ ok: 1, l: MUS.map(x => ({ k: x.k, n: x.n })) });
     if (a === 'bayram') return yoz({ ok: 1, m: process.env.BAYRAM || 'auto' }); // Y2 (15.12)
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
+    if (a === 'baza') { const g = bazaDars(u.searchParams.get('set'), u.searchParams.get('n')); return yoz(g || { err: 'set' }); }
     if (a === 'ak') {
       const kod = u.searchParams.get('kod');
       if (!kod) return yoz({ ok: 1, kurslar: AK });

@@ -700,3 +700,17 @@ a.st-tanla__k:hover { border-color: var(--sariq); text-decoration: none; }
 .ish-shk:disabled { cursor: default; background: none; color: var(--matn-2); }
 a.ish-creator { text-decoration: none; font-weight: 600; }
 a.ish-creator:hover { text-decoration: underline; color: var(--matn); }
+
+/* 17.12: Ma'ruza / Seminar — ikki katta tugma */
+.kon-turlar { display: grid; gap: 10px; margin: 8px 0 12px; }
+.kon-tur-q { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.kon-tur { display: grid; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; border: 2px solid var(--chiz, #e5e1d8); background: #fff; color: inherit; cursor: pointer; min-height: 64px; align-items: center; }
+.kon-tur strong { font-size: 20px; }
+.kon-tur small { font-size: 13px; opacity: 0.7; line-height: 1.3; }
+.kon-tur[aria-pressed='true'] { border-color: #f5b800; background: #fff8e0; }
+
+/* 17.12: dars vaqtini o'zi yozish */
+.kon-dur-yoz { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; }
+.kon-dur { width: 84px; min-height: 40px; text-align: center; }
+.g-dur:has(.kon-dur-yoz) { flex-wrap: wrap; }
+.g-dur:has(.kon-dur-yoz) .kon-dur-yoz { flex-basis: 100%; }

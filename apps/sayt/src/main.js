@@ -92,6 +92,9 @@ yol('/nazorat/:id', () => import('./pages/nazorat.js'), { ichki: true, toliq: tr
 yol('/u/:id', darvozali(() => import('./pages/ugoyin.js')), { ichki: true });
 yol('/studiya/pult', () => import('./pages/pult.js'), { ichki: true });
 yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
+// 17.12: dars havolalari — doyse.uz/<fan>/<nom> (kirmagan odamga ochiq) va /darslar ro'yxati
+for (const f of ['jh', 'dhn', 'fh', 'kh', 'mah']) yol('/' + f + '/:sl', () => import('./pages/dars-ochiq.js').then(m => ({ default: m.ochiqDars })));
+yol('/darslar/:fan?', () => import('./pages/dars-ochiq.js').then(m => ({ default: m.darslarRoyxati })));
 yol('/studiya/dars/:id/nusxa', () => import('./pages/darsmuharrir.js').then(m => ({ default: m.nusxaSahifa })));
 yol('/studiya/dars/:id/efir', () => import('./pages/efir.js'), { ichki: true, toliq: true });
 yol('/studiya/ai-savol', () => import('./pages/ai-savol.js')); // 16.12
