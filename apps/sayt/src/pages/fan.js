@@ -17,11 +17,6 @@ import { ozlashFoiz } from '../core/ozlash.js';
 // P66–P70 (12.12, Sultan): Notes tabi va mavzudagi «O'qish» yo'q; Mashq/O'yin alohida tab emas —
 // mavzu bosilganda o'yin tanlash oynasi (barcha o'yin turlari + mavzuning hamma savollari bilan cheksiz mashq).
 // U8 (13.12): bitta qator tab — O'quv yo'li · Ro'yxat · Dosye (ichma-ich ikkinchi qator yo'q)
-const TABLAR = [
-  { id: '', kor: 'yol', nom: "O'quv yo'li" },
-  { id: '', kor: 'royxat', nom: "Ro'yxat" },
-  { id: 'dosye', nom: 'Dosye' },
-];
 
 export default async function fanSahifa({ p, query }) {
   const [r, o] = await Promise.all([fanlar(), apiGet('oyinlar', {}, { ttl: 3600_000 })]);
@@ -69,30 +64,22 @@ export default async function fanSahifa({ p, query }) {
   const qk = query?.get?.('k') || query?.k;
   if (qk === 'royxat' || qk === 'yol') localStorage.setItem('dy_mavzu_kor2', qk);
   const korTanlov = localStorage.getItem('dy_mavzu_kor2') === 'royxat' ? 'royxat' : 'yol'; // Q30: yo'l — asosiy
-  const tUrl = t => url(t.id) + (t.kor ? '?k=' + t.kor : '');
-  const faolmi = t => t.id === bolim && (!t.kor || t.kor === korTanlov);
-  const tab = h(
-    'nav.ichki-tab',
-    { 'aria-label': 'Fan bo‘limlari' },
-    ...TABLAR.map(t => h('a', { href: tUrl(t), class: faolmi(t) ? 'faol' : '', 'aria-current': faolmi(t) ? 'page' : null }, t.nom)),
+  // 18.12 (Sultan karta 11): O'quv yo'li / Ro'yxat / Dosye tablari yo'q — o'quv yo'li, ko'rinish kichik belgi bilan almashadi, Dosyelarim pastda
+  const korBelgi = h(
+    'a.ibtn.fan-kor',
+    { href: url('') + '?k=' + (korTanlov === 'yol' ? 'royxat' : 'yol'), 'aria-label': korTanlov === 'yol' ? "Ro'yxat ko'rinishi" : "O'quv yo'li ko'rinishi", title: korTanlov === 'yol' ? "Ro'yxat ko'rinishi" : "O'quv yo'li ko'rinishi" },
+    ikon(korTanlov === 'yol' ? 'menyu' : 'grafik', { o: 20 }),
   );
-
-  let ichi;
-  if (bolim === '') {
-    ichi = mavzular.length
-      ? h('div.mavzu-bolim', h('p.kichik.mavzu-bolim__iz', mavzular.length + ' ta mavzu'), korTanlov === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular))
-      : bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." });
-  } else if (bolim === 'dosye') {
-    const nom = 'Dosyelarim';
-    ichi = kirganmi()
-      ? (await import('./fan-shaxsiy.js')).default({ fan: f, bolim, mavzular })
-      : blok(nom, { id: 'fs' }, kirishKerak('Dosyelarni ko‘rish'));
-  }
+  const ichi = mavzular.length
+    ? h('div.mavzu-bolim', h('div.mavzu-bolim__bosh', h('p.kichik.mavzu-bolim__iz', mavzular.length + ' ta mavzu'), korBelgi), korTanlov === 'yol' ? yolKor(f, mavzular) : royxatKor(f, mavzular))
+    : bosh({ ikonka: 'fanlar', nom: 'Mavzular tayyorlanmoqda', matn: "Bu fan bo'yicha mavzular tez orada qo'shiladi." });
+  const dosye = kirganmi() ? (await import('./fan-shaxsiy.js')).default({ fan: f, bolim: 'dosye', mavzular }) : null;
+  if (bolim === 'dosye') setTimeout(() => document.getElementById('fs')?.closest('section')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
 
   return {
     title: f.n,
     desc: `${f.n}: mavzular, mashqlar, testlar va o'yinlar — Doyse.`,
-    node: h('div.sahifa', bosh_, tab, ichi),
+    node: h('div.sahifa', bosh_, ichi, dosye),
   };
 }
 

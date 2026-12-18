@@ -1,21 +1,17 @@
 // Dars (L1–L25, J14): kod bilan kirish tepada; guruh a'zosiga ichki tablar Bugun · Notes · Reyting · Guruh (L8),
 // bir nechta guruh bo'lsa almashtirgich chiplar (L14); guruhsizga — qanday ishlaydi, ochiq guruhlar, bepul sinab ko'rish (M17).
+import '@fontsource-variable/fredoka/wght.css';
 import { h, sana } from '../core/dom.js';
 import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
-import { kodIxcham } from './kod.js';
+import { kodForma } from './kod.js';
+import { qrTugma } from '../core/qr.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
 
-const TABLAR = [
-  { id: '', nom: 'Bugun' },
-  { id: 'notes', nom: 'Notes' },
-  { id: 'reyting', nom: 'Reyting' },
-  // U23 (13.12): «Guruh» tabi olib tashlandi — pastdagi «Guruhlarim» ro'yxatidan ochiladi
-];
 
 // S41 (12.12): 3 ta katta plitka olib tashlandi — Bugun kartasi, kod maydoni va vazifalar to'g'ridan-to'g'ri sahifada.
 const HAFTA = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'];
@@ -93,14 +89,27 @@ export default async function dars({ p, query }) {
   const ustozmi = ustozG.length > 0 || darslarim.length > 0;
   const oquvchimi = !!aplus || sinflar.length > 0 || vazifalar.length > 0;
   // 17.12 (Sultan 19A, 38B): «O'quvchi sifatida / Ustoz sahifasi» almashtirgichi yo'q — talaba qismi tepada, ustoz bloklari sahifa pastida
+  // 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): sariq banner (maskotsiz — ekranda pet bor, Sultan 15:37), 6 katak, alohida QR tugmasi («Kodsiz o'ynash» olindi — talaba chalg'imasin, Sultan 15:38)
+  const forma = kodForma();
+  const soni = h('span.dars-kod__soni', { hidden: true });
   const kod = h(
-    'section.karta.dars-kod',
-    // 16.12 (Sultan): kod shu yerning o'zida yoziladi yoki QR skaner qilinadi; tur o'zi aniqlanadi
-    h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', 'Ustoz bergan kod bilan.')),
-    h('div.dars-kod__amal', ...kodIxcham()),
-    // 17.12 (telefon 9A): kodsiz — o'zi o'ynash
-    h('a.dars-kod__yakka', { href: '/oyinlar' }, 'Kod yo‘qmi? Yakka o‘ynash →'),
+    'section.dars-kod.dars-kod--vau',
+    ...['⚖️', '🎓', '📚', '⭐'].map((b, i) => h('span.dars-kod__belgi', { class: 'dars-kod__belgi--' + (i + 1), 'aria-hidden': 'true' }, b)),
+    h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!'), soni),
+    forma,
   );
+  // 18.12 16:17 (Sultan): «necha kishi darsda» — faqat haqiqiy son (ochiq jonli xonalar), 0 bo'lsa ko'rinmaydi
+  api('web.live.soni', {})
+    .then(r => {
+      const n = Number(r?.n) || 0;
+      if (n > 0) {
+        soni.textContent = '🔥 ' + n.toLocaleString('ru-RU') + ' kishi hozir darsda';
+        soni.hidden = false;
+      }
+    })
+    .catch(() => {});
+  // 18.12 15:51 (Sultan): sarlavha markazda, QR skaner «Kirish»dan oldin va ko'zga tashlanadigan
+  forma.insertBefore(h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)), forma.querySelector('button[type=submit]'));
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
   const guruhlarim = [
@@ -126,16 +135,17 @@ export default async function dars({ p, query }) {
   } else if (!aplus && !sinflar.length && !vazifalar.length) {
     ichi = ustozmi ? [] : [guruhsiz(ap.join)];
   } else {
-    const ichkiTab = h(
-      'nav.ichki-tab',
-      { id: 'dars-tab', 'aria-label': 'Dars bo‘limlari' },
-      ...TABLAR.map(t => h('a', { href: '/dars' + (t.id ? '/' + t.id : ''), class: t.id === bolim ? 'faol' : '', 'aria-current': t.id === bolim ? 'page' : null }, t.nom)),
-    );
+    // 18.12 (Sultan karta 12): Bugun · Notes · Reyting tablari yo'q — hammasi bitta sahifada pastma-past
     const mod = await import('./dars-azo.js');
-    const mazmun = [await mod.default({ bolim, aplus, sinflar, vazifalar })].flat().filter(Boolean);
+    const ol = async b => [await mod.default({ bolim: b, aplus, sinflar, vazifalar })].flat().filter(Boolean);
+    const guruhda = bolim === 'guruh';
+    const [mazmun, notes, reyting] = await Promise.all([ol(guruhda ? 'guruh' : ''), guruhda ? [] : ol('notes'), guruhda ? [] : ol('reyting')]);
+    // reyting hali bo'lmasa bo'sh blok ko'rsatilmaydi
+    const reytingB = reyting.filter(x => x.matches?.('section.blok'));
     // Q25 (12.12): tepada bitta «Bugun» kartasi, kod maydoni darhol uning ostida
     const bugunK = mazmun[0]?.classList?.contains('bugun-karta') ? mazmun.shift() : null;
-    ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ichkiTab, ...mazmun];
+    ichi = [bugunK, haftaTasma(vazifalar, aplus?.student?.is_today), ...mazmun, ...notes.filter(x => !x.querySelector?.('.bosh-holat')), ...reytingB];
+    if (bolim === 'notes' || bolim === 'reyting') setTimeout(() => document.getElementById(bolim === 'notes' ? 'dn' : 'dr')?.closest('section')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
   }
 
   // 17.12 03:30 (Sultan karta): telefonda Dars = kod + bugungi dars + vazifalar; guruhlar va dastur Profil → «Guruhlarim» (/dars?k=guruhlar)

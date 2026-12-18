@@ -56,6 +56,7 @@ export const kvRange = async (S, pre) =>
       .bind(pre, pre + '￿')
       .all()
   ).results;
+const LIVE_SONI = { t: 0, n: 0 };
 const rid = n =>
   [...crypto.getRandomValues(new Uint8Array(n))].map(x => 'abcdefghjkmnpqrstuvwxyz23456789'[x % 31]).join('');
 const str = (v, n) =>
@@ -1381,6 +1382,20 @@ export const PUBLIC_SAYT3 = {
         .sort((a, c) => c.ts - a.ts)
         .slice(0, 20),
     };
+  },
+  // 18.12 (Sultan): Dars sahifasidagi «N kishi hozir darsda» — ochiq jonli xonalardagi haqiqiy o'yinchilar soni (30 s kesh)
+  async 'web.live.soni'(S) {
+    if (LIVE_SONI.t > now() - 30e3) return { ok: 1, n: LIVE_SONI.n };
+    const r = await S.db
+      .prepare(
+        "SELECT COUNT(*) AS n FROM kv a JOIN kv r ON r.k = 'lr_' || substr(a.k, 4, 6) WHERE a.k >= 'la_' AND a.k < 'la_~' AND substr(a.k, 10, 1) = '_' AND json_extract(r.v, '$.ts') > ? AND IFNULL(json_extract(r.v, '$.ph'), '') <> 'end'",
+      )
+      .bind(now() - 3 * 3600e3)
+      .first()
+      .catch(() => null);
+    LIVE_SONI.n = Number(r?.n) || 0;
+    LIVE_SONI.t = now();
+    return { ok: 1, n: LIVE_SONI.n };
   },
   async 'live.state'(S, b) {
     // kodlarni terib chiqishga qarshi: IP limiti faqat NOTO'G'RI kodga (12.11: sinf bitta Wi-Fi IP dan kiradi — 22+ o'yinchi umumiy limitga urilardi)

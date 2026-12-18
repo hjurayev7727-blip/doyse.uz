@@ -95,8 +95,7 @@ export const PANEL = [
 /** Shaxsiy kabinet ichki menyusi (G8): bitta joyda profil, natijalar, vazifalar, to'lov, coin, xabarlar, sozlamalar. */
 export const KABINET = [
   { id: '', nom: 'Umumiy', ikon: 'profil' },
-  { id: 'natijalar', nom: 'Natijalar', ikon: 'kubok' },
-  { id: 'vazifalar', nom: 'Vazifalar', ikon: 'vazifa' },
+  // 18.12 (Sultan karta 1, 3): Natijalar Profilning o'zida, Vazifalar — Dars bo'limida
   { id: 'tolovlar', nom: "To'lovlar va tarif", ikon: 'hamyon' },
   { id: 'sozlamalar', nom: 'Sozlamalar', ikon: 'sozlama' },
 ];
