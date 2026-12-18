@@ -94,7 +94,7 @@ export default async function dars({ p, query }) {
   const kod = h(
     'section.dars-kod.dars-kod--vau',
     ...['⚖️', '🎓', '📚', '⭐'].map((b, i) => h('span.dars-kod__belgi', { class: 'dars-kod__belgi--' + (i + 1), 'aria-hidden': 'true' }, b)),
-    h('h2.dars-kod__nom', 'Darsga', h('br'), 'qo‘shil!'),
+    h('h2.dars-kod__nom', 'Darsga qo‘shil!'),
     forma,
   );
   // 18.12 15:51 (Sultan): sarlavha markazda, QR skaner «Kirish»dan oldin va ko'zga tashlanadigan

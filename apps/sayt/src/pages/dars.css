@@ -173,10 +173,12 @@
   animation: dk-suz 4s ease-in-out infinite;
   pointer-events: none;
 }
-.dars-kod__belgi--1 { left: 14px; top: 14px; --r: -14deg; }
-.dars-kod__belgi--2 { right: 18px; top: 20px; --r: 12deg; animation-delay: -1s; }
-.dars-kod__belgi--3 { left: 26px; top: 96px; font-size: 22px; --r: -6deg; animation-delay: -2s; }
-.dars-kod__belgi--4 { right: 36px; top: 104px; font-size: 22px; --r: 8deg; animation-delay: -3s; }
+.dars-kod__belgi--1 { left: 10px; top: 6px; font-size: 26px; --r: -14deg; }
+.dars-kod__belgi--2 { right: 12px; top: 8px; font-size: 26px; --r: 12deg; animation-delay: -1s; }
+.dars-kod__belgi--3,
+.dars-kod__belgi--4 { display: none; }
+.dars-kod__belgi--3 { left: 10px; bottom: 6px; font-size: 22px; --r: -6deg; animation-delay: -2s; }
+.dars-kod__belgi--4 { right: 12px; bottom: 6px; font-size: 22px; --r: 8deg; animation-delay: -3s; }
 @keyframes dk-suz {
   0%, 100% { transform: translateY(0) rotate(var(--r)); }
   50% { transform: translateY(-8px) rotate(calc(var(--r) * -1)); }
@@ -185,7 +187,8 @@
   position: relative;
   margin: 0;
   text-align: center;
-  font: 700 40px/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
+  font: 700 clamp(30px, 9vw, 40px)/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
+  white-space: nowrap;
   color: #fff;
   text-shadow: 0 4px 0 #b84a00, 0 8px 18px rgba(0, 0, 0, 0.25);
 }
@@ -294,8 +297,11 @@
   .dars-kod--vau .dars-kod__tugmalar {
     display: none;
   }
+  .dars-kod__belgi { font-size: 34px; display: block; }
+  .dars-kod__belgi--1 { left: 14px; top: 14px; }
   .dars-kod__belgi--2 { right: auto; left: 44%; top: 18px; }
-  .dars-kod__belgi--4 { right: auto; left: 46%; top: auto; bottom: 22px; }
+  .dars-kod__belgi--3 { left: 26px; bottom: auto; top: 110px; font-size: 22px; }
+  .dars-kod__belgi--4 { right: auto; left: 46%; bottom: 22px; font-size: 22px; }
 }
 .silkin {
   animation: dk-silkin 0.4s;
