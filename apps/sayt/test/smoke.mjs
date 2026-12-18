@@ -185,10 +185,13 @@ async function oyna(rol, en) {
       const yuqori = document.querySelector('.yuqori')?.getBoundingClientRect().bottom || 0;
       const tab = document.querySelector('.tablar');
       const tabR = tab && getComputedStyle(tab).display !== 'none' && tab.getBoundingClientRect().height ? tab.getBoundingClientRect() : null;
-      const past = tabR ? tabR.top : innerHeight;
+      // 18.12: pastga qotgan panel (test «Oldingi/Keyingi») ham tablar kabi — uning ostidagi narsa surib ko'riladi; panelning o'z tugmalari esa tekshiriladi
+      const qotgan = [...document.querySelectorAll('.imt-pastki')].find(e => /fixed|sticky/.test(getComputedStyle(e).position) && Math.abs(e.getBoundingClientRect().bottom - innerHeight) < 2);
+      const past = Math.min(tabR ? tabR.top : innerHeight, qotgan ? qotgan.getBoundingClientRect().top : innerHeight);
       const qopqoq = el => {
         const r = el.getBoundingClientRect();
-        if (r.width < 8 || r.height < 8 || r.top < yuqori + 2 || r.bottom > past - 2 || r.left < 0 || r.right > innerWidth) return null;
+        const chegara = qotgan?.contains(el) ? (tabR ? tabR.top : innerHeight) : past;
+        if (r.width < 8 || r.height < 8 || r.top < yuqori + 2 || r.bottom > chegara - 2 || r.left < 0 || r.right > innerWidth) return null;
         const t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
         if (!t || el.contains(t) || t.contains(el) || t.closest('.pet, .maskot__pufak, .xabarnoma, [role=dialog], .toast')) return null;
         return t;
