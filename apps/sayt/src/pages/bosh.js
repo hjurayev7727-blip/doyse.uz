@@ -18,6 +18,7 @@ import { duelChaqir } from '../ui/odamtanla.js';
 import { bayrammi, yangiYilgacha } from '../core/bayram.js';
 import './bosh.css';
 import { boshTel } from './bosh-tel.js';
+import { lentaAylana } from '../ui/lenta.js';
 
 // P3 → P5 (16.12): «Bugun takrorlash» kartasi. glob — modul hali yo'q bo'lsa ham build yiqilmaydi, fayl qo'shilsa o'zi ulanadi.
 const TAKROR = Object.values(import.meta.glob('../core/takrorlash.js'))[0];
@@ -106,7 +107,7 @@ export default async function bosh() {
     return {
       title: '',
       desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
-      node: boshTel({ kirgan, st, ish, kun, shop, ichki: { takror: kirgan ? takrorJoy() : null, dostlar: kirgan ? faollikLenta() : null, kanal: kanalBlok() } }),
+      node: boshTel({ kirgan, st, ish, kun, shop, ichki: { takror: kirgan ? takrorJoy() : null, dostlar: kirgan ? faollikLenta() : null } }),
     };
 
   return {
@@ -140,7 +141,7 @@ export default async function bosh() {
         { 'aria-label': 'Qo‘shimcha' },
         kirgan && h('div.uy-kom-progress', progressKarta()),
         kitobMuqovalar(), // Q26
-        kanalBlok(), // Q34 + Q35 (13.12: qisqa lenta)
+        lentaAylana({ ichkiUrl: kirgan ? '/chat?k=lenta' : 'https://t.me/huquq_juraev' }), // 18.12 (Sultan): aylanuvchi Lenta, telefon bilan bir xil
         poygaBanner(shop?.season),
       ),
       // kirgan odamga avval kunlik ishi: raqam va narx sahifa oxirida; obunachiga narx ko'rsatilmaydi
