@@ -85,13 +85,11 @@ export default async function fanSahifa({ p, query }) {
         ...oyinlar.map(x => h('a.fh-oyin__k', { href: '/oyin/' + x.id + '?set=' + f.id + '-' + keyingi.t + '&go=1' }, h('img', { src: x.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', x.nom))),
       ),
     );
-  // 12 (karta): telefonda pastda yopishqoq tugma
-  const yopishqoq = keyingi && h('a.fh-yop', { href: mUrl(f, keyingi), onclick: mOch(f, keyingi) }, (umumiy > 0 ? 'Davom etish · ' : 'Boshlash · ') + (keyingiI + 1) + '-mavzu', ikon('strelka', { o: 18 }));
 
   return {
     title: f.n,
     desc: `${f.n}: mavzular, mashqlar, testlar va o'yinlar — Doyse.`,
-    node: h('div.sahifa.fan-v', bosh_, ichi, plitka, yopishqoq),
+    node: h('div.sahifa.fan-v', bosh_, ichi, plitka),
   };
 }
 

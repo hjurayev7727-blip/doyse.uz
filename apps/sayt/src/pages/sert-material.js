@@ -14,6 +14,8 @@ import { S, kirganmi, ochiq } from '../core/sessiya.js';
 import { bor } from '../core/router.js';
 import { sertUy } from '../core/malumot.js';
 import { sarlavha, blok, qator, bosh, tugma, kirishKerak, kirishUrl, xato } from '../ui/komponent.js';
+import { ikon } from '../ui/ikon.js';
+import '../pages/fan.css';
 import { DARSLIKLAR, QONUN_NOTES, GIPER } from './sertifikat.js';
 
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
@@ -133,40 +135,87 @@ async function dars(m) {
   );
 }
 
-/* ---------- qonun: test, o'yin, lex.uz (12.12: konspekt olib tashlandi) ---------- */
+/* ---------- qonun: alohida keng sahifa (18.12 Sultan kartalari 6–12) ---------- */
+// To'q ko'k hero + ulkan raqam, katta Test tugmasi, O'yin/O'qish plitkalar, 6 o'yin rasmli qator,
+// natijaga qarab aqlli tavsiya, oldingi/keyingi qonun. Yopishqoq tugma YO'Q (karta 12).
 async function qonun(id) {
   const r = await sertUy().catch(() => ({}));
   if (r.err && r.err !== 'auth') return sahifa('Qonun', YOL, xato(r.err, () => location.reload()));
-  const q = (r.qonunlar || []).find(x => x.id === id);
+  const L = [...(r.qonunlar || [])].sort((a, b) => a.n - b.n);
+  const i = L.findIndex(x => x.id === id);
+  const q = L[i];
   if (!q) return (await import('./topilmadi.js')).default();
-  const n = (q.soni?.y1 || 0) + (q.soni?.y2 || 0) + (q.soni?.o || 0);
-  return sahifa(
-    q.nom,
-    [...YOL, { nom: 'Qonunlar', url: '/sertifikat/qonunlar' }],
-    h('p.kichik', [q.n + '-hujjat', son(n) + ' ta savol', q.best != null ? 'eng yaxshi natijangiz: ' + q.best + '%' : 'hali ishlanmagan'].join(' · ')),
-    blok(
-      'Mashq qilish',
-      { id: 'sm-t' },
+  const { MEXANIKA } = await import('../data/katalog.js');
+  const sn = x => (x.soni?.y1 || 0) + (x.soni?.y2 || 0) + (x.soni?.o || 0);
+  const n = sn(q);
+  const bor_ = n >= 5;
+  const e = encodeURIComponent(q.id);
+  const testUrl = '/imtihon/qonun?id=' + e;
+  const oqUrl = ochiq('s') ? '/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n : '/tariflar?yo=s';
+  const best = q.best;
+  const C = 2 * Math.PI * 34;
+  const halqa = h('span.qs__halqa', { 'aria-hidden': 'true' });
+  halqa.innerHTML = `<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="qs__iz"/><circle cx="40" cy="40" r="34" class="qs__yoy" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - (best || 0) / 100)).toFixed(1)}"/></svg>`;
+
+  const hero = h(
+    'header.qs',
+    h('span.qs__raqam', { 'aria-hidden': 'true' }, String(q.n)),
+    h('div.sarlavha__qator.fh__ulash'),
+    h(
+      'div.qs__ich',
+      h('span.qs__teg', q.n + '-hujjat · 40 tadan'),
+      h('h1.qs__nom', q.nom),
       h(
-        'div.ruyxat',
-        n < 5
-          ? h('p.kichik', 'Bu qonun bo‘yicha testlar tayyorlanmoqda — tayyor bo‘lishi bilan shu yerda chiqadi.')
-          : qator({ url: '/imtihon/qonun?id=' + encodeURIComponent(q.id), nom: 'Test · ' + son(n) + ' savol', ikonka: 'vazifa', rang: '#C99400', vaqt: son(n) + ' daqiqa' }),
-        n >= 5 &&
-          qator({ url: '/sertifikat/oyin-tanla?id=' + encodeURIComponent(q.id), nom: "O'yin", ikonka: 'oyinlar', rang: '#6A3FB5', vaqt: '5 daqiqa' }),
-        // P47 (12.12): «O'qish» — Qonunchilik to'plamida shu hujjat (Premium; boshqalarga qulf)
-        qator({
-          url: ochiq('s') ? '/kitob/' + (q.n <= 17 ? 'qonunchilik-1' : 'qonunchilik-2') + '?q=' + q.n : '/tariflar',
-          nom: "O'qish",
-          izoh: 'Qonunchilik to‘plami, ' + (q.n <= 17 ? '1' : '2') + '-qism',
-          ikonka: 'maqola',
-          rang: '#0E7C66',
-          qulf: !(ochiq('s')),
-        }),
+        'div.qs__past',
+        h('span.qs__chip', bor_ ? son(n) + ' savol' : 'Tez orada'),
+        h('span.qs__natija', halqa, h('b', best != null ? best + '%' : '—'), h('small', best != null ? 'eng yaxshi' : 'hali ishlanmagan')),
       ),
     ),
-    !kirganmi() && kirishKerak('Natijani saqlash'),
   );
+
+  const amallar = h(
+    'div.qs-amal',
+    bor_
+      ? h('a.qs-test', { href: testUrl }, h('span.qs-test__ik', ikon('vazifa', { o: 30 })), h('span', h('strong', 'Testni boshlash'), h('small', son(n) + ' savol')), ikon('strelka', { o: 24 }))
+      : h('button.qs-test.qs-test--yoq', { type: 'button', onclick: ev => ((ev.currentTarget.disabled = true), (ev.currentTarget.textContent = 'Tayyor bo‘lganda xabar beramiz ✓'), localStorage.setItem('dy_qx_' + q.id, '1')) }, 'Tayyor bo‘lganda xabar bering'),
+    h(
+      'div.qs-plitka',
+      bor_ && h('a.qs-pl', { href: '#qs-oy' }, ikon('oyinlar', { o: 26 }), h('strong', 'O‘yin'), h('small', '6 xil')),
+      h('a.qs-pl', { href: oqUrl }, ikon(ochiq('s') ? 'maqola' : 'qulf', { o: 26 }), h('strong', 'O‘qish'), h('small', ochiq('s') ? 'To‘liq matn' : 'Premium')),
+    ),
+  );
+
+  // 10: aqlli tavsiya — natijaga qarab
+  const keyin = L[i + 1];
+  const tav =
+    !bor_ ? null
+    : best == null ? ['Avval test ishlang', 'Natijangizga qarab keyingi qadamni aytamiz.', 'Testni boshlash', testUrl]
+    : best < 70 ? ['Xatolar ustida ishlang', best + '% — xato qilgan savollaringiz qayta beriladi.', 'Xatolar ustida', '/mashq/aqlli?bank=sert']
+    : best < 80 ? ['Yana bir urinish', '80% dan oshsa — bu qonun tayyor.', 'Qayta test', testUrl]
+    : keyin ? ['Bu qonun tayyor!', 'Keyingisi: ' + keyin.nom, 'Keyingi qonun', '/sertifikat/qonun?id=' + encodeURIComponent(keyin.id)]
+    : ['Hammasi tayyor!', 'Endi imtihon formatida sinab ko‘ring.', 'Imtihon', '/imtihon'];
+  const tavsiya = tav && h('a.qs-tav', { href: tav[3] }, h('span.qs-tav__ik', ikon('uchqun', { o: 24 })), h('span.qs-tav__m', h('strong', tav[0]), h('small', tav[1])), h('span.qs-tav__t', tav[2], ikon('strelka', { o: 18 })));
+
+  // 9: 6 o'yin rasmli qator
+  const oyinlar = QONUN_OYIN.map(x => MEXANIKA.find(o => o.id === x)).filter(Boolean);
+  const qator_ =
+    bor_ &&
+    h(
+      'section.qs-oy',
+      { id: 'qs-oy', 'aria-labelledby': 'qs-oy-s' },
+      h('h2.qs-oy__s', { id: 'qs-oy-s' }, 'O‘ynab o‘rgan'),
+      h('div.qs-oy__q', ...oyinlar.map(o => h('a.qs-oy__k', { href: '/sertifikat/oyin?id=' + e + '&k=' + o.id }, h('img', { src: o.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', o.nom)))),
+    );
+
+  // 11: oldingi / keyingi
+  const qoshni = (x, yon) => x && h('a.qs-q', { href: '/sertifikat/qonun?id=' + encodeURIComponent(x.id), class: 'qs-q--' + yon }, h('small', yon === 'old' ? '‹ Oldingi' : 'Keyingi ›'), h('span.qs-q__n', String(x.n)), h('strong', x.nom));
+  const qoshnilar = h('nav.qs-qo', { 'aria-label': 'Qo‘shni qonunlar' }, qoshni(L[i - 1], 'old'), qoshni(keyin, 'key'));
+
+
+  return {
+    title: q.nom,
+    node: h('div.sahifa.qs-v', hero, amallar, tavsiya, qator_, qoshnilar, !kirganmi() && kirishKerak('Natijani saqlash')),
+  };
 }
 
 // 12.12 13:49 Sultan: faqat Viktorina chiqsa testdan farqi yo'q — avval o'yin turini tanlash (shu qonun savollari bilan)

@@ -562,7 +562,8 @@
   left: auto;
   right: 58px;
 }
-.fh__ulash {
+.fh__ulash,
+.qs .fh__ulash {
   position: absolute;
   top: 16px;
   right: 16px;

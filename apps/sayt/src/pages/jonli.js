@@ -614,7 +614,7 @@ async function oyinchi(kod) {
         document.documentElement.classList.remove('toliq-ekran');
         const s = await api('live.state', { code: kod, pid });
         if (s.yop) return darsYakuni(s);
-        mount(maydon, h('div.jl-xabar', h('h1', 'Dars yakunlandi'), h('p', 'Natija va uyga vazifa — Dosyelarim bo‘limida.'), h('button.o-katta', { type: 'button', onclick: () => bor('/dosye') }, 'Dosyelarim')));
+        mount(maydon, h('div.jl-xabar', h('h1', 'Dars yakunlandi'), h('p', 'Natija va uyga vazifa — Profilda, Vazifalar bo‘limida.'), h('button.o-katta', { type: 'button', onclick: () => bor('/kabinet/vazifalar') }, 'Vazifalarim')));
       }
       return;
     }
@@ -653,7 +653,7 @@ async function oyinchi(kod) {
       h(
         'div.jl-shaxsiy',
         h('div.jl-shaxsiy__bosh', i >= 0 && i < 3 ? konfetti(30) : null, h('h1', i >= 0 ? i + 1 + '-o‘rin' : 'Dars yakunlandi'), h('p.jl-orin', son(s.me?.s || 0) + ' ball')),
-        s.yop === 'sinov' ? null : h('button.o-katta', { type: 'button', onclick: () => bor('/dosye') }, 'Uyga vazifa'),
+        s.yop === 'sinov' ? null : h('button.o-katta', { type: 'button', onclick: () => bor('/kabinet/vazifalar') }, 'Uyga vazifa'),
         s.xato?.length ? h('section.jl-shaxsiy__x', h('h2.h3', 'Xatolaringiz: ' + s.xato.length), h('ol', s.xato.map(([q, t]) => h('li', h('span', q), t ? h('strong', t) : null)))) : h('p', 'Xatosiz!'),
       ),
     );

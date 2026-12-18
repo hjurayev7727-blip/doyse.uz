@@ -18,7 +18,6 @@ export const KATALOG = [
       ['Jinoyat huquqi', '/fanlar/jh', 'fanlar'],
       ['Konstitutsiyaviy huquq', '/fanlar/kh', 'fanlar'],
       ['Fuqarolik huquqi', '/fanlar/fh', 'fanlar'],
-      ['Dosye', '/dosye', 'vazifa'],
       ['Blits', '/oyinlar/blits', 'olov'],
       ['Xatolar ustida ishlash', '/oyinlar/aqlli', 'ai'],
       ['Kazuslar', '/oyinlar/kazus', 'tarozi'],

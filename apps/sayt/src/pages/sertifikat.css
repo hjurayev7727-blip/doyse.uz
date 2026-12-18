@@ -779,3 +779,340 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   .ky__zanjir::before, .ky__zanjir::after { top: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { .ky__alanga, .ky__kun--bugun .ky__munchoq { animation: none !important; } }
+
+/* 18.12 qonun sahifasi (Sultan kartalari 6–11): to'q ko'k + ulkan raqam */
+.qs-v {
+  display: grid;
+  gap: 22px;
+}
+.qs {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #0f172a;
+  color: #fff;
+  min-height: 240px;
+  display: grid;
+  align-items: end;
+  box-shadow: 0 18px 40px -18px rgb(15 23 42 / 0.6);
+}
+.qs__raqam {
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-6deg);
+  font: 900 clamp(190px, 34vw, 300px) / 0.8 var(--f-sarlavha);
+  color: #ffc800;
+  letter-spacing: -0.06em;
+  opacity: 0.95;
+  pointer-events: none;
+  text-shadow: 0 10px 0 #d6283a;
+}
+.qs::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0f172a 35%, rgb(15 23 42 / 0.55) 70%, rgb(15 23 42 / 0.1));
+  z-index: 1;
+}
+.qs__ich {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+  max-width: 640px;
+}
+.qs__teg {
+  justify-self: start;
+  padding: 5px 12px;
+  border-radius: 99px;
+  background: #d6283a;
+  font: 700 12px/1.2 var(--f-matn);
+}
+.qs__nom {
+  margin: 0;
+  font: 800 clamp(24px, 4.4vw, 40px) / 1.1 var(--f-sarlavha);
+  color: #fff;
+  text-wrap: balance;
+}
+.qs__past {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.qs__chip {
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: rgb(255 255 255 / 0.14);
+  font: 600 14px/1.2 var(--f-matn);
+}
+.qs__natija {
+  display: inline-grid;
+  grid-template-columns: 46px auto;
+  column-gap: 10px;
+  align-items: center;
+}
+.qs__halqa {
+  grid-row: span 2;
+  width: 46px;
+  height: 46px;
+}
+.qs__halqa svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.qs__iz,
+.qs__yoy {
+  fill: none;
+  stroke-width: 9;
+}
+.qs__iz {
+  stroke: rgb(255 255 255 / 0.2);
+}
+.qs__yoy {
+  stroke: #ffc800;
+  stroke-linecap: round;
+}
+.qs__natija b {
+  font: 800 20px/1 var(--f-sarlavha);
+}
+.qs__natija small {
+  font-size: 12px;
+  opacity: 0.75;
+}
+.qs-amal {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 900px) {
+  .qs {
+    min-height: 300px;
+  }
+  .qs__ich {
+    padding: 40px;
+  }
+  .qs-amal {
+    grid-template-columns: 1.4fr 1fr;
+  }
+}
+.qs-test {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 22px;
+  border: 0;
+  border-radius: 22px;
+  background: #ffc800;
+  color: #0f172a;
+  text-decoration: none;
+  box-shadow: 0 6px 0 #c99d00;
+  font: inherit;
+  cursor: pointer;
+}
+.qs-test > span:nth-child(2) {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+}
+.qs-test strong {
+  font: 800 22px/1.1 var(--f-sarlavha);
+}
+.qs-test small {
+  font: 600 13px/1 var(--f-matn);
+  opacity: 0.7;
+}
+.qs-test__ik {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: #0f172a;
+  color: #ffc800;
+}
+.qs-test:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #c99d00;
+}
+.qs-test--yoq {
+  justify-content: center;
+  font: 700 16px/1.2 var(--f-sarlavha);
+}
+.qs-plitka {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.qs-pl {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  padding: 16px;
+  border-radius: 20px;
+  border: 2px solid #0f172a;
+  background: #fff;
+  color: #0f172a;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 #0f172a;
+}
+.qs-pl svg {
+  color: #d6283a;
+}
+.qs-pl strong {
+  font: 800 18px/1.1 var(--f-sarlavha);
+}
+.qs-pl small {
+  font-size: 13px;
+  color: var(--matn-2);
+}
+.qs-tav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: #fff8db;
+  border: 2px dashed #ffc800;
+  color: #0f172a;
+  text-decoration: none;
+}
+.qs-tav__ik {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #0f172a;
+  color: #ffc800;
+}
+.qs-tav__m {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.qs-tav__m strong {
+  font: 800 17px/1.2 var(--f-sarlavha);
+}
+.qs-tav__m small {
+  font-size: 13px;
+  color: var(--matn-2);
+}
+.qs-tav__t {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 99px;
+  background: #d6283a;
+  color: #fff;
+  font: 700 14px/1 var(--f-matn);
+  white-space: nowrap;
+}
+@media (max-width: 559px) {
+  .qs-tav {
+    flex-wrap: wrap;
+  }
+  .qs-tav__t {
+    width: 100%;
+    justify-content: center;
+  }
+}
+.qs-oy {
+  display: grid;
+  gap: 12px;
+}
+.qs-oy__s {
+  margin: 0;
+  font: 800 24px/1.1 var(--f-sarlavha);
+}
+.qs-oy__q {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 168px;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  scrollbar-width: none;
+}
+@media (min-width: 1100px) {
+  .qs-oy__q {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+.qs-oy__k {
+  scroll-snap-align: start;
+  display: grid;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--soya);
+  color: var(--matn);
+  text-decoration: none;
+}
+.qs-oy__k img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.qs-oy__k strong {
+  padding: 10px 12px 12px;
+  font: 700 15px/1.2 var(--f-sarlavha);
+}
+.qs-qo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.qs-q {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+  min-height: 110px;
+  border-radius: 20px;
+  background: #0f172a;
+  color: #fff;
+  text-decoration: none;
+}
+.qs-q--key {
+  grid-column: 2;
+  text-align: right;
+}
+.qs-q small {
+  position: relative;
+  color: #ffc800;
+  font: 700 13px/1 var(--f-matn);
+}
+.qs-q strong {
+  position: relative;
+  font: 700 14px/1.25 var(--f-matn);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.qs-q__n {
+  position: absolute;
+  bottom: -18px;
+  right: 6px;
+  font: 900 80px/1 var(--f-sarlavha);
+  color: rgb(255 200 0 / 0.18);
+}
+.qs-q--key .qs-q__n {
+  right: auto;
+  left: 6px;
+}
+.qs .fh__ulash {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 3;
+}

@@ -221,7 +221,7 @@ function qonunQator(q) {
     bor = n >= 5;
   return h(
     bor ? 'a.qator.qonun' : 'button.qator.qonun.qonun--yoq',
-    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id), onclick: e => (e.preventDefault(), qonunVaraq(q, n)) } : { type: 'button', onclick: () => qonunVaraq(q, n) },
+    bor ? { href: '/sertifikat/qonun?id=' + encodeURIComponent(q.id) } : { type: 'button', onclick: () => qonunVaraq(q, n) },
     h('span.qonun__n', String(q.n)),
     h(
       'span.qator__matn',

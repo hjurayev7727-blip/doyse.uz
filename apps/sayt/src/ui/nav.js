@@ -18,7 +18,7 @@ export const BOLIMLAR = [
     toliq: 'Yuridik fanlar',
     ikon: 'fanlar',
     url: '/fanlar',
-    tavsif: "29 ta fan, 1–4 kurs: mavzular, mashqlar, konspekt va dosye.",
+    tavsif: "29 ta fan, 1–4 kurs: mavzular, mashqlar, testlar va o'yinlar.",
     rang: '#1F4FB8',
   },
   {
