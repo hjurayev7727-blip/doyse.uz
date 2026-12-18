@@ -23,10 +23,22 @@ const { PUBLIC_HUB } = await import('../src/center.mjs');
 const CH = await import('../src/chemp-hafta.mjs');
 const S = { db: { prepare }, env: { TG_API: 'http://127.0.0.1:1' }, get: async () => null, set: async () => {} };
 const ins = (cid, pk, name, score, ms, done = 1) =>
-  D.prepare('INSERT INTO cres (cid, pk, name, gr, ans, ts, score, ms, done) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').run(cid, pk, name, 'G1', '[]', 0, score, ms, done);
+  D.prepare('INSERT INTO cres (cid, pk, name, gr, ans, ts, score, ms, done) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').run(
+    cid,
+    pk,
+    name,
+    'G1',
+    '[]',
+    0,
+    score,
+    ms,
+    done,
+  );
 const usr = (tg, name) => D.prepare('INSERT INTO tg_user (tg, name, pk) VALUES (?, ?, ?)').run(tg, name, 'p' + tg);
 const ur = (k, tg, togri, ms, tugadi = 1) =>
-  D.prepare('INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts, togri, tugadi) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)').run(k + tg, tg, 'rasmiy', k, '[]', 45, 5400, 1000, togri, tugadi ? 1000 + ms : null);
+  D.prepare(
+    'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts, togri, tugadi) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+  ).run(k + tg, tg, 'rasmiy', k, '[]', 45, 5400, 1000, togri, tugadi ? 1000 + ms : null);
 ins('c2026-12-06', 'a', 'Ali', 15, 600000);
 ins('c2026-12-06', 'b', 'Vali', 17, 700000);
 ins('c2026-12-06', 'c', 'Gani', 17, 500000);
@@ -52,8 +64,14 @@ assert.equal(r.n, 45);
 assert.equal(r.min, 90);
 assert.equal(r.champ.name, 'Gani'); // eng oxirgi hafta (06.12), teng ball — tezrog'i
 assert.equal(r.weeks.length, 2);
-assert.deepEqual(r.weeks[0].list.map(x => x.fan), ['jh', 'dhn']);
-assert.deepEqual(r.weeks[1].list.map(x => x.fan), ['sert', 'jh']); // 29.11: sertifikat chempionati birinchi
+assert.deepEqual(
+  r.weeks[0].list.map(x => x.fan),
+  ['jh', 'dhn'],
+);
+assert.deepEqual(
+  r.weeks[1].list.map(x => x.fan),
+  ['sert', 'jh'],
+); // 29.11: sertifikat chempionati birinchi
 assert.equal(r.weeks[1].list[0].top[0].name, 'Sabrina');
 assert.equal(r.weeks[1].list[0].n, 45);
 

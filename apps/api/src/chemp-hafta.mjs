@@ -85,7 +85,9 @@ export async function chempBoshla(S, b) {
     vaqt = Math.max(60, Math.floor((Math.min(H.close, ts + CH_SERT.min * 60e3) - t) / 1000));
   if (!U)
     await S.db
-      .prepare('INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .prepare(
+        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+      )
       .bind(id, who.tg, 'rasmiy', H.k, JSON.stringify(L), L.length, vaqt, t)
       .run();
   return {
@@ -111,9 +113,13 @@ export async function chTarix(S, from, yashir = null) {
   const by = new Map();
   for (const r of results || []) {
     if (r.qonun === yashir) continue;
-    const kun = r.qonun === 'chemp2911' ? '2026-11-29' : r.qonun.slice(5, 9) + '-' + r.qonun.slice(9, 11) + '-' + r.qonun.slice(11, 13);
+    const kun =
+      r.qonun === 'chemp2911'
+        ? '2026-11-29'
+        : r.qonun.slice(5, 9) + '-' + r.qonun.slice(9, 11) + '-' + r.qonun.slice(11, 13);
     if (kun < from) continue;
-    if (!by.has(r.qonun)) by.set(r.qonun, { kun, cid: r.qonun, fan: 'sert', nom: 'A+ Sertifikat', k: r.k, n: r.jami || 45, top: [] });
+    if (!by.has(r.qonun))
+      by.set(r.qonun, { kun, cid: r.qonun, fan: 'sert', nom: 'A+ Sertifikat', k: r.k, n: r.jami || 45, top: [] });
     by.get(r.qonun).top.push({ name: r.name || 'Talaba', gr: '', score: r.togri || 0, ms: r.ms });
   }
   return [...by.values()];
@@ -123,7 +129,15 @@ export async function chTarix(S, from, yashir = null) {
 export async function chempMukofot(S, t = Date.now()) {
   const H = chHafta(t - CH_SERT.min * 60e3 - 3 * 60e3); // eng oxirgi yopilgan
   if (t < H.close + 3 * 60e3 || t > H.close + 2 * DAY) return null;
-  if (!(await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('chpz_' + H.k, String(t)).run()).meta.changes) return null;
+  if (
+    !(
+      await S.db
+        .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+        .bind('chpz_' + H.k, String(t))
+        .run()
+    ).meta.changes
+  )
+    return null;
   const { results } = await S.db
     .prepare(
       'SELECT u.tg, g.pk, g.name, u.togri, u.jami FROM sert_urinish u JOIN tg_user g ON g.tg = u.tg WHERE u.qonun = ? AND u.tugadi IS NOT NULL AND u.tugadi <= ? AND g.pk IS NOT NULL ORDER BY u.togri DESC, u.tugadi - u.ts ASC LIMIT 3',
@@ -142,7 +156,18 @@ export async function chempMukofot(S, t = Date.now()) {
     out.push([r.name, r.togri, n]);
     if (r.tg)
       enqueue(S, [
-        msgOf(r.tg, (i === 0 ? '👑 <b>Siz — Doyse chempioni!</b>' : '🏆 <b>Tabriklaymiz!</b>') + ' Yakshanba chempionatida <b>' + (i + 1) + '-o‘rin</b> (' + r.togri + '/' + (r.jami || 45) + ').' + (n ? ' Hisobingizga <b>' + n + ' coin</b> qo‘shildi.' : '')),
+        msgOf(
+          r.tg,
+          (i === 0 ? '👑 <b>Siz — Doyse chempioni!</b>' : '🏆 <b>Tabriklaymiz!</b>') +
+            ' Yakshanba chempionatida <b>' +
+            (i + 1) +
+            '-o‘rin</b> (' +
+            r.togri +
+            '/' +
+            (r.jami || 45) +
+            ').' +
+            (n ? ' Hisobingizga <b>' + n + ' coin</b> qo‘shildi.' : ''),
+        ),
       ]);
   }
   return out;
@@ -161,13 +186,22 @@ export async function chempEloni(S, t = Date.now()) {
     dow = tkDow(t),
     k = dow === 6 && h === 18 ? 'ann' : dow === 0 && h === 19 ? 'rem' : dow === 0 && h === 20 ? 'go' : null;
   if (!k || chHafta(t).open - t > 2 * DAY) return {};
-  if (!(await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('chel_' + k + '_' + tkKun(t), '1').run()).meta.changes) return {};
+  if (
+    !(
+      await S.db
+        .prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)')
+        .bind('chel_' + k + '_' + tkKun(t), '1')
+        .run()
+    ).meta.changes
+  )
+    return {};
   const url = 'https://t.me/' + botName(env) + '?startapp=chempionat',
     kb = { inline_keyboard: [[{ text: k === 'go' ? '🔴 Qatnashish' : '🏆 Chempionat', url }]] };
   const { results: C } = await S.db.prepare('SELECT DISTINCT chat FROM tg_chat').all();
   for (const c of C || []) enqueue(S, [msgOf(c.chat, MATN[k], kb)]);
   const { results: U } = await S.db.prepare("SELECT tg FROM tg_user WHERE r = 's' AND st = 'ok' AND blocked = 0").all();
   let n = 0;
-  for (const u of U || []) if (await capSend(S, u.tg, [msgOf(u.tg, MATN[k], kb)], k === 'go' ? 'must' : k === 'rem' ? 'imp' : 'promo')) n++;
+  for (const u of U || [])
+    if (await capSend(S, u.tg, [msgOf(u.tg, MATN[k], kb)], k === 'go' ? 'must' : k === 'rem' ? 'imp' : 'promo')) n++;
   return { [k]: n };
 }

@@ -669,7 +669,17 @@ export const PUBLIC_HUB = {
     const t = tNow(S, b),
       H = chHafta(t),
       st = t < H.open ? 'soon' : 'open';
-    const out = { ok: 1, now: t, st, cid: H.k, open: H.open, close: H.close, min: CH_SERT.min, n: CH_SERT.y1 + CH_SERT.y2 + CH_SERT.o, fmt: 'sert' };
+    const out = {
+      ok: 1,
+      now: t,
+      st,
+      cid: H.k,
+      open: H.open,
+      close: H.close,
+      min: CH_SERT.min,
+      n: CH_SERT.y1 + CH_SERT.y2 + CH_SERT.o,
+      fmt: 'sert',
+    };
     if (st === 'open') {
       const c = await S.db.prepare('SELECT COUNT(*) AS n FROM sert_urinish WHERE qonun = ?').bind(H.k).first();
       out.cnt = c?.n || 0;
@@ -689,13 +699,29 @@ export const PUBLIC_HUB = {
         fan = r.cid.slice(12) || 'jh',
         W = hafta(d);
       if (!W.has(r.cid))
-        W.set(r.cid, { cid: r.cid, fan, nom: fan === 'jh' ? 'Jinoyat huquqi' : ARENA[fan]?.n || fan.toUpperCase(), k: r.k, n: chList(r.cid)?.length || 20, top: [] });
-      W.get(r.cid).top.push({ name: r.name || 'Talaba', gr: r.gr || '', score: Math.round(r.score * 10) / 10, ms: r.ms });
+        W.set(r.cid, {
+          cid: r.cid,
+          fan,
+          nom: fan === 'jh' ? 'Jinoyat huquqi' : ARENA[fan]?.n || fan.toUpperCase(),
+          k: r.k,
+          n: chList(r.cid)?.length || 20,
+          top: [],
+        });
+      W.get(r.cid).top.push({
+        name: r.name || 'Talaba',
+        gr: r.gr || '',
+        score: Math.round(r.score * 10) / 10,
+        ms: r.ms,
+      });
     }
     const ustun = x => (x.fan === 'sert' ? 2 : x.fan === 'jh' ? 1 : 0);
     out.weeks = [...by.entries()]
       .sort((a, c) => (a[0] < c[0] ? 1 : -1))
-      .map(([d, W]) => ({ d, open: contestWin('c' + d).open, list: [...W.values()].map(({ kun, ...x }) => x).sort((a, c) => ustun(c) - ustun(a) || c.k - a.k) }));
+      .map(([d, W]) => ({
+        d,
+        open: contestWin('c' + d).open,
+        list: [...W.values()].map(({ kun, ...x }) => x).sort((a, c) => ustun(c) - ustun(a) || c.k - a.k),
+      }));
     const w = out.weeks[0];
     if (w) {
       const m = w.list[0];
@@ -705,12 +731,16 @@ export const PUBLIC_HUB = {
     const me = b.token || b.stok ? await webWho(S, b).catch(() => null) : null;
     if (me?.tg) {
       const u = await S.db
-        .prepare("SELECT qonun, togri, jami, tugadi - ts AS ms FROM sert_urinish WHERE tg = ? AND qonun LIKE 'chemp%' AND tugadi IS NOT NULL ORDER BY ts DESC LIMIT 1")
+        .prepare(
+          "SELECT qonun, togri, jami, tugadi - ts AS ms FROM sert_urinish WHERE tg = ? AND qonun LIKE 'chemp%' AND tugadi IS NOT NULL ORDER BY ts DESC LIMIT 1",
+        )
         .bind(me.tg)
         .first();
       if (u && !(st === 'open' && u.qonun === H.k)) {
         const o = await S.db
-          .prepare('SELECT COUNT(*) AS n FROM sert_urinish WHERE qonun = ? AND tugadi IS NOT NULL AND (togri > ? OR (togri = ? AND tugadi - ts < ?))')
+          .prepare(
+            'SELECT COUNT(*) AS n FROM sert_urinish WHERE qonun = ? AND tugadi IS NOT NULL AND (togri > ? OR (togri = ? AND tugadi - ts < ?))',
+          )
           .bind(u.qonun, u.togri, u.togri, u.ms)
           .first();
         out.my = { k: u.qonun, togri: u.togri, jami: u.jami, orin: (o?.n || 0) + 1 };
