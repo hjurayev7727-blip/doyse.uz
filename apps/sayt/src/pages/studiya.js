@@ -164,7 +164,7 @@ function yangiDars(F, format, fanId) {
   });
   const fanTanla = h('select.kiritma', { 'aria-label': 'Fan', onchange: () => mavzuChiz() }, ...F.map(f => h('option', { value: f.id }, f.n)));
   fanTanla.value = (st.sets[0] || '').split('-')[0] || fanId || F[0]?.id || '';
-  const mvRuyxat = h('div.kon-mv__ruy', { role: 'group', 'aria-label': 'Fan mavzulari' });
+  const mvRuyxat = h('div.kon-mv__ruy.kon-mv__lenta', { role: 'group', 'aria-label': 'Fan mavzulari' });
   const mvChip = h('div.kon-mv__chip', { 'aria-live': 'polite' });
   const belgi = (set, on) => {
     const i = st.sets.indexOf(set);
