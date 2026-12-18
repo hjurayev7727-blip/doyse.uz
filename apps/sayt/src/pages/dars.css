@@ -352,3 +352,6 @@
   margin: 0;
   padding: 0;
 }
+.dars-kod__tugmalar {
+  grid-template-columns: minmax(0, 1fr);
+}

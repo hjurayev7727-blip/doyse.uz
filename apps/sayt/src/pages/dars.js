@@ -7,7 +7,6 @@ import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
 import { kodForma } from './kod.js';
 import { qrTugma } from '../core/qr.js';
-import { ikon } from '../ui/ikon.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
@@ -89,14 +88,14 @@ export default async function dars({ p, query }) {
   const ustozmi = ustozG.length > 0 || darslarim.length > 0;
   const oquvchimi = !!aplus || sinflar.length > 0 || vazifalar.length > 0;
   // 17.12 (Sultan 19A, 38B): «O'quvchi sifatida / Ustoz sahifasi» almashtirgichi yo'q — talaba qismi tepada, ustoz bloklari sahifa pastida
-  // 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): sariq banner (maskotsiz — ekranda pet bor, Sultan 15:37), 6 katak, alohida QR tugmasi, kodsiz o'ynash tugmasi
+  // 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): sariq banner (maskotsiz — ekranda pet bor, Sultan 15:37), 6 katak, alohida QR tugmasi («Kodsiz o'ynash» olindi — talaba chalg'imasin, Sultan 15:38)
   const forma = kodForma();
   const kod = h(
     'section.dars-kod.dars-kod--vau',
     h('span.dars-kod__nur', { 'aria-hidden': 'true' }),
     h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!')),
     forma,
-    h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus), h('a.btn.btn--oq.btn--keng.dars-kod__yakka', { href: '/oyinlar' }, ikon('oyinlar', { o: 18 }), h('span', 'Kodsiz o‘ynash'))),
+    h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)),
   );
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida
