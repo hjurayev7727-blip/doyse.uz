@@ -43,7 +43,8 @@
 .fk__nom { display: flex; align-items: center; gap: 2px; margin: 0; font: 900 24px var(--f-sarlavha); }
 .fk__raqam { display: grid; place-items: center; padding: 6px 14px; border-radius: 12px; background: #ffc800; color: #0f172a; font-size: 20px; }
 .fk__nom small { margin-left: auto; font: 600 14px var(--f-matn, inherit); color: var(--matn-2, #64748b); }
-.fk__qator { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.fk__qator { display: grid; grid-auto-flow: column; grid-auto-columns: 250px; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 12px; scrollbar-width: thin; scrollbar-color: #ffc800 transparent; }
+.fk__qator .fr { scroll-snap-align: start; }
 .fr {
   display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--yuza, #fff); color: var(--matn, #0f172a);
   text-decoration: none; box-shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 10px 24px -14px rgb(15 23 42 / 0.3);
