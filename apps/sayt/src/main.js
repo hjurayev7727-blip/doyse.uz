@@ -11,6 +11,7 @@ import './styles/harakat.css';
 import './styles/maskot.css';
 import './styles/bayram.css';
 import './styles/telefon.css'; // 17.12: telefon va mini app yangi dizayni
+import './styles/kompyuter.css'; // 18.12: kompyuter telefon bilan bitta dizaynda (shisha menyu, uycha)
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';

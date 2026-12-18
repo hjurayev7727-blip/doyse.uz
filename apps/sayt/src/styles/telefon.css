@@ -104,15 +104,17 @@
     color: var(--matn);
     font-weight: 800;
   }
+}
+/* 18.12 (Sultan): uycha uslubi media'dan tashqarida — kompyuterda chap menyuda ham ishlatiladi */
   .uy {
     position: relative;
     display: block;
     width: 80px;
     height: 70px;
-    margin-top: -40px;
     transition: transform 0.18s var(--ease);
     filter: drop-shadow(0 8px 12px rgb(15 23 42 / 18%));
   }
+  .tab--markaz .uy { margin-top: -40px; }
   .tab--markaz:active .uy {
     transform: scale(0.93);
   }
@@ -297,6 +299,8 @@
     .uy__yalt,
     .uy__z { animation: none !important; }
   }
+/* 18.12 tuzatish: uycha uslubi yuqorida hamma o'lchamda (kompyuter chap menyusida ham uycha bor) */
+@media (max-width: 1023px) {
 
   /* 18.12 (Sultan): faol tab — sariq bo'yoq emas, liquid glass tomchi: shaffof, yorug'likni sindiradi, chetlari yaltiraydi */
   .tablar > .sirpan {

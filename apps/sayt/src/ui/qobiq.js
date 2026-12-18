@@ -82,6 +82,8 @@ export function qobiqYasash(ildiz) {
       h('a.logo.panel__logo', { href: '/', 'aria-label': 'Doyse — bosh sahifa' }, logo(30), h('span.logo__soz', 'doyse', h('span.logo__uz', '.uz'))),
     ),
     ...PANEL.map(guruh),
+    // 18.12 (Sultan): kompyuterda ham Doysecha uychasi — chap menyu pastida; bosilsa Studio (telefondagi markaziy tab kabi)
+    h('a.panel__uy', { href: '/studiya', title: 'Doysecha uyi · Studio', 'aria-label': 'Studio: yaratish' }, uycha(), h('span.panel__uy-nom', 'Doysecha uyi')),
   );
   const tablar = h(
     'nav.tablar.shisha',
@@ -124,14 +126,15 @@ export function qobiqYasash(ildiz) {
 let vaqtinchaOchiq = false;
 function menyuHolat() {
   const tor = innerWidth < 1280;
-  const yigiq = tor ? !vaqtinchaOchiq : ol(K_MENYU) === 'yigiq';
+  // 18.12 (Sultan «yoyilmaydi»): kompyuterda sukut — yig'iq shisha rels, sichqoncha borsa yoyiladi; burger bilan doim ochiq qilinadi
+  const yigiq = tor ? !vaqtinchaOchiq : ol(K_MENYU) !== 'ochiq';
   document.documentElement.classList.toggle('menyu-yigiq', yigiq);
   document.documentElement.classList.toggle('menyu-ustida', tor && vaqtinchaOchiq);
   el.panel?.querySelector('.burger')?.setAttribute('aria-expanded', String(!yigiq));
 }
 function menyuAlmashtir() {
   if (innerWidth < 1280) vaqtinchaOchiq = !vaqtinchaOchiq;
-  else yoz(K_MENYU, ol(K_MENYU) === 'yigiq' ? 'ochiq' : 'yigiq');
+  else yoz(K_MENYU, ol(K_MENYU) === 'ochiq' ? 'yigiq' : 'ochiq');
   menyuHolat();
 }
 
