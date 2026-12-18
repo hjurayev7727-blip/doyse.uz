@@ -336,3 +336,20 @@
     animation: none;
   }
 }
+.dars-kod__rasm { display: none; }
+/* 19.12 (Sultan): kompyuterda faqat brend ranglari — to'q ko'k + sariq, emoji o'rniga Gemini rasmi */
+@media (min-width: 1024px) {
+  .dars-kod--vau {
+    background: radial-gradient(70% 90% at 85% 10%, rgba(255, 200, 0, 0.28), transparent 60%), radial-gradient(60% 80% at 0% 100%, rgba(214, 40, 58, 0.35), transparent 60%), #0f172a;
+    box-shadow: 0 22px 44px -18px rgba(15, 23, 42, 0.6);
+  }
+  .dars-kod--vau .dars-kod__belgi { display: none; }
+  .dars-kod--vau .dars-kod__nom { text-shadow: 0 4px 0 #d6283a, 0 8px 18px rgba(0, 0, 0, 0.3); }
+  .dars-kod__rasm { display: block; position: absolute; left: 24px; top: 50%; width: 150px; height: 150px; transform: translateY(-50%) rotate(-6deg); filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.35)); pointer-events: none; }
+}
+@media (min-width: 1024px) {
+  .dars-kod--vau .kod-katak { color: #0f172a; box-shadow: 0 6px 0 #ffc800, 0 12px 20px -8px rgba(0, 0, 0, 0.45); }
+  .dars-kod--vau .kod-katak:focus { box-shadow: 0 6px 0 #ffc800; }
+  .dars-kod--vau .kod-forma > .btn { background: #ffc800; color: #0f172a; animation: none; box-shadow: 0 7px 0 #b38c00, 0 0 0 6px rgba(255, 200, 0, 0.2); }
+  .dars-kod--vau .kod-forma > .btn:active { box-shadow: 0 3px 0 #b38c00; }
+}

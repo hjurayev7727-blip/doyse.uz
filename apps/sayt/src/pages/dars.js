@@ -96,6 +96,8 @@ export default async function dars({ p, query }) {
   const kod = h(
     'section.dars-kod.dars-kod--vau',
     ...['⚖️', '🎓', '📚', '⭐'].map((b, i) => h('span.dars-kod__belgi', { class: 'dars-kod__belgi--' + (i + 1), 'aria-hidden': 'true' }, b)),
+    // 19.12 (Sultan): kompyuterda brend ranglari + Gemini rasmi
+    h('img.dars-kod__rasm', { src: '/rasm/bezak/dars.webp', alt: '', 'aria-hidden': 'true', loading: 'lazy', width: 220, height: 220 }),
     h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!'), soni),
     forma,
   );

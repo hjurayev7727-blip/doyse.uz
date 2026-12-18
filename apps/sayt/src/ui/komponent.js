@@ -29,8 +29,8 @@ const BANNER = {
 // 19.12 (karta 2A): kompyuterda sarlavha — bo'lim rangidagi hero banner (data-b), o'ngda katta bezak ikonka, ichida ixtiyoriy «ichi» (raqamlar, balans).
 const BEZAK = { kabinet: 'profil', coin: 'hamyon', kazus: 'tarozi', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'yulduz', duel: 'kubok', musobaqa: 'kubok', kitob: 'kitob' };
 // 19.12 (Sultan): kompyuter bannerida Gemini'da chizilgan bo'lim rasmi (faqat brend ranglarida), telefonda ko'rinmaydi
-// 19.12: Gemini bezak rasmlari (brend ranglari). Qolganlari (dars, oyinlar, studiya, chat, tariflar, chempionat) Chrome ulanganda qo'shiladi
-const BEZAK_RASM = { kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat' };
+// 19.12: Gemini bezak rasmlari (faqat brend ranglari)
+const BEZAK_RASM = { kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'tariflar', duel: 'chempionat', musobaqa: 'chempionat', chempionat: 'chempionat' };
 export function sarlavha({ yol = [], nom, izoh, amal, tab, ichi } = {}) {
   const bk = typeof location !== 'undefined' ? location.pathname.split('/')[1] || 'bosh' : 'bosh';
   const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];

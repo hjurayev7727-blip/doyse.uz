@@ -257,7 +257,7 @@ function yangiDars(F, format, fanId, boshMavzu = {}) {
   };
   // 22A (komp-vau): kompyuterda Ma'ruza/Seminar — rasmli katta kartalar
   const KOMP = komp();
-  const TUR_RASM = { maruza: ['/rasm/kampus/auditoriya.webp', 'Slaydlar doskada, ichida savollar'], seminar: ['/rasm/kampus/kutubxona.webp', 'Savol-javob, o‘yin va kazus'] };
+  const TUR_RASM = { maruza: ['/rasm/studio/maruza.webp', 'Slaydlar doskada, ichida savollar'], seminar: ['/rasm/studio/seminar.webp', 'Savol-javob, o‘yin va kazus'] };
   const TURLAR2 = [
     ['maruza', 'Ma’ruza'],
     ['seminar', 'Seminar'],
