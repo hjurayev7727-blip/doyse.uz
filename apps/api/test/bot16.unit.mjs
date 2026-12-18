@@ -139,10 +139,12 @@ if (day) {
     '20:00: faqat 6002 ga (6001 — ikki fanda 11 ta, 6003 — faolsiz): ' + JSON.stringify({ eve: out.eve, to }),
   );
   ok(
-    /Seriyamiz 1 kun/.test(sent[0]?.p.text || sent[0]?.p.caption || '') &&
-      /yana atigi 7 ta/.test(sent[0]?.p.text || sent[0]?.p.caption || '') &&
+    // 18.12 (Sultan karta 7): eslatma Doysecha rasmi bilan (sendPhoto, matn caption'da)
+    sent[0]?.m === 'sendPhoto' &&
+      /Seriyamiz 1 kun/.test(sent[0]?.p.caption || '') &&
+      /yana atigi 7 ta/.test(sent[0]?.p.caption || '') &&
       sent[0].p.reply_markup.inline_keyboard[0].length === 1,
-    'matn va bitta tugma: ' + (sent[0]?.p.text || sent[0]?.p.caption),
+    'matn va bitta tugma: ' + JSON.stringify(sent[0]),
   );
 } else ok(out.eve === 0, "tunda me'yor — 0");
 ok(q < 20, "kechki eslatma: so'rovlar soni foydalanuvchilar soniga bog'liq emas — " + q);
