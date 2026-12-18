@@ -99,7 +99,7 @@ export default async function dars({ p, query }) {
     h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', 'Ustoz bergan kod bilan.')),
     h('div.dars-kod__amal', ...kodIxcham()),
     // 17.12 (telefon 9A): kodsiz — o'zi o'ynash
-    h('a.dars-kod__yakka', { href: '/oyinlar?t=yakka' }, 'Kod yo‘qmi? Yakka o‘ynash →'),
+    h('a.dars-kod__yakka', { href: '/oyinlar' }, 'Kod yo‘qmi? Yakka o‘ynash →'),
   );
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida

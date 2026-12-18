@@ -58,8 +58,12 @@ export default async function oyin({ p, query }) {
   }
   if (!zanjir.length) zanjir = ['quiz'];
   const nom = zanjir.length === 1 ? mex(zanjir[0])?.nom || "O'yin" : "O'yinlar zanjiri";
+  // 18.12 (Sultan): O'yinlar sahifasidan — ?n=5..50 (savollar soni), ?aralash=<fan> (mavzusiz: butun fandan aralash)
+  const son = Number(query.get('n')) >= 5 && Number(query.get('n')) <= 50 ? Math.round(Number(query.get('n'))) : 0;
+  const aralashF = query.get('aralash') || '';
+  if (aralashF && !setId) setId = [...MAV.keys()].find(k => k.startsWith(aralashF + '-') && MAV.get(k).tur.has('quiz')) || '';
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith((S.joriyFan || 'jh') + '-')) || [...MAV.keys()][0] || '';
-  const node = sozlash({ MAV, fanN, zanjir, setId, gid });
+  const node = sozlash({ MAV, fanN, zanjir, setId, gid, son, aralashF: aralashF && setId.startsWith(aralashF + '-') ? aralashF : '' });
   // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
   // 15.12: mehmon avval sahifani ko'radi — o'zi boshlanmaydi
   if (query.get('go') === '1' && MAV.has(setId) && kirganmi()) {
@@ -71,7 +75,7 @@ export default async function oyin({ p, query }) {
 }
 
 /* ---------- 1. Sozlash: mavzu + o'yinlar zanjiri ---------- */
-function sozlash({ MAV, fanN, zanjir, setId, gid }) {
+function sozlash({ MAV, fanN, zanjir, setId, gid, son = 0, aralashF = '' }) {
   const asl = setId;
   let fan = MAV.get(setId)?.fan || 'jh';
   let tanlangan = [...zanjir];
@@ -163,15 +167,17 @@ function sozlash({ MAV, fanN, zanjir, setId, gid }) {
           ikonka: 'strelka',
           onclick: async () => {
             if (!tanlangan.length) return mount(xabar, xabarnoma("Kamida bitta o'yin tanlang.", 'xato'));
-            const manzil = `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${setId}`;
+            const ar = aralashF && setId === asl ? aralashF : '';
+            const qosh = (son ? '&n=' + son : '') + (ar ? '&aralash=' + ar : '') + (son || ar ? '&go=1' : '');
+            const manzil = `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${ar ? '' : setId}${qosh}`;
             if (!kirganmi()) return bor(kirishUrl(manzil));
             const r = await api('web.play', { token: S.token });
             if (r?.err === 'limit') return mount(xabar, h('div.oy-limit', xabarnoma('Bugungi bepul o‘yinlar tugadi. Ertaga yana 3 ta, Premium bilan cheksiz.', 'xato'), tugma('Premium olish', { href: '/tariflar' })));
             if (r?.err) return mount(xabar, xabarnoma(xatoMatni(r.err), 'xato'));
-            const m = { ...MAV.get(setId), gid: setId === asl ? gid : '' };
+            const m = ar ? { id: ar + '-aralash', fan: ar, t: 'aralash', nom: 'Aralash: ' + (fanN.get(ar) || ''), tur: new Set(['quiz']), aralash: true } : { ...MAV.get(setId), gid: setId === asl ? gid : '' };
             history.replaceState(history.state, '', manzil);
             const ildiz = document.querySelector('.oy-sozlash');
-            o_ynat(ildiz, { m, MAV, zanjir: tanlangan });
+            o_ynat(ildiz, { m, MAV, zanjir: tanlangan, son: son ? Object.fromEntries(tanlangan.map(k => [k, son])) : undefined });
           },
         }),
       ),
@@ -182,11 +188,20 @@ function sozlash({ MAV, fanN, zanjir, setId, gid }) {
 }
 
 /* ---------- 2. Ma'lumot yuklash (eski load3 bilan bir xil) ---------- */
-export async function yukla(m, MAV, zanjir) {
+export async function yukla(m, MAV, zanjir, kerakSon = 0) {
   const kerak = new Set(zanjir.map(k => TALAB[k][0]));
   const D = { q: [], p: [], t: [], w: [], o: [], i: {} };
   const ish = [];
-  if (kerak.has('q') && m.tur.has('quiz')) ish.push(apiGet('oyin', { id: m.id + '-quiz' }, { ttl: 0 }).then(r => r?.items && D.q.push(...r.items)));
+  // 18.12: aralash — butun fanning tasodifiy mavzularidan (kerakli songacha, ko'pi bilan 8 so'rov)
+  if (m.aralash && kerak.has('q')) {
+    const need = kerakSon || zanjir.filter(k => TALAB[k][0] === 'q').reduce((a, k) => a + TALAB[k][1], 0);
+    const L = aralash([...MAV.values()].filter(x => x.fan === m.fan && x.tur.has('quiz'))).slice(0, 8);
+    for (const x of L) {
+      if (D.q.length >= need * 1.5) break;
+      const r = await apiGet('oyin', { id: x.id + '-quiz' }, { ttl: 0 });
+      if (r?.items) D.q.push(...r.items);
+    }
+  } else if (kerak.has('q') && m.tur.has('quiz')) ish.push(apiGet('oyin', { id: m.id + '-quiz' }, { ttl: 0 }).then(r => r?.items && D.q.push(...r.items)));
   if (kerak.has('p') && m.tur.has('xotira')) ish.push(apiGet('oyin', { id: m.id + '-xotira' }, { ttl: 0 }).then(r => r?.pairs && D.p.push(...r.pairs)));
   if (kerak.has('t') && m.tur.has('tasnif')) ish.push(apiGet('oyin', { id: m.id + '-tasnif' }, { ttl: 0 }).then(r => r?.items && D.t.push(r)));
   if (kerak.has('w') && SOZ_FAN[m.fan]) ish.push(getJ('/soz/' + m.fan + '.json').then(r => D.w.push(...((r || {})[m.id] || []).filter(x => /^[a-zʻ‘’']{3,10}$/i.test(String(x.w || ''))))));
@@ -194,7 +209,8 @@ export async function yukla(m, MAV, zanjir) {
   await Promise.all(ish);
   // savol yetmasa — shu fanning boshqa mavzularidan to'ldiriladi
   const nq = zanjir.filter(k => TALAB[k][0] === 'q').reduce((a, k) => a + TALAB[k][1], 0);
-  for (const x of [...MAV.values()].filter(x => x.fan === m.fan && x.id !== m.id && x.tur.has('quiz'))) {
+  // 18.12 (karta 11): savollar soni tanlangan bo'lsa — faqat shu mavzu savollari (boshqa mavzudan to'ldirilmaydi)
+  for (const x of m.aralash || (kerakSon && D.q.length >= 3) ? [] : [...MAV.values()].filter(x => x.fan === m.fan && x.id !== m.id && x.tur.has('quiz'))) {
     if (D.q.length >= nq) break;
     const r = await apiGet('oyin', { id: x.id + '-quiz' }, { ttl: 0 });
     if (r?.items) D.q.push(...r.items);
@@ -232,7 +248,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
   mount(ildiz.parentNode, ekran);
   scrollTo({ top: 0 });
   mount(maydon, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Savollar tayyorlanmoqda…')));
-  const D = tayyorD || (await yukla(m, MAV, zanjir));
+  const D = tayyorD || (await yukla(m, MAV, zanjir, son ? Math.max(...Object.values(son)) : 0));
   const take = (k, n) => {
     const a = D[k];
     const out = [];
@@ -263,7 +279,9 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
     nomEl.textContent = o.nom;
     nuqtaChiz();
     const tur = TALAB[key][0];
-    const n = son?.[key] || (yakka && zanjir.length === 1 && TALAB[key][0] === 'q' ? 10 : TALAB[key][1]);
+    let n = son?.[key] || (yakka && zanjir.length === 1 && TALAB[key][0] === 'q' ? 10 : TALAB[key][1]);
+    // 18.12: tanlangan son mavzudagi savoldan ko'p bo'lsa — bor savollar (takrorlanmaydi)
+    if (yakka && son?.[key] && TALAB[key][0] === 'q' && D.q.length >= 3) n = Math.min(n, D.q.length);
     const yetarli = { q: D.q.length >= 3, p: D.p.length >= 3, t: D.t.length > 0, w: D.w.length > 0, o: D.o.length > 0 }[tur];
     if (!yetarli) {
       natija.push({ key, yoq: 1 });
@@ -329,7 +347,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           if (tugadi) return;
           tugadi = true;
           const p = Math.max(0, Math.min(1, ulush || 0));
-          const nn = Math.max(1, Math.min(30, son || n));
+          const nn = Math.max(1, Math.min(50, son || n));
           const ok = Math.round(p * nn);
           natija.push({ key, n: nn, ok });
           if (!tayyorD) api('web.result', { token: S.token, id: 'mix-' + key, fan: m.fan, n: nn, ok });
@@ -388,7 +406,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           h(
             'div.oy-bayram__amal',
             tugma('Yana', { ikonka: 'strelka', keng: true, onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
-            tugma("Boshqa o'yin", { tur: 'oq', href: chiqish === '/oyinlar' ? '/oyinlar?t=yakka' : chiqish }),
+            tugma("Boshqa o'yin", { tur: 'oq', href: chiqish }),
             tugma('Duel', { tur: 'oq', href: '/duel' }),
           ),
         ),

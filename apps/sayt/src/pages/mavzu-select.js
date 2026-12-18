@@ -85,6 +85,7 @@ export function mavzuQidiruv(F, { bosh: set0, ozgar, filtr, soni = false, limit 
     node: h('div.mq' + (soni ? '.mq--soni' : ''), kiritma, belgi, ruyxat),
     val: () => tanlangan?.set || '',
     nom: () => tanlangan?.nom || '',
+    son: () => tanlangan?.n || 0, // 18.12: mavzudagi savollar soni (O'yinlar: savol soni tanlovi)
     fan: () => tanlangan?.fan || '',
     matn: () => kiritma.value.trim(), // 17.12: ro'yxatda yo'q mavzu (AI va «O'zim yozaman» uchun)
     qoy: set => qoy(L.find(y => y.set === set) || null),
