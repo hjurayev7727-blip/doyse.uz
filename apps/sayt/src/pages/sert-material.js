@@ -205,14 +205,8 @@ async function qonun(id) {
     ),
   );
 
-  // 10: aqlli tavsiya — natijaga qarab
-  const tav =
-    !bor_ ? null
-    : best == null ? ['Avval test ishlang', 'Natijangizga qarab keyingi qadamni aytamiz.', 'Testni boshlash', testUrl]
-    : best < 70 ? ['Xatolar ustida ishlang', best + '% — xato qilgan savollaringiz qayta beriladi.', 'Xatolar ustida', '/mashq/aqlli?bank=sert']
-    : best < 80 ? ['Yana bir urinish', '80% dan oshsa — bu qonun tayyor.', 'Qayta test', testUrl]
-    : ['Bu qonun tayyor!', 'Endi imtihon formatida sinab ko‘ring.', 'Imtihon', '/sertifikat/sinov'];
-  const tavsiya = tav && h('a.qs-tav', { href: tav[3] }, h('span.qs-tav__ik', ikon('uchqun', { o: 24 })), h('span.qs-tav__m', h('strong', tav[0]), h('small', tav[1])), h('span.qs-tav__t', tav[2], ikon('strelka', { o: 18 })));
+  // 18.12 (Sultan): eng pastda doim «Xatolar ustida ishlash» (sertifikat banki bo'yicha xato qilingan savollar)
+  const tavsiya = h('a.qs-tav', { href: '/mashq/aqlli?bank=sert' }, h('span.qs-tav__ik', ikon('uchqun', { o: 24 })), h('span.qs-tav__m', h('strong', 'Xatolar ustida ishlash')), h('span.qs-tav__t', 'Boshlash', ikon('strelka', { o: 18 })));
 
   // 9: 6 o'yin rasmli qator
   const oyinlar = QONUN_OYIN.map(x => MEXANIKA.find(o => o.id === x)).filter(Boolean);
