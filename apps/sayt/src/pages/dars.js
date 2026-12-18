@@ -91,12 +91,23 @@ export default async function dars({ p, query }) {
   // 17.12 (Sultan 19A, 38B): «O'quvchi sifatida / Ustoz sahifasi» almashtirgichi yo'q — talaba qismi tepada, ustoz bloklari sahifa pastida
   // 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): sariq banner (maskotsiz — ekranda pet bor, Sultan 15:37), 6 katak, alohida QR tugmasi («Kodsiz o'ynash» olindi — talaba chalg'imasin, Sultan 15:38)
   const forma = kodForma();
+  const soni = h('span.dars-kod__soni', { hidden: true });
   const kod = h(
     'section.dars-kod.dars-kod--vau',
     ...['⚖️', '🎓', '📚', '⭐'].map((b, i) => h('span.dars-kod__belgi', { class: 'dars-kod__belgi--' + (i + 1), 'aria-hidden': 'true' }, b)),
-    h('h2.dars-kod__nom', 'Darsga qo‘shil!'),
+    h('div.dars-kod__bosh', h('h2.dars-kod__nom', 'Darsga qo‘shil!'), soni),
     forma,
   );
+  // 18.12 16:17 (Sultan): «necha kishi darsda» — faqat haqiqiy son (ochiq jonli xonalar), 0 bo'lsa ko'rinmaydi
+  api('web.live.soni', {})
+    .then(r => {
+      const n = Number(r?.n) || 0;
+      if (n > 0) {
+        soni.textContent = '🔥 ' + n.toLocaleString('ru-RU') + ' kishi hozir darsda';
+        soni.hidden = false;
+      }
+    })
+    .catch(() => {});
   // 18.12 15:51 (Sultan): sarlavha markazda, QR skaner «Kirish»dan oldin va ko'zga tashlanadigan
   forma.insertBefore(h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus)), forma.querySelector('button[type=submit]'));
 

@@ -192,6 +192,25 @@
   color: #fff;
   text-shadow: 0 4px 0 #b84a00, 0 8px 18px rgba(0, 0, 0, 0.25);
 }
+.dars-kod__bosh {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.dars-kod__soni {
+  padding: 6px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.dars-kod__soni[hidden] {
+  display: none;
+}
 .dars-kod--vau .kod-forma {
   position: relative;
   display: grid;
