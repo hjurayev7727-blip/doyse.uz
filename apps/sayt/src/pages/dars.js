@@ -5,7 +5,10 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
-import { kodIxcham } from './kod.js';
+import { kodForma } from './kod.js';
+import { qrTugma } from '../core/qr.js';
+import { maskot } from '../ui/maskot.js';
+import { ikon } from '../ui/ikon.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import './dars.css';
@@ -87,13 +90,14 @@ export default async function dars({ p, query }) {
   const ustozmi = ustozG.length > 0 || darslarim.length > 0;
   const oquvchimi = !!aplus || sinflar.length > 0 || vazifalar.length > 0;
   // 17.12 (Sultan 19A, 38B): «O'quvchi sifatida / Ustoz sahifasi» almashtirgichi yo'q — talaba qismi tepada, ustoz bloklari sahifa pastida
+  // 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): sariq banner, Doysecha, 6 katak, alohida QR tugmasi, kodsiz o'ynash tugmasi
+  const forma = kodForma();
   const kod = h(
-    'section.karta.dars-kod',
-    // 16.12 (Sultan): kod shu yerning o'zida yoziladi yoki QR skaner qilinadi; tur o'zi aniqlanadi
-    h('div', h('h2.h3', 'Darsga qo‘shilish'), h('p.kichik', 'Ustoz bergan kod bilan.')),
-    h('div.dars-kod__amal', ...kodIxcham()),
-    // 17.12 (telefon 9A): kodsiz — o'zi o'ynash
-    h('a.dars-kod__yakka', { href: '/oyinlar' }, 'Kod yo‘qmi? Yakka o‘ynash →'),
+    'section.dars-kod.dars-kod--vau',
+    h('span.dars-kod__nur', { 'aria-hidden': 'true' }),
+    h('div.dars-kod__bosh', maskot({ kay: 'salom', o: 92, cls: 'dars-kod__maskot' }), h('div', h('h2.dars-kod__nom', 'Darsga qo‘shil!'), h('p.dars-kod__izoh', 'Ustoz doskada ko‘rsatgan kodni yozing yoki QR kodni skanerlang.'))),
+    forma,
+    h('div.dars-kod__tugmalar', qrTugma(forma.qoy, forma.fokus), h('a.btn.btn--oq.btn--keng.dars-kod__yakka', { href: '/oyinlar' }, ikon('oyinlar', { o: 18 }), h('span', 'Kodsiz o‘ynash'))),
   );
 
   // S44 (12.12): barcha guruhlarim bitta joyda — A+ va Doyse, o'quvchi yoki ustoz sifatida

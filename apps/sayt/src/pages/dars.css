@@ -148,3 +148,207 @@
   }
 }
 .dars-kod__yakka { justify-self: start; margin-top: 4px; color: var(--matn-2); font-size: 14px; font-weight: 600; }
+
+/* 18.12 (Sultan: «kreativ, kattaroq, chiroyli»): Darsga qo'shilish — sariq banner */
+.dars-kod--vau {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s4);
+  padding: 28px 24px 24px;
+  border-radius: 28px;
+  background: radial-gradient(120% 90% at 100% 0%, #fff3b0 0%, rgba(255, 243, 176, 0) 55%), linear-gradient(150deg, #ffd84d 0%, #ffc800 55%, #f5b400 100%);
+  box-shadow: 0 18px 40px -18px rgba(201, 148, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  color: #1d1a10;
+}
+.dars-kod__nur {
+  position: absolute;
+  inset: -40% -20% auto auto;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 255, 255, 0.22) 0 10deg, transparent 10deg 24deg);
+  animation: dk-nur 28s linear infinite;
+  pointer-events: none;
+}
+@keyframes dk-nur {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.dars-kod__bosh {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.dars-kod__maskot {
+  flex: none;
+  animation: dk-sakra 2.6s ease-in-out infinite;
+  filter: drop-shadow(0 8px 10px rgba(120, 80, 0, 0.25));
+}
+@keyframes dk-sakra {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-6px) rotate(3deg); }
+}
+.dars-kod__nom {
+  margin: 0;
+  font: 800 30px/1.1 var(--f-sarlavha);
+  letter-spacing: -0.02em;
+}
+.dars-kod__izoh {
+  margin: 6px 0 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: rgba(29, 26, 16, 0.78);
+}
+.dars-kod--vau .kod-forma {
+  position: relative;
+  display: grid;
+  gap: 12px;
+}
+.dars-kod--vau .kod-kataklar {
+  grid-template-columns: repeat(6, minmax(0, 64px));
+  gap: 10px;
+}
+.dars-kod--vau .kod-katak {
+  font-size: 34px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 0 rgba(160, 110, 0, 0.35), 0 10px 18px -10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.dars-kod--vau .kod-katak:focus {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 0 rgba(160, 110, 0, 0.45), 0 0 0 3px #1d1a10;
+}
+.dars-kod--vau .kod-forma > .btn {
+  min-height: 56px;
+  font-size: 18px;
+  background: #1d1a10;
+  color: #ffd84d;
+  border: 0;
+  box-shadow: 0 5px 0 #000;
+}
+.dars-kod--vau .kod-forma > .btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #000;
+}
+.dars-kod--vau .kiritma-izoh {
+  margin: 0;
+  text-align: center;
+  font-weight: 700;
+}
+.dars-kod--vau .maydon-xato {
+  text-align: center;
+  color: #8a1020;
+  font-weight: 700;
+}
+.dars-kod__tugmalar {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.dars-kod__tugmalar .btn {
+  min-height: 50px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 0;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+}
+.dars-kod__yakka {
+  margin: 0;
+  color: #1d1a10;
+  font-size: 16px;
+}
+@media (min-width: 1024px) {
+  .dars-kod--vau {
+    grid-template-columns: 1fr minmax(380px, 460px);
+    align-items: center;
+    padding: 36px 40px;
+  }
+  .dars-kod--vau .dars-kod__tugmalar {
+    grid-column: 2;
+    grid-template-columns: 1fr;
+  }
+  .dars-kod--vau .dars-kod__bosh {
+    grid-row: span 2;
+  }
+  .dars-kod__nom {
+    font-size: 40px;
+  }
+}
+/* xato kod — silkinish */
+.silkin {
+  animation: dk-silkin 0.4s;
+}
+@keyframes dk-silkin {
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dars-kod__nur,
+  .dars-kod__maskot,
+  .silkin {
+    animation: none;
+  }
+}
+.dars-kod--vau > *,
+.dars-kod--vau .kod-forma > * {
+  min-width: 0;
+}
+.dars-kod--vau .kod-forma {
+  width: 100%;
+}
+.dars-kod--vau .kod-kataklar {
+  justify-content: stretch;
+}
+.dars-kod--vau .kiritma-izoh:empty {
+  display: none;
+}
+@media (max-width: 719px) {
+  .dars-kod--vau {
+    padding: 22px 18px 18px;
+  }
+  .dars-kod__nom {
+    font-size: 26px;
+  }
+  .dars-kod__izoh {
+    font-size: 14px;
+  }
+  .dars-kod--vau .kod-kataklar {
+    gap: 7px;
+  }
+  .dars-kod--vau .kod-katak {
+    font-size: 28px;
+    border-radius: 14px;
+  }
+}
+.dars-kod__tugmalar {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.dars-kod__tugmalar > *,
+.dars-kod__tugmalar .btn {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding-inline: 10px;
+}
+.dars-kod__tugmalar .btn svg {
+  display: inline-block;
+  flex: none;
+}
+@media (min-width: 1024px) {
+  .dars-kod__tugmalar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.dars-kod__tugmalar .qr-skaner {
+  display: grid;
+  margin: 0;
+  padding: 0;
+}
