@@ -39,7 +39,6 @@ export const MASHQLAR = [
   { id: 'imtihon', rasm: '/rasm/mashq/imtihon.webp', nom: 'Sinov imtihoni', tavsif: 'Butun fan bo‘yicha imtihon varianti, vaqt bilan', tur: 'yakka', ikonka: 'vazifa' },
   { id: 'kun', rasm: '/rasm/mashq/kun.webp', nom: 'Kunlik test', tavsif: 'Har kuni yangi 10 ta savol', tur: 'yakka', ikonka: 'kalendar' },
   { id: 'kazus', rasm: '/rasm/mashq/kazus.webp', nom: 'Kazuslar', tavsif: 'Real holatlar bo‘yicha yechim yozish', tur: 'yakka', ikonka: 'tarozi' },
-  { id: 'kartochka', rasm: '/rasm/mashq/kartochka.webp', nom: 'Kartochkalar', tavsif: 'Atama va tushunchalarni yodlash', tur: 'yakka', ikonka: 'fanlar' },
   { id: 'chempionat', nom: 'Yakshanba chempionati', tavsif: 'Har yakshanba: sertifikat yoki fan bo‘yicha bir xil savollar, reyting, g‘oliblarga coin', tur: 'yakka', ikonka: 'kubok' },
   { id: 'diagnostika', rasm: '/rasm/mashq/diagnostika.webp', nom: 'Diagnostika', tavsif: 'Darajangizni 10 daqiqada aniqlang', tur: 'yakka', ikonka: 'grafik' },
 ];

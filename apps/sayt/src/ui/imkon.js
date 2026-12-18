@@ -8,7 +8,6 @@ import { aiPlitka } from './ai-ustoz.js';
 export const FAN_IMKON = [
   { url: '/chat/ai', nom: 'AI ustoz', ai: true, keng: true },
   { url: '/kazus', nom: 'Kazuslar', rasm: 'mashq/kazus' },
-  { url: '/kartochka', nom: 'Kartochkalar', rasm: 'mashq/kartochka' },
   { url: '/oyinlar', nom: 'O‘yinlar', rasm: 'oyin/quiz', keng: true },
   { url: '/mashq/blits', nom: 'Blits', rasm: 'oyin/race' },
   { url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', rasm: 'mashq/aqlli' },
