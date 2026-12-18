@@ -6,7 +6,7 @@ import { sekSarlavha } from './komponent.js';
 import { aiPlitka } from './ai-ustoz.js';
 
 export const FAN_IMKON = [
-  { url: '/chat/ai', nom: 'AI ustoz', ai: true, keng: true },
+  { url: '/chat/ai', nom: 'AI ustoz', ai: true },
   { url: '/kazus', nom: 'Kazuslar', rasm: 'mashq/kazus' },
   { url: '/oyinlar', nom: 'O‘yinlar', rasm: 'oyin/quiz', keng: true },
   { url: '/mashq/blits', nom: 'Blits', rasm: 'oyin/race' },
@@ -19,7 +19,7 @@ export const FAN_IMKON = [
 
 /** Sertifikat: hammasi sertifikat bazasidan (?bank=sert, qonun o'yinlari — sert.set, chempionat — sertifikat savollari). */
 export const SERT_IMKON = [
-  { url: '/chat/ai', nom: 'AI ustoz', ai: true, keng: true },
+  { url: '/chat/ai', nom: 'AI ustoz', ai: true },
   { url: '/mashq/blits?bank=sert', nom: 'Blits', rasm: 'oyin/race' },
   { url: '/mashq/aqlli?bank=sert', nom: 'Xatolar ustida ishlash', rasm: 'mashq/aqlli' },
   { url: '/sertifikat/qonunlar', nom: 'Qonun o‘yinlari', rasm: 'oyin/court', keng: true },
@@ -32,7 +32,7 @@ export const SERT_IMKON = [
 
 // 18.12 (Sultan 9-punkt): AI ustoz plitkasi — jonli shar + o'zi yozilayotgan savol (ui/ai-ustoz.js)
 const imkon = m =>
-  m.ai ? aiPlitka({ href: m.url, cls: m.keng ? '.fm__k--keng' : '' }) :
+  m.ai ? aiPlitka({ href: m.url, tik: true }) :
   h(
     'a.fm__k',
     { href: m.url, class: (m.keng ? 'fm__k--keng ' : '') + (m.ai ? 'fm__k--ai' : '') },
