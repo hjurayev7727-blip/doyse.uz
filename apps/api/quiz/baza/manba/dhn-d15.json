@@ -826,6 +826,490 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "dhn1-15-51",
+   "tur": "test",
+   "q": "Kolleksioner Anvarov Rustam eski tangalarini har kuni tomosha qilib, ularga mehr bilan qaraydi. Nega bu «munosabat» huquqiy munosabat hisoblanmaydi?",
+   "o": [
+    "tangalar muomaladan chiqarilgan ashyo bo‘lgani uchun huquq obyekti bo‘la olmaydi",
+    "ijtimoiy aloqa yo‘q: norma ashyoga emas, odamlar xulq-atvoriga ta’sir etadi",
+    "Rustam tangalarni sotmagani sababli mulk huquqi hali vujudga kelmagan",
+    "bunday aloqa ijtimoiy munosabat sifatida axloq bilan tartibga solinadi"
+   ],
+   "c": 1,
+   "e": "Huquqiy munosabat faqat odamlar o‘rtasida, ijtimoiy aloqa doirasida mavjud bo‘ladi. Shaxsning ashyoga bo‘lgan munosabati huquqiy emas, chunki norma ashyo yuzasidan boshqa shaxslarning xulq-atvoriga ta’sir ko‘rsatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-52",
+   "tur": "test",
+   "q": "Ayubov Doniyor ehtiyotsizlik bilan qo‘shnisi Ismoilova Zarinaning avtomobilini shikastladi. Zararni qoplash majburiyati qaysi iroda asosida vujudga keldi?",
+   "o": [
+    "ikkala tomonning o‘zaro kelishilgan irodasi asosida",
+    "Zarinaning zararni undirish haqidagi irodasi asosida",
+    "Doniyorning zararni qoplashga rozilik irodasi asosida",
+    "davlat irodasi asosida, taraflar xohishiga bog‘liq emas"
+   ],
+   "c": 3,
+   "e": "Huquqiy munosabatda davlat irodasi va ishtirokchilarning shaxsiy irodasi uchrashadi. Shartnomada ikkala iroda bo‘lishi shart, zarar yetkazishdan kelib chiqadigan majburiyat esa ishtirokchi xohishidan qat’i nazar, davlat irodasi asosida vujudga keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-53",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, huquq normasining qaysi qismi huquqiy munosabat ishtirokchilarining huquq va burchlarini belgilaydi?",
+   "o": [
+    "gipoteza, ya’ni hayotiy sharoit",
+    "sanksiya, ya’ni salbiy oqibat",
+    "preambula, ya’ni normaning kirish qismi",
+    "dispozitsiya, ya’ni huquq va burchlar"
+   ],
+   "c": 3,
+   "e": "Gipoteza munosabat vujudga keladigan hayotiy sharoitni, dispozitsiya ishtirokchilarning huquq va burchlarini, sanksiya esa burch bajarilmaganidagi salbiy oqibatlarni belgilaydi. Shuning uchun munosabatni «harakatdagi norma» deb ataydilar.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-54",
+   "tur": "test",
+   "q": "Onlayn xizmat shartnomalari keng tarqalgach, qonun chiqaruvchi shu munosabatlarni tartibga soluvchi yangi norma qabul qildi. Norma va munosabat bog‘liqligining qaysi jihati namoyon bo‘ldi?",
+   "o": [
+    "norma munosabatning zaruriy sharti ekanligi",
+    "munosabat normani amalga oshirish vositasi ekanligi",
+    "munosabatning normaga teskari ta’siri",
+    "normaning munosabatdan ustuvorligi"
+   ],
+   "c": 2,
+   "e": "Amaliyotda yuzaga keladigan tipik munosabatlar qonun ijodkori uchun material bo‘lib xizmat qiladi va yangi normalar qabul qilinishiga turtki beradi. Bu huquqiy munosabatning normaga teskari ta’siridir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-55",
+   "tur": "test",
+   "q": "Sherzod do‘stiga 5 million so‘m qarz berdi, do‘sti uni qaytarishi shart. Murakkablik bo‘yicha bu munosabat qaysi turga kiradi?",
+   "o": [
+    "murakkab: ikkala tomon ham huquq egasi, ham burchdor",
+    "mutlaq: majburiy tomonni noaniq doira tashkil etadi",
+    "protsessual: qarz majburiy sud tartibida undiriladi",
+    "sodda: bir subyektiv huquqqa bitta burch muqobil"
+   ],
+   "c": 3,
+   "e": "Sodda munosabatda bir subyektiv huquqqa bir yuridik burch muqobil bo‘ladi: qarz beruvchining qaytarishni talab qilish huquqi va qarz oluvchining qaytarish burchi. Murakkab munosabatda esa bir necha o‘zaro bog‘liq huquq-burch juftligi mavjud.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-56",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, huquqiy munosabatlarni davomiyligiga qarab bir martalik va davom etuvchi turlarga ajratishning amaliy ahamiyati nimada?",
+   "o": [
+    "subyektlarning huquq layoqatini aniqlash tartibida",
+    "yuridik tarkibdagi faktlar ketma-ketligini belgilashda",
+    "da’vo muddati va javobgarlik chorasini belgilashda",
+    "huquq layoqatining vujudga kelish vaqtini belgilashda"
+   ],
+   "c": 2,
+   "e": "Davomiylik bo‘yicha tasnif da’vo muddatlarini hisoblash va javobgarlik chorasini tanlashda ahamiyatlidir. Bir martalik munosabat ijro bilan tugaydi, davom etuvchi munosabat esa uzoq muddat davomida takroriy huquq va burchlarni keltirib chiqaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-57",
+   "tur": "test",
+   "q": "Yosh Hasanov Ulug‘bek hali birorta shartnoma tuzmagan, ish bilan band emas, ammo huquq layoqatiga ega. Nazariyadagi tushunchalar bo‘yicha u qaysi guruhga kiradi?",
+   "o": [
+    "huquqiy munosabat subyekti, ammo huquq subyekti emas",
+    "huquq subyekti ham, munosabat subyekti ham bo‘ladi",
+    "na huquq subyekti, na munosabat subyekti hisoblanadi",
+    "huquq subyekti, ammo munosabat ishtirokchisi emas"
+   ],
+   "c": 3,
+   "e": "Huquq subyekti munosabatda ishtirok etish imkoniyatiga ega har qanday shaxs; munosabat subyekti esa muayyan munosabatda haqiqatan ishtirok etayotgan shaxs. Har bir munosabat subyekti huquq subyektidir, teskarisi to‘g‘ri emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-58",
+   "tur": "test",
+   "q": "Tuman hokimligi bo‘limi qonunda nazarda tutilmagan yangi vakolatni o‘ziga olmoqchi. Davlat organlarining huquq subyektligi qaysi qoidaga tayanadi?",
+   "o": [
+    "u organ o‘z manfaatiga ko‘ra istalgan munosabatga kirishi bilan belgilanadi",
+    "u yuridik shaxslar kabi mol-mulk va ustav asosida belgilanadi",
+    "u rahbarning buyrug‘i asosida kengaytirilishi mumkin",
+    "u vakolat orqali ifodalanadi va qonun bilan qat’iy chegaralanadi"
+   ],
+   "c": 3,
+   "e": "Davlat organlari va mansabdor shaxslar ommaviy-huquqiy munosabatlarda hokimiyat vakolati sohibi sifatida ishtirok etadi. Ularning huquq subyektligi vakolat (kompetensiya) orqali ifodalanadi va qat’iy ravishda qonun bilan chegaralanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-59",
+   "tur": "test",
+   "q": "Pudratchi Nurmatov Said buyurtmachi uchun mehmonxona qurib berdi. Plyuralistik nazariya bo‘yicha shartnoma obyekti qaysi turga kiradi?",
+   "o": [
+    "nomoddiy ne’mat, ya’ni shaxsiy nomulkiy huquq obyekti",
+    "intellektual faoliyat natijasi, ya’ni ixtiro yoki asar",
+    "xulq-atvor natijasi, ya’ni moddiylashgan ish natijasi",
+    "xizmat, ya’ni moddiy shaklga ega bo‘lmagan natija"
+   ],
+   "c": 2,
+   "e": "Pudrat shartnomasi bo‘yicha qurib bitkazilgan bino xulq-atvor natijalari va ishlar guruhiga kiradi. Bu yerda huquq egasi uchun harakatning o‘zi emas, uning moddiylashgan natijasi ahamiyatli bo‘ladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-60",
+   "tur": "test",
+   "q": "Fuqaro Nazarov Bobur 100 ta aksiya sotib oldi. Ma’ruzaga ko‘ra, aksiya yuzasidan munosabat obyekti nimadan iborat?",
+   "o": [
+    "unda mujassamlangan mulkiy huquq, hujjatning o‘zi emas",
+    "aksiya qog‘ozining o‘zi, ya’ni moddiy buyumning o‘zi",
+    "qimmatli qog‘oz chiqargan tashkilotning mol-mulki",
+    "aksiyani sotgan shaxsning ashyoni topshirish harakati"
+   ],
+   "c": 0,
+   "e": "Qimmatli qog‘ozlar va hujjatlar alohida guruhga ajratiladi, chunki obyekt hujjatning qog‘ozi emas, balki unda mujassamlangan mulkiy huquqdir. Aksiya, obligatsiya, veksel shu guruhga kiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-61",
+   "tur": "test",
+   "q": "Qarz oluvchi qaytarish muddatini o‘tkazib yubordi. Yuridik va moddiy mazmun nisbati bo‘yicha bu holatni qanday izohlash to‘g‘ri?",
+   "o": [
+    "burch moddiy mazmunda ham, yuridik mazmunda ham yo‘qolgan",
+    "burch yuridik mazmunda mavjud, moddiy mazmunda bajarilmagan",
+    "burch yuridik mazmunda bekor bo‘lib, moddiy mazmunda saqlangan",
+    "yuridik mazmun amalda bajarilmagani uchun o‘zgarmay qoladi"
+   ],
+   "c": 1,
+   "e": "Yuridik mazmun normadan kelib chiqadigan huquq va burchlarning o‘zi, moddiy mazmun esa ularni amalga oshirishdagi haqiqiy xulq-atvordir. Ikkinchisi birinchisidan farq qilishi mumkin va aynan shunday tafovut huquqbuzarlikni keltirib chiqaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-62",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, obyektiv huquq subyektiv huquqqa nisbatan qanday vazifani bajaradi?",
+   "o": [
+    "subyektiv huquqdan keyin paydo bo‘lib, uni cheklab turadi",
+    "subyektiv huquqning manbai va o‘lchovi bo‘lib xizmat qiladi",
+    "subyektiv huquq bilan bir xil ma’noni anglatuvchi tushuncha",
+    "muayyan shaxsga tegishli aniq imkoniyatni anglatadi"
+   ],
+   "c": 1,
+   "e": "Obyektiv huquq — davlat o‘rnatgan umummajburiy normalar tizimi. Subyektiv huquq esa shu normalar asosida muayyan shaxsga tegishli aniq imkoniyat bo‘lib, shaxs faqat norma ruxsat bergan doira va hajmda unga ega bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-63",
+   "tur": "test",
+   "q": "Xodim Ro‘ziyev Behzod ish beruvchidan ish haqini to‘lashni talab qildi. Subyektiv huquqning qaysi vakolat-elementi amalga oshirildi?",
+   "o": [
+    "o‘zganing xulq-atvorini talab qilish vakolati (huquq-talab)",
+    "o‘z xulq-atvoriga bo‘lgan vakolat (huquq-xatti-harakat)",
+    "himoyaga murojaat qilish vakolati (huquq-da’vo)",
+    "ijtimoiy ne’matdan foydalanish vakolati (huquq-foydalanish)"
+   ],
+   "c": 0,
+   "e": "Huquq-talab majburiy shaxsdan burchni bajarishni yoki huquqni buzuvchi harakatdan tiyilishni talab qilish imkoniyatidir: qarzni qaytarish, ish haqini to‘lash. Davlat organiga murojaat qilish esa alohida, huquq-da’vo elementidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-64",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, subyektiv huquqning to‘rtinchi vakolat-elementi — ijtimoiy ne’matdan foydalanish (huquq-foydalanish) ayrim mualliflar tomonidan qaysi element tarkibiga kiritiladi?",
+   "o": [
+    "o‘z xulq-atvoriga bo‘lgan vakolat (huquq-xatti-harakat)",
+    "o‘zganing xulq-atvorini talab qilish vakolati (huquq-talab)",
+    "himoyaga murojaat qilish vakolati (huquq-da’vo)",
+    "huquq layoqatining muomala layoqatiga o‘tishi"
+   ],
+   "c": 0,
+   "e": "Nazariyada subyektiv huquq tarkibida uch, ayrim mualliflarga ko‘ra to‘rt vakolat-element ajratiladi. To‘rtinchisi — huquq-foydalanish bo‘lib, ayrim mualliflar uni birinchi element, ya’ni o‘z xulq-atvoriga bo‘lgan vakolat tarkibiga kiritadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-65",
+   "tur": "test",
+   "q": "Ish beruvchi Hamidov Sardorni oddiy muhandis lavozimidan katta muhandis lavozimiga o‘tkazdi. Oqibatiga ko‘ra bu yuridik fakt qaysi turga kiradi?",
+   "o": [
+    "huquq vujudga keltiruvchi fakt",
+    "huquqni o‘zgartiruvchi fakt",
+    "huquqni bekor qiluvchi fakt",
+    "huquqni cheklovchi fakt"
+   ],
+   "c": 1,
+   "e": "Oqibatiga ko‘ra yuridik faktlar huquq vujudga keltiruvchi, huquqni o‘zgartiruvchi va huquqni bekor qiluvchi turlarga bo‘linadi. Lavozimga o‘tkazish yoki shartnomaga qo‘shimcha kelishuv mavjud munosabatni o‘zgartiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-66",
+   "tur": "test",
+   "q": "Tomosha zalida ehtiyotsizlik tufayli chiqqan yong‘in odamlar irodasidan qat’i nazar yoyilib, uskunalarni yo‘q qildi. Yuridik fakt sifatida u qanday baholanadi?",
+   "o": [
+    "mutlaq voqea",
+    "yuridik akt",
+    "nisbiy voqea",
+    "yuridik harakat"
+   ],
+   "c": 2,
+   "e": "Nisbiy voqea inson harakati natijasida yuzaga kelgan, ammo keyingi rivoji irodaga bog‘liq bo‘lmagan hodisadir: ehtiyotsizlikdan chiqqan yong‘in. Mutlaq voqea inson faoliyatiga umuman bog‘liq emas, masalan zilzila.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagilardan qaysi biri yuridik akt hisoblanadi?",
+   "o": [
+    "topilmani ichki ishlar organiga topshirish",
+    "ariza berish orqali pensiya tayinlashni so‘rash",
+    "badiiy asar yaratish natijasida muallif bo‘lish",
+    "sel natijasida mulkning shikastlanishi"
+   ],
+   "c": 1,
+   "e": "Yuridik akt — aynan huquqiy oqibatga erishish maqsadida sodir etiladigan harakat: shartnoma tuzish, ariza berish, vasiyatnoma rasmiylashtirish. Topilma topshirish yoki asar yaratishda esa oqibat maqsad qilinmagan bo‘lsa-da, qonun kuchi bilan vujudga keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-68",
+   "tur": "test",
+   "q": "Fuqaro Qosimova Nigora pensiya yoshiga to‘ldi va tegishli staji bor, ammo pensiya tayinlash to‘g‘risidagi qaror hali qabul qilinmagan. Bu holat qanday ataladi?",
+   "o": [
+    "tugallanmagan yuridik tarkib: munosabat hali yo‘q",
+    "to‘liq yuridik tarkib: munosabat vujudga kelgan",
+    "huquqni bekor qiluvchi fakt: munosabat tugagan",
+    "mutlaq voqea: hech qanday oqibat keltirmaydi"
+   ],
+   "c": 0,
+   "e": "Tarkib to‘liq to‘planmagan holat tugallanmagan yuridik tarkib deyiladi. Munosabat hali vujudga kelmaydi, biroq ishtirokchilarda qonuniy kutish shakllanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, pensiya huquqiy munosabati vujudga kelishi uchun zarur faktlardan qaysi biri yuridik akt hisoblanadi?",
+   "o": [
+    "pensiya tayinlash to‘g‘risidagi qaror",
+    "belgilangan pensiya yoshiga to‘lish holati",
+    "talab qilinadigan stajning mavjudligi",
+    "pensiya uchun ariza yozilgan sananing o‘tishi"
+   ],
+   "c": 0,
+   "e": "Pensiya munosabati uchun uchta fakt zarur: yoshga to‘lish (voqea), staj mavjudligi (holat) va tayinlash qarori (yuridik akt). Qaror davlat organining huquqiy oqibat keltirishga qaratilgan individual hujjatidir.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-70",
+   "tur": "test",
+   "q": "Fuqaro Tursunov jarimaga tortilganda «bu qonunni bilmasdim» dedi. Bu e’tiroz nega qabul qilinmaydi?",
+   "o": [
+    "chunki unga nisbatan aybsizlik prezumpsiyasi qo‘llanadi",
+    "chunki huquqiy fiksiya buni istisno qilib qo‘yadi",
+    "chunki huquqni bilish prezumpsiyasi amal qiladi",
+    "chunki huquqiy aksioma jazoni yengillashtiradi"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquqida huquqni bilish prezumpsiyasi amal qiladi: qonunni bilmaslik javobgarlikdan ozod qilmaydi. Prezumpsiya teskarisi isbotlanmaguncha haqiqiy hisoblanadigan farazdir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-71",
+   "tur": "tf",
+   "q": "Bir shaxsning o‘zi o‘zi bilan huquqiy munosabatda bo‘lishi mumkin emas, chunki huquqiy munosabatda kamida ikki tomon bo‘lishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Huquqiy munosabat tarkibining birinchi unsuri — subyektlar bo‘lib, kamida ikki tomon talab qilinadi. Subyektiv huquq va unga muqobil yuridik burch ikki alohida shaxsda bo‘lishi lozim.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-72",
+   "tur": "tf",
+   "q": "Yuridik burch ham subyektiv huquq kabi «mumkin bo‘lgan» xulq-atvor o‘lchovi bo‘lib, majburiy shaxs undan foydalanmasligi ham mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "«Mumkin» so‘zi subyektiv huquqqa xos: undan foydalanish yoki foydalanmaslik mumkin. Yuridik burch esa «zarur» xulq-atvor o‘lchovi, uni o‘zboshimchalik bilan bajarmaslik javobgarlikka olib keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-73",
+   "tur": "tf",
+   "q": "Zamonaviy nazariyaga ko‘ra normaning ustuvorligi huquqni qo‘llash jarayoni uchun, ijtimoiy munosabatning birlamchiligi esa huquq ijodkorligi jarayoni uchun to‘g‘ri deb e’tirof etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Normativistik model munosabat butunlay normadan kelib chiqadi deydi, sotsiologik yondashuv ijtimoiy aloqaning birlamchiligini ta’kidlaydi. Zamonaviy nazariya bu ikki qarashni qarama-qarshi qo‘ymaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-74",
+   "tur": "yoz",
+   "q": "Huquqiy munosabatni ko‘pincha «harakatdagi ___» deb atashadi. Bo‘sh joyni to‘ldiring. (bitta so‘z)",
+   "w": "norma",
+   "len": 5,
+   "e": "Norma munosabatning zaruriy sharti, munosabat esa normaning amalga oshish vositasidir. Shu bois norma ishga tushgan holda munosabat shaklida mavjud bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-75",
+   "tur": "yoz",
+   "q": "Huquqqa muvofiq xulq-atvor asosida vujudga keladigan va ijtimoiy aloqalarni ijobiy yo‘nalishda tashkil etuvchi tartibga soluvchi munosabatlar nazariyada qanday ataladi? (bitta so‘z: ___ munosabatlar)",
+   "w": "regulyativ",
+   "len": 10,
+   "e": "Shartnoma tuzish, mehnatga qabul qilish, mulkka egalik qilish regulyativ munosabatlar jumlasiga kiradi. Ular huquqiy munosabatlarning asosiy massivini tashkil etadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-76",
+   "tur": "yoz",
+   "q": "Fuqaroligi bo‘lmagan jismoniy shaxs nazariyada qanday ataladi? (bitta so‘z, birlikda)",
+   "w": "apatrid",
+   "len": 7,
+   "e": "Jismoniy shaxslarga fuqarolar, chet el fuqarolari va apatridlar kiradi. Ularning huquqiy holati farqlansa ham, ajralmas inson huquqlari barcha uchun teng ta’minlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-77",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra, huquqiy munosabatning nechta asosiy belgisi ajratiladi?",
+   "v": 6,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Belgilar: ijtimoiy munosabatning alohida turi, huquq normasi asosida yuzaga kelishi, o‘zaro huquq va burchlar orqali bog‘lanishi, irodaviy xarakteri, davlat tomonidan qo‘riqlanishi va individuallashganligi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-78",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra, pensiya huquqiy munosabati vujudga kelishi uchun nechta yuridik fakt zarur?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Yoshga to‘lish (voqea), stajning mavjudligi (holat) va pensiya tayinlash qarori (yuridik akt) birgalikda yuridik tarkibni tashkil etadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-79",
+   "tur": "tr",
+   "q": "Yurist hayotiy vaziyatni tahlil qilishda o‘tadigan olti qadamni ma’ruzadagi algoritm bo‘yicha tartiblang.",
+   "o": [
+    "yuridik faktni aniqlash",
+    "normani topish",
+    "subyektlarni va ularning huquq subyektligini baholash",
+    "obyektni belgilash",
+    "huquq va burchlarni ochish",
+    "himoya usulini tanlash"
+   ],
+   "e": "Algoritm yuridik faktni baholashdan boshlanadi, so‘ng uni nazarda tutuvchi norma topiladi, subyektlar va obyekt aniqlanadi, mazmun ochiladi, buzilish bo‘lsa himoya usuli tanlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-15-80",
+   "tur": "tr",
+   "q": "Norma va munosabat o‘rtasidagi bog‘liqlikni to‘g‘ri ketma-ketlikda joylashtiring: normadan boshlab muhofaza qiluvchi munosabatgacha.",
+   "o": [
+    "huquq normasi qabul qilinadi",
+    "norma nazarda tutgan yuridik fakt ro‘y beradi",
+    "tartibga soluvchi huquqiy munosabat vujudga keladi",
+    "majburiy shaxs burchini bajarmaydi",
+    "muhofaza qiluvchi huquqiy munosabat vujudga keladi"
+   ],
+   "e": "Norma gipotezasida ko‘rsatilgan fakt ro‘y bergach, dispozitsiya ishga tushib tartibga soluvchi munosabat vujudga keladi. Burch bajarilmasa, huquqbuzarlik natijasida muhofaza qiluvchi munosabat yuzaga keladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

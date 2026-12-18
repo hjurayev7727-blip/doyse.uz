@@ -9,7 +9,9 @@
   "Ma’ruza M06, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 6-bob «Davlat mexanizmi (apparati)»",
   "O‘zbekiston Respublikasi Konstitutsiyasi, 7, 11, 15, 37, 67, 91, 92, 95, 99, 105, 110, 114, 116, 118–120, 122–127, 130–133, 135, 136, 144, 145-moddalar (lex.uz, 2026-dekabr; 131-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun bilan kiritilgan), https://lex.uz/docs/6445145",
-  "«Davlat fuqarolik xizmati to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (08.08.2022, O‘RQ-788), 3, 4, 5, 10, 13, 19, 21, 22, 23, 28, 29-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-6145972"
+  "«Davlat fuqarolik xizmati to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (08.08.2022, O‘RQ-788), 3, 4, 5, 10, 13, 19, 21, 22, 23, 28, 29-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-6145972",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 7, 92, 99, 121, 124–127, 131–133, 136, 144, 145-moddalar (lex.uz, 2026-dekabr; 131-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun bilan kiritilgan), https://lex.uz/docs/6445145",
+  "«Davlat fuqarolik xizmati to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (08.08.2022, O‘RQ-788), 18, 19, 29, 39, 48-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-6145972"
  ],
  "savollar": [
   {
@@ -820,6 +822,487 @@
    "e": "G‘oya antik davrda shakllana boshlab, XVII–XVIII asrlarda doktrinaga aylangan, so‘ng konstitutsiyaviy amaliyotda mustahkamlangan.",
    "asos": "",
    "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-51",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra davlat korxonalarini mexanizm tarkibiga kiritishni rad etuvchi mualliflar qaysi dalilga tayanadi?",
+   "o": [
+    "Korxona rahbari davlat organi tomonidan emas, mehnat jamoasi tomonidan saylanadi",
+    "Korxona teng huquqli tadbirkorlik subyekti bo‘lib, hokimiyat vakolatiga ega emas",
+    "Korxona xususiy kapital hisobidan tashkil etiladi va davlat mulkiga tayanmaydi",
+    "Korxona ijtimoiy-madaniy vazifalarni bajaradi, xo‘jalik faoliyati bilan shug‘ullanmaydi"
+   ],
+   "c": 1,
+   "e": "Bu qarashga ko‘ra korxona boshqa xo‘jalik yurituvchi subyektlar bilan teng asosda tadbirkorlik qiladi, hokimiyat vakolati esa mexanizm unsurining asosiy belgisidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-52",
+   "tur": "test",
+   "q": "Tuman hokimligi inspektori Qosimov Anvar tadbirkordan qonunda nazarda tutilmagan qo‘shimcha hujjat talab qildi va «qonunda taqiqlanmagan-ku», dedi. Ma’ruzaga ko‘ra uning pozitsiyasi qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: davlat organi uchun ham taqiqlanmagan hamma narsa ruxsat etilgan",
+    "To‘g‘ri: inspektor tadbirkorni nazorat qilishda vakolat doirasi bilan chegaralanmaydi",
+    "Noto‘g‘ri: inspektor talabni hokimning og‘zaki roziligi bilan qo‘yishi mumkin",
+    "Noto‘g‘ri: davlat organi uchun qonunda bevosita ruxsat etilgani mumkin"
+   ],
+   "c": 3,
+   "e": "Fuqaro uchun taqiqlanmagan hamma narsa ruxsat etilgan, davlat organi esa faqat o‘ziga berilgan vakolat doirasida va qonunda belgilangan tartibda harakat qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-53",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra oshkoralik prinsipi shaxsga doir ma’lumotlarni himoya qilish talabi bilan to‘qnashganda qaysi mezon qo‘llaniladi?",
+   "o": [
+    "Mutanosiblik: cheklov zarur, qonuniy maqsadga muvofiq va eng kam darajada bo‘ladi",
+    "Ustuvorlik: oshkoralik prinsipi shaxsga doir ma’lumotlarni himoya qilishdan ustun turadi",
+    "Ustuvorlik: shaxsga doir ma’lumotlarni himoya qilish oshkoralikdan ustun turadi",
+    "Navbatlilik: qaysi talab avval yuzaga kelgan bo‘lsa, o‘sha amalga oshiriladi"
+   ],
+   "c": 0,
+   "e": "Prinsiplar ziddiyatga kirganda biri butunlay inkor etilmaydi; cheklov qonuniy maqsad, zarurlik va minimal aralashuv talablariga javob berishi lozim.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-54",
+   "tur": "test",
+   "q": "Tuman hokimi Yo‘ldoshev Sanjar mahalla fuqarolar yig‘ini raisi Karimova Zilolani buyruq bilan lavozimidan ozod qildi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yiladi: hokim hududdagi tashkilot rahbarlarini lavozimdan ozod etadi",
+    "Yo‘l qo‘yiladi: mahalla raisini viloyat hokimi emas, tuman hokimi tayinlaydi",
+    "Yo‘l qo‘yilmaydi: rais yig‘inda saylanadi, organ davlat tizimiga kirmaydi",
+    "Yo‘l qo‘yilmaydi: ozod etish uchun avval tuman Kengashi tasdig‘i kerak"
+   ],
+   "c": 2,
+   "e": "Fuqarolarning yig‘inlari o‘zini o‘zi boshqarish organlari bo‘lib, raisni o‘zlari saylaydi va davlat hokimiyati organlari tizimiga kirmaydi, shu bois hokim uni ozod eta olmaydi.",
+   "asos": "Konstitutsiya 127-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-55",
+   "tur": "test",
+   "q": "Shahar hokimi Tursunov Bobur shahar xalq deputatlari Kengashiga ijtimoiy-iqtisodiy rivojlanish bo‘yicha hisobot taqdim etdi. Konstitutsiyaga ko‘ra Kengash hisobot yuzasidan nima qiladi?",
+   "o": [
+    "Hisobotni axborot sifatida tinglaydi, qaror chiqarmaydi",
+    "Hisobotni tasdiqlash uchun viloyat hokimiga yuboradi",
+    "Hisobot yuzasidan tegishli qarorlar qabul qiladi",
+    "Hisobot natijasiga ko‘ra hokimni lavozimidan ozod etadi"
+   ],
+   "c": 2,
+   "e": "Hokim hisobotlari bo‘yicha Kengash tegishli qarorlar qabul qiladi; bu Kengashning hokim faoliyati ustidan vakillik nazoratini ifodalaydi.",
+   "asos": "Konstitutsiya 125-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-56",
+   "tur": "test",
+   "q": "Tuman hokimi Mamatov Eldor ayni bir tumanda ketma-ket 2 muddat ishladi. Konstitutsiyaga ko‘ra uni shu tumanga ketma-ket 3-muddatga tayinlash mumkinmi?",
+   "o": [
+    "Mumkin emas: ketma-ket 2 muddatdan ortiq tayinlash taqiqlanadi",
+    "Mumkin: cheklov viloyat hokimlariga nisbatan belgilangan, tuman hokimlariga emas",
+    "Mumkin: 3-muddatga tuman Kengashi roziligi bilan tayinlash mumkin",
+    "Mumkin emas: 1 muddatdan ortiq ketma-ket tayinlash taqiqlanadi"
+   ],
+   "c": 0,
+   "e": "Ayni bir shaxs surunkasiga 2 muddatdan ortiq ayni bir viloyat, tuman yoki shahar hokimi etib tayinlanishi mumkin emas; vakolat muddati 5 yil.",
+   "asos": "Konstitutsiya 121-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-57",
+   "tur": "test",
+   "q": "Senat Qonunchilik palatasi qabul qilgan qonunni rad etdi. Palata qonunni qayta ko‘rib, deputatlar umumiy sonining 2/3 qismidan iborat ko‘pchilik ovozi bilan yana ma’qulladi. Natija qanday?",
+   "o": [
+    "Qonun bekor bo‘ladi va qayta ko‘rib chiqilishi mumkin emas",
+    "Qonun qabul qilinmaydi, uni Senat 2/3 ovoz bilan qayta ko‘rishi shart",
+    "Qonun Prezident qarori bilan Senatga qayta ko‘rish uchun qaytariladi",
+    "Qonun Oliy Majlis qabul qilgan hisoblanadi va Prezidentga yuboriladi"
+   ],
+   "c": 3,
+   "e": "Senat rad etgan qonunni quyi palata 2/3 ovoz bilan qayta ma’qullasa, u Senat roziligisiz qabul qilingan hisoblanadi va imzolash uchun Prezidentga yuboriladi.",
+   "asos": "Konstitutsiya 99-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-58",
+   "tur": "test",
+   "q": "Senat Qonunchilik palatasi yuborgan qonunni belgilangan muddat ichida na ma’qulladi, na rad etdi. Konstitutsiyaga ko‘ra qonun keyin qanday yo‘l tutadi?",
+   "o": [
+    "Qonun avtomatik ravishda rad etilgan hisoblanadi va palataga qaytariladi",
+    "Qonunchilik palatasi qonunni imzolash uchun Prezidentga yuboradi",
+    "Senatga qo‘shimcha muddat belgilanadi va qonun shu muddatda ko‘riladi",
+    "Qonun Prezident tomonidan Senatga qayta ko‘rish uchun yuboriladi"
+   ],
+   "c": 1,
+   "e": "Senat belgilangan muddatda qaror qabul qilmasa, qonunni Qonunchilik palatasi imzolash va e’lon qilish uchun Prezidentga yuboradi.",
+   "asos": "Konstitutsiya 99-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra davlat boshlig‘i instituti hokimiyatning 3 tarmog‘iga nisbatan qanday o‘rinni egallaydi?",
+   "o": [
+    "Birortasiga to‘liq joylashtirilmaydi, muvofiqlashtiruvchi o‘rinni egallaydi",
+    "Ijro etuvchi hokimiyat tarmog‘iga to‘liq kiradi va uning rahbari hisoblanadi",
+    "Qonun chiqaruvchi hokimiyat tarmog‘ining tarkibiy qismi hisoblanadi",
+    "Sud hokimiyatining oliy bo‘g‘ini sifatida faoliyat yuritadi"
+   ],
+   "c": 0,
+   "e": "Prezident davlat hokimiyati organlarining kelishilgan faoliyatini ta’minlaydi; vakolatlarining katta qismi ijro etuvchi hokimiyat sohasiga taalluqli bo‘lsa-da, u tarmoqlardan birining tarkibiga to‘liq kirmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-60",
+   "tur": "test",
+   "q": "Sudya Abdurahmonova Maloxat universitetda haq evaziga dars beradi va yaqin kunlarda kafe ochib, uni boshqarmoqchi. Konstitutsiyaga ko‘ra qaysi biri mumkin?",
+   "o": [
+    "Ikkalasi ham mumkin, sudya haq to‘lanadigan faoliyat bilan erkin shug‘ullanadi",
+    "Dars berish mumkin emas, kafe ochib boshqarish esa mumkin",
+    "Dars berish mumkin, kafe ochib boshqarish esa mumkin emas",
+    "Ikkalasi ham mumkin emas, sudya boshqa faoliyat bilan shug‘ullana olmaydi"
+   ],
+   "c": 2,
+   "e": "Sudyalar ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyat turlari bilan shug‘ullana olmaydi; tadbirkorlik esa bunga kirmaydi.",
+   "asos": "Konstitutsiya 136-modda 6-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-61",
+   "tur": "test",
+   "q": "Davlat to‘ntarishiga urinish bo‘yicha ishlarni tezroq ko‘rish uchun Prezident farmoni bilan favqulodda sud tuzish taklif qilindi. Konstitutsiyaga ko‘ra taklif qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yiladi, agar farmon Senat tomonidan tasdiqlansa",
+    "Yo‘l qo‘yilmaydi: favqulodda sudlar tuzish taqiqlangan",
+    "Yo‘l qo‘yiladi, agar sud bitta ish doirasida vaqtincha tuzilsa",
+    "Yo‘l qo‘yilmaydi: sud tuzish vakolati Konstitutsiyaviy sudga tegishli"
+   ],
+   "c": 1,
+   "e": "Favqulodda sudlar tuzishga yo‘l qo‘yilmaydi: odil sudlov qonun bilan belgilangan sud tizimi orqali amalga oshiriladi.",
+   "asos": "Konstitutsiya 131-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-62",
+   "tur": "test",
+   "q": "Prezident Konstitutsiyaviy sud sudyalari lavozimiga nomzodlarni taqdim etdi. Konstitutsiyaga ko‘ra sudyalarni qaysi organ saylaydi?",
+   "o": [
+    "Qonunchilik palatasi",
+    "Sudyalar oliy kengashi",
+    "Oliy sud plenumi",
+    "Oliy Majlis Senati"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyaviy sud sudyalari Prezident taqdimiga binoan Senat tomonidan, Sudyalar oliy kengashi tavsiya etgan mutaxassislar orasidan saylanadi.",
+   "asos": "Konstitutsiya 132-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-63",
+   "tur": "test",
+   "q": "Tuman prokurori lavozimi bo‘shadi. Konstitutsiyaga ko‘ra yangi tuman prokurorini kim tayinlaydi?",
+   "o": [
+    "Tuman hokimi",
+    "Viloyat prokurori",
+    "Oliy Majlis Senati",
+    "Bosh prokuror"
+   ],
+   "c": 3,
+   "e": "Viloyatlarning prokurorlari, tuman va shahar prokurorlari yagona markazlashtirilgan tizimga boshchilik qiluvchi Bosh prokuror tomonidan tayinlanadi.",
+   "asos": "Konstitutsiya 144-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-64",
+   "tur": "test",
+   "q": "Hukumat a’zosi Qodirov Anvar bir vaqtda Oliy sud sudyasi lavozimini ham egalladi. Darslikdagi zamonaviy talqinga ko‘ra bu hokimiyatlar bo‘linishining qaysi darajasiga zid?",
+   "o": [
+    "Funksional daraja: turli funksiyalar bir-biridan farqlanishi lozim",
+    "Shaxsiy daraja: bir shaxs turli tarmoqlarda lavozim egallay olmaydi",
+    "Institutsional daraja: funksiyalar turli organlarga topshiriladi",
+    "Hududiy daraja: vakolatlar markaz va joylar o‘rtasida taqsimlanadi"
+   ],
+   "c": 1,
+   "e": "Zamonaviy talqinda bo‘linish funksional, institutsional va shaxsiy darajalarda namoyon bo‘ladi; bir kishining 2 tarmoqda lavozim egallashi shaxsiy darajani buzadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-65",
+   "tur": "test",
+   "q": "Darslikka ko‘ra X.T. Odilqoriyev terminologik jihatdan qaysi ibora to‘g‘ri deb hisoblaydi?",
+   "o": [
+    "«Vakillik hokimiyati» va «qonun chiqaruvchi organ»",
+    "«Qonun chiqaruvchi hokimiyat» va «vakillik hokimiyati»",
+    "«Qonun chiqaruvchi hokimiyat» va «vakillik organi»",
+    "«Vakillik hokimiyati» va «vakillik organi»"
+   ],
+   "c": 2,
+   "e": "Muallifga ko‘ra «vakillik hokimiyati» iborasi noto‘g‘ri, chunki vakillik tavsifiga ijro hokimiyati ham ega bo‘lishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-66",
+   "tur": "test",
+   "q": "Vazirlik xodimi Ahmedova Gulchehra litsenziya masalasini hal qilgani uchun tadbirkordan «minnatdorchilik» sifatida qimmatbaho soat oldi. Qonunga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Taqiqlanadi: xizmat vakolatini bajarish evaziga sovg‘a olish mumkin emas",
+    "Ruxsat etiladi: sovg‘a xizmat tugaganidan keyin berilgani uchun qabul qilinadi",
+    "Ruxsat etiladi, agar soat qiymati belgilangan miqdordan oshmasa",
+    "Taqiqlanadi, agar sovg‘a oldindan rahbarga yozma ma’lum qilinmagan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Xizmat vakolatlarini jismoniy va yuridik shaxslar manfaatlarini ko‘zlab bajarish yoki bajarmaslik evaziga sovg‘a olish taqiqlanadi; istisnolar bu holatga taalluqli emas.",
+   "asos": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun 18-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-67",
+   "tur": "test",
+   "q": "Soliq inspektori Yusupova Nodira tekshirilayotgan MChJ egasi o‘zining amakivachchasi ekanini bildi. Qonunga ko‘ra u birinchi navbatda nima qilishi kerak?",
+   "o": [
+    "Tekshiruvni davom ettirib, natijalarni jamoatchilikka ochiq e’lon qiladi",
+    "Tekshiruvni yakunlab, oxirida og‘zaki ma’lum qiladi",
+    "Darhol rahbariga yoki yuqori turuvchi organga yozma xabar qiladi",
+    "Qarindoshidan tekshiruv bo‘yicha yozma tushuntirish oladi"
+   ],
+   "c": 2,
+   "e": "Xizmatchi shaxsiy manfaatdorlik vakolatiga ta’sir qilishi mumkin bo‘lgan vaziyat yuzaga kelsa, rahbariga yoki yuqori turuvchi organga darhol yozma xabar berishi shart.",
+   "asos": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun 19-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-68",
+   "tur": "test",
+   "q": "Vazirlikda bo‘sh lavozim uchun ichki tanlov e’lon qilindi. Xususiy kompaniya mutaxassisi Ismoilov Davron malaka talablariga javob beradi va ariza topshirdi. Uning ishtirokiga qanday qaraladi?",
+   "o": [
+    "Ichki tanlovda ishtirok eta olmaydi, tashqi tanlovda ishtirok etishi mumkin",
+    "Ichki tanlovda ham ishtirok etishi mumkin, agar malaka talablariga javob bersa",
+    "Tanlov komissiyasi ruxsati bilan ichki tanlovda ishtirok etadi",
+    "Ichki ham, tashqi tanlovda ham ishtirok eta olmaydi: u xizmatchi emas"
+   ],
+   "c": 0,
+   "e": "Ichki tanlovlarda davlat fuqarolik xizmatchilari, tashqi tanlovlarda esa malaka talablariga javob beradigan barcha fuqarolar ishtirok etadi.",
+   "asos": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun 29-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-69",
+   "tur": "test",
+   "q": "Majburiy rotatsiya ro‘yxatidagi lavozimni egallab turgan xizmatchi Tursunova Nigoraning 2 yoshli farzandi bor. Qonunga ko‘ra uni roziligisiz rotatsiya qilish mumkinmi?",
+   "o": [
+    "Mumkin: ro‘yxatdagi lavozimlarda rotatsiya xizmatchi roziligisiz o‘tkaziladi",
+    "Mumkin emas: 3 yoshga to‘lmagan bolasi bor ayollar rotatsiya qilinmaydi",
+    "Mumkin emas: rotatsiya xizmatchining yozma roziligi bilan o‘tkaziladi",
+    "Mumkin: homiladorlik holati bo‘lmasa, ayollar ham rotatsiya qilinadi"
+   ],
+   "c": 1,
+   "e": "Majburiy rotatsiya roziliksiz o‘tkazilsa-da, 3 yoshga to‘lmagan bolalari bor ayollar rotatsiya qilinmaydi.",
+   "asos": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun 39-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-70",
+   "tur": "test",
+   "q": "Xizmatchi Tojiyev Azizning intizomiy qilmishi aniqlanganda u xizmat safarida edi. Qonunga ko‘ra jazo chorasini qo‘llash tartibi qanday?",
+   "o": [
+    "Safar davrida ham qo‘llanadi, 1 oylik muddat to‘xtatilmaydi",
+    "Safar davrida qo‘llanmaydi, ammo muddat to‘xtamay, o‘z-o‘zidan o‘tib ketaveradi",
+    "Safar davrida ham qo‘llanadi, ammo muddat 2 baravar uzaytiriladi",
+    "Safar davrida qo‘llanmaydi, muddat esa safar tugaguncha to‘xtatib turiladi"
+   ],
+   "c": 3,
+   "e": "Xizmat safarida bo‘lgan davrda jazo qo‘llanmaydi, qo‘llash muddati esa shu davr tugaguncha to‘xtatib turiladi.",
+   "asos": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun 48-modda 2-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-71",
+   "tur": "sl",
+   "q": "Konstitutsiyaga ko‘ra Senatning necha nafar a’zosi Prezident tomonidan tayinlanadi?",
+   "v": 9,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Senatning 9 nafar a’zosi fan, san’at, adabiyot, ishlab chiqarish va boshqa sohalarda alohida xizmat ko‘rsatgan fuqarolar orasidan tayinlanadi.",
+   "asos": "Konstitutsiya 92-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-72",
+   "tur": "sl",
+   "q": "Qonun avvalgi tahririda yetarli ko‘pchilik ovoz bilan qayta ma’qullangach, Prezident uni necha kun ichida imzolashi va e’lon qilishi kerak?",
+   "v": 14,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Prezident e’tirozi bilan qaytarilgan qonun avvalgi tahririda qayta ma’qullansa, uni qisqartirilgan muddatda imzolashi shart.",
+   "asos": "Konstitutsiya 99-modda 10-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-73",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra davlat mexanizmi nechta unsurdan iborat?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Unsurlar: davlat organlari, muassasalari, korxonalari, xizmatchilari hamda moddiy vositalar.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-74",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra sudya viloyat xalq deputatlari Kengashining deputati bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sudyalar senator va davlat hokimiyati vakillik organlarining deputati bo‘la olmaydi; bu ularning mustaqilligini mustahkamlaydi.",
+   "asos": "Konstitutsiya 136-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-75",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra prokurorlar o‘z vakolatlari davrida siyosiy partiyalarga a’zolikni to‘xtatib turadilar.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu qoida prokuratura organlarining boshqa organlardan va siyosiy ta’sirdan mustaqil faoliyatini ta’minlaydi.",
+   "asos": "Konstitutsiya 145-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-76",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Konstitutsiyaviy sudning qarori ustidan Oliy sudga shikoyat qilish mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Konstitutsiyaviy sudning qarori qat’iy bo‘lib, uning ustidan shikoyat qilinmaydi.",
+   "asos": "Konstitutsiya 133-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-06-77",
+   "tur": "tf",
+   "q": "Darslikka ko‘ra J. Lokk sud hokimiyatini ijro hokimiyatining bir qismi deb hisoblagan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Lokk qonun chiqaruvchi, ijro etuvchi va federativ hokimiyatni ajratgan; sud hokimiyatini alohida tarmoq sifatida ajratgan Monteskye bo‘ldi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra kollegial tartibning kamchiligi — qarorning sekin qabul qilinishi va javobgarlikning «tarqalib ketishi».",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kollegial tartib qarorni ko‘p tomonlama muhokama qilish imkonini bersa-da, shaxsiy javobgarlikni xiralashtiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-79",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra davlat organining normativ hujjatlar bilan chegaralangan predmeti, huquqlari va majburiyatlari doirasi qaysi atama bilan ataladi? (1 so‘z)",
+   "w": "kompetensiya",
+   "len": 12,
+   "e": "Kompetensiya organning vakolat chegarasini belgilaydi; undan tashqarida qabul qilingan hujjat yuridik kuchga ega bo‘lmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-06-80",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra «tiyib turish va qarama-qarshi ta’sir» tizimi hokimiyat tarmoqlarini qarama-qarshi qo‘yadi, deb tanqid qilgan rus olimi kim? (familiyasini yozing)",
+   "w": "Barnashov",
+   "len": 9,
+   "e": "A. Barnashov bu tizim hokimiyat tarmoqlarining samarali hamkorligiga sharoit yarata olmaydi, deb yozgan.",
+   "asos": "",
+   "daraja": 3,
    "vaziyat": false,
    "sert": false
   }

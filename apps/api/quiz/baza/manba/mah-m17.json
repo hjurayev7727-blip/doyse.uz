@@ -9,7 +9,9 @@
   "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 22.09.1994, II bob (10–21²-moddalar), IV bob (30–36-moddalar), shuningdek 23, 24, 41, 61², 131, 183, 188¹, 194, 271, 308¹, 313¹–313³-moddalar (amaldagi tahrir, 2026-yil noyabrgacha kiritilgan o‘zgartishlar bilan): https://lex.uz/docs/97664 (lotin: https://lex.uz/docs/-97664)",
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 30.11.2018 yildagi 35-son «Sudlar tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rishni tartibga soluvchi qonunlarni qo‘llashning ayrim masalalari to‘g‘risida»gi qarori (amaldagi tahrir), 4¹, 9, 16, 18–22-bandlar: https://lex.uz/docs/-4116801",
   "Ma’muriy huquq darsligi (2-versiya), 2-bob (ma’muriy javobgarlik yoshi) va 10-bob (10.5–10.6): manba/darslik/mamuriy-darslik.txt",
-  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M10 / S10"
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M10 / S10",
+  "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 22.09.1994, II bob (10–21²-moddalar), IV bob (30–36-moddalar), shuningdek 23, 24, 41, 61², 131, 183, 188¹, 194, 271, 308¹, 313¹–313³-moddalar (amaldagi tahrir, 2026-yil noyabrgacha kiritilgan o‘zgartishlar bilan): https://lex.uz/docs/97664 (lotin: https://lex.uz/docs/-97664) — yangi savollarda ishlatilgan moddalar: 10, 12, 15, 17¹, 18, 19, 31, 32, 33, 34, 36, 271, 278, 313²–313⁴",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 30.11.2018 yildagi 35-son «Sudlar tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rishni tartibga soluvchi qonunlarni qo‘llashning ayrim masalalari to‘g‘risida»gi qarori (amaldagi tahrir), 4¹, 9, 16, 18–22-bandlar: https://lex.uz/docs/-4116801 — shuningdek 14, 17, 20-bandlar"
  ],
  "savollar": [
   {
@@ -821,6 +823,492 @@
    "e": "Jinoyat ishi tugatilgan, ammo qilmishda ma’muriy huquqbuzarlik alomatlari bo‘lsa, umumiy 1 yillik muddat o‘tmagan sharti bilan jazo tugatish to‘g‘risidagi qaror qabul qilingan kundan e’tiboran 1 oydan kechiktirmay qo‘llanishi mumkin.",
    "asos": "MJtK 36-modda 2-qism; Oliy sud Plenumining 30.11.2018 yildagi 35-son qarori, 18-band",
    "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-10-51",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ direktori Mahmudov Akbar kompaniyada tashkiliy-boshqaruv va ma’muriy-xo‘jalik vazifalarini bajaradi, huquqiy ahamiyatga ega harakatlar qilishga vakolatli. MJtKga ko‘ra u kim hisoblanadi?",
+   "o": [
+    "Mansabdor shaxs emas: faqat davlat organi xodimlari bunday",
+    "Oddiy xizmatchi: direktor lavozimi ahamiyatga ega emas",
+    "Mansabdor shaxs: mulkchilik shakli ahamiyatga ega emas",
+    "Hokimiyat vakili: har qanday direktor shunday hisoblanadi"
+   ],
+   "c": 2,
+   "e": "Mansabdor shaxs deganda davlat organlarida, mahalliy o‘zini o‘zi boshqarish organlarida va har qanday mulkchilik shaklidagi korxonalarda tashkiliy-boshqaruv yoki ma’muriy-xo‘jalik vazifalarini bajaruvchi vakolatli shaxs tushuniladi.",
+   "asos": "MJtK 15-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-52",
+   "tur": "test",
+   "q": "Foto-radar Karimov Sanjarning avtomobili tezlikni oshirganini qayd etdi. Karimov shikoyat qilib, o‘sha kuni avtomobilni qo‘shnisi Aliyev Jahongir haydaganini isbotladi. Karimov qanday javobgar?",
+   "o": [
+    "Ozod etiladi: materiallar haqiqiy haydovchiga yuboriladi",
+    "Javobgar: egasi har doim o‘z mashinasi uchun javob beradi",
+    "Javobgar, ammo jarimaning yarmi miqdorida",
+    "Ozod etiladi: ish boshqa organga yuborilmaydi"
+   ],
+   "c": 0,
+   "e": "Shikoyatda haqiqiy haydovchi aniqlansa, egasi 271-moddaning 1-bandiga ko‘ra ozod qilinadi, ish haqiqiy huquqbuzarni javobgarlikka tortish uchun yo‘l harakati xavfsizligi organlariga yuboriladi.",
+   "asos": "MJtK 17¹-modda; Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 14-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-53",
+   "tur": "test",
+   "q": "Foto-video vositasi yo‘l harakati qoidasi buzilganini qayd etdi, ammo bu haqdagi ma’lumot egasiga 5 kundan keyin yuborildi. Ish qanday hal etiladi?",
+   "o": [
+    "Ish davom etadi: muddat faqat tavsiyaviy xususiyatga ega",
+    "Ish sudga yuboriladi, sud 1 oy ichida ko‘radi",
+    "Jarima 2 baravar kamaytirilib qo‘llanadi",
+    "Ish yuritish tugatiladi: yuborish muddati o‘tgan"
+   ],
+   "c": 3,
+   "e": "Qayd etilgan ma’lumot belgilangan muddatda egasiga yuborilmasa, ish 271-modda bo‘yicha tugatiladi.",
+   "asos": "MJtK 17¹-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-54",
+   "tur": "test",
+   "q": "Tez tibbiy yordam avtomobili haydovchisi Yusupov Rustam kechiktirib bo‘lmaydigan chaqiruvga ketayotib qizil chiroqda o‘tdi; foto-radar qayd etdi, xizmat vazifasi hujjat bilan tasdiqlandi. Ish qanday hal etiladi?",
+   "o": [
+    "Jarima solinadi, ammo yarmi miqdorida undiriladi",
+    "Oxirgi zarurat holati sifatida ish tugatiladi",
+    "Ogohlantirish beriladi, ish tugatilmasdan qoladi",
+    "Tugatilmaydi: xizmat avtomobili ham teng javob beradi"
+   ],
+   "c": 1,
+   "e": "Kechiktirib bo‘lmaydigan xizmat vazifasini bajarayotgan maxsus xizmat transporti haydovchisining qoidabuzarligi oxirgi zarurat holatida sodir etilgan deb hisoblanadi.",
+   "asos": "MJtK 17¹-modda; Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 14-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-55",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri MJtK 10-moddasidagi ma’muriy huquqbuzarlik tajovuz qiladigan obyektlar ro‘yxatida yo‘q?",
+   "o": [
+    "Shaxs, fuqarolarning huquq va erkinliklari",
+    "Partiyalarning ichki tashkiliy qoidalari",
+    "Mulkchilik va tabiiy muhit huquqiy muhofazasi",
+    "Davlat hamda jamoat tartibini saqlash sohasi"
+   ],
+   "c": 1,
+   "e": "Ma’muriy huquqbuzarlik shaxsga, huquq va erkinliklarga, mulkchilikka, davlat va jamoat tartibiga, tabiiy muhitga tajovuz qiladi.",
+   "asos": "MJtK 10-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-56",
+   "tur": "test",
+   "q": "Mansurov Dilshod yaqin qarindoshining og‘ir kasalligi sababli og‘ir oilaviy sharoitda qolgan holda ma’muriy huquqbuzarlik sodir etdi. Kodeksga ko‘ra bu holat qanday hisoblanadi?",
+   "o": [
+    "Javobgarlikni og‘irlashtiruvchi holat",
+    "Javobgarlikdan to‘liq ozod etuvchi holat",
+    "Javobgarlikka ta’sir qilmaydigan holat",
+    "Javobgarlikni yengillashtiruvchi holat"
+   ],
+   "c": 3,
+   "e": "Kuchli ruhiy hayajonlanish yoki og‘ir shaxsiy yoxud oilaviy holatlar tufayli sodir etilgan huquqbuzarlik javobgarlikni yengillashtiradi.",
+   "asos": "MJtK 31-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-57",
+   "tur": "test",
+   "q": "Ko‘chada 3 ta yigit — Rahimov, Tursunov va Hamidov birgalikda mayda bezorilik qildi. Kodeksga ko‘ra huquqbuzarlikning guruh bo‘lib sodir etilishi nima hisoblanadi?",
+   "o": [
+    "Javobgarlikni og‘irlashtiruvchi holat",
+    "Javobgarlikni yengillashtiruvchi holat",
+    "Javobgarlikni istisno etuvchi holat",
+    "Hisobga olinmaydigan, neytral holat"
+   ],
+   "c": 0,
+   "e": "Huquqbuzarlikning guruh tarkibida sodir etilishi Kodeksda javobgarlikni og‘irlashtiruvchi holat sifatida ko‘rsatilgan.",
+   "asos": "MJtK 32-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-58",
+   "tur": "test",
+   "q": "Yo‘lovchi Tojiyev Aziz bezori boshqa shaxsga hujum qilayotganini ko‘rib, uni himoya qilish uchun, zaruriy chegaradan chiqmay, hujumchini itarib yubordi. Uning harakati qanday baholanadi?",
+   "o": [
+    "Ma’muriy huquqbuzarlik: boshqa shaxsni himoya qilish huquqi yo‘q",
+    "Ma’muriy huquqbuzarlik, ammo jazo yengillashtiriladi",
+    "Ma’muriy huquqbuzarlik hisoblanmaydi: bu zaruriy mudofaa",
+    "Ma’muriy huquqbuzarlik emas, faqat o‘zini himoya qilganda"
+   ],
+   "c": 2,
+   "e": "Zaruriy mudofaa faqat o‘zini emas, boshqa shaxsning huquqlarini, jamiyat yoki davlat manfaatlarini himoya qilishni ham qamrab oladi, agar chegaradan chiqilmasa.",
+   "asos": "MJtK 18-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-59",
+   "tur": "test",
+   "q": "Qo‘shnisining uyida yong‘in chiqqanda Ismoilov Anvar to‘siqni buzib kirdi, ammo to‘siqni buzmasdan ham yong‘inni o‘chirish mumkin edi. Uning harakati qanday baholanadi?",
+   "o": [
+    "Oxirgi zarurat: yong‘in xavfi har doim shunday asos beradi",
+    "Oxirgi zarurat, agar to‘siq qiymati kam bo‘lsa",
+    "Oxirgi zarurat emas: yong‘in xavfi ma’muriy javobgarlik asosi emas",
+    "Oxirgi zarurat emas: xavfni boshqacha bartaraf etish mumkin edi"
+   ],
+   "c": 3,
+   "e": "Oxirgi zarurat xavfni boshqa chora bilan bartaraf etib bo‘lmagan hamda zarar oldi olingan zarardan kam bo‘lgan holatni talab qiladi.",
+   "asos": "MJtK 19-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-60",
+   "tur": "test",
+   "q": "Qishloqda kuchli suv toshqini e’lon qilingan kunlarda fuqaro Ismoilov Davron evakuatsiya qilingan uylar yonida tartib buzib, mayda bezorilik qildi. Bu holat Kodeksda qanday qayd etilgan?",
+   "o": [
+    "Javobgarlikni yengillashtiruvchi: sharoit og‘ir bo‘lgan",
+    "Javobgarlikni og‘irlashtiruvchi: tabiiy ofat paytida",
+    "Javobgarlikni istisno etuvchi: oxirgi zarurat holati",
+    "Hisobga olinmaydi: huquqbuzarlik kam ahamiyatli"
+   ],
+   "c": 1,
+   "e": "Tabiiy ofat yoki boshqa favqulodda holat sharoitida sodir etilgan huquqbuzarlik javobgarlikni og‘irlashtiruvchi holatlar qatoriga kiradi.",
+   "asos": "MJtK 32-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-61",
+   "tur": "test",
+   "q": "Ombor mudiri Qodirov Ulug‘bek mahsulotlarni noto‘g‘ri saqlab, zarar kelishini oldindan ko‘rishi lozim va mumkin edi, lekin ko‘ra olmadi. Huquqbuzarlik qaysi aybga kiradi?",
+   "o": [
+    "To‘g‘ri qasd (oqibatni xohlagan)",
+    "Egri qasd (oqibatga befarq bo‘lgan)",
+    "Ehtiyotsizlik (beparvolik ko‘rinishi)",
+    "Ehtiyotsizlik (kaltabinlik ko‘rinishi)"
+   ],
+   "c": 2,
+   "e": "Zararli oqibatni oldindan ko‘rishi lozim va mumkin bo‘lgani holda ko‘ra olmaslik ehtiyotsizlikning beparvolik ko‘rinishi hisoblanadi.",
+   "asos": "MJtK 12-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-62",
+   "tur": "test",
+   "q": "Sud ma’muriy qarorda yengilroq jazo tayinlaganda, Plenumga ko‘ra qarorning rezolyutiv qismida nima ko‘rsatiladi?",
+   "o": [
+    "33-moddaga ishora, jazo turi va miqdori",
+    "Barcha yengillashtiruvchi holatlar sanab beriladi",
+    "Faqat sanksiyadagi eng kam jazo miqdori yoziladi",
+    "Jabrlanuvchining jazo bo‘yicha fikri yoziladi"
+   ],
+   "c": 0,
+   "e": "Yengilroq jazoning asoslari qarorning mazmuniy-asoslovchi qismida bayon etiladi, rezolyutiv qismda esa 33-modda va jazo turi, miqdori ko‘rsatiladi.",
+   "asos": "MJtK 33-modda; Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 20-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-63",
+   "tur": "test",
+   "q": "Haydovchi Aliyev Botir bitta harakati bilan Kodeksning 2 ta moddasini buzdi; biri bo‘yicha ichki ishlar organi, ikkinchisi bo‘yicha sud vakolatli. Jazo qanday tayinlanadi?",
+   "o": [
+    "Og‘irroq sanksiya doirasida jazo tayinlanadi",
+    "Har bir modda bo‘yicha alohida jazo tayinlanadi",
+    "Yengilroq sanksiya doirasida jazo tayinlanadi",
+    "Jazolar ikkala organ tomonidan alohida qo‘shiladi"
+   ],
+   "c": 0,
+   "e": "Bitta qilmish bir nechta moddada nazarda tutilgan va ishlarni turli organlar ko‘rishi lozim bo‘lsa, jazo og‘irroq sanksiya doirasida tayinlanadi.",
+   "asos": "MJtK 34-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-64",
+   "tur": "test",
+   "q": "Yo‘l harakati qoidasi buzilishi foto-video vositasida qayd etildi va transport vositasi egasi Yo‘ldosheva Shahlo qaror ustidan shikoyat berdi. Jazo qo‘llash uchun muddat qancha?",
+   "o": [
+    "Huquqbuzarlik sodir etilgan kundan 1 oy ichida",
+    "Shikoyat berilgan kundan boshlab 3 oy ichida",
+    "Huquqbuzarlik kunidan boshlab 1 yil ichida",
+    "Shikoyat ko‘rib chiqilgan kundan 1 yil ichida"
+   ],
+   "c": 2,
+   "e": "Shikoyat berilmasa, jazo 1 oy ichida qo‘llanadi; shikoyat berilgan taqdirda muddat 1 yilgacha uzayadi.",
+   "asos": "MJtK 36-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-65",
+   "tur": "test",
+   "q": "Qilmish yuzasidan qo‘zg‘atilgan jinoyat ishi 2026-yil 3-noyabrda tugatildi, shu qilmishda ma’muriy huquqbuzarlik belgilari bor. Ma’muriy jazo qo‘llash qaysi muddatda mumkin?",
+   "o": [
+    "Jinoyat ishi tugatilgani haqidagi qarordan keyin 1 yil ichida",
+    "Jinoyat ishi tugatilgani haqidagi qarordan keyin 1 oy ichida",
+    "Qilmish sodir etilgandan boshlab 3 oy ichida",
+    "Muddat qo‘llanmaydi: jazo istalgan vaqtda mumkin"
+   ],
+   "c": 1,
+   "e": "Jinoyat ishi rad etilgan yoki tugatilgan hollarda ma’muriy jazo qaror qabul qilingan kundan 1 oy ichida qo‘llanishi mumkin.",
+   "asos": "MJtK 36-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-66",
+   "tur": "test",
+   "q": "Ma’muriy ish yuritish boshlanganda huquqbuzar deb ko‘rsatilgan Tojiboyev Kamol vafot etgani ma’lum bo‘ldi. Ish qanday hal etiladi?",
+   "o": [
+    "Ish merosxo‘rga nisbatan davom ettiriladi",
+    "Jarima merosdan undiriladi, ish yopiladi",
+    "Ish sudga yuboriladi, sud jazoni belgilaydi",
+    "Ish yuritish tugatiladi, jazo qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Shaxsning vafoti ma’muriy ish yuritishni istisno etuvchi holatlar qatoriga kiradi.",
+   "asos": "MJtK 271-modda 9-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-67",
+   "tur": "test",
+   "q": "Mansabdor Ergasheva Nilufar bir xil qilmish uchun allaqachon ma’muriy jazoga tortilgan edi; shu qilmish bo‘yicha yana ish qo‘zg‘atildi. Ish qanday hal etiladi?",
+   "o": [
+    "Yangi ish bo‘yicha jazo oldingisiga qo‘shiladi",
+    "Ish tugatiladi: shu fakt bo‘yicha qaror mavjud",
+    "Ish davom etadi, ammo jazo yengillashtiriladi",
+    "Ish sudga o‘tkaziladi, sud eng og‘irini tanlaydi"
+   ],
+   "c": 1,
+   "e": "Bir fakt yuzasidan jazo qo‘llash haqida qaror mavjud bo‘lsa, takroriy ish yuritish istisno etiladi.",
+   "asos": "MJtK 271-modda 8-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-68",
+   "tur": "test",
+   "q": "Huquqbuzar Sobirov Sardor ikki jabrlanuvchiga zarar yetkazgan; birinchisi bilan yarashdi, ikkinchisi yarashishni rad etdi. Yarashuv asosida ish yuritish mumkinmi?",
+   "o": [
+    "Yo‘q: faqat barcha jabrlanuvchilar bilan yarashilsa mumkin",
+    "Ha: kamida bitta jabrlanuvchi bilan yarashish yetarli bo‘ladi",
+    "Ha: ikkinchisi uchun alohida jarima solinib, ish yopiladi",
+    "Yo‘q: yarashuv faqat jinoyat ishlari bo‘yicha mumkin"
+   ],
+   "c": 0,
+   "e": "Bir necha jabrlanuvchi bo‘lsa, yarashuv asosida ish yuritish faqat hammasi bilan yarashuvga erishilgandagina mumkin.",
+   "asos": "MJtK 313²-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-69",
+   "tur": "test",
+   "q": "Yarashuv to‘g‘risidagi ariza qabul qilinayotganda jabrlanuvchiga nima tushuntirilishi shart?",
+   "o": [
+    "Yarashgandan keyin ham ishni istalgan vaqtda qayta tiklatishi mumkin",
+    "Zarar miqdori keyinchalik fuqarolik sudida oshirilishi mumkin",
+    "Yarashuv uchun ariza faqat yozma, notarial tasdiqda beriladi",
+    "Yarashuv tasdiqlansa, ish qayta tiklanishini so‘ray olmasligi"
+   ],
+   "c": 3,
+   "e": "Jabrlanuvchiga sud yarashuvni tasdiqlasa, shu ish bo‘yicha ish yuritishni qayta tiklash haqida iltimos berish huquqi yo‘qolishi tushuntiriladi.",
+   "asos": "MJtK 313²-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-70",
+   "tur": "test",
+   "q": "Sud ma’muriy ishni ko‘rayotib, Nazarov Elbek qilmishida jinoyat alomatlari borligini aniqladi. Plenumga ko‘ra sud qanday yo‘l tutadi?",
+   "o": [
+    "Ma’muriy jazo tayinlab, ishni yopadi",
+    "O‘zi jinoyat ishini qo‘zg‘atadi",
+    "Materiallarni prokurorga yuboradi",
+    "Ishni qarorsiz ichki ishlar organiga qaytaradi"
+   ],
+   "c": 2,
+   "e": "Ma’muriy ishni ko‘rish chog‘ida jinoyat alomatlari aniqlansa, materiallar prokurorga yuboriladi.",
+   "asos": "MJtK 278-modda; Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 17-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-71",
+   "tur": "tf",
+   "q": "Bojxona qoidalarini buzganlik uchun musodara qilishga MJtK 36-moddasidagi jazo qo‘llash muddatlari tatbiq etilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bojxona musodarasi bo‘yicha umumiy muddatlar qo‘llanmaydi.",
+   "asos": "MJtK 36-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-72",
+   "tur": "tf",
+   "q": "Sud ma’muriy ishni ko‘rib, qilmishni Kodeksning boshqa moddasiga, shu jumladan og‘irroq jazo nazarda tutilgan moddaga qayta kvalifikatsiya qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Sud ish holatlariga qarab qilmishni boshqa moddaga o‘tkazishga haqli.",
+   "asos": "Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 17-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-73",
+   "tur": "tf",
+   "q": "Yarashuv bo‘yicha ish sudga kelib tushgach, sud muhokamasi 10 kun ichida o‘tkazilishi kerak.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday ishlar bo‘yicha muhokama ancha qisqa muddatda o‘tkaziladi.",
+   "asos": "MJtK 313⁴-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-74",
+   "tur": "tf",
+   "q": "Ma’muriy huquqbuzarlik faqat qasddan sodir etilgan qilmish bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Huquqbuzarlik qasddan ham, ehtiyotsizlik oqibatida ham sodir etilishi mumkin.",
+   "asos": "MJtK 10-modda; MJtK 12-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-75",
+   "tur": "yoz",
+   "q": "Ma’muriy javobgarlikni belgilovchi hujjat ___ qilingan bo‘lsa, ish yuritish boshlanmaydi yoki tugatiladi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "bekor",
+   "len": 5,
+   "e": "Hujjat bekor qilingan bo‘lsa, javobgarlik uchun asos qolmaydi va ish yuritish istisno etiladi.",
+   "asos": "MJtK 271-modda 6-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-76",
+   "tur": "yoz",
+   "q": "Ish yuritishni yarashuv munosabati bilan sudga yuborishda organ qaror chiqarishi uchun ___ning roziligi kerak. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "huquqbuzar",
+   "len": 10,
+   "e": "Organ yarashuv arizasini olgach, ishni sudga huquqbuzarning roziligi bilan yuboradi.",
+   "asos": "MJtK 313³-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-77",
+   "tur": "sl",
+   "q": "Yarashuv to‘g‘risidagi arizani olgan organ (mansabdor shaxs) ishni sudga yuborish haqida qarorni ko‘pi bilan necha kun ichida chiqaradi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Qaror qisqa muddatda, huquqbuzarning roziligi bilan chiqariladi va ish sudga yuboriladi.",
+   "asos": "MJtK 313³-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-78",
+   "tur": "sl",
+   "q": "MJtK 31-moddasining 1-qismida javobgarlikni yengillashtiruvchi holatlardan nechtasi ro‘yxat tarzida sanab o‘tilgan?",
+   "v": 6,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Ro‘yxatda 6 ta holat bor; qolgan holatlarni ishni ko‘rayotgan organ ham yengillashtiruvchi deb topishi mumkin.",
+   "asos": "MJtK 31-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-10-79",
+   "tur": "tr",
+   "q": "Ma’muriy ish yuritishni istisno etuvchi holatlarni MJtK 271-moddasidagi tartibda joylashtiring.",
+   "o": [
+    "Huquqbuzarlik hodisasi yoki alomati yo‘q",
+    "Shaxs 16 yoshga to‘lmagan",
+    "Shaxs aqli norasolik holatida",
+    "Shaxs zaruriy mudofaa yoki oxirgi zarurat holatida harakat qilgan",
+    "Amnistiya akti chiqqan"
+   ],
+   "e": "271-moddaning 1–5-bandlari shu ketma-ketlikda joylashgan.",
+   "asos": "MJtK 271-modda 1–5-bandlar",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-10-80",
+   "tur": "tr",
+   "q": "Javobgarlikni og‘irlashtiruvchi holatlarni MJtK 32-moddasidagi tartibda joylashtiring.",
+   "o": [
+    "To‘xtatish talabiga qaramay huquqbuzarlikni davom ettirish",
+    "Jazolanganidan keyin 1 yil ichida takroran sodir etish",
+    "Voyaga yetmaganni huquqbuzarlikka jalb etish",
+    "Huquqbuzarlikni guruh bo‘lib sodir etish",
+    "Tabiiy ofat yoki favqulodda holatda sodir etish"
+   ],
+   "e": "32-moddaning 1–5-bandlari shu tartibda keltirilgan.",
+   "asos": "MJtK 32-modda 1-qism 1–5-bandlar",
+   "daraja": 3,
    "vaziyat": false,
    "sert": false
   }

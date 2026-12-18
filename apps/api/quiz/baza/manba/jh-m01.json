@@ -9,7 +9,8 @@
   "O‘zbekiston Respublikasi Konstitutsiyasi, 13, 19, 26, 28-moddalar (lex.uz/docs/-6445145)",
   "S.M. Jo‘rayev. Ma’ruza matni M01: «Jinoyat huquqi» faniga kirish. Jinoyat huquqining prinsiplari (Cyber University, 2026)",
   "M.X. Rustambayev, G.B. Nurmuhammedova. Jinoyat huquqi. Umumiy va Maxsus qism: darslik (2026), I bob 1–11-§",
-  "Jinoyat huquqi 1 fan dasturi, 1-mavzu: «Jinoyat huquqi» faniga kirish. Jinoyat huquqining prinsiplari"
+  "Jinoyat huquqi 1 fan dasturi, 1-mavzu: «Jinoyat huquqi» faniga kirish. Jinoyat huquqining prinsiplari",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 1–10, 42-moddalar (lex.uz/docs/-111453, amaldagi matn, 2026-dekabr; 10-moddaning 2-qismi 2026-yil 14-oktabrdagi O‘RQ-1182-son Qonun tahririda)"
  ],
  "savollar": [
   {
@@ -830,6 +831,492 @@
    "vaziyat": false,
    "sert": false,
    "id": "jh1-01-50"
+  },
+  {
+   "tur": "test",
+   "q": "Jinoyat kodeksining 5-moddasida jinoyat sodir etgan shaxslar tengligi asoslari qatorida qaysi belgi sanab o‘tilmagan?",
+   "o": [
+    "Ijtimoiy mavqeyi",
+    "Ijtimoiy kelib chiqishi",
+    "Doimiy yashash joyi",
+    "Jinsi, irqi va millati"
+   ],
+   "c": 2,
+   "e": "Qonun jins, irq, millat, til, din, e’tiqod, ijtimoiy kelib chiqish va ijtimoiy mavqeni sanaydi; yashash joyi bu qatorda ko‘rsatilmagan.",
+   "asos": "JK 5-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-51"
+  },
+  {
+   "tur": "test",
+   "q": "Sud Qodirov Anvarni o‘g‘rilik uchun hukm qildi, hukm kuchga kirdi. Keyin tergovchi o‘sha o‘g‘rilik epizodi bo‘yicha Anvarga nisbatan yangi jinoyat ishi qo‘zg‘atdi. Qaysi prinsip talabi buzilgan?",
+   "o": [
+    "Odillik: bir jinoyat uchun takroran javobgarlik taqiqi",
+    "Qonuniylik: jinoiylikning Kodeks bilan belgilanishi",
+    "Muqarrarlik: tarkib aniqlansa javobgarlikka tortish shartligi",
+    "Ayb uchun javobgarlik: aybning isbotlanishi talabi"
+   ],
+   "c": 0,
+   "e": "Odillik prinsipi bitta jinoyat uchun qayta javobgarlikka tortishni taqiqlaydi; hukm chiqarilgan epizod bo‘yicha yangi ish qo‘zg‘atish shu kafolatni buzadi.",
+   "asos": "JK 8-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-52"
+  },
+  {
+   "tur": "test",
+   "q": "Ismoilov Sherzod 3-martda bir do‘konda, 17-martda boshqa do‘konda o‘g‘rilik qildi. Birinchi epizod uchun u hukm qilingan; ikkinchisi keyin aniqlanib, alohida ish qo‘zg‘atildi. Bunday ishga yo‘l qo‘yilishining asosi nima?",
+   "o": [
+    "Ikkinchi ish ayblov hukmi chiqqanidan keyin qo‘zg‘atilgan",
+    "Ikkinchi epizod boshqa tuman hududida sodir etilgan",
+    "Birinchi hukm hali apellyatsiya tartibida ko‘rilmagan",
+    "Ikkinchi epizod hukmda baholanmagan alohida jinoyat"
+   ],
+   "c": 3,
+   "e": "Qayta javobgarlik taqiqi bitta jinoyatga tegishli; boshqa kuni va boshqa joyda sodir etilgan epizod mustaqil jinoyat bo‘lib, uning uchun alohida javobgarlik belgilanadi.",
+   "asos": "JK 8-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-53"
+  },
+  {
+   "tur": "test",
+   "q": "Haydovchi Mirzayev Jasur ruxsat etilgan tezlikda ketayotganda yo‘lga to‘satdan yugurib chiqqan bola mashinaga urildi. Ekspertiza Jasurning to‘xtashga imkoni bo‘lmaganini aniqladi. Jasurni javobgarlikka tortish qaysi prinsipga zid?",
+   "o": [
+    "Fuqarolarning tengligi prinsipiga",
+    "Ayb uchun javobgarlik prinsipiga",
+    "Insonparvarlik prinsipiga",
+    "Javobgarlik muqarrarligi prinsipiga"
+   ],
+   "c": 1,
+   "e": "Jasurning qilmishida qasd ham, ehtiyotsizlik ham yo‘q; ayb isbotlanmagan qilmish uchun javobgarlik belgilash obyektiv hisobga olishga yo‘l ochadi va taqiqlanadi.",
+   "asos": "JK 9-modda; JK 24-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-54"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Hamidova Nargiza Kodeksda nazarda tutilmagan, ammo jamiyat uchun zararli qilmishni «o‘xshash» moddaga qiyoslab, shaxsni hukm qildi. Bu qaysi prinsipni buzadi?",
+   "o": [
+    "Demokratizm prinsipini",
+    "Qonuniylik prinsipini",
+    "Odillik prinsipini",
+    "Insonparvarlik prinsipini"
+   ],
+   "c": 1,
+   "e": "Jinoiylik va jazoga sazovorlik faqat Kodeks bilan belgilanadi; qilmishni boshqa norma bo‘yicha qiyoslab jinoyat deb topish analogiyaga olib keladi.",
+   "asos": "JK 4-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-55"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoyat qonunchiligi Konstitutsiyaga nisbatan qanday o‘rin tutadi?",
+   "o": [
+    "Konstitutsiya bilan teng kuchga ega alohida asos vazifasini bajaradi",
+    "Konstitutsiyaning bevosita davomi va uning tarkibiy qismi hisoblanadi",
+    "Konstitutsiyadan mustaqil bo‘lib, o‘z ichki manbalariga tayanadi",
+    "Konstitutsiyaga tayanadi va uning himoya mexanizmi vazifasini bajaradi"
+   ],
+   "c": 3,
+   "e": "Jinoyat qonunchiligi Konstitutsiyaga tayanadi, inson huquqlari esa jinoyat-huquqiy qo‘riqlashning oliy obyekti sanaladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-56"
+  },
+  {
+   "tur": "test",
+   "q": "Tadqiqotchi Aliyeva Gulbahor O‘zbekiston, Germaniya va Janubiy Koreya jinoyat qonunchiligidagi jazo tizimlarini solishtirdi. Ma’ruzaga ko‘ra u qaysi metoddan foydalangan?",
+   "o": [
+    "Qiyosiy-huquqiy metoddan",
+    "Tarixiy-huquqiy metoddan",
+    "Sotsiologik metoddan",
+    "Tizimli-tuzilmaviy metoddan"
+   ],
+   "c": 0,
+   "e": "Turli davlatlar qonunchiligini o‘zaro taqqoslash qiyosiy-huquqiy metodning mazmunini tashkil etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-57"
+  },
+  {
+   "tur": "test",
+   "q": "Huquqshunos Yo‘ldoshev Akmal jazo tizimining turli davrlardagi kodekslarda bosqichma-bosqich o‘zgarishini o‘rgandi. Ma’ruzaga ko‘ra u qaysi metoddan foydalangan?",
+   "o": [
+    "Sotsiologik metoddan",
+    "Qiyosiy-huquqiy metoddan",
+    "Tarixiy-huquqiy metoddan",
+    "Formal-yuridik metoddan"
+   ],
+   "c": 2,
+   "e": "Institutning rivojlanish bosqichlarini davrlar kesimida o‘rganish tarixiy-huquqiy metodga xos.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-58"
+  },
+  {
+   "tur": "test",
+   "q": "Parlament ilgari jazolanmagan kiberqilmishni Jinoyat kodeksining Maxsus qismiga kiritib, unga jazo belgiladi. Ma’ruzaga ko‘ra bu jarayon qanday ataladi?",
+   "o": [
+    "Jazolarni liberallashtirish va yumshatish",
+    "Qonun normalarini kodifikatsiya qilish",
+    "Qilmishni kvalifikatsiya qilish",
+    "Qilmishni kriminalizatsiya qilish"
+   ],
+   "c": 3,
+   "e": "Qilmishni jinoyat deb e’tirof etish, ya’ni uni Maxsus qismga kiritish kriminalizatsiya deyiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-59"
+  },
+  {
+   "tur": "test",
+   "q": "Talaba Sultonov Jasur jinoyat huquqi normalari majmuasi nimalarni belgilashini sanamoqda. Ma’ruzaga ko‘ra qaysi masala bu majmua doirasiga kirmaydi?",
+   "o": [
+    "Javobgarlikdan ozod qilish asoslari",
+    "Sud majlisida ish ko‘rish tartibi",
+    "Jazo turlari va ularning miqdori",
+    "Javobgarlik asoslari va shartlari"
+   ],
+   "c": 1,
+   "e": "Jinoyat huquqi javobgarlik mazmunini belgilaydi; uni aniqlash tartibi, shu jumladan sudda ko‘rish qoidalari jinoyat-protsessual huquqiga tegishli.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-60"
+  },
+  {
+   "tur": "test",
+   "q": "Jazoning maqsadlari qaysi qatorda JK 42-moddasidagi kabi to‘g‘ri ko‘rsatilgan?",
+   "o": [
+    "Tuzatish, jinoiy faoliyatga to‘sqinlik qilish, yangi jinoyatning oldini olish",
+    "Tuzatish, jabrlanuvchiga zararni qoplash, yangi jinoyatning oldini olish",
+    "Qasos olish, jinoiy faoliyatga to‘sqinlik qilish, yangi jinoyatning oldini olish",
+    "Tuzatish, mulkni musodara qilish, yangi jinoyatning oldini olish"
+   ],
+   "c": 0,
+   "e": "Kodeksga ko‘ra jazo axloqan tuzatish, jinoiy faoliyatni davom ettirishga to‘sqinlik qilish hamda yangi jinoyatlarning oldini olish maqsadida qo‘llanadi; zararni qoplash va qasos maqsad emas.",
+   "asos": "JK 42-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-61"
+  },
+  {
+   "tur": "test",
+   "q": "Kriminolog Rasulova Dildora jinoyatchilikning holati, tuzilishi va dinamikasini tahlil qilib, ayrim qilmishlarni kriminalizatsiya qilish zarurligi haqida xulosa berdi. Bu qaysi fanning vazifasi?",
+   "o": [
+    "Sud psixiatriyasi",
+    "Kriminalistika",
+    "Kriminologiya",
+    "Sud tibbiyoti"
+   ],
+   "c": 2,
+   "e": "Jinoyatchilik hodisasining holati, tuzilishi va dinamikasini o‘rganish kriminologiyaning predmeti bo‘lib, uning xulosalari qonun chiqaruvchiga asos bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-62"
+  },
+  {
+   "tur": "test",
+   "q": "Huquqshunos Normatov Akbar bir xil turdagi qilmish yo ma’muriy, yo jinoiy javobgarlikka sabab bo‘lishini tahlil qilmoqda. Ma’ruzaga ko‘ra bunda qaysi ko‘rsatkichlar hisobga olinadi?",
+   "o": [
+    "Aybdorning yoshi va oilaviy ahvoli",
+    "Yetkazilgan zarar hajmi va takroriylik",
+    "Jabrlanuvchining roziligi va arizasi",
+    "Qilmish sodir etilgan joy va kun vaqti"
+   ],
+   "c": 1,
+   "e": "Mayda va jinoiy shakldagi qilmishlar yetkazilgan zarar hajmi, takroriylik va og‘irlashtiruvchi holatlar kabi miqdoriy ko‘rsatkichlarga qarab farqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-01-63"
+  },
+  {
+   "tur": "test",
+   "q": "Sudya Qodirova Madina hukmda mahkumni el oldida sharmanda qilish maqsadida uni ommaviy yig‘inda kamsituvchi tarzda ko‘rsatishni topshirdi. Bu topshiriq qaysi prinsipga zid?",
+   "o": [
+    "Qonun oldida tenglik prinsipiga",
+    "Demokratizm prinsipiga",
+    "Qonuniylik prinsipiga",
+    "Insonparvarlik prinsipiga"
+   ],
+   "c": 3,
+   "e": "Jazo va boshqa huquqiy ta’sir choralari jismoniy azob berish yoki inson qadr-qimmatini kamsitish maqsadini ko‘zlamaydi.",
+   "asos": "JK 7-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-64"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra «jinoyat huquqi» atamasi yuridik adabiyotda qaysi uch ma’noda qo‘llanadi?",
+   "o": [
+    "Moddiy, protsessual va ijro huquqi sifatida",
+    "Qonun, sud amaliyoti va huquqiy doktrina sifatida",
+    "Huquq sohasi, huquq fani va o‘quv fani sifatida",
+    "Umumiy qism, Maxsus qism va atamalar sifatida"
+   ],
+   "c": 2,
+   "e": "Atama normalar tizimi, ilmiy bilimlar tizimi va didaktik jihatdan tartiblangan o‘quv materiali ma’nolarida ishlatiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-65"
+  },
+  {
+   "tur": "test",
+   "q": "Ish hali sudda ko‘rilmoqda. Prokuror Sattorov Anvar mahalla yig‘ilishida ayblanuvchi Normatov Davronni «jinoyatchi» deb e’lon qildi, hukm esa chiqmagan. Bu holat qaysi qoidaga zid?",
+   "o": [
+    "Sud hukmisiz aybli deb topish mumkin emasligiga",
+    "Jazo zarur hamda yetarli bo‘lishi kerakligiga",
+    "Jamoatchilik axloq tuzatishga jalb etilishiga",
+    "Jazo qilmishning og‘ir-yengilligiga muvofiqligiga"
+   ],
+   "c": 0,
+   "e": "Sud hukmisiz hech kim jinoyat sodir qilishda aybli deb topilishi mumkin emas; aybdorlikni faqat sud hukmi bilan e’tirof etish mumkin.",
+   "asos": "JK 4-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-66"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoyat huquqining tartibga soluvchi funksiyasi qaysi institutlar orqali amalga oshiriladi?",
+   "o": [
+    "Qilmishning jinoiyligini istisno qiladigan holatlar",
+    "Jazoni yengillashtiruvchi holatlarni hisobga olish tartibi",
+    "Jazo tayinlashning umumiy qoidalari va tartibi",
+    "Sudlanganlikni olib tashlash va tugatish qoidalari"
+   ],
+   "c": 0,
+   "e": "Qonun fuqaroga huquqqa xilof tajovuzga faol qarshilik ko‘rsatish imkonini beradi va bunday harakatni jinoyat deb hisoblamaydi; bu holatlar tartibga soluvchi funksiyani ifodalaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-67"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoyat huquqi o‘zining qo‘riqlash funksiyasini qaysi ikki yo‘l bilan amalga oshiradi?",
+   "o": [
+    "Jabrlanuvchiga zararni qoplash va jamoatchilikni tarbiyaga jalb qilish",
+    "Jazoni yengillashtirish va javobgarlikdan ozod qilish asoslarini kengaytirish orqali",
+    "Qilmishni jinoyat deb e’lon qilish va aybdorga javobgarlik choralarini qo‘llash",
+    "Jazo tizimini yangilash va sudlanganlikni muddatidan oldin olib tashlash"
+   ],
+   "c": 2,
+   "e": "Funksiya avval eng muhim munosabatlarga tajovuzlarni kriminalizatsiya qilish va jazo belgilash, so‘ngra sodir etilgan jinoyat uchun javobgarlik choralarini qo‘llash orqali bajariladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-68"
+  },
+  {
+   "tur": "test",
+   "q": "O‘zbekiston ishtirok etayotgan xalqaro shartnomada muayyan qilmish jinoyat deb e’tirof etilgan, ammo u Jinoyat kodeksiga kiritilmagan. Ma’ruzaga ko‘ra bu qilmish uchun shaxs javobgarlikka tortiladimi?",
+   "o": [
+    "Yo‘q, xalqaro shartnomalar jinoyat huquqiga tegishli emas",
+    "Ha, shartnoma normalari bevosita jinoiylikni belgilaydi",
+    "Ha, agar Oliy sud Plenumi shunday tushuntirish bersa",
+    "Yo‘q, qilmish Kodeksga kiritilmaguncha jinoyat emas"
+   ],
+   "c": 3,
+   "e": "Jinoiylik faqat Kodeks bilan belgilanadi; xalqaro shartnoma normalari Kodeksga kiritilgandan keyingina javobgarlik asosi bo‘ladi.",
+   "asos": "JK 1-modda; JK 4-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-69"
+  },
+  {
+   "tur": "test",
+   "q": "Jinoyat kodeksining prinsiplari Kodeksning o‘z matnida mustahkamlangan. Ma’ruzaga ko‘ra bu holat ularga qanday huquqiy kuch beradi?",
+   "o": [
+    "Tavsiyaviy yo‘l-yo‘riq maqomini",
+    "Bevosita amal qiluvchi norma kuchini",
+    "Doktrinal tushuntirish maqomini",
+    "Qonun ijodkorligiga yo‘nalish kuchini"
+   ],
+   "c": 1,
+   "e": "O‘zbekiston qonunchiligida prinsiplar nazariy kategoriya bo‘lib qolmasdan, Kodeks matnida mustahkamlangani uchun bevosita amal qiluvchi norma kuchiga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-70"
+  },
+  {
+   "tur": "tf",
+   "q": "Insonparvarlik prinsipidagi jismoniy azob berish va inson qadr-qimmatini kamsitish maqsadini ko‘zlamaslik talabi jazoga ham, boshqa huquqiy ta’sir choralariga ham taalluqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Modda jazo bilan bir qatorda boshqa huquqiy ta’sir choralarini ham shu talabga bo‘ysundiradi.",
+   "asos": "JK 7-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-71"
+  },
+  {
+   "tur": "tf",
+   "q": "JK 1-moddasiga ko‘ra jinoyat to‘g‘risidagi qonunchilik Kodeksdan va Oliy sud Plenumi qarorlaridan iborat.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Jinoyat to‘g‘risidagi qonunchilik yagona hujjat — Kodeksdan iborat; Plenum qarorlari uni talqin qiladi, lekin yangi tarkib yaratmaydi.",
+   "asos": "JK 1-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-72"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra jinoyat huquqi fani nafaqat amaldagi normalarni, balki jinoyat huquqining tarixi va chet el tajribasini ham o‘rganadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fan predmeti huquq sohasi predmetidan kengroq: unga normalarning samaradorligi, ijtimoiy shartlanganligi va rivojlanish tendensiyalari ham kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-73"
+  },
+  {
+   "tur": "tf",
+   "q": "Sud Hasanov Doniyorni Kodeksdagi qilmishi uchun emas, balki ilgari tez-tez janjallashishi sababli javobgarlikka tortdi. Bu ayb uchun javobgarlik prinsipiga mos keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shaxs faqat aybi isbotlangan ijtimoiy xavfli qilmishlari uchun javobgar bo‘ladi; o‘tmishdagi xulq-atvor javobgarlikning asosi bo‘la olmaydi.",
+   "asos": "JK 9-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-01-74"
+  },
+  {
+   "tur": "yoz",
+   "q": "Jinoyat sodir etishda aybdor bo‘lgan shaxsga qo‘llaniladigan jazo jinoyatning og‘ir-yengilligiga, aybning va shaxsning ijtimoiy ___ darajasiga muvofiq bo‘lishi kerak. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "xavflilik",
+   "len": 9,
+   "e": "Odillik prinsipi jazoni jinoyatning og‘ir-yengilligi hamda aybning va shaxsning ijtimoiy xavflilik darajasi bilan bog‘laydi.",
+   "asos": "JK 8-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-75"
+  },
+  {
+   "tur": "yoz",
+   "q": "Kodeksning vazifalaridan biri — fuqarolarni Konstitutsiya va qonunlariga rioya qilish ruhida ___. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "tarbiyalash",
+   "len": 11,
+   "e": "Tarbiyaviy vazifa qonunga hurmat va huquqiy ongni shakllantirishga qaratilgan.",
+   "asos": "JK 2-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-76"
+  },
+  {
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra o‘lim jazosi jazo tizimidan qaysi yilning 1-yanvaridan butunlay chiqarildi?",
+   "v": 2008,
+   "mn": 1990,
+   "mx": 2026,
+   "tol": 0,
+   "e": "Mustaqillik yillarida jazo tizimi liberallashib, o‘lim jazosi bosqichma-bosqich bekor qilindi va 2008-yil 1-yanvardan butunlay chiqarildi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-77"
+  },
+  {
+   "tur": "sl",
+   "q": "Jinoyat kodeksi qaysi yilning 1-aprelida kuchga kirgan? (lex.uz dagi «Kuchga kirish sanasi» bo‘yicha)",
+   "v": 1995,
+   "mn": 1985,
+   "mx": 2005,
+   "tol": 0,
+   "e": "Kodeks 1994-yil 22-sentabrda qabul qilingan, kuchga kirish sanasi — 1995-yil 1-aprel.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-01-78"
+  },
+  {
+   "tur": "tr",
+   "q": "JK 7-moddasining talablarini qonundagi tartibda joylashtiring.",
+   "o": [
+    "Jazo jismoniy azob berish yoki qadr-qimmatni kamsitish maqsadini ko‘zlamaydi",
+    "Jazo axloqan tuzalish va yangi jinoyatning oldini olish uchun zarur hamda yetarli bo‘ladi",
+    "Og‘irroq jazo yengilroq choralar bilan maqsadga erishib bo‘lmaganda tayinlanadi"
+   ],
+   "e": "Modda talablarni 3 qismda ketma-ket bayon etadi: avval taqiq, so‘ng zaruriylik va yetarlilik o‘lchovi, yakunda og‘irroq jazoga yo‘l qo‘yish sharti.",
+   "asos": "JK 7-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-79"
+  },
+  {
+   "tur": "tr",
+   "q": "JK Umumiy qismining bo‘limlarini Kodeksdagi tartibda joylashtiring.",
+   "o": [
+    "Umumiy qoidalar",
+    "Javobgarlik asoslari",
+    "Qilmishning jinoiyligini istisno qiladigan holatlar",
+    "Jazo va uni tayinlash",
+    "Javobgarlikdan va jazodan ozod qilish",
+    "Voyaga yetmaganlar javobgarligining xususiyatlari",
+    "Tibbiy yo‘sindagi majburlov choralari"
+   ],
+   "e": "Umumiy qism umumiy qoidalardan boshlanib, tibbiy yo‘sindagi majburlov choralari bilan yakunlanadi.",
+   "asos": "JK Umumiy qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-01-80"
   }
  ],
  "kazuslar": [
