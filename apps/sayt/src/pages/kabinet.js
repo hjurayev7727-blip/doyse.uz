@@ -18,14 +18,15 @@ import { harflar, tangaBelgi } from '../ui/qobiq.js';
 import { ikon } from '../ui/ikon.js';
 import { QURUVCHI } from './shaxsiy.js';
 
-const NAT_TAB = [
-  ['', 'Yutuqlar'],
-  ['sertifikat', 'Sertifikat'],
-  ['statistika', 'Statistika'],
-  ['reyting', 'Reyting'],
-];
+
+// 18.12 (Sultan karta 1): Natijalar alohida bo'lim emas — Profilning o'zida, tablarsiz. Eski havolalar shu yerga, kerakli blokka aylantiriladi.
+const ESKI_NAT = { '': 'k-nat', reyting: 'k-reyt', statistika: 'k-stat', sertifikat: 'k-sert' };
 
 export default async function kabinet({ p = {}, query }) {
+  if (p.bolim === 'natijalar' || p.bolim === 'vazifalar') {
+    const id = p.bolim === 'vazifalar' ? 'k-vaz' : ESKI_NAT[query?.get?.('t') || ''] || 'k-nat';
+    setTimeout(() => (el => el && (el.closest('section') || el).scrollIntoView({ block: 'start', behavior: 'smooth' }))(document.getElementById(id)), 450);
+  }
   const b = KABINET.find(k => k.id === (p.bolim || '')) || KABINET[0];
   const nom = b.id ? b.nom : 'Profil';
   const yol = [{ nom: 'Bosh', url: '/' }, ...(b.id ? [{ nom: 'Profil', url: '/kabinet' }] : [])];
@@ -37,17 +38,11 @@ export default async function kabinet({ p = {}, query }) {
     console.error(e);
     ichi = xato('srv');
   }
-  const menyu = h(
-    'nav.coin-menyu.karta',
-    { 'aria-label': 'Profil bo‘limlari' },
-    ...KABINET.map(k =>
-      h('a.band', { href: kabUrl(k), class: k.id === b.id ? 'faol' : '', 'aria-current': k.id === b.id ? 'page' : null }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom)),
-    ),
-  );
   return {
     title: nom,
     // P87: kabinet menyusi har bo'limda (Umumiy ham) yuqori-chapda; profil kartasi o'ng ustunga
-    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), h('div.coin-joy', menyu, h('div.coin-ichi', b.id ? null : await karta(), ichi))),
+    // 18.12 (Sultan karta 16): kompyuterda ham chap menyu yo'q — telefondagi bilan bir xil bitta sahifa
+    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), h('div.coin-ichi', b.id ? null : await karta(), ichi)),
   };
 }
 
@@ -65,7 +60,7 @@ async function karta() {
       h('li', ikon('tasdiq', { o: 18 }), h('strong', S.aniq == null ? '—' : S.aniq + '%'), h('span.kichik', "to'g'ri javob")),
       h('li', ikon('yulduz', { o: 18 }), h('strong', son(S.xp || 0)), h('span.kichik', 'tajriba')),
       // P85: adashgan "0" o'rniga doim 4-karta — reyting o'rni
-      h('li', h('a', { href: '/kabinet/natijalar?t=reyting', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? son(S.orin) + '-o\u2018rin' : 'Test ishlang'), h('span.kichik', "Reyting o'rni"))),
+      h('li', h('a', { href: '#k-reyt', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? son(S.orin) + '-o\u2018rin' : 'Test ishlang'), h('span.kichik', "Reyting o'rni"))),
     ),
   );
 }
@@ -106,6 +101,46 @@ async function guruhLigasi() {
   );
 }
 
+// 18.12 (Sultan karta 1–2): Yutuqlar · Statistika · Reyting · Sertifikat — tab emas, ketma-ket bloklar
+async function natijaBloklar() {
+  const [st, sert, liga] = await Promise.all([
+    S.stok ? api('me.stats', { stok: S.stok }) : { err: 'stok' },
+    import('./sertifikat.js').then(m => m.sertNatijaBlok()).catch(() => null),
+    guruhLigasi().catch(() => null),
+  ]);
+  const bor_ = !st.err;
+  const r = (bor_ && st.rank) || {};
+  const vid = (nom, qiymat, ...q) => h('div.vidjet', h('span.kichik', nom), h('strong.h2', qiymat), ...q);
+  return [
+    blok(
+      'Natijalar',
+      { id: 'k-nat' },
+      bor_
+        ? h(
+            'div.vidjetlar',
+            vid('Liga', r.name || '—', ligaYol(r, st)),
+            // fan bo'yicha o'rin yuqoridagi kartada bor — takrorlanmaydi
+            st.gplace > 0 && vid("Guruhdagi o'rin", st.gplace + '-o‘rin'),
+            vid('Haftalik XP', son(st.wk || 0)),
+          )
+        : bosh({ ikonka: 'grafik', nom: 'Hali fan bo‘yicha natija yo‘q', matn: 'Istalgan fandan mashq qiling — natijalar shu yerda chiqadi.', amal: tugma('Fanlar', { href: '/fanlar' }) }),
+    ),
+    bor_ &&
+      blok(
+        'Statistika',
+        { id: 'k-stat' },
+        h('div.vidjetlar', vid('Javoblar', son(st.total || 0)), vid("To'g'ri", son(st.correct || 0)), vid('Eng uzun seriya', son(st.best || 0) + ' kun')),
+      ),
+    sert && blok('Sertifikat', { id: 'k-sert' }, sert),
+    liga && h('div', { id: 'k-reyt' }, liga),
+    !liga && h('span', { id: 'k-reyt' }),
+    bor_ &&
+      ((st.badges || []).length
+        ? blok('Nishonlar', { id: 'k-nish' }, h('div.chiplar', ...st.badges.map(x => h('span.chip', x.name))))
+        : bosh({ ikonka: 'kubok', nom: 'Hali nishon yo‘q', matn: 'Birinchi to‘g‘ri javob — birinchi nishon.', amal: tugma('Mashq qilish', { href: '/sertifikat' }) })),
+  ].filter(Boolean);
+}
+
 const QISM = {
   // Umumiy (G10): bugungi maqsad + yaqin vazifalar; telefonda kabinet bo'limlari ro'yxati (H19)
   async ''() {
@@ -120,7 +155,7 @@ const QISM = {
     if (vaz?.classList?.contains('ruyxat')) [...vaz.children].slice(3).forEach(x => x.remove());
     return h(
       'div',
-      h('section.blok.faqat-tel.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
+      h('section.blok.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
       h(
         'section.karta.blok.k-maqsad',
         h('h2.h3', 'Bugungi maqsad'),
@@ -140,54 +175,9 @@ const QISM = {
       ),
       petOchiq() ? birgaKarta() : null,
       blok('Yaqin vazifalar', { id: 'k-vaz', barchasi: '/dars' }, vaz || bosh({ ikonka: 'vazifa', nom: "Vazifa yo'q" })),
+      ...(await natijaBloklar()),
       // U32 (13.12): «Mening fanlarim/guruhlarim/Yaratganlarim» Fanlar, Dars, Studiyada bor — bu yerdan olib tashlandi
     );
-  },
-  // Natijalar (G17): Yutuqlar · Statistika · Reyting
-  async natijalar(query) {
-    const t = query?.get('t') || '';
-    const tablar = h('nav.ichki-tab', { 'aria-label': 'Natijalar' }, ...NAT_TAB.map(([id, n]) => h('a', { href: '/kabinet/natijalar' + (id ? '?t=' + id : ''), 'aria-current': t === id ? 'page' : null }, n)));
-    // P42/P62: Sertifikat natijalari shu yerda (haftalik grafik + zaif qonunlar)
-    if (t === 'sertifikat') return h('div', tablar, await (await import('./sertifikat.js')).sertNatijaBlok());
-    // P65: «fan tanlash» shart emas — fan bo'yicha natija hali bo'lmasa, oddiy bo'sh holat
-    const liga = t === 'reyting' ? await guruhLigasi() : null;
-    if (!S.stok) return h('div', tablar, liga || bosh({ ikonka: 'grafik', nom: 'Hali fan bo‘yicha natija yo‘q', matn: 'Istalgan fandan mashq qiling — natijalar shu yerda chiqadi.', amal: tugma('Fanlar', { href: '/fanlar' }) }));
-    const st = await api('me.stats', { stok: S.stok });
-    if (st.err) return h('div', tablar, xato(st.err));
-    let ichi;
-    if (t === 'reyting') {
-      const r = st.rank || {};
-      ichi = h(
-        'div.vidjetlar',
-        h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', r.name || '—'), ligaYol(r, st)),
-        st.place > 0 && h('div.vidjet', h('span.kichik', "Fan bo'yicha o'rin"), h('strong.h2', { 'data-sanoq': '' }, st.place + '-o‘rin')),
-        st.gplace > 0 && h('div.vidjet', h('span.kichik', "Guruhdagi o'rin"), h('strong.h2', st.gplace + '-o‘rin')),
-        h('div.vidjet', h('span.kichik', 'Haftalik XP'), h('strong.h2', { 'data-sanoq': '' }, son(st.wk || 0))),
-      );
-    } else if (t === 'statistika') {
-      const aniq = st.total ? Math.round((st.correct / st.total) * 100) : null;
-      ichi = h(
-        'div.vidjetlar',
-        h('div.vidjet', h('span.kichik', 'Javoblar'), h('strong.h2', { 'data-sanoq': '' }, son(st.total || 0))),
-        h('div.vidjet', h('span.kichik', "To'g'ri"), h('strong.h2', { 'data-sanoq': '' }, son(st.correct || 0))),
-        aniq != null && h('div.vidjet', h('span.kichik', 'Aniqlik'), h('strong.h2', aniq + '%')),
-        h('div.vidjet', h('span.kichik', 'Eng uzun seriya'), h('strong.h2', son(st.best || 0) + ' kun')),
-      );
-    } else {
-      ichi = h(
-        'div',
-        h(
-          'div.vidjetlar',
-          h('div.vidjet', h('span.kichik', 'Seriya'), h('strong.h2', son(S.seriya || 0) + ' kun')),
-          h('div.vidjet', h('span.kichik', 'Tajriba'), h('strong.h2', { 'data-sanoq': '' }, son(S.xp || 0))),
-          h('div.vidjet', h('span.kichik', 'Liga'), h('strong.h2', st.rank?.name || '—'), ligaYol(st.rank || {}, st)),
-        ),
-        (st.badges || []).length
-          ? blok('Nishonlar', { id: 'k-nish' }, h('div.chiplar', ...st.badges.map(x => h('span.chip', x.name))))
-          : bosh({ ikonka: 'kubok', nom: 'Hali nishon yo‘q', matn: 'Birinchi to‘g‘ri javob — birinchi nishon.', amal: tugma('Mashq qilish', { href: '/sertifikat' }) }),
-      );
-    }
-    return h('div', tablar, ichi, liga);
   },
   // S42 (12.12): o'quvchi vazifalari Dars bo'limida yashaydi — Kabinetda faqat havola
   vazifalar: () => bosh({ ikonka: 'vazifa', nom: 'Vazifalar Dars bo‘limida', matn: 'Ustoz topshiriqlari, muddatlar va hafta tasmasi — bir joyda.', amal: tugma('Darsga o‘tish', { href: '/dars' }) }),

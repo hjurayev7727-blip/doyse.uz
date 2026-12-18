@@ -148,3 +148,191 @@
   }
 }
 .dars-kod__yakka { justify-self: start; margin-top: 4px; color: var(--matn-2); font-size: 14px; font-weight: 600; }
+
+/* 18.12 16:04 (Sultan tanlovi B «O'yin arenasi»): Darsga qo'shilish — olovrang gradient, suzuvchi belgilar, qiyshiq 3D kataklar */
+.dars-kod--vau {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding: 34px 20px 24px;
+  border-radius: 30px;
+  color: #fff;
+  background: radial-gradient(90% 70% at 80% 0%, #ffe27a 0, transparent 60%), linear-gradient(160deg, #ffb800, #ff7a00 60%, #ff5a3c);
+  box-shadow: 0 22px 44px -18px rgba(255, 106, 0, 0.6);
+}
+.dars-kod--vau > *,
+.dars-kod--vau .kod-forma > * {
+  min-width: 0;
+}
+.dars-kod__belgi {
+  position: absolute;
+  font-size: 34px;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+  animation: dk-suz 4s ease-in-out infinite;
+  pointer-events: none;
+}
+.dars-kod__belgi--1 { left: 10px; top: 6px; font-size: 26px; --r: -14deg; }
+.dars-kod__belgi--2 { right: 12px; top: 8px; font-size: 26px; --r: 12deg; animation-delay: -1s; }
+.dars-kod__belgi--3,
+.dars-kod__belgi--4 { display: none; }
+.dars-kod__belgi--3 { left: 10px; bottom: 6px; font-size: 22px; --r: -6deg; animation-delay: -2s; }
+.dars-kod__belgi--4 { right: 12px; bottom: 6px; font-size: 22px; --r: 8deg; animation-delay: -3s; }
+@keyframes dk-suz {
+  0%, 100% { transform: translateY(0) rotate(var(--r)); }
+  50% { transform: translateY(-8px) rotate(calc(var(--r) * -1)); }
+}
+.dars-kod__nom {
+  position: relative;
+  margin: 0;
+  text-align: center;
+  font: 700 clamp(30px, 9vw, 40px)/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
+  white-space: nowrap;
+  color: #fff;
+  text-shadow: 0 4px 0 #b84a00, 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+.dars-kod__bosh {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.dars-kod__soni {
+  padding: 6px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+.dars-kod__soni[hidden] {
+  display: none;
+}
+.dars-kod--vau .kod-forma {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  width: 100%;
+  max-width: 460px;
+}
+.dars-kod--vau .kod-kataklar {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  padding: 6px 0 4px;
+}
+.dars-kod--vau .kod-katak {
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: #ff7a00;
+  font: 800 30px/1 var(--f-sarlavha);
+  box-shadow: 0 6px 0 #c94d00, 0 12px 20px -8px rgba(0, 0, 0, 0.35);
+  transform: rotate(-2deg);
+  transition: transform 0.15s, outline-color 0.15s;
+}
+.dars-kod--vau .kod-katak:nth-child(even) {
+  transform: rotate(2deg) translateY(-4px);
+}
+.dars-kod--vau .kod-katak:focus {
+  outline: 4px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 6px 0 #c94d00;
+  transform: scale(1.06);
+}
+.dars-kod__tugmalar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.dars-kod__tugmalar .qr-skaner {
+  display: grid;
+  margin: 0;
+}
+.dars-kod__tugmalar .qr-skaner .btn {
+  width: 100%;
+  min-height: 58px;
+  border-radius: 18px;
+  border: 2.5px solid #fff;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  justify-content: center;
+  gap: 10px;
+  backdrop-filter: blur(4px);
+}
+.dars-kod__tugmalar .qr-skaner .btn svg {
+  width: 24px;
+  height: 24px;
+}
+.dars-kod--vau .kod-forma > .btn {
+  width: 100%;
+  min-height: 64px;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  color: #ff5a00;
+  font: 700 22px/1 var(--f-oyin, 'Fredoka Variable', var(--f-sarlavha));
+  letter-spacing: 0.04em;
+  box-shadow: 0 7px 0 #c94d00, 0 0 0 6px rgba(255, 255, 255, 0.25);
+  animation: dk-puls 2.4s ease-in-out infinite;
+}
+.dars-kod--vau .kod-forma > .btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 3px 0 #c94d00;
+}
+@keyframes dk-puls {
+  0%, 100% { box-shadow: 0 7px 0 #c94d00, 0 0 0 6px rgba(255, 255, 255, 0.25); }
+  50% { box-shadow: 0 7px 0 #c94d00, 0 0 0 12px rgba(255, 255, 255, 0.1); }
+}
+.dars-kod--vau .kiritma-izoh {
+  margin: 0;
+  text-align: center;
+  font-weight: 800;
+  color: #fff;
+}
+.dars-kod--vau .kiritma-izoh:empty {
+  display: none;
+}
+.dars-kod--vau .maydon-xato {
+  margin: 0;
+  text-align: center;
+  font-weight: 800;
+  color: #fff;
+  background: rgba(150, 20, 30, 0.55);
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+@media (min-width: 1024px) {
+  .dars-kod--vau {
+    padding: 40px;
+  }
+  .dars-kod__nom {
+    font-size: 48px;
+  }
+  .dars-kod--vau .dars-kod__tugmalar {
+    display: none;
+  }
+  .dars-kod__belgi { font-size: 34px; display: block; }
+  .dars-kod__belgi--1 { left: 14px; top: 14px; }
+  .dars-kod__belgi--2 { right: auto; left: 44%; top: 18px; }
+  .dars-kod__belgi--3 { left: 26px; bottom: auto; top: 110px; font-size: 22px; }
+  .dars-kod__belgi--4 { right: auto; left: 46%; bottom: 22px; font-size: 22px; }
+}
+.silkin {
+  animation: dk-silkin 0.4s;
+}
+@keyframes dk-silkin {
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dars-kod__belgi,
+  .dars-kod--vau .kod-forma > .btn,
+  .silkin {
+    animation: none;
+  }
+}

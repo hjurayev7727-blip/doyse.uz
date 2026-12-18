@@ -72,7 +72,6 @@ export default async function coin({ p = {} }) {
   // P1 (12.12): bitta server balansi — hamma joyda v33.home coins (sarlavha bilan bir xil manba)
   const D = { shop, uy: uy.ok ? uy : S.uy || {}, bal: uy.coins ?? shop.yb ?? S.tanga };
   if (D.bal !== S.tanga) coinYangila(D.bal);
-  const ichi = h('div.coin-ichi');
   const qayta = async () => {
     const [a, b] = await Promise.all([api('y9.shop', { stok: S.stok }), api('v33.home', { stok: S.stok })]);
     if (a.ok) D.shop = a;
@@ -83,6 +82,8 @@ export default async function coin({ p = {} }) {
     return D;
   };
   const balansEl = h('strong.coin-hero__son', { 'data-sanoq': '' }, son(D.bal));
+  // 18.12 (Sultan karta 4–7): Hamyon — BITTA uzun sahifa. Tab, chap menyu, Do'kon chipi va alohida bo'lim sahifalari yo'q;
+  // hammasi ketma-ket bloklar. Eski /coin/<bo'lim> havolalari shu sahifani ochib, kerakli blokka aylantiradi.
   const hero = h(
     'section.coin-hero',
     h('div.coin-hero__chap', h('span.coin-hero__tanga', tangaBelgi(56)), h('div', h('span.kichik', 'Balansingiz'), h('div.coin-hero__qator', balansEl, h('span', 'coin')), poygaQisqa(D.shop.season))),
@@ -92,46 +93,42 @@ export default async function coin({ p = {} }) {
       ...[
         ['olish', 'Olish', 'plus'],
         ['yuborish', 'Yuborish', 'yuborish'],
-        ['sovgalar', 'Sovg‘alar', 'kubok'],
-        ['', 'Tarix', 'soat'],
-      ].map(([id, nom, ik]) => h('a.coin-amal', { href: '/coin' + (id ? '/' + id : '') + (nom === 'Tarix' ? '#tarix' : ''), class: id === bolim.id && nom !== 'Tarix' ? 'faol' : '' }, h('span', ikon(ik, { o: 20 })), nom)),
+      ].map(([id, nom, ik]) => h('a.coin-amal', { href: '#c-' + id, onclick: e => (e.preventDefault(), sakra(id)) }, h('span', ikon(ik, { o: 20 })), nom)),
     ),
   );
-  const menyu = h(
-    'nav.coin-menyu.karta',
-    { 'aria-label': 'Coin markazi bo‘limlari' },
-    ...BOLIM.map(b =>
-      h('a.band', { href: '/coin' + (b.id ? '/' + b.id : ''), class: b.id === bolim.id ? 'faol' : '', 'aria-current': b.id === bolim.id ? 'page' : null }, h('span.band__ik', ikon(b.ikon, { o: 20 })), h('span.band__nom', b.nom)),
-    ),
-  );
-  // 12.12 15:36 (Sultan, Z7): bitta Hamyon sahifasi — telefonda ham tablar: Hamyon · Do'kon · Bozor · Auksion
-  // 17.12 (Sultan karta 10/13): Transport — Do'kon ichida (4 ta yorliq sig'adi); Do'konda «Bezaklar · Transport» tanlovi
-  const tabId = ['', 'shop', 'bozor', 'auksion'];
-  const dokonda = bolim.id === 'shop' || bolim.id === 'transport';
-  const tablar = h(
-    'nav.ichki-tab.coin-tablar',
-    { 'aria-label': 'Hamyon bo‘limlari' },
-    ...tabId.map(id => {
-      const b = BOLIM.find(x => x.id === id);
-      const faol = id === bolim.id || (id === 'shop' && dokonda) || (!id && !tabId.includes(bolim.id) && !dokonda);
-      return h('a', { href: '/coin' + (id ? '/' + id : ''), class: faol ? 'faol' : '', 'aria-current': faol ? 'page' : null }, b.nom);
+  const QATOR = [
+    ['olish', 'Coin olish'],
+    ['shop', 'Do‘kon'],
+    ['transport', 'Transport'],
+    ['bozor', 'Bozor'],
+    ['auksion', 'Auksion'],
+    ['', 'Bepul topish va tarix'],
+    ['yuborish', 'Yuborish'],
+    ['sovgalar', 'Sovg‘alar'],
+    ['afsonalar', 'Afsonalar'],
+  ];
+  const bloklar = await Promise.all(
+    QATOR.map(async ([id, nom]) => {
+      let ichi;
+      try {
+        ichi = await QISM[id](D, qayta);
+      } catch (e) {
+        console.error(e);
+        ichi = xato('srv');
+      }
+      return h('section.blok.coin-blok', { id: 'c-' + (id || 'hamyon'), 'aria-labelledby': 'c-' + (id || 'hamyon') + '-n' }, h('h2.h2', { id: 'c-' + (id || 'hamyon') + '-n' }, nom), h('div.coin-qism', ichi));
     }),
   );
-  mount(ichi, await (QISM[bolim.id] || QISM[''])(D, qayta));
-  const dokonTanlov = dokonda
-    ? h(
-        'nav.chiplar.coin-dokon-tanlov',
-        { 'aria-label': 'Do‘kon bo‘limlari' },
-        ...[
-          ['shop', 'Bezaklar va sovg‘alar'],
-          ['transport', 'Transport'],
-        ].map(([id, nom]) => h('a.chip', { href: '/coin/' + id, class: id === bolim.id ? 'faol' : '', 'aria-current': id === bolim.id ? 'page' : null }, nom)),
-      )
-    : null;
+  if (bolim.id) setTimeout(() => sakra(bolim.id), 400);
+  else if (location.hash === '#tarix') setTimeout(() => document.getElementById('tarix')?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 400);
   return {
-    title: bolim.id ? bolim.nom + ' — Hamyon' : 'Hamyon — Doyse coin',
-    node: h('div.sahifa', sarlavha({ yol, nom: 'Hamyon' }), hero, tablar, dokonTanlov, h('div.coin-joy', menyu, ichi)),
+    title: 'Hamyon — Doyse coin',
+    node: h('div.sahifa.coin-bitta', sarlavha({ yol, nom: 'Hamyon' }), hero, ...bloklar),
   };
+}
+
+function sakra(id) {
+  document.getElementById('c-' + (id || 'hamyon'))?.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 
 function poygaQisqa(s) {
@@ -152,34 +149,8 @@ function tarixRoyxat(t) {
   const L = (t.list || []).slice(0, 60);
   const qator = x => h('div.qator', { 'data-tur': x.n > 0 ? 'kirim' : 'chiqim' }, h('span.qator__ikon', ikon(x.n > 0 ? 'plus' : 'tanga', { o: 20 })), h('span.qator__matn', h('span.qator__nom', x.w), h('span.qator__meta', h('span', vaqt(x.t)))), h('strong', { class: x.n > 0 ? 'ortiq' : 'kam' }, (x.n > 0 ? '+' : '−') + son(Math.abs(x.n))));
   const ruyxat = h('div.ruyxat', ...L.map(qator), t.quiz > 0 && h('div.qator', { 'data-tur': 'kirim' }, h('span.qator__ikon', ikon('vazifa', { o: 20 })), h('span.qator__matn', h('span.qator__nom', 'Mashqda topilgan'), h('span.qator__meta', h('span', 'jami'))), h('strong.ortiq', '+' + son(t.quiz))));
-  const bosqich = h(
-    'div.ichki-tab.tarix-filtr',
-    { role: 'tablist' },
-    ...[
-      ['', 'Hammasi'],
-      ['kirim', 'Kirim'],
-      ['chiqim', 'Chiqim'],
-    ].map(([id, nom], i) =>
-      h(
-        'button',
-        {
-          type: 'button',
-          role: 'tab',
-          'aria-selected': i === 0 ? 'true' : 'false',
-          class: i === 0 ? 'faol' : '',
-          onclick: e => {
-            for (const b of bosqich.children) {
-              b.classList.toggle('faol', b === e.currentTarget);
-              b.setAttribute('aria-selected', b === e.currentTarget ? 'true' : 'false');
-            }
-            for (const r of ruyxat.children) r.hidden = !!id && r.dataset.tur !== id;
-          },
-        },
-        nom,
-      ),
-    ),
-  );
-  return h('div', bosqich, ruyxat);
+  // 18.12 (Sultan karta 8): Hammasi/Kirim/Chiqim filtri olindi — yashil «+» va qizil «−» o'zi farqlaydi
+  return ruyxat;
 }
 
 // P93 (12.12): jismoniy sovg'a — yetkazish uchun telefon va manzil so'raladi
@@ -229,15 +200,15 @@ const QISM = {
       ['Har 10 ta to‘g‘ri javob', 'Mashqda, kuniga 30 gacha', '+1', '/oyinlar'],
       ['Duelda yutish', 'Har g‘alaba', '+10', '/duel'],
       ['Serialning yangi qismi', 'Har qism', '+5', '/sertifikat'],
-      ['7 kunlik seriya', 'Bosqich', '+50', '/kabinet/natijalar'],
-      ['Natijani ulashish', 'Kuniga 1 marta', '+10', '/kabinet/natijalar'],
+      ['7 kunlik seriya', 'Bosqich', '+50', '/kabinet'],
+      ['Natijani ulashish', 'Kuniga 1 marta', '+10', '/kabinet'],
     ];
     return h(
       'div',
-      h('section.blok', h('h2.h2', 'Bepul topish'), h('div.ruyxat', ...EARN.map(([n, i, v, url]) => h('a.qator', { href: url }, h('span.qator__ikon', tangaBelgi(24)), h('span.qator__matn', h('span.qator__nom', n), h('span.qator__meta', h('span', i))), h('strong.ortiq', v))))),
+      h('section.blok', h('h3.h3', 'Bepul topish'), h('div.ruyxat', ...EARN.map(([n, i, v, url]) => h('a.qator', { href: url }, h('span.qator__ikon', tangaBelgi(24)), h('span.qator__matn', h('span.qator__nom', n), h('span.qator__meta', h('span', i))), h('strong.ortiq', v))))),
       h(
         'section.blok#tarix',
-        h('h2.h2', 'Tarix'),
+        h('h3.h3', 'Tarix'),
         t.err
           ? xato(t.err)
           : (t.list || []).length || t.quiz
@@ -359,7 +330,7 @@ const QISM = {
     return h(
       'div',
       h('section.karta.coin-yubor', h('p', 'Kimga: ', kimga), h('label.maydon', { for: 'coin-son' }, h('span', 'Nechta coin (10–100)'), Object.assign(soni, { id: 'coin-son' })), tugma('Yuborish', { keng: true, onclick: yubor }), holat, h('p.kichik', '10% komissiya ushlanadi.')),
-      h('section.blok', h('h2.h2', 'Kimga'), izla, ruyxat),
+      h('section.blok', h('h3.h3', 'Kimga'), izla, ruyxat),
     );
   },
 
@@ -376,7 +347,7 @@ const QISM = {
       // coin yetmasa tugma o'chirilmaydi (o'chiq tugma «ishlamayapti» bo'lib ko'rinardi) — sababini aytib, Coin olishga olib boradi
       if (D.bal < x.narx) {
         xabarnoma('Coin yetarli emas: yana ' + son(x.narx - D.bal) + ' coin kerak', 'xato');
-        return bor('/coin/olish');
+        return sakra('olish');
       }
       let adr = null;
       if (x.tur === 'sovga') {
@@ -389,7 +360,7 @@ const QISM = {
       if (r.err) return xatoAyt(r);
       xabarnoma(x.tur === 'sovga' ? 'Buyurtma qabul qilindi — Sovg‘alar bo‘limida kuzating' : x.n + ' — sizniki!', 'ok');
       await qayta();
-      mount(btn.closest('.coin-ichi'), await QISM.shop(D, qayta));
+      mount(btn.closest('.coin-qism'), await QISM.shop(D, qayta));
     };
     const taq = async (x, yech, e) => {
       e.currentTarget.disabled = true;
@@ -397,7 +368,7 @@ const QISM = {
       if (r.err) return xatoAyt(r);
       if (x.cos === 'dk') petLibos(yech ? null : x.id); // Doysecha shu zahoti kiyadi
       await qayta();
-      mount(e.target.closest('.coin-ichi'), await QISM.shop(D, qayta));
+      mount(e.target.closest('.coin-qism'), await QISM.shop(D, qayta));
     };
     // 17.12 (Sultan karta 12): «Doysecha» bo'limi — maskot kiyimlari rasm bilan, alohida
     const DK = (D.uy.shop || []).filter(x => x.cos === 'dk' && x.cur === 't' && !x.ach).map(x => ({ tur: 'bezak', ...x, narx: x.p })).sort((a, b) => a.narx - b.narx);
@@ -412,7 +383,7 @@ const QISM = {
       DK.length > 0 &&
         h(
           'section.blok.shop-dk',
-          h('h2.h2', 'Doysecha'),
+          h('h3.h3', 'Doysecha'),
           h('p.kichik', 'Kiyimni olgach «Taqish» bosing — Doysecha darhol kiyadi. Uni ekrandagi Doysechani uzoq bosib ham almashtirasiz.'),
           h(
             'div.shop-dk__panjara',
@@ -446,19 +417,17 @@ const QISM = {
           ),
         ),
       ),
-      (D.shop.packs || []).length > 0 &&
-        h('section.blok', h('h2.h2', 'Coin paketlari'), h('div.ruyxat', ...D.shop.packs.map(p => h('a.qator.shop-q', { href: '/coin/olish' }, h('span.coin-ik', tangaBelgi(26)), h('span.qator__matn', h('span.qator__nom', son(p.n) + ' coin', p.b && h('span.rar.r-e', '+' + p.b + '%')), h('span.qator__meta', h('span', 'Payme yoki Telegram Stars'))), narx(p.p, 'som'), ikon('ong', { o: 18, sinf: 'qator__strelka' }))))),
     );
   },
 
   // 17.12 (Sultan, do'kon 8 karta): poyga transportlari — rasmli kartalar; olingani «Tanlash», taqilgani hamma poygada
   async transport(D, qayta) {
-    const chiz = async el => mount(el.closest('.coin-ichi'), await QISM.transport(D, qayta));
+    const chiz = async el => mount(el.closest('.coin-qism'), await QISM.transport(D, qayta));
     const amal = async (x, tur, e) => {
       const btn = e.currentTarget;
       if (tur === 'ol' && D.bal < x.p) {
         xabarnoma('Coin yetarli emas: yana ' + son(x.p - D.bal) + ' coin kerak', 'xato');
-        return bor('/coin/olish');
+        return sakra('olish');
       }
       btn.disabled = true;
       const r = tur === 'ol' ? await api('shop.buy', { stok: S.stok, id: x.id }) : await api('shop.equip', { stok: S.stok, ul: tur === 'yech' ? '' : x.id });
@@ -477,7 +446,7 @@ const QISM = {
   async bozor(D, qayta) {
     const r = await api('bz.list', { stok: S.stok });
     if (r.err) return xato(r.err);
-    const chiz = async el => mount(el.closest('.coin-ichi'), await QISM.bozor(D, qayta));
+    const chiz = async el => mount(el.closest('.coin-qism'), await QISM.bozor(D, qayta));
     const ol = async (x, e) => {
       const q = await api('bz.buy', { stok: S.stok, l: x.l });
       if (q.err) return xatoAyt(q);
@@ -506,7 +475,7 @@ const QISM = {
       (r.list || []).length
         ? h('div.ruyxat', ...r.list.map(x => h('div.qator.shop-q', belgi(x.ic), h('span.qator__matn', h('span.qator__nom', x.n, x.r && x.r !== 'o' && h('span.rar', { class: RAR[x.r][1] }, RAR[x.r][0])), h('span.qator__meta', h('span', 'Sotuvchi: ' + (x.who || 'Doyse foydalanuvchisi')))), narx(x.p), x.me ? tugma('Qaytarish', { kichik: true, tur: 'oq', onclick: e => ol_(x, e) }) : tugma('Sotib olish', { kichik: true, onclick: e => ol(x, e) }))))
         : bosh({ ikonka: 'ulash', nom: 'Bozor hozircha bo‘sh', matn: 'Birinchi bo‘lib bezagingizni sotuvga qo‘ying.' }),
-      sotiladigan.length > 0 && h('section.blok', h('h2.h2', 'Sotuvga qo‘yish'), h('form.karta.forma-qator', { onsubmit: qoy }, tanla, narxI, tugma('Qo‘yish', { type: 'submit' }))),
+      sotiladigan.length > 0 && h('section.blok', h('h3.h3', 'Sotuvga qo‘yish'), h('form.karta.forma-qator', { onsubmit: qoy }, tanla, narxI, tugma('Qo‘yish', { type: 'submit' }))),
     );
   },
 
@@ -518,7 +487,7 @@ const QISM = {
       const s = Math.max(0, Math.floor((t - Date.now()) / 1000));
       return s > 3600 ? Math.floor(s / 3600) + ' soat ' + Math.floor((s % 3600) / 60) + ' daq' : Math.floor(s / 60) + ' daq ' + (s % 60) + ' s';
     };
-    const chiz = async el => mount(el.closest('.coin-ichi'), await QISM.auksion(D, qayta));
+    const chiz = async el => mount(el.closest('.coin-qism'), await QISM.auksion(D, qayta));
     const lot = x => {
       const inp = h('input.kiritma.kiritma--kichik', { type: 'number', min: x.min, value: x.min, 'aria-label': 'Stavka (coin)' });
       const st = { leading: 'Siz oldindasiz', outbid: 'Stavkangiz oshirildi', won: 'Yutdingiz', lost: 'Boshqasi yutdi', seller: 'Sizning lotingiz' }[x.my_status];
@@ -561,7 +530,7 @@ const QISM = {
       (m.can || []).length > 0 &&
         h(
           'section.blok',
-          h('h2.h2', 'Lot qo‘yish'),
+          h('h3.h3', 'Lot qo‘yish'),
           h(
             'form.karta.forma-qator',
             {
@@ -578,7 +547,7 @@ const QISM = {
             tugma('Qo‘yish', { type: 'submit' }),
           ),
         ),
-      (r.ended || []).length > 0 && h('section.blok', h('h2.h2', 'Yakunlanganlar'), h('div.lotlar', ...r.ended.slice(0, 6).map(lot))),
+      (r.ended || []).length > 0 && h('section.blok', h('h3.h3', 'Yakunlanganlar'), h('div.lotlar', ...r.ended.slice(0, 6).map(lot))),
     );
   },
 
@@ -600,10 +569,10 @@ const QISM = {
         : bosh({ ikonka: 'kubok', nom: 'Mavsum hali boshlanmagan', matn: 'Yangi mavsum ochilganda shu yerda poyga va bosh sovrin chiqadi.' }),
       h(
         'section.blok',
-        h('h2.h2', 'Buyurtmalarim'),
+        h('h3.h3', 'Buyurtmalarim'),
         (D.shop.orders || []).length
           ? h('div.ruyxat', ...D.shop.orders.map(o => h('div.qator', h('span.qator__ikon', ikon('kubok', { o: 20 })), h('span.qator__matn', h('span.qator__nom', o.item), h('span.qator__meta', o.ts && h('span', sana(o.ts)), o.m && h('span', o.m))), h('span.belgi', { class: o.st === 'done' ? 'belgi--yashil' : '' }, ST[o.st] || o.st))))
-          : bosh({ ikonka: 'kubok', nom: 'Buyurtma yo‘q', matn: 'Sovg‘alarni Shop ro‘yxatida coin evaziga buyurtma qilasiz.', amal: tugma('Shop', { href: '/coin/shop' }) }),
+          : bosh({ ikonka: 'kubok', nom: 'Buyurtma yo‘q', matn: 'Sovg‘alarni Do‘kon ro‘yxatida coin evaziga buyurtma qilasiz.', amal: tugma('Do‘kon', { onclick: () => sakra('shop') }) }),
       ),
     );
   },
@@ -614,7 +583,7 @@ const QISM = {
     const L = (r.list || []).filter(x => x.r !== 'o');
     return L.length
       ? h('div.ruyxat', ...L.map(x => h('div.qator', h('span.qator__ikon', ikon('olov', { o: 20 })), h('span.qator__matn', h('span.qator__nom', x.n), h('span.qator__meta', h('span', x.it), h('span', sana(x.ts)))), h('span.rar', { class: RAR[x.r]?.[1] }, RAR[x.r]?.[0] || ''))))
-      : bosh({ ikonka: 'olov', nom: 'Hali afsona yo‘q', matn: 'Noyob yoki afsonaviy bezak olgan birinchi bo‘ling — ismingiz shu yerda va umumiy chatda chiqadi.', amal: tugma('Shop', { href: '/coin/shop' }) });
+      : bosh({ ikonka: 'olov', nom: 'Hali afsona yo‘q', matn: 'Noyob yoki afsonaviy bezak olgan birinchi bo‘ling — ismingiz shu yerda va umumiy chatda chiqadi.', amal: tugma('Do‘kon', { onclick: () => sakra('shop') }) });
   },
 };
 

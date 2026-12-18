@@ -7,6 +7,8 @@ import { sarlavha } from '../ui/komponent.js';
 import { api } from '../core/api.js';
 import { ikon } from '../ui/ikon.js';
 import { kodTur, qrTugma } from '../core/qr.js';
+import { konfetti } from '../ui/maskot.js';
+import { petKayfiyat } from '../ui/pet.js';
 
 export function kodManzil({ tur, kod }) {
   return tur === 'jonli' ? '/jonli/' + kod : '/seminar/' + kod;
@@ -83,6 +85,12 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
         e.preventDefault();
         const xatoKor = m => {
           inp.dataset.holat = 'xato';
+          // 18.12 (Sultan): xato kodda kataklar silkinadi
+          const kk = forma.querySelector('.kod-kataklar') || inp;
+          kk.classList.remove('silkin');
+          void kk.offsetWidth;
+          kk.classList.add('silkin');
+          navigator.vibrate?.(60);
           xatoEl.textContent = m;
           xatoEl.hidden = false;
           (kataklar?.[0] || inp).focus();
@@ -96,6 +104,11 @@ export function kodForma({ ixcham = false, qiymat = '' } = {}) {
         if (r.err === 'code' || r.err === 'room' || r.err === 'yoq') return xatoKor(k.tur === 'jonli' ? "Bunday jonli o'yin topilmadi yoki tugagan. Kodni tekshiring." : 'Seminar topilmadi yoki tugagan. Kodni tekshiring.');
         if (r.err === 'slow') return xatoKor("Juda ko'p urinish. Bir daqiqadan keyin qayta yozing.");
         const url = kodManzil(k);
+        // 18.12 (Sultan): to'g'ri kod — konfetti va Doysecha quvonadi, ~0.7 s dan keyin darsga
+        forma.dataset.holat = 'ok';
+        konfetti(btn);
+        petKayfiyat?.('quvonch', 2500);
+        await new Promise(r => setTimeout(r, 700));
         if (!kirganmi()) return bor('/kirish?qayt=' + encodeURIComponent(url));
         if (url.startsWith('/r/')) location.assign(url); // seminar sahifasi — alohida (eski r.html, K10)
         else bor(url);
