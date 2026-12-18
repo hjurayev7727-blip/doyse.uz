@@ -814,6 +814,490 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "fh1-11-51",
+   "tur": "test",
+   "q": "«Bahor Servis» MChJ «Orzu Tekstil» MChJga 20 ming dona paket yetkazishi kerak; yetkazish muddati shartnomada ko‘rsatilmagan va majburiyat mohiyatidan ham anglashilmaydi. «Orzu Tekstil» ijroni qachon talab qilishga haqli?",
+   "o": [
+    "Shartnoma tuzilganidan 30 kun o‘tgandan keyin",
+    "Sud ijro muddatini belgilagandan keyin",
+    "Har qanday paytda, muddat belgilanishini kutmasdan",
+    "Shartnoma tuzilganidan 1 yil o‘tgandan keyin"
+   ],
+   "c": 2,
+   "e": "Majburiyatni bajarish muddati ko‘rsatilmagan bo‘lsa, kreditor ijroni istalgan vaqtda talab qilishga, qarzdor esa istalgan vaqtda bajarishga haqli bo‘ladi.",
+   "asos": "FK 242-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-52",
+   "tur": "test",
+   "q": "Tadbirkor Haydarov Anvar «Texno Import» MChJdan uskuna oldi: narx 2000 AQSh dollari ekvivalentida so‘mda to‘lanadi, hisob-kitobda shartnoma imzolangan kundagi rasmiy kurs qo‘llanishi kelishilgan. To‘lov kunidagi kurs boshqacha. Qaysi kurs qo‘llanadi?",
+   "o": [
+    "Shartnoma imzolangan kundagi rasmiy kurs",
+    "To‘lov amalga oshirilgan kundagi rasmiy kurs",
+    "To‘lov kunidagi banklarning o‘rtacha sotuv kursi",
+    "Da’vo qo‘zg‘atilgan kundagi rasmiy kurs"
+   ],
+   "c": 0,
+   "e": "To‘lov kunidagi rasmiy kurs umumiy qoida bo‘lib, uni belgilashning boshqacha kursi yoki sanasi taraflarning kelishuvida ko‘rsatilgan bo‘lsa, o‘sha kelishuv qo‘llanadi.",
+   "asos": "FK 245-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-53",
+   "tur": "test",
+   "q": "Toshkentdagi «Orol Don» MChJ Nukusda joylashgan «Qoraqalpoq Non» MChJdan 80 mln so‘m qarz oldi; qaytarish joyi kelishilmagan. Taraflar majburiyat vujudga kelgandan beri o‘z joylashgan yerini o‘zgartirmagan. Pul qayerda qaytariladi?",
+   "o": [
+    "Toshkentda, qarzdor joylashgan yerda",
+    "Shartnoma imzolangan shaharda",
+    "Pul olingan bank filiali joylashgan yerda",
+    "Nukusda, kreditor joylashgan yerda"
+   ],
+   "c": 3,
+   "e": "Pul majburiyati bo‘yicha ijro majburiyat vujudga kelgan paytda kreditor yashagan joyda, kreditor yuridik shaxs bo‘lsa, uning o‘sha paytdagi joylashgan yerida amalga oshiriladi.",
+   "asos": "FK 246-modda 4-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-54",
+   "tur": "test",
+   "q": "Andijondagi «Qurilish Servis» MChJ Namangandagi «Yoqut Mebel» MChJ uchun ofis jihozini ta’mirlash xizmatini ko‘rsatishi shart. Bajarish joyi shartnomada ko‘rsatilmagan, majburiyat mohiyati va odatlardan ham anglashilmaydi. Majburiyat qayerda bajarilishi kerak?",
+   "o": [
+    "Namanganda, kreditor joylashgan yerda",
+    "Andijonda, qarzdor joylashgan yerda",
+    "Shartnoma tuzilgan shahar hududida",
+    "Majburiyat vujudga kelgan viloyatda"
+   ],
+   "c": 1,
+   "e": "Boshqa barcha majburiyatlar bo‘yicha ijro qarzdorning yashash joyida, yuridik shaxs qarzdorda esa uning joylashgan yerida amalga oshiriladi.",
+   "asos": "FK 246-modda 5-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-55",
+   "tur": "test",
+   "q": "Nazarova Dilfuza sog‘lig‘iga yetkazilgan zararni qoplash tariqasida korxonadan har oy muntazam summa oladi. Mehnatga to‘lanadigan haqning qonuniy eng kam miqdori oshirildi. Dilfuzaning oylik summasiga bu qanday ta’sir qiladi?",
+   "o": [
+    "Summa dastlab belgilangan miqdorda o‘zgarishsiz qoladi",
+    "Eng kam miqdor oshgan nisbatda summa ko‘paytiriladi",
+    "Summa korxonaning alohida buyrug‘i bilan oshiriladi",
+    "Summani inflyatsiya darajasiga qarab sud belgilaydi"
+   ],
+   "c": 1,
+   "e": "Fuqaroning ta’minoti uchun bevosita to‘lanadigan pul majburiyati summasi mehnat haqining eng kam miqdori oshirilishiga mutanosib ravishda ko‘paytirib boriladi.",
+   "asos": "FK 247-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-56",
+   "tur": "test",
+   "q": "Qarzdor pul mablag‘ini topshirish orqali majburiyatni bajargan hisoblanishi uchun uni kimning depozitiga qo‘yishi mumkin?",
+   "o": [
+    "Bank depozit hisobvarag‘iga, kreditor roziligi bilan",
+    "Davlat g‘aznachiligi depozitiga, ijrochi orqali",
+    "Soliq organining depozit hisobvarag‘iga, qarzdor arizasiga ko‘ra",
+    "Notarius depozitiga, qonunda belgilangan hollarda sud depozitiga"
+   ],
+   "c": 3,
+   "e": "Qarzdor pul yoki qimmatli qog‘ozlarni notariusning depozitiga, qonunda belgilangan hollarda esa sudning depozitiga qo‘yishga haqli.",
+   "asos": "FK 249-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-57",
+   "tur": "test",
+   "q": "Kreditor — 10 yoshli Rahimov Jasur, uning qonuniy vakili esa ijroni qabul qilishga rozi emas. Qarzdor Sattorov Elyor 3 mln so‘mni topshirmoqchi. Elyor majburiyatni qanday bajara oladi?",
+   "o": [
+    "Pulni notarius depozitiga qo‘yish yo‘li bilan",
+    "Pulni bolaning o‘ziga topshirish yo‘li bilan",
+    "Jasur voyaga yetguniga qadar ijroni to‘xtatib",
+    "Pulni qarindoshga ishonchnomasiz topshirib"
+   ],
+   "c": 0,
+   "e": "Kreditor muomalaga layoqatsiz bo‘lib, vakil yo‘q yoki rozi bo‘lmasa, qarzdor pulni depozitga qo‘yishga haqli va bu majburiyatni bajarish hisoblanadi.",
+   "asos": "FK 249-modda 1-qism 2-band, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-58",
+   "tur": "test",
+   "q": "Shartnomaga ko‘ra «Nur Parket» MChJ buyurtmachi Karimova Sevaraga yo 20 kv.m laminat, yo 20 kv.m parket topshirishi kerak; tanlash huquqi shartnomada Sevaraga berilgan. Sevara parketni tanladi. MChJ nima qilishi shart?",
+   "o": [
+    "Tanlovni nizo tufayli sud belgilashini kutishi",
+    "Sevara parket qimmatroq bo‘lgani uchun laminatni topshirishi",
+    "Parketni topshirishi, tanlov shartnomada Sevaraga berilgan",
+    "Parket va laminatni teng qismlarda topshirishi"
+   ],
+   "c": 2,
+   "e": "Qarzdor bir nechta harakatdan birini bajarishi yoki turli mol-mulkdan birini topshirishi lozim bo‘lsa, tanlash huquqi shartnomada boshqacha belgilanmagan holdagina qarzdorga tegishli bo‘ladi.",
+   "asos": "FK 250-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-59",
+   "tur": "test",
+   "q": "Aka-uka Qodirov Bahrom va Qodirov Sherzod ulushli kreditor sifatida «Jayhun Agro» MChJdan 12 mln so‘m olishi kerak; ulushlar kelishilmagan, qonun va shartnomada boshqa tartib yo‘q. Bahrom MChJdan necha mln so‘m talab qilishga haqli?",
+   "o": [
+    "12 mln so‘m",
+    "4 mln so‘m",
+    "8 mln so‘m",
+    "6 mln so‘m"
+   ],
+   "c": 3,
+   "e": "Ulushli majburiyatda bir necha kreditor bo‘lsa, qonun yoki shartnomadan boshqacha tartib anglashilmasa, har bir kreditor majburiyatni boshqalar bilan teng ulushda bajarishni talab qiladi: 12 : 2 = 6.",
+   "asos": "FK 251-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-60",
+   "tur": "test",
+   "q": "Qosimov Davron va Qosimova Malika «Chilonzor Print» MChJdan 20 mln so‘mni solidar kreditor sifatida talab qilishga haqli. MChJ 20 mln so‘mni to‘liq Davronga to‘ladi. Malika MChJdan to‘lov talab qila oladimi?",
+   "o": [
+    "Yo‘q, MChJ Malikaga nisbatan ham ozod bo‘ldi",
+    "Ha, o‘z ulushini MChJdan qo‘shimcha undira oladi",
+    "Ha, agar Davron to‘lovni 10 kun ichida bildirmasa",
+    "Ha, agar Malika Davron bilan oldindan kelishmagan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Majburiyatni solidar kreditorlardan biriga to‘liq bajarish qarzdorni qolgan solidar kreditorlar oldidagi majburiyatdan ham ozod qiladi.",
+   "asos": "FK 255-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-61",
+   "tur": "test",
+   "q": "Solidar qarzdorlar Aliyev Doniyor va Umarov Sherzod «Zafar Bank» oldida 100 mln so‘m bo‘yicha javob beradi; o‘zaro shartnomada Doniyor 70 foiz, Sherzod 30 foiz ulush bilan qatnashishi belgilangan. Sherzod butun qarzni to‘ladi. U Doniyordan necha mln so‘m talab qiladi?",
+   "o": [
+    "50 mln so‘m",
+    "70 mln so‘m",
+    "100 mln so‘m",
+    "30 mln so‘m"
+   ],
+   "c": 1,
+   "e": "Solidar majburiyatni bajargan qarzdor regress talabini qarzdorlar o‘rtasidagi kelishuvga muvofiq qo‘yadi: o‘z ulushi (30 mln) chegirilib, 70 mln so‘m Doniyorga tushadi, teng ulush qoidasi qo‘llanmaydi.",
+   "asos": "FK 254-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-62",
+   "tur": "test",
+   "q": "Hamroyev Bekzod Jo‘rayeva Zilolaga qarz hujjati berib, 25 mln so‘m qarz oldi va qarzni to‘liq qaytardi. Zilola hujjatni yo‘qotib qo‘ygan. Zilola ijroni qabul qilayotib nima qilishi shart?",
+   "o": [
+    "Hujjatning notarial tasdiqlangan nusxasini topshirishi",
+    "Hujjat yo‘qolgani haqida sudga ariza berishi",
+    "Qaytarish imkoni yo‘qligini o‘zi bergan hujjatda ko‘rsatishi",
+    "Qarzdordan yangi qarz hujjatini talab qilishi"
+   ],
+   "c": 2,
+   "e": "Qarz hujjatini ijro qabul qilinayotganda qaytarish mumkin bo‘lmasa, kreditor buni ijroni qabul qilganlik haqida o‘zi beradigan hujjatda ko‘rsatishi shart.",
+   "asos": "FK 257-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-63",
+   "tur": "test",
+   "q": "Normatov Ilyos «Amir Trans» MChJga qarzining 4 mln so‘mini to‘lab, summa qabul qilinganini tasdiqlovchi yozma hujjat so‘radi. MChJ qarz to‘liq uzilmaguncha bunday hujjat bermasligini aytdi. Ilyos hujjat talab qilishga haqlimi?",
+   "o": [
+    "Haqli: hujjat qisman bajarilganda ham beriladi",
+    "Haqli emas: hujjat majburiyat to‘liq bajarilganda beriladi",
+    "Haqli, agar to‘lov qarzning yarmidan oshgan bo‘lsa",
+    "Haqli emas: hujjat sud talabiga ko‘ra beriladi"
+   ],
+   "c": 0,
+   "e": "Kreditor ijroni qabul qilib olgan vaqtda qarzdorning talabi bilan majburiyatning to‘la yoki qisman bajarilishini qabul qilib olganligi haqida tilxat berishi shart.",
+   "asos": "FK 257-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-64",
+   "tur": "test",
+   "q": "Haydovchi Bekmurodov Anvar o‘z mashinasi bilan Yo‘ldosheva Nargizaning do‘kon peshtaxtasiga urilib, uni sindirdi. Shu holatdan vujudga kelgan majburiyatda Nargiza qanday taraf hisoblanadi?",
+   "o": [
+    "Qarzdor, chunki peshtaxta uning mulki bo‘lgan",
+    "Uchinchi shaxs, chunki shartnoma tuzilmagan",
+    "Kreditor, chunki zararni to‘lashni talab qilishga haqli",
+    "Solidar qarzdor, chunki ziyon ommaviy joyda yetkazilgan"
+   ],
+   "c": 2,
+   "e": "Ziyon yetkazish natijasida vujudga kelgan majburiyatda zarar ko‘rgan shaxs zararni to‘lashni talab qilish huquqiga ega kreditor, ziyon yetkazgan shaxs esa qarzdor bo‘ladi.",
+   "asos": "FK 234-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-65",
+   "tur": "test",
+   "q": "Pul majburiyatida so‘mdagi summa nimaga ekvivalent holda belgilanishi mumkin?",
+   "o": [
+    "Qarzdor mol-mulkining joriy bozor qiymatiga",
+    "Chet el valyutasidagi summaga yoki shartli pul birligiga",
+    "Hududdagi o‘rtacha oylik ish haqi miqdoriga",
+    "Kreditorning o‘tgan yilgi yillik daromadiga"
+   ],
+   "c": 1,
+   "e": "Pul majburiyatida so‘mlar bilan chet el valyutasidagi muayyan summaga ekvivalent miqdorda yoki shartli pul birliklari bilan (ekyu, maxsus qarz olish huquqlari) to‘lanishi nazarda tutilishi mumkin.",
+   "asos": "FK 245-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-66",
+   "tur": "test",
+   "q": "Ulushli majburiyat solidar majburiyatdan qaysi belgisi bilan farq qiladi?",
+   "o": [
+    "Kreditor har qarzdordan butun qarzni talab qila oladi",
+    "Bajargan qarzdor boshqalarga regress talabini qo‘yadi",
+    "Kreditor talabi bir qarzdorga qaratilganda to‘liq bo‘ladi",
+    "Qarzdor kreditor oldida o‘z ulushi doirasida javob beradi"
+   ],
+   "c": 3,
+   "e": "Ulushli majburiyatda har bir qarzdor majburiyatni boshqalar bilan teng ulushda bajaradi; solidar majburiyatda esa kreditor har bir qarzdordan to‘liq yoki qisman bajarishni talab qilishi mumkin.",
+   "asos": "FK 251-modda; FK 252-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-67",
+   "tur": "test",
+   "q": "Quyidagi fikrlardan qaysi biri majburiyat taraflariga oid FK qoidasiga mos keladi?",
+   "o": [
+    "Kreditor tomonida majburiyatda faqat bitta shaxs qatnashishi mumkin",
+    "Qarzdorlar soni kreditorlar soniga teng bo‘lishi kerak",
+    "Qarzdor tomonida bir vaqtda bir necha shaxs qatnashishi mumkin",
+    "Kreditor ayni paytda o‘sha majburiyatda qarzdor bo‘la olmaydi"
+   ],
+   "c": 2,
+   "e": "Majburiyatda kreditor yoki qarzdor sifatida bir yoki bir paytning o‘zida bir necha shaxs ishtirok etishi mumkin.",
+   "asos": "FK 235-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-68",
+   "tur": "test",
+   "q": "Yetarli bo‘lmagan to‘lov FK 248-moddasi 2-qismidagi maxsus navbat bilan qaysi majburiyatlarda qoplanadi?",
+   "o": [
+    "Fuqarolar o‘rtasida tuzilgan oddiy qarz shartnomasi bo‘yicha",
+    "Jismoniy shaxs yoki tadbirkorga ajratilgan mikroqarz va kredit bo‘yicha",
+    "Lizing beruvchi va lizing oluvchi o‘rtasidagi to‘lovlar bo‘yicha",
+    "Bank omonati shartnomasi bo‘yicha omonatchi talablari bo‘yicha"
+   ],
+   "c": 1,
+   "e": "Maxsus navbat qarz oluvchi jismoniy shaxsga yoki tadbirkorlik subyektiga ajratilgan mikroqarz yoki kredit bo‘yicha yetarli bo‘lmagan to‘lovga nisbatan qo‘llanadi; qolgan hollarda umumiy qoida amal qiladi.",
+   "asos": "FK 248-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-69",
+   "tur": "test",
+   "q": "Taraflar muqobil ijro qoidalaridan shartnomada chekinishi mumkinmi?",
+   "o": [
+    "Mumkin emas, bu qoidalar taraflar uchun majburiy",
+    "Mumkin, agar sud bunga oldindan ruxsat bergan bo‘lsa",
+    "Mumkin emas, chunki ular qonun bilan belgilangan",
+    "Mumkin, shartnomada boshqacha tartib belgilangan bo‘lsa"
+   ],
+   "c": 3,
+   "e": "Muqobil ijroning oqibatlariga oid qoidalar shartnoma yoki qonunda boshqacha tartib belgilanmagan hollardagina qo‘llanadi.",
+   "asos": "FK 256-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-70",
+   "tur": "test",
+   "q": "Qonunda nomi ko‘rsatilmagan, lekin unga zid bo‘lmagan shartnomadan fuqarolik burchlari vujudga kelishi mumkinmi?",
+   "o": [
+    "Mumkin: bunday shartnoma ham huquq va burchlar asosi hisoblanadi",
+    "Mumkin emas: faqat qonunda nomlangan shartnomalar burch keltirib chiqaradi",
+    "Mumkin, agar shartnoma davlat ro‘yxatidan o‘tkazilgan bo‘lsa",
+    "Mumkin emas, chunki bunday kelishuvlar bitim hisoblanmaydi"
+   ],
+   "c": 0,
+   "e": "Fuqarolik huquq va burchlari qonunda nazarda tutilgan shartnomalardan, shuningdek qonunda nazarda tutilmagan, lekin unga zid bo‘lmagan shartnomalardan ham vujudga keladi.",
+   "asos": "FK 8-modda 2-qism 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-11-71",
+   "tur": "tf",
+   "q": "Majburiyatni bajarish joyi qonunda, shartnomada ham, majburiyat mohiyatida ham aniqlanmasa, majburiyat har doim kreditorning yashash joyida bajariladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bajarish joyi majburiyat turiga qarab belgilanadi: ko‘chmas mol-mulk turgan joy, birinchi tashuvchiga topshirish joyi, pul majburiyatida kreditorning yashash joyi, boshqa majburiyatlarda esa qarzdorning joyi.",
+   "asos": "FK 246-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-72",
+   "tur": "tf",
+   "q": "Pul summasini notarius yoki sud depozitiga qo‘yish majburiyatni bajarish hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Depozitga qo‘yish yo‘li bilan ijro qarzdorni kreditor oldidagi majburiyatdan ozod qiladigan bajarish tarzida tan olinadi.",
+   "asos": "FK 249-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-73",
+   "tur": "tf",
+   "q": "Talab solidar bo‘lib qo‘yilganda har qanday solidar kreditor qarzdordan talabni to‘la hajmda bajarishni talab qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Solidar talabda har bir kreditor qarzdorga to‘liq hajmda talab qo‘yishi mumkin; qarzdor uning talabiga qarshi boshqa kreditorlar bilan munosabatlariga asoslangan e’tirozni qo‘ya olmaydi.",
+   "asos": "FK 255-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-74",
+   "tur": "tf",
+   "q": "Ulushli majburiyatda har bir kreditor butun majburiyatni bajarishni talab qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ulushli majburiyatda kreditor majburiyatni boshqa kreditorlar bilan teng ulushda bajarishni talab qiladi; butun hajmda talab qilish solidar talabga xosdir.",
+   "asos": "FK 251-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-75",
+   "tur": "yoz",
+   "q": "Taraflardan birining majburiyatni bajarishi boshqa tarafning o‘z majburiyatini bajarishiga bog‘liq qilib qo‘yilgan ijro FKda qanday ijro hisoblanadi? (1 so‘z: «... ijro»)",
+   "w": "muqobil",
+   "len": 7,
+   "e": "Taraflardan biri shartnomaga muvofiq boshqa tarafning o‘z majburiyatini bajarishiga bog‘liq qilib qo‘yilgan majburiyatni bajarishi muqobil ijro hisoblanadi.",
+   "asos": "FK 256-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-76",
+   "tur": "yoz",
+   "q": "Ijroni qabul qilganlik haqidagi hujjat o‘rniga qaytarib berilayotgan qarz hujjatining o‘ziga yozilishi mumkin bo‘lgan yozuv qanday ataladi? (bitta so‘z)",
+   "w": "ustxat",
+   "len": 6,
+   "e": "Ijro qabul qilinganida qaytarib berilayotgan qarz hujjatiga tasdiqlovchi hujjat o‘rniga ustxat yozilishi mumkin.",
+   "asos": "FK 257-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-77",
+   "tur": "sl",
+   "q": "Fuqaro Valiyev Sanjar Tojiyeva Gulbahorga 20 mln so‘m qarz bo‘lib, qarz bo‘yicha foizlar 3 mln so‘m, Gulbahorning ijroni olishga qaratilgan chiqimlari 1 mln so‘m. Boshqa kelishuv yo‘q. Sanjar 10 mln so‘m to‘lasa, qarzning asosiy summasidan necha mln so‘m uziladi?",
+   "v": 6,
+   "mn": 0,
+   "mx": 10,
+   "tol": 0,
+   "e": "Yetarli bo‘lmagan to‘lov avval kreditorning ijroni olishga qaratilgan chiqimlarini (1 mln), so‘ngra foizlarni (3 mln), qolgani asosiy summani uzadi: 10 - 1 - 3 = 6.",
+   "asos": "FK 248-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-78",
+   "tur": "sl",
+   "q": "Fuqaro Soliyev Nodir mikroqarz bo‘yicha muddati o‘tgan asosiy qarzi 4 mln so‘m va muddati o‘tgan foizlari 1 mln so‘m, joriy davr foizlari 1 mln so‘m, neustoyka 0,5 mln so‘m qarzdor. U 5 mln so‘m to‘lasa, joriy davr foizlaridan necha mln so‘m uziladi?",
+   "v": 0,
+   "mn": 0,
+   "mx": 5,
+   "tol": 0,
+   "e": "Mikroqarz bo‘yicha to‘lov avval muddati o‘tgan asosiy qarz va muddati o‘tgan foizlarni (4 + 1 = 5 mln) qoplaydi, joriy foizlarga navbat yetmaydi.",
+   "asos": "FK 248-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-79",
+   "tur": "tr",
+   "q": "Solidar majburiyat qarzdorlardan biri tomonidan to‘liq bajarilganda voqealar ketma-ketligini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Kreditor solidar qarzdorlardan biriga talab qo‘yadi",
+    "Qarzdor majburiyatni to‘liq bajaradi",
+    "Qolgan qarzdorlar kreditor oldidagi majburiyatdan ozod bo‘ladi",
+    "Bajargan qarzdor o‘z ulushini chegirib, boshqalarga regress talabini qo‘yadi"
+   ],
+   "e": "Kreditor talabidan so‘ng qarzdorning to‘liq ijrosi qolganlarni kreditor oldida ozod qiladi, shundan keyin bajargan qarzdor o‘z ulushini chegirib regress talabini qo‘yadi.",
+   "asos": "FK 252-modda 1-qism; FK 254-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-11-80",
+   "tur": "tr",
+   "q": "Kreditor ijroni qabul qilish chog‘ida bajarilganlikni tasdiqlovchi hujjat berishdan bosh tortgan holda voqealarni to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Qarzdor ijroni taklif qilib, tasdiqlovchi hujjat talab qiladi",
+    "Kreditor tasdiqlovchi hujjat berishdan bosh tortadi",
+    "Qarzdor ijroni to‘xtatib turadi",
+    "Kreditor muddatni kechiktirgan hisoblanadi"
+   ],
+   "e": "Tasdiqlovchi hujjat berishdan bosh tortgan kreditor qarshisida qarzdor ijroni to‘xtatib turishga haqli bo‘ladi, bunday hollarda kreditor muddatni kechiktirgan hisoblanadi.",
+   "asos": "FK 257-modda 1-qism; FK 258-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
   }
  ],
  "kazuslar": [

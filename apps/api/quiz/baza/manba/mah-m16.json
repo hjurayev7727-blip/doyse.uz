@@ -9,7 +9,9 @@
   "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 22.09.1994, III bob (22–29-2-moddalar), shuningdek 35, 37, 38, 39-moddalar (amaldagi tahrir, 2026-yil 14-oktabrdagi O‘RQ-1182 gacha kiritilgan o‘zgarishlar bilan): https://lex.uz/docs/97664 (lotin: https://lex.uz/docs/-97664)",
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 30.11.2018 yildagi 35-son «Sudlar tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rishni tartibga soluvchi qonunlarni qo‘llashning ayrim masalalari to‘g‘risida»gi qarori (amaldagi tahrir), 21, 23, 23-1, 24, 25-bandlar: https://lex.uz/docs/-4116801",
   "Ma’muriy huquq darsligi (2-versiya), 10-bob (ma’muriy majburlash choralari va ma’muriy jazoning nisbati): manba/darslik/mamuriy-darslik.txt",
-  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M10 / S10"
+  "Ma’muriy huquq 1 fan dasturi (CSU, 2026), M10 / S10",
+  "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 22.09.1994, III bob (22–29-2-moddalar), shuningdek 35, 37, 38, 39-moddalar (amaldagi tahrir, 2026-yil 14-oktabrdagi O‘RQ-1182 gacha kiritilgan o‘zgarishlar bilan): https://lex.uz/docs/97664 (lotin: https://lex.uz/docs/-97664) — yangi savollarda ishlatilgan moddalar: 16, 16¹, 24, 24¹, 25, 27, 28, 28¹, 29, 29², 34¹, 38, 294, 313",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 30.11.2018 yildagi 35-son «Sudlar tomonidan ma’muriy huquqbuzarlik to‘g‘risidagi ishlarni ko‘rishni tartibga soluvchi qonunlarni qo‘llashning ayrim masalalari to‘g‘risida»gi qarori (amaldagi tahrir), 21, 23, 23-1, 24, 25-bandlar: https://lex.uz/docs/-4116801 — shuningdek 12, 16, 22, 27, 29-bandlar"
  ],
  "savollar": [
   {
@@ -823,6 +825,491 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": true
+  },
+  {
+   "id": "mah1-04-51",
+   "tur": "test",
+   "q": "MJtKga ko‘ra ma’muriy ogohlantirish qanday shaklda qo‘llaniladi?",
+   "o": [
+    "Faqat og‘zaki shaklda, hujjatsiz va hisobsiz",
+    "Og‘zaki yoki yozma, organ xohishiga ko‘ra",
+    "Yozma (elektron) shaklda, hujjatlashtirilib",
+    "Faqat bayonnomaga yozib qo‘yish orqali"
+   ],
+   "c": 2,
+   "e": "Ogohlantirish rasmiy tanbeh bo‘lgani uchun hujjatlashtiriladi: u yozma yoki elektron ko‘rinishda rasmiylashtiriladi.",
+   "asos": "MJtK 24¹-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-52",
+   "tur": "test",
+   "q": "Mansabdor Ibragimov Otabek soliq hisobotini kechiktirgani uchun chin ko‘ngildan pushaymon bo‘ldi. Ish materiallarida boshqa huquqbuzarlik alomatlari ham aniqlangan. Inspektor ogohlantirish bera oladimi?",
+   "o": [
+    "Yo‘q: boshqa huquqbuzarlik alomatlari bo‘lmasa qo‘llanadi",
+    "Ha: pushaymon bo‘lishning o‘zi ogohlantirish uchun yetarli",
+    "Ha: agar soliq qarzi va kechikish jarimasi to‘langan bo‘lsa",
+    "Yo‘q: ogohlantirish mansabdor shaxslarga qo‘llanmaydi"
+   ],
+   "c": 0,
+   "e": "Ogohlantirish pushaymonlik bilan birga boshqa huquqbuzarlik belgilari yo‘qligini ham talab qiladi.",
+   "asos": "MJtK 24¹-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-53",
+   "tur": "test",
+   "q": "Jarima ballari MJtKga ko‘ra qancha muddat davomida hisobga olinadi?",
+   "o": [
+    "Har bir ball sodir etilgan kundan boshlab to‘liq 3 yil davomida",
+    "Kalendar yil oxirigacha, keyin 1-yanvarda nolga tushadi",
+    "Jarima to‘langan kundan boshlab atigi 6 oy davomida",
+    "Birinchi huquqbuzarlikdan 1 yil, keyin ballar o‘chiriladi"
+   ],
+   "c": 3,
+   "e": "Ballar hisobi birinchi huquqbuzarlik sodir etilgan kundan 1 yil ichida yuritiladi, muddat tugagach ballar o‘chiriladi.",
+   "asos": "MJtK 34¹-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-54",
+   "tur": "test",
+   "q": "Haydovchi Yo‘ldosheva Mohira 1 yil ichida bir necha marta yo‘l harakati qoidasini buzib, jami 13 jarima bali to‘pladi. Sud oxirgi huquqbuzarlik uchun qo‘shimcha jazo sifatida nima tayinlaydi?",
+   "o": [
+    "Kamida 15 sutkaga ma’muriy qamoqqa olishni",
+    "Kamida 6 oyga haydash huquqidan mahrum etishni",
+    "Kamida 3 oyga majburiy tibbiy ko‘rikka yuborishni",
+    "Mashinani haqini to‘lash sharti bilan olib qo‘yishni"
+   ],
+   "c": 1,
+   "e": "1 yilda 12 baldan oshgan taqdirda oxirgi huquqbuzarlik uchun qo‘shimcha jazo sifatida haydash huquqidan mahrum etish qo‘llanadi, muddati 6 oydan kam bo‘lmaydi.",
+   "asos": "MJtK 34¹-modda 3-qism; MJtK 28-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-55",
+   "tur": "test",
+   "q": "Ichki ishlar bo‘limi boshlig‘i Sattorov Jahongir fuqaro Ergashevga bezorilik uchun 40 soat haq to‘lanadigan jamoat ishlarini tayinladi. Bu qaror qonuniymi?",
+   "o": [
+    "Qonuniy: bo‘lim boshlig‘i har qanday jazoni qo‘llay oladi",
+    "Noqonuniy: bu jazoni faqat sud tayinlay oladi",
+    "Qonuniy: agar huquqbuzar yozma rozilik bergan bo‘lsa",
+    "Noqonuniy: bu jazoni faqat prokuror tayinlaydi"
+   ],
+   "c": 1,
+   "e": "Haq to‘lanadigan jamoat ishlariga jalb etish sud tomonidan qo‘llanadigan jazo bo‘lib, ichki ishlar organi uni tayinlay olmaydi.",
+   "asos": "MJtK 28¹-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-56",
+   "tur": "test",
+   "q": "Homilador Karimova Dilnoza aliment to‘lashdan bo‘yin tovlagani uchun ma’muriy javobgarlikka tortilmoqda. Sanksiyada haq to‘lanadigan jamoat ishlari nazarda tutilgan. Sud bu jazoni qo‘llay oladimi?",
+   "o": [
+    "Ha: faqat sog‘liq to‘g‘risidagi ma’lumotnoma bo‘lsa",
+    "Ha: ish soatlari yarmiga qisqartirilgan holda",
+    "Yo‘q: aliment qarzi bor shaxslarga bu jazo qo‘llanmaydi",
+    "Yo‘q: homilador ayollarga jamoat ishlari qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Homilador ayollar jamoat ishlariga jalb etilmaydigan shaxslar doirasiga kiradi; sud boshqa jazoni tayinlashi lozim.",
+   "asos": "MJtK 28¹-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-57",
+   "tur": "test",
+   "q": "Muddatli harbiy xizmatchi Rahmonov Sherzod fuqarolik kiyimida yo‘l harakati qoidasini buzdi. Sanksiyada faqat jarima nazarda tutilgan. Sud unga qanday yo‘l tutadi?",
+   "o": [
+    "Jarima solmaydi: muddatli xizmatchiga jarima solib bo‘lmaydi",
+    "Jarima soladi: yo‘l harakatida u umumiy asosda javob beradi",
+    "Jarimani qo‘mondonlik hisobidan undirishni buyuradi",
+    "Jarima o‘rniga 3 sutka ma’muriy qamoq tayinlaydi"
+   ],
+   "c": 0,
+   "e": "Yo‘l harakati qoidalarini buzgani uchun harbiy xizmatchi umumiy asosda javob bersa-da, muddatli xizmat harbiy xizmatchilariga jarima solinmaydi.",
+   "asos": "MJtK 16-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-58",
+   "tur": "test",
+   "q": "2 yoshli qizini tarbiyalayotgan Qodirova Nargiza jamoat joyida mayda bezorilik qildi. Sanksiyada jarima yoki ma’muriy qamoq nazarda tutilgan. Sud qanday jazo tayinlay oladi?",
+   "o": [
+    "Faqat qamoq: bola ota-onasi bilan qolishi mumkin",
+    "Jarima va qamoqni birgalikda qo‘shib tayinlaydi",
+    "Faqat jarima: unga ma’muriy qamoq qo‘llanmaydi",
+    "Jazo tayinlamaydi: ish prokuraturaga qaytariladi"
+   ],
+   "c": 2,
+   "e": "3 yoshgacha bolasi bor ayollarga ma’muriy qamoq qo‘llanmaydi, shu sababli sud jarimani tanlaydi.",
+   "asos": "MJtK 29-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-59",
+   "tur": "test",
+   "q": "Harbiy xizmatchi Qodirov Anvar sud qarorini ijro etish to‘g‘risidagi qonunchilikni buzdi. U qanday tartibda ma’muriy javobgar bo‘ladi?",
+   "o": [
+    "Faqat intizom nizomlari talablari bo‘yicha",
+    "Faqat harbiy komendant qarori asosida",
+    "Javobgar emas: harbiy xizmat davrida immunitetga ega",
+    "Umumiy asoslarda, MJtK qoidalari bo‘yicha"
+   ],
+   "c": 3,
+   "e": "Harbiy xizmatchilar ijro hujjatlarini ijro etmaslik va shu kabi hollarda umumiy asoslarda ma’muriy javob beradi.",
+   "asos": "MJtK 16-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-60",
+   "tur": "test",
+   "q": "Jamoat ishlariga jalb etish jazosi Plenum tushuntirishiga ko‘ra qaysi huquqbuzarlik uchun qo‘llaniladi?",
+   "o": [
+    "Jamoat joylarida tartibni buzgan shaxslarga nisbatan qo‘llanadi",
+    "Bolalar, mehnatga layoqatsizlar yoki ota-onani ta’minlashdan bo‘yin tovlash",
+    "Transport vositasini boshqarish qoidasini buzganlik uchun",
+    "Davlat mulkini isrof qilgan mansabdor shaxslar uchun"
+   ],
+   "c": 1,
+   "e": "Plenum jamoat ishlarini moddiy ta’minlash majburiyatidan bo‘yin tovlash bilan bog‘laydi; ish haqining yarmi aliment qarziga yo‘naltiriladi.",
+   "asos": "Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 23¹-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-61",
+   "tur": "test",
+   "q": "Qosimov Ulug‘bek 240 soat jamoat ishlariga hukm qilindi, 8 soatini o‘tab, qolgan 232 soatidan bo‘yin tovladi. Sud o‘talmagan qismni jarima bilan almashtirsa, jarima eng ko‘pi bilan qancha bo‘ladi?",
+   "o": [
+    "29 BHM",
+    "15 BHM",
+    "20 BHM",
+    "5 BHM"
+   ],
+   "c": 2,
+   "e": "O‘talmagan qism har 8 soat uchun 1 BHM hisobida jarimaga aylanadi, ammo almashtirishdagi jarima 20 BHMdan oshmaydi.",
+   "asos": "MJtK 28¹-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-62",
+   "tur": "test",
+   "q": "Ma’muriy javobgarlikka tortilayotgan Hasanov Bobur sud majlisi vaqti va joyidan o‘z vaqtida xabardor qilingan, ishni uning ishtirokisiz ko‘rishga rozilik bermagan. Sanksiyada ma’muriy qamoq bor. Sud ishni uning ishtirokisiz ko‘ra oladimi?",
+   "o": [
+    "Yo‘q: qamoq nazarda tutilsa, uning ishtiroki majburiy",
+    "Ha: sud majlisidan xabardor qilinganligi yetarli asos",
+    "Ha: agar uning himoyachisi sud majlisida qatnashsa",
+    "Yo‘q: ishni ko‘rishga faqat prokuror ruxsat bera oladi"
+   ],
+   "c": 0,
+   "e": "Qamoq, musodara yoki haqini to‘lash sharti bilan olib qo‘yish nazarda tutilgan ishlarda javobgarlikka tortilayotgan shaxsning ishtiroki majburiy.",
+   "asos": "MJtK 294-modda 3-qism; Plenum 35-son 12-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-63",
+   "tur": "test",
+   "q": "Sud tuman sudida huquqbuzarlik ishini ko‘rib bo‘ldi va huquqbuzarlikka olib kelgan sabab-shart-sharoitlarni aniqladi. Plenumga ko‘ra sud ularni bartaraf etish uchun nima qiladi?",
+   "o": [
+    "Huquqbuzarning o‘qish, ish yoki yashash joyiga taqdimnoma kiritadi",
+    "Prokuraturaga jinoyat ishi qo‘zg‘atish uchun murojaat qiladi",
+    "Faqat tuman hokimligiga axborot xati yuboradi",
+    "Faqat huquqbuzarning o‘ziga yozma tavsiya beradi"
+   ],
+   "c": 0,
+   "e": "Sabab va sharoitlarni bartaraf etish choralari huquqbuzarning o‘qish, ish yoki yashash joyiga yuboriladigan taqdimnoma orqali ko‘riladi.",
+   "asos": "MJtK 313-modda; Plenum 35-son 29-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-64",
+   "tur": "test",
+   "q": "Zavod ishchisi Mirzayev Alisher ma’muriy ish bo‘yicha tuman jinoyat ishlari sudiga keltirildi. Sud ishni ko‘rib, jazo bilan birga 6 BHMlik mulkiy zararni ham undirishga qaror qildi. Qaror qanday baholanadi?",
+   "o": [
+    "Noqonuniy: sud 1 BHMdan ortiq zararni hal eta olmaydi",
+    "Noqonuniy: zarar faqat hokimlik komissiyasida hal etiladi",
+    "Qonuniy: sud zararni miqdoridan qat’i nazar hal eta oladi",
+    "Qonuniy: faqat zarar miqdori 3 BHMdan oshmagan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Ma’muriy organ faqat kichik miqdordagi zararni hal qiladi, jinoyat ishlari bo‘yicha sud esa miqdoridan qat’i nazar qaror qabul qila oladi.",
+   "asos": "MJtK 38-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-65",
+   "tur": "test",
+   "q": "Jabrlanuvchi Ro‘ziyeva Sevara ma’muriy ish doirasida unga yetkazilgan ma’naviy zararni undirishni so‘radi. Plenum tushuntirishiga ko‘ra bu talab qanday hal etiladi?",
+   "o": [
+    "Ma’muriy ish qarorida jazo bilan birga",
+    "Fuqarolik sud ishlarini yuritish tartibida",
+    "Ma’muriy organ komissiyasi tomonidan o‘sha kunning o‘zida",
+    "Prokuror xulosasi asosida jinoyat sudida"
+   ],
+   "c": 1,
+   "e": "Ma’naviy zararni undirish ma’muriy ish yuritish doirasida hal etilmaydi, u fuqarolik sudida ko‘riladi.",
+   "asos": "Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 16-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-66",
+   "tur": "test",
+   "q": "Ovchilik asosiy tirikchilik manbai bo‘lgan Tursunov Ilhom ov qoidasini buzdi. Sanksiyada pnevmatik ov quroli va o‘q-dorilarini musodara qilish nazarda tutilgan. Sud musodara qila oladimi?",
+   "o": [
+    "Ha: musodara qurolning turidan qat’i nazar qo‘llanadi",
+    "Ha: faqat o‘q-dorilarni musodara qilish mumkin bo‘ladi",
+    "Yo‘q: musodara ov qurollariga nisbatan qo‘llanilmaydi",
+    "Yo‘q: unga pnevmatik qurolni musodara qilib bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Asosiy tirikchilik manbai ovchilik bo‘lgan shaxslarga nisbatan ov qurollari va o‘q-dorilarini musodara qilish chorasi qo‘llanilmaydi.",
+   "asos": "MJtK 27-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-67",
+   "tur": "test",
+   "q": "Qaysi huquqbuzarliklar uchun jarima eng ko‘pi bilan BHMning 450 baravarigacha solinishi mumkin?",
+   "o": [
+    "Barcha huquqbuzarliklar uchun, agar sud tayinlasa",
+    "Kodeksda belgilangan ayrim huquqbuzarliklar uchun",
+    "Faqat takroran sodir etilgan huquqbuzarliklar uchun",
+    "Faqat yuridik shaxslar sodir etgan huquqbuzarliklar uchun"
+   ],
+   "c": 1,
+   "e": "Odatdagi chegaralar fuqaro va xizmatchilar uchun 5, mansabdor shaxslar uchun 10 BHM bo‘lib, ayrim huquqbuzarliklarda chegara 450 BHMgacha oshadi.",
+   "asos": "MJtK 25-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-68",
+   "tur": "test",
+   "q": "Chet el diplomatik vakolatxonasi xodimi, immunitetga ega Jonson Maykl Toshkentda tezlikni oshirdi. Sud unga ma’muriy jazo tayinlay oladimi?",
+   "o": [
+    "Yo‘q: immunitetli shaxsga sud jazo tayinlay olmaydi",
+    "Ha: ammo faqat jarima tayinlash mumkin bo‘ladi",
+    "Ha: faqat chiqarib yuborish jazosi tayinlanadi",
+    "Yo‘q: unga faqat ogohlantirish berilishi mumkin"
+   ],
+   "c": 0,
+   "e": "Immunitetga ega shaxslarni sud tartibida ma’muriy javobgarlikka tortish, jumladan ularga sud jazosini qo‘llash mumkin emas.",
+   "asos": "MJtK 16¹-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-69",
+   "tur": "test",
+   "q": "MJtKga ko‘ra tibbiy yo‘sindagi majburlov chorasi (karantin yoki davolanish) qaysi asosda qo‘llanadi?",
+   "o": [
+    "Huquqbuzarning yozma iltimosiga ko‘ra",
+    "Jazo muddati tugagandan keyin avtomatik",
+    "Mahalla fuqarolar yig‘ini tavsiyasiga binoan",
+    "Tibbiy asoslar mavjud bo‘lganda"
+   ],
+   "c": 3,
+   "e": "Karantinga qo‘yish yoki davolash chorasi sanitariya nazorati organlari tomonidan faqat tibbiy asoslar bo‘lganda qo‘llanadi.",
+   "asos": "MJtK 29²-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-70",
+   "tur": "test",
+   "q": "I guruh nogironi Abdullayev Rustam keksa otasini moddiy ta’minlashdan bo‘yin tovlayotgani uchun ma’muriy javobgarlikka tortilmoqda. Sanksiyada haq to‘lanadigan jamoat ishlari nazarda tutilgan. Sud shu jazoni tayinlay oladimi?",
+   "o": [
+    "Ha: ammo ish soatlari nogironlik uchun kamaytiriladi",
+    "Ha: tibbiy ko‘rikdan o‘tgandan keyingina mumkin",
+    "Yo‘q: I va II guruh nogironlariga bu jazo berilmaydi",
+    "Yo‘q: ota-onani ta’minlamaslik bu jazoga olib kelmaydi"
+   ],
+   "c": 2,
+   "e": "I va II guruh nogironlari jamoat ishlariga jalb etilmaydigan shaxslar qatoriga kiradi, sud boshqa jazo turini tanlaydi.",
+   "asos": "MJtK 28¹-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-71",
+   "tur": "tf",
+   "q": "Jarima ballarini hisoblash tartibini Vazirlar Mahkamasi belgilaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ballarni hisoblash va yuritish tartibi qonunda emas, Vazirlar Mahkamasi qarori bilan tasdiqlanadi.",
+   "asos": "MJtK 34¹-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-72",
+   "tur": "tf",
+   "q": "Ashyoni musodara qilish tartibi faqat MJtKda belgilanadi, boshqa qonunlarda bunday tartib nazarda tutilishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tartib Kodeks va boshqa qonun hujjatlari bilan belgilanadi.",
+   "asos": "MJtK 27-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-73",
+   "tur": "tf",
+   "q": "Ma’muriy tarzda chiqarib yuborish jazosi fuqaroligi bo‘lmagan shaxslarga ham qo‘llanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu jazo chet el fuqarolariga va fuqaroligi bo‘lmagan shaxslarga qo‘llanadigan jazo turi sifatida nazarda tutilgan.",
+   "asos": "MJtK 23-modda 1-qism 8-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-74",
+   "tur": "tf",
+   "q": "Ma’muriy qamoq qo‘shimcha jazo sifatida ham qo‘llanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qamoq faqat asosiy jazo sifatida qo‘llanadi; qo‘shimcha jazo bo‘la oladiganlar boshqa chora turlari.",
+   "asos": "MJtK 24-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-75",
+   "tur": "yoz",
+   "q": "Jarima ballari to‘planishi sababli transport vositasini boshqarish huquqini yo‘qotish MJtK 34¹-moddasida nazarda tutilgan hisob birligi — jarima ___ ga asoslanadi. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "ballari",
+   "len": 7,
+   "e": "Bu modda huquqbuzarliklar uchun ball qo‘shish va ularni 1 yil davomida hisobga olish tartibini belgilaydi.",
+   "asos": "MJtK 34¹-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-76",
+   "tur": "yoz",
+   "q": "Plenumga ko‘ra sud ma’muriy jazoni qo‘llash bilan bir vaqtda aybdor shaxs tomonidan ___ zararni undirish masalasini hal etishi lozim. Bo‘sh joyga mos so‘zni yozing.",
+   "w": "moddiy",
+   "len": 6,
+   "e": "Moddiy zarar jazo bilan birga hal etiladi; miqdori noaniq bo‘lsa, fuqarolik tartibiga yo‘naltiriladi.",
+   "asos": "Oliy sud Plenumining 2018-yil 30-noyabrdagi 35-son qarori 27-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-77",
+   "tur": "sl",
+   "q": "MJtK 34¹-moddasiga ko‘ra bitta huquqbuzarlik uchun eng ko‘pi bilan necha jarima bali qo‘shiladi?",
+   "v": 2,
+   "mn": 0,
+   "mx": 12,
+   "tol": 0,
+   "e": "Har bir huquqbuzarlik uchun qo‘shiladigan ballar soni qonunda cheklangan.",
+   "asos": "MJtK 34¹-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-78",
+   "tur": "sl",
+   "q": "Jamoat ishlaridan bo‘yin tovlashda o‘talmagan jamoat ishining har necha soati 1 sutka ma’muriy qamoqqa almashtiriladi?",
+   "v": 4,
+   "mn": 1,
+   "mx": 24,
+   "tol": 0,
+   "e": "Almashtirish hisobi: har 4 soat — 1 sutka qamoq, lekin qamoq 15 sutkadan oshmaydi.",
+   "asos": "MJtK 28¹-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-04-79",
+   "tur": "tr",
+   "q": "Quyidagi ma’muriy jazolarni og‘irlik darajasi bo‘yicha yengilidan og‘iriga tartiblang (23-modda ketma-ketligi bo‘yicha).",
+   "o": [
+    "Jarima",
+    "Ashyoni haqini to‘lash sharti bilan olib qo‘yish",
+    "Ashyoni musodara qilish",
+    "Haq to‘lanadigan jamoat ishlari",
+    "Ma’muriy qamoq"
+   ],
+   "e": "Plenumga ko‘ra jazolarning bir-biriga nisbatan og‘irligi 23-moddaning 1-qismidagi ketma-ketlik bilan belgilanadi.",
+   "asos": "MJtK 23-modda 1-qism; Plenum 35-son 21-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-04-80",
+   "tur": "tr",
+   "q": "Quyidagi yosh chegaralarini kichigidan kattasigacha tartiblang (qamoq va jamoat ishlarini qo‘llash cheklovlari).",
+   "o": [
+    "Yakka tarbiyalovchi shaxsning bolasi yoshi (gacha)",
+    "Qamoq qo‘llanmaydigan voyaga yetmaganlik chegarasi (gacha)",
+    "Jamoat ishlari qo‘llanmaydigan pensiya yoshi: ayollar (dan)",
+    "Jamoat ishlari qo‘llanmaydigan pensiya yoshi: erkaklar (dan)"
+   ],
+   "e": "Chegaralar: bola 14 yoshgacha, 18 yoshgacha voyaga yetmaganlik, so‘ng pensiya yoshi: ayollar uchun 55 va erkaklar uchun 60.",
+   "asos": "MJtK 29-modda 2-qism; Plenum 35-son 23¹-band, 24-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

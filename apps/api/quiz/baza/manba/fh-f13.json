@@ -819,6 +819,489 @@
    "daraja": 3,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "fh1-13-51",
+   "tur": "test",
+   "q": "Shartnoma buzilishi tufayli «Zarafshon Agro» MChJga zarar yetdi. Qonun va shartnomada zararni kamroq miqdorda to‘lash nazarda tutilmagan. MChJ nimani talab qila oladi?",
+   "o": [
+    "Haqiqiy zararning yarmini qoplashni",
+    "Haqiqiy zararni, boy berilgan foydasiz",
+    "Yetkazilgan zararning to‘liq qoplanishini",
+    "Zararni sudning ixtiyoriga ko‘ra qoplashni"
+   ],
+   "c": 2,
+   "e": "Qonun yoki shartnomada zararni kamroq miqdorda to‘lash nazarda tutilmagan bo‘lsa, huquqi buzilgan shaxs zararning to‘la qoplanishini, ya’ni haqiqiy zarar va boy berilgan foydani talab qila oladi.",
+   "asos": "FK 14-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-52",
+   "tur": "test",
+   "q": "Sotuvchi sifatsiz uskuna yetkazdi; uskuna xaridor Rahimov Anvarning omboridagi mol-mulkni shikastladi. Mol-mulkning shikastlanishi zararning qaysi turiga kiradi?",
+   "o": [
+    "Haqiqiy zararga, chunki mol-mulk shikastlangan",
+    "Boy berilgan foydaga, chunki daromad kamaygan",
+    "Ma’naviy ziyonga, chunki ishonch buzilgan va obro‘ ketgan",
+    "Zararga kirmaydi, buning uchun neustoyka undiriladi"
+   ],
+   "c": 0,
+   "e": "Zarar tushunchasiga huquqi buzilgan shaxsning mol-mulki yo‘qolishi yoki shikastlanishi kiradi; bu haqiqiy zarar hisoblanadi.",
+   "asos": "FK 14-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-53",
+   "tur": "test",
+   "q": "Sud «Yulduz Savdo» MChJdan undiriladigan neustoykani kamaytirish masalasini ko‘rmoqda. Sud nimalarni hisobga olishi kerak?",
+   "o": [
+    "Qarzdorning faoliyat muddati hamda kreditorning yillik daromadi",
+    "Shartnoma tuzilgan sana va kreditorning yashash joyi",
+    "Qarzdorning aybi shakli va shartnoma muddati uzunligi",
+    "Majburiyat bajarilish darajasi, mulkiy ahvol, kreditor manfaati"
+   ],
+   "c": 3,
+   "e": "Neustoykani kamaytirishda sud qarzdor majburiyatni qay darajada bajarganini, taraflarning mulkiy ahvolini va kreditorning manfaatlarini e’tiborga oladi.",
+   "asos": "FK 326-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-54",
+   "tur": "test",
+   "q": "«Art Studio» MChJ rassom Qodirov Shuhratdan mashhur shaxsning portretini chizishni buyurtma qildi; rassom ishni bajarmadi. Majburiyat mohiyati ijroni aynan shu rassomdan talab qiladi. MChJ ishni boshqasiga topshirib, xarajatni Shuhratdan undira oladimi?",
+   "o": [
+    "Ha, ish turidan qat’i nazar bu huquq mavjud bo‘ladi",
+    "Yo‘q, majburiyat mohiyatiga ko‘ra bu tartib qo‘llanmaydi",
+    "Ha, agar rassom bajarishdan ochiq bosh tortgan bo‘lsa",
+    "Ha, agar yangi rassom narxi oqilona darajada arzon bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Kreditorning ishni uchinchi shaxsga topshirish huquqi majburiyatning mohiyatidan boshqacha tartib anglashilmasa qo‘llanadi; shaxsiy ijro talab qilingan ishda bunday huquq yo‘q.",
+   "asos": "FK 328-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-55",
+   "tur": "test",
+   "q": "Kreditor «Orol Don» MChJning asosiy qarzdor «Bek Trans» MChJdan 100 mln so‘m talabi bor; «Bek Trans»ning ham «Orol Don»dan shuncha muddati o‘tgan talabi bor va hisobga o‘tkazish mumkin. «Orol Don» bu talabni subsidiar javobgardan undira oladimi?",
+   "o": [
+    "Ha, asosiy qarzdor qarzni to‘lashni rad etsa",
+    "Yo‘q, talab hisobga o‘tkazish bilan qondirilishi mumkin",
+    "Ha, subsidiar javobgar hisobga o‘tkazishga rozi bo‘lsa",
+    "Ha, kreditor qarzdorning oldindan roziligini olgan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Kreditor asosiy qarzdorga talabini subsidiar javobgardan talab qila olmaydi, agar bu talab asosiy qarzdorga muqobil talabni hisobga o‘tkazish yoki nizosiz undirish yo‘li bilan qondirilishi mumkin bo‘lsa.",
+   "asos": "FK 329-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-56",
+   "tur": "test",
+   "q": "«Chirchiq Mebel» MChJ mebelni muddatida topshirmadi: kerakli yog‘och bozorda vaqtincha topilmadi. Qonun va shartnomada boshqacha tartib yo‘q. MChJ javobgarlikdan ozod bo‘ladimi?",
+   "o": [
+    "Ha, bozorda tovar topilmasligi fors-major hisoblanadi",
+    "Ha, agar yog‘och yetkazuvchisi shartnomani o‘zi buzgan bo‘lsa",
+    "Ha, lekin zararning yarmi uchun javob beradi",
+    "Yo‘q, tovarning bozorda yo‘qligi fors-major hisoblanmaydi"
+   ],
+   "c": 3,
+   "e": "Majburiyatni bajarish uchun zarur tovarlarning bozorda yo‘qligi tadbirkorni javobgarlikdan ozod qiluvchi favqulodda va oldini olib bo‘lmaydigan vaziyatlar jumlasiga kirmaydi.",
+   "asos": "FK 333-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-57",
+   "tur": "test",
+   "q": "OXS Plenumining 163-son qaroriga ko‘ra, iqtisodiy sudlar majburiyatni buzganlik uchun mulkiy javobgarlik choralari haqidagi nizolarni hal qilishda nimalarga qat’iy amal qilishi lozim?",
+   "o": [
+    "FK, shartnomaviy-huquqiy baza haqidagi Qonun va boshqa qonunlarga",
+    "FK hamda sud amaliyotida ilgari chiqarilgan hal qiluv qarorlariga",
+    "Oliy sud ma’lumotnomalari va sudlarning ichki yo‘riqnomalariga",
+    "Soliq kodeksi va moliyaviy nizolarga oid qoidalarga"
+   ],
+   "c": 0,
+   "e": "Sudlar mulkiy javobgarlik choralarini qo‘llash haqidagi nizolarni hal qilishda Fuqarolik kodeksi, «Xo‘jalik yurituvchi subyektlar faoliyatining shartnomaviy-huquqiy bazasi to‘g‘risida»gi Qonun va boshqa qonun hujjatlariga qat’iy amal qilishi lozim.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 1-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-58",
+   "tur": "test",
+   "q": "Pudratchi «Kamolot Qurilish» MChJ buyurtmachi Nazarov Sardorning uyini qurishi kerak edi. Nazarov ehtiyotsizlik bilan uchastkaga kirishga to‘sqinlik qildi, ish bajarilmay qoldi. Nazarov zarar talab qilsa, sud nima qilishga haqli?",
+   "o": [
+    "Zararni to‘liq undirib, MChJga regress huquqini berishga",
+    "Kreditor aybini hisobga olmay, zararni to‘liq undirishga",
+    "To‘lanadigan haqni kamaytirish yoki to‘lashni batamom rad etishga",
+    "Nazarovga neustoyka undirib, zararni rad etishga"
+   ],
+   "c": 2,
+   "e": "Kreditor majburiyatni bajarish mumkin bo‘lmasligi yuz berishiga ehtiyotsizlik bilan ko‘maklashgan bo‘lsa, sud to‘lanadigan haq miqdorini kamaytirishga yoki kreditorga haq to‘lashni batamom rad etishga haqli.",
+   "asos": "FK 335-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-59",
+   "tur": "test",
+   "q": "Xaridor «Shifo Med» MChJ yetkazilgan uskunadagi kamchiliklarni bartaraf etish xarajatlarini zarar sifatida talab qilmoqda. Xarajatlarning zaruriyati va miqdorini qanday dalillar tasdiqlashi kerak?",
+   "o": [
+    "Da’vogarning o‘z bayonoti va ichki buyruqlari nusxalari bilan",
+    "Taraflarning og‘zaki kelishuvi va guvohlik bayonlari",
+    "Qarzdorning kechiktirish haqidagi javob xati nusxasi",
+    "Asoslantirilgan hisob-kitob yoki bartaraf etish smetasi"
+   ],
+   "c": 3,
+   "e": "Xarajatlarning zaruriyati va taxminiy miqdori asoslantirilgan hisob-kitob, nuqsonlarni bartaraf etish xarajatlari smetasi (kalkulyatsiyasi) va shartnoma kabi dalillar bilan tasdiqlanishi kerak.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 19-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-60",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri FK 11-moddasidagi fuqarolik huquqlarini himoya qilish usullari ro‘yxatida nomlanmagan?",
+   "o": [
+    "Qarzdor mol-mulkini davlat foydasiga musodara qilish",
+    "Bitimni haqiqiy emas deb topish va oqibatlarini qo‘llash",
+    "Huquqiy munosabatni bekor qilish yoki o‘zgartirish",
+    "Shaxsning o‘z huquqini o‘zi himoya qilishi"
+   ],
+   "c": 0,
+   "e": "Ro‘yxatda bitimni haqiqiy emas deb topish, huquqiy munosabatni bekor qilish yoki o‘zgartirish, shaxsning o‘zini o‘zi himoya qilishi nomlangan; davlat foydasiga musodara qilish FK 11-moddasi ro‘yxatida yo‘q.",
+   "asos": "FK 11-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-61",
+   "tur": "test",
+   "q": "«Gul Bazm» MChJ to‘y marosimi uchun buyurtma qilingan gullarni marosim tugagach yetkazdi; gullar buyurtmachi Karimova Dilnoza uchun ahamiyatini yo‘qotgan edi. Karimova qabul qilishdan bosh tortdi. MChJning majburiyati holati qanday?",
+   "o": [
+    "MChJ gullarni baribir yetkazib berishga majbur bo‘ladi",
+    "MChJ majburiyatni asl holida bajarishdan ozod bo‘ladi",
+    "MChJ majburiyatdan ozod bo‘lmaydi, qayta yetkazadi",
+    "Majburiyat Karimova rozi bo‘lgunga qadar saqlanadi"
+   ],
+   "c": 1,
+   "e": "Kechiktirish oqibatida kreditor uchun ahamiyatini yo‘qotgan ijroni uning qabul qilishdan bosh tortishi qarzdorni majburiyatni asl holida bajarishdan ozod qiladi.",
+   "asos": "FK 330-modda 3-qism; FK 337-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-62",
+   "tur": "test",
+   "q": "Sud «Sam Logistika» MChJdan neustoyka undirish haqidagi da’voni ko‘rmoqda. Plenum tushuntirishiga ko‘ra, sud adolatli miqdorni belgilash uchun nimalarni muhokama qilishi shart?",
+   "o": [
+    "Da’vo summasi bilan qarzdorning yillik daromadi o‘rtasidagi nisbat",
+    "Neustoyka shakli va shartnoma tuzilgan sanasi, muddati",
+    "Hisob qonunga mosligi, asosliligi va oqibatlarga mutanosibligi",
+    "Kreditorning ariza topshirgan sanasi va da’vo bahosi"
+   ],
+   "c": 2,
+   "e": "Sudlar neustoyka miqdorining qonun talablariga muvofiq hisoblanganligi, asosliligi va majburiyat buzilishi oqibatlariga mutanosibligini muhokama qilib, uning adolatli miqdorini belgilashi shart.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-63",
+   "tur": "test",
+   "q": "Tender savdosi natijasida «Orzu Qurilish» MChJ bilan tuzilgan shartnoma shartlarini o‘zgartirish uchun qo‘shimcha kelishuv tuziladi. Plenum tushuntirishiga ko‘ra, buning uchun nima asos bo‘ladi?",
+   "o": [
+    "Tanlov komissiyasining rasmiylashtirilgan bayonnomasi",
+    "Taraflarning o‘zaro yozma roziligi va muhri",
+    "Davlat buyurtmachisi rahbarining buyrug‘i",
+    "Sudning ajrimi yoki hakamlik sudining hal qiluv qarori"
+   ],
+   "c": 0,
+   "e": "Qo‘shimcha kelishuv tuzish uchun tanlov (tender) komissiyasining belgilangan tartibda ko‘rib chiqilgan va rasmiylashtirilgan bayonnomasi asos bo‘ladi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 32-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-64",
+   "tur": "test",
+   "q": "«Sharq Yo‘l» MChJ va «Bek Trade» MChJ majburiyatni bajarish o‘rniga voz kechish haqi to‘lashga kelishdi. Voz kechish haqining miqdori va muddatlarini kim belgilaydi?",
+   "o": [
+    "Sud o‘z qarori bilan, ish bo‘yicha",
+    "Qonun miqdorni va muddatni belgilab qo‘yadi",
+    "Taraflarning o‘zi o‘zaro kelishuv bilan",
+    "Kreditor bir tomonlama, o‘z xohishiga ko‘ra"
+   ],
+   "c": 2,
+   "e": "Voz kechish haqining miqdori, muddatlari va uni berish tartibini taraflar belgilaydilar.",
+   "asos": "FK 342-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-65",
+   "tur": "test",
+   "q": "Qaysi majburiyat bajarilmaganda kreditor FK 328-moddasi tartibida uni qarzdor hisobidan uchinchi shaxsga topshira olmaydi?",
+   "o": [
+    "Ashyoni tayyorlab, kreditorga topshirish majburiyati",
+    "Qarz summasini kreditorga to‘lash majburiyati",
+    "Ashyoni kreditorga foydalanish uchun berish majburiyati",
+    "Buyurtmachiga muayyan xizmat ko‘rsatish majburiyati"
+   ],
+   "c": 1,
+   "e": "328-modda ashyoni tayyorlash va topshirish, foydalanishga berish, muayyan ishni bajarish yoki xizmat ko‘rsatish majburiyatlari uchun nazarda tutilgan; pul to‘lash majburiyati ular qatorida yo‘q.",
+   "asos": "FK 328-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-66",
+   "tur": "test",
+   "q": "Subsidiar javobgarlik deganda nima tushuniladi?",
+   "o": [
+    "Qarzdorlar kreditor oldida butun qarz bo‘yicha to‘liq javob berishi",
+    "Qarzdorlar kreditor oldida o‘z ulushlari doirasida javob berishi",
+    "Qarzdor javobgarligini boshqa shaxsga to‘liq o‘tkazishi",
+    "Asosiy qarzdorga qo‘shimcha ravishda boshqa shaxsning javobgarligi"
+   ],
+   "c": 3,
+   "e": "Subsidiar javobgar shaxs qonunchilik yoki majburiyat shartlariga muvofiq asosiy qarzdorning javobgarligiga qo‘shimcha ravishda javob beradi.",
+   "asos": "FK 329-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-67",
+   "tur": "test",
+   "q": "Qonun hujjatida yuk tashish majburiyatlari bo‘yicha zararni to‘la qoplash huquqi chegaralab qo‘yilgan. Yuk egasi «Dala Agro» MChJ yo‘qolgan yukning to‘liq bozor qiymatini talab qilmoqda. Sud nimaga asoslanadi?",
+   "o": [
+    "To‘liq qiymatga, chunki zararni chegaralash taqiqlangan",
+    "To‘liq qiymatning yarmiga, chunki chegara qonunda aniq",
+    "Qonundagi chegaraga, chunki qonun buni belgilashi mumkin",
+    "Taraflar kelishuviga, chunki qonun chegara belgilay olmaydi"
+   ],
+   "c": 2,
+   "e": "Majburiyatlarning ayrim turlari va muayyan faoliyat bilan bog‘liq majburiyatlar bo‘yicha qonun zararni to‘la qoplash huquqini chegaralab qo‘yishi mumkin.",
+   "asos": "FK 332-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-68",
+   "tur": "test",
+   "q": "«Qizil Tong» MChJ huquqi buzilgani sababli mol-mulkni tiklash uchun xarajat qilishi lozim; smeta bor, ammo xarajat hali to‘lanmagan. Bu xarajat zarar tarkibiga kiradimi?",
+   "o": [
+    "Yo‘q, zararga amalda to‘lab bo‘lingan, tasdiqlangan xarajatlar kiradi",
+    "Ha, huquqni tiklashga qilishi lozim xarajat ham kiradi",
+    "Yo‘q, bunday xarajat boy berilgan foyda hisoblanadi",
+    "Ha, ammo sud buning uchun ruxsat bergan taqdirda"
+   ],
+   "c": 1,
+   "e": "Zarar deganda huquqi buzilgan shaxsning buzilgan huquqini tiklash uchun qilgan yoki qilishi lozim bo‘lgan xarajatlari ham tushuniladi.",
+   "asos": "FK 14-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-69",
+   "tur": "test",
+   "q": "Sud qachon qarzdorning neustoykasini kamaytirishga haqli?",
+   "o": [
+    "Qarzdor kamaytirishni so‘rab sudga ariza bergan taqdirda",
+    "Kreditor neustoyka miqdoriga rozi bo‘lmagan taqdirda",
+    "Neustoyka shartnomada jarima shaklida belgilangan va to‘lanmagan holda",
+    "Neustoyka buzish oqibatlariga nomutanosibligi ko‘rinib tursa"
+   ],
+   "c": 3,
+   "e": "Agar to‘lanishi lozim bo‘lgan neustoyka kreditor majburiyatini buzish oqibatlariga nomutanosibligi ko‘rinib tursa, sud neustoykani kamaytirishga haqli.",
+   "asos": "FK 326-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-70",
+   "tur": "test",
+   "q": "«Quyosh Agro» MChJ «Nur Don» MChJdan yetkazilmagan bug‘doy uchun zararni to‘lashni talab qildi; «Nur Don» talabni 10-aprelda ixtiyoriy qanoatlantirdi. Boshqacha kelishuv yo‘q. Zararni aniqlashda qaysi kundagi narxlar olinadi?",
+   "o": [
+    "Talab ixtiyoriy qanoatlantirilgan kunda mavjud narxlar",
+    "Shartnoma tuzilgan kunda bozorda mavjud bo‘lgan o‘rtacha narxlar",
+    "Majburiyat buzilgan kunda mavjud bo‘lgan narxlar",
+    "Talab qo‘yilgan kunda mavjud bo‘lgan narxlar"
+   ],
+   "c": 0,
+   "e": "Boshqacha tartib bo‘lmasa, zararni aniqlashda qarzdor kreditor talablarini ixtiyoriy qanoatlantirgan kunda mavjud bo‘lgan narxlar e’tiborga olinadi.",
+   "asos": "FK 324-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-71",
+   "tur": "tf",
+   "q": "Qarzdorda majburiyatni bajarish uchun zarur pul mablag‘larining bo‘lmasligi tadbirkorni javobgarlikdan ozod qiluvchi fors-major vaziyatga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qarzdorda zarur pul mablag‘larining bo‘lmaganligi favqulodda va oldini olib bo‘lmaydigan vaziyatlar jumlasiga kirmaydi.",
+   "asos": "FK 333-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-72",
+   "tur": "tf",
+   "q": "Qonun hujjatlarida davlat xaridlari shartnomasi faqat elektron do‘kon, tanlov yoki tender orqali tuzilishi nazarda tutilgan bo‘lsa, bu talablarsiz tuzilgan shartnoma o‘z-o‘zidan haqiqiy emas bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday talablarsiz tuzilgan davlat xaridlari shartnomasi FK 116-moddasiga ko‘ra o‘z-o‘zidan haqiqiy emas hisoblanadi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 32-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-13-73",
+   "tur": "tf",
+   "q": "Shartnomada jarima yoki penya shaklida belgilanadigan neustoyka taraflar qabul qilgan majburiyatlarning bajarilishini ta’minlash usullaridan biri hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Plenum neustoykani jarima yoki penya shaklida belgilanadigan, majburiyat bajarilishini ta’minlash usullaridan biri sifatida ta’riflaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 2-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-13-74",
+   "tur": "tf",
+   "q": "Qonun hujjatlarida boshqacha qoida nazarda tutilmagan bo‘lsa, tanlov (tender) natijalari bo‘yicha tuzilgan shartnoma shartlarini taraflar kelishuvi bilan o‘zgartirish mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Boshqacha qoida bo‘lmasa, tanlov natijalari bo‘yicha tuzilgan shartnoma shartlarini taraflar kelishuvi bilan o‘zgartirishga yo‘l qo‘yilmaydi.",
+   "asos": "OXS Plenumining 15.06.2007 yildagi 163-son qarori, 32-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-13-75",
+   "tur": "yoz",
+   "q": "Majburiyatni qaysi aybi shakli bilan buzganlik uchun javobgarlikni bartaraf qilish yoki cheklash haqidagi avvaldan kelishilgan bitim haqiqiy emas? (1 so‘z, ravishdosh)",
+   "w": "qasddan",
+   "len": 7,
+   "e": "Majburiyatni qasddan buzganlik uchun javobgarlikni bartaraf qilish yoki cheklash haqidagi avvaldan kelishilgan bitim u tuzilgan paytdan boshlab haqiqiy emas.",
+   "asos": "FK 333-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-76",
+   "tur": "yoz",
+   "q": "FK 11-moddasida «burchni aslicha (...) bajarishga majbur qilish» usulidagi qavs ichida ko‘rsatilgan lotincha so‘zni yozing. (1 so‘z)",
+   "w": "natura",
+   "len": 6,
+   "e": "Himoya usullari qatorida burchni aslicha (natura) bajarishga majbur qilish ham nomlangan.",
+   "asos": "FK 11-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-77",
+   "tur": "sl",
+   "q": "Xaridor «Baraka Savdo» MChJ sotuvchi aybi tufayli buzilgan huquqini tiklash uchun 5 mln so‘m xarajat qildi, mol-mulki 7 mln so‘m miqdorida shikastlandi va 9 mln so‘m daromadni ololmay qoldi. Boshqa zarar yo‘q. Jami zarar necha mln so‘m?",
+   "v": 21,
+   "mn": 0,
+   "mx": 50,
+   "tol": 0,
+   "e": "Zarar huquqni tiklash xarajatlari, mol-mulk shikastlanishi (haqiqiy zarar) va boy berilgan foydadan iborat: 5 + 7 + 9 = 21.",
+   "asos": "FK 14-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-78",
+   "tur": "sl",
+   "q": "Kreditorning zarari 40 mln so‘m, shartnomada belgilangan neustoyka 15 mln so‘m bo‘lib, zarar va neustoyka haqida boshqacha kelishuv yo‘q. Neustoyka undirilgach, zararning neustoyka bilan qoplanmagan qismidan necha mln so‘m yana undiriladi?",
+   "v": 25,
+   "mn": 0,
+   "mx": 40,
+   "tol": 0,
+   "e": "Neustoyka belgilangan bo‘lsa, zararning neustoyka bilan qoplanmagan qismi to‘lanadi: 40 − 15 = 25.",
+   "asos": "FK 325-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-13-79",
+   "tur": "tr",
+   "q": "Majburiyatni qarzdor hisobidan bajartirish bosqichlarini to‘g‘ri tartibda joylashtiring (ish bajarish majburiyati).",
+   "o": [
+    "Qarzdor ishni bajarish majburiyatini bajarmaydi",
+    "Kreditor ishni uchinchi shaxsga oqilona muddat va narxda topshiradi",
+    "Uchinchi shaxs ishni bajaradi",
+    "Kreditor zarur xarajatlar va zararni qarzdordan talab qiladi"
+   ],
+   "e": "Qarzdor ishni bajarmaganda kreditor uni uchinchi shaxsga oqilona muddatda va narxlarda topshiradi, so‘ng qarzdordan zarur xarajatlar va boshqa zararni undiradi.",
+   "asos": "FK 328-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-13-80",
+   "tur": "tr",
+   "q": "Xususiy belgili ashyoni topshirish talabi bir necha kreditorda bo‘lganda ustunlikni aniqlash tartibini to‘g‘ri joylashtiring.",
+   "o": [
+    "Ashyo bir xil huquqli uchinchi shaxsga topshirilganmi, aniqlanadi",
+    "Topshirilmagan bo‘lsa, vaziyat kim foydasiga oldinroq vujudga kelgani tekshiriladi",
+    "Buni aniqlab bo‘lmasa, oldin da’vo qo‘zg‘atgan kreditor ustun bo‘ladi"
+   ],
+   "e": "Ashyo bir xil huquqli uchinchi shaxsga topshirilgan bo‘lsa, olib qo‘yish huquqi bekor bo‘ladi; topshirilmagan bo‘lsa ustunlik vaziyat oldinroq vujudga kelgan, buni aniqlab bo‘lmasa oldin da’vo qo‘zg‘atgan kreditorga beriladi.",
+   "asos": "FK 331-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
   }
  ],
  "kazuslar": [

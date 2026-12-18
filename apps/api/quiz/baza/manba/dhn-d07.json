@@ -10,7 +10,10 @@
   "DHN darslik, 7-bob «Jamiyatning siyosiy tizimi va davlat»",
   "O‘zbekiston Respublikasi Konstitutsiyasi, 7, 10, 11, 12, 72, 73, 74, 82, 127, 130-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
   "«Siyosiy partiyalar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (26.12.1996, 337-I), 1, 4, 5, 6, 8, 9, 11, 12, 13-1, 14-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-54191",
-  "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (14.04.1999, 763-I), 2, 4, 8, 11, 13, 14, 16, 18, 25, 26, 30, 31, 34-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-11360"
+  "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (14.04.1999, 763-I), 2, 4, 8, 11, 13, 14, 16, 18, 25, 26, 30, 31, 34-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-11360",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 70, 71, 73, 74-moddalar (lex.uz, 2026-dekabr)",
+  "«Siyosiy partiyalar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (337-I), 4, 5, 6, 8, 9, 15-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-54191",
+  "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni (763-I), 8, 11, 15, 23, 25-moddalar (lex.uz, amaldagi tahrir), https://lex.uz/docs/-11360"
  ],
  "savollar": [
   {
@@ -820,6 +823,487 @@
    "daraja": 3,
    "vaziyat": true,
    "sert": false
+  },
+  {
+   "id": "dhn1-07-51",
+   "tur": "test",
+   "q": "«Taraqqiyot» partiyasi tashabbuskorlari tashkiliy qo‘mitani 3 iyunda tuzdi. Qonunga ko‘ra qo‘mita Adliya vazirligiga yozma xabarni eng kechi bilan qachongacha yuborishi lozim?",
+   "o": [
+    "17 iyungacha (tuzilgan kundan 14 kun ichida)",
+    "3 iyulgacha (tuzilgan kundan 1 oy ichida)",
+    "10 iyungacha (tuzilgan kundan 7 kun ichida)",
+    "3 sentyabrgacha (tuzilgan kundan 3 oy ichida)"
+   ],
+   "c": 2,
+   "e": "Tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab 7 kunlik muddatdan kechiktirmay tashabbusi, tarkibi, rahbari va ta’sis syezdi sanasini Adliya vazirligiga yozma xabar qiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-52",
+   "tur": "test",
+   "q": "Rossiya fuqarosi Ivanov Sergey Toshkentda doimiy yashaydi va «Adolat yo‘li» partiyasiga a’zo bo‘lmoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin emas: xorijiy fuqarolar partiyaga a’zo bo‘la olmaydi",
+    "Mumkin, agar O‘zbekistonda kamida 5 yil yashagan bo‘lsa",
+    "Mumkin, ammo u partiyaning rahbar organiga saylana olmaydi",
+    "Mumkin, agar Adliya vazirligidan alohida ruxsat olsa"
+   ],
+   "c": 0,
+   "e": "Xorijiy davlatlarning fuqarolari va fuqaroligi bo‘lmagan shaxslar siyosiy partiyalarga a’zo bo‘la olmaydi; bu O‘zbekiston fuqarolarining huquqi hisoblanadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-53",
+   "tur": "test",
+   "q": "Fuqaro Soliyev Jamshid bir vaqtda «Taraqqiyot» va «Millat» partiyalarining ikkalasiga ham a’zo bo‘ldi. Qonunga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yiladi, agar ikkala partiya ham Qonunchilik palatasida fraksiyaga ega bo‘lsa",
+    "Yo‘l qo‘yiladi, agar a’zolik badallari ikkala partiyaga to‘langan bo‘lsa",
+    "Yo‘l qo‘yiladi, agar ikkala partiya ustavida bunday a’zolik taqiqlanmagan bo‘lsa",
+    "Yo‘l qo‘yilmaydi: bir paytda bittadan ortiq partiyaga a’zo bo‘lib bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Fuqaro bir paytning o‘zida bitta siyosiy partiyaga a’zo bo‘lishi mumkin; a’zolik yakka tartibda qayd etiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-54",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra siyosiy partiyalar o‘z faoliyatini moliyalashtirish manbalari haqida qaysi organga oshkora hisobot taqdim etadi?",
+   "o": [
+    "Senatga yoki u vakolat bergan organga",
+    "Qonunchilik palatasiga yoki u vakolat bergan organga",
+    "Vazirlar Mahkamasiga yoki u vakolat bergan organga",
+    "Konstitutsiyaviy sudga yoki u vakolat bergan organga"
+   ],
+   "c": 1,
+   "e": "Partiyalar davlat hokimiyatini tuzishda ishtirok etgani uchun moliyalashtirish manbalari haqida belgilangan tartibda oshkora hisobot beradi.",
+   "asos": "Konstitutsiya 74-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-55",
+   "tur": "test",
+   "q": "Adliya vazirligi «Yoshlar kengashi» jamoat birlashmasi faoliyatini o‘z buyrug‘i bilan taqiqladi. Konstitutsiyaga ko‘ra bunday qaror qanday baholanadi?",
+   "o": [
+    "Qonuniy: jamoat birlashmasi ustidan nazorat vazirlikning vakolatiga kiradi",
+    "Qonunga zid: cheklash sud qarori bilan amalga oshadi",
+    "Qonuniy, agar buyruq Vazirlar Mahkamasi tomonidan tasdiqlansa",
+    "Qonunga zid: bunday qaror Senatning roziligi bilan qabul qilinadi"
+   ],
+   "c": 1,
+   "e": "Jamoat birlashmalarini tarqatib yuborish, faoliyatini taqiqlash yoki cheklash faqat sud qarori bilan mumkin; ma’muriy organ buni o‘z buyrug‘i bilan hal qila olmaydi.",
+   "asos": "Konstitutsiya 70-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-56",
+   "tur": "test",
+   "q": "«Millat ovozi» partiyasi tashabbuskorlari partiyani muayyan millat vakillarining manfaatlarini himoya qilish uchun tuzmoqchi. Konstitutsiyaga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "Ruxsat etiladi, agar partiya a’zolari soni 20 000 dan oshib ketsa",
+    "Ruxsat etiladi, agar partiya ustavida boshqa millatlar hurmat qilinishi yozilsa",
+    "Ruxsat etiladi, agar bunga viloyatlardagi hokimlar yozma rozilik bersa",
+    "Taqiqlanadi: partiyani milliy yoki diniy belgiga ko‘ra tuzib bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Milliy va diniy belgilariga ko‘ra siyosiy partiyalarning tashkil etilishi va faoliyati Konstitutsiyada taqiqlangan.",
+   "asos": "Konstitutsiya 71-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-57",
+   "tur": "test",
+   "q": "Korxona direktori Raxmatov Ulug‘bek barcha xodimlarni «Mehnat» kasaba uyushmasiga a’zo bo‘lishga majburladi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Qonunga zid: kasaba uyushmasiga a’zolik majburiy bo‘la olmaydi",
+    "Qonuniy: kasaba uyushmasi xodimlar huquqini himoya qilgani uchun a’zolik majburiy",
+    "Qonuniy, agar buni korxonaning mehnat jamoasi qo‘llab-quvvatlasa",
+    "Qonunga zid: a’zolik to‘g‘risidagi qarorni faqat Mehnat vazirligi qabul qiladi"
+   ],
+   "c": 0,
+   "e": "Kasaba uyushmalari xodimlarning ijtimoiy-iqtisodiy huquqlarini himoya qiladi, ammo ularga a’zo bo‘lish ixtiyoriy bo‘lib, majburlash mumkin emas.",
+   "asos": "Konstitutsiya 73-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-58",
+   "tur": "test",
+   "q": "Xususiy kompaniya rahbari Nazarov Botir xodimlarga ish vaqtida «Yangi yo‘l» partiyasi nomidan targ‘ibot varaqalari tarqatishni buyurdi. Qonunga ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Ruxsat etiladi, agar xodimlarga ish haqiga qo‘shimcha haq to‘lansa",
+    "Ruxsat etiladi, agar kompaniya partiyaning rasmiy homiysi bo‘lsa",
+    "Man etiladi: ish beruvchi mehnat vazifasi paytida bunday talabni qo‘ya olmaydi",
+    "Man etiladi, ammo kelishuv bo‘lsa Qonunchilik palatasi talabni ruxsat etadi"
+   ],
+   "c": 2,
+   "e": "Xususiy ish beruvchilarning xodimlardan mehnat vazifalarini bajarayotgan paytda partiya nomidan siyosiy faoliyat bilan shug‘ullanishni talab qilishi man etiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 5-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-59",
+   "tur": "test",
+   "q": "«Vatan taraqqiyoti» partiyasi ro‘yxatdan o‘tish uchun hujjat topshirdi, ammo xuddi shunday nomdagi partiya oldinroq ro‘yxatga olingan. Qonunga ko‘ra Adliya vazirligi qanday qaror qabul qiladi?",
+   "o": [
+    "Ro‘yxatga oladi, ammo partiya nomiga yangi qo‘shimcha kiritishni talab qiladi",
+    "Ro‘yxatga oladi, chunki nom takrorlanishi rad etish asosi bo‘la olmaydi",
+    "Ro‘yxatga olishni 1 yilga kechiktiradi va nomni o‘zgartirishni talab qiladi",
+    "Ro‘yxatga olmaydi: avval xuddi shunday nomdagi partiya ro‘yxatga olingan"
+   ],
+   "c": 3,
+   "e": "Partiyaning ustavi, maqsadlari qonunga zid bo‘lsa yoki oldinroq xuddi shunday nomdagi partiya yoki jamoatchilik harakati ro‘yxatga olingan bo‘lsa, partiya ro‘yxatga olinmaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 9-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-60",
+   "tur": "test",
+   "q": "«Sog‘lom avlod» va «Yashil hudud» nodavlat notijorat tashkilotlari birlashib uyushma (ittifoq) tuzmoqchi. Qonunga ko‘ra bu mumkinmi?",
+   "o": [
+    "Mumkin emas: uyushma kamida 3 NNT tashabbusi bilan tuziladi",
+    "Mumkin: uyushma kamida 2 NNT tashabbusi bilan tuzilishi mumkin",
+    "Mumkin emas: NNTlar uyushma emas, faqat jamoat fondi tuza oladi",
+    "Mumkin, ammo uyushma Adliya vazirligi qarori bilan tuziladi"
+   ],
+   "c": 1,
+   "e": "NNT uyushmalari (ittifoqlari) kamida ikkita nodavlat notijorat tashkiloti tashabbusi bilan tuzilishi mumkin.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 15-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-61",
+   "tur": "test",
+   "q": "«Madad» NNT muassislar yig‘ilishida ustavni 3 martda qabul qildi, davlat ro‘yxatidan 20 martda o‘tdi. Qonunga ko‘ra tashkilot qaysi sanadan tuzilgan hisoblanadi?",
+   "o": [
+    "3 martdan, ya’ni ustav qabul qilingan paytdan",
+    "Ro‘yxatdan o‘tgandan keyingi oyning birinchi kunidan",
+    "20 martdan, ya’ni davlat ro‘yxatidan o‘tkazilgan paytdan boshlab",
+    "Birinchi ommaviy tadbir o‘tkazilgan kundan boshlab"
+   ],
+   "c": 2,
+   "e": "NNT davlat ro‘yxatidan o‘tkazilgan paytdan e’tiboran tuzilgan deb hisoblanadi, ya’ni yuridik shaxs maqomi ro‘yxatdan o‘tish bilan paydo bo‘ladi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 15-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-62",
+   "tur": "test",
+   "q": "Nogironligi bo‘lgan shaxslar jamiyati a’zosi Aliyev Rustam jamiyatdan chiqib, to‘lagan a’zolik badallari va bergan mol-mulkining qaytarilishini talab qildi. Qonunga ko‘ra bu talab qanday baholanadi?",
+   "o": [
+    "Asossiz: qatnashchilar bergan mol-mulkka huquqini saqlab qolmaydi",
+    "Asosli: a’zo chiqqanda bergan mol-mulki to‘liq qaytarilishi shart",
+    "Asosli: faqat a’zolik badallari qaytariladi, boshqa mol-mulk qaytarilmaydi",
+    "Asossiz: a’zolik badallari qaytariladi, lekin mol-mulk uchun jamiyat javob beradi"
+   ],
+   "c": 0,
+   "e": "Jamoat birlashmasi qatnashchilari unga mulk qilib bergan mol-mulkka, shu jumladan a’zolik badallariga bo‘lgan huquqini saqlab qolmaydi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 11-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-63",
+   "tur": "test",
+   "q": "«Nur» NNT ustavi 5 mayda qabul qilindi, hujjatlar esa adliya organiga 12 iyulda topshirildi. Qonunga ko‘ra adliya organi qanday qaror qabul qilishi mumkin?",
+   "o": [
+    "Rad etishi mumkin: hujjatlar ustav qabul qilinganidan 2 oy o‘tib taqdim etilgan",
+    "Rad etishi mumkin emas: muddat ustav ro‘yxatdan o‘tgan paytdan hisoblanadi",
+    "Rad etishi mumkin: hujjatlar ustav qabul qilinganidan 1 oy o‘tib taqdim etilgan",
+    "Rad etishi mumkin emas: kechikish faqat jarima to‘lashga olib keladi"
+   ],
+   "c": 0,
+   "e": "Hujjatlar ustav qabul qilingan paytdan boshlab 2 oylik muddat o‘tganidan keyin taqdim etilgan bo‘lsa, davlat ro‘yxatidan o‘tkazishni rad etish mumkin.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 25-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-64",
+   "tur": "test",
+   "q": "«Madad» NNT chet eldagi xalqaro fonddan grant oldi. Qonunga ko‘ra bu mablag‘ bo‘yicha tashkilotga qanday majburiyat yuklanadi?",
+   "o": [
+    "Mablag‘ning yarmini davlat byudjetiga o‘tkazadi va bu haqda yillik hisobot beradi",
+    "Mablag‘ni olishdan oldin Qonunchilik palatasidan ruxsat oladi, sarfini e’lon qilmaydi",
+    "Olishni ro‘yxatdan o‘tkazuvchi organ bilan kelishadi, sarfini har chorakda e’lon qiladi",
+    "Mablag‘dan foydalanish haqidagi axborotni 5 yilda 1 marta Prezidentga yuboradi"
+   ],
+   "c": 2,
+   "e": "Chet davlatlar va xalqaro tashkilotlardan mablag‘ olish ro‘yxatdan o‘tkazuvchi organ bilan kelishiladi, undan foydalanish haqidagi axborot esa har chorakda e’lon qilinadi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 8-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-65",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra kasaba uyushmasi o‘z ichki hujjatlarida mustahkamlagan qoidalar normativ quyi tizimning qaysi unsuriga kiradi va qaysi doirada kuchga ega?",
+   "o": [
+    "Huquq normalari; ular davlat majburlovi bilan butun jamiyat uchun ta’minlanadi",
+    "Korporativ normalar; ularning kuchi tashkilot a’zoligi doirasi bilan cheklanadi",
+    "Siyosiy an’ana va odatlar; ular uzoq takrorlanishi natijasida majburiy bo‘ladi",
+    "Axloqiy normalar; ular yuridik majburiylikka ega emas, baholash mezoni bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Jamoat birlashmalari, kasaba uyushmalari va NNT ichki hujjatlaridagi qoidalar korporativ normalar bo‘lib, ular faqat tashkilot a’zolari uchun majburiydir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-66",
+   "tur": "test",
+   "q": "Saylovda mag‘lub bo‘lgan nomzod Karimov Dilmurod natijani ommaviy tan oldi, garchi biror qonunda bunday talab yo‘q. Ma’ruzaga ko‘ra bu normativ quyi tizimning qaysi unsuriga kiradi?",
+   "o": [
+    "Huquq normalari va qonun hujjatlari",
+    "Partiya normalari va dasturiy qoidalar",
+    "Korporativ normalar va ichki qoidalar",
+    "Siyosiy an’ana va odat normalari"
+   ],
+   "c": 3,
+   "e": "Uzoq takrorlanishi natijasida majburiy deb tan olingan, ammo rasmiy hujjatda yozilmagan qoidalar siyosiy an’ana va odatlar hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra ommaviy axborot vositalarini «to‘rtinchi hokimiyat» deb atash qanday ma’noga ega?",
+   "o": [
+    "OAV qonunda belgilangan hokimiyatning to‘rtinchi tarmog‘i hisoblanadi",
+    "Yuridik atama emas, OAVning haqiqiy ta’sirini ta’kidlovchi metafora",
+    "OAV siyosiy qarorlarni qabul qilish vakolatiga ega ekanini bildiradi",
+    "OAV davlat hokimiyatining sud tarmog‘iga bo‘ysunishini bildiradi"
+   ],
+   "c": 1,
+   "e": "OAV hokimiyat organi emas va siyosiy qaror qabul qilmaydi; ibora uning axborot oqimiga va jamoatchilik nazoratiga ta’sirini obrazli ifodalaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-68",
+   "tur": "test",
+   "q": "Viloyat hokimligi binosida «Taraqqiyot» partiyasi birlamchi tashkilotini tuzish va xodimlardan a’zolik badali yig‘ish taklif qilindi. Ma’ruzaga ko‘ra bu taklif qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yilmaydi: davlat organlarining partiyaviylashtirilishiga yo‘l qo‘yilmaydi",
+    "Yo‘l qo‘yiladi: davlat xizmatchilari partiya faoliyatida erkin ishtirok etadi",
+    "Yo‘l qo‘yiladi, agar partiya Qonunchilik palatasida fraksiyaga ega bo‘lsa",
+    "Yo‘l qo‘yilmaydi: partiya tuzilmalari faqat Adliya vazirligi binosida tashkil etiladi"
+   ],
+   "c": 0,
+   "e": "Davlat butun xalqqa tegishli, partiya esa tarafdorlari manfaatini ifodalaydi, shu bois davlat organlarida partiya tuzilmalarini tashkil etish taqiqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-69",
+   "tur": "test",
+   "q": "Davlat «Mehr» NNTni o‘z dasturlarini bajaruvchi yordamchi vosita deb biladi; tashkilot mustaqilligini yo‘qotish xavfi ostida. Ma’ruzaga ko‘ra bu fuqarolik jamiyati va davlat nisbatining qaysi modeliga mos keladi?",
+   "o": [
+    "Qarama-qarshilik modeli: NNT davlatning tabiiy raqibi",
+    "Hamkorlik modeli: NNT va davlat inson huquqlari yo‘lida sherik",
+    "Izolyatsiya modeli: NNT va davlat o‘zaro aloqasiz",
+    "Tobelik modeli: NNT davlat vazifalarini bajaruvchi vosita"
+   ],
+   "c": 3,
+   "e": "Tobelik modeli fuqarolik jamiyatini davlat siyosatining yordamchi vositasi deb biladi va institutlarning mustaqilligini yo‘qotish xavfini tug‘diradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-70",
+   "tur": "test",
+   "q": "Mahalla fuqarolar yig‘ini ikki qo‘shni o‘rtasidagi yer nizosini murosaga keltirdi, ammo biri kelishuvga rozi bo‘lmadi. Ma’ruzaga ko‘ra mahalla qarori qanday kuchga ega?",
+   "o": [
+    "Majburiy: mahalla qarori davlat organi qarori kabi ijro etilishi shart",
+    "Majburiy, agar qaror mahalla raisi tomonidan imzolangan bo‘lsa",
+    "Majburiy emas: murosa ixtiyoriy, sudga murojaat huquqini cheklamaydi",
+    "Majburiy emas: nizo mahalla yig‘inida ko‘rilishi mumkin emas"
+   ],
+   "c": 2,
+   "e": "Davlat hokimiyati qonun vakolat bergan organlar tomonidan amalga oshiriladi; mahalla davlat organi emas, shu bois majburiy qaror chiqara olmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-71",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra siyosiy partiya tashkiliy qo‘mitasi tuzilgan kundan boshlab ko‘pi bilan necha oy faoliyat ko‘rsatish huquqiga ega?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Tashkiliy qo‘mita tuzilgan kundan boshlab uzog‘i bilan 3 oy faoliyat ko‘rsatish huquqiga ega.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-72",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra siyosiy partiyani tuzish uchun kamida nechta hududiy subyektda yashayotgan fuqarolarning imzosi talab etiladi?",
+   "v": 8,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Qoraqalpog‘iston Respublikasi va Toshkent shahrini ham qo‘shgan holda kamida 8 hududiy subyektda yashovchi 20 000 fuqaro imzosi kerak.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-73",
+   "tur": "sl",
+   "q": "Qonunga ko‘ra adliya organi NNTni davlat ro‘yxatidan o‘tkazish haqida qaror qabul qilgach, muassislarga guvohnomani necha kun ichida beradi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Qaror qabul qilingan paytdan e’tiboran 3 kun ichida muassislarga guvohnoma yoki rad etish asoslari ko‘rsatilgan hujjat beriladi.",
+   "asos": "«Nodavlat notijorat tashkilotlari to‘g‘risida»gi Qonun 23-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-74",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra jamoat birlashmalarining faoliyatini cheklash ma’muriy organ qarori bilan ham amalga oshirilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Jamoat birlashmalarini tarqatib yuborish, faoliyatini taqiqlash yoki cheklash faqat sud qarori asosida amalga oshiriladi.",
+   "asos": "Konstitutsiya 70-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-75",
+   "tur": "tf",
+   "q": "Siyosiy partiyani ro‘yxatga olishni rad etish ustidan Oliy sudga shikoyat qilish mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun rad etilgan partiya uchun Oliy sudga belgilangan tartibda shikoyat qilish huquqini beradi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 9-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-76",
+   "tur": "tf",
+   "q": "Siyosiy partiya tadbirkorlik faoliyatidan olgan daromadini ustavda ruxsat berilsa, o‘z a’zolari o‘rtasida taqsimlashi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Partiyaning tadbirkorlik daromadi a’zolar o‘rtasida taqsimlanmaydi va ustavda nazarda tutilgan vazifalar uchungina ishlatiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 15-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-07-77",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra institutsional yondashuv siyosiy tizimdagi norasmiy ta’sir kanallarini e’tibordan chetda qoldirish xavfiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu yondashuv institutlarning huquqiy maqomini aniq ko‘rsatgani uchun yuridik fanga qulay, ammo norasmiy kanallar ko‘rinmay qolishi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra zamonaviy huquqiy davlat konsepsiyasi fuqarolik jamiyatini davlatning tabiiy raqibi deb qaraydigan qarama-qarshilik modeliga tayanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Zamonaviy huquqiy davlat konsepsiyasi hamkorlik (sheriklik) modeliga tayanadi: ikkalasi ham inson huquqlarini ta’minlash vositasi hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-79",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra shaxsning siyosiy bilim, qadriyat va xulq-atvor namunalarini o‘zlashtirish jarayoni qanday ataladi? (1 so‘z)",
+   "w": "sotsializatsiya",
+   "len": 15,
+   "e": "Siyosiy sotsializatsiya oilada boshlanib, maktab, mahalla va OAV ta’sirida davom etadi; shu orqali tizim qadriyat asosini avloddan avlodga uzatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-07-80",
+   "tur": "yoz",
+   "q": "Qonunga ko‘ra siyosiy partiyalarni qaysi vazirlik ro‘yxatga oladi? (1 so‘z)",
+   "w": "Adliya",
+   "len": 6,
+   "e": "Siyosiy partiyalar O‘zbekiston Respublikasi Adliya vazirligi tomonidan ro‘yxatga olinadi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 8-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

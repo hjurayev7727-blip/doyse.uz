@@ -824,6 +824,493 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "kh-12-51",
+   "tur": "test",
+   "q": "Qonunga ko‘ra shaxsga doir ma’lumotlar bazasiga egalik qilish, undan foydalanish va uni tasarruf etish huquqiga ega shaxs nima deb ataladi?",
+   "o": [
+    "Mulkdor",
+    "Operator",
+    "Subyekt",
+    "Qonuniy vakil"
+   ],
+   "c": 0,
+   "e": "Bazaga egalik qilish, undan foydalanish va uni tasarruf etish huquqiga ega shaxs mulkdor hisoblanadi; operator esa ishlov berishni amalga oshiruvchi shaxsdir.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-52",
+   "tur": "test",
+   "q": "«Zafar Print» MChJ direktori Ergashev Zafar mijozlarning faqat familiyasi, ismi va otasining ismi yozilgan ro‘yxatni yuritadi. Bu bazani davlat reyestrida ro‘yxatdan o‘tkazish shartmi?",
+   "o": [
+    "Shart: yuridik shaxs yuritadigan har qanday baza ro‘yxatdan o‘tadi",
+    "Shart: baza O‘zbekiston hududida saqlanayotgani uchun",
+    "Shart emas: bazada faqat familiya, ism va otasining ismi bor",
+    "Shart emas: baza 1 yildan kam muddatga yuritilmoqda"
+   ],
+   "c": 2,
+   "e": "Tarkibida faqat subyektlarning familiyasi, ismi va otasining ismi bo‘lgan shaxsga doir ma’lumotlar bazalari davlat reyestrida ro‘yxatdan o‘tkazilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 20-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-53",
+   "tur": "test",
+   "q": "Blogger Soliyev Anvar o‘z saytida joylashtirilgan noto‘g‘ri axborotni o‘chirmadi. Qonunga ko‘ra uning saytidan foydalanishni Vazirlar Mahkamasi belgilagan tartibda kim cheklashi mumkin?",
+   "o": [
+    "Prokuratura organi",
+    "Maxsus vakolatli organ",
+    "Adliya vazirligi",
+    "Tuman hokimligi"
+   ],
+   "c": 1,
+   "e": "Majburiyatlar bajarilmasa, veb-saytdan foydalanish Vazirlar Mahkamasi belgilagan tartibda maxsus vakolatli organ tomonidan cheklanishi mumkin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-1-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-54",
+   "tur": "test",
+   "q": "Talaba Rahimova Dilfuza vazirlikning rasmiy veb-saytidagi hamma erkin foydalanishi mumkin bo‘lgan ma’lumotlar asosida tahliliy maqola yozmoqda. U qaysi shartga rioya etishi kerak?",
+   "o": [
+    "Resurs mulkdoridan yozma ruxsat olishi kerak",
+    "Vakolatli organdan foydalanish guvohnomasi olishi kerak",
+    "Tilga olingan har bir shaxsdan rozilik olishi kerak",
+    "Olingan axborot manbasiga havola qilishi kerak"
+   ],
+   "c": 3,
+   "e": "Qonuniy asoslarda olingan axborotdan hosila axborot yaratishda axborot manbasiga albatta havola etish talab qilinadi.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-55",
+   "tur": "test",
+   "q": "Fuqaro Rahimov Odil o‘zining uy-joy navbatiga doir hokimlik qarori va unga asos bo‘lgan materiallar bilan tanishmoqchi. Konstitutsiyaga ko‘ra hokimlik bunday so‘rovga qanday yondashadi?",
+   "o": [
+    "Hujjat va materiallar bilan tanishish imkonini ta’minlaydi",
+    "Qarorning mazmunini og‘zaki tushuntirish bilan cheklanib qoladi",
+    "Materiallarni sud so‘roviga ko‘ra ko‘rsatadi",
+    "Mahalla fuqarolar yig‘ini roziligini talab qiladi"
+   ],
+   "c": 0,
+   "e": "Davlat organlari va ularning mansabdor shaxslari har kimga o‘z huquqlari va qonuniy manfaatlariga daxldor hujjat, qaror va materiallar bilan tanishish imkoniyatini ta’minlashi shart.",
+   "asos": "Konstitutsiya 34-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-56",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun davlat nima qiladi?",
+   "o": [
+    "Foydalanuvchilarni davlat reyestriga kiritadi",
+    "Foydalanish uchun shart-sharoitlar yaratadi",
+    "Tarmoq xizmatlarini yagona operator orqali yuritadi",
+    "Foydalanish tartibini sud qarori bilan belgilaydi"
+   ],
+   "c": 1,
+   "e": "Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun shart-sharoitlar yaratadi.",
+   "asos": "Konstitutsiya 33-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-57",
+   "tur": "test",
+   "q": "Shaxsga doir ma’lumotlarni davlat boshqaruvi organlariga berish qanday asosda amalga oshiriladi?",
+   "o": [
+    "Haq evaziga",
+    "Sud qarori bilan",
+    "Rozilik asosida",
+    "Bepul asosda"
+   ],
+   "c": 3,
+   "e": "Shaxsga doir ma’lumotlarni davlat boshqaruvi organlariga berish bepul asosda amalga oshiriladi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 13-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-58",
+   "tur": "test",
+   "q": "Quyidagi holatlardan qaysi birida mulkdor yoki operator shaxsga doir ma’lumotlarni yo‘q qilishi lozim?",
+   "o": [
+    "Subyekt 1 yil davomida murojaat qilmaganda",
+    "Operator yangi axborot tizimiga o‘tganda",
+    "Sudning qarori qonuniy kuchga kirganda",
+    "Vakolatli organ tekshiruv boshlaganda"
+   ],
+   "c": 2,
+   "e": "Sudning qarori qonuniy kuchga kirgach, ma’lumotlarni yo‘q qilish majburiyati yuzaga keladi; boshqa variantlar qonunda yo‘q qilish asosi sifatida nazarda tutilmagan.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 17-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-59",
+   "tur": "test",
+   "q": "Sud tomonidan muomalaga layoqatsiz deb topilgan Orifov Hamidning ma’lumotlariga ishlov berish uchun kim yozma rozilik beradi?",
+   "o": [
+    "Mahalla fuqarolar yig‘ini raisi",
+    "Subyektning qonuniy vakili",
+    "Davolanayotgan klinika rahbari",
+    "Tuman hokimligi vakili"
+   ],
+   "c": 1,
+   "e": "Subyekt muomalaga layoqatsiz yoki uning muomala layoqati cheklangan bo‘lsa, rozilikni uning qonuniy vakili yozma ravishda, shu jumladan elektron hujjat tarzida beradi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-60",
+   "tur": "test",
+   "q": "Quyidagi holatlardan qaysi birida mulkdor yoki operator subyektni yozma shaklda xabardor qilishi talab etilmaydi?",
+   "o": [
+    "Ma’lumotlar tijorat reklamasini yuborish uchun berilganda",
+    "Ma’lumotlar xorijdagi hamkor kompaniyaga uzatilganda",
+    "Ma’lumotlar subyektning roziligisiz yig‘ib olinganda",
+    "Ma’lumotlar sotsiologik tadqiqot uchun ishlov berishga berilganda"
+   ],
+   "c": 3,
+   "e": "Ma’lumotlar tarixiy, statistik, sotsiologik yoki ilmiy maqsadlarda ishlov berish uchun berilganda subyektni yozma shaklda xabardor qilish amalga oshirilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 23-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-61",
+   "tur": "test",
+   "q": "«Kamolot Qurilish» MChJ kadrlar bo‘limi xodimi Ergashev Zafardan rozilik olmay, uning kasallik varaqasidagi salomatlikka oid ma’lumotlarga mehnat majburiyatlarini bajarish doirasida ishlov berdi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Joiz: ishlov berish mehnatga doir majburiyatlarni bajarish uchun",
+    "Joiz emas: roziligi yo‘q ekan, bunday ma’lumotga ishlov berib bo‘lmaydi",
+    "Joiz emas: har qanday maxsus ma’lumotga sud qarori bilan ishlov beriladi",
+    "Joiz: ma’lumotlar egasizlantirilgan holda ishlatilganda"
+   ],
+   "c": 0,
+   "e": "Salomatlikka oid ma’lumotlar maxsus ma’lumotlar bo‘lib, mehnatga doir munosabatlar sohasidagi huquqlar amalga oshirilayotganda va majburiyatlar bajarilayotganda ularga roziliksiz ham ishlov berilishi mumkin.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 25-modda 1-qism, 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-62",
+   "tur": "test",
+   "q": "«Fayz Market» MChJ direktori Umarov Bahrom mijozlar ma’lumotlariga ishlov berish va ularni himoya qilish bilan bog‘liq ishlar uchun nimani belgilashi shart?",
+   "o": [
+    "Tashqi mustaqil auditor tashkilotni",
+    "Vakolatli organ tomonidan biriktirilgan inspektorni",
+    "Mas’ul tarkibiy bo‘linma yoki mansabdor shaxsni",
+    "Tuman prokuraturasining kuzatuvchisini"
+   ],
+   "c": 2,
+   "e": "Mulkdor va operator ishlov berish hamda himoya qilish bilan bog‘liq ishlar uchun mas’ul tarkibiy bo‘linma yoki mansabdor shaxsni belgilaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 31-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-63",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra inson bilan davlat organlarining o‘zaro munosabatlarida qonunchilikdagi ziddiyat va noaniqliklar kimning foydasiga talqin etiladi?",
+   "o": [
+    "Davlatning foydasiga",
+    "Insonning foydasiga",
+    "Mansabdorning foydasiga",
+    "Jamiyatning foydasiga"
+   ],
+   "c": 1,
+   "e": "Inson bilan davlat organlari o‘rtasidagi munosabatlarda qonunchilikdagi barcha ziddiyat va noaniqliklar inson foydasiga talqin etiladi.",
+   "asos": "Konstitutsiya 20-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-64",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra axborotni izlash, olish va tarqatish huquqini cheklashga qaysi maqsadda yo‘l qo‘yiladi?",
+   "o": [
+    "Davlat organlari hujjat aylanishini soddalashtirish maqsadida",
+    "Axborot xizmatlari bozorini raqobatdan himoya qilish maqsadida",
+    "Davlat sirlari oshkor etilishining oldini olish maqsadida",
+    "Byudjetga tushadigan daromadlarni oshirish maqsadida"
+   ],
+   "c": 2,
+   "e": "Axborot huquqini cheklash qonunga muvofiq va faqat zarur doirada, jumladan davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sir oshkor etilishining oldini olish uchun mumkin.",
+   "asos": "Konstitutsiya 33-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-65",
+   "tur": "test",
+   "q": "Davlat xizmatlari markazi xodimi Qodirov Alisher sun’iy intellekt xulosasiga tayanib, Tojiboyeva Mohiraning nafaqa arizasini qonunga xilof rad etdi. Konstitutsiyaga ko‘ra Mohiraga yetkazilgan zarar kim tomonidan qoplanadi?",
+   "o": [
+    "Dastur yaratuvchisi qoplaydi",
+    "Qaror chiqargan xodim qoplaydi",
+    "Mohiraning o‘zi zararni ko‘taradi",
+    "Davlat zarar o‘rnini qoplaydi"
+   ],
+   "c": 3,
+   "e": "Har kim davlat organlari yoki mansabdor shaxslarining qonunga xilof qarori, harakati yoki harakatsizligi tufayli yetkazilgan zararning davlat tomonidan qoplanishi huquqiga ega.",
+   "asos": "Konstitutsiya 55-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-66",
+   "tur": "test",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra kiberxavfsizlik hodisasi nima?",
+   "o": [
+    "Axborot tizimlari ishida uzilishga yoki axborot yaxlitligi buzilishiga olib kelgan hodisa",
+    "Axborotni egallash yoki yo‘q qilish maqsadida kibermakonda sodir etiladigan jinoyat",
+    "Kibermakonda kiberxavfsizlikka tahdid soladigan, qasddan amalga oshirilgan harakat",
+    "Muhim axborot infratuzilmasi obyektiga ruxsatsiz kirish uchun qo‘llanilgan vosita"
+   ],
+   "c": 0,
+   "e": "Kiberxavfsizlik hodisasi — kibermakonda axborot tizimlari ishlashida uzilishlarga va (yoki) ulardagi axborotning ochiqligi, yaxlitligi va undan erkin foydalanilishining buzilishiga olib kelgan hodisa.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-67",
+   "tur": "test",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra kiberxavfsizlik sohasidagi yagona davlat siyosatini kim belgilaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "O‘zbekiston Respublikasi Senati",
+    "Oliy Majlis Qonunchilik palatasi"
+   ],
+   "c": 1,
+   "e": "Kiberxavfsizlik sohasidagi yagona davlat siyosatini O‘zbekiston Respublikasi Prezidenti belgilaydi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 10-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-68",
+   "tur": "test",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri kiberxavfsizlik talablariga muvofiqlik yuzasidan majburiy ekspertizadan o‘tkazilishi lozim?",
+   "o": [
+    "Xususiy kompaniyaning ichki korporativ tarmog‘i",
+    "Jismoniy shaxsning shaxsiy veb-sahifasi",
+    "Davlat organlarining axborot tizimlari",
+    "Notijorat tashkilotining axborot resursi"
+   ],
+   "c": 2,
+   "e": "Majburiy ekspertizadan davlat organlarining axborot resurslari va tizimlari hamda muhim axborot infratuzilmasi obyektlari toifasiga kiritilgan axborot tizimlari o‘tadi; boshqalar uchun u subyektning tashabbusiga ko‘ra o‘tkaziladi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 18-modda 1-qism, 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-12-69",
+   "tur": "test",
+   "q": "Suv ta’minoti korxonasi mutaxassisi Eshmatov Dilshod korxona axborot tizimini muhim axborot infratuzilmasi obyektlarining yagona reyestriga kiritish uchun ma’lumot taqdim etdi. Reyestrga kiritish haqida qarorni kim qabul qiladi?",
+   "o": [
+    "Ichki ishlar vazirligi",
+    "Raqamli texnologiyalar vazirligi",
+    "Favqulodda vaziyatlar vazirligi",
+    "Davlat xavfsizlik xizmati"
+   ],
+   "c": 3,
+   "e": "Davlat xavfsizlik xizmati kiberxavfsizlik sohasidagi vakolatli davlat organi bo‘lib, obyektlarni muhim axborot infratuzilmasi obyektlarining yagona reyestriga kiritish to‘g‘risida qaror qabul qiladi.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 11-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-70",
+   "tur": "test",
+   "q": "«Salomat» klinikasi yuristi Hamidova Nargiza bemorlar ma’lumotlarini xorijga uzatish mumkinligini aniqlamoqda. Ma’lumotlarning bir xilda himoya qilinishini ta’minlovchi chet davlatlar ro‘yxatini kim belgilaydi?",
+   "o": [
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "Davlat personallashtirish markazi",
+    "Raqamli texnologiyalar vazirligi",
+    "Favqulodda vaziyatlar vazirligi"
+   ],
+   "c": 0,
+   "e": "Shaxsga doir ma’lumotlar bir xilda himoya qilinishini ta’minlovchi chet davlatlar ro‘yxati O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 27-1-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-12-71",
+   "tur": "tf",
+   "q": "Rahimov Sardor onlayn do‘konga rozilikni telefonda og‘zaki bergan edi. Qonunga ko‘ra u rozilikni keyinchalik yozma shaklda ham chaqirib olishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Rozilik qanday shaklda berilgan bo‘lsa, shunday shaklda yoki yozma shaklda, shu jumladan elektron hujjat tarzida chaqirib olinadi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 21-modda 7-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-12-72",
+   "tur": "tf",
+   "q": "Ichki ishlar organi xodimi Hamroyev Bobur jinoyatchilikka qarshi kurashish doirasida olingan shaxsga doir ma’lumotlarga ishlov bermoqda. «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun bu munosabatlarga tatbiq etilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun jinoyatchilikka qarshi kurashish doirasida olingan shaxsga doir ma’lumotlarga ishlov berish chog‘ida yuzaga keladigan munosabatlarga nisbatan tatbiq etilmaydi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 3-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-12-73",
+   "tur": "tf",
+   "q": "«Axborotlashtirish to‘g‘risida»gi Qonunga ko‘ra axborot resurslaridan foydalanganlik uchun belgilangan tartibda haq olinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Axborot resurslaridan foydalanganlik uchun belgilangan tartibda haq olinishi mumkin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 12-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-74",
+   "tur": "tf",
+   "q": "Jismoniy shaxs o‘zi to‘g‘risidagi ma’lumotlarni o‘z ichiga olgan axborot resursidan erkin foydalanishni mulkdor rad etgan taqdirda, bundan sudga shikoyat qila olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Axborot resursining mulkdori yoki egasi o‘zi to‘g‘risidagi ma’lumotlardan erkin foydalanishni rad etganligi ustidan sudga shikoyat qilinishi mumkin.",
+   "asos": "«Axborotlashtirish to‘g‘risida»gi Qonun 14-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-75",
+   "tur": "tf",
+   "q": "Yusupov Jasur hokimlik axborot tizimi ma’lumotlarining zaxira nusxalarini oxirgi 1 oy uchun saqlaydi va buni yetarli deb hisoblaydi. Bu fikr «Kiberxavfsizlik to‘g‘risida»gi Qonunga mos.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Davlat organlari axborot tizimlari ma’lumotlarining zaxira nusxalari saqlanish muddati oxirgi 3 oydan kam bo‘lmasligi kerak.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 15-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-12-76",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra hech kimda uning roziligisiz tibbiy va ilmiy nima o‘tkazilishi mumkin emas? (bitta so‘z)",
+   "w": "tajribalar",
+   "len": 10,
+   "e": "Konstitutsiyada inson roziligisiz tibbiy va ilmiy tajribalar o‘tkazish taqiqlangan.",
+   "asos": "Konstitutsiya 26-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-77",
+   "tur": "yoz",
+   "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra kibermakon — axborot texnologiyalari yordamida yaratilgan qanday muhit? (bitta so‘z)",
+   "w": "virtual",
+   "len": 7,
+   "e": "Kibermakon axborot texnologiyalari yordamida yaratilgan virtual muhitdir.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-78",
+   "tur": "sl",
+   "q": "Vakolatli davlat organi xodimlari jismoniy yoki yuridik shaxsning turar joyiga mulkdor roziligisiz kirgan taqdirda, prokurorni necha soat ichida yozma shaklda xabardor qilishi shart?",
+   "v": 24,
+   "mn": 6,
+   "mx": 72,
+   "tol": 0,
+   "e": "Vakolatli davlat organi xodimlari turar joyga mulkdor roziligisiz kirganligi to‘g‘risida prokurorni 24 soat ichida yozma shaklda xabardor qilishi shart.",
+   "asos": "«Kiberxavfsizlik to‘g‘risida»gi Qonun 13-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-79",
+   "tur": "tr",
+   "q": "Quyidagi huquqlarni Konstitutsiyada mustahkamlangan moddalar tartibida joylashtiring.",
+   "o": [
+    "Yashash huquqi",
+    "Sha’n va qadr-qimmatning daxlsizligi",
+    "Erkinlik va shaxsiy daxlsizlik huquqi",
+    "Aybsizlik prezumpsiyasi",
+    "Shaxsiy hayotning daxlsizligi huquqi"
+   ],
+   "e": "Shaxsiy huquq va erkinliklar bobida yashash huquqi 25-moddada, sha’n va qadr-qimmat 26-moddada, erkinlik va shaxsiy daxlsizlik 27-moddada, aybsizlik prezumpsiyasi 28-moddada, shaxsiy hayot daxlsizligi 31-moddada mustahkamlangan.",
+   "asos": "Konstitutsiya 25-modda; Konstitutsiya 26-modda; Konstitutsiya 27-modda; Konstitutsiya 28-modda; Konstitutsiya 31-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-12-80",
+   "tur": "tr",
+   "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun boblarini joylashish tartibida joylashtiring.",
+   "o": [
+    "Umumiy qoidalar",
+    "Shaxsga doir ma’lumotlar sohasini davlat tomonidan tartibga solish",
+    "Shaxsga doir ma’lumotlarga ishlov berish",
+    "Shaxsga doir ma’lumotlarga ishlov berish tartibi",
+    "Shaxsga doir ma’lumotlarni himoya qilish"
+   ],
+   "e": "Qonun umumiy qoidalardan boshlanadi, so‘ng sohani davlat tomonidan tartibga solish, ishlov berish, ishlov berish tartibi va himoya qilish boblari keladi.",
+   "asos": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 1-bob; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 2-bob; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 3-bob; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 4-bob; «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun 5-bob",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

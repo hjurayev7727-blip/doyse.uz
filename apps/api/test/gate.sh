@@ -66,6 +66,7 @@ run hamyon.unit.mjs node test/hamyon.unit.mjs   # 28.11: tanga qoidasi (10 javob
 run coin.unit.mjs node test/coin.unit.mjs   # 29.11 (DOY-0037): kunlik tavan, sekinlashuv, o'tkazma topilgan emas
 run mini6.unit.mjs node --import ./test/_cfstub.mjs test/mini6.unit.mjs   # 16.11: Mini App v6 — tarif chegarasi, bepul kunlik limit, tq.done tekshiruvi, jokerlar, VIP
 run kirish0912.unit.mjs node --import ./test/_cfstub.mjs test/kirish0912.unit.mjs   # 09.12 (DOY-0043): bir martalik kirish havolasi, tanish odam formasiz
+run kirish1712.unit.mjs node --import ./test/_cfstub.mjs test/kirish1712.unit.mjs   # 17.12 (Sultan): faqat Telegram, muddatsiz eslash, ism-familiya hammadan bir marta
 run y8.unit.mjs node --import ./test/_cfstub.mjs test/y8.unit.mjs   # 25.11: 8 ta yangi imkoniyat
 run auksion.unit.mjs node --import ./test/_cfstub.mjs test/auksion.unit.mjs   # 29.11 (DOY-0035): coin auksioni — stavka, qaytarish, anti-snipe, yakun, poyga
 run sert.unit.mjs node --import ./test/_cfstub.mjs test/sert.unit.mjs   # 24.11 APL-0010: huquq sertifikati — import, o'yin to'plami, test va baholash

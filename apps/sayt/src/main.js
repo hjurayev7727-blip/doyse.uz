@@ -289,7 +289,11 @@ async function ishga() {
     window.__joriy = r;
     chiz(r);
   });
-  yuklash(); // V1 (13.12, Sultan): ism so'ralmaydi — Telegram ismi ishlatiladi, Profilda o'zgartiriladi
+  // 17.12 (Sultan, kirish 6-karta): Telegram nik emas — ism-familiya tasdiqlanmagan bo'lsa bir marta, majburiy so'raladi (V1 bekor)
+  const ismTekshir = () => S.ism1 && S.token && import('./ui/ismsor.js').then(m => m.ismSora());
+  kuzat(ismTekshir);
+  jimKuzat(ismTekshir);
+  yuklash();
   yangilikKuzat();
   // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
   // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi

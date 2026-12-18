@@ -826,6 +826,493 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "kh-q1-51",
+   "tur": "test",
+   "q": "Tashabbus guruhi rahbari Sodiqov Murod yangi partiya uchun yetarli miqdorda imzo to‘pladi, ammo imzolar faqat Toshkent shahri va 4 ta viloyatdan. Talab bajarilganmi?",
+   "o": [
+    "Yo‘q: imzolar kamida 8 hududdan, shu jumladan Qoraqalpog‘istondan bo‘lishi shart",
+    "Ha: imzolar soni yetarli bo‘lgani uchun hududlar bo‘yicha taqsimot ahamiyatga ega emas",
+    "Ha: Toshkent shahri imzolari ikki hudud sifatida hisoblanadi",
+    "Yo‘q: imzolar Toshkent shahridan tashqari barcha viloyatlardan kerak"
+   ],
+   "c": 0,
+   "e": "Imzolar kamida sakkizta hududiy subyektda yashovchi fuqarolardan, jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahridan to‘planishi lozim; bu holatda hududlar yetarli emas.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-52",
+   "tur": "test",
+   "q": "Siyosiy partiyani ro‘yxatdan o‘tkazish uchun taqdim etiladigan ariza kimlar tomonidan imzolangan bo‘lishi kerak?",
+   "o": [
+    "Tashkiliy qo‘mitaning barcha a’zolari birgalikda",
+    "Partiya rahbar organining kamida 3 nafar a’zosi",
+    "Ta’sis syezdi raisi va kotibi birgalikda",
+    "Partiya yetakchisi o‘zining shaxsiy nomidan"
+   ],
+   "c": 1,
+   "e": "Ro‘yxatdan o‘tkazish uchun ustav, dastur va syezd bayoni bilan birga partiya rahbar organining kamida uch a’zosi imzolagan ariza taqdim etiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 8-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-53",
+   "tur": "test",
+   "q": "Siyosiy partiya o‘z ustaviga muvofiq tarqalib ketgan taqdirda, uning faoliyati qaysi paytdan boshlab tugagan hisoblanadi?",
+   "o": [
+    "Partiya rahbar organi tarqalish haqida qaror chiqargan kundan e’tiboran 3 kun o‘tgach",
+    "Partiya oliy organi Adliya vazirligiga xabar bergan kundan",
+    "Adliya vazirligi xabari ommaviy axborot vositalarida e’lon qilingan kundan",
+    "Adliya vazirligi xabarni partiyaga rasman topshirgan kundan boshlab"
+   ],
+   "c": 2,
+   "e": "Partiya faoliyati Adliya vazirligining tugatilganlik haqidagi rasmiy xabari ommaviy axborot vositalarida e’lon qilingan kundan boshlab tugaydi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 11-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-54",
+   "tur": "test",
+   "q": "Chilonzor tumani Kengashiga «Taraqqiyot» partiyasidan 2 nafar deputat saylandi. Ular Kengashda partiya guruhi tuza oladimi?",
+   "o": [
+    "Ha: 2 nafar deputat birlashsa ham guruh tuzish uchun yetarli",
+    "Ha: guruh Adliya vazirligi ruxsati bilan tuziladi",
+    "Yo‘q: guruhlar viloyat Kengashlarida tuziladi",
+    "Yo‘q: guruh uchun kamida 3 nafar deputat birlashishi kerak"
+   ],
+   "c": 3,
+   "e": "Xalq deputatlari Kengashidagi partiya guruhi tegishli partiyadan saylangan kamida uch nafar deputat birlashganda tuziladi va hisobga olish ro‘yxatidan o‘tkaziladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 14-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-55",
+   "tur": "test",
+   "q": "«Kelajak» partiyasi ustavda nazarda tutilgan vazifalar uchun nashriyot faoliyatidan daromad oldi. Bu daromad bilan qanday munosabatda bo‘linadi?",
+   "o": [
+    "Ustavdagi vazifalarga sarflanadi, a’zolar o‘rtasida taqsimlanmaydi",
+    "A’zolar o‘rtasida badal ulushiga qarab yil oxirida taqsimlanadi",
+    "Rahbar organ a’zolariga mukofot va moddiy rag‘bat sifatida beriladi",
+    "Yil yakunida to‘liq miqdorda Davlat budjetiga o‘tkaziladi"
+   ],
+   "c": 0,
+   "e": "Partiya tadbirkorlik daromadlari a’zolar o‘rtasida taqsimlanishi mumkin emas va ulardan faqat ustavda nazarda tutilgan vazifalarni bajarish uchun foydalaniladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 15-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-56",
+   "tur": "test",
+   "q": "«Taraqqiyot» fraksiyasi hukumat dasturiga qo‘shilmay, o‘zini muxolifat deb e’lon qildi. Qonunchilik palatasida unga qaysi lavozimlar kafolatlanadi?",
+   "o": [
+    "2 nafar qo‘mita raisi va bir nafar rais o‘rinbosari lavozimlari",
+    "Bir nafar qo‘mita raisi va 2 nafar rais o‘rinbosari lavozimi",
+    "Spiker o‘rinbosari va bir nafar qo‘mita raisi lavozimi",
+    "Bir nafar qo‘mita raisi lavozimi, o‘rinbosarlarsiz"
+   ],
+   "c": 1,
+   "e": "Muxolifat fraksiyasi bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallash huquqiga ega.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 13-1-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-57",
+   "tur": "test",
+   "q": "Zavod direktori Qodirov Anvar nomzod Rahimova Nigorani «Taraqqiyot» partiyasiga a’zoligi sababli ishga olmadi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Qonuniy: xususiy korxona xodimni siyosiy qarashiga qarab tanlashga haqli",
+    "Qonuniy: nomzod a’zoligini ish beruvchiga oldindan bildirmagan",
+    "Noqonuniy: partiyaga mansubligiga ko‘ra huquqni cheklash taqiqlanadi",
+    "Qonuniy: bu taqiq faqat davlat organlariga nisbatan amal qiladi"
+   ],
+   "c": 2,
+   "e": "Partiyaga mansubligiga ko‘ra fuqaro huquqlarini cheklash yoki unga imtiyoz berish taqiqlanadi, bu qoida ish beruvchilarga ham tegishli.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-58",
+   "tur": "test",
+   "q": "Davlat mablag‘larining yillik hajmi partiyalarning ustavda nazarda tutilgan faoliyatini moliyalashtirish uchun qanday shakllantiriladi?",
+   "o": [
+    "BHMning 25 foizi × saylovda ishtirok etgan saylovchilar soni",
+    "BHMning 2,5 baravari × partiyalarning jami a’zolari soni",
+    "Davlat budjeti xarajatlarining 2,5 foizi, partiyalar soniga teng bo‘lingan holda",
+    "BHMning 2,5 foizi × oxirgi saylovda saylovchilar ro‘yxatidagi fuqarolar soni"
+   ],
+   "c": 3,
+   "e": "Yillik hajm bazaviy hisoblash miqdorining ikki yarim foizini Qonunchilik palatasiga o‘tkazilgan oxirgi saylovda saylovchilar ro‘yxatiga kiritilgan fuqarolar soniga ko‘paytirish bilan hisoblanadi.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 7-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-59",
+   "tur": "test",
+   "q": "Siyosiy partiya O‘zbekistonning bitta yuridik shaxsidan 1 yilda olgan xayriya yordami summasi bazaviy hisoblash miqdorining necha baravaridan oshmasligi lozim?",
+   "o": [
+    "5000 baravaridan",
+    "1000 baravaridan",
+    "2500 baravaridan",
+    "10 000 baravaridan"
+   ],
+   "c": 0,
+   "e": "Yuridik shaxsdan 1 yilda olingan xayriya yordami summasi xayriya berilgan yilning 1-yanvaridagi bazaviy hisoblash miqdorining 5000 baravaridan oshmasligi kerak.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 13-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-60",
+   "tur": "test",
+   "q": "Qonunchilik palatasi partiyalarning moliyaviy mablag‘lari tushishi va ishlatilishini tekshirishni qaysi holatda amalga oshirishi mumkin?",
+   "o": [
+    "Deputatlar umumiy sonining kamida beshdan biri murojaat qilganda",
+    "Deputatlar umumiy sonining kamida o‘ndan biri murojaat qilganda",
+    "Deputatlar umumiy sonining kamida uchdan biri murojaat qilganda",
+    "Deputatlar umumiy sonining kamida yarmi murojaat qilganda"
+   ],
+   "c": 1,
+   "e": "Asosiy nazoratni Hisob palatasi amalga oshiradi; shuningdek tekshirish deputatlar umumiy sonining kamida o‘ndan biriga teng guruhning murojaatiga ko‘ra Qonunchilik palatasi tomonidan ham o‘tkazilishi mumkin.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 18-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-61",
+   "tur": "test",
+   "q": "«Yangi Avlod» partiyasi moliya yili tugaganda davlat mablag‘ining bir qismini ishlatmay qoldirdi. Qolgan mablag‘ bilan nima qilinadi?",
+   "o": [
+    "Yil yakunida Davlat budjetiga qaytariladi va keyin qayta ajratiladi",
+    "Boshqa partiyalar o‘rtasida teng miqdorda qayta taqsimlanadi",
+    "Qaytarilmaydi, keyingi yillarda ustavdagi faoliyatga ishlatiladi",
+    "Hisob palatasining depozit hisobvarag‘iga o‘tkaziladi"
+   ],
+   "c": 2,
+   "e": "Moliya yili davomida foydalanilmagan davlat mablag‘lari Davlat budjetiga qaytarilmaydi va keyingi yillarda ustavda nazarda tutilgan faoliyatni moliyalashtirishga ishlatiladi.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 10-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-62",
+   "tur": "test",
+   "q": "Respublika kasaba uyushmalari birlashmasi rahbariyati «Taraqqiyot» partiyasiga o‘z mablag‘idan moliyaviy yordam bermoqchi. Bu mumkinmi?",
+   "o": [
+    "Ha: yordam kasaba uyushmasi ustavida nazarda tutilgan bo‘lsa",
+    "Ha: yordam rahbar organ qarori bilan rasmiylashtirilsa",
+    "Yo‘q: taqiq ish beruvchilar birlashmalariga yordam berish holatiga tegishli",
+    "Yo‘q: kasaba uyushmalarining partiyalarga moliyaviy yordami taqiqlanadi"
+   ],
+   "c": 3,
+   "e": "Kasaba uyushmalariga ish beruvchilar birlashmalariga ham, siyosiy partiyalarga ham biror-bir moliyaviy yordam ko‘rsatish taqiqlanadi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 24-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-63",
+   "tur": "test",
+   "q": "«Sanoat» MChJ direktori Karimov Botir xodimlarning kasaba uyushmasini tuzish tashabbuskori sifatida ro‘yxatdan o‘tmoqchi. Bu mumkinmi?",
+   "o": [
+    "Yo‘q: ish beruvchi tashabbuskor ham, rahbar organ a’zosi ham bo‘la olmaydi",
+    "Ha: direktor ham xodim sifatida tashabbuskor bo‘la oladi",
+    "Ha: u rahbar organ a’zosi bo‘lmasa, tashabbuskor bo‘lishi mumkin",
+    "Yo‘q: tashabbuskorlar soni kamida 50 kishidan iborat bo‘lishi talab etiladi"
+   ],
+   "c": 0,
+   "e": "Davlat organlari, ularning mansabdor shaxslari va ish beruvchilar kasaba uyushmasini tashkil etish tashabbuskori yoki uning rahbar organi a’zosi bo‘lishi mumkin emas.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 19-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-64",
+   "tur": "test",
+   "q": "Ota-onasi qarshi bo‘lishiga qaramay, 15 yoshli Hasanov Doniyor mahalliy diniy tashkilotga jalb etilmoqda. Qonunga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Yo‘l qo‘yiladi: bola 14 yoshga to‘lgach, bunday masalani mustaqil hal qiladi",
+    "Yo‘l qo‘yilmaydi: ota-onasi xohishiga zid ravishda jalb etib bo‘lmaydi",
+    "Yo‘l qo‘yiladi: diniy tashkilot rahbarining roziligi yetarli",
+    "Yo‘l qo‘yiladi: agar ota-ona keyinroq xabardor qilingan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Voyaga yetmaganlarni ularning xohish-irodasiga, ota-onasi yoki qonuniy vakillarining xohish-irodasiga zid tarzda diniy tashkilotlarga jalb etishga yo‘l qo‘yilmaydi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 4-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-65",
+   "tur": "test",
+   "q": "Mahalla masjidi imomi Yusupov Sherzod namozxonlardan majburiy oylik to‘lov yig‘ishni joriy qildi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Qonuniy: agar to‘lov tartibi tashkilot ustavida nazarda tutilgan bo‘lsa",
+    "Qonuniy: agar to‘lov miqdori ixtiyoriy badaldan oshmasa",
+    "Noqonuniy: diniy tashkilot majburiy pul yig‘imlari undirishga haqli emas",
+    "Qonuniy: agar to‘lov tashkilot a’zolari tomonidan undirilsa"
+   ],
+   "c": 2,
+   "e": "Diniy tashkilotlar dinga e’tiqod qiluvchilardan majburiy pul yig‘imlari va to‘lovlar undirishga haqli emas; ixtiyoriy xayriya bundan farq qiladi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 9-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-66",
+   "tur": "test",
+   "q": "Diniy ta’lim muassasalarida o‘qishga fuqarolar qaysi shart bajarilganidan keyin qabul qilinadi?",
+   "o": [
+    "Oliy ma’lumot olgandan keyin, 22 yoshdan boshlab",
+    "9-sinfni tugatib, 15 yoshga to‘lgandan keyin",
+    "Vakolatli organdan alohida ruxsatnoma olgandan keyin",
+    "Umumiy o‘rta, o‘rta maxsus yoki professional ta’lim olgandan keyin"
+   ],
+   "c": 3,
+   "e": "Diniy ta’lim muassasalariga fuqarolar umumiy o‘rta, o‘rta maxsus yoki professional ta’lim olganidan keyin qabul qilinadi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 8-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-67",
+   "tur": "test",
+   "q": "«Sharq Xabar» gazetasi muxbiri Aliyev Jasur tergovchining yozma ruxsatisiz dastlabki tergov materiallarini e’lon qildi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Taqiqlanadi: bunday materiallar yozma ruxsatsiz e’lon qilinmaydi",
+    "Joiz: ommaviy axborot vositasi axborotni tarqatish huquqiga ega",
+    "Joiz: agar axborot manbasining nomi sir saqlansa",
+    "Joiz: agar materiallar gazeta veb-saytida ham e’lon qilinsa"
+   ],
+   "c": 0,
+   "e": "Surishtiruv yoki dastlabki tergov materiallarini prokuror, tergovchi yoki surishtiruvchining yozma ruxsatisiz e’lon qilish taqiqlanadi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 6-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-68",
+   "tur": "test",
+   "q": "Kollej ma’muriyati o‘z ehtiyojlari uchun 80 nusxada davriy bosma nashr chiqarmoqchi. Uni ro‘yxatdan o‘tkazish talab etiladimi?",
+   "o": [
+    "Talab etiladi: har qanday davriy nashr ro‘yxatdan o‘tishi shart",
+    "Talab etilmaydi: adadi yuz nusxagacha nashrlar ro‘yxatdan o‘tmaydi",
+    "Talab etiladi: adadi 50 nusxadan oshsa ro‘yxatdan o‘tiladi",
+    "Talab etilmaydi: adadi 1000 nusxagacha nashrlar ro‘yxatdan o‘tmaydi"
+   ],
+   "c": 1,
+   "e": "Tashkilot, jumladan o‘quv muassasasi o‘z ehtiyojlari uchun adadi yuztagacha nusxada chop etadigan davriy bosma nashrlarning ro‘yxatdan o‘tkazilishi talab etilmaydi.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 21-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-69",
+   "tur": "test",
+   "q": "Ommaviy axborot vositasi 6 oydan ziyod vaqt mobaynida chiqarilmasa, qanday oqibat yuzaga keladi?",
+   "o": [
+    "Guvohnoma o‘z-o‘zidan kuchini yo‘qotadi",
+    "Ro‘yxatdan o‘tkazuvchi organ uni o‘z qarori bilan tugatadi",
+    "Tugatish haqidagi sud qarori uchun asos bo‘lishi mumkin",
+    "Tahririyat ustavi avtomatik yangilanadi"
+   ],
+   "c": 2,
+   "e": "Chiqarilishni tugatish sud qarori bilan amalga oshiriladi; ommaviy axborot vositasining 6 oydan ziyod chiqarilmagani sud qaroriga asos bo‘ladigan holatlardan biri.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 24-modda 1-qism, 6-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-70",
+   "tur": "test",
+   "q": "Tuman hokimi Rahimov Alisher «Hudud Ovozi» telekanali jurnalistining reportaj tayyorlashiga to‘sqinlik qildi. Konstitutsiyaga ko‘ra bunday harakat qanday oqibatga olib keladi?",
+   "o": [
+    "Javobgarlik yo‘q: hokim axborotni cheklashga vakolatli",
+    "Jurnalistning roziligi bilan hal etiladigan shaxsiy masala",
+    "Tahririyat muassisining arizasi kelib tushsa ko‘rib chiqiladi",
+    "Qonunga muvofiq javobgarlikka sabab bo‘ladigan harakat hisoblanadi"
+   ],
+   "c": 3,
+   "e": "Ommaviy axborot vositalarining faoliyatiga to‘sqinlik qilish yoki aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi.",
+   "asos": "Konstitutsiya 82-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-q1-71",
+   "tur": "tf",
+   "q": "Siyosiy partiyalarni davlat tomonidan moliyalashtirish uchun ajratiladigan mablag‘larning 60 foizi partiyalar o‘rtasida teng miqdorda taqsimlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Mablag‘larning 40 foizi partiyalar o‘rtasida teng, 60 foizi esa ularning Qonunchilik palatasida olgan deputatlik o‘rinlari soniga mutanosib taqsimlanadi.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-72",
+   "tur": "tf",
+   "q": "Bir fuqarodan 1 yilda olinadigan xayriya yordami bazaviy hisoblash miqdorining 500 baravaridan oshmasligi cheklovi partiyaning a’zolik badallariga ham tatbiq etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fuqarodan olinadigan xayriya yordami uchun belgilangan 500 baravar cheklovi partiya a’zolari ustavga asosan to‘laydigan a’zolik badallariga tatbiq etilmaydi.",
+   "asos": "«Siyosiy partiyalarni moliyalashtirish to‘g‘risida»gi Qonun 14-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-73",
+   "tur": "tf",
+   "q": "Kasaba uyushmasi ramzlari davlat ramzlari bilan bir xil bo‘lmasligi kerak.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kasaba uyushmalari va ularning birlashmalari bayroq, timsol va boshqa ramzlarga ega bo‘lishi mumkin, ammo bu ramzlar davlat ramzlari bilan bir xil bo‘lmasligi shart.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 22-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-74",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra Qoraqalpog‘iston Respublikasi o‘zining alohida pul tizimini yuritishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "O‘zbekiston Respublikasi yagona moliya, pul va bank tizimiga ega; hududiy subyektlar alohida pul tizimini yurita olmaydi.",
+   "asos": "Konstitutsiya 147-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-75",
+   "tur": "tf",
+   "q": "Davlat ommaviy axborot vositalarini qo‘llab-quvvatlashdan ularning mustaqil kasbiy faoliyatini cheklash uchun foydalanilishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Soliq imtiyozlari, subsidiyalar va grantlar kabi qo‘llab-quvvatlash shakllari ommaviy axborot vositalarining mustaqil kasbiy faoliyatini cheklab qo‘yish vositasiga aylanmasligi kerak.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 5-1-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-76",
+   "tur": "yoz",
+   "q": "Kasaba uyushmalarining mol-mulki nasionalizatsiya va rekvizitsiya qilinmaydi, shuningdek nima qilinmaydi? (bir so‘z, qonunda nazarda tutilgan hollar bundan mustasno)",
+   "w": "musodara",
+   "len": 8,
+   "e": "Kasaba uyushmalarining mol-mulki daxlsiz bo‘lib, qonunda nazarda tutilgan hollar bundan mustasno, natsionalizatsiya, rekvizitsiya va musodara qilinmaydi.",
+   "asos": "«Kasaba uyushmalari to‘g‘risida»gi Qonun 14-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-77",
+   "tur": "yoz",
+   "q": "Siyosiy partiyalarga a’zolik qanday tartibda qayd etiladi? (bir so‘z)",
+   "w": "yakka",
+   "len": 5,
+   "e": "Partiyaga a’zolik yakka tartibda qayd etiladi; shaxs bir paytda faqat bitta partiyaga a’zo bo‘lishi mumkin.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 4-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-78",
+   "tur": "sl",
+   "q": "Siyosiy partiyani tuzish uchun partiyaga birlashish istagidagi kamida necha ming fuqaroning imzosi talab etiladi?",
+   "v": 20,
+   "mn": 5,
+   "mx": 100,
+   "tol": 0,
+   "e": "Siyosiy partiyani tuzish uchun kamida sakkizta hududiy subyektda yashovchi kamida yigirma ming fuqaroning imzosi bo‘lishi talab etiladi.",
+   "asos": "«Siyosiy partiyalar to‘g‘risida»gi Qonun 6-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-79",
+   "tur": "tr",
+   "q": "Diniy tashkilotni ro‘yxatdan o‘tkazish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ta’sis yig‘ilishi (konferensiyasi) o‘tkaziladi",
+    "6 oy ichida ro‘yxatdan o‘tkazish haqida elektron murojaat yuboriladi",
+    "Elektron tizim belgilagan davlat boji to‘lanadi",
+    "Ro‘yxatdan o‘tkazuvchi organ murojaatni 1 oy ichida ko‘rib chiqib qaror qabul qiladi",
+    "Qaror asosida 3 ish kuni ichida tashkilot diniy tashkilotlar reyestriga kiritiladi"
+   ],
+   "e": "Ta’sis yig‘ilishidan keyin 6 oy ichida elektron murojaat yuboriladi, davlat boji to‘langach murojaat ko‘rib chiqiladi; qaror 1 oy ichida qabul qilinadi va 3 ish kuni ichida reyestrga kiritish amalga oshiriladi.",
+   "asos": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun 17-modda 1-qism, 20-modda, 21-modda, 22-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-q1-80",
+   "tur": "tr",
+   "q": "Ommaviy axborot vositasi chiqarilishini sud tartibida to‘xtatib turish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ro‘yxatdan o‘tkazuvchi organ tahririyatga qonunchilik buzilishi uchun ogohlantirish beradi",
+    "Tahririyatga takroriy yozma ogohlantirish yuboriladi",
+    "Takroriy ogohlantirishdan keyin 1 oy ichida buzilish bartaraf etilmaydi",
+    "Ro‘yxatdan o‘tkazuvchi organ chiqarilishni to‘xtatib turish haqida sudga ariza beradi",
+    "Sud chiqarilishni to‘xtatib turish to‘g‘risida qaror qabul qiladi"
+   ],
+   "e": "To‘xtatib turish ro‘yxatdan o‘tkazuvchi organning arizasi bilan sud qaroriga ko‘ra amalga oshiriladi, buning uchun takroriy yozma ogohlantirishdan keyin ham buzilish 1 oy ichida bartaraf etilmagan bo‘lishi kerak.",
+   "asos": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun 24-modda 1-qism, 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

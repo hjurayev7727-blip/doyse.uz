@@ -812,6 +812,486 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "fh1-01-51",
+   "tur": "test",
+   "q": "Xorazm viloyatida qoramol kasalligi tarqalgani sababli qonunga muvofiq go‘sht mahsulotlarini boshqa hududlarga olib chiqish vaqtincha cheklandi. Bu cheklov FK nuqtai nazaridan qanday baholanadi?",
+   "o": [
+    "tovarlar erkin harakati qoidasining buzilishi, chunki cheklash taqiqlangan",
+    "hayot va sog‘liqni himoya qilish uchun qonunga muvofiq joriy etilgan cheklash",
+    "mulk daxlsizligi negizining buzilishi, chunki mulkdor huquqi cheklanadi",
+    "Prezident farmoni bilan joriy etiladigan, mahalliy hokimiyat qila olmaydigan cheklash"
+   ],
+   "c": 1,
+   "e": "Tovarlar va xizmatlar harakatini cheklash xavfsizlikni ta’minlash, insonlarning hayoti va sog‘lig‘ini himoya qilish, tabiatni va madaniy meros obyektlarini muhofaza qilish uchun zarur bo‘lsa, qonunchilikka muvofiq joriy etilishi mumkin.",
+   "asos": "FK 1-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-52",
+   "tur": "test",
+   "q": "Turkiyaning «Anadolu Tekstil» yuridik shaxsi O‘zbekistondagi «Baraka Savdo» MChJ bilan oldi-sotdi shartnomasini tuzdi. FK qoidalari bu munosabatga qo‘llanadimi?",
+   "o": [
+    "yo‘q, chunki munosabatda chet ellik yuridik shaxs ishtirok etmoqda",
+    "yo‘q, bunday munosabatlar xalqaro shartnomalar bilan tartibga solinadi",
+    "ha, ammo chet davlat qonuni bo‘yicha tartibga solinadi",
+    "ha, agar qonunda boshqacha tartib nazarda tutilmagan bo‘lsa"
+   ],
+   "c": 3,
+   "e": "Qonunda boshqacha tartib nazarda tutilmagan bo‘lsa, fuqarolik qonunchiligidagi qoidalar chet ellik fuqarolar, fuqaroligi bo‘lmagan shaxslar va chet ellik yuridik shaxslar ishtirokidagi munosabatlarga qo‘llaniladi.",
+   "asos": "FK 2-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-53",
+   "tur": "test",
+   "q": "O‘zbekiston qo‘shilgan xalqaro shartnomada FKdagidan boshqacha qoida belgilangan bo‘lsa, shartnoma doirasidagi nizoda qaysi qoida qo‘llaniladi?",
+   "o": [
+    "FK qoidalari qo‘llaniladi, chunki ular milliy",
+    "taraflar tanlagan qoidalar qo‘llaniladi",
+    "sud tanlagan qoidalar qo‘llaniladi",
+    "xalqaro shartnoma qoidalari qo‘llaniladi"
+   ],
+   "c": 3,
+   "e": "Agar xalqaro shartnomada yoki bitimda fuqarolik qonunchiligidagiga qaraganda boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma yoki bitim qoidalari qo‘llaniladi.",
+   "asos": "FK 7-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-54",
+   "tur": "test",
+   "q": "«Baraka Savdo» MChJ 2024-yilda ijara shartnomasi tuzdi. 2026-yilda ijara haqini cheklovchi yangi qonun chiqdi, uning avval tuzilgan shartnomalarga tatbiq etilishi qonunda ko‘rsatilmagan. Shartnoma shartlari qanday?",
+   "o": [
+    "shartnoma yangi qonunga moslashtirilishi shart",
+    "shartnoma yangi qonun kuchga kirgan kundan o‘zgaradi",
+    "tuzilgan shartnoma shartlari o‘z kuchini saqlab qoladi",
+    "shartnoma taraflardan birining talabi bilan qayta ko‘riladi"
+   ],
+   "c": 2,
+   "e": "Shartnoma tuzilgandan keyin taraflar uchun majburiy bo‘lgan, boshqacha qoidalarni belgilovchi qonun qabul qilinsa, tuzilgan shartnoma shartlari kuchini saqlab qoladi. Istisno — qonunda avval tuzilgan shartnomalarga tatbiq etilishi ko‘rsatilgan hollar.",
+   "asos": "FK 4-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-55",
+   "tur": "test",
+   "q": "Sud tadbirkor Haydarov Shuhratga javobgarlik belgilovchi normani, o‘xshash munosabatni tartibga soluvchi norma deb, o‘xshashlik bo‘yicha qo‘llamoqchi. Bu mumkinmi?",
+   "o": [
+    "ha, qonun o‘xshashligi asosida sud buni qo‘llashi mumkin",
+    "ha, huquq o‘xshashligi asosida sud buni qo‘llashi mumkin",
+    "ha, agar shartnomada bunga taraflar oldindan ruxsat bergan bo‘lsa",
+    "yo‘q, javobgarlik normasi o‘xshashlik bo‘yicha qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Fuqarolik huquqlarini cheklaydigan va javobgarlik belgilaydigan normalarning o‘xshashlik bo‘yicha qo‘llanilishiga yo‘l qo‘yilmaydi. O‘xshashlik faqat huquqlar tartibga solinmagan bo‘shliqni to‘ldirish uchun ishlatiladi.",
+   "asos": "FK 5-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-56",
+   "tur": "test",
+   "q": "Sud qarori bilan «Baraka Savdo» MChJning Sattorov Aziz oldida 12 mln so‘m to‘lash burchi belgilandi. FK 8-moddasiga ko‘ra bu burch qaysi asosdan vujudga keldi?",
+   "o": [
+    "qonun yo‘l qo‘yadigan asoslarda mol-mulk olish natijasidan",
+    "boshqa shaxsga zarar yetkazganlik natijasidagi majburiyatdan",
+    "sudning fuqarolik burchlarini belgilagan qaroridan",
+    "asossiz boyib ketish natijasidagi majburiyatdan"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquq va burchlari, jumladan, sudning fuqarolik huquq va burchlarini belgilagan qaroridan vujudga keladi. Bunda sud qarori mustaqil asos hisoblanadi.",
+   "asos": "FK 8-modda 2-qism 3-band",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-57",
+   "tur": "test",
+   "q": "Tuman hokimining qarori bilan, qonunda ko‘rsatilgan tartibda, Hamroyev Sardorga yer uchastkasi ajratildi. FK 8-moddasiga ko‘ra Hamroyevning huquqi qaysi asosdan vujudga keldi?",
+   "o": [
+    "sudning huquq va burchlarni belgilagan qaroridan",
+    "qonunda nazarda tutilgan shartnoma yoki bitimdan",
+    "fuqarolarning boshqa ongli harakatlari natijasidan",
+    "qonunda nazarda tutilgan davlat organi hujjatidan"
+   ],
+   "c": 3,
+   "e": "Qonunda fuqarolik huquq va burchlari vujudga kelishining asosi sifatida nazarda tutilgan davlat organlarining yoki fuqarolarning o‘zini o‘zi boshqarish organlari hujjatlari ham shunday asos hisoblanadi.",
+   "asos": "FK 8-modda 2-qism 2-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-58",
+   "tur": "test",
+   "q": "Qarz bo‘yicha da’vo muddati o‘tib ketdi va bu holat fuqarolik-huquqiy oqibat keltirib chiqardi. FK 8-moddasiga ko‘ra bu qaysi asosga misol bo‘ladi?",
+   "o": [
+    "fuqarolarning boshqa harakatlari natijasiga",
+    "asossiz boyib ketish natijasidagi holatga",
+    "sudning huquq va burchlarni belgilagan qaroriga",
+    "qonun huquqiy oqibat bog‘laydigan hodisaga"
+   ],
+   "c": 3,
+   "e": "Fuqarolik huquq va burchlari qonunchilik fuqarolik-huquqiy oqibatlarning kelib chiqishi bilan bog‘laydigan hodisalar natijasida ham vujudga keladi. Muddatning o‘tishi shunday hodisadir.",
+   "asos": "FK 8-modda 2-qism 9-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-59",
+   "tur": "test",
+   "q": "Sherov Alisher avtoturargohni sotib oldi. Shartnoma 1-iyunda imzolandi, pul 5-iyunda to‘landi, huquq 15-iyunda davlat ro‘yxatidan o‘tkazildi; qonunda boshqacha tartib yo‘q. Mulk huquqi qachon vujudga keladi?",
+   "o": [
+    "shartnoma imzolangan paytdan boshlab",
+    "pul to‘liq to‘langan paytdan boshlab",
+    "davlat ro‘yxatidan o‘tkazilgan paytdan boshlab",
+    "ro‘yxatdan o‘tkazish uchun ariza berilgan paytdan"
+   ],
+   "c": 2,
+   "e": "Davlat ro‘yxatidan o‘tkazilishi shart bo‘lgan mol-mulkka huquqlar, agar qonunda boshqacha tartib bo‘lmasa, tegishli huquqlar ro‘yxatdan o‘tkazilgan paytdan boshlab vujudga keladi.",
+   "asos": "FK 8-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-60",
+   "tur": "test",
+   "q": "Mulkdor Ibragimov Zafar qo‘shnisini bezovta qilish maqsadida ruxsat etilgan balandlikdan oshmagan, ammo keraksiz baland to‘siq qurib, uning hovlisini soyada qoldirdi. FK bunga qanday baho beradi?",
+   "o": [
+    "huquqni suiiste’mol qilish, shuning uchun yo‘l qo‘yilmaydi",
+    "mulkdorning o‘z huquqini amalga oshirishi, yo‘l qo‘yiladi",
+    "qo‘shnining og‘zaki roziligi bilan yo‘l qo‘yiladigan harakat",
+    "Adliya vazirligi ruxsati bilan yo‘l qo‘yiladigan harakat"
+   ],
+   "c": 0,
+   "e": "Fuqarolar va yuridik shaxslarning boshqa shaxsga zarar yetkazishga, boshqacha shakllarda huquqni suiiste’mol qilishga, shuningdek huquqni uning maqsadiga zid tarzda amalga oshirishga qaratilgan harakatlariga yo‘l qo‘yilmaydi.",
+   "asos": "FK 9-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-61",
+   "tur": "test",
+   "q": "Tadbirkor Rahimov Alisher o‘z huquqini uning maqsadiga zid tarzda amalga oshirib, sudga da’vo berdi. Sud bu holda qanday qaror qabul qilishi mumkin?",
+   "o": [
+    "himoya qilishni rad etishi shart, istisnosiz",
+    "shaxsga qarashli huquqni himoya qilishni rad etishi mumkin",
+    "da’voni qanoatlantirib, da’vogarni jarimaga tortishi shart",
+    "ishni Adliya vazirligiga yuborishi lozim"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquqini amalga oshirishda boshqa shaxslar huquqlarini buzmaslik, ish odobi va axloqiy normalarni hurmat qilish talablariga rioya qilinmasa, sud shaxsga qarashli huquqni himoya qilishni rad etishi mumkin.",
+   "asos": "FK 9-modda 6-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-62",
+   "tur": "test",
+   "q": "FK 11-moddasiga ko‘ra, buzilgan huquqning mavjudligini sud tomonidan tasdiqlash fuqarolik huquqlarini himoya qilishning qaysi usuli hisoblanadi?",
+   "o": [
+    "zararni sud orqali to‘lash",
+    "huquqni sud orqali tan olish",
+    "neustoyka undirish talabi",
+    "bitimni haqiqiy emas deb topish"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquqlarini himoya qilish usullari ichida birinchi o‘rinda huquqni tan olish ko‘rsatilgan. Huquq inkor etilganda sud uning mavjudligini tasdiqlaydi.",
+   "asos": "FK 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-63",
+   "tur": "test",
+   "q": "Qosimov Jamshid aldov ta’sirida uyini arzon narxda sotdi. U shartnomaning kuchini yo‘qotib, oqibatlarini qo‘llashni xohlaydi. Qaysi himoya usuli mos keladi?",
+   "o": [
+    "bitimni haqiqiy emas deb topish",
+    "burchni aslicha bajarishga majbur qilish",
+    "ma’naviy ziyonni pul bilan qoplash",
+    "huquqni sud orqali tan olish"
+   ],
+   "c": 0,
+   "e": "Himoya usullari qatorida bitimni haqiqiy emas deb topish va uning haqiqiy emasligi oqibatlarini qo‘llash ham sanab o‘tilgan. Aldov ta’sirida tuzilgan bitim shu usul bilan himoya qilinadi.",
+   "asos": "FK 11-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-64",
+   "tur": "test",
+   "q": "FK 11-moddasiga ko‘ra shartnoma burchini buzganlik uchun to‘lanadigan, oldindan belgilangan pul summasini undirish himoyaning qaysi usuli hisoblanadi?",
+   "o": [
+    "neustoyka (jarima) undirish",
+    "zararni pul bilan to‘lash",
+    "ma’naviy ziyonni pul bilan qoplash",
+    "huquqiy munosabatni o‘zgartirish"
+   ],
+   "c": 0,
+   "e": "Shartnomada yoki qonunda belgilangan, burchni buzganlik uchun to‘lanadigan pul summasi neustoyka hisoblanadi. FK 11-moddasi neustoyka undirishni himoya usuli sifatida nomlaydi.",
+   "asos": "FK 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-65",
+   "tur": "test",
+   "q": "Qo‘riqchi Nazarov Elmurod omborga kirgan o‘g‘rini ushlash uchun uni ko‘chada ham ta’qib qilib, og‘ir jarohat yetkazdi. O‘zini o‘zi himoya qilish qoidasiga ko‘ra bu qanday baholanadi?",
+   "o": [
+    "himoya cheklanmaydi, shu sababli yo‘l qo‘yiladi",
+    "usul buzilishga mutanosib emas, shuning uchun yo‘l qo‘yilmaydi",
+    "qo‘riqchi buzilgan huquq egasi bo‘lmagani uchun himoya qila olmaydi",
+    "ushlash vakolati sudga tegishli bo‘lgani uchun yo‘l qo‘yilmaydi"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquqlarini shaxsning o‘zi himoya qilishi usullari huquqni buzishga mutanosib bo‘lishi hamda huquq buzilishining oldini olish uchun zarur harakatlar doirasidan chiqib ketmasligi kerak.",
+   "asos": "FK 13-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-66",
+   "tur": "test",
+   "q": "Fermer Sultonov Odil o‘z dalasiga kirgan begona chorva mollarini haydab chiqarib, darvozani mahkamladi. FK 11-moddasidagi qaysi himoya usuli qo‘llandi?",
+   "o": [
+    "huquqni sud orqali tan olish va tasdiqlash",
+    "burchni aslicha bajarishga majbur qilish",
+    "shaxsning o‘z huquqini o‘zi himoya qilishi",
+    "davlat hujjatini haqiqiy emas deb topish"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquqlarini shaxsning o‘zi himoya qilishiga yo‘l qo‘yiladi. Bunda usul mutanosib bo‘lishi va zarur doiradan chiqmasligi kerak.",
+   "asos": "FK 13-modda 1-qism; FK 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-67",
+   "tur": "test",
+   "q": "FK 14-moddasiga ko‘ra huquqi buzilmaganida olinishi mumkin bo‘lgan, lekin ololmay qolingan daromadlar qanday ataladi?",
+   "o": [
+    "haqiqiy zarar turidagi xarajatlar",
+    "boy berilgan foyda, ya’ni daromad",
+    "ma’naviy ziyon, ya’ni nomoddiy zarar",
+    "neustoyka, ya’ni shartnomaviy jarima"
+   ],
+   "c": 1,
+   "e": "Huquqi buzilmaganida odatdagi fuqarolik muomalasi sharoitida olinishi mumkin bo‘lgan, lekin ololmay qolingan daromadlar boy berilgan foyda hisoblanadi. U haqiqiy zarar bilan birga zararni tashkil etadi.",
+   "asos": "FK 14-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-68",
+   "tur": "test",
+   "q": "Huquqbuzar «Baraka Savdo» MChJ qo‘shni kompaniya huquqini buzib 50 mln so‘m daromad oldi. Jabrlanuvchining boy berilgan foydasi 30 mln so‘m. U boy berilgan foyda sifatida qancha talab qilishga haqli?",
+   "o": [
+    "50 mln so‘mdan kam bo‘lmagan, ya’ni daromad miqdorida",
+    "aynan 30 mln so‘m, ya’ni o‘zining zarari miqdorida",
+    "20 mln so‘m miqdorida, ya’ni daromad va zarar farqi",
+    "80 mln so‘m miqdorida, ya’ni ikkala summa yig‘indisi"
+   ],
+   "c": 0,
+   "e": "Agar huquqni buzgan shaxs buning natijasida daromad olgan bo‘lsa, huquqi buzilgan shaxs boshqa zarar bilan birga boy berilgan foyda bunday daromaddan kam bo‘lmagan miqdorda to‘lanishini talab qilishga haqli.",
+   "asos": "FK 14-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-69",
+   "tur": "test",
+   "q": "Tuman hokimligi qonunga zid qarori bilan tadbirkor Sharipov Rustamning do‘konini yopdi. Sud qarorni bekor qildi, Rustam zarar ko‘rdi. Zararning o‘rnini qaysi tomon qoplashi lozim?",
+   "o": [
+    "zararning o‘rnini davlat o‘zi qoplashi lozim",
+    "zarar tadbirkorning o‘zi zimmasida qoladi",
+    "zararni hokim shaxsiy mablag‘idan qoplaydi",
+    "zararni qaror qabul qilgan fuqarolar qoplaydi"
+   ],
+   "c": 0,
+   "e": "Davlat organi tomonidan qonunchilikka muvofiq bo‘lmagan hujjat qabul qilinishi natijasida fuqaroga yoki yuridik shaxsga yetkazilgan zararning o‘rni davlat tomonidan yoki fuqarolarning o‘zini o‘zi boshqarish organi tomonidan qoplanishi lozim.",
+   "asos": "FK 15-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-70",
+   "tur": "test",
+   "q": "Tuman hokimining qasddan chiqargan qonunga zid buyrug‘i Salimov Davronga zarar yetkazdi va zarar davlat tomonidan qoplandi. Qoplash yuki kimga o‘tkazilishi mumkin?",
+   "o": [
+    "Davron zimmasiga, chunki u shikoyat qilgan",
+    "qarorni imzolamagan boshqa xodimlar zimmasiga",
+    "aybdor mansabdor shaxsga, sud qaroriga ko‘ra",
+    "hokimlik xodimlari o‘rtasida teng ulushda taqsimlanadi"
+   ],
+   "c": 2,
+   "e": "Zarar qaysi davlat organi mansabdor shaxslarining aybi bilan yetkazilgan bo‘lsa, sudning qarori bilan zararning o‘rnini qoplash shu mansabdor shaxslar zimmasiga yuklatilishi mumkin.",
+   "asos": "FK 15-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-71",
+   "tur": "tf",
+   "q": "Boshqa qonunlardagi fuqarolik qonunchiligi normalari FKga mos bo‘lishi shart, bundan maxsus huquqiy rejim o‘rnatuvchi Konstitutsiyaviy Qonun bilan belgilangan hollar mustasno.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Boshqa qonunlar va qonunchilik hujjatlaridagi fuqarolik normalari Kodeksga mos bo‘lishi shart. Istisno faqat maxsus huquqiy rejim o‘rnatuvchi Konstitutsiyaviy Qonun bilan belgilangan hollarga tegishli.",
+   "asos": "FK 3-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-72",
+   "tur": "tf",
+   "q": "Fuqarolar va yuridik shaxslarning o‘z huquqlarini amalga oshirishdan voz kechishi, qonunda nazarda tutilgan hollar bundan mustasno, bu huquqlarning bekor qilinishiga olib kelmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Huquqdan foydalanmaslik uni yo‘qotishga olib kelmaydi. Istisnolar faqat qonunda belgilangan hollarda mumkin.",
+   "asos": "FK 9-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-73",
+   "tur": "tf",
+   "q": "FK 11-moddasidagi fuqarolik huquqlarini himoya qilish usullari qatorida ma’naviy ziyonni qoplash ko‘rsatilmagan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Himoya usullari qatorida ma’naviy ziyonni qoplash ham sanab o‘tilgan. Shuningdek, usullar ro‘yxati qonunda nazarda tutilgan boshqa usullar bilan to‘ldirilishi mumkin.",
+   "asos": "FK 11-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-74",
+   "tur": "tf",
+   "q": "FK 14-moddasiga ko‘ra zarar deganda faqat huquqi buzilgan shaxs mol-mulkining yo‘qolishi yoki shikastlanishi (haqiqiy zarar) tushuniladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Zararga haqiqiy zarar bilan birga huquqni tiklash uchun qilingan yoki qilinishi lozim bo‘lgan xarajatlar hamda ololmay qolingan daromadlar (boy berilgan foyda) ham kiradi.",
+   "asos": "FK 14-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-75",
+   "tur": "tf",
+   "q": "Fuqarolik huquqlari ma’muriy tartibda qonunda nazarda tutilmagan hollarda ham himoya qilinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquqlari ma’muriy tartibda faqat qonunda nazarda tutilgan hollarda himoya qilinadi. Bunday tartibda qabul qilingan qaror ustidan sudga shikoyat qilish mumkin.",
+   "asos": "FK 10-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-76",
+   "tur": "tf",
+   "q": "Qonun yoki shartnomada zararni kamroq miqdorda to‘lash nazarda tutilmagan bo‘lsa, huquqi buzilgan shaxs unga yetkazilgan zararning to‘la qoplanishini talab qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "To‘liq qoplash tamoyili zararni kamaytirish qonun yoki shartnomada alohida belgilanmagan hollarda amal qiladi.",
+   "asos": "FK 14-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-77",
+   "tur": "yoz",
+   "q": "FK 4-moddasiga ko‘ra fuqarolik qonunchiligi hujjatlari «orqaga qaytish ___iga» ega emas. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "kuch",
+   "len": 4,
+   "e": "Fuqarolik qonunchiligi hujjatlari ular amalga kiritilganidan keyin vujudga kelgan munosabatlarga nisbatan qo‘llaniladi. Ular orqaga qaytish kuchiga ega emas.",
+   "asos": "FK 4-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-78",
+   "tur": "yoz",
+   "q": "Mansabdor shaxslarning g‘ayriqonuniy harakatlari yoki ___ natijasida fuqaroga yetkazilgan zararning o‘rni davlat tomonidan qoplanishi lozim. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "harakatsizligi",
+   "len": 14,
+   "e": "FK davlat organi mansabdor shaxslarining g‘ayriqonuniy harakatlari (harakatsizligi) natijasida yetkazilgan zararni qoplashni nazarda tutadi.",
+   "asos": "FK 15-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-79",
+   "tur": "yoz",
+   "q": "Fuqarolik huquqlarini amalga oshirish boshqa shaxslarning huquqlarini hamda qonun bilan ___ manfaatlarini buzmasligi shart. Qoldirilgan so‘zni yozing. (bitta so‘z)",
+   "w": "qo‘riqlanadigan",
+   "len": 15,
+   "e": "Huquqni amalga oshirish boshqa shaxslarning huquqlari va qonun himoyasidagi manfaatlariga zarar yetkazmasligi kerak. Aks holda sud himoyani rad etishi mumkin.",
+   "asos": "FK 9-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-01-80",
+   "tur": "sl",
+   "q": "FK 11-moddasining 1-qismida fuqarolik huquqlarini himoya qilishning nechta usuli sanab o‘tilgan?",
+   "v": 11,
+   "mn": 5,
+   "mx": 15,
+   "tol": 0,
+   "e": "Usullar huquqni tan olishdan boshlanib, davlat organining qonunga zid hujjatini sudning qo‘llamasligi bilan yakunlanadi; ular qonunda nazarda tutilgan boshqa usullar bilan to‘ldirilishi mumkin.",
+   "asos": "FK 11-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

@@ -823,6 +823,489 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": true
+  },
+  {
+   "id": "mah1-03-51",
+   "tur": "test",
+   "q": "Tuman hokimligi va tuman ekologiya inspeksiyasi o‘rtasida ma’muriy ishni qaysi organ ko‘rishi bo‘yicha nizo chiqdi. Qonunga ko‘ra bunday nizoni kim hal etadi?",
+   "o": [
+    "Yuqori turuvchi yoki maxsus vakolatli organ",
+    "Ish birinchi kelib tushgan organning rahbari",
+    "Hududiy prokuratura organining rahbari",
+    "Adliya organining hududiy bo‘linmasi"
+   ],
+   "c": 0,
+   "e": "Ma’muriy organlar uchun yuqori turuvchi hisoblangan organ yoki maxsus vakolatli organ nizoni hal etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 20-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-52",
+   "tur": "test",
+   "q": "Viloyat boshqarmasi o‘ziga bo‘ysunuvchi tuman bo‘limidan ma’lumot so‘radi. Qonunga ko‘ra bu munosabat idoralararo hamkorlik hisoblanadimi?",
+   "o": [
+    "Hisoblanadi: so‘rov asosida amalga oshirilgani uchun",
+    "Hisoblanmaydi: bo‘ysunuv munosabatlari hamkorlik emas",
+    "Hisoblanadi: ular bir tizimga kirgani uchun",
+    "Hisoblanadi: so‘rov yozma shaklda yuborilgan bo‘lgani uchun"
+   ],
+   "c": 1,
+   "e": "Idoralararo hamkorlik bo‘ysunuv munosabatlarida bo‘lmagan organlar o‘rtasida amalga oshadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 21-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-53",
+   "tur": "test",
+   "q": "Tuman hokimligi ma’muriy ishni hal qilishda ko‘maklashish bo‘yicha boshqa organga murojaat qildi, ammo javob olmadi. Qonunga ko‘ra bu holat ma’muriy ishning hal etilishiga qanday ta’sir qilishi kerak?",
+   "o": [
+    "Ish yuritish javob kelguncha to‘xtatib turilishi kerak",
+    "Ariza ma’muriy organ tomonidan rad etilishi lozim",
+    "Ishning hal etilishiga to‘sqinlik qilmasligi kerak",
+    "Ish yuritish muddati avtomatik 2 baravar uzayadi"
+   ],
+   "c": 2,
+   "e": "Javob berilmaganligi sababli arizachi zarar ko‘rmasligi kerak.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 21-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-54",
+   "tur": "test",
+   "q": "Qonunga ko‘ra muayyan isbotlash vositalari bilan tasdiqlanishi kerak bo‘lgan holatlarni boshqa vositalar bilan tasdiqlash mumkinmi?",
+   "o": [
+    "Rahbarning yozma ruxsati bilan tasdiqlash mumkin",
+    "Guvoh ko‘rsatuvi bilan tasdiqlash mumkin",
+    "Yozma rozilik bilan tasdiqlash mumkin",
+    "Boshqa vositalar bilan tasdiqlab bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Qonun ma’lum holat uchun muayyan isbotlash vositasini belgilagan bo‘lsa, boshqa dalil uning o‘rnini bosa olmaydi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 35-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-55",
+   "tur": "test",
+   "q": "Ma’muriy organ har bir dalilni qaysi nuqtai nazardan baholaydi?",
+   "o": [
+    "Ishonchlilik, daxldorlik va maqbullik",
+    "Ishonchlilik, ochiqlik va shaffoflik",
+    "Maqbullik, mutanosiblik va qonuniylik",
+    "Daxldorlik, adolatlilik va aniqlik"
+   ],
+   "c": 0,
+   "e": "Bunga qo‘shimcha ravishda dalillarning hammasi yetarli darajada to‘planganligi ham baholanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 35-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-56",
+   "tur": "test",
+   "q": "Ariza 3-martda vakolatsiz organda ro‘yxatga olindi, 7-martda vakolatli organga qayta yuborildi va shu kuni u yerda ro‘yxatga olindi. Qonunga ko‘ra ish yuritish muddatining o‘tishi qaysi sanadan boshlanadi?",
+   "o": [
+    "Birinchi organda ro‘yxatga olingan 3-martdan",
+    "Vakolatli organda ro‘yxatga olingan 7-martdan",
+    "Qayta yuborish qarori qabul qilingan 5-martdan",
+    "Vakolatli organ ishni ko‘ra boshlagan 10-martdan"
+   ],
+   "c": 1,
+   "e": "Qayta yuborilganda muddat ish vakolatli organga kelib tushib, ro‘yxatga olingan kundan boshlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-57",
+   "tur": "test",
+   "q": "Arizani ko‘rib chiqish bo‘yicha ish yuritish muddati 2025-yil 14-sentabr, yakshanba kuni tugaydi. Qonunga ko‘ra muddatning tugash kuni qaysi sana hisoblanadi?",
+   "o": [
+    "2025-yil 12-sentabr, juma",
+    "2025-yil 14-sentabr, yakshanba",
+    "2025-yil 15-sentabr, dushanba",
+    "2025-yil 16-sentabr, seshanba"
+   ],
+   "c": 2,
+   "e": "Muddat dam olish kunida tugasa, shundan keyingi ish kuni muddatning tugash kuni hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 7-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-58",
+   "tur": "test",
+   "q": "Organ manfaatdor shaxsning talabiga ko‘ra ekspertiza tayinlab, ish yuritishni to‘xtatib turdi. Qonunga ko‘ra bu ish yuritish muddatlarining o‘tishiga qanday ta’sir qiladi?",
+   "o": [
+    "Muddatlarning o‘tishi davom etaveradi",
+    "Muddatlar avtomatik 2 baravar uzayadi",
+    "Muddat qaytadan boshdan hisoblanadi",
+    "Muddatlarning o‘tishi to‘xtatib turiladi"
+   ],
+   "c": 3,
+   "e": "Ish yuritish tiklangach, muddatlarning o‘tishi davom etadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-59",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi hol ma’muriy ish yuritishni to‘xtatib turish asosi hisoblanadi?",
+   "o": [
+    "Manfaatdor shaxs talabiga ko‘ra ekspertiza tayinlanishi",
+    "Ishni ko‘rayotgan mansabdorning ta’tilga chiqib ketishi",
+    "Organ binosida ta’mirlash ishlari boshlanib ketishi",
+    "Arizachi qo‘shimcha to‘lovni kechiktirib to‘lashi"
+   ],
+   "c": 0,
+   "e": "Qonunda to‘xtatib turish asoslari aniq sanab o‘tilgan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-60",
+   "tur": "test",
+   "q": "Ma’muriy ish yuritishni to‘xtatib turishga asos bo‘lgan holatlar bartaraf etildi. Qonunga ko‘ra keyingi qadam qanday bo‘ladi?",
+   "o": [
+    "Ish yuritish tugatilib, ariza qaytariladi",
+    "Ish yuritish tiklanib, davom ettiriladi",
+    "Ish yuritish yangidan boshlab qo‘zg‘atiladi",
+    "Ariza qayta ro‘yxatga olinib, muddat boshlanadi"
+   ],
+   "c": 1,
+   "e": "Tiklash to‘g‘risidagi xabarnoma manfaatdor shaxslarga yuboriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-61",
+   "tur": "test",
+   "q": "Tadbirkor Umarov Jasur ruxsatnoma uchun bergan arizasini chaqirib oldi. Qonunga ko‘ra organ nima qilishi shart?",
+   "o": [
+    "Ish yuritishni to‘xtatib turishi va xabar yuborishi shart",
+    "Arizani rad etish hujjatini qabul qilishi shart",
+    "Ish yuritishni tugatishi va xabar yuborishi shart",
+    "Tugatmay, ish bo‘yicha hujjat qabul qilishi shart"
+   ],
+   "c": 2,
+   "e": "Ariza yoki ma’muriy shikoyat uni taqdim etgan shaxs tomonidan chaqirib olinsa, ish yuritish tugatiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-62",
+   "tur": "test",
+   "q": "Ish yuritishni tamomlash uchun ishtiroki zarur bo‘lgan manfaatdor shaxs Normatov Rustam uzrli sababga ko‘ra kelmadi. Qonunga ko‘ra organ qanday qaror qabul qilishga haqli?",
+   "o": [
+    "Ish yuritishni tugatishi shart bo‘ladi",
+    "Arizani rad etish to‘g‘risida qaror qabul qiladi",
+    "Materiallar bo‘yicha rad qarori chiqaradi",
+    "Ish yuritishni to‘xtatib turishga haqli"
+   ],
+   "c": 3,
+   "e": "Uzrsiz sabab bilan kelmaslik esa ish yuritishni tugatish asosi bo‘ladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-63",
+   "tur": "test",
+   "q": "Manfaatdor shaxs Rahimov Sherzodning iltimosnomasiga ko‘ra ekspertiza tayinlandi. Qonunga ko‘ra bu harakat bilan bog‘liq xarajatlar kim zimmasida bo‘ladi?",
+   "o": [
+    "Iltimosnoma bergan ishtirokchi zimmasida",
+    "Ish yuritishni olib borayotgan organ zimmasida",
+    "Davlat budjeti hisobidan qoplanadi",
+    "Ekspert ishlagan tashkilot zimmasida"
+   ],
+   "c": 0,
+   "e": "Ish yuritishni amalga oshiruvchi organ boshqa xarajatlarni o‘z zimmasiga oladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-64",
+   "tur": "test",
+   "q": "Tadbirkor Isroilova Mohira organ qaroridan norozi bo‘lib, ma’muriy shikoyat berdi. Qonunga ko‘ra shikoyat uchun davlat boji undiriladimi?",
+   "o": [
+    "Arizadagi miqdorda davlat boji undiriladi",
+    "Davlat boji va yig‘im umuman undirilmaydi",
+    "Organ xarajatlari doirasida yig‘im undiriladi",
+    "Shikoyat qaytarilsa, davlat boji undiriladi"
+   ],
+   "c": 1,
+   "e": "Boj va yig‘im ma’muriy organlarga beriladigan arizalardan qonunda belgilangan hollarda undirilishi mumkin.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 40-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-65",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy protsedura bajaradigan qaysi funksiya oldindan ma’lum qoidalar bo‘yicha qabul qilingan qarorga ishonchni oshiradi?",
+   "o": [
+    "Axborot beruvchi funksiya",
+    "Himoya funksiyasi",
+    "Legitimlik funksiyasi",
+    "Boshqaruv funksiyasi"
+   ],
+   "c": 2,
+   "e": "Axborot funksiyasi faktlarni aniqlashga, himoya funksiyasi esa manfaatdor shaxsning pozitsiyasini bildirishiga xizmat qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-66",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ingliz huquqida adolatli protsedura g‘oyasi qaysi qoidalar orqali ifodalanadi?",
+   "o": [
+    "Qonuniy kutish: ishonch va barqarorlik talabi",
+    "Davlat kengashi: sud nazorati va vakolat talabi",
+    "Mutanosiblik: vosita va maqsad muvofiqligi talabi",
+    "Tabiiy adolat: tinglanish va xolislik talablari"
+   ],
+   "c": 3,
+   "e": "Bu qoidalar shaxsga nisbatan me’yorlarning to‘g‘ri qo‘llanilishini ta’minlaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-67",
+   "tur": "test",
+   "q": "Inspeksiya Aliyev Fazliddinning faoliyatini to‘xtatish to‘g‘risida qaror tayyorlamoqda. Darslikka ko‘ra yuklovchi natijaga olib keladigan bunday protseduralarda tinglash va asoslash talablari qanday qo‘llanadi?",
+   "o": [
+    "Eng qat’iy talablar bilan qo‘llanadi",
+    "Soddalashtirilgan tarzda qo‘llanadi",
+    "Organ ixtiyoriga ko‘ra qo‘llanadi",
+    "Adresat iltimosiga ko‘ra qo‘llanadi"
+   ],
+   "c": 0,
+   "e": "Adresat foydasiga bo‘lgan protseduralarda esa soddalashtirish mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-68",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ishning holatlarini aniqlashni organ zimmasiga yuklaydigan prinsip ma’muriy protsedurani qaysi prinsipdan farqlaydi?",
+   "o": [
+    "Jinoyat protsessidagi aybsizlik prezumpsiyasidan",
+    "Fuqarolik sud ishlaridagi tortishuv prinsipidan",
+    "Ma’muriy javobgarlikdagi qonuniylik prinsipidan",
+    "Mehnat nizolaridagi tenglik prinsipidan"
+   ],
+   "c": 1,
+   "e": "Tortishuvda holatlarni asosan taraflar isbotlaydi, ma’muriy protsedurada esa organ faol bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-69",
+   "tur": "test",
+   "q": "Darslikka ko‘ra ma’muriy protsedurada isbotlash yuki taraflar o‘rtasida qat’iy taqsimlanmaydi. Buning sababi nima?",
+   "o": [
+    "Isbotlash yuki to‘liq arizachi zimmasida bo‘lib qoladi",
+    "Dalillarni uchinchi shaxslar taqdim etishi shart",
+    "Tekshirish prinsipiga ko‘ra organ faol bo‘lishi shart",
+    "Sud isbotlash yuki taqsimotini oldindan belgilaydi"
+   ],
+   "c": 2,
+   "e": "Manfaatdor shaxs esa faqat o‘zi biladigan faktlar haqida ma’lumot berishi zarur.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-70",
+   "tur": "test",
+   "q": "Tadbirkor Safarov Ulug‘bek kam xavfli faoliyatni boshlagach, bu haqda organga ma’lum qildi; organ esa faoliyatni keyinroq nazorat qiladi. Darslikka ko‘ra bu qaysi protsedura?",
+   "o": [
+    "Litsenziyalash tartib-taomili",
+    "Ruxsat berish tartib-taomili",
+    "Ro‘yxatdan o‘tkazish tartib-taomili",
+    "Xabardor qilish tartib-taomili"
+   ],
+   "c": 3,
+   "e": "Faoliyatning ayrim turlari uchun ruxsat o‘rniga faqat xabardor qilish qo‘llanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-71",
+   "tur": "tf",
+   "q": "Organ tashabbusi bilan ma’muriy hujjat qabul qilinadigan hollarda ish yuritish muddatining o‘tishi adresat ish yuritish boshlanganligi to‘g‘risida tegishli tarzda xabardor qilingan kundan boshlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ariza bo‘yicha ish yuritishda esa muddat ariza ro‘yxatga olingan kundan boshlanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-72",
+   "tur": "tf",
+   "q": "Ma’muriy ishni ko‘rib chiqayotgan mansabdor shaxs ishni to‘g‘ri hal qilish uchun zarur dalillarni yig‘ishni butunlay manfaatdor shaxslar zimmasiga yuklaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Dalillarni xolisona, har tomonlama va to‘g‘ri ko‘rib chiqish uchun yig‘ishni mansabdor shaxsning o‘zi amalga oshiradi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 34-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-73",
+   "tur": "tf",
+   "q": "Ma’muriy ish yuritish tiklangan kundan boshlab ish yuritish muddatlarining o‘tishi davom etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Muddat qaytadan hisoblanmaydi, to‘xtatib turilgan paytdagi hisob davom ettiriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 38-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-74",
+   "tur": "yoz",
+   "q": "Ma’muriy ish yuritish muddatlari kunlar, oylar va nimalar bilan hisoblanadi? (bitta so‘z)",
+   "w": "yillar",
+   "len": 6,
+   "e": "Muddat dam olish kunida tugasa, keyingi ish kuni tugash kuni hisoblanadi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 36-modda 6-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-75",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra ma’muriy protsedura inkvizitsion (organ faol) va ishtirokchi (fuqaro faol) unsurlarning nimasiga aylanadi? (bitta so‘z)",
+   "w": "muvozanat",
+   "len": 9,
+   "e": "Bunda tekshirish va tinglanish imkoniyati prinsiplari asosiy rol o‘ynaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-76",
+   "tur": "yoz",
+   "q": "Darslikka ko‘ra qonun fuqaroni «idoralar orasida ... bo‘lish»dan himoya qiladi. Nuqtalar o‘rniga qaysi so‘z kerak? (bitta so‘z)",
+   "w": "sarson",
+   "len": 6,
+   "e": "Bunda vakolatsiz organga kelib tushgan ariza vakolatli organga yuboriladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-03-77",
+   "tur": "sl",
+   "q": "Ma’muriy ish yuritishni tugatish haqidagi xabar manfaatdor shaxslarga necha ish kuni ichida yuboriladi?",
+   "v": 1,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Xuddi shu muddat to‘xtatib turish va tiklash haqidagi xabarlarga ham belgilangan.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 39-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-78",
+   "tur": "sl",
+   "q": "Talab qilinayotgan hujjatni qabul qilish o‘z vakolatiga kirmaydigan organga kelib tushgan ariza vakolatli organga ko‘pi bilan necha kunlik muddatda yuboriladi?",
+   "v": 5,
+   "mn": 1,
+   "mx": 30,
+   "tol": 0,
+   "e": "Shuningdek, bu haqda arizachiga xabar beriladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 46-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-79",
+   "tur": "tr",
+   "q": "Ma’muriy ish yuritishni to‘xtatib turish va tiklash bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "To‘xtatib turish uchun qonunda sanalgan asos yuzaga keladi",
+    "Organ ish yuritishni to‘xtatib turadi va muddatlarning o‘tishi to‘xtaydi",
+    "Manfaatdor shaxslarga xabar 1 ish kuni ichida yuboriladi",
+    "To‘xtatib turishga asos bo‘lgan holatlar bartaraf etiladi",
+    "Ish yuritish tiklanadi va muddatlarning o‘tishi davom etadi"
+   ],
+   "e": "Avval asos va to‘xtatish, so‘ng xabar, holatlar bartaraf etilgach tiklash keladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 37-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-03-80",
+   "tur": "tr",
+   "q": "Arizachi xatolarni tuzatadigan ish yuritish bosqichlarini mantiqiy tartibda joylashtiring.",
+   "o": [
+    "Ariza ro‘yxatga olinadi va ish yuritish muddati o‘ta boshlaydi",
+    "Organ arizada to‘g‘rilanadigan xato yoki yetishmayotgan hujjat borligini aniqlaydi",
+    "Arizachiga xatolarni bartaraf etish uchun imkoniyat va muddat beriladi",
+    "Arizachi xatolarni to‘g‘rilaydi yoki yetishmayotgan hujjatni taqdim etadi",
+    "Muddat o‘tishi davom etadi, organ ishni ko‘rib chiqishni davom ettiradi"
+   ],
+   "e": "Xatolarni bartaraf etish vaqtida ish yuritish muddatining o‘tishi to‘xtatib turiladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 45-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [
