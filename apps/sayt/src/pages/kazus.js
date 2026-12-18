@@ -7,7 +7,7 @@ import { S, kirganmi, ochiq as tarifOchiq } from '../core/sessiya.js';
 import { sarlavha, bosh, tugma, qator, kirishKerak } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { DOYSE_MUALLIF, ishonch } from '../ui/ishonch.js';
-import { komp, fanHue } from '../ui/komp.js';
+import { komp, fanBrend, ustMatn } from '../ui/komp.js';
 
 const YOL = [{ nom: 'Fanlar', url: '/fanlar' }];
 let KESH = null;
@@ -35,7 +35,7 @@ function kompKarta(K, daraja) {
   const QN = ['', 'Oson', 'O‘rta', 'Qiyin'];
   return h(
     'a.kv-kz',
-    { href: '/kazus/' + K.id, style: { '--h': String(fanHue(K.fan)) } },
+    { href: '/kazus/' + K.id, style: { '--fc': fanBrend(K.fan), '--ft': ustMatn(fanBrend(K.fan)) } },
     h('span.kv-kz__bosh', h('span.kv-kz__fan', K.fanN), yechilgan(K.id) ? h('span.kv-kz__yech', ikon('tasdiq', { o: 14 }), 'Yechilgan') : null),
     h('strong.kv-kz__nom', K.title),
     h('span.kv-kz__mavzu', K.mavzu),
@@ -80,7 +80,7 @@ function sahifa(K) {
   const alt = {};
   const oqildi = {};
   const savol = {};
-  const ildiz = h('div.sahifa.kz', { class: komp() ? 'kv-papka' : '', style: { '--h': String(fanHue(K.fan)) }, dataset: { ish: K.id.toUpperCase() } });
+  const ildiz = h('div.sahifa.kz', { class: komp() ? 'kv-papka' : '', dataset: { ish: K.id.toUpperCase() } });
   const tanaQ = h('div.kz-tana');
   const tablar = h('div.ichki-tab', { role: 'tablist', 'aria-label': 'O‘qish chuqurligi' });
   const op = () => ochiq.has(K.id);

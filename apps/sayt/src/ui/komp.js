@@ -10,7 +10,7 @@ export const bolimKalit = (p = typeof location !== 'undefined' ? location.pathna
 /** Foiz halqasi (karta 4A, 7A, 10A): conic-gradient, ichida raqam. */
 export function halqa(foiz, { o = 64, rang, matn, sinf = '' } = {}) {
   const f = Math.max(0, Math.min(100, Math.round(+foiz || 0)));
-  const r = rang || (f >= 70 ? '#17a34a' : f >= 40 ? '#f59e0b' : '#e5323c');
+  const r = rang || (f >= 70 ? '#FFC800' : f >= 40 ? '#0F172A' : '#D6283A'); // faqat brend ranglari (Sultan 19.12)
   return h('span.kv-halqa' + (sinf ? '.' + sinf : ''), { style: { '--f': String(f), '--hr': r, '--o': o + 'px' }, role: 'img', 'aria-label': f + '%' }, h('strong', { 'data-sanoq': '' }, matn ?? f + '%'));
 }
 
@@ -23,6 +23,9 @@ export const fanHue = f => FAN_HUE[f] ?? [...String(f || '?')].reduce((a, c) => 
 export const darsTur = l => ((l.sg || []).some(s => s.t === 'taqdim') || /ma['’‘]?ruza/i.test(l.nm || '') ? 'maruza' : 'seminar');
 /** Kompyuter muqovasi: fan rangidagi gradient, katta fan qisqartmasi va tur yorlig'i. */
 export const fanMuqova = (f, tur) =>
-  h('span.kv-muqova', { 'aria-hidden': 'true', style: { '--h': String(fanHue(f)) } }, h('b', (f || '?').toUpperCase()), tur && h('i', tur === 'maruza' ? 'MA’RUZA' : tur === 'seminar' ? 'SEMINAR' : tur));
+  h('span.kv-muqova', { 'aria-hidden': 'true', dataset: { tur: tur || '' } }, h('b', (f || '?').toUpperCase()), tur && h('i', tur === 'maruza' ? 'MA’RUZA' : tur === 'seminar' ? 'SEMINAR' : tur));
 /** Guruhlar uchun takrorlanmaydigan ranglar (17A). */
-export const GURUH_RANG = ['#0E7C66', '#2563eb', '#9333ea', '#d97706', '#db2777', '#0891b2', '#65a30d', '#dc2626'];
+export const GURUH_RANG = ['#0F172A', '#D6283A', '#FFC800'];
+/** Brend: fan → to'q ko'k / qizil / sariq (19.12 Sultan: «brend ranglardan chiqib ketma»). */
+export const fanBrend = f => GURUH_RANG[Math.abs(fanHue(f)) % 3];
+export const ustMatn = r => (r === '#FFC800' ? '#0F172A' : '#fff');

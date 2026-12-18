@@ -18,7 +18,7 @@ async function royxat() {
   return L.filter(k => k && !k.hidden).map(k => ({
     id: k.kod,
     nom: k.nom,
-    ustoz: k.turi || 'Doyse Akademiya',
+    ustoz: /akademiya/i.test(k.turi || '') ? '' : k.turi || '', // 19.12 (Sultan): «Doyse Akademiya» yozuvi ko'rsatilmaydi
     yonalish: k.yonalish || 'Boshqa',
     holat: k.tayyor === false || k.tayyor === 0 ? 'tez' : '',
     davom: k.davomiylik,
@@ -30,7 +30,7 @@ function kursKarta(k) {
   return h(
     'a.kurs-karta',
     { href: '/kurslar/' + k.id },
-    h('span.kurs-karta__muqova', k.rasm ? h('img', { src: k.rasm, alt: '', loading: 'lazy' }) : null, h('span.kurs-karta__nom', k.nom), h('span.kichik', k.ustoz)),
+    h('span.kurs-karta__muqova', k.rasm ? h('img', { src: k.rasm, alt: '', loading: 'lazy' }) : null, h('span.kurs-karta__nom', k.nom), k.ustoz ? h('span.kichik', k.ustoz) : null),
     k.holat === 'tez' && h('span.belgi', 'Tez kunda'),
   );
 }
@@ -73,7 +73,7 @@ export default async function kurslar({ p = {} }) {
                 'a.kv-kurs-hero',
                 { href: '/kurslar/' + bir.id },
                 h('img', { src: bir.rasm, alt: '', loading: 'eager', decoding: 'async' }),
-                h('span.kv-kurs-hero__matn', h('span.kv-kurs-hero__teg', ikon('yulduz', { o: 14 }), bir.yonalish), h('strong', bir.nom), h('span', bir.ustoz + (bir.davom ? ' · ' + bir.davom : '')), h('span.btn.btn--sariq', ikon('strelka', { o: 18 }), h('span', 'Boshlash'))),
+                h('span.kv-kurs-hero__matn', h('span.kv-kurs-hero__teg', ikon('yulduz', { o: 14 }), bir.yonalish), h('strong', bir.nom), [bir.ustoz, bir.davom].filter(Boolean).length ? h('span', [bir.ustoz, bir.davom].filter(Boolean).join(' · ')) : null, h('span.btn.btn--sariq', ikon('strelka', { o: 18 }), h('span', 'Boshlash'))),
               ),
             qolgan.length > 0 && h('section', sekSarlavha('Boshqa kurslar · ' + qolgan.length + ' ta', { id: 'k-boshqa' }), h('div.kv-kurs-grid', ...qolgan.map(kursKarta))),
             tez.length > 0 && h('section.kv-kurs-tez', sekSarlavha('Tez kunda · ' + tez.length + ' ta kurs', { id: 'k-tez' }), h('div.kv-kurs-grid.kv-kurs-grid--4', ...tez.map(k => h('div.kv-kurs-qulf', kursKarta(k), h('span.kv-kurs-qulf__ik', ikon('qulf', { o: 22 })))))),
@@ -135,7 +135,7 @@ async function kursSahifa(L, kod) {
     h('img.kurs-bosh__rasm', { src: k.rasm, alt: '', width: 480, height: 270, decoding: 'async', loading: 'eager', onerror: e => e.target.remove() }),
     h(
       'div.kurs-bosh__matn',
-      h('span.kichik', k.yonalish + ' · ' + k.ustoz),
+      h('span.kichik', [k.yonalish, k.ustoz].filter(Boolean).join(' · ')),
       h(
         'ul.fan-bosh__meta',
         modullar.length > 0 && h('li', ikon('kurslar', { o: 16 }), modullar.length + ' modul'),

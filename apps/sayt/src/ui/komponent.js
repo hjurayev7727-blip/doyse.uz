@@ -28,6 +28,9 @@ const BANNER = {
 };
 // 19.12 (karta 2A): kompyuterda sarlavha — bo'lim rangidagi hero banner (data-b), o'ngda katta bezak ikonka, ichida ixtiyoriy «ichi» (raqamlar, balans).
 const BEZAK = { kabinet: 'profil', coin: 'hamyon', kazus: 'tarozi', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'yulduz', duel: 'kubok', musobaqa: 'kubok', kitob: 'kitob' };
+// 19.12 (Sultan): kompyuter bannerida Gemini'da chizilgan bo'lim rasmi (faqat brend ranglarida), telefonda ko'rinmaydi
+// 19.12: Gemini bezak rasmlari (brend ranglari). Qolganlari (dars, oyinlar, studiya, chat, tariflar, chempionat) Chrome ulanganda qo'shiladi
+const BEZAK_RASM = { kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat' };
 export function sarlavha({ yol = [], nom, izoh, amal, tab, ichi } = {}) {
   const bk = typeof location !== 'undefined' ? location.pathname.split('/')[1] || 'bosh' : 'bosh';
   const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];
@@ -38,7 +41,9 @@ export function sarlavha({ yol = [], nom, izoh, amal, tab, ichi } = {}) {
   return h(
     (ban ? 'div.sarlavha.sarlavha--rasm' : 'div.sarlavha') + (tab ? '.sarlavha--tab' : ''), // tab: telefonda pastki tabda bor bo'lim — sarlavha yashiriladi
     { dataset: { b: bk } },
-    h('span.sarlavha__bezak', { 'aria-hidden': 'true' }, ikon(BEZAK[bk] || 'uchqun', { o: 120 })),
+    BEZAK_RASM[bk]
+      ? h('img.sarlavha__bezak.sarlavha__bezak--rasm', { src: '/rasm/bezak/' + BEZAK_RASM[bk] + '.webp', alt: '', 'aria-hidden': 'true', loading: 'lazy', decoding: 'async', width: 220, height: 220 })
+      : h('span.sarlavha__bezak', { 'aria-hidden': 'true' }, ikon(BEZAK[bk] || 'uchqun', { o: 120 })),
     yol.length > 0 &&
       h(
         'nav.nonyol',

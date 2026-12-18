@@ -390,3 +390,12 @@ html.bayram .yuqori::before {
   filter: drop-shadow(0 1.5px 1px rgba(74, 134, 204, 0.35));
 }
 
+
+/* 19.12 (Sultan): sarlavha ostidagi chiroq/chiziq/qor uyumi kerak emas */
+html.bayram .yuqori::before,
+html.bayram .yuqori::after {
+  display: none;
+}
+html.bayram .yuqori {
+  border-bottom-color: var(--chiz, #e5e7eb);
+}

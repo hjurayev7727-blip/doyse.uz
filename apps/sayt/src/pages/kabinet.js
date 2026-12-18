@@ -60,7 +60,7 @@ async function karta() {
       // 19.12 (karta 4A): har karta o'z rangida (ts--*), raqamlar sanab chiqadi, to'g'ri javob — halqa (kompyuterda)
       h('li.ts--olov', ikon('olov', { o: 18 }), h('strong', { 'data-sanoq': '' }, son(S.seriya || 0)), h('span.kichik', 'kun seriya')),
       // U33 (13.12): coin tepada bor — o'rniga to'g'ri javob foizi
-      h('li.ts--aniq', komp() && S.aniq != null ? halqa(S.aniq, { o: 56, rang: '#17a34a', sinf: 'ts__halqa' }) : ikon('tasdiq', { o: 18 }), h('strong', S.aniq == null ? '—' : S.aniq + '%'), h('span.kichik', "to'g'ri javob")),
+      h('li.ts--aniq', komp() && S.aniq != null ? halqa(S.aniq, { o: 56, rang: '#0F172A', sinf: 'ts__halqa' }) : ikon('tasdiq', { o: 18 }), h('strong', S.aniq == null ? '—' : S.aniq + '%'), h('span.kichik', "to'g'ri javob")),
       h('li.ts--xp', ikon('yulduz', { o: 18 }), h('strong', { 'data-sanoq': '' }, son(S.xp || 0)), h('span.kichik', 'tajriba')),
       // P85: adashgan "0" o'rniga doim 4-karta — reyting o'rni
       h('li.ts--orin', h('a', { href: '#k-reyt', style: 'display:contents' }, ikon('kubok', { o: 18 }), h('strong', S.orin ? son(S.orin) + '-o\u2018rin' : 'Test ishlang'), h('span.kichik', "Reyting o'rni"))),
@@ -79,14 +79,14 @@ function ligaYol(r, st) {
 
 // 19.12 (karta 6A): kompyuterda liga — katta medal + Bronza → Kumush → Oltin → Olmos yo'li
 const LIGALAR = [
-  ['Bronza', '#c77b3a'],
-  ['Kumush', '#9aa6b2'],
-  ['Oltin', '#e6b400'],
-  ['Olmos', '#38bdf8'],
+  ['Bronza', '#D6283A'],
+  ['Kumush', '#94a3b8'],
+  ['Oltin', '#FFC800'],
+  ['Olmos', '#0F172A'],
 ];
 function ligaKarta(r, st) {
   const nom = r.name || 'Bronza';
-  const L = LIGALAR.some(([n]) => n === nom) ? LIGALAR : [[nom, '#c77b3a'], ...LIGALAR];
+  const L = LIGALAR.some(([n]) => n === nom) ? LIGALAR : [[nom, '#D6283A'], ...LIGALAR];
   const i = L.findIndex(([n]) => n === nom);
   const xp = +(st.score ?? st.xp ?? 0);
   const qoldi = r.next ? Math.max(0, +r.next.at - xp) : 0;
@@ -192,8 +192,8 @@ function statKarta(st) {
   const s = (nom, q, rang, ik) => h('div.kv-stat__s', { style: { '--sr': rang } }, h('span.kv-stat__ik', ikon(ik, { o: 20 })), h('strong', { 'data-sanoq': '' }, q), h('span.kichik', nom));
   return h(
     'div.kv-stat',
-    h('div.kv-stat__halqa', halqa(f, { o: 132, rang: '#17a34a' }), h('div', h('strong', "To'g'ri javoblar"), h('span.kichik', son(tog) + ' / ' + son(jami)), h('div.kv-stat__leg', h('span.ok', "to'g'ri"), h('span.xa', 'xato')))),
-    h('div.kv-stat__sonlar', s('Javoblar', son(jami), '#2563eb', 'vazifa'), s("To'g'ri", son(tog), '#17a34a', 'tasdiq'), s('Xato', son(Math.max(0, jami - tog)), '#e5323c', 'xato'), s('Eng uzun seriya', son(st.best || 0) + ' kun', '#f97316', 'olov')),
+    h('div.kv-stat__halqa', halqa(f, { o: 132, rang: '#FFC800' }), h('div', h('strong', "To'g'ri javoblar"), h('span.kichik', son(tog) + ' / ' + son(jami)), h('div.kv-stat__leg', h('span.ok', "to'g'ri"), h('span.xa', 'xato')))),
+    h('div.kv-stat__sonlar', s('Javoblar', son(jami), '#0F172A', 'vazifa'), s("To'g'ri", son(tog), '#FFC800', 'tasdiq'), s('Xato', son(Math.max(0, jami - tog)), '#D6283A', 'xato'), s('Eng uzun seriya', son(st.best || 0) + ' kun', '#D6283A', 'olov')),
   );
 }
 
@@ -212,7 +212,7 @@ function nishonlar(st) {
   const toza = n => String(n).replace(/^[^\p{L}\p{N}]+/u, '').trim().toLowerCase();
   const olingan = new Set(bor.map(toza));
   const qulf = NISHON_YOL.filter(([n]) => !olingan.has(n.toLowerCase()));
-  const RANG = ['#f59e0b', '#ef4444', '#8b5cf6', '#10b981', '#3b82f6', '#ec4899'];
+  const RANG = ['#FFC800', '#D6283A', '#0F172A'];
   return h(
     'div.kv-nishon',
     ...bor.map((n, i) => {

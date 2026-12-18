@@ -10,7 +10,7 @@ import { kodForma } from './kod.js';
 import { qrTugma } from '../core/qr.js';
 import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
-import { komp, fanMuqova, darsTur, GURUH_RANG } from '../ui/komp.js';
+import { komp, fanMuqova, darsTur, GURUH_RANG, ustMatn } from '../ui/komp.js';
 import './dars.css';
 
 
@@ -126,6 +126,7 @@ export default async function dars({ p, query }) {
     if (r) {
       el.classList.add('kv-guruh');
       el.style.setProperty('--gr', r);
+      el.style.setProperty('--gt', ustMatn(r));
       el.querySelector('.qator__ikon')?.style.setProperty('--r', r);
     }
     return el;
