@@ -18,22 +18,22 @@ export const joriyYo = (yol = location.pathname) => (/^\/(sertifikat|kitob)/.tes
 // Nima ochiladi: [saytning chiziqli ikonkasi, matn] — emoji emas (sayt uslubi)
 const OCHILADI = {
   s: [
-    ['kitob', '28 variant + GIPER'],
-    ['maqola', 'Barcha konspektlar'],
-    ['video', 'Video darslar'],
-    ['ai', 'AI ustoz · kuniga 20'],
+    ['kitob', '28 variant'],
+    ['maqola', 'Konspekt'],
+    ['video', 'Video'],
+    ['ai', 'AI ustoz'],
   ],
   f: [
-    ['vazifa', 'Cheksiz test'],
-    ['xato', 'Xatolar jildi'],
-    ['kubok', 'Duel va imtihon'],
-    ['ai', 'AI ustoz · kuniga 20'],
+    ['vazifa', 'Test'],
+    ['xato', 'Xatolar'],
+    ['kubok', 'Duel'],
+    ['ai', 'AI ustoz'],
   ],
   v: [
-    ['sertifikat', 'Sertifikat + Fanlar'],
-    ['ai', 'AI ustoz cheksiz'],
-    ['kalendar', 'AI shaxsiy reja'],
-    ['yulduz', 'VIP belgisi'],
+    ['sertifikat', 'Hammasi'],
+    ['ai', 'AI cheksiz'],
+    ['kalendar', 'AI reja'],
+    ['yulduz', 'Belgi'],
   ],
 };
 // Uslub varianti (Sultan tanlaguncha sinov uchun): a | b | c
@@ -66,13 +66,13 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     h(
       'button.to-reja',
       { type: 'button', 'data-k': kod, onclick: () => ((k = kod), chiz()) },
-      kod === 'q' && tejash > 0 && h('i.to-reja__nishon', 'Eng foydali · −' + tejash + '%'),
+      kod === 'q' && tejash > 0 && h('i.to-reja__nishon', '−' + tejash + '%'),
       h('span.to-reja__nom', nom),
       h('b.to-reja__narx', son(narx || 0)),
-      h('small', kun),
+      kun ? h('small', kun) : null,
     );
-  const rejalar = h('div.to-rejalar', kartaM('m', '1 oy', p.m, 'so‘m · 30 kun'), p.q ? kartaM('q', '3 oy', p.q, 'oyiga ' + son(Math.round(p.q / 3))) : null);
-  const vipNarx = h('div.to-vip-narx', h('b', son(p.v || 0)), h('span', 'so‘m · 30 kun'));
+  const rejalar = h('div.to-rejalar', kartaM('m', '1 oy', p.m), p.q ? kartaM('q', '3 oy', p.q) : null);
+  const vipNarx = h('div.to-vip-narx', h('b', son(p.v || 0)), h('span', 'so‘m / oy'));
   const ctaMatn = h('span');
   const cta = h('button.to-cta', { type: 'button', onclick: () => ol() }, ctaMatn);
 
@@ -88,10 +88,8 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
       rejalar,
       vipNarx,
       cta,
-      h('div.to-ishonch', h('span', ikon('qulf', { o: 14 }), 'Payme'), h('span', ikon('tasdiq', { o: 14 }), 'Darhol ochiladi'), h('span', ikon('yangila', { o: 14 }), 'Avto-yechim yo‘q')),
-      boshqaYo && h('button.to-almash', { type: 'button', onclick: almashtir }, YO_NOM[y] + 'ga almashtirish (oyda 1 marta)'),
-      st.n?.talaba ? h('p.to-isbot', ikon('odamlar', { o: 16 }), h('b', son(st.n.talaba)), ' talaba Doyse bilan tayyorlanmoqda') : null,
-      h('a.to-hammasi', { href: '/tariflar' + (vip ? '?tarif=vip' : ''), onclick: () => d.close() }, 'Hamma tariflar →'),
+      h('div.to-ishonch', h('span', ikon('qulf', { o: 14 }), 'Payme · darhol ochiladi')),
+      boshqaYo && h('button.to-almash', { type: 'button', onclick: almashtir }, YO_NOM[y] + 'ga almashtirish'),
     ),
   );
   function chiz() {
@@ -103,10 +101,11 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     yoQator.hidden = vip;
     rejalar.hidden = vip;
     vipNarx.hidden = !vip;
-    sarlavha.textContent = boshqaYo ? 'Bu ' + YO_NOM[y] + ' bo‘limi' : vip ? 'VIP — hammasi ochiq' : 'Premium bilan oching';
-    ostSarlavha.textContent = boshqaYo ? 'Sizda Premium · ' + YO_NOM[S.yo] + '. VIP bilan ikkalasi.' : vip ? 'Sertifikat ham, fanlar ham' : YO_NOM[y] + ' · to‘liq';
+    sarlavha.textContent = boshqaYo ? 'Bu ' + YO_NOM[y] + ' bo‘limi' : vip ? 'VIP' : 'Premium';
+    ostSarlavha.textContent = boshqaYo ? 'VIP bilan ikkalasi ochiladi' : '';
+    ostSarlavha.hidden = !boshqaYo;
     royxat.replaceChildren(...OCHILADI[vip ? 'v' : y].map(([e, t]) => h('li', h('span.to-royxat__ikon', { 'aria-hidden': 'true' }, ikon(e, { o: 20 })), t)));
-    ctaMatn.textContent = vip ? 'VIP olish · ' + son(p.v || 0) + ' so‘m' : 'Premium olish · ' + son((k === 'q' ? p.q : p.m) || 0) + ' so‘m';
+    ctaMatn.textContent = 'Olish · ' + son((vip ? p.v : k === 'q' ? p.q : p.m) || 0) + ' so‘m';
   }
   async function almashtir() {
     const r = await api('sub.yo', { stok: S.stok, y });

@@ -495,3 +495,34 @@
   padding-left: 0;
   padding-right: 0;
 }
+
+/* Kam matn (Sultan: «nega matn ko'p»): 4 ta ikonka bir qatorda, ostida bitta so'z */
+.to-oyna .to-royxat,
+.to-oyna--c .to-royxat {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+.to-oyna .to-royxat li,
+.to-oyna--b .to-royxat li,
+.to-oyna--c .to-royxat li {
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-height: 0;
+  padding: 10px 2px;
+  text-align: center;
+  font: 700 12.5px/1.15 Inter, system-ui, sans-serif;
+}
+.to-oyna--c .to-royxat li {
+  padding: 4px 0;
+}
+.to-oyna--c .to-hero {
+  justify-items: stretch;
+}
+.to-oyna .to-sarlavha {
+  font-size: 30px;
+}
+.to-reja {
+  padding-bottom: 16px;
+}
