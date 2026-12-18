@@ -38,17 +38,11 @@ export default async function kabinet({ p = {}, query }) {
     console.error(e);
     ichi = xato('srv');
   }
-  const menyu = h(
-    'nav.coin-menyu.karta',
-    { 'aria-label': 'Profil bo‘limlari' },
-    ...KABINET.map(k =>
-      h('a.band', { href: kabUrl(k), class: k.id === b.id ? 'faol' : '', 'aria-current': k.id === b.id ? 'page' : null }, h('span.band__ik', ikon(k.ikon, { o: 20 })), h('span.band__nom', k.nom)),
-    ),
-  );
   return {
     title: nom,
     // P87: kabinet menyusi har bo'limda (Umumiy ham) yuqori-chapda; profil kartasi o'ng ustunga
-    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), h('div.coin-joy', menyu, h('div.coin-ichi', b.id ? null : await karta(), ichi))),
+    // 18.12 (Sultan karta 16): kompyuterda ham chap menyu yo'q — telefondagi bilan bir xil bitta sahifa
+    node: h('div.sahifa.kabinet', sarlavha({ yol, nom }), h('div.coin-ichi', b.id ? null : await karta(), ichi)),
   };
 }
 
@@ -161,7 +155,7 @@ const QISM = {
     if (vaz?.classList?.contains('ruyxat')) [...vaz.children].slice(3).forEach(x => x.remove());
     return h(
       'div',
-      h('section.blok.faqat-tel.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
+      h('section.blok.k-bolimlar', h('h2.h3', 'Profil bo‘limlari'), h('div.ruyxat', ...KABINET.slice(1).map(k => qator({ url: kabUrl(k), nom: k.nom, ikonka: k.ikon })), qator({ url: '/dars?k=guruhlar', nom: 'Guruhlarim', ikonka: 'odamlar' }), qator({ url: '/sertifikat/giper', nom: 'Tayyorlov dasturi', ikonka: 'kalendar' }))),
       h(
         'section.karta.blok.k-maqsad',
         h('h2.h3', 'Bugungi maqsad'),
