@@ -265,6 +265,8 @@ export async function pubStats(S, force = false) {
       q: P.q_on ? P.q_price : 0, // 18.12: sotuv sahifasi — mehmonga ham 3 oylik narxi
       trial: P.trial || 0,
       v: P.vip_price || 0,
+      vq: P.vip_q_price || 0, // 18.12: VIP 3 oylik / yillik
+      vy: P.vip_y_price || 0,
       vw: P.vip_was || 0,
     },
     exam: EXAM_RE.test(String(ex || '')) ? ex : '',

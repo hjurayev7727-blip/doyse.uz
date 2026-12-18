@@ -526,3 +526,21 @@
 .to-reja {
   padding-bottom: 16px;
 }
+
+/* 18.12: Premium va VIP bir xil — 3 ta muddat kartasi (1 oy / 3 oy / 1 yil) */
+.to-rejalar {
+  gap: 8px;
+}
+.to-oyna .to-reja {
+  padding: 20px 4px 14px;
+}
+.to-oyna .to-reja__narx {
+  font-size: 22px;
+}
+.to-oyna .to-reja__nom {
+  font-size: 14px;
+}
+.to-oyna .to-reja__nishon {
+  font-size: 10.5px;
+  padding: 2px 7px;
+}

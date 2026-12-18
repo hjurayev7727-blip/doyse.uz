@@ -38,9 +38,10 @@ export const PLAN_DEF = {
   stars_on: 1,
   manual_on: 1,
   // 16.11 (egasi): yillik tarif doimiy turmaydi — faqat aksiyada admin «Yillik tarif yoqilgan» = 1 qiladi
-  yr_price: 99000,
+  // 18.12 (Sultan): yillik — ikkinchi tanlov sifatida doim, «6 oy narxida» (6 × 14 900 ≈ 89 900); prodda plan.set bilan
+  yr_price: 89900,
   yr_days: 365,
-  yr_on: 0,
+  yr_on: 1,
   // 28.11 (egasi 18-poll): 3 oylik Premium — 49 900 so'm
   q_price: 49900,
   q_days: 90,
@@ -54,7 +55,19 @@ export const PLAN_DEF = {
   // Narx manbasi — ulush.mjs VIP (web.vip.buy ham shuni oladi); m6.vip.buy shu yerdan o'qiydi
   vip_price: VIP.narx,
   vip_days: VIP.kun,
+  // 18.12 (Sultan): VIP ham Premium kabi 1 oy / 3 oy / yillik; 3 oy 119 900 (−20%), yillik — 6 oy narxida
+  vip_q_price: 119900,
+  vip_q_days: 90,
+  vip_y_price: 299900,
+  vip_y_days: 365,
 };
+// VIP muddati bo'yicha narx va kun: k — 'm' | 'q' | 'y'
+export const vipNarx = (plan, k) =>
+  k === 'q'
+    ? { k, amount: plan.vip_q_price, days: plan.vip_q_days || 90 }
+    : k === 'y'
+      ? { k, amount: plan.vip_y_price, days: plan.vip_y_days || 365 }
+      : { k: 'm', amount: plan.vip_price || VIP.narx, days: plan.vip_days || VIP.kun };
 export const planOf = async S => ({ ...PLAN_DEF, ...(await S.get('plan', {})) });
 // Tariflar: 'm' — oylik, 'q' — 3 oylik, 'y' — yillik. Eski 's' (semestr: bot tugmalari, kv pl_*) — yillikka
 export const PLAN_KEYS = ['m', 'q', 'y'];
@@ -1631,6 +1644,8 @@ export const ADMIN_PREMIUM = {
       sale_until: int(x.sale_until, 0, 5e12, p.sale_until),
       was: int(x.was, 0, 10e6, p.was),
       vip_was: int(x.vip_was, 0, 10e6, p.vip_was),
+      vip_q_price: int(x.vip_q_price, 1000, 10e6, p.vip_q_price),
+      vip_y_price: int(x.vip_y_price, 1000, 10e6, p.vip_y_price),
     };
     await S.set('plan', np);
     return { ok: 1, plan: np };

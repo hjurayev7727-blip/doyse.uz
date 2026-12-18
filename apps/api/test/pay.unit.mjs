@@ -391,11 +391,11 @@ await orderCancel(mkS(), await orderGet(mkS(), r.id), 'x');
 // --- 8. grow: 9 900 taklifi va kechikkan chek ---
 const H = await user(8007, 'Taklifov Ali');
 await mkS().set('of_' + H.pk, { price: 9900, until: T + DAY, k: 'trial' });
-const plan = { ...(await planOf(mkS())), yr_on: 1 }; // 16.11: yillik standartda o'chiq (faqat aksiyada) — bu yerda aksiya holati sinaladi
-ok((await planOf(mkS())).yr_on === 0, 'yillik tarif standartda o‘chiq');
+const plan = { ...(await planOf(mkS())), yr_on: 1 }; // 18.12 (Sultan): yillik doim — 6 oy narxida
+ok((await planOf(mkS())).yr_on === 1 && (await planOf(mkS())).yr_price === 89900, 'yillik tarif doim, 89 900');
 r = await priceFor(mkS(), plan, H.pk, 'm');
 ok(r.price === 9900 && r.full === 19990, 'taklif narxi 9 900', r);
-ok((await priceFor(mkS(), plan, H.pk, 'y')).price === 99000, 'taklif faqat oylikka');
+ok((await priceFor(mkS(), plan, H.pk, 'y')).price === 89900, 'taklif faqat oylikka');
 T += DAY + 3600e3; // taklif 1 soat oldin tugadi
 r = await manualOrder(mkS(), H.w, 'chek', null, 'm');
 ok(r.amount === 9900, 'v14: kechikkan chek — ko‘rgan taklif narxi', r);
