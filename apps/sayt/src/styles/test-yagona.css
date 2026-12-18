@@ -502,3 +502,7 @@
 :root .ab-chip::after {
   content: ")";
 }
+/* (a) va (b) bir xil rangda — rasmiy imtihon varag'idek */
+:root .ab-chip--b {
+  color: #0f172a;
+}
