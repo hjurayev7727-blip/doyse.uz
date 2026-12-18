@@ -330,8 +330,8 @@ if (kerak('mashq'))
       await urin(w, y, async p => {
         await p.och(y);
         const boshla = p.locator('#main button:visible', { hasText: /^\s*Boshlash/ }).first();
-        if (!(await p.locator('.imt-savol').count()) && (await boshla.count())) await boshla.click();
-        if (!(await p.locator('.imt-savol').first().waitFor({ timeout: 20000 }).then(() => 1, () => 0))) return p.xato('mashq birinchi savolgacha boshlanmadi — ekranda: ' + (await p.evaluate(() => document.querySelector('#main')?.innerText.replace(/\s+/g, ' ').slice(0, 120))));
+        if (!(await p.locator('.imt-savol, .ix-s').count()) && (await boshla.count())) await boshla.click();
+        if (!(await p.locator('.imt-savol, .ix-s').first().waitFor({ timeout: 20000 }).then(() => 1, () => 0))) return p.xato('mashq birinchi savolgacha boshlanmadi — ekranda: ' + (await p.evaluate(() => document.querySelector('#main')?.innerText.replace(/\s+/g, ' ').slice(0, 120))));
         await p.tekshir();
         son.mashq++;
       });
