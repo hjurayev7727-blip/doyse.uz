@@ -270,7 +270,7 @@ function birgaKarta() {
     'section.karta.blok.k-birga',
     h('div.k-birga__bosh', maskot({ kay: 'quvonch', o: 72, sodda: true, bosqich: b, libos: (() => { try { return JSON.parse(localStorage.getItem('dy_pet') || '{}').libos; } catch { return null; } })() }), h('div', h('h2.h3', `${petIsm()} bilan birga`), h('p.kichik', `${b}-bosqich · ${BOSQICH[b - 1].nom}`), kel ? progress(xp - BOSQICH[b - 1].xp, kel.xp - BOSQICH[b - 1].xp, { nom: 'Keyingi bosqich' }) : h('p.kichik', 'Eng yuqori bosqich ✨'))),
     h('div.k-birga__sonlar', sat(vaqt, 'birga'), sat(st.kitob, 'kitob'), sat(st.taymer, 'taymer'), sat(kiyim, 'kiyim')),
-    yutuq.length ? h('div.k-birga__yutuq', ...yutuq.map(y => h('span.chip', y))) : h('p.kichik', 'Yutuqlar: kitob ber, taymer bilan o‘qi, sirli savollarga javob ber'),
+    yutuq.length ? h('div.k-birga__yutuq', ...yutuq.map(y => h('span.chip', y))) : h('p.kichik', 'Yutuqlar: kitob ber, taymer bilan o‘qi'),
   );
 }
 

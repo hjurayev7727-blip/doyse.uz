@@ -279,13 +279,15 @@ function startOch() {
 async function ishga() {
   // 17.12 (Sultan karta): faqat yorug' ko'rinish — sayt ham, mini app ham telefon/Telegram tungi rejimida qorong'i bo'lmaydi
   document.documentElement.dataset.tema = 'kun';
-  await tgBoshlash();
-  startOch();
+  // 18.12 (Sultan: «bot ochilishi sekin»): qobiq Telegram skriptini KUTMASDAN darhol chiziladi; skript parallel yuklanadi
+  const tgP = tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
   bayramYukla(); // Y1-Y2 (15.12): Yangi yil mavsumi — butun sayt va mini app
   harakatlar(asosiy);
   tekshiruvUrnat();
   yozuvBoshla();
+  await tgP;
+  startOch();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;
   jimKuzat(() => foydalanuvchi());

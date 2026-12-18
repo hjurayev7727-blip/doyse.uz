@@ -45,7 +45,9 @@ for (const f of ['doska.html', 'shtab.html', 'panel.html']) {
 if (existsSync(join(ESKI, '_headers'))) {
   // Yangi sayt (/ va /index.html ham) Telegram ichida telegram-web-app.js ni yuklaydi (core/tg.js) — CSP da telegram.org bo'lmasa mini appda Telegram kirishi ishlamaydi.
   const hd = readFileSync(join(ESKI, '_headers'), 'utf8').replace(/script-src 'self'(?! https:\/\/telegram\.org)/g, "script-src 'self' https://telegram.org");
-  writeFileSync(join(OUT, '_headers'), hd);
+  // 18.12 (bot sekin ochilishi): Vite /assets/ fayllari nomida hash bor — 1 yil immutable (ikkinchi ochilishdan kod tarmoqdan olinmaydi)
+  const assets = '\n/assets/*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n';
+  writeFileSync(join(OUT, '_headers'), hd + assets);
 }
 
 // Eski manzillar → yangi sahifalar (K11: 301). So'rov qatori (?room=, ?d=) Cloudflare tomonidan saqlanadi; SPA uni o'qiydi.

@@ -9,10 +9,10 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { fanlar } from '../core/malumot.js';
 import { oyinSonLimit } from '../core/tarif-son.js';
 import { bor } from '../core/router.js';
-import { sarlavha, kirishUrl, bosh, tugma, xabarnoma } from '../ui/komponent.js';
+import { sarlavha, bosh, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { MEXANIKA } from '../data/katalog.js';
-import { MEX, TALAB, TAYYOR } from '../oyin/mexanika.js';
+import { MEX, TALAB } from '../oyin/mexanika.js';
 import { oyinIchi, SAHNA_FON } from './doska-oyinjavob.js';
 
 const YOL = [{ nom: "O'yinlar", url: '/oyinlar' }];
@@ -65,128 +65,27 @@ export default async function oyin({ p, query }) {
   const aralashF = query.get('aralash') || '';
   if (aralashF && !setId) setId = [...MAV.keys()].find(k => k.startsWith(aralashF + '-') && MAV.get(k).tur.has('quiz')) || '';
   if (!setId) setId = [...MAV.keys()].find(k => k.startsWith('jh-')) || [...MAV.keys()][0] || '';
-  const node = sozlash({ MAV, fanN, zanjir, setId, gid, son, aralashF: aralashF && setId.startsWith(aralashF + '-') ? aralashF : '' });
-  // P81 (12.12): mavzu oynasidan yoki yakka o'yindan — zanjir quruvchisiz darhol boshlanadi
-  // 15.12: mehmon avval sahifani ko'radi — o'zi boshlanmaydi
-  if (query.get('go') === '1' && MAV.has(setId) && kirganmi()) {
-    node.classList.add('oy-sozlash--jim');
-    requestAnimationFrame(() => node.querySelector('.oy-boshlash .btn')?.click());
-    setTimeout(() => node.classList.remove('oy-sozlash--jim'), 2500);
+  const ar = aralashF && setId.startsWith(aralashF + '-') ? aralashF : '';
+  // 18.12 (Sultan karta: «O'yin tayyorlash» — olib tashlash): zanjir quruvchi sahifa yo'q — har qanday o'yin havolasi o'yinni
+  // DARHOL boshlaydi. Mavzu va savol soni O'yinlar sahifasida (/oyinlar/<o'yin>) tanlanadi; mehmon o'sha sahifaga qaytadi.
+  const ortga = '/oyinlar' + (mex(zanjir[0]) ? '/' + zanjir[0] : '');
+  const ildiz = h('div.sahifa.oy-sozlash', h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', "O'yin ochilmoqda…")));
+  if (!kirganmi()) {
+    queueMicrotask(() => bor(ortga, { almashtir: true }));
+    return { title: nom, node: ildiz };
   }
-  return { title: nom, node };
-}
-
-/* ---------- 1. Sozlash: mavzu + o'yinlar zanjiri ---------- */
-function sozlash({ MAV, fanN, zanjir, setId, gid, son = 0, aralashF = '' }) {
-  const asl = setId;
-  let fan = MAV.get(setId)?.fan || 'jh';
-  let tanlangan = [...zanjir];
-  const fanlarRoy = [...new Set([...MAV.values()].map(m => m.fan))];
-  const fanSel = h(
-    'select.kiritma#oy-fan',
-    {
-      onchange: e => {
-        fan = e.target.value;
-        mavzuChiz();
-      },
-    },
-    fanlarRoy.map(f => h('option', { value: f, selected: f === fan }, fanN.get(f) || f.toUpperCase())),
-  );
-  const mavSel = h('select.kiritma#oy-mavzu');
-  const mavzuChiz = () => {
-    const L = [...MAV.values()].filter(m => m.fan === fan);
-    mount(mavSel, L.map(m => h('option', { value: m.id, selected: m.id === setId }, m.nom)));
-    if (!L.some(m => m.id === setId)) setId = L[0]?.id || '';
-  };
-  mavSel.addEventListener('change', e => (setId = e.target.value));
-  mavzuChiz();
-
-  const zanjirQ = h('ol.oy-zanjir');
-  const panjara = h('div.oy-panjara');
-  const chiz = () => {
-    mount(
-      zanjirQ,
-      tanlangan.length
-        ? tanlangan.map((k, m) =>
-            h(
-              'li',
-              h('img', { src: mex(k)?.rasm, alt: '', width: 48, height: 48 }),
-              h('span', h('strong', mex(k)?.nom), h('small', TALAB[k][1] + ' savol')),
-              h('button.oy-olib', { type: 'button', 'aria-label': mex(k)?.nom + ' — olib tashlash', onclick: () => ((tanlangan = tanlangan.filter((_, x) => x !== m)), chiz()) }, ikon('yop', { o: 16 })),
-            ),
-          )
-        : h('li.oy-zanjir__bosh', "Pastdan o'yin qo'shing"),
-    );
-    mount(
-      panjara,
-      MEXANIKA.map(o =>
-        h(
-          'button.oy-karta',
-          {
-            type: 'button',
-            class: tanlangan.includes(o.id) ? 'tanlangan' : '',
-            'aria-pressed': tanlangan.includes(o.id) ? 'true' : 'false',
-            onclick: () => {
-              if (tanlangan.includes(o.id)) tanlangan = tanlangan.filter(x => x !== o.id);
-              else if (tanlangan.length < 5) tanlangan = [...tanlangan, o.id];
-              chiz();
-            },
-          },
-          h('img', { src: o.rasm, alt: '', loading: 'lazy', width: 320, height: 200 }),
-          h('span.oy-karta__matn', h('strong', o.nom), h('small', o.tavsif)),
-          tanlangan.includes(o.id) && h('span.oy-karta__belgi', String(tanlangan.indexOf(o.id) + 1)),
-        ),
-      ),
-    );
-  };
-  chiz();
-  const limit = h('p.kichik');
-  if (kirganmi()) api('web.play.home', { token: S.token }).then(r => {
-    if (r?.ok) limit.textContent = r.prem ? 'Premium: cheksiz o‘yin' : `Bugun ${r.left} / ${r.max} ta bepul o‘yin zanjiri qoldi`;
-  });
-  const xabar = h('div');
-  return h(
-    'div.sahifa.oy-sozlash',
-    sarlavha({ yol: YOL, nom: "O'yin tayyorlash", izoh: "Mavzuni tanlang, o'yinlarni zanjirga qo'shing va boshlang" }),
-    h(
-      'section.karta.oy-qadam',
-      h('h2.h3', '1. Mavzu'),
-      h('div.oy-ikki', h('label.maydon', h('span', 'Fan'), fanSel), h('label.maydon', h('span', 'Mavzu'), mavSel)),
-    ),
-    h(
-      'section.karta.oy-qadam',
-      h('div.oy-qadam__bosh', h('h2.h3', "2. O'yinlar zanjiri"), h('span.kichik', 'Ko‘pi bilan 5 ta')),
-      h(
-        'div.oy-tayyor',
-        h('span.kichik', 'Tayyor to‘plam:'),
-        Object.entries(TAYYOR).map(([n, L]) => tugma(n, { tur: 'oq', kichik: true, onclick: () => ((tanlangan = [...L]), chiz()) })),
-      ),
-      zanjirQ,
-      h(
-        'div.oy-boshlash',
-        limit,
-        tugma('Boshlash', {
-          ikonka: 'strelka',
-          onclick: async () => {
-            if (!tanlangan.length) return mount(xabar, xabarnoma("Kamida bitta o'yin tanlang.", 'xato'));
-            const ar = aralashF && setId === asl ? aralashF : '';
-            const qosh = (son ? '&n=' + son : '') + (ar ? '&aralash=' + ar : '') + (son || ar ? '&go=1' : '');
-            const manzil = `/oyin/${tanlangan[0]}?k=${tanlangan.join(',')}&set=${ar ? '' : setId}${qosh}`;
-            if (!kirganmi()) return bor(kirishUrl(manzil));
-            const r = await api('web.play', { token: S.token });
-            if (r?.err === 'limit') return mount(xabar, h('div.oy-limit', xabarnoma('Bugungi bepul o‘yinlar tugadi. Ertaga yana 3 ta, Premium bilan cheksiz.', 'xato'), tugma('Premium olish', { href: '/tariflar' })));
-            if (r?.err) return mount(xabar, xabarnoma(xatoMatni(r.err), 'xato'));
-            const m = ar ? { id: ar + '-aralash', fan: ar, t: 'aralash', nom: 'Aralash: ' + (fanN.get(ar) || ''), tur: new Set(['quiz']), aralash: true } : { ...MAV.get(setId), gid: setId === asl ? gid : '' };
-            history.replaceState(history.state, '', manzil);
-            const ildiz = document.querySelector('.oy-sozlash');
-            o_ynat(ildiz, { m, MAV, zanjir: tanlangan, son: son ? Object.fromEntries(tanlangan.map(k => [k, son])) : undefined });
-          },
-        }),
-      ),
-      xabar,
-    ),
-    h('section.oy-qadam', h('h2.h3', "Barcha o'yinlar"), panjara),
-  );
+  if (!ar && !MAV.has(setId)) setId = [...MAV.keys()].find(k => k.startsWith(setId.split('-')[0] + '-')) || [...MAV.keys()][0] || ''; // eski/noto'g'ri mavzu — o'sha fanning birinchisi
+  const toxta = (sar, matn, amal) => mount(ildiz, sarlavha({ yol: YOL, nom }), bosh({ ikonka: 'oyinlar', nom: sar, matn, amal }));
+  (async () => {
+    while (!ildiz.isConnected) await new Promise(r => setTimeout(r, 30));
+    const r = await api('web.play', { token: S.token });
+    if (r?.err === 'limit')
+      return toxta('Bugungi bepul o‘yinlar tugadi', 'Ertaga yana 3 ta, Premium bilan cheksiz.', h('div.imt-ball__amal', tugma('Premium olish', { href: '/tariflar' }), tugma("O'yinlar", { tur: 'oq', href: ortga })));
+    if (r?.err) return toxta("O'yin ochilmadi", xatoMatni(r.err), tugma('Qayta urinish', { onclick: () => bor(location.pathname + location.search, { qayta: true }) }));
+    const m = ar ? { id: ar + '-aralash', fan: ar, t: 'aralash', nom: 'Aralash: ' + (fanN.get(ar) || ''), tur: new Set(['quiz']), aralash: true } : { ...MAV.get(setId), gid };
+    o_ynat(ildiz, { m, MAV, zanjir, son: son ? Object.fromEntries(zanjir.map(k => [k, son])) : undefined, chiqish: ortga });
+  })();
+  return { title: nom, node: ildiz };
 }
 
 /* ---------- 2. Ma'lumot yuklash (eski load3 bilan bir xil) ---------- */
