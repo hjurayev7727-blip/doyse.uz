@@ -181,7 +181,7 @@ async function oyinSahifa(o) {
       sonChiplar.classList.toggle('oyp-surgich--ikki', ikki);
     });
     taklifChiz();
-    izoh.textContent = m?.val() ? (bor_ ? 'Bu mavzuda bazada ' + bor_ + ' ta savol.' : '') : 'Mavzu tanlanmasa — butun fandan aralash savollar' + (bor_ ? ' (bazada ' + bor_ + ' ta).' : '.');
+    izoh.textContent = m?.val() ? '' : 'Mavzu tanlanmasa — butun fandan aralash savollar.';
   };
   surgich.addEventListener('input', () => {
     let v = Number(surgich.value);
