@@ -8,6 +8,7 @@ import { sarlavha, blok, xato, kirishKerak, progress, tugma, bosh, bolimBosh } f
 import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import './sertifikat.css';
+import { imkonBolim, SERT_IMKON } from '../ui/imkon.js';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
 import { petKayfiyat } from '../ui/pet.js';
@@ -111,6 +112,7 @@ export default async function sertifikat({ p }) {
       !kirganmi() && kirishKerak('Natijalarni saqlash va testlarni ishlash'),
       ichi,
       qonunlar,
+      imkonBolim(SERT_IMKON), // 18.12 (Sultan): Fanlardagidek «Yana nimalar bor» — sertifikat bazasi bilan
     ),
   };
 }
