@@ -204,3 +204,6 @@
 .oyp-taklif--faol { background: #FFE58A; animation: oyp-silk 360ms ease; }
 @keyframes oyp-silk { 0%, 100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @media (prefers-reduced-motion: reduce) { .oyp-taklif--faol { animation: none; } }
+/* 18.12 Sultan: VIP = olmos */
+.oyp-belgi--vip b::before { content: '💎 '; font-size: 10px; }
+.oyp-taklif__btn--vip::before { content: '💎 '; }
