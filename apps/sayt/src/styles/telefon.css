@@ -536,6 +536,8 @@
 @keyframes tab-sakra { 0% { transform: translateY(0) scale(1) } 40% { transform: translateY(-5px) scale(1.18) } 100% { transform: none } }
 
 /* 17.12 (Sultan karta): katta sarlavha aylantirilganda tepaga — logo o'rniga kichik nom */
+/* 18.12 tuzatish: kompyuterda bu kichik nom kerak emas — uslubsiz holda «Kirish» yonida matn bo'lib chiqayotgan edi */
+@media (min-width: 1024px) { .yuqori__nom { display: none; } }
 @media (max-width: 1023px) {
   .yuqori__nom { position: absolute; left: 16px; top: 50%; max-width: 46%; transform: translateY(-30%); opacity: 0; font: 800 17px/1.2 var(--f-sarlavha); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: opacity 0.2s, transform 0.25s; }
   html.sarlavha-kichik .yuqori__nom { opacity: 1; transform: translateY(-50%); }
