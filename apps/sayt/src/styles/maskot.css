@@ -465,3 +465,7 @@
 .s-ism .kiritma { max-width: 260px; }
 .pet--menyu { z-index: 1001; }
 .duel-pet .maskot__svg { width: 54px; height: auto; }
+/* 18.12 (Sultan): pet matn ustida — shaffof oynadek, matn o'qiladi; bosilsa / ustiga kelinsa to'liq ko'rinadi */
+.pet .pet__ichi { transition: transform 0.25s, opacity 0.3s, filter 0.3s; }
+.pet--shaffof .pet__ichi { opacity: 0.28; filter: saturate(0.6) drop-shadow(0 0 1px rgb(255 255 255 / 0.9)); }
+.pet--shaffof:hover .pet__ichi, .pet--shaffof.pet--ushlandi .pet__ichi { opacity: 1; filter: none; }
