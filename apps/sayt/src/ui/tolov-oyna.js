@@ -36,12 +36,20 @@ const OCHILADI = {
     ['yulduz', 'Belgi'],
   ],
 };
-// Uslub varianti (Sultan tanlaguncha sinov uchun): a | b | c
-const USLUB = () => document.documentElement.dataset.tov || 'a';
 
 export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   if (!kirganmi()) return location.assign(kirishUrl(location.pathname + location.search));
   document.querySelector('dialog.to-oyna')?.remove();
+  const d = await tolovBlok({ yo, tarif });
+  d.addEventListener('click', e => e.target === d && d.close());
+  d.addEventListener('close', () => d.remove());
+  document.body.append(d);
+  d.showModal();
+  return d;
+}
+
+// 18.12: oyna ham, /tariflar sahifasi ham bir xil blok (Sultan: tariflar ham shu uslubda). sahifa — dialog emas, yopish tugmasisiz; mehmon «Olish» da kirishga
+export async function tolovBlok({ yo = joriyYo(), tarif = 'premium', sahifa = false } = {}) {
   const st = await statistika().catch(() => ({}));
   const p = st.p || {};
   // 18.12 (Sultan): Premium va VIP bir xil — 1 oy / 3 oy / yillik («6 oy narxida»). Narx: tarif × muddat
@@ -87,9 +95,9 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   const cta = h('button.to-cta', { type: 'button', onclick: () => ol() }, ctaMatn);
 
   const d = h(
-    'dialog.to-oyna.to-oyna--' + USLUB(),
+    (sahifa ? 'section.to-oyna.to-sahifa' : 'dialog.to-oyna') + '.to-oyna--a',
     { 'aria-label': 'Premium olish' },
-    h('button.to-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 18 })),
+    sahifa ? null : h('button.to-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 18 })),
     hero,
     h(
       'div.to-tana',
@@ -124,6 +132,7 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   }
   let band = false;
   async function ol() {
+    if (!kirganmi()) return location.assign(kirishUrl(location.pathname + location.search));
     if (band) return;
     band = true;
     cta.classList.add('to-yuklanmoqda');
@@ -134,10 +143,6 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     xabarnoma(r.err === 'slow' ? 'Biroz kutib, qayta urinib ko‘ring' : 'To‘lov ochilmadi, qayta urinib ko‘ring', 'xato');
   }
   chiz();
-  d.addEventListener('click', e => e.target === d && d.close());
-  d.addEventListener('close', () => d.remove());
-  document.body.append(d);
-  d.showModal();
   return d;
 }
 

@@ -544,3 +544,43 @@
   font-size: 10.5px;
   padding: 2px 7px;
 }
+
+/* 18.12: /tariflar sahifasi — oyna bilan bir xil blok, sahifa ichida */
+.to-sahifa-joy {
+  display: grid;
+  gap: 12px;
+  max-width: 480px;
+  margin: 12px auto 32px;
+  padding: 0 14px;
+}
+.to-oyna.to-sahifa {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  max-height: none;
+  border-radius: 28px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+  border: 1px solid #eef0f3;
+}
+.to-faol,
+.to-sinov {
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font: 700 14px/1 Inter, system-ui, sans-serif;
+  color: var(--matn, #0f172a);
+}
+.to-faol {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #fff5d6;
+}
+.to-sinov {
+  padding: 12px 20px;
+  border: 1.5px solid #e2e5ea;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
