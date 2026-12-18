@@ -301,3 +301,197 @@
     animation: none;
   }
 }
+
+/* ===== Sayt uslubidagi variantlar (Sultan tanlaydi): a — oq+sariq, b — to'q panel, c — minimal ===== */
+.to-ishonch span,
+.to-isbot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.to-isbot {
+  justify-content: center;
+}
+.to-royxat__ikon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+.to-oyna--a .to-cta,
+.to-oyna--b .to-cta,
+.to-oyna--c .to-cta {
+  border-radius: 999px;
+  min-height: 56px;
+  animation: none;
+  box-shadow: 0 6px 18px rgba(255, 200, 0, 0.35);
+  font: 800 17px/1 Montserrat, Inter, system-ui, sans-serif;
+}
+.to-oyna--a .to-tablar,
+.to-oyna--b .to-tablar,
+.to-oyna--c .to-tablar {
+  border-radius: 999px;
+}
+.to-oyna--a .to-tab,
+.to-oyna--b .to-tab,
+.to-oyna--c .to-tab {
+  border-radius: 999px;
+  min-height: 42px;
+  font-size: 15px;
+}
+.to-oyna--a .to-tab[aria-pressed='true'],
+.to-oyna--b .to-tab[aria-pressed='true'],
+.to-oyna--c .to-tab[aria-pressed='true'] {
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+.to-oyna--a .to-yo[aria-pressed='true'],
+.to-oyna--a .to-reja[aria-pressed='true'],
+.to-oyna--b .to-yo[aria-pressed='true'],
+.to-oyna--b .to-reja[aria-pressed='true'],
+.to-oyna--c .to-yo[aria-pressed='true'],
+.to-oyna--c .to-reja[aria-pressed='true'] {
+  border-color: var(--to-sariq);
+  background: #fff5d6;
+  transform: none;
+}
+.to-oyna--a .to-yo,
+.to-oyna--a .to-reja,
+.to-oyna--b .to-yo,
+.to-oyna--b .to-reja,
+.to-oyna--c .to-yo,
+.to-oyna--c .to-reja {
+  border-radius: 16px;
+  border-width: 1.5px;
+  border-color: #e2e5ea;
+}
+.to-oyna--a .to-hero::before,
+.to-oyna--b .to-hero::before,
+.to-oyna--c .to-hero::before {
+  display: none;
+}
+.to-oyna--a .to-yop,
+.to-oyna--c .to-yop {
+  background: #f1f3f6;
+  color: var(--to-kok);
+}
+
+/* A — oq + och sariq tasma */
+.to-oyna--a .to-hero {
+  background: #fff5d6;
+  color: var(--to-kok);
+  padding: 24px 18px 18px;
+}
+.to-oyna--a .to-hero__belgi {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(255, 200, 0, 0.4);
+}
+.to-oyna--a .to-sarlavha {
+  color: var(--to-kok);
+  font-size: 24px;
+}
+.to-oyna--a .to-ost {
+  color: #475569;
+}
+.to-oyna--a .to-royxat li {
+  background: #fff;
+  border: 1px solid #f0e2b0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+.to-oyna--a .to-royxat__ikon {
+  background: var(--to-sariq);
+  color: var(--to-kok);
+}
+
+/* B — saytning to'q banneri kabi ixcham panel */
+.to-oyna--b .to-hero {
+  background: #1a1712;
+  justify-items: start;
+  text-align: left;
+  padding: 20px 18px 16px;
+}
+.to-oyna--b .to-hero__belgi {
+  width: 44px;
+  height: 44px;
+  margin: 0 0 6px;
+  border-radius: 12px;
+  box-shadow: none;
+}
+.to-oyna--b .to-hero__belgi svg {
+  width: 24px;
+  height: 24px;
+}
+.to-oyna--b .to-sarlavha {
+  font-size: 23px;
+}
+.to-oyna--b .to-ost {
+  color: rgba(255, 255, 255, 0.7);
+}
+.to-oyna--b .to-royxat li {
+  min-height: 44px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 0;
+  font-size: 13.5px;
+}
+.to-oyna--b .to-royxat__ikon {
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  color: var(--to-sariq);
+}
+
+/* C — minimal: oq, chap tomonda, ro'yxat ustun */
+.to-oyna--c .to-hero {
+  background: #fff;
+  color: var(--to-kok);
+  justify-items: start;
+  text-align: left;
+  padding: 24px 20px 4px;
+}
+.to-oyna--c .to-hero__belgi {
+  width: 40px;
+  height: 40px;
+  margin: 0 0 8px;
+  border-radius: 12px;
+  box-shadow: none;
+}
+.to-oyna--c .to-hero__belgi svg {
+  width: 22px;
+  height: 22px;
+}
+.to-oyna--c .to-sarlavha {
+  color: var(--to-kok);
+  font-size: 28px;
+}
+.to-oyna--c .to-ost {
+  color: #64748b;
+}
+.to-oyna--c .to-royxat {
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-top: 10px;
+}
+.to-oyna--c .to-royxat li {
+  min-height: 40px;
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+.to-oyna--c .to-royxat__ikon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff5d6;
+  color: #b38600;
+}
+.to-oyna--c .to-tana {
+  border-top: 1px solid #eef0f3;
+  margin: 6px 20px 0;
+  padding-left: 0;
+  padding-right: 0;
+}

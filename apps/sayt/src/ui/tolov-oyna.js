@@ -9,32 +9,35 @@ import { api } from '../core/api.js';
 import { statistika } from '../core/malumot.js';
 import { tolovgaOt } from '../core/tolov.js';
 import { kirishUrl, xabarnoma } from './komponent.js';
+import { ikon } from './ikon.js';
 
 export const YO_NOM = { s: 'Milliy sertifikat', f: 'Fanlar' };
 // Joriy sahifadan yo'nalish: sertifikat bo'limi — 's', qolgani — 'f'
 export const joriyYo = (yol = location.pathname) => (/^\/(sertifikat|kitob)/.test(yol) ? 's' : 'f');
 
-// Nima ochiladi: [emoji, matn]
+// Nima ochiladi: [saytning chiziqli ikonkasi, matn] — emoji emas (sayt uslubi)
 const OCHILADI = {
   s: [
-    ['📘', '28 variant + GIPER'],
-    ['📝', 'Barcha konspektlar'],
-    ['🎥', 'Video darslar'],
-    ['🤖', 'AI ustoz · kuniga 20'],
+    ['kitob', '28 variant + GIPER'],
+    ['maqola', 'Barcha konspektlar'],
+    ['video', 'Video darslar'],
+    ['ai', 'AI ustoz · kuniga 20'],
   ],
   f: [
-    ['♾️', 'Cheksiz test'],
-    ['🔁', 'Xatolar jildi'],
-    ['⚔️', 'Duel va imtihon rejimi'],
-    ['🤖', 'AI ustoz · kuniga 20'],
+    ['vazifa', 'Cheksiz test'],
+    ['xato', 'Xatolar jildi'],
+    ['kubok', 'Duel va imtihon'],
+    ['ai', 'AI ustoz · kuniga 20'],
   ],
   v: [
-    ['🎓', 'Sertifikat + Fanlar'],
-    ['🤖', 'AI ustoz cheksiz'],
-    ['🎯', 'AI shaxsiy reja'],
-    ['💎', 'VIP belgisi'],
+    ['sertifikat', 'Sertifikat + Fanlar'],
+    ['ai', 'AI ustoz cheksiz'],
+    ['kalendar', 'AI shaxsiy reja'],
+    ['yulduz', 'VIP belgisi'],
   ],
 };
+// Uslub varianti (Sultan tanlaguncha sinov uchun): a | b | c
+const USLUB = () => document.documentElement.dataset.tov || 'a';
 
 export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   if (!kirganmi()) return location.assign(kirishUrl(location.pathname + location.search));
@@ -52,12 +55,12 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   const sarlavha = h('strong.to-sarlavha');
   const ostSarlavha = h('span.to-ost');
   const royxat = h('ul.to-royxat');
-  const hero = h('div.to-hero', h('div.to-hero__belgi', { 'aria-hidden': 'true' }, '🔓'), sarlavha, ostSarlavha, royxat);
+  const hero = h('div.to-hero', h('div.to-hero__belgi', { 'aria-hidden': 'true' }, ikon('qulf', { o: 34 })), sarlavha, ostSarlavha, royxat);
 
   // --- tanlovlar ---
-  const tabP = h('button.to-tab', { type: 'button', onclick: () => ((vip = false), chiz()) }, '👑 Premium');
-  const tabV = h('button.to-tab.to-tab--vip', { type: 'button', onclick: () => ((vip = true), chiz()) }, '💎 VIP');
-  const yoTugma = v => h('button.to-yo', { type: 'button', 'data-y': v, onclick: () => ((y = v), chiz()) }, h('span.to-yo__e', { 'aria-hidden': 'true' }, v === 's' ? '🎓' : '📚'), h('b', YO_NOM[v]));
+  const tabP = h('button.to-tab', { type: 'button', onclick: () => ((vip = false), chiz()) }, 'Premium');
+  const tabV = h('button.to-tab.to-tab--vip', { type: 'button', onclick: () => ((vip = true), chiz()) }, 'VIP');
+  const yoTugma = v => h('button.to-yo', { type: 'button', 'data-y': v, onclick: () => ((y = v), chiz()) }, h('span.to-yo__e', { 'aria-hidden': 'true' }, ikon(v === 's' ? 'sertifikat' : 'fanlar', { o: 26 })), h('b', YO_NOM[v]));
   const yoQator = h('div.to-yolar', yoTugma('s'), yoTugma('f'));
   const kartaM = (kod, nom, narx, kun) =>
     h(
@@ -74,9 +77,9 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
   const cta = h('button.to-cta', { type: 'button', onclick: () => ol() }, ctaMatn);
 
   const d = h(
-    'dialog.to-oyna',
+    'dialog.to-oyna.to-oyna--' + USLUB(),
     { 'aria-label': 'Premium olish' },
-    h('button.to-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, '✕'),
+    h('button.to-yop', { type: 'button', 'aria-label': 'Yopish', onclick: () => d.close() }, ikon('yop', { o: 18 })),
     hero,
     h(
       'div.to-tana',
@@ -85,9 +88,9 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
       rejalar,
       vipNarx,
       cta,
-      h('div.to-ishonch', h('span', '🔒 Payme'), h('span', '⚡ Darhol ochiladi'), h('span', '↺ Avto-yechim yo‘q')),
+      h('div.to-ishonch', h('span', ikon('qulf', { o: 14 }), 'Payme'), h('span', ikon('tasdiq', { o: 14 }), 'Darhol ochiladi'), h('span', ikon('yangila', { o: 14 }), 'Avto-yechim yo‘q')),
       boshqaYo && h('button.to-almash', { type: 'button', onclick: almashtir }, YO_NOM[y] + 'ga almashtirish (oyda 1 marta)'),
-      st.n?.talaba ? h('p.to-isbot', '👥 ', h('b', son(st.n.talaba)), ' talaba Doyse bilan tayyorlanmoqda') : null,
+      st.n?.talaba ? h('p.to-isbot', ikon('odamlar', { o: 16 }), h('b', son(st.n.talaba)), ' talaba Doyse bilan tayyorlanmoqda') : null,
       h('a.to-hammasi', { href: '/tariflar' + (vip ? '?tarif=vip' : ''), onclick: () => d.close() }, 'Hamma tariflar →'),
     ),
   );
@@ -102,8 +105,8 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     vipNarx.hidden = !vip;
     sarlavha.textContent = boshqaYo ? 'Bu ' + YO_NOM[y] + ' bo‘limi' : vip ? 'VIP — hammasi ochiq' : 'Premium bilan oching';
     ostSarlavha.textContent = boshqaYo ? 'Sizda Premium · ' + YO_NOM[S.yo] + '. VIP bilan ikkalasi.' : vip ? 'Sertifikat ham, fanlar ham' : YO_NOM[y] + ' · to‘liq';
-    royxat.replaceChildren(...OCHILADI[vip ? 'v' : y].map(([e, t]) => h('li', h('span', { 'aria-hidden': 'true' }, e), t)));
-    ctaMatn.textContent = vip ? '💎 VIP olish · ' + son(p.v || 0) + ' so‘m' : '👑 Premium olish · ' + son((k === 'q' ? p.q : p.m) || 0) + ' so‘m';
+    royxat.replaceChildren(...OCHILADI[vip ? 'v' : y].map(([e, t]) => h('li', h('span.to-royxat__ikon', { 'aria-hidden': 'true' }, ikon(e, { o: 20 })), t)));
+    ctaMatn.textContent = vip ? 'VIP olish · ' + son(p.v || 0) + ' so‘m' : 'Premium olish · ' + son((k === 'q' ? p.q : p.m) || 0) + ' so‘m';
   }
   async function almashtir() {
     const r = await api('sub.yo', { stok: S.stok, y });
