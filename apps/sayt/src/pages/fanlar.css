@@ -66,15 +66,28 @@ a.fr:hover .fr__rasm img { transform: scale(1.06); }
 .fr__chiziq { display: block; margin-top: auto !important; height: 5px; margin: 0 14px 14px; border-radius: 99px; background: rgb(15 23 42 / 0.08); overflow: hidden; }
 .fr__chiziq i { display: block; height: 100%; border-radius: inherit; background: #ffc800; }
 
-/* --- Mashqlar --- */
+/* --- Mashqlar va imkoniyatlar --- */
 .fm { display: grid; gap: 14px; }
 .fm__tor { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .fm__k { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 20px; display: flex; align-items: flex-end; padding: 14px; color: #fff; text-decoration: none; background: #0f172a; transition: transform 0.25s cubic-bezier(0.3, 1.4, 0.5, 1); }
+.fm__k--keng { grid-column: span 2; aspect-ratio: auto; min-height: 100%; }
 .fm__k:hover { transform: translateY(-4px) rotate(-0.6deg); }
 .fm__k:active { transform: scale(0.97); }
-.fm__k img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.fm__k::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 45%, rgb(15 23 42 / 0.88)); }
+.fm__k img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+.fm__k:hover img { transform: scale(1.06); }
+.fm__k::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 40%, rgb(15 23 42 / 0.9)); }
+.fm__mt { display: grid; gap: 4px; }
 .fm__k strong { font: 800 17px/1.2 var(--f-sarlavha); }
+.fm__k--keng strong { font-size: 24px; }
+.fm__k small { font-size: 13px; color: rgb(255 255 255 / 0.8); max-width: 32ch; }
+.fm__k--ai::after { background: radial-gradient(circle at 78% 40%, rgb(255 200 0 / 0.35), transparent 55%), radial-gradient(circle at 10% 110%, rgb(214 40 58 / 0.35), transparent 50%); }
+.fm__ai { position: absolute; right: 9%; top: 50%; translate: 0 -55%; display: grid; place-items: center; width: 108px; height: 108px; border-radius: 32px; background: #ffc800; color: #0f172a; box-shadow: 0 0 40px rgb(255 200 0 / 0.55); animation: fm-ai 3s ease-in-out infinite; }
+@keyframes fm-ai { 50% { transform: rotate(6deg) scale(1.06); } }
+.fm__ai i { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff; animation: ih-yulduz 2.6s ease-in-out infinite; }
+.fm__ai i:nth-of-type(1) { left: -26px; top: 8px; }
+.fm__ai i:nth-of-type(2) { right: -20px; bottom: -6px; background: #d6283a; animation-delay: 0.8s; }
+.fm__ai i:nth-of-type(3) { right: 12px; top: -22px; width: 6px; height: 6px; animation-delay: 1.5s; }
+@keyframes ih-yulduz { 40% { opacity: 0.9; transform: scale(1); } 0%, 100% { opacity: 0; transform: scale(0.2); } }
 
 @media (max-width: 1023px) {
   .fanlar-v { gap: 22px; }
@@ -84,6 +97,11 @@ a.fr:hover .fr__rasm img { transform: scale(1.06); }
   .fr { scroll-snap-align: start; }
   .fk__nom { font-size: 21px; }
   .fm__tor { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .fm__k--keng { aspect-ratio: 2 / 1; min-height: 0; }
+  .fm__k--keng strong { font-size: 21px; }
+  .fm__ai { width: 76px; height: 76px; border-radius: 24px; right: 7%; }
+  .fm__ai svg { width: 38px; height: 38px; }
+  .fm__k--ai small { max-width: 60%; }
   .fp__mt small { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .fp::before { animation: none; } .fb, .fr, .fm__k, .fb__rasm, .fr__rasm img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .fp::before, .fm__ai, .fm__ai i { animation: none; } .fb, .fr, .fm__k, .fb__rasm, .fr__rasm img { transition: none; } }

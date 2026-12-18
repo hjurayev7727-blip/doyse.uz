@@ -56,12 +56,26 @@ function fanRasmKarta(f) {
   );
 }
 
+// 18.12 (Sultan: «faqat shu fishka bormi, boshqa afzalliklarimizni ham qo'sh») — saytda bor imkoniyatlar, rasmli plitkalar
 const MASHQ = [
-  { url: '/kazus', nom: 'Kazuslar', rasm: 'kazus' },
-  { url: '/kartochka', nom: 'Kartochkalar', rasm: 'kartochka' },
-  { url: '/mashq/blits', nom: 'Blits', rasm: 'diagnostika' },
-  { url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', rasm: 'aqlli' },
+  { url: '/chat/ai', nom: 'AI ustoz', ai: true, keng: true },
+  { url: '/kazus', nom: 'Kazuslar', rasm: 'mashq/kazus' },
+  { url: '/kartochka', nom: 'Kartochkalar', rasm: 'mashq/kartochka' },
+  { url: '/oyinlar', nom: 'O‘yinlar', rasm: 'oyin/quiz', keng: true },
+  { url: '/mashq/blits', nom: 'Blits', rasm: 'oyin/race' },
+  { url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', rasm: 'mashq/aqlli' },
+  { url: '/duel', nom: 'Duel', rasm: 'muqova/b-duel' },
+  { url: '/musobaqa', nom: 'Haftalik musobaqa', rasm: 'oyin/gold' },
+  { url: '/mashq/diagnostika', nom: 'Diagnostika', rasm: 'mashq/diagnostika' },
+  { url: '/studiya', nom: 'Studio', rasm: 'muqova/b-seminar' },
 ];
+const imkon = m =>
+  h(
+    'a.fm__k',
+    { href: m.url, class: (m.keng ? 'fm__k--keng ' : '') + (m.ai ? 'fm__k--ai' : '') },
+    m.rasm ? h('img', { src: '/rasm/' + m.rasm + '.webp', alt: '', loading: 'lazy', decoding: 'async' }) : h('span.fm__ai', { 'aria-hidden': 'true' }, ikon('uchqun', { o: 54 }), h('i'), h('i'), h('i')),
+    h('span.fm__mt', h('strong', m.nom)),
+  );
 
 export default async function fanlarSahifa() {
   const r = await fanlar();
@@ -96,8 +110,8 @@ export default async function fanlarSahifa() {
           h('span.fp__tugma', 'Ochish'),
         ),
       ...kurslar,
-      // 16.12 (Sultan): fan mashqlari; 18.12: rasmli 2×2 plitkalar, matnsiz
-      h('section.fm', { 'aria-labelledby': 'mashqlar' }, sekSarlavha('Mashqlar', { id: 'mashqlar' }), h('div.fm__tor', ...MASHQ.map(m => h('a.fm__k', { href: m.url }, h('img', { src: '/rasm/mashq/' + m.rasm + '.webp', alt: '', loading: 'lazy', decoding: 'async' }), h('strong', m.nom))))),
+      // 16.12 (Sultan): fan mashqlari; 18.12: rasmli plitkalar + boshqa imkoniyatlar (AI ustoz, o'yinlar, duel, musobaqa…)
+      h('section.fm', { 'aria-labelledby': 'imkon' }, sekSarlavha('Yana nimalar bor', { id: 'imkon' }), h('div.fm__tor', ...MASHQ.map(imkon))),
     ),
   };
 }
