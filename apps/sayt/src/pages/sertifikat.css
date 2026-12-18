@@ -1233,3 +1233,28 @@ button.qator.qonun--yoq { width: 100%; text-align: left; font: inherit; color: i
   color: #94a3b8;
   display: grid;
 }
+
+/* 18.12 (Sultan): O'qish — Test tugmasi bilan bir xil katta, to'q ko'k; izohsiz */
+.qs-test--oq {
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 6px 0 #000;
+}
+.qs-test--oq .qs-test__ik {
+  background: #ffc800;
+  color: #0f172a;
+}
+.qs-test--oq:active {
+  box-shadow: 0 2px 0 #000;
+}
+.qs-test--qulf {
+  background: #334155;
+  box-shadow: 0 6px 0 #1e293b;
+}
+.qs-test__teg {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffc800;
+  color: #0f172a;
+  font: 800 13px/1 var(--f-sarlavha);
+}

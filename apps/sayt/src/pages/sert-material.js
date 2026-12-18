@@ -197,8 +197,11 @@ async function qonun(id) {
       : h('button.qs-test.qs-test--yoq', { type: 'button', onclick: ev => ((ev.currentTarget.disabled = true), (ev.currentTarget.textContent = 'Tayyor bo‘lganda xabar beramiz ✓'), localStorage.setItem('dy_qx_' + q.id, '1')) }, 'Tayyor bo‘lganda xabar bering'),
     // 18.12 (Sultan): tepadagi «O'yin» plitkasi olindi (o'yinlar pastda bor); O'qish — faqat Premium va VIP, boshqalarga qulf
     h(
-      'div.qs-plitka.qs-plitka--bir',
-      h('a.qs-pl', { href: oqUrl, class: ochiq('s') ? '' : 'qs-pl--qulf' }, ikon(ochiq('s') ? 'maqola' : 'qulf', { o: 26 }), h('strong', 'O‘qish'), h('small', ochiq('s') ? 'To‘liq matn' : 'Premium va VIP uchun')),
+      'a.qs-test.qs-test--oq',
+      { href: oqUrl, class: ochiq('s') ? '' : 'qs-test--qulf' },
+      h('span.qs-test__ik', ikon(ochiq('s') ? 'maqola' : 'qulf', { o: 30 })),
+      h('span', h('strong', 'O‘qish')),
+      ochiq('s') ? ikon('strelka', { o: 24 }) : h('span.qs-test__teg', 'Premium'),
     ),
   );
 
