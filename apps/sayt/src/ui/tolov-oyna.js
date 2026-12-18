@@ -71,11 +71,12 @@ export async function tolovOyna({ yo = joriyYo(), tarif = 'premium' } = {}) {
     if (!bor.includes(k)) k = bor.at(-1) || 'm';
     rejalar.replaceChildren(
       ...bor.map(kod => {
-        const tej = kod === 'q' && narx('m') ? Math.round((1 - narx('q') / (narx('m') * 3)) * 100) : 0;
+        const oy = { m: 1, q: 3, y: 12 }[kod];
+        const tej = kod !== 'm' && narx('m') ? Math.round((1 - narx(kod) / (narx('m') * oy)) * 100) : 0; // Sultan (6-karta): yillikda ham foiz (−50%)
         return h(
           'button.to-reja',
           { type: 'button', 'data-k': kod, 'aria-pressed': String(kod === k), onclick: () => ((k = kod), chiz()) },
-          kod === 'y' ? h('i.to-reja__nishon', '6 oy narxida') : tej > 0 ? h('i.to-reja__nishon', '−' + tej + '%') : null,
+          tej > 0 ? h('i.to-reja__nishon', '−' + tej + '%') : null,
           h('span.to-reja__nom', NOM[kod]),
           h('b.to-reja__narx', son(narx(kod))),
         );
