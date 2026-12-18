@@ -43,7 +43,7 @@ function oyinKarta(o) {
 }
 
 
-const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', kartochka: '/kartochka', duel: '/duel', kazus: '/kazus', musobaqa: '/chempionat', chempionat: '/chempionat' };
+const NATIV = { blits: '/mashq/blits', aqlli: '/mashq/aqlli', diagnostika: '/mashq/diagnostika', kun: '/mashq/bugun', imtihon: '/imtihon/fan', duel: '/duel', kazus: '/kazus', musobaqa: '/chempionat', chempionat: '/chempionat' };
 
 export default async function oyinlar({ p = {} }) {
   if (p.id) return oyinXizmat(p.id);
@@ -71,6 +71,8 @@ export default async function oyinlar({ p = {} }) {
 }
 
 function oyinXizmat(id) {
+  // 18.12: Kartochkalar olib tashlandi — eski havola O'yinlar ro'yxatiga
+  if (id === 'kartochka') return (borSahifa('/oyinlar', { almashtir: true }), { title: "O'yinlar", node: h('div') });
   const o = [...MEXANIKA, ...MASHQLAR].find(x => x.id === id);
   if (!o) return import('./topilmadi.js').then(m => m.default());
   if (MEXANIKA.some(x => x.id === id)) return oyinSahifa(o);

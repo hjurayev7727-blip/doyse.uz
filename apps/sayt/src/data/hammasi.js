@@ -21,7 +21,6 @@ export const KATALOG = [
       ['Blits', '/oyinlar/blits', 'olov'],
       ['Xatolar ustida ishlash', '/oyinlar/aqlli', 'ai'],
       ['Kazuslar', '/oyinlar/kazus', 'tarozi'],
-      ['Kartochkalar', '/oyinlar/kartochka', 'fanlar'],
     ],
   },
   {
