@@ -197,83 +197,7 @@ export async function tugilganQoy(md) {
 }
 export const tugilganOl = () => ol('dy_pet_tk', '');
 
-// ---------- 10. 3 tez bosish — bitta yashirin savol (to'g'ri = 1 coin) ----------
-let bosishlar = [];
-let savolOchiq = false;
-/** pet.js tegish() boshida chaqiradi; true — savol ochildi (oddiy reaksiya bo'lmaydi) */
-export function tezBosish() {
-  const t = Date.now();
-  bosishlar = [...bosishlar.filter(x => t - x < 900), t];
-  if (bosishlar.length < 3 || savolOchiq) return false;
-  bosishlar = [];
-  if (t - Number(ol('dy_pet_sv', 0)) < 45_000) return false; // ketma-ket savol emas — tez-tez bosilsa oddiy reaksiya
-  yoz('dy_pet_sv', String(t));
-  yashirinSavol();
-  return true;
-}
-async function yashirinSavol() {
-  if (!kirganmi()) return petGap('Menda sen uchun sirli savol bor — avval kir 🔐', { tugma: { matn: 'Kirish', url: '/kirish' } });
-  savolOchiq = true;
-  P.chiz('oylayapti');
-  const fan = { jh1: 'jh', dhn1: 'dhn', fh1: 'fh', kh: 'kh', mah1: 'mah' }[S.joriyFan] || S.joriyFan;
-  const r = await api('pet.savol', { stok: S.stok, fan });
-  if (!r.ok) {
-    savolOchiq = false;
-    P.chiz(P.asos());
-    return petGap('Hozir savol topolmadim, keyinroq 🙈');
-  }
-  petOvoz('Sirli savol!', 'oylayapti');
-  const izoh = h('p.pet-savol__izoh');
-  const tugmalar = h(
-    'div.pet-savol__javoblar',
-    ...r.o.map((o, i) =>
-      h(
-        'button.pet-savol__j',
-        {
-          type: 'button',
-          onclick: async e => {
-            const btn = e.currentTarget;
-            for (const b of tugmalar.children) b.disabled = true;
-            const j = await api('pet.javob', { stok: S.stok, id: r.id, j: i });
-            const to = j.togri;
-            btn.classList.add(to ? 'pet-savol__j--togri' : 'pet-savol__j--xato');
-            if (!to && Number.isInteger(j.c)) tugmalar.children[j.c]?.classList.add('pet-savol__j--togri');
-            izoh.textContent = (to ? (j.coin ? `To‘g‘ri! +${j.coin} coin 🪙 ` : 'To‘g‘ri! ') : 'Afsus, noto‘g‘ri. ') + (j.e || '');
-            if (to) {
-              statQosh('savol');
-              P.salto();
-              P.chiz('quvonch');
-              if (j.coin) S.tanga = (S.tanga || 0) + j.coin;
-            } else P.chiz('xafa');
-            petOvoz(to ? 'Yay, to‘g‘ri!' : 'Voy-voy', to ? 'quvonch' : 'xafa');
-            setTimeout(() => P.chiz(P.asos()), 2600);
-          },
-        },
-        o,
-      ),
-    ),
-  );
-  const yop = () => {
-    savolOchiq = false;
-    oyna.classList.remove('pet-javon--ochiq');
-    setTimeout(() => oyna.remove(), 250);
-    P.chiz(P.asos());
-  };
-  const oyna = h(
-    'div.pet-javon.pet-savol',
-    { onclick: e => e.target === oyna && yop() },
-    h(
-      'div.pet-javon__ichi',
-      h('div.pet-javon__bosh', h('h3', '🔐 Doysechaning sirli savoli'), h('button.pet-javon__yop', { type: 'button', onclick: yop, 'aria-label': 'Yopish' }, '✕')),
-      h('p.kichik', r.mavzu || '', r.coin ? ` · to‘g‘ri javob = ${r.coin} coin` : ' · bugungi coinlar olingan'),
-      h('p.pet-savol__q', r.q),
-      tugmalar,
-      izoh,
-    ),
-  );
-  document.body.append(oyna);
-  requestAnimationFrame(() => oyna.classList.add('pet-javon--ochiq'));
-}
+// 10. (18.12 Sultan: «Doysecha bunaqa test bermasin») 3 tez bosishdagi sirli savol olib tashlandi — oddiy reaksiya bo'ladi.
 
 // ---------- 9. 25 daqiqalik diqqat taymeri (Forest kabi) ----------
 let taymer = null; // { tugash, t, yashirinT }
@@ -334,8 +258,7 @@ async function taymerTugat() {
 // ---------- 11. Bir martalik tanishtiruv (3 qadam) ----------
 const TANISH = [
   ['Salom! Men Doysecha. Birga o‘qiymiz! 📚', 'quvonch'],
-  ['Bossang — gaplashaman, sudrasang — joyimni o‘zgartiraman, bosib tursang — menyu ochiladi 👆', 'salom'],
-  ['3 marta tez bossang — sirli savol beraman. To‘g‘ri javob — coin 🪙', 'kuladi'],
+  ['Meni bos — gaplashaman. Sur — ko‘chaman. Uzoq bos — menyu: test, AI ustoz, taymer, kiyim, ovqat 👆', 'salom'],
 ];
 function tanishtir() {
   if (ol('dy_pet_tanish')) return false;

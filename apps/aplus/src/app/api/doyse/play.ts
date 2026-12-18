@@ -49,7 +49,9 @@ export async function playAction(a: AplusAction, b: Body, uid: string, premium: 
       const slug = typeof b.slug === "string" && SLUG.test(b.slug) ? b.slug : null; if (!slug) return { ok: false, reason: "args" };
       const { data: t } = await admin.from("topics").select("id").eq("slug", slug).maybeSingle<{ id: number }>();
       if (!t) return { ok: false, reason: "not_found" };
-      return started(await admin.rpc("start_practice_once", { p_user: uid, p_topic: t.id, p_n: PRACTICE_SIZE }));
+      // 18.12 (Sultan): bir ishlashdagi savollar soni Doyse tarifiga bog'liq — son Doyse serveridan keladi (b.n), 1–400
+      const n = Math.min(400, int(b.n) ?? PRACTICE_SIZE);
+      return started(await admin.rpc("start_practice_once", { p_user: uid, p_topic: t.id, p_n: n }));
     }
     case "smart.start": return started(await admin.rpc("start_smart_once", { p_user: uid, p_n: PRACTICE_SIZE }));
     case "review.start": return started(await admin.rpc("start_review", { p_user: uid, p_n: PRACTICE_SIZE }));

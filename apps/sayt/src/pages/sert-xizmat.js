@@ -5,8 +5,9 @@ import { sertUy } from '../core/malumot.js';
 import { h, sana } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
-import { sarlavha, kirishKerak, bosh, xato, tugma, qator } from '../ui/komponent.js';
+import { sarlavha, kirishKerak, kirishUrl, bosh, xato, tugma, qator } from '../ui/komponent.js';
 import { xizmatSahifa } from '../ui/xizmat.js';
+import { ikon } from '../ui/ikon.js';
 import { SERT_XIZMAT } from './sertifikat.js';
 
 const MATN = {
@@ -22,6 +23,7 @@ const SAVOL = { kunlik: 10, sinov: null, aqlli: 15, chempionat: 20, qonun: 30 };
 
 export default async function sertXizmat({ id }) {
   if (id === 'tarix' || id === 'natijalar') return natijalar();
+  if (id === 'sinov') return variantlar(); // 18.12 (Sultan): oraliq matn sahifa o'rniga — darhol 40 ta variant
   const x = SERT_XIZMAT.find(s => s.id === id);
   const qid = new URLSearchParams(location.search).get('id');
   const r = id === 'qonun' || id === 'sinov' || id === 'aqlli' ? await sertUy().catch(() => ({})) : {};
@@ -97,9 +99,48 @@ async function natijalar() {
       'div.ruyxat',
       L.map(x => {
         const f = x.jami ? Math.round((x.togri * 100) / x.jami) : 0;
-        const nom = x.tur === 'rasmiy' ? (x.qonun ? 'Chempionat' : 'Rasmiy formatdagi sinov') : x.nom || 'Qonun testi';
-        return qator({ url: x.tur === 'rasmiy' && !x.qonun ? '/sertifikat/sinov' : x.qonun && x.tur !== 'rasmiy' ? '/sertifikat/qonun?id=' + x.qonun : '/sertifikat', nom, ikonka: x.tur === 'rasmiy' ? 'sertifikat' : 'maqola', izoh: sana(x.ts) + ' · ' + f + '% · ' + x.togri + ' / ' + x.jami });
+        const vr = x.tur === 'rasmiy' && String(x.qonun || '').startsWith('v:');
+        const nom = vr ? x.qonun.slice(2) + '-variant' : x.tur === 'rasmiy' ? (x.qonun ? 'Chempionat' : 'Rasmiy formatdagi sinov') : x.nom || 'Qonun testi';
+        return qator({ url: x.tur === 'rasmiy' && (!x.qonun || vr) ? '/sertifikat/sinov' : x.qonun && x.tur !== 'rasmiy' ? '/sertifikat/qonun?id=' + x.qonun : '/sertifikat', nom, ikonka: x.tur === 'rasmiy' ? 'sertifikat' : 'maqola', izoh: sana(x.ts) + ' · ' + f + '% · ' + x.togri + ' / ' + x.jami });
       }),
     ),
   );
+}
+
+/** 18.12 (Sultan): imtihon formati — 40 ta variant ro'yxati. Ishlangani to'q ko'k + natija, keyingisi sariq.*/
+async function variantlar() {
+  const r = await sertUy().catch(() => ({}));
+  const V = r.variantlar || {};
+  const jami = r.rasmiy?.variant || 40;
+  const n = (r.rasmiy?.y1 || 32) + (r.rasmiy?.y2 || 3) + (r.rasmiy?.o || 10);
+  const daq = Math.round((r.rasmiy?.vaqt || 5400) / 60);
+  const ishlangan = Object.keys(V).length;
+  let keyingi = 0;
+  for (let i = 1; i <= jami; i++) if (V[i] == null) { keyingi = i; break; }
+  const url = v => (kirganmi() ? '/imtihon/sinov?v=' + v : kirishUrl('/imtihon/sinov?v=' + v));
+  // 18.12 (Sultan karta): ro'yxat — har qatorda «N-variant · 45 savol · 90 daqiqa · natija»
+  const qator_ = i => {
+    const p = V[i];
+    return h(
+      'a.iv-q',
+      { href: url(i), class: p != null ? 'iv-q--bor' : i === keyingi ? 'iv-q--keyingi' : '', 'aria-label': i + '-variant' + (p != null ? ', natija ' + p + '%' : '') },
+      h('span.iv-q__n', String(i)),
+      h('span.iv-q__m', h('strong', i + '-variant'), h('small', n + ' savol · ' + daq + ' daqiqa')),
+      p != null ? h('b.iv-q__p', p + '%') : i === keyingi ? h('span.iv-q__k', 'Boshlash', ikon('strelka', { o: 16 })) : h('span.iv-q__o', ikon('strelka', { o: 18 })),
+    );
+  };
+  return {
+    title: 'Imtihon formati: 40 variant',
+    node: h(
+      'div.sahifa.iv',
+      sarlavha({ yol: [{ nom: 'Sertifikat', url: '/sertifikat' }], nom: 'Imtihon formati' }),
+      h(
+        'header.iv-bosh',
+        h('div.iv-bosh__chip', h('span', h('b', String(n)), ' savol'), h('span', h('b', String(daq)), ' daqiqa'), h('span', h('b', ishlangan + '/' + jami), ' ishlandi')),
+        h('div.iv-bosh__amal', keyingi ? tugma(keyingi + '-variantni boshlash', { href: url(keyingi), ikonka: 'strelka' }) : null, tugma('Tasodifiy variant', { href: kirganmi() ? '/imtihon/sinov' : kirishUrl('/imtihon/sinov'), tur: 'oq' })),
+      ),
+      h('nav.iv-ruyxat', { 'aria-label': 'Variantlar' }, ...Array.from({ length: jami }, (_, k) => qator_(k + 1))),
+      !kirganmi() && kirishKerak('Variantlarni ishlash va natijani saqlash'),
+    ),
+  };
 }

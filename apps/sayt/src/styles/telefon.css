@@ -104,15 +104,17 @@
     color: var(--matn);
     font-weight: 800;
   }
+}
+/* 18.12 (Sultan): uycha uslubi media'dan tashqarida — kompyuterda chap menyuda ham ishlatiladi */
   .uy {
     position: relative;
     display: block;
     width: 80px;
     height: 70px;
-    margin-top: -40px;
     transition: transform 0.18s var(--ease);
     filter: drop-shadow(0 8px 12px rgb(15 23 42 / 18%));
   }
+  .tab--markaz .uy { margin-top: -40px; }
   .tab--markaz:active .uy {
     transform: scale(0.93);
   }
@@ -297,6 +299,8 @@
     .uy__yalt,
     .uy__z { animation: none !important; }
   }
+/* 18.12 tuzatish: uycha uslubi yuqorida hamma o'lchamda (kompyuter chap menyusida ham uycha bor) */
+@media (max-width: 1023px) {
 
   /* 18.12 (Sultan): faol tab — sariq bo'yoq emas, liquid glass tomchi: shaffof, yorug'likni sindiradi, chetlari yaltiraydi */
   .tablar > .sirpan {
@@ -527,6 +531,8 @@
 @keyframes tab-sakra { 0% { transform: translateY(0) scale(1) } 40% { transform: translateY(-5px) scale(1.18) } 100% { transform: none } }
 
 /* 17.12 (Sultan karta): katta sarlavha aylantirilganda tepaga — logo o'rniga kichik nom */
+/* 18.12 tuzatish: kompyuterda bu kichik nom kerak emas — uslubsiz holda «Kirish» yonida matn bo'lib chiqayotgan edi */
+@media (min-width: 1024px) { .yuqori__nom { display: none; } }
 @media (max-width: 1023px) {
   .yuqori__nom { position: absolute; left: 16px; top: 50%; max-width: 46%; transform: translateY(-30%); opacity: 0; font: 800 17px/1.2 var(--f-sarlavha); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; transition: opacity 0.2s, transform 0.25s; }
   html.sarlavha-kichik .yuqori__nom { opacity: 1; transform: translateY(-50%); }

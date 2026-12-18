@@ -57,6 +57,7 @@ const SHOP = [
   ...[['kozoynak', 90, 'o'], ['bolga', 180, 'n'], ['mantiya', 360, 'e'], ['toj', 2000, 'a'], ['babochka', 40, 'o'], ['gul', 50, 'o'], ['sharf', 80, 'o'], ['kepka', 100, 'o'], ['naushnik', 150, 'n'], ['portfel', 220, 'n'], ['detektiv', 300, 'e'], ['tarozi', 450, 'e']].map(([k, p, r]) => ({ id: 'dk_' + k, n: 'Doysecha: ' + k, p, r, ic: '📁', cos: 'dk', cur: 't' })),
 ];
 const AQ = [
+  { id: 7, type: 'single', stem: 'Quyidagilardan jismoniy shaxslar (a) va yuridik shaxslar (b) ni aniqlang. (Davlat va huquq asoslari, 8-sinf darsligi, 1–2-dars)', payload: { statements: ['1) O‘zbekiston Respublikasining fuqarolari', '2) maktablar', '3) fuqaroligi bo‘lmagan shaxslar', '4) quruvchi tashkilotlar', '5) boshqa davlatlarning fuqarolari', '6) xayriya jamg‘armalari'], options: ['(a) – 1, 5; (b) – 2, 3, 4, 6', '(a) – 1, 2, 5; (b) – 3, 4, 6', '(a) – 1, 3, 5; (b) – 2, 4, 6', '(a) – 3, 5; (b) – 1, 2, 4, 6'] } },
   { id: 1, type: 'single', stem: 'Jinoyat tarkibining nechta elementi bor?', payload: { options: ['2', '3', '4', '5'] } },
   { id: 2, type: 'multi', stem: 'Qaysilari subyektiv tomon belgilari?', payload: { options: ['Ayb', 'Motiv', 'Joy', 'Maqsad'] } },
   { id: 3, type: 'ordering', stem: 'Tartiblang', payload: { items: ['Tayyorgarlik', 'Suiqasd', 'Tamom bo‘lgan jinoyat'] } },
@@ -186,7 +187,7 @@ const POST = {
   'sert.note': b => (['konst', 'darslik-8-1-2', 'darslik-9-1'].includes(b.m) ? { ok: 1, html: '<h2>' + b.m + ' — konspekt (namuna)</h2><p>Haqiqiy konspekt R2 «notes/' + b.m + '.html» dan keladi.</p>' } : { ok: 1, locked: 1, html: '<h2>' + b.m + '</h2><p>Boshlanishi…</p>' }),
   'sert.giper': b => (Number(b.n) === 1 ? { ok: 1, html: '<h2>1-kun (namuna)</h2><p>GIPER materiali R2 dan keladi.</p>' } : { err: 'premium' }),
   'sert.set': () => ({ ok: 1, title: 'Konstitutsiya', q: MQ(8).map(x => ({ q: x.q, o: x.o, c: 0, e: x.e, s: x.s })), p: [['Prezident', 'Davlat rahbari'], ['Senat', 'Yuqori palata'], ['Oliy Majlis', 'Parlament']], t: [], w: [] }),
-  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 2, lex: 'https://lex.uz/docs/6445145', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'bayroq', n: 2, nom: 'Davlat bayrog‘i to‘g‘risida', bolim: 2, soni: { y1: 20, y2: 5, o: 10 }, best: null }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 3, lex: 'https://lex.uz/docs/111453', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
+  'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, rasmiy: { y1: 32, y2: 3, o: 10, vaqt: 5400, variant: 40 }, variantlar: { 1: 67, 2: 80, 3: 44 }, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 2, lex: 'https://lex.uz/docs/6445145', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'bayroq', n: 2, nom: 'Davlat bayrog‘i to‘g‘risida', bolim: 2, soni: { y1: 20, y2: 5, o: 10 }, best: null }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 3, lex: 'https://lex.uz/docs/111453', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'sert.test': b => {
     const n = b.tur === 'rasmiy' ? 45 : 18;
     const sv = Array.from({ length: n }, (_, i) => {
@@ -195,8 +196,9 @@ const POST = {
     });
     // 18.12: raqamlangan fikrli savol namunasi (bazadagi Senat savoli kabi)
     sv[0] = { i: 0, tur: 'y1', q: 'Quyidagilardan qaysilari Senatning mutlaq vakolatlariga kiradi?\n1) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash\n2) Prezidentning taqdimiga binoan Markaziy bank boshqaruvi raisini tayinlash va lavozimidan ozod etish\n3) Prezidentning taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish\n4) Vazirlar Mahkamasining taqdimiga binoan Davlat byudjetini qabul qilish\n5) mahalliy vakillik organlarining qonunchilikka mos bo‘lmagan qarorlarini bekor qilish\n(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonunning 9-moddasi)', o: ['1, 2, 4', '2, 3, 5', '1, 3, 5', '3, 4, 5'] };
+    sv[2] = { i: 2, tur: 'y2', q: 'Quyidagilardan jismoniy shaxslar (a) va yuridik shaxslar (b) ni aniqlang.\n1) O‘zbekiston Respublikasining fuqarolari\n2) maktablar\n3) fuqaroligi bo‘lmagan shaxslar\n4) quruvchi tashkilotlar\n5) boshqa davlatlarning fuqarolari\n6) xayriya jamg‘armalari', o: ['(a) – 1, 5; (b) – 2, 3, 4, 6', '(a) – 1, 2, 5; (b) – 3, 4, 6', '(a) – 1, 3, 5; (b) – 2, 4, 6', '(a) – 3, 5; (b) – 1, 2, 4, 6'] };
     SERT_T = sv;
-    return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
+    return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.variant ? b.variant + '-variant' : b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
   },
   'sert.check': b => ({ ok: b.j === 1 ? 1 : 0, c: 1, e: '9-modda: Markaziy bank raisini tayinlash, amnistiya va mahalliy vakillik organlari qarorlarini bekor qilish — Senatning mutlaq vakolatlari.', s: 'Senat to‘g‘risidagi Konstitutsiyaviy qonun, 9-modda' }),
   'sert.finish': b => {
@@ -234,6 +236,21 @@ const POST = {
   'duel.cancel': () => ({ ok: 1 }),
   'web.kz.baho': () => ({ ok: 1, jami: 72, umumiy: 'Masala to‘g‘ri qo‘yilgan, qoida aniq. Qo‘llashda ikkinchi zarbani alohida tahlil qiling.', parts: [{ k: 'masala', ball: 22, izoh: 'Aniq.' }, { k: 'qoida', ball: 20, izoh: 'JK 37-modda to‘g‘ri.' }, { k: 'qollash', ball: 14, izoh: 'Ikkinchi zarba tahlili yetarli emas.' }, { k: 'xulosa', ball: 16, izoh: 'Malaka to‘g‘ri, asos qisqa.' }] }),
   'contest.get': () => ({ ok: 1, cid: 'C1', st: 'open', open: Date.now() - 3600e3, close: Date.now() + 7200e3, now: Date.now(), n: 22, min: 16, fmt: 'aralash', nfmt: 'klassik', my: null, t0: Date.now(), qs: [{ k: 'mc', q: 'Jinoiy javobgarlik qaysi yoshdan boshlanadi (umumiy qoida)?', o: ['16 yosh', '14 yosh', '18 yosh', '13 yosh'] }, { k: 'ts', ttl: 'Jinoyat turlari', q: 'Qasddan odam o‘ldirish', o: ['Ijtimoiy xavfi katta bo‘lmagan', 'Og‘ir', 'O‘ta og‘ir', 'Unchalik og‘ir bo‘lmagan'] }, { k: 'jf', ttl: 'Modda va mazmun', L: ['JK 37', 'JK 38', 'JK 97', 'JK 104'], R: ['Qasddan odam o‘ldirish', 'Zaruriy mudofaa', 'Badanga og‘ir shikast', 'Oxirgi zarurat'] }] }),
+  // 18.12: chempionat sahifasi — SOXTA_CHM=soon|bugun|open
+  'contest.hall': () => {
+    const t = Date.now(), H = process.env.SOXTA_CHM || 'soon';
+    const T = (...L) => L.map(([name, score, ms]) => ({ name, gr: '', score, ms }));
+    const w = (d, list) => ({ d, open: Date.parse(d + 'T15:00:00Z'), list });
+    const weeks = [
+      w('2026-12-13', [{ cid: 'chemp20261213', fan: 'sert', nom: 'A+ Sertifikat', k: 27, n: 45, top: T(['Sabrina Husanova', 41, 3810000], ['Abdumannonov Dilshod', 18, 402000], ['Samandar Qosimov', 18, 455000], ['Ilyasova Azima', 17, 300000], ['Shodiyev Umidjon', 16, 500000], ['Normatova Odina', 15, 420000], ['Artur Bakarov', 15, 600000], ['Davlatboyev Sarvarbek', 14, 380000], ['Raimjonova Durdonaxon', 13, 610000], ['Mr Bekali', 12, 700000]) }, { cid: 'c2026-12-13_dhn', fan: 'dhn', nom: 'Davlat va huquq nazariyasi', k: 6, n: 20, top: T(['Xakimov Jonibek', 17, 377000], ['Qurbonov Furqat', 13, 368000]) }]),
+      w('2026-12-06', [{ cid: 'c2026-12-06', fan: 'jh', nom: 'Jinoyat huquqi', k: 21, n: 20, top: T(['Abdumannonov Dilshod', 18, 586000], ['Yupiterlik Erkinova', 16, 309000], ['Samandar Qosimov', 16, 813000]) }]),
+      w('2026-11-29', [{ cid: 'chemp2911', fan: 'sert', nom: 'A+ Sertifikat', k: 13, n: 45, top: T(['Ilyasova Azima', 25, 818000], ['Artur Bakarov', 12, 303000], ['Xoʻjaqulov Nurbek', 12, 701000]) }]),
+      w('2026-11-22', [{ cid: 'c2026-11-22', fan: 'jh', nom: 'Jinoyat huquqi', k: 24, n: 20, top: T(['Ziyayev Shavkat', 18, 552000], ['Axmedova Amira', 16, 554000]) }]),
+    ];
+    const c = weeks[0].list[0];
+    const open = H === 'open' ? t - 300e3 : H === 'bugun' ? t + 3 * 3600e3 + 125e3 : Date.parse('2026-12-20T15:00:00Z') > t ? Date.parse('2026-12-20T15:00:00Z') : t + 2 * 864e5 + 5 * 3600e3 + 61e3;
+    return { ok: 1, now: t, st: H === 'open' ? 'open' : 'soon', cid: 'chemp20261220', open, close: H === 'open' ? t + 85 * 60e3 : open + 90 * 60e3, min: 90, n: 45, fmt: 'sert', my: { k: 'chemp20261213', togri: 33, jami: 45, orin: 4 }, ...(H === 'open' ? { cnt: 143 } : {}), weeks, champ: { ...c.top[0], n: c.n, k: c.k, d: weeks[0].d, fan: 'jh', nom: c.nom } };
+  },
   'contest.submit': () => ({ ok: 1, score: 2.5, n: 4, ms: 312000, ex: 0 }),
   // L7: doska sinovi uchun o'yinchilar
   ...((globalThis.ISMLAR = ['Jasur T.', 'Malika R.', 'Sardor', 'Bekzod', 'Dilnoza A.', 'Aziz', 'Madina', 'Shahzod', 'Nilufar', 'Otabek', 'Kamola', 'Javohir', 'Sevara', 'Bobur', 'Zarina', 'Umid', 'Feruza', 'Doniyor', 'Laylo', 'Ulug‘bek']), {}),

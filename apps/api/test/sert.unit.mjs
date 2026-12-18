@@ -247,6 +247,19 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
 // rasmiy sinov: savol yetmasa — aniq xabar
 const r = await P['sert.test'](S(), { tur: 'rasmiy' });
 ok(r.err === 'kam', 'rasmiy: savol kam');
+// 18.12: 40 ta qat'iy variant — bir xil variant har doim bir xil savollar, qo'shni variantlar kesishmaydi
+{
+  const { variantIds } = await import('../src/sert.mjs');
+  const ids = Array.from({ length: 2000 }, (_, i) => 's' + i);
+  const v1 = variantIds(ids, 1, 32, 7),
+    v1b = variantIds(ids, 1, 32, 7),
+    v2 = variantIds(ids, 2, 32, 7);
+  ok(v1.length === 32 && v1.join() === v1b.join(), 'variant: qat’iy tartib');
+  ok(!v1.some(x => v2.includes(x)), 'variant: 1 va 2 kesishmaydi');
+  ok(variantIds(['a', 'b'], 5, 32, 7).length === 2, 'variant: baza kam bo‘lsa borini');
+  const rv = await P['sert.test'](S(), { tur: 'rasmiy', variant: 3 });
+  ok(rv.err === 'kam', 'variant: savol kam — aniq xabar');
+}
 
 // admin: holat va statistika
 const sid = D.prepare("SELECT id FROM sert_savol WHERE tur = 'y2'").get().id;

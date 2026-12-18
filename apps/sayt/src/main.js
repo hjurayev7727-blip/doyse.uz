@@ -11,6 +11,7 @@ import './styles/harakat.css';
 import './styles/maskot.css';
 import './styles/bayram.css';
 import './styles/telefon.css'; // 17.12: telefon va mini app yangi dizayni
+import './styles/kompyuter.css'; // 18.12: kompyuter telefon bilan bitta dizaynda (shisha menyu, uycha)
 import { bayramYukla } from './core/bayram.js';
 import { harakatlar } from './core/harakat.js';
 import { tekshiruvUrnat } from './core/tekshiruv.js';
@@ -56,6 +57,9 @@ yol('/sertifikat/giper/:n?', SM('giper'), { ichki: true });
 yol('/sertifikat/oyin', darvozali(SM('oyin')), { ichki: true, toliq: true });
 yol('/sertifikat/oyin-tanla', SM('oyin-tanla'), { ichki: true });
 yol('/kitob/:id', () => import('./pages/kitob.js'), { ichki: true, toliq: true });
+// 18.12 (Sultan 5-punkt): chempionat — bitta sahifa; eski oraliq sahifa (/sertifikat/chempionat) shu yerga
+yol('/chempionat', () => import('./pages/chempionat.js'), { ichki: true });
+yol('/sertifikat/chempionat', () => Promise.resolve({ default: () => (bor('/chempionat', { almashtir: true }), { node: h('div') }) }));
 yol('/sertifikat/:bolim?', P.sertifikat, { ichki: false });
 yol('/fanlar', P.fanlar);
 yol('/fanlar/:id/mavzu/:t', () => import('./pages/mavzu.js'), { ichki: true });
@@ -278,13 +282,15 @@ function startOch() {
 async function ishga() {
   // 17.12 (Sultan karta): faqat yorug' ko'rinish — sayt ham, mini app ham telefon/Telegram tungi rejimida qorong'i bo'lmaydi
   document.documentElement.dataset.tema = 'kun';
-  await tgBoshlash();
-  startOch();
+  // 18.12 (Sultan: «bot ochilishi sekin»): qobiq Telegram skriptini KUTMASDAN darhol chiziladi; skript parallel yuklanadi
+  const tgP = tgBoshlash();
   asosiy = qobiqYasash(document.getElementById('app'));
   bayramYukla(); // Y1-Y2 (15.12): Yangi yil mavsumi — butun sayt va mini app
   harakatlar(asosiy);
   tekshiruvUrnat();
   yozuvBoshla();
+  await tgP;
+  startOch();
   await kirishgaQaytish(); // Telegram/Google kirishdan qaytgan bo'lsa — tokenni oladi
   let birinchi = true;
   jimKuzat(() => foydalanuvchi());

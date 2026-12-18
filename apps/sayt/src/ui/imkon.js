@@ -13,7 +13,7 @@ export const FAN_IMKON = [
   { url: '/mashq/blits', nom: 'Blits', rasm: 'oyin/race' },
   { url: '/mashq/aqlli', nom: 'Xatolar ustida ishlash', rasm: 'mashq/aqlli' },
   { url: '/duel', nom: 'Duel', rasm: 'muqova/b-duel' },
-  { url: '/musobaqa', nom: 'Haftalik musobaqa', rasm: 'oyin/gold' },
+  { url: '/chempionat', nom: 'Yakshanba chempionati', rasm: 'oyin/gold' },
   { url: '/mashq/diagnostika', nom: 'Diagnostika', rasm: 'mashq/diagnostika' },
   { url: '/studiya', nom: 'Studio', rasm: 'muqova/b-seminar' },
 ];
@@ -26,10 +26,9 @@ export const SERT_IMKON = [
   { url: '/sertifikat/qonunlar', nom: 'Qonun o‘yinlari', rasm: 'oyin/court', keng: true },
   { url: '/mashq/duel?bank=sert', nom: 'Duel', rasm: 'muqova/b-duel' },
   { url: '/mashq/diagnostika?bank=sert', nom: 'Diagnostika', rasm: 'mashq/diagnostika' },
-  { url: '/sertifikat/chempionat', nom: 'Yakshanba chempionati', rasm: 'oyin/gold' },
-  { url: '/kitob/qonunchilik-1', nom: 'Qonunchilik to‘plami', rasm: 'muqova/kh' },
+  { url: '/chempionat', nom: 'Yakshanba chempionati', rasm: 'oyin/gold' },
+  // 18.12 (Sultan): «Qonunchilik to'plami» va «Darslik testlari» olindi (tepada bor) — o'rniga pastda «Muallif kitoblari» (ui/muallif-kitob.js)
   { url: '/mashq/bugun', nom: 'Kunlik test', rasm: 'mashq/kun' },
-  { url: '/sertifikat#s-d', nom: 'Darslik testlari', rasm: 'kampus/auditoriya' },
 ];
 
 // 18.12 (Sultan 9-punkt): AI ustoz plitkasi — jonli shar + o'zi yozilayotgan savol (ui/ai-ustoz.js)

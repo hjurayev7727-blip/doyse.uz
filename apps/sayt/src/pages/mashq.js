@@ -1,7 +1,7 @@
 // Mashq rejimlari — yangi dizaynda, to'liq ekran (11.12.2026, eski #/mashq-* va #/kunlik o'rniga).
 // /mashq/bugun — Bugungi vazifa (dt.get / dt.ans), /mashq/blits, /mashq/sprint, /mashq/diagnostika, /mashq/aqlli, /mashq/xatolar.
 // ?bank=sert — Milliy sertifikat banki (blits, diagnostika, aqlli = sert.xk). Server o'zgarmaydi; javob darhol, izoh va manba bilan.
-import { savolMatn, qisqaVariant } from '../ui/savol-matn.js';
+import { savolMatn, qisqaVariant, abMatn, shriftUlash, shriftTugmalar } from '../ui/savol-matn.js';
 import { manbaAjrat } from '../core/manba.js';
 import { raund, ozlashYoz, ozlashFoiz } from '../core/ozlash.js';
 import { tangaBelgi } from '../ui/qobiq.js';
@@ -146,7 +146,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
     i = bosh0 < 0 ? Math.min(res.length, N - 1) : bosh0;
   }
   let kutish = false;
-  const ildiz = h('div.imt');
+  const ildiz = shriftUlash(h('div.imt'));
   const karta = h('section.imt-savol', { tabIndex: -1, 'aria-live': 'polite' });
   const chiziq = h('i');
   const hisob = h('span.imt-hisob');
@@ -209,7 +209,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
               onclick: () => javob(j),
             },
             h('span.imt-v__harf', 'ABCDEFGH'[j]),
-            h('span.imt-v__matn', v),
+            h('span.imt-v__matn', abMatn(v)),
           ),
         ),
       ),
@@ -339,6 +339,7 @@ function ijro({ R, rejim, nom, yol, r, qs, query }) {
       h('div.imt-yuqori__nom', h('strong', nom), h('span', rejim === 'duel' && r.opp ? 'Raqib: ' + (r.opp.name || 'o‘yinchi') : R.izoh)),
       juft ? h('div.imt-yuqori__duel', juft.el) : null,
       soatQuti,
+      shriftTugmalar(ildiz), // 18.12: shrift A− / A+ — hamma testlarda bir xil
       h('span.imt-yuqori__hisob', hisob),
     ),
     h('div.imt-tana.imt-tana--yakka', h('div.imt-asosiy', h('div.imt-progress', { 'aria-hidden': 'true' }, chiziq), karta, pastki)),

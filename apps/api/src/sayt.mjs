@@ -388,6 +388,17 @@ export const PUBLIC_SAYT = {
       x = r && JSON.parse(r.v);
     return x && x.exp > now() ? session(S, x.tg, x.name) : { err: 'expired' };
   },
+  // 18.12 (Sultan karta: kompyuterdagi Telegramda «Brauzerda ochish»): kirgan sessiyadan 2 daqiqalik bir martalik havola —
+  // doyse.uz brauzerda shu hisob bilan ochiladi (web.login.once bilan bir xil kalit, faqat kirgan odamning o'zi oladi).
+  async 'web.login.brauzer'(S, b) {
+    const s = await who(S, b.token);
+    if (!s) return { err: 'auth' };
+    if (!(await rl(S, 'wb:' + s.tg, 20, 3600))) return { err: 'slow' };
+    const t = rnd(32);
+    await S.set(await onceKey(t), { tg: s.tg, name: s.name || '', exp: now() + 2 * MIN });
+    const yol = /^\/[a-z0-9/_-]*$/i.test(String(b.yol || '')) ? String(b.yol) : '/';
+    return { ok: 1, url: 'https://doyse.uz' + yol + '#wo=' + t };
+  },
   async 'web.login.tg'(S, b) {
     if (!(await tgWidgetOk(S.env, b.data))) return { err: 'sign' };
     return session(S, Number(b.data.id), [b.data.first_name, b.data.last_name].filter(Boolean).join(' '));
@@ -485,6 +496,13 @@ export const PUBLIC_SAYT = {
     if (env.APLUS_RO === '1' && !APLUS_RO_OK.includes(a)) return { err: 'ro' }; // sinov: A+ prod bazasiga yozuv yo'q
     const body = { tg: s.tg, name: s.name, a, doyse_premium: !!(await premiumOwn(S, s.tg)) }; // bitta Premium: Doyse obunasi A+ ni ham ochadi
     for (const k of APLUS_FORWARD_KEYS) if (b[k] !== undefined) body[k] = b[k];
+    // 18.12 (Sultan): darslik/mavzu testida bir ishlashdagi savollar soni tarifga bog'liq (O'yinlardagidek):
+    // VIP — mavzudagi hammasi, Premium — 20, bepul — 5. Son shu yerda (serverda) belgilanadi, mijozdan kelgani faqat kamaytiradi.
+    if (a === 'mashq.start') {
+      const lim = (await extPrem(S, s.tg, true)) ? 400 : (await ugPremium(S, s.tg)) ? 20 : 5;
+      const so = Math.floor(Number(b.n));
+      body.n = so >= 1 ? Math.min(so, lim) : lim;
+    }
     try {
       const r = await fetch(env.APLUS_URL.replace(/\/$/, '') + '/api/doyse', {
         method: 'POST',
