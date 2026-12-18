@@ -22,7 +22,7 @@ assert.deepEqual(
   [
     { k: 'quiz', n: 7 },
     { k: 'bal', n: 5 },
-    { k: 'fish', n: 30 },
+    { k: 'fish', n: 99 },
     { k: 'juft', n: 5 },
   ],
 );

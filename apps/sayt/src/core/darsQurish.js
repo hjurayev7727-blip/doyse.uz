@@ -287,6 +287,30 @@ export function vaqtMosla(sg, maqsad) {
 /** 18.12 (Sultan): o'yinlardagi savollar soni = zanjir + doska bosqichlari n yig'indisi. */
 export const savolliJami = sg => (sg || []).reduce((a, s) => a + (s.t === 'zanjir' || s.t === 'doska' ? s.n : 0), 0);
 /** Savollar sonini N ga keltiradi: har o'yinga proporsional (kamida 1, ko'pi bilan 200); vaqt daqiqa() orqali o'zi o'zgaradi. */
+export const RAUND = 20;
+const RAUND_SUF = /\s·\s\d+-raund$/;
+/** 18.12 (Sultan, 10-karta «Raundlarga bo'linsin»): bir o'yinda RAUND (20) tadan ko'p savol — ketma-ket raundlar, orasida natija. */
+export function raundlarga(sg) {
+  // avval oldingi raundlarni birlashtiramiz (qayta hisoblashda ikkilanmasin)
+  const M = [];
+  for (const s of sg || []) {
+    const a = M[M.length - 1];
+    if (a && s.t === 'zanjir' && a.t === 'zanjir' && RAUND_SUF.test(s.name || '') && (a.name || '').replace(RAUND_SUF, '') === s.name.replace(RAUND_SUF, '') && a.k === s.k) a.n += s.n;
+    else M.push({ ...s, ...(s.t === 'zanjir' && RAUND_SUF.test(s.name || '') ? { name: s.name.replace(RAUND_SUF, '') } : {}) });
+  }
+  const out = [];
+  for (const s of M) {
+    if (s.t !== 'zanjir' || s.n <= RAUND) {
+      out.push(s);
+      continue;
+    }
+    const k = Math.ceil(s.n / RAUND),
+      b = Math.floor(s.n / k),
+      e = s.n % k;
+    for (let i = 0; i < k; i++) out.push({ ...s, name: (s.name || 'O‘yin') + ' · ' + (i + 1) + '-raund', n: b + (i < e ? 1 : 0) });
+  }
+  return out;
+}
 export function savolSoniMosla(sg, N) {
   const L = (sg || []).filter(s => s.t === 'zanjir' || s.t === 'doska');
   const S0 = L.reduce((a, s) => a + s.n, 0);
@@ -389,8 +413,8 @@ export async function darsYasash({ set, sets, sn, tpl = 'toliq', oyinlar = [], q
     .filter(Boolean)
     .map(s => (s.t === 'kazus' ? (matn ? { ...s, txt: matn } : kon ? s : null) : s.t === 'video' ? (yt ? { ...s, yt } : null) : s.t === 'notes' && !(q.items || []).length ? null : s)).filter(Boolean);
   const sgY = YANGI_QOLIP.includes(tpl) && daq ? vaqtMosla(sg2, daq) : sg2;
-  if (sn) savolSoniMosla(sgY, sn); // 18.12: ustoz tanlagan savollar soni (vaqt o'zi mos keladi)
-  return { nm: (String(nom || G[0]?.title || 'Dars').slice(0, 80 - ko.length) + ko).slice(0, 80), set, ...(sets?.length > 1 ? { ss: sets } : {}), fanN: '', tags: [], sg: sgY, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
+  const sgF = sn ? raundlarga(savolSoniMosla(sgY, sn)) : sgY; // 18.12: ustoz tanlagan savollar soni (vaqt o'zi mos keladi); 20 dan ko'pi raundlarga bo'linadi
+  return { nm: (String(nom || G[0]?.title || 'Dars').slice(0, 80 - ko.length) + ko).slice(0, 80), set, ...(sets?.length > 1 ? { ss: sets } : {}), fanN: '', tags: [], sg: sgF, ...(qs?.length ? { qs } : {}), ...(o && Object.keys(o).length ? { o } : {}) };
 }
 
 /** G23 (12.12): eski bosqich nomlari yangi nomlarda ko'rinadi (saqlangan darslar ham). */

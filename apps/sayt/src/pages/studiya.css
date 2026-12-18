@@ -734,3 +734,12 @@ a.ish-creator:hover { text-decoration: underline; color: var(--matn); }
 .kon-sn__qator { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .kon-sn__in { width: 150px; }
 .kon-sn .chip[aria-pressed='true'] { background: var(--sariq, #f5b800); border-color: transparent; font-weight: 700; }
+
+/* 18.12: karta — fan rangi + belgisi, Ma'ruza / Seminar rang chizig'i */
+.ish[data-tur='maruza'] { border-left: 5px solid #2563eb; }
+.ish[data-tur='seminar'] { border-left: 5px solid #f59e0b; }
+.ish__fan { position: relative; width: 72px; height: 48px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; flex: none; background: hsl(var(--h) 60% 42%); color: #fff; }
+.ish__fan b { font-size: 20px; letter-spacing: 0.5px; line-height: 1; margin-bottom: 9px; }
+.ish__fan i { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 0; font-style: normal; font-size: 9.5px; font-weight: 800; letter-spacing: 0.6px; text-align: center; background: rgb(0 0 0 / 28%); }
+.ish[data-tur='maruza'] .ish__fan i { background: #1d4ed8; }
+.ish[data-tur='seminar'] .ish__fan i { background: #b45309; }

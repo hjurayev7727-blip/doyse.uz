@@ -254,7 +254,7 @@ function yangiDars(F, format, fanId) {
     if (st.manba === 'oz') return void (sanoqEl.textContent = (ozSavol?.tayyor().length || 0) + ' ta o‘z savolingiz');
     if (!st.sets.length) return void (sanoqEl.textContent = m.matn() ? 'Bu mavzu ro‘yxatda yo‘q — «O‘zim yozaman» yoki «AI» ni tanlang' : 'Mavzuni belgilang (bir nechta mavzu mumkin)');
     const jami = st.sets.reduce((a, k) => a + (mavzular.get(k)?.n || 0), 0);
-    sanoqEl.textContent = [st.sets.length + ' mavzu', jami ? 'bazada ' + jami + ' savol' : '', st.sn ? 'darsda ' + st.sn + ' ta' : sv ? 'savollar soni — standart' : 'savolli o‘yin tanlanmagan'].filter(Boolean).join(' · ');
+    sanoqEl.textContent = [st.sets.length + ' mavzu', jami ? 'bazada ' + jami + ' savol' : '', st.sn ? 'darsda ' + st.sn + ' ta' + (jami && st.sn > jami ? ' (' + (st.sn - jami) + ' tasini AI yozadi)' : '') : sv ? 'savollar soni — standart' : 'savolli o‘yin tanlanmagan'].filter(Boolean).join(' · ');
   };
   /* 18.12 (Sultan): savollar soni — tayyor tugmalar va o'zi yozadi; vaqt o'zi mos keladi */
   const snChip = [];
