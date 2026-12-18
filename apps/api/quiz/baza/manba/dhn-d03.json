@@ -8,7 +8,8 @@
   "Fan dasturi 2026-2027: M3/S3 «Davlat tushunchasi, belgilari, mohiyati va tiplari»",
   "Ma’ruza M03, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 3-bob «Davlat tushunchasi, belgilari, mohiyati va tiplari» (3.1–3.5)",
-  "O‘zbekiston Respublikasi Konstitutsiyasi, 2, 3, 5, 7, 8, 9, 15, 17, 18, 20, 21, 23, 24, 63, 86, 87, 93, 149, 150-moddalar (lex.uz, 2026-dekabr; 15-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun tahririda), https://lex.uz/docs/6445145"
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 2, 3, 5, 7, 8, 9, 15, 17, 18, 20, 21, 23, 24, 63, 86, 87, 93, 149, 150-moddalar (lex.uz, 2026-dekabr; 15-moddaning 2-qismi 13.07.2026 yildagi O‘RQ-1158-son Konstitutsiyaviy qonun tahririda), https://lex.uz/docs/6445145",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 3, 4, 11, 17, 23, 28-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145"
  ],
  "savollar": [
   {
@@ -818,6 +819,486 @@
     "Maks Veber"
    ],
    "e": "Aflotun antik davr, Forobiy Sharq Uyg‘onish davri, Boden yangi davr boshlari, Veber esa zamonaviy sotsiologiya vakili hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-51",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra klassik (falsafiy-axloqiy) yondashuvning zaif tomoni nimada?",
+   "o": [
+    "Hokimiyatning maqsadi haqidagi savolni ikkinchi o‘ringa qo‘yadi",
+    "Davlatning real tuzilishini emas, bo‘lishi kerak holatini tasvirlaydi",
+    "Davlatni hudud doirasidagi qonuniy majburlov monopoliyasi orqali ta’riflaydi",
+    "Davlatni huquq normalari tizimining o‘zi deb qarashdan bosh tortadi"
+   ],
+   "c": 1,
+   "e": "Klassik yondashuv davlatni qadriyatlar tizimi bilan bog‘laydi, ammo o‘ta normativ bo‘lgani uchun davlatning amalda qanday tuzilganini tahlil qilmaydi; shu bois XIX asrdan empirik va yuridik yondashuvlar shakllana boshlagan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-52",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra qadimgi yunon mutafakkiri Aflotun davlatni qaysi g‘oyaning voqelikdagi ifodasi sifatida tasvirlagan?",
+   "o": [
+    "Yaxshi hayot g‘oyasi",
+    "Baxt-saodat g‘oyasi",
+    "Tenglik g‘oyasi",
+    "Adolat g‘oyasi"
+   ],
+   "c": 3,
+   "e": "Aflotun davlatni adolat g‘oyasining voqelikdagi ifodasi deb tasvirlagan; Arastu esa davlat maqsadini «yaxshi hayot», ya’ni fuqarolarning ma’naviy kamoloti deb belgilagan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-53",
+   "tur": "test",
+   "q": "Fuqaro Ergashev Rustam: «Men qonunga qo‘rquv tufayli emas, uni o‘zim uchun majburiy va adolatli deb bilganim uchun rioya qilaman», dedi. Ma’ruzaga ko‘ra bu Veber tipologiyasidagi qaysi hukmronlikka mos keladi?",
+   "o": [
+    "Ratsional-huquqiy hukmronlik",
+    "An’anaviy hukmronlik",
+    "Xarizmatik hukmronlik",
+    "Majburiy hukmronlik"
+   ],
+   "c": 0,
+   "e": "Ratsional-huquqiy hukmronlikda hokimiyat qonunning umummajburiyligiga va rasmiy protseduralarning to‘g‘riligiga tayanadi; unda qonunga rioya qo‘rquvdan emas, uni majburiy va adolatli deb tan olishdan kelib chiqadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-54",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra avstriyalik huquqshunos Hans Kelzen «sof huquq nazariyasi»da davlatni qanday ta’riflaydi?",
+   "o": [
+    "Muayyan hududdagi qonuniy majburlov monopoliyasi",
+    "Hudud, aholi va hokimiyat birligidan iborat tuzilma",
+    "Nisbatan markazlashgan huquqiy tartibot sifatida",
+    "Axborotni qayta ishlovchi murakkab boshqaruv tizimi"
+   ],
+   "c": 2,
+   "e": "Kelzen davlat va huquqni ikki alohida hodisa emas, bir voqelikning ikki qirrasi deb qaraydi; davlat huquqdan tashqarida turuvchi kuch emas, huquq normalari tizimi tomonidan tashkil etilgan hokimiyatdir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-55",
+   "tur": "test",
+   "q": "Tuman hokimligi murojaatlarni qabul qilish, qayta ishlash va natijalar haqida axborot olishni elektron tizimga o‘tkazdi. Talaba Hasanov Ilyos kibernetik modelni davlatning to‘liq ta’rifi deb atadi. Ma’ruzaga ko‘ra bu nega noto‘g‘ri?",
+   "o": [
+    "Elektron hukumat va murojaatlar tizimining nazariy asosini bermaydi",
+    "Davlatning majburlov va soliq belgilarini inkor etadi",
+    "Davlatning irodaviy va qadriyatga oid mazmunini soddalashtiradi",
+    "Teskari aloqa bo‘g‘inini tizimning ixtiyoriy qismi deb hisoblaydi"
+   ],
+   "c": 2,
+   "e": "Davlatni axborot tizimi deb qarash uning irodaviy va qadriyatga oid mazmunini soddalashtiradi, shu bois kibernetik model mustaqil ta’rif emas, qo‘shimcha tahlil vositasi sifatida qo‘llaniladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-56",
+   "tur": "test",
+   "q": "Qoraqalpog‘istondagi konda yer ostidan foydali qazilma qazib olinmoqda. Xorijiy kompaniya vakili bu boyliklar davlat hududiga kirmaydi, deb da’vo qildi. Ma’ruzaga ko‘ra qaysi baho to‘g‘ri?",
+   "o": [
+    "Yer osti boyliklari ham davlat hududi tarkibiga kiradi",
+    "Davlat hududi quruqlik yuzasi bilan chegaralanadi",
+    "Yer osti boyliklari xalqaro hamjamiyat mulki hisoblanadi",
+    "Hududga quruqlik va ichki suvlar kiradi, hududiy dengiz kirmaydi"
+   ],
+   "c": 0,
+   "e": "Davlat hududi quruqlik, ichki suvlar va hududiy dengiz bilan birga ular ostidagi yer osti boyliklari hamda ustidagi havo bo‘shlig‘ini qamrab oladi va davlat chegaralari bilan belgilanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-57",
+   "tur": "test",
+   "q": "Fuqaro Shermatov Alisher Rossiyada vaqtincha ishlab yurgan paytda mehnat huquqlari buzilgani sababli O‘zbekiston elchixonasiga murojaat qildi. Konstitutsiyaga ko‘ra davlat o‘z fuqarolariga nisbatan nimani kafolatlaydi?",
+   "o": [
+    "Himoya va homiylikni mamlakat hududida bo‘lgan fuqarolarga",
+    "Xorijdagi himoyani xalqaro tashkilotlar zimmasiga yuklashni",
+    "Himoya va homiylikni davlatga qaytgan fuqarolarga",
+    "Mamlakat ichida ham, tashqarisida ham himoya va homiylikni"
+   ],
+   "c": 3,
+   "e": "Fuqarolik davlat bilan shaxs o‘rtasidagi o‘zaro huquq va majburiyatlar majmui bo‘lib, davlat fuqarolarini o‘z hududida ham, undan tashqarida ham himoya qilish va ularga homiylik ko‘rsatishni kafolatlaydi.",
+   "asos": "Konstitutsiya 23-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-03-58",
+   "tur": "test",
+   "q": "Navoiy viloyatidagi koreys millatiga mansub fuqarolar o‘z tilida madaniy markaz ochmoqchi. Konstitutsiyaga ko‘ra davlat o‘z hududida istiqomat qiluvchi millat va elatlarning tillari, urf-odatlari va an’analariga nisbatan nimani ta’minlaydi?",
+   "o": [
+    "Rasmiy yozishmalarda ustuvor qo‘llanilishini",
+    "Hurmat qilinishini va rivojlanishi uchun sharoitni",
+    "Davlat tili bilan teng yuridik maqomga ega bo‘lishini",
+    "Oilaviy va diniy doirada erkin saqlanishini"
+   ],
+   "c": 1,
+   "e": "Davlat tili o‘zbek tilidir; shu bilan birga davlat millat va elatlarning tillari, urf-odatlari va an’analari hurmat qilinishini ta’minlaydi hamda ularning rivojlanishi uchun sharoit yaratadi.",
+   "asos": "Konstitutsiya 4-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-03-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra davlat hokimiyati nima sababdan «ommaviy» hokimiyat deb ataladi?",
+   "o": [
+    "Hokimiyatni amalga oshirmaydiganlarga ham taalluqli ekani uchun",
+    "Hokimiyatni aholining ko‘pchiligi bevosita amalga oshirgani uchun",
+    "Uni jamoaning barcha a’zolari navbat bilan amalga oshirgani uchun",
+    "Uning organlari xalq ovozi bilan shakllantirilgani uchun"
+   ],
+   "c": 0,
+   "e": "Ommaviy hokimiyat jamiyatdan ajralib chiqqan, boshqaruv bilan professional shug‘ullanuvchi qatlam tomonidan amalga oshiriladi, biroq butun aholiga, shu jumladan uni amalga oshirmaydigan shaxslarga ham taalluqli bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-60",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Konstitutsiyaning 11-moddasi ommaviy hokimiyatning qaysi xossasini belgilaydi?",
+   "o": [
+    "Manbaini — hokimiyat xalqqa tegishli ekanini",
+    "Ustunligini — Konstitutsiya oliy kuchga ega ekanini",
+    "Tashkil etilish usulini — uch tarmoqqa bo‘linishni",
+    "Daxlsizligini — hudud bo‘linmasligini va chegara butunligini"
+   ],
+   "c": 2,
+   "e": "Ma’ruzaga ko‘ra ommaviy hokimiyat manbai alohida moddada, tashkil etilish usuli — qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linish prinsipi esa 11-moddada mustahkamlangan.",
+   "asos": "Konstitutsiya 11-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-61",
+   "tur": "test",
+   "q": "Mahalla fuqarolar yig‘ini rais bo‘lgan Karimova Dilnoza hududida obodonlashtirish uchun har bir xonadondan majburiy oylik yig‘im belgilandi, to‘lamaganlarga xizmat ko‘rsatilmadi. Ma’ruzaga ko‘ra bu yig‘im soliq hisoblanadimi?",
+   "o": [
+    "Soliq: majburiy to‘lov jamoa qaroriga ko‘ra ham joriy etilishi mumkin",
+    "Soliq emas: majburiy to‘lovni davlat qonun asosida joriy etadi",
+    "Soliq: fuqarolar yig‘ini davlat nomidan yig‘im undirgani uchun",
+    "Soliq: majburiy to‘lov bo‘lsa, uni kim yig‘ishi ahamiyatsiz hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Soliq davlatning majburiy, qaytarilmaydigan to‘lovi bo‘lib, faqat qonun asosida joriy etiladi; u ixtiyoriy badal, xayriya va fuqarolarning o‘zini o‘zi boshqarish organlari yig‘adigan mablag‘lardan farqlanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-62",
+   "tur": "test",
+   "q": "Viloyat sport federatsiyasi barcha klublar uchun majburiy deb e’lon qilgan yangi intizomiy qoidalar qabul qildi. Ma’ruzaga ko‘ra bu qoidalar qanday kuchga ega?",
+   "o": [
+    "Umummajburiy, chunki ularni federatsiya a’zolari qabul qilgan",
+    "Huquq normasi hisoblanadi, chunki unda sanksiya nazarda tutilgan",
+    "Umummajburiy kuchga ega, agar mahalla yig‘ini ularni ma’qullasa",
+    "Umummajburiy kuchga ega emas va davlat majburlovi ta’minlamaydi"
+   ],
+   "c": 3,
+   "e": "Jamoat birlashmalarining nizomlari va korporativ qoidalar umummajburiy kuchga ega emas; umummajburiy xulq-atvor qoidalarini — huquq normalarini faqat davlat o‘rnatadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-63",
+   "tur": "test",
+   "q": "Bozor tadbirkorlari guruhi o‘g‘irlikda gumon qilingan Tohirov Boburni ushlab, uni «o‘g‘ri» deb e’lon qildi. Konstitutsiyaga ko‘ra Bobur qachongacha aybsiz hisoblanadi?",
+   "o": [
+    "Ichki ishlar organi uni ayblanuvchi sifatida jalb qilguncha",
+    "Prokuror uning ustidan ayblov xulosasini tasdiqlaguncha",
+    "Dastlabki tergov uning aybini isbotlovchi dalil yig‘guncha",
+    "Sudning qonuniy kuchga kirgan hukmi aybini aniqlaguncha"
+   ],
+   "c": 3,
+   "e": "Jinoyat sodir etishda ayblanayotgan shaxs uning aybi ochiq sud muhokamasi yo‘li bilan isbotlanmaguncha va sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha aybsiz deb hisoblanadi.",
+   "asos": "Konstitutsiya 28-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-03-64",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi xalqaro munosabatlarning qanday subyekti hisoblanadi?",
+   "o": [
+    "Cheklangan huquqli subyekti",
+    "To‘la huquqli subyekti",
+    "Ikkinchi darajali subyekti",
+    "Shartli huquqli subyekti"
+   ],
+   "c": 1,
+   "e": "Asosiy qonun davlatning tashqi suverenitetini uni xalqaro munosabatlarning to‘la huquqli subyekti deb e’tirof etish orqali mustahkamlaydi.",
+   "asos": "Konstitutsiya 17-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-03-65",
+   "tur": "test",
+   "q": "«Narvoniya» davlati tashqi siyosatini va xalqaro shartnomalar tuzishni boshqa davlat ko‘rsatmasi bilan olib boradi, ichkarida esa uning hukumati faqat poytaxt atrofida qarorlarini o‘tkaza oladi. Ma’ruzaga ko‘ra ichki va tashqi suverenitet nisbati haqida qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Ichki suverenitet tashqi suverenitetga bog‘liq emas va mustaqil saqlanadi",
+    "Tashqi suverenitet ichki suverenitetsiz ham to‘liq amal qiladi",
+    "Ular ajralmas: birining zaifligi ikkinchisini ham zaiflashtiradi",
+    "Tashqi suverenitet ichki suverenitetning o‘rnini bosadi"
+   ],
+   "c": 2,
+   "e": "Tashqi mustaqillikni yo‘qotgan davlat ichki ustunlikni ham to‘liq saqlab qola olmaydi, ichki ustunligi yo‘q hokimiyat esa xalqaro munosabatlarda mustaqil subyekt sifatida harakat qila olmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-66",
+   "tur": "test",
+   "q": "Xorijiy platforma O‘zbekiston fuqarolarining shaxsiy ma’lumotlarini boshqa davlat hududidagi serverlarda saqlaydi. Ma’ruzaga ko‘ra bu hodisa suverenitetga doir qaysi konsepsiyani ishlab chiqishni taqozo etadi?",
+   "o": [
+    "Raqamli suverenitet konsepsiyasini",
+    "Bo‘lingan suverenitet konsepsiyasini",
+    "Xalq suvereniteti konsepsiyasini",
+    "Milliy xavfsizlik konsepsiyasini"
+   ],
+   "c": 0,
+   "e": "Internet va bulutli texnologiyalar hududiy chegaralarni tan olmaydi; bu hududiy oliylik prinsipini yangicha talqin qilish — raqamli suverenitet konsepsiyasini ishlab chiqishni talab qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-67",
+   "tur": "test",
+   "q": "Yirik raqamli platforma O‘zbekistondan daromad olib, mahalliy soliq va mehnat qoidalariga amal qilishdan bosh tortmoqda; uning iqtisodiy salohiyati ayrim davlatlarnikidan ustun. Ma’ruzaga ko‘ra bu suverenitetning qaysi zamonaviy muammosiga mos?",
+   "o": [
+    "Integratsiya birlashmalarida vakolatlarning umumiy organlarga o‘tishi",
+    "Xalqaro majburiyatlar orqali o‘z-o‘zini cheklash",
+    "Transmilliy iqtisodiy kuchning milliy tartibga solishga qarshiligi",
+    "Xalqaro tashkilotlarning reyting va tavsiyalari ta’siri"
+   ],
+   "c": 2,
+   "e": "Yirik transmilliy korporatsiyalar va raqamli platformalarning iqtisodiy salohiyati ayrim davlatlarnikidan ustun bo‘lib, ular soliq, mehnat va axborot sohasidagi milliy tartibga solishga qarshilik ko‘rsatishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-68",
+   "tur": "test",
+   "q": "Davlat rivojlangani sari mudofaa, ta’lim, sog‘liqni saqlash va ekologik muhitni ta’minlash kengayib bormoqda. Ma’ruzaga ko‘ra bu davlat mohiyatining qaysi qirrasi kuchayayotganini ko‘rsatadi?",
+   "o": [
+    "Sinfiy-guruhiy qirra",
+    "Elitar-ekspert qirra",
+    "Texnokratik qirra",
+    "Umumijtimoiy qirra"
+   ],
+   "c": 3,
+   "e": "Davlat mohiyatida sinfiy va umumijtimoiy qirralar mavjud; rivojlanish tendensiyasi umumijtimoiy qirraning kuchayishidir, bu davlatni umumiy ne’matlarning ta’minotchisi sifatida ko‘rsatadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-69",
+   "tur": "test",
+   "q": "Talaba Odilov Zafar: «Konstitutsiyada davlat dunyoviy deb yozilgan, demak davlat dinga qarshi», dedi. Ma’ruzaga ko‘ra dunyoviylik nimani anglatadi?",
+   "o": [
+    "Davlatning barcha e’tiqod egalariga nisbatan betarafligini",
+    "Diniy tashkilotlar faoliyatining davlat tomonidan taqiqlanishini",
+    "Diniy tashkilotlarning davlat organlari vazifalarini bajarishini",
+    "Davlat dinining ta’lim tizimida majburiy o‘qitilishini"
+   ],
+   "c": 0,
+   "e": "Dunyoviylik dinga qarshilik emas, balki davlat va diniy tashkilotlarning o‘zaro ajratilganligi, davlatning barcha e’tiqod egalariga nisbatan betarafligi va vijdon erkinligining kafolatidir.",
+   "asos": "Konstitutsiya 1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-70",
+   "tur": "test",
+   "q": "Qadimgi davlatda quldorning qulni sotishi va almashtirishi mulkiy huquq sifatida tan olingan, qul esa huquq subyekti hisoblanmagan. Ma’ruzaga ko‘ra bu formatsion yondashuvdagi qaysi davlat tipiga mos keladi?",
+   "o": [
+    "Feodal davlati",
+    "Quldorlik davlati",
+    "Burjua davlati",
+    "Sotsialistik davlat"
+   ],
+   "c": 1,
+   "e": "Quldorlik davlatida iqtisodiy negiz quldorlarning ishlab chiqarish vositalariga va qulning shaxsiga mulkchiligi bo‘lgan; qul huquq obyekti, ya’ni «gapiruvchi qurol» deb qaralgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-71",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra Arastu «yetuk va o‘zini o‘zi ta’minlaydigan umumiylik» deb ta’riflagan antik davr davlati qanday ataladi? (1 so‘z)",
+   "w": "polis",
+   "len": 5,
+   "e": "Arastu davlat maqsadini shunchaki birga yashash emas, balki «yaxshi hayot», ya’ni fuqarolarning ma’naviy kamoloti deb belgilagan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-72",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra rivojlanish darajasi bo‘yicha davlatlar industrial, postindustrial va ___ davlatlariga ajratiladi. Tushirib qoldirilgan so‘zni yozing.",
+   "w": "axborot",
+   "len": 7,
+   "e": "Bu tipologiya texnologik daraja mezoniga tayanadi va siyosiy rejim, huquq bilan bog‘liqlik hamda iqtisodiy ishtirok bo‘yicha tipologiyalarni to‘ldiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-73",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra plyuralistik demokratiya nazariyasi vakillari G. Laski, M. Dyuverje va R. ... hisoblanadi. Familiyani yozing.",
+   "w": "dal",
+   "len": 3,
+   "e": "Bu nazariya zamonaviy jamiyatda yagona hukmron sinf ham, yagona elita ham yo‘qligini va hokimiyat manfaatlar guruhlari o‘rtasida taqsimlanganini asoslaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-74",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra turli mualliflar sivilizatsiyalar sonini 5 tadan nechtagacha farqli belgilaydi?",
+   "v": 30,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Sivilizatsiya tushunchasining o‘zi noaniq va uni o‘lchash mezonlari yo‘q; bu sivilizatsion yondashuvning kamchiliklaridan biri hisoblanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-75",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra suverenitetning zamonaviy muammolari nechta yo‘nalishga guruhlanadi?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Yo‘nalishlar globallashuv, iqtisodiy integratsiya va transmilliy muammolar ta’sirida davlatning yolg‘iz harakat qilish imkoniyati cheklanishini turli jihatdan yoritadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-76",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra Maks Veber hukmronlikning nechta sof tipini ajratgan?",
+   "v": 3,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Veber hokimiyatning legitimlik asosi, ya’ni aholi hokimiyatni nima uchun haqli deb tan olishi mezoni bo‘yicha davlatlarni tiplashtirgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-77",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekistonning davlat chegarasi va hududi daxlsiz va bo‘linmasdir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Asosiy qonun davlat chegarasi va hududining daxlsizligi hamda bo‘linmasligini bevosita mustahkamlaydi, shu bois uning bir qismini alohida davlat sifatida ajratib bo‘lmaydi.",
+   "asos": "Konstitutsiya 3-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-03-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra tanqidchilar plyuralistik nazariyada manfaatlar guruhlarining resurslari teng emasligini ta’kidlaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Nazariya hokimiyat guruhlar o‘rtasida taqsimlangan, davlat esa hakam, deb hisoblaydi; tanqidchilar esa guruhlarning imkoniyatlari bir xil emasligiga e’tibor qaratadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-79",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra kibernetik modelda davlat mexanizmi bo‘g‘inlarini ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Kirish",
+    "Qayta ishlash",
+    "Chiqish",
+    "Teskari aloqa"
+   ],
+   "e": "Avval aholining talablari tizimga kiradi, so‘ng qaror qabul qilinadi, qarorlar hujjat shaklida chiqadi va natijalar to‘g‘risidagi axborot tizimga qaytadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-03-80",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra davlat belgilarining quyidagilarini ma’ruzadagi tartibda (uchinchidan oltinchigacha) joylashtiring.",
+   "o": [
+    "Ommaviy hokimiyat va davlat apparati",
+    "Soliqlar va yig‘imlar tizimi",
+    "Huquq ijodkorligi monopoliyasi",
+    "Qonuniy majburlov monopoliyasi"
+   ],
+   "e": "Ma’ruzada ular ketma-ket uchinchi, to‘rtinchi, beshinchi va oltinchi belgi sifatida bayon etiladi.",
    "asos": "",
    "daraja": 2,
    "vaziyat": false,

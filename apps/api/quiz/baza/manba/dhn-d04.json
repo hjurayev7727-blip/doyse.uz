@@ -8,7 +8,8 @@
   "Fan dasturi 2026-2027: M4/S4 «Davlatning funksiyalari»",
   "Ma’ruza M04, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 4-bob «Davlatning funksiyalari»",
-  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 4, 17, 18, 20, 21, 43, 46–50, 53, 55, 63–68, 93, 109, 148, 149, 152, 153-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145"
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 4, 17, 18, 20, 21, 43, 46–50, 53, 55, 63–68, 93, 109, 148, 149, 152, 153-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 11, 28-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145"
  ],
  "savollar": [
   {
@@ -814,6 +815,486 @@
     "Integratsiyalashgan bosqich"
    ],
    "e": "Bosqichlar davlat va fuqaro o‘rtasidagi elektron o‘zaro aloqaning chuqurlashib borishini aks ettiradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-51",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra funksiyani amalga oshirish jarayonida olingan natijalar maqsad va vazifalarga qanday ta’sir ko‘rsatadi?",
+   "o": [
+    "Maqsadni o‘zgarmas qoldirib, vazifalarni bekor qiladi",
+    "Vazifalarni aniqlashtiradi, ba’zan maqsadni o‘zgartiradi",
+    "Faoliyat yo‘nalishini maqsad o‘rniga qo‘yadi",
+    "Vazifalarga ta’sir qilmaydi, chunki bog‘liqlik bir tomonlama"
+   ],
+   "c": 1,
+   "e": "Maqsad vazifani, vazifa funksiyani belgilaydi; shu bilan birga amalga oshirilgan funksiya natijalari teskari yo‘nalishda vazifalarni aniqlashtiradi va maqsadni qayta shakllantirishga ham olib kelishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-52",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra funksiyaning «davlat hokimiyati vositalari bilan ta’minlanishi» belgisida davlat qaysi resurslarga tayanadi?",
+   "o": [
+    "Moliyaviy, mafkuraviy va diplomatik resurslarga",
+    "Tashkiliy, texnologik va xalqaro resurslarga",
+    "Majburlov, axborot va tabiiy resurslarga",
+    "Moliyaviy, tashkiliy va majburlov resurslariga"
+   ],
+   "c": 3,
+   "e": "Funksiyani amalga oshirishda davlat o‘zining moliyaviy, tashkiliy va majburlov resurslariga tayanadi; bu uni xususiy yoki jamoat tashkilotlarining faoliyatidan ajratib turadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-53",
+   "tur": "test",
+   "q": "Davlat mohiyati o‘zgargach, uning faoliyat yo‘nalishlarining mazmuni ham yangicha tus oldi. Ma’ruzaga ko‘ra bu funksiyaning qaysi belgisini ko‘rsatadi?",
+   "o": [
+    "Davlat mohiyati bilan bog‘liqligini",
+    "Kompleks, yaxlit xususiyatini",
+    "Nisbatan barqaror bo‘lishini",
+    "Huquqiy shaklda ifodalanishini"
+   ],
+   "c": 0,
+   "e": "Funksiyalarning mazmuni davlatning mohiyati va ijtimoiy vazifasi bilan bevosita belgilanadi, shu sababli davlat mohiyati o‘zgarganda funksiyalar mazmuni ham o‘zgaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-54",
+   "tur": "test",
+   "q": "Parlament nazorati, moliyaviy nazorat va prokuror nazorati alohida tizimga birlashdi. Ma’ruzaga ko‘ra ayrim mualliflar shu sabab 3 ta funksiyaga nimani qo‘shadi?",
+   "o": [
+    "Mudofaa funksiyasini",
+    "Axborot funksiyasini",
+    "Nazorat funksiyasini",
+    "Xalqaro hamkorlik funksiyasini"
+   ],
+   "c": 2,
+   "e": "Hokimiyat tarmoqlari bo‘yicha tasnifda qonun chiqaruvchi, ijro etuvchi va sud funksiyalariga ayrim mualliflar to‘rtinchi sifatida nazorat funksiyasini ham qo‘shadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-55",
+   "tur": "test",
+   "q": "Davlat xizmatchilarini tayyorlash va arxiv ishini tashkil etish ma’ruzaga ko‘ra noasosiy funksiyalar sirasiga kiradi. «Noasosiy» atamasi nimani bildiradi?",
+   "o": [
+    "Funksiyalarning ahamiyatsiz, ikkinchi darajali ekanini",
+    "Funksiyalarning vaqtinchalik xarakterga egaligini",
+    "Hosila, asosiylarga xizmat qiluvchi xarakterini",
+    "Ularni bajarish davlat uchun majburiy emasligini"
+   ],
+   "c": 2,
+   "e": "«Noasosiy» atamasi funksiyalarning ahamiyatsizligini emas, hosila xarakterini bildiradi: ular mustaqil bo‘lmay, asosiy funksiyalarning texnik-ta’minot qismi sifatida ularga xizmat qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-56",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra funksiyalarni hokimiyat tarmoqlari bo‘yicha tasniflashning normativ asosi Konstitutsiyaning qaysi moddasi?",
+   "o": [
+    "11-modda",
+    "1-modda",
+    "13-modda",
+    "17-modda"
+   ],
+   "c": 0,
+   "e": "Davlat hokimiyati tizimining qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipi shu moddada mustahkamlangan va funksiyalarni tarmoqlar bo‘yicha ajratish uchun asos bo‘ladi.",
+   "asos": "Konstitutsiya 11-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-04-57",
+   "tur": "test",
+   "q": "Fuqaro Aliyev Sardor mulk huquqi buzilgani sababli sudga murojaat qildi va sud huquqni tikladi. Ma’ruzaga ko‘ra ta’sir usuli bo‘yicha bu qaysi funksiyalarga mos keladi?",
+   "o": [
+    "Tartibga soluvchi funksiyalarga",
+    "Vaqtinchalik rejimdagi funksiyalarga",
+    "Noasosiy, hosila funksiyalarga",
+    "Qo‘riqlovchi (himoya) funksiyalarga"
+   ],
+   "c": 3,
+   "e": "Qo‘riqlovchi funksiyalar mavjud tartibni buzilishdan himoya qilishga, buzilgan huquqni tiklashga qaratiladi; tartibga soluvchi funksiyalar esa munosabatlarni yo‘lga qo‘yish va rivojlantirishni ifodalaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-58",
+   "tur": "test",
+   "q": "Moliya vazirligi davlat xarajatlari tasnifini tuzmoqda. Ma’ruzaga ko‘ra bu tasnif ko‘p jihatdan nimani takrorlaydi?",
+   "o": [
+    "Davlat organlarining ierarxiyasini",
+    "Davlat funksiyalari tasnifini",
+    "Soliq turlari ro‘yxatini",
+    "Davlat organlarining shtat jadvalini"
+   ],
+   "c": 1,
+   "e": "Funksiyalar tasnifining amaliy qiymatlaridan biri shuki, u budjet mablag‘larini taqsimlash mantiqini asoslaydi va davlat xarajatlari tasnifi ko‘p jihatdan unga tayanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Konstitutsiya 1-moddasidagi qaysi tavsif ijtimoiy funksiyani ixtiyoriy xayriyadan konstitutsiyaviy majburiyat darajasiga ko‘taradi?",
+   "o": [
+    "Ijtimoiy davlat",
+    "Huquqiy davlat",
+    "Suveren davlat",
+    "Dunyoviy davlat"
+   ],
+   "c": 0,
+   "e": "Davlatning ijtimoiy deb tavsiflanishi aholiga munosib turmush darajasi va ijtimoiy himoyani ta’minlashni ixtiyoriy tadbir emas, majburiy vazifa qiladi; huquqiy davlat tavsifi esa funksiyalar huquqiy shakllarda bajarilishini bildiradi.",
+   "asos": "Konstitutsiya 1-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-04-60",
+   "tur": "test",
+   "q": "Mahalla tizimida kam ta’minlangan oilaning muhtojlik holati o‘rganilib, yagona tizimga kiritildi. Ma’ruzaga ko‘ra ijtimoiy yordam tayinlashdagi birinchi huquqiy bosqich nima?",
+   "o": [
+    "Nafaqa tayinlash to‘g‘risida qaror qabul qilinishi",
+    "Ijtimoiy ta’minot huquqiy munosabatining vujudga kelishi",
+    "Muhtojlik holatining yuridik fakt sifatida qayd etilishi",
+    "Qarorning yuqori turuvchi organga shikoyat qilinishi"
+   ],
+   "c": 2,
+   "e": "Avval muhtojlik holati yuridik fakt sifatida qayd etiladi, so‘ng huquqni qo‘llash hujjati — nafaqa tayinlash qarori qabul qilinadi, uchinchi bosqichda esa ijtimoiy ta’minot huquqiy munosabati vujudga keladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-61",
+   "tur": "test",
+   "q": "Tergov davom etayotgan ayblanuvchi Mirzayev Botir uchun hali hukm chiqmagan. Konstitutsiyaga ko‘ra u qachongacha aybsiz hisoblanadi?",
+   "o": [
+    "Birinchi instansiya sudi hukm chiqarib bo‘lguncha",
+    "Aybi sudda isbotlanib, hukm qonuniy kuchga kirguncha",
+    "Ayblov xulosasi prokuror tomonidan tasdiqlanguncha",
+    "Tergov organi unga rasman ayb e’lon qilguncha"
+   ],
+   "c": 1,
+   "e": "Aybsizlik prezumpsiyasi huquqni muhofaza qilish funksiyasining chegarasini belgilaydi: shaxs aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasida isbotlanmaguncha va hukm qonuniy kuchga kirmaguncha aybsiz hisoblanadi.",
+   "asos": "Konstitutsiya 28-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-04-62",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra ekologik funksiya mustaqil yo‘nalish sifatida qachon ajralib chiqqan va bu nima bilan izohlanadi?",
+   "o": [
+    "XIX asr boshida, dehqonchilik kengayishi tufayli",
+    "XVIII asr oxirida, shaharlar o‘sishi tufayli",
+    "XXI asr boshida, raqamli iqtisodiyot tufayli",
+    "XX asrning 2-yarmida, sanoatlashuv tufayli"
+   ],
+   "c": 3,
+   "e": "Ekologik funksiyaning mustaqil yo‘nalish sifatida ajralishi XX asrning 2-yarmiga to‘g‘ri keladi va sanoatlashuvning tabiatga ta’siri bilan izohlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-63",
+   "tur": "test",
+   "q": "Davlat muhim axborot infratuzilmasini kiberhujumlardan himoya qilish tizimini yaratdi. Ma’ruzaga ko‘ra bu qaysi funksiya mazmunining kengayishiga misol?",
+   "o": [
+    "Iqtisodiy funksiya",
+    "Ekologik funksiya",
+    "Ijtimoiy funksiya",
+    "Mudofaa funksiyasi"
+   ],
+   "c": 3,
+   "e": "Zamonaviy sharoitda mudofaa funksiyasiga an’anaviy harbiy jihat bilan birga kiberxavfsizlik, muhim axborot infratuzilmasini himoya qilish va gibrid tahdidlarga qarshilik ko‘rsatish ham kiritilmoqda.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-64",
+   "tur": "test",
+   "q": "Xorijiy investor Samarqand viloyatida tranzit logistika markazi qurmoqchi. Ma’ruzaga ko‘ra O‘zbekiston uchun jahon iqtisodiy tizimiga integratsiya funksiyasi nima uchun alohida ahamiyatga ega?",
+   "o": [
+    "Mamlakat jahon bozori bilan hamkorlikdan voz kechgan",
+    "Dengizga chiqish imkoni yo‘q, tranzit hamkorligiga muhtoj",
+    "Xorijiy investitsiyalar uchun kafolatlar berilmaydi",
+    "Tashqi savdoni yagona davlat monopoliyasi amalga oshiradi"
+   ],
+   "c": 1,
+   "e": "O‘zbekiston dengizga chiqish imkoni yo‘q davlat bo‘lgani uchun transport-tranzit yo‘laklarini rivojlantirish va qo‘shni davlatlar bilan transport-kommunikatsiya hamkorligi bu funksiyaning muhim qismidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-65",
+   "tur": "test",
+   "q": "O‘zbekiston prokuraturasi xorijiy davlat so‘roviga binoan jinoiy ish bo‘yicha yordam ko‘rsatmoqda. Ma’ruzaga ko‘ra bu xalqaro hamkorlik funksiyasining qaysi huquqiy shakli?",
+   "o": [
+    "Xalqaro shartnoma loyihasini tayyorlash",
+    "Davlat tili ravnaqini ta’minlash",
+    "Jinoiy ishlar bo‘yicha huquqiy yordam",
+    "Soliq imtiyozlarini joriy etish"
+   ],
+   "c": 2,
+   "e": "Xalqaro hamkorlik funksiyasi xalqaro shartnomalar tuzish, xalqaro tashkilotlarda ishtirok etish, diplomatik va konsullik munosabatlarini o‘rnatish, jinoiy ishlar bo‘yicha huquqiy yordam ko‘rsatish va ekstraditsiya shakllarida amalga oshiriladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-66",
+   "tur": "test",
+   "q": "Bozor atrofida chiqindini markazlashgan tarzda chiqarishga o‘tgan tadbirkorlarga ijara to‘lovi bo‘yicha chegirma joriy etildi. Ma’ruzaga ko‘ra bunda qaysi usul va shakl qo‘llangan?",
+   "o": [
+    "Rag‘batlantirish usuli, huquqni qo‘llash shakli",
+    "Ishontirish usuli, tashkiliy-mafkuraviy shakl",
+    "Majburlash usuli, huquqni muhofaza qilish shakli",
+    "Rag‘batlantirish usuli, huquq ijodkorligi shakli"
+   ],
+   "c": 0,
+   "e": "Ixtiyoriy qonuniy xulq-atvor uchun qo‘shimcha manfaat berish rag‘batlantirish usuli, chegirmani yakka tartibda joriy etish esa huquqni qo‘llash shaklidir; umummajburiy qoida belgilash bo‘lganida huquq ijodkorligi shakli bo‘lardi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-67",
+   "tur": "test",
+   "q": "Vazirlikda buxgalteriya hisobi, statistika va hujjat aylanishi yo‘lga qo‘yildi. Ma’ruzaga ko‘ra bu funksiyani amalga oshirishning qaysi shakli?",
+   "o": [
+    "Tashkiliy-tartibga soluvchi ish",
+    "Tashkiliy-mafkuraviy ish",
+    "Tashkiliy-xo‘jalik ishlari",
+    "Huquqni qo‘llash faoliyati"
+   ],
+   "c": 2,
+   "e": "Tashkiliy-xo‘jalik ish buxgalteriya hisobi, statistika, moddiy-texnik ta’minot va hujjat aylanishini qamrab oladi; rejalashtirish va muvofiqlashtirish tashkiliy-tartibga soluvchi ishga kiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-68",
+   "tur": "test",
+   "q": "«Xizmat ko‘rsatuvchi davlat» konsepsiyasiga ko‘ra davlat xizmatining sifati ma’ruzada qaysi mezonlar bilan baholanadi?",
+   "o": [
+    "Ko‘rsatilgan xizmatlar soni va undirilgan yig‘imlar hajmi",
+    "Xodimlar soni va malaka darajasidagi o‘sish",
+    "Organning ierarxiyadagi o‘rni va vakolatlari doirasi",
+    "Foydalanuvchi qulayligi, muddat va xarajat qisqarishi"
+   ],
+   "c": 3,
+   "e": "Konsepsiyada davlat organi faoliyatining natijasi fuqaroga ko‘rsatilgan xizmat deb qaraladi va uning sifati foydalanuvchining qulayligi hamda muddat va xarajatlar qisqarishi bilan o‘lchanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-69",
+   "tur": "test",
+   "q": "Fuqaro Nazarov Shohruh my.gov.uz portalida arizasini elektron raqamli imzo bilan tasdiqladi. Ma’ruzaga ko‘ra bu imzo qanday huquqiy maqomga ega?",
+   "o": [
+    "Qo‘lyozma imzoga tenglashtirilgan, teng kuchga ega",
+    "Shaxsni aniqlash vositasi bo‘lib, imzo o‘rnini bosmaydi",
+    "Sud tartibida tasdiqlangandan keyin kuchga kiradi",
+    "Qog‘oz ariza bilan birga taqdim etilganda e’tirof etiladi"
+   ],
+   "c": 0,
+   "e": "Raqamli davlat xizmatlarida arizaning elektron shakli qog‘oz shakl bilan teng yuridik kuchga ega deb tan olingan va elektron raqamli imzo qo‘lyozma imzoga tenglashtirilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-70",
+   "tur": "test",
+   "q": "Fuqaro Ergashev Doston uchun elektron tizim xizmatni avtomatik tarzda rad etdi. Ma’ruzaga ko‘ra quyidagilardan qaysi biri qonunchilikda aniq yechim talab qiladigan masala sifatida ko‘rsatilgan?",
+   "o": [
+    "Elektron imzoning qo‘lyozma imzo bilan tenglashtirilishi",
+    "Avtomatlashtirilgan qarorni shikoyat qilish tartibi",
+    "Elektron arizaning qog‘oz ariza bilan tengligi",
+    "Davlat bojini masofadan onlayn to‘lash imkoniyati"
+   ],
+   "c": 1,
+   "e": "Raqamlashtirish yangi huquqiy risklarni keltirib chiqaradi: ma’lumotlar bazasidagi xato uchun javobgarlik, avtomatlashtirilgan qaror qabul qilinganda uni shikoyat qilish tartibi va raqamli imkoniyatlari yo‘q fuqarolar huquqlari aniq yechim talab qiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-71",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra davlat funksiyalari hokimiyat tarmoqlari bo‘yicha tasniflanganda sud hokimiyatiga xos funksiya qanday ataladi?",
+   "w": "yurisdiksion",
+   "len": 12,
+   "e": "Qonun chiqaruvchi funksiya huquq ijodkorligi, ijro etuvchi funksiya boshqaruv, sud funksiyasi esa yurisdiksion funksiya deb ataladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-72",
+   "tur": "yoz",
+   "q": "Davlat ayblanuvchini jinoiy javobgarlikka tortish yoki jazoni ijro etish uchun boshqa davlatga topshirishi ma’ruzada qaysi atama bilan ataladi?",
+   "w": "ekstraditsiya",
+   "len": 13,
+   "e": "Ekstraditsiya jinoiy ishlar bo‘yicha huquqiy yordam bilan birga xalqaro hamkorlik funksiyasining huquqiy shakllaridan biri sifatida ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-73",
+   "tur": "yoz",
+   "q": "Moliyaviy-nazorat funksiyasi doirasida davlat jinoiy faoliyatdan olingan daromadlarni qanday qilishga qarshi kurashadi? Bir so‘zda yozing.",
+   "w": "legallashtirish",
+   "len": 15,
+   "e": "Moliyaviy-nazorat funksiyasi daromadlarni shakllantirish, budjetni taqsimlash va ishlatish ustidan nazoratdan tashqari jinoiy faoliyatdan olingan daromadlarni legallashtirishga qarshi kurashni ham qamrab oladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-74",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra davlat funksiyasining nechta belgisi sanab o‘tilgan?",
+   "v": 6,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ma’ruzada funksiyaning kompleks xususiyati, mohiyat bilan bog‘liqligi, obyektiv shartlanganligi, nisbatan barqarorligi, huquqiy shaklda amalga oshirilishi va hokimiyat vositalari bilan ta’minlanishi belgilari keltirilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-75",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra ichki funksiyalar qatorida nechta yo‘nalish sanab o‘tilgan?",
+   "v": 7,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ichki funksiyalarga iqtisodiy, ijtimoiy, moliyaviy-nazorat, huquqni muhofaza qilish, ekologik, madaniy-tarbiyaviy va axborot funksiyalari kiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-76",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra davlatning tashqi funksiyalari nechta yo‘nalishdan iborat?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Tashqi funksiyalar mudofaa, xalqaro hamkorlik, jahon iqtisodiy tizimiga integratsiya va global ekologik muammolarni hal etishda ishtirok etishdan iborat.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-77",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra normativ-huquqiy hujjatlar loyihalarining regulation.gov.uz portalida ommaviy muhokamaga qo‘yilishi huquq ijodkorligi shaklining ochiqligini oshiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Loyihalarni ommaviy muhokamaga qo‘yish va tartibga solish ta’sirini baholash huquq ijodkorligi shaklining ochiqligini kuchaytiradi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra Orol dengizi muammosi ekologik funksiyaning faqat ichki qirrasiga taalluqli, chunki unda xalqaro-huquqiy vositalar qo‘llanilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Orol misolida ekologik funksiyaning ichki va tashqi qirralari uzviy birlikda namoyon bo‘ladi: ichki chora-tadbirlar bilan birga qo‘shni davlatlar va xalqaro tashkilotlar bilan hamkorlik ham zarur.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-79",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra davlat funksiyalarining tasnif mezonlarini ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Amal qilish yo‘nalishi",
+    "Amal qilish muddati",
+    "Ahamiyati",
+    "Hokimiyat tarmoqlari"
+   ],
+   "e": "Ma’ruzada mezonlar ketma-ket amal qilish yo‘nalishi, muddati, ahamiyati va hokimiyat tarmoqlari bo‘yicha bayon etiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-04-80",
+   "tur": "tr",
+   "q": "My.gov.uz portalida tadbirkor sifatida ro‘yxatdan o‘tish bosqichlarini ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Elektron raqamli imzo orqali shaxsni tasdiqlash",
+    "Arizani elektron shaklda to‘ldirish",
+    "Davlat bojini onlayn to‘lash",
+    "Ro‘yxatdan o‘tkazish hujjatini elektron ko‘rinishda olish"
+   ],
+   "e": "Avval shaxs elektron imzo bilan tasdiqlanadi, so‘ng ariza to‘ldiriladi, boj onlayn to‘lanadi va yakunda hujjat elektron ko‘rinishda beriladi.",
    "asos": "",
    "daraja": 3,
    "vaziyat": false,

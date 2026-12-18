@@ -10,7 +10,11 @@
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 03.02.2006 yildagi 1-son «Sudlar tomonidan jinoyat uchun jazo tayinlash amaliyoti to‘g‘risida»gi qarori, amaldagi tahrir (lex.uz/docs/-1455976); 27 va 30-1-bandlardagi «faqat 2 turdagi jinoyat» qoidasi JKning O‘RQ-1180 tahriridan oldingi holatni aks ettiradi",
   "S.M. Jo‘rayev. Ma’ruza matni M11: Jazoning tushunchasi, maqsadlari va jazolar tizimi (Cyber University, 2026)",
   "Jinoyat huquqi (Umumiy qism) darsligi (jinoyat-yagona-kitob), XIII–XIV boblar",
-  "Jinoyat huquqi 1 fan dasturi, 11-mavzu: Jazoning tushunchasi, maqsadlari va jazolar tizimi"
+  "Jinoyat huquqi 1 fan dasturi, 11-mavzu: Jazoning tushunchasi, maqsadlari va jazolar tizimi",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 42–52-moddalar (lex.uz/docs/111453, amaldagi o‘zbekcha va ruscha matn, 2026-dekabr; 50 va 51-moddalar 2026-yil 14-oktabrdagi O‘RQ-1180-son Qonun tahririda)",
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 03.02.2006 yildagi 1-son «Sudlar tomonidan jinoiy jazo tayinlash amaliyoti to‘g‘risida»gi qarori, amaldagi tahrir (2025-yil 24-noyabrdagi 22-son o‘zgartirishlari bilan) (lex.uz/docs/-1455976), 5, 15, 18–23, 26–29-bandlar",
+  "S.M. Jo‘rayev. Ma’ruza matni M11: Jazoning tushunchasi, maqsadlari va jazolar tizimi (Cyber University, 2026), 1, 4, 5-bo‘limlar",
+  "Jinoyat huquqi (Umumiy qism) darsligi (jinoyat-yagona-kitob), jazo tushunchasi va jazolar tizimi bo‘limlari"
  ],
  "savollar": [
   {
@@ -822,6 +826,486 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "jh1-11-51",
+   "tur": "test",
+   "q": "Jinoyat kodeksiga ko‘ra, jarima tariqasidagi jazo bazaviy hisoblash miqdorining qaysi oralig‘ida belgilanadi?",
+   "o": [
+    "10 baravaridan 500 baravarigacha",
+    "5 baravaridan 600 baravarigacha",
+    "1 baravaridan 300 baravarigacha",
+    "25 baravaridan 1000 baravarigacha"
+   ],
+   "c": 1,
+   "e": "Jarima bazaviy hisoblash miqdorining 5 baravaridan 600 baravarigacha miqdorda belgilanadi.",
+   "asos": "JK 44-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-52",
+   "tur": "test",
+   "q": "Karimova Mohira 56 yoshda; sanksiyada axloq tuzatish ishlari va jarima nazarda tutilgan. Plenumga ko‘ra, unga axloq tuzatish ishlarini tayinlash mumkinmi?",
+   "o": [
+    "Ha, 60 yoshdan oshgan ayollarga bu jazo qo‘llanmaydi",
+    "Ha, chunki bu cheklov erkaklarga nisbatan qo‘llanadi",
+    "Yo‘q, bu jazo 50 yoshdan oshgan ayollarga qo‘llanmaydi",
+    "Yo‘q, 55 yoshdan oshgan ayollarga bu jazo qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Axloq tuzatish ishlari pensiya yoshiga to‘lgan shaxslarga, ya’ni 60 yoshdan oshgan erkaklar va 55 yoshdan oshgan ayollarga qo‘llanmaydi.",
+   "asos": "JK 46-modda 3-qism; Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 19-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-53",
+   "tur": "test",
+   "q": "Bank kassiri Davronov Sherzod lavozim vazifasi bilan bog‘liq holda o‘zlashtirish sodir etdi; sud unga axloq tuzatish ishlarini tayinlamoqda. Plenumga ko‘ra, bu jazoni qayerda o‘tash maqsadga muvofiq?",
+   "o": [
+    "Ijro organi belgilagan joyda",
+    "Avvalgi ish joyida, bankda",
+    "Mahkum tanlagan tashkilotda",
+    "Hukmda ko‘rsatilgan tashkilotda"
+   ],
+   "c": 0,
+   "e": "Axloq tuzatish ishlari odatda ish joyida o‘taladi; biroq jinoyat kasbiy vazifa bilan bog‘liq bo‘lsa va mahkumni avvalgi joyda qoldirish tarbiyaviy ahamiyatni pasaytirsa, ijro organi belgilagan joyda o‘talishi mumkin.",
+   "asos": "JK 46-modda 1-qism; Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 20-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-54",
+   "tur": "test",
+   "q": "Sud ozodlikni cheklashga hukm qilgan Nazarov Akmalga jabrlanuvchi zararini qoplash va ishga joylashish majburiyatini yuklamoqchi. Bu qonuniymi?",
+   "o": [
+    "Yo‘q, zararni qoplash fuqarolik da’vosi tartibida hal etiladi",
+    "Yo‘q, majburiyatlarni jazoni ijro etuvchi organ belgilaydi",
+    "Ha, sud bunday majburiyatlarni yuklashi mumkin",
+    "Ha, ammo bunga mahkumning roziligi talab qilinadi"
+   ],
+   "c": 2,
+   "e": "Ozodlikni cheklashda sud mahkumga zararni qoplash, ishga yoki o‘qishga joylashish kabi uning axloqan tuzalishiga yordam beradigan majburiyatlarni yuklashi mumkin.",
+   "asos": "JK 48-1-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-55",
+   "tur": "test",
+   "q": "Valiyev Sanjar 61 yoshda; qasddan odam o‘ldirishning og‘irlashtiruvchi holati uchun sudlanmoqda. Unga uzoq muddatli ozodlikdan mahrum qilish tayinlanishi mumkinmi?",
+   "o": [
+    "Ha, jinoyatning o‘ta og‘irligi tufayli yosh ahamiyatga ega emas",
+    "Ha, ammo muddat sanksiyaning 2/3 qismigacha kamayadi",
+    "Yo‘q, bunday jazo 65 yoshdan oshganlarga tayinlanmaydi",
+    "Yo‘q, 60 yoshdan oshgan erkakka bunday jazo tayinlanmaydi"
+   ],
+   "c": 3,
+   "e": "Uzoq muddatli ozodlikdan mahrum qilish ayolga, 18 yoshgacha jinoyat sodir etgan shaxsga va 60 yoshdan oshgan erkakka tayinlanishi mumkin emas.",
+   "asos": "JK 50-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-56",
+   "tur": "test",
+   "q": "Generalmayor Hasanov Botir o‘ta og‘ir jinoyat uchun sudlandi. Uni oliy harbiy unvondan mahrum qilish qanday tartibda amalga oshiriladi?",
+   "o": [
+    "Sud hukmi asosida kiritilgan taqdimnoma bilan",
+    "Sud hukmining o‘zida, taqdimnomasiz",
+    "Mudofaa vazirining buyrug‘i bilan, hukm asosisiz",
+    "Prezident farmoni bilan, sud ishtirokisiz"
+   ],
+   "c": 0,
+   "e": "Og‘ir yoki o‘ta og‘ir jinoyat uchun sudlangan oliy harbiy yoki maxsus unvon egasi unvondan sud hukmi asosida kiritilgan sud taqdimnomasi bilan mahrum qilinadi.",
+   "asos": "JK 52-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-57",
+   "tur": "test",
+   "q": "Sud Haydarov Elbekka 8 oy ozodlikdan mahrum qilishni tayinlamoqda. Plenumga ko‘ra, sud hukmda nimani asoslashi shart?",
+   "o": [
+    "Jazoni shartli qo‘llash mumkin emasligining sabablarini",
+    "Boshqa jazo qo‘llash imkoni yo‘qligi sabablarini",
+    "Ozodlikni cheklash tayinlanishi lozimligini",
+    "Jazo muddatini 1 yildan oshirish zarurligini"
+   ],
+   "c": 1,
+   "e": "Qisqa muddatli (1 yilgacha) ozodlikdan mahrum qilishni qo‘llashda sud ish holatlari va shaxsdan kelib chiqib, ozodlikdan mahrum qilish bilan bog‘liq bo‘lmagan jazo qo‘llash imkoni yo‘qligi sabablarini hukmda asoslaydi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 29-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-58",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri Jinoyat kodeksi 43-moddasidagi asosiy jazolar tizimiga kiradi?",
+   "o": [
+    "Mol-mulkni musodara qilish",
+    "Qamoqqa olish tariqasidagi jazo",
+    "Intizomiy qismga jo‘natish",
+    "Chet elga chiqarib yuborish"
+   ],
+   "c": 2,
+   "e": "Intizomiy qismga jo‘natish asosiy jazolar ro‘yxatida bor; qolgan jazo turlari Kodeksning jazolar tizimida nazarda tutilmagan.",
+   "asos": "JK 43-modda 1-qism «e» bandi",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-59",
+   "tur": "test",
+   "q": "Soliyev Doniyor 16 yoshda; uncha og‘ir bo‘lmagan jinoyat sodir etdi. Sud unga axloq tuzatish ishlarini 2 yilga tayinlamoqchi. Plenumga ko‘ra, bu qanday baholanadi?",
+   "o": [
+    "Mumkin, voyaga yetmaganlarga 6 oydan 3 yilgacha tayinlanadi",
+    "Mumkin emas, 16 yoshdan oshmaganlarga bu jazo qo‘llanmaydi",
+    "Mumkin, sud muddatni jinoyat og‘irligiga qarab belgilaydi",
+    "Mumkin emas, voyaga yetmaganlarga 1 oydan 1 yilgacha tayinlanadi"
+   ],
+   "c": 3,
+   "e": "Axloq tuzatish ishlari mehnatga layoqatli shaxsga 6 oydan 3 yilgacha, voyaga yetmaganlarga esa 1 oydan 1 yilgacha muddatga tayinlanadi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 18-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-60",
+   "tur": "test",
+   "q": "Plenumga ko‘ra, ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etgan shaxsga ozodlikdan mahrum qilish qaysi holda qo‘llanishi mumkin?",
+   "o": [
+    "Jamiyatdan ajratmay tuzatib bo‘lmasa",
+    "Jinoyat ilk bor sodir etilgan bo‘lsa",
+    "Jabrlanuvchi buni qat’iy talab qilsa",
+    "Sudlanuvchi aybini to‘liq tan olmasa"
+   ],
+   "c": 0,
+   "e": "Ozodlikdan mahrum qilish og‘ir va o‘ta og‘ir jinoyatlar uchun, yengil jinoyatlarda esa shaxsni jamiyatdan ajratmasdan tuzatishning imkoni bo‘lmagandagina qo‘llanadi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 26-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-61",
+   "tur": "test",
+   "q": "Plenumga ko‘ra, axloq tuzatish ishining o‘talmagan qismini ozodlikdan mahrum qilishga almashtirish masalasi qaysi holda mahkum ishtirokisiz hal etilishi mumkin?",
+   "o": [
+    "Mahkum ishtirok etishni xohlamasligini yozma bildirsa",
+    "Prokuror ishni mahkumsiz ko‘rishni so‘rab, iltimos taqdim etsa",
+    "Mahkum yashirinib yurgani yoki sudga kelmayotgani aniq bo‘lsa",
+    "Jazoni o‘tashdan jami 10 kun bo‘yin tovlangan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Bunday ish odatda mahkum ishtirokida ko‘riladi; ishtirokisiz faqat mahkumning yashirinib yurgani yoki sudga kelishdan bo‘yin tovlayotgani haqida ishonchli ma’lumotlar mavjud bo‘lgandagina hal etilishi mumkin.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 23-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-62",
+   "tur": "test",
+   "q": "Plenumga ko‘ra, axloq tuzatish ishini ozodlikni cheklash yoki ozodlikdan mahrum qilishga almashtirish masalasini hal qilishda sud qanday ma’lumotlarga ega bo‘lishi lozim?",
+   "o": [
+    "Mahkumning o‘rtacha oylik ish haqi miqdori haqidagi ma’lumotlarga",
+    "Ijro organi choralar ko‘rgani, mahkum ogohlantirilgani haqidagi",
+    "Jabrlanuvchining jazoni almashtirishga roziligi haqidagi ma’lumotlarga",
+    "Mahkum oilasining moddiy ahvoli va tarkibi haqidagi ma’lumotlarga"
+   ],
+   "c": 1,
+   "e": "Almashtirishda sud jazo ijrosini ta’minlash bo‘yicha ijro organi choralar ko‘rgani va mahkum jazoni o‘tashdan bosh tortgani uchun javobgarlik haqida ogohlantirilgani to‘g‘risidagi ma’lumotlarga ega bo‘lishi kerak.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 22-band",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-63",
+   "tur": "test",
+   "q": "Zokirov Alisher ijtimoiy xavfi katta bo‘lmagan jinoyatni birinchi marta sodir etdi va uni jamiyatdan ajratmay tuzatish mumkin; sanksiyada jarima, axloq tuzatish ishlari va ozodlikdan mahrum qilish bor. Plenumga ko‘ra, sud qanday yo‘l tutadi?",
+   "o": [
+    "Sanksiyadagi eng og‘ir jazoni tayinlash yo‘lini tutadi",
+    "Jazoning o‘rtacha muddatini tayinlash yo‘lini tutadi",
+    "Jarima tayinlashga majbur bo‘ladi, boshqa jazo qo‘llanmaydi",
+    "Ozodlikdan mahrum qilishsiz jazolardan to‘liq foydalanadi"
+   ],
+   "c": 3,
+   "e": "Sudlar ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlarda, axloqan tuzatish mumkin bo‘lgan shaxslarga ozodlikdan mahrum qilish bilan bog‘liq bo‘lmagan jazolar imkoniyatidan to‘liq foydalanishi kerak.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 5-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-64",
+   "tur": "test",
+   "q": "Plenum sudlarga jarima tariqasidagi jazoni qaysi jinoyatlarga nisbatan kengroq qo‘llashni tavsiya etadi?",
+   "o": [
+    "Ijtimoiy xavfi katta bo‘lmagan jinoyatlarga nisbatan",
+    "Sanksiyada nazarda tutilgan bo‘lsa, og‘ir jinoyatlarga ham",
+    "Ehtiyotsizlik oqibatidagi jinoyatlarga nisbatan",
+    "Moddiy zarar yetkazilgan jinoyatlarga nisbatan"
+   ],
+   "c": 1,
+   "e": "Jarimani nafaqat ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan, balki sanksiyada nazarda tutilgan bo‘lsa, og‘ir jinoyatlar bo‘yicha ham kengroq qo‘llash tavsiya etiladi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 15-band",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-65",
+   "tur": "test",
+   "q": "Ozodlikni cheklash uyni qisman tark etishni cheklash shaklida tayinlanganda, mahkum uydan qaysi vaqtda chiqishi mumkin?",
+   "o": [
+    "Kunduzi soat 8 dan 20 gacha, istalgan maqsadda",
+    "Do‘kon va dorixonaga borish uchun har kuni 2 soat",
+    "Sud har safar belgilagan aniq soatlarda",
+    "Ish yoki o‘qish va yo‘lga zarur vaqtda"
+   ],
+   "c": 3,
+   "e": "Ozodlikni cheklash uyni tark etishni to‘liq taqiqlash yoki ish yoki o‘qish vaqti hamda borib-kelish uchun zarur vaqtdan boshqa vaqtda chiqishni cheklash shaklida belgilanadi.",
+   "asos": "JK 48-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-66",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, jarima jazolarning ta’sir yo‘nalishi bo‘yicha qaysi guruhga kiradi?",
+   "o": [
+    "Mulkiy sohaga ta’sir qiluvchi jazolar",
+    "Mehnat sohasiga ta’sir qiluvchi jazolar",
+    "Erkinlikni cheklab qo‘yuvchi jazolar",
+    "Huquqiy holatga ta’sir qiluvchi jazolar"
+   ],
+   "c": 0,
+   "e": "Ta’sir yo‘nalishi bo‘yicha jarima mulkiy sohaga ta’sir qiluvchi jazo hisoblanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-11-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagilardan qaysi biri maxsus jazo hisoblanadi?",
+   "o": [
+    "Jarima to‘lash jazosi",
+    "Ozodlikdan mahrum qilish",
+    "Xizmat bo‘yicha cheklash",
+    "Ozodlikni cheklash jazosi"
+   ],
+   "c": 2,
+   "e": "Xizmat bo‘yicha cheklash faqat muayyan toifadagi shaxslarga (kontrakt bo‘yicha harbiy xizmatchilarga) tayinlanadigan maxsus jazo; qolganlari umumiy jazolardir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-11-68",
+   "tur": "test",
+   "q": "Nurmatov Shoxrux 2 yoshli farzandlikka olgan bolasini tarbiyalamoqda. Plenumga ko‘ra, unga axloq tuzatish ishlari tayinlanishi mumkinmi?",
+   "o": [
+    "Ha, bu cheklov ayollar uchun belgilangan, erkaklarga tegmaydi",
+    "Yo‘q, farzandlikka olgan shaxsga ham bu jazo qo‘llanmaydi",
+    "Ha, bola o‘z farzandi bo‘lmagani uchun cheklov tegishli emas",
+    "Yo‘q, chunki bola kamida 5 yoshgacha bo‘lishi talab etiladi"
+   ],
+   "c": 1,
+   "e": "Axloq tuzatish ishlari homilador va 3 yoshgacha bolasi bor ayollarga, shuningdek 3 yoshgacha bolani farzandlikka olgan yoki unga vasiy bo‘lgan shaxslarga qo‘llanmaydi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 19-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, aqli norasolik holatida ijtimoiy xavfli qilmish sodir etgan Sodiqov Anvarga tibbiy yo‘sindagi majburlov chorasi tayinlandi. Bu chora qanday baholanadi?",
+   "o": [
+    "Jazoning alohida turi, sudlanganlik yuzaga keladi",
+    "Asosiy jazo, muddati hukmda belgilanadi",
+    "Jazo emas va sudlanganlik keltirib chiqarmaydi",
+    "Qo‘shimcha jazo, davolash bilan birga qo‘llanadi"
+   ],
+   "c": 2,
+   "e": "Aqli norasoda ayb yo‘q, shuning uchun unga qo‘llanadigan chora jazo emas, davolash va jamiyat xavfsizligini ta’minlash vositasi; u sudlanganlikni keltirib chiqarmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-11-70",
+   "tur": "test",
+   "q": "Rahimov Sherzodga 2 yil ozodlikdan mahrum qilish shartli qo‘llandi va qo‘shimcha jazo sifatida 2 yil muayyan huquqdan mahrum qilish tayinlandi. Qo‘shimcha jazo muddati qachondan hisoblanadi?",
+   "o": [
+    "Hukm qonuniy kuchga kirgan paytdan",
+    "Hukm chiqarilgan kundan",
+    "Sinov muddati tugagan kundan",
+    "Hukm ijrosi boshlangan kundan"
+   ],
+   "c": 0,
+   "e": "Muayyan huquqdan mahrum qilish shartli hukm qilinganda yoki ozodlikdan mahrum qilish bo‘lmagan asosiy jazolarga qo‘shimcha tayinlanganda, uning muddati hukm qonuniy kuchga kirgan paytdan hisoblanadi.",
+   "asos": "JK 45-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-71",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, jarima muddatsiz jazo turi hisoblanadi, chunki u bir martalik undiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Muddat mezoni bo‘yicha jarima — bir martalik, shu sababli muddatsiz; umrbod ozodlikdan mahrum qilishning ham muddati belgilanmagan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-11-72",
+   "tur": "tf",
+   "q": "Majburiy jamoat ishlari mahkumga haq to‘lanadigan mehnatdan iborat jazodir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Majburiy jamoat ishlari ijtimoiy foydali ishlarni bepul bajarishga majburan jalb qilishdan iborat.",
+   "asos": "JK 45-1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-73",
+   "tur": "tf",
+   "q": "Ozodlikni cheklash eng ko‘pi bilan 3 yil muddatga tayinlanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ozodlikni cheklash 1 oydan 5 yilgacha muddatga tayinlanadi.",
+   "asos": "JK 48-1-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-74",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, Jinoyat kodeksi 43-moddasi 1-qismida 9 ta asosiy jazo turi sanab o‘tilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Jarima, muayyan huquqdan mahrum qilish, majburiy jamoat ishlari, axloq tuzatish ishlari, xizmat bo‘yicha cheklash, ozodlikni cheklash, intizomiy qismga jo‘natish, ozodlikdan mahrum qilish va umrbod ozodlikdan mahrum qilish — jami 9 ta.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-11-75",
+   "tur": "yoz",
+   "q": "Jarima miqdori BHM, ya’ni «___ hisoblash miqdori»ga nisbatan belgilanadi. Bo‘sh joyni bitta so‘z bilan to‘ldiring.",
+   "w": "bazaviy",
+   "len": 7,
+   "e": "Jarima miqdori bazaviy hisoblash miqdoriga nisbatan belgilanadi; Plenumga ko‘ra, hukmda uning jinoyat sodir etilgan vaqtdagi qiymati bo‘yicha jami summasi ham ko‘rsatiladi.",
+   "asos": "JK 44-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-76",
+   "tur": "yoz",
+   "q": "Majburiy jamoat ishlari mahkumning ish yoki o‘qishdan ___ vaqtida o‘taladi. Bo‘sh joyni bitta so‘z bilan to‘ldiring.",
+   "w": "bo‘sh",
+   "len": 5,
+   "e": "Mahkumda ish yoki o‘qish bo‘lsa, majburiy jamoat ishlari uning ish yoki o‘qishdan bo‘sh vaqtida o‘taladi.",
+   "asos": "JK 45-1-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-77",
+   "tur": "sl",
+   "q": "Hasanova Barno BHMning 120 baravari miqdoridagi jarimani to‘lamadi; sud jarimani majburiy jamoat ishlari bilan almashtirdi (1 BHM uchun 2,5 soat). Necha soat tayinlanadi?",
+   "v": 300,
+   "mn": 300,
+   "mx": 300,
+   "tol": 0,
+   "e": "120 BHM x 2,5 soat = 300 soat; bu 480 soatdan oshmaydi.",
+   "asos": "JK 44-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-78",
+   "tur": "sl",
+   "q": "Muayyan huquqdan mahrum qilish qo‘shimcha jazo tariqasida eng ko‘pi bilan necha yil muddatga tayinlanadi?",
+   "v": 3,
+   "mn": 3,
+   "mx": 3,
+   "tol": 0,
+   "e": "Muayyan huquqdan mahrum qilish asosiy jazo sifatida 1 yildan 5 yilgacha, qo‘shimcha jazo sifatida 1 yildan 3 yilgacha tayinlanadi.",
+   "asos": "JK 45-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-79",
+   "tur": "sl",
+   "q": "Plenumga ko‘ra, voyaga yetmaganlarga nisbatan ozodlikdan mahrum qilish (JK 86-moddasidagi tartibdan tashqari) eng ko‘pi bilan necha yil muddatga tayinlanadi?",
+   "v": 10,
+   "mn": 10,
+   "mx": 10,
+   "tol": 0,
+   "e": "Voyaga yetmaganlarga ozodlikdan mahrum qilish 6 oydan 10 yilgacha muddatga tayinlanadi.",
+   "asos": "Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 27-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-11-80",
+   "tur": "sl",
+   "q": "61 yoshli erkak Mirzayev Doniyorga jinoyat sanksiyasida 12 yilgacha ozodlikdan mahrum qilish nazarda tutilgan (jinoyat bola o‘limiga sabab bo‘lmagan). Unga necha yildan ortiq jazo tayinlanishi mumkin emas?",
+   "v": 8,
+   "mn": 8,
+   "mx": 8,
+   "tol": 0,
+   "e": "60 yoshdan oshgan erkaklarga jazo muddati sanksiyadagi eng ko‘p muddatning 2/3 qismidan oshmaydi: 12 x 2/3 = 8 yil.",
+   "asos": "JK 50-modda 6-qism; Oliy sud Plenumining 03.02.2006 yildagi 1-son qarori, 28-band",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
   }
  ],
  "kazuslar": [

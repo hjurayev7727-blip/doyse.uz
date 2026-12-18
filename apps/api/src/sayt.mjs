@@ -172,10 +172,23 @@ export function oyinGet(id, n = 10) {
 }
 
 /* ---------- kirish ---------- */
+// Haqiqiy ism-familiyaga o'xshaydimi: kamida 2 so'z, har biri faqat harflardan (lotin/kirill, o‘ g‘ apostroflari, chiziqcha), 2+ harf
+export const ismMi = n => {
+  const w = String(n || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  return (
+    w.length >= 2 &&
+    w.length <= 4 &&
+    w.every(x => /^[\p{L}][\p{L}'ʻʼ‘’`-]*[\p{L}'ʻʼ‘’]?$/u.test(x) && [...x.replace(/[^\p{L}]/gu, '')].length >= 2)
+  );
+};
 // 16.11 audit: sessiya bazada tokenning xeshi bilan (ws_<sha256>) — baza nusxasi sizsa ham sessiyani o'g'irlab bo'lmaydi.
 // Eski ochiq kalitlar (ws_<token>, 30 kunda o'zi tugaydi) hamon o'qiladi.
 const wsKey = async tok => 'ws_' + (await sha('ws:' + tok));
-const SESS = 365 * DAY; // 09.12 (egasi, DOY-0043 poll): kirgan odam eslab qolinadi — 1 yil, faol foydalanuvchida har kuni uzayadi
+// 17.12 (Sultan, kirish 4-karta): kirgan odam «Chiqish» bosilmaguncha eslab qolinadi — amalda muddatsiz (10 yil, faol bo'lsa uzayadi)
+const SESS = 3650 * DAY;
 export async function session(S, tg, name) {
   const tok = rnd(32);
   await S.set(await wsKey(tok), { tg, name: String(name || '').slice(0, 60), exp: now() + SESS });
@@ -191,6 +204,9 @@ export async function who(S, tok) {
     old = !!s;
   }
   if (!s || s.exp <= now()) return null;
+  // 17.12 (Sultan, kirish 1–2-karta): faqat Telegram. Google veb-hisobi (tg < 0, Telegramsiz) endi kirgan hisoblanmaydi —
+  // bir marta Telegram orqali kiradi. Telegram hisobiga ulangan Google (tg > 0) — oddiy Telegram sessiyasi.
+  if (!(Number(s.tg) > 0)) return null;
   // faol sessiya muddati sutkada bir marta SESS ga uzayadi; eski ochiq kalit xeshli kalitga ko'chadi
   if (old || s.exp - now() < SESS - DAY || s.exp - now() > SESS) {
     const n = { ...s, exp: now() + SESS };
@@ -389,32 +405,28 @@ export const PUBLIC_SAYT = {
       pref: (await S.get('pref_' + s.tg)) || null, // 17.12 (Sultan): sayt va mini app sozlamalari bir xil (maskot, yozuv, ovoz, maqsad, rekordlar)
     };
     // Q7 (12.12): ism bitta so'zdan iborat (Telegramda familiya yo'q) va hali tasdiqlanmagan — sayt bir marta so'raydi
-    const ism1 = async n =>
-      String(n || '')
-        .trim()
-        .split(/\s+/)
-        .filter(Boolean).length < 2 && !(await fioDone(S, s.tg))
-        ? 1
-        : 0; // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
+    // 17.12 (Sultan, kirish 6-karta B, 7-karta): faqat familiyasi yo'q yoki nik bo'lganlardan (bitta so'z, raqam, emoji, belgi) bir marta so'raladi
+    const ism1 = async n => (ismMi(n) || (await fioDone(S, s.tg)) ? 0 : 1); // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
     const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
     if (!u || (u.r === 's' && u.st !== 'ok')) {
       if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0; // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
       const name = await nameOfTg(S, s.tg, s.name),
         j = await webJoin(S, s.tg, name, await fan0());
-      if (j.err) return { ok: 1, noreg: 1, ...pro, name }; // ochiq fan yo'q (yoki yozilmadi) — eski holat
+      if (j.err) return { ok: 1, noreg: 1, ...pro, name, ism1: await ism1(name) }; // ochiq fan yo'q (yoki yozilmadi) — eski holat
       u = await getUser(S, s.tg);
     }
     let E = learner(u) ? await enrollments(S, u.tg) : [];
     if (learner(u) && !E.length && !(await webJoin(S, u.tg, u.name, await fan0())).err) E = await enrollments(S, u.tg);
     const my = E.map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
     if (u.r !== 's') {
-      const name = (u.name !== 'Shtab' && u.name) || s.name;
+      const name = await nameOfTg(S, s.tg, (u.name !== 'Shtab' && u.name) || s.name);
       return { ok: 1, staff: 1, ...pro, r: u.r, name, ism1: await ism1(name), my };
     } // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
-    return { ok: 1, ...pro, name: u.name || s.name, ism1: await ism1(u.name || s.name), last, my };
+    const name = await nameOfTg(S, s.tg, u.name || s.name);
+    return { ok: 1, ...pro, name, ism1: await ism1(name), last, my };
   },
   // 17.12 (Sultan): sayt (doyse.uz) va mini app (mini.doyse.uz) — ikki alohida manzil, brauzer sozlamalarni alohida eslaydi.
   // Kichik sozlamalar hisobga saqlanadi: faqat dy_ bilan boshlanuvchi kalitlar, qiymat ≤ 800 belgi, jami ≤ 8 KB.

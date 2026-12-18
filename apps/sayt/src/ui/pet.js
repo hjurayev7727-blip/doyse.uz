@@ -16,7 +16,7 @@ const MIN = 56;
 const MAX = 180;
 const UYQU_MS = 45_000;
 // to'liq ekranli joylar (doska, jonli o'yin, test ishlash) — pet xalaqit bermasin
-const YASHIR = /^\/(doska|jonli|efir|kod\/|oyin\/|sertifikat\/oyin|kitob\/|maxfiylik|shartlar)/;
+const YASHIR = /^\/(doska|jonli|efir|studiya\/dars\/[a-z0-9]+\/efir|kod\/|oyin\/|sertifikat\/oyin|kitob\/|maxfiylik|shartlar)/;
 
 let el;
 let ichi;

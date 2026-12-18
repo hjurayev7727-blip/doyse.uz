@@ -12,7 +12,8 @@
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 03.02.2006 yildagi 1-son «Sudlar tomonidan jinoiy jazo tayinlash amaliyoti to‘g‘risida»gi qarori, 12, 17-1-bandlar (lex.uz/docs/1455974)",
   "S.M. Jo‘rayev. Ma’ruza matni M15: Sudlanganlik. Voyaga yetmaganlarning javobgarligi. Tibbiy yo‘sindagi majburlov choralari (Cyber University, 2026)",
   "Jinoyat huquqi (Umumiy qism) darsligi (jinoyat-yagona-kitob), XVII bob 11–12-§, XVIII bob, XIX bob",
-  "Jinoyat huquqi 1 fan dasturi, 15-mavzu: Sudlanganlik. Voyaga yetmaganlarning javobgarligi. Tibbiy xarakterdagi majburiy choralar"
+  "Jinoyat huquqi 1 fan dasturi, 15-mavzu: Sudlanganlik. Voyaga yetmaganlarning javobgarligi. Tibbiy xarakterdagi majburiy choralar",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 77–96-moddalar (lex.uz/uz/docs/111453, amaldagi o‘zbekcha matn, 2026-dekabr; 77-moddaning 6-qismi 23.10.2025 yildagi O‘RQ-1092, 88-moddaning 1-qismi «v» bandi 14.10.2026 yildagi O‘RQ-1180 tahririda)"
  ],
  "savollar": [
   {
@@ -829,6 +830,456 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "jh1-15-52",
+   "tur": "test",
+   "q": "17 yoshli Hasanov Jamshidga 10 BHM miqdorida jarima tayinlandi. U jarimani 6 oy davomida to‘lashdan bo‘yin tovladi. Sud jarimani axloq tuzatish ishlariga almashtirsa, bu jazo qancha muddatga belgilanadi?",
+   "o": [
+    "2,5 oy",
+    "10 oy",
+    "5 oy",
+    "1 yil"
+   ],
+   "c": 2,
+   "e": "BHMning 2 baravari miqdoridagi jarima axloq tuzatish ishlarining 1 oyiga tenglashtiriladi, shuning uchun 10 BHM jarima 5 oylik axloq tuzatish ishlariga teng.",
+   "asos": "JK 82-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-53",
+   "tur": "test",
+   "q": "16 yoshli Rahmonov Aziz 120 soat majburiy jamoat ishlariga hukm qilindi, 40 soatni ado etib, qolganidan bo‘yin tovladi. Sud o‘talmagan 80 soatni ozodlikni cheklash bilan almashtirsa, necha kun belgilaydi?",
+   "o": [
+    "10 kun",
+    "20 kun",
+    "40 kun",
+    "80 kun"
+   ],
+   "c": 1,
+   "e": "Majburiy jamoat ishlarining 4 soati ozodlikni cheklashning 1 kuniga tenglashtiriladi; o‘talmagan 80 soat 20 kunga to‘g‘ri keladi.",
+   "asos": "JK 82-1-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-54",
+   "tur": "test",
+   "q": "5 yildan 10 yilgacha ozodlikdan mahrum qilish nazarda tutilgan og‘ir jinoyatni 17 yoshli Yo‘ldoshev Sanjar sodir etdi. Sud unga ozodlikdan mahrum qilishni eng ko‘pi bilan necha yilga tayinlay oladi?",
+   "o": [
+    "5 yilgacha",
+    "6 yilgacha",
+    "10 yilgacha",
+    "7 yilgacha"
+   ],
+   "c": 3,
+   "e": "16 yoshdan 18 yoshgacha bo‘lgan shaxsga og‘ir jinoyat uchun ozodlikdan mahrum qilish 7 yilgacha, o‘ta og‘ir jinoyat uchun 10 yilgacha tayinlanadi; sanksiyaning yuqori chegarasi bu yerda hal qiluvchi emas.",
+   "asos": "JK 85-modda 3-qism «b» bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-55",
+   "tur": "test",
+   "q": "17 yoshli Mirzayev Otabek 2 ta og‘ir jinoyat sodir etdi (ikkalasi ham o‘ta og‘ir emas). Jinoyatlar majmui bo‘yicha sud unga ozodlikdan mahrum qilishni eng ko‘pi bilan necha yilga tayinlashi mumkin?",
+   "o": [
+    "7 yilgacha",
+    "10 yilgacha",
+    "12 yilgacha",
+    "15 yilgacha"
+   ],
+   "c": 2,
+   "e": "16–18 yoshdagi shaxsga jinoyatlar majmui bo‘yicha ozodlikdan mahrum qilish 12 yilgacha, jinoyatlardan biri o‘ta og‘ir bo‘lsa 15 yilgacha tayinlanadi; bu holatda o‘ta og‘ir jinoyat yo‘q.",
+   "asos": "JK 86-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-56",
+   "tur": "test",
+   "q": "Voyaga yetmagan shaxsga qaysi jazolar tayinlanganda sud 72-modda shartlari mavjud bo‘lsa, shartli hukm belgilashi mumkin?",
+   "o": [
+    "Ozodlikdan mahrum qilish yoki axloq tuzatish",
+    "Jarima yoki majburiy jamoat ishlari jazosi",
+    "Ozodlikni cheklash yoki majburiy jamoat ishlari",
+    "Jarima yoki ozodlikni cheklash jazosi"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmaganlarga shartli jazo faqat ozodlikdan mahrum qilish yoki axloq tuzatish ishlari tayinlanganda belgilanishi mumkin; jarima, majburiy jamoat ishlari va ozodlikni cheklash bu ro‘yxatga kirmaydi.",
+   "asos": "JK 86-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-57",
+   "tur": "test",
+   "q": "Hech qayerda ishlamaydigan 17 yoshli Ruziyev Behzod axloq tuzatish ishlariga hukm qilindi. U bu jazoni qayerda o‘taydi?",
+   "o": [
+    "Tarbiya koloniyasining ishlab chiqarish ustaxonasida",
+    "Mahalla belgilagan, boshqa viloyatdagi tashkilotda",
+    "Bolalar masalalari bo‘yicha komissiya bo‘limida",
+    "Nazorat organi belgilagan, yashash hududidagi joyda"
+   ],
+   "c": 3,
+   "e": "Axloq tuzatish ishlari ish joyida o‘taladi; shaxs hech qayerda ishlamasa, ijroni nazorat qiluvchi organ belgilagan, yashash hududidagi boshqa joyda o‘taladi.",
+   "asos": "JK 83-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-58",
+   "tur": "test",
+   "q": "Sud-ekspertiza 17 yoshli Ergashev Nodirning rivojlanishda yoshiga nisbatan ancha orqada qolganini va qilmishining ahamiyatini to‘liq anglamaganini aniqladi. Sud qaysi masalani ko‘rib chiqishi shart?",
+   "o": [
+    "Jazoni 1/2 qismigacha kamaytirishni",
+    "Jazo o‘rniga majburlov chorasi qo‘llashni",
+    "Ishni jinoyat tarkibi yo‘qligi sababli tugatishni",
+    "Jazoni tayinlab, ijrosini 1 yilga qoldirishni"
+   ],
+   "c": 1,
+   "e": "Rivojlanishda ancha orqada qolgan va qilmish ahamiyatini to‘liq anglamagan voyaga yetmagan bo‘yicha sud jazo o‘rniga majburlov chorasi qo‘llash maqsadga muvofiqligini ko‘rib chiqishga majbur.",
+   "asos": "JK 87-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-59",
+   "tur": "test",
+   "q": "15 yoshli Sattorov Ali bezorilik tufayli maktabga 4 BHM miqdorida zarar yetkazdi. Sud unga zararni o‘z mablag‘i yoki mehnati bilan bartaraf qilish majburiyatini yuklay oladimi?",
+   "o": [
+    "Ha: zarar 10 BHM dan oshmagani yetarli",
+    "Ha: ota-onasi roziligi bilan har qanday yoshda",
+    "Yo‘q: bu chora 16 yoshga to‘lgan shaxsga qo‘llanadi",
+    "Yo‘q: bu chora faqat zarar 20 BHM dan oshsa qo‘llanadi"
+   ],
+   "c": 2,
+   "e": "Zararni bartaraf qilish majburiyati faqat 16 yoshga to‘lgan shaxsga, zarar 10 BHM dan oshmaganda yuklanadi; 15 yoshli shaxsga bu chora qo‘llanmaydi.",
+   "asos": "JK 88-modda 1-qism «b» bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-60",
+   "tur": "test",
+   "q": "16 yoshida og‘ir jinoyat sodir etgan Normurodov Davron 6 yil ozodlikdan mahrum qilindi. U muddatidan ilgari shartli ozod qilinishi uchun jazoning kamida necha yilini haqiqatda o‘tashi kerak?",
+   "o": [
+    "2 yil",
+    "1,5 yil",
+    "3 yil",
+    "4 yil"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmaganlar uchun og‘ir jinoyatda jazoning kamida 1/3 qismi talab etiladi; 6 yilning 1/3 qismi 2 yilni tashkil qiladi.",
+   "asos": "JK 89-modda 3-qism «b» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-61",
+   "tur": "test",
+   "q": "17 yoshida o‘ta og‘ir jinoyat sodir etgan Eshonqulov Bobur 9 yil ozodlikdan mahrum qilindi. Jazoning o‘talmagan qismini yengilroq jazo bilan almashtirish uchun u kamida necha yilni o‘tashi kerak?",
+   "o": [
+    "2 yil 3 oy",
+    "3 yil",
+    "4 yil 6 oy",
+    "6 yil"
+   ],
+   "c": 1,
+   "e": "Voyaga yetmaganlar uchun o‘ta og‘ir jinoyatda almashtirishga jazoning kamida 1/3 qismi talab etiladi; 9 yilning 1/3 qismi 3 yil.",
+   "asos": "JK 90-modda 3-qism «v» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-62",
+   "tur": "test",
+   "q": "Sud-psixiatriya ekspertizasiga ko‘ra, ruhiy holati buzilgan Murodova Nodiraning ijtimoiy xavfliligi ixtiyoriy tartibda bajarib bo‘lmaydigan reabilitatsiya choralarini talab qiladi. Sud qaysi chorani tayinlaydi?",
+   "o": [
+    "Yashash joyidagi dispanserda majburiy ambulatoriya kuzatuvi",
+    "Umumiy tartibli muassasaning umumiy kuzatiladigan bo‘limida davolanish",
+    "Kuzatuv kuchaytirilgan ruhiy kasalliklar shifoxonasida davolanish",
+    "Umumiy muassasaning maxsus reabilitatsiya bo‘limida davolanish"
+   ],
+   "c": 3,
+   "e": "Maxsus reabilitatsiya bo‘limidagi majburiy davolanish ijtimoiy xavfliligi ixtiyoriy tartibda amalga oshirib bo‘lmaydigan reabilitatsiya choralarini talab qiladigan shaxslarga tayinlanadi.",
+   "asos": "JK 94-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-63",
+   "tur": "test",
+   "q": "Ruhiy holati buzilgan Qodirov Anvar o‘ta xavfli, umumiy tartibli shifoxonada tartibni qo‘pol buzib, davolash va reabilitatsiyani o‘tkazishga imkon bermadi. Sud unga qanday chora tayinlashi mumkin?",
+   "o": [
+    "Kuzatuv kuchaytirilgan ruhiy kasalliklar shifoxonasida davolanish",
+    "Yashash joyidagi dispanserda majburiy ambulatoriya kuzatuvi",
+    "Umumiy tartibli muassasaning umumiy kuzatiladigan bo‘limida davolanish",
+    "Umumiy tartibli muassasaning maxsus reabilitatsiya bo‘limida davolanish"
+   ],
+   "c": 0,
+   "e": "Kuzatuv kuchaytirilgan shifoxonada davolanish o‘ta xavfli yoki umumiy shifoxona sharoitida davolashga imkon bermaydigan qoidabuzarliklarga yo‘l qo‘ygan shaxslarga tayinlanadi; bunda shaxs batamom ajratilgan holda saqlanadi.",
+   "asos": "JK 94-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-64",
+   "tur": "test",
+   "q": "Giyohvandlikka yo‘liqqan Orifov Sherzod o‘g‘rilik uchun 4 yil ozodlikdan mahrum qilindi va sud jazo bilan birga majburlov chorasi tayinladi. Jazo o‘tab bo‘lgach davolashni davom ettirish zarur bo‘lsa, u qayerda davolanadi?",
+   "o": [
+    "Jazoni ijro etish muassasasida jazodan keyin ham",
+    "Umumiy asosda, tibbiy muassasaning tegishli bo‘limida",
+    "Kuzatuv kuchaytirilgan ruhiy kasalliklar shifoxonasida",
+    "Ijro inspeksiyasi belgilagan joyda ro‘yxatda turib"
+   ],
+   "c": 1,
+   "e": "Ozodlikdan mahrum qilinganlar davolanishni jazoni o‘tayotgan joyda oladi, jazoni o‘tab bo‘lgach esa zarurat bo‘lsa umumiy asosda tibbiy muassasalarda davolanadi.",
+   "asos": "JK 96-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-66",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, jazodan farqli ravishda tibbiy yo‘sindagi majburlov chorasi qaysi muddatga qo‘llanadi?",
+   "o": [
+    "Eng ko‘pi bilan 3 yil muddatga",
+    "Qilmish og‘irligiga mos muddatga",
+    "Sud belgilagan 1 yildan 5 yilgacha muddatga",
+    "Shaxs sog‘ayguniga qadar davom etadi"
+   ],
+   "c": 3,
+   "e": "Tibbiy majburlov choralari muayyan muddatga emas, shaxsning sog‘ayishiga qadar qo‘llanadi, jazo esa sud belgilagan muddatga tayinlanadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-15-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, 92-moddaga binoan tibbiy majburlov chorasi tayinlanishi uchun qaysi shart albatta bo‘lishi lozim?",
+   "o": [
+    "Ruhiy holati va qilmishiga ko‘ra xavf tug‘dirishi",
+    "Shaxs ilgari qasddan jinoyat uchun sudlangan bo‘lishi",
+    "Qilmish o‘ta og‘ir jinoyat sifatida baholanishi",
+    "Shaxs aqli raso deb ekspertiza topgan bo‘lishi"
+   ],
+   "c": 0,
+   "e": "Chora uchun shaxs ijtimoiy xavfli qilmish sodir etgan, ruhiy holati buzilgan va ruhiy holati hamda qilmish xususiyati bo‘yicha jamiyat uchun xavfli bo‘lishi birgalikda talab etiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-15-68",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagilardan qaysi biri sudlanganlikning umumhuquqiy oqibati hisoblanadi?",
+   "o": [
+    "Retsidiv yoki xavfli retsidivist maqomining yuzaga kelishi",
+    "Jazoni og‘irlashtiruvchi holat sifatida hisobga olinishi",
+    "Advokat bo‘lish va notarial faoliyatning cheklanishi",
+    "Shartli hukm qo‘llash imkoniyatining toraytirilishi"
+   ],
+   "c": 2,
+   "e": "Sudya, prokuror, advokat, notarius bo‘lish kabi cheklovlar jinoyat qonunchiligida emas, boshqa soha qonunchiligida belgilanadi va umumhuquqiy oqibat sanaladi; qolganlari jinoyat-huquqiy oqibatlardir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-15-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, shaxsning sudlanganlik holati qaysi sanadan boshlab yuzaga keladi?",
+   "o": [
+    "Hukm sud majlisida e’lon qilingan kundan",
+    "Ayblov hukmi qonuniy kuchga kirgan kundan",
+    "Shaxs ayblanuvchi sifatida jalb etilgan kundan",
+    "Jazoni ijro etish boshlangan kundan"
+   ],
+   "c": 1,
+   "e": "Sudlanganlik hukm e’lon qilingan kundan emas, jazo tayinlangan ayblov hukmi qonuniy kuchga kirgan kundan boshlanadi.",
+   "asos": "JK 77-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-70",
+   "tur": "test",
+   "q": "Quyidagi asosiy jazolardan qaysi biri 18 yoshga to‘lmasdan jinoyat sodir etgan shaxslarga nisbatan qo‘llanilmaydi?",
+   "o": [
+    "Majburiy jamoat ishlari",
+    "Ozodlikni cheklash",
+    "Axloq tuzatish ishlari",
+    "Intizomiy qismga jo‘natish"
+   ],
+   "c": 3,
+   "e": "Voyaga yetmaganlarga jarima, majburiy jamoat ishlari, axloq tuzatish ishlari, ozodlikni cheklash va ozodlikdan mahrum qilish qo‘llanadi; intizomiy qism bu ro‘yxatda yo‘q.",
+   "asos": "JK 81-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-71",
+   "tur": "tf",
+   "q": "Sudlanganlik shaxs yangi jinoyat sodir etmagan taqdirda ham har doim huquqiy ahamiyatga ega bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sudlanganlik Kodeksda nazarda tutilgan hollarda va faqat shaxs yangi jinoyat sodir etganda huquqiy ahamiyat kasb etadi.",
+   "asos": "JK 77-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-72",
+   "tur": "tf",
+   "q": "18 yoshga to‘lmasdan sodir etgan jinoyati uchun ozodlikni cheklashga hukm qilingan shaxsga muddatidan ilgari shartli ozod qilish qo‘llanilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmaganlar uchun shartli ozod qilish ozodlikdan mahrum qilish, ozodlikni cheklash va axloq tuzatish ishlariga hukm qilinganlarga nisbatan qo‘llanishi mumkin.",
+   "asos": "JK 89-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-73",
+   "tur": "tf",
+   "q": "Majburiy jamoat ishlari voyaga yetmaganlarga 40 soatdan 180 soatgacha muddatga tayinlanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Voyaga yetmaganlarga majburiy jamoat ishlari 60 soatdan 240 soatgacha belgilanadi, ko‘rsatilgan oraliq noto‘g‘ri.",
+   "asos": "JK 82-1-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-74",
+   "tur": "tf",
+   "q": "Sudlanganlik afv etish yoki amnistiya akti asosida ham olib tashlanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Sudlanganlikni olib tashlash sud qarori bilan bir qatorda afv etish yoki amnistiya akti asosida ham amalga oshishi mumkin.",
+   "asos": "JK 79-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-75",
+   "tur": "tf",
+   "q": "Ozodlikdan mahrum qilishga hukm qilingan voyaga yetmaganning jazosini o‘talmagan qismi bo‘yicha yengilroq jazo bilan almashtirish qo‘llanilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Voyaga yetmaganlarga ozodlikdan mahrum qilish, ozodlikni cheklash yoki axloq tuzatish ishlariga hukm qilinganlarda jazoning o‘talmagan qismi yengilroq jazo bilan almashtirilishi mumkin.",
+   "asos": "JK 90-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-76",
+   "tur": "sl",
+   "q": "Ahmedov Sardor ozodlikni cheklash jazosini 2025-yil 20-avgustda to‘liq o‘tab bo‘ldi. U boshqa jinoyat qilmasa, sudlanganlik holati qaysi yilda tugaydi?",
+   "v": 2027,
+   "mn": 2025,
+   "mx": 2035,
+   "tol": 0,
+   "e": "Ozodlikni cheklash jazosi o‘talganidan keyin sudlanganlik holati 2 yil o‘tgach tugaydi; 2025-yil 20-avgustga 2 yil qo‘shilganda 2027-yil.",
+   "asos": "JK 78-modda «g» bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-77",
+   "tur": "sl",
+   "q": "16 yoshli Karimov Anvar 240 kun axloq tuzatish ishlariga hukm qilindi. U jazoning 1/10 qismidan ko‘prog‘ini o‘tashdan bo‘yin tovladi, o‘talmagan qismi 180 kun. Sud uni ozodlikni cheklashga almashtirsa, necha kun belgilanadi?",
+   "v": 60,
+   "mn": 1,
+   "mx": 365,
+   "tol": 0,
+   "e": "Voyaga yetmaganlarda o‘talmagan qism axloq tuzatish ishlarining 3 kuni ozodlikni cheklashning 1 kuniga tenglashtirilib almashtiriladi; 180 kunni 3 ga bo‘lganda 60 kun chiqadi.",
+   "asos": "JK 83-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-78",
+   "tur": "yoz",
+   "q": "Sud tomonidan jazodan ozod qilingan shaxs qonunga ko‘ra «___» deb hisoblanadi. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "sudlanmagan",
+   "len": 11,
+   "e": "Jazo tayinlangan ayblov hukmi kuchga kirgach shaxs sudlangan hisoblanadi, sud jazodan ozod qilgan shaxs esa sudlanmagan hisoblanadi.",
+   "asos": "JK 77-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-79",
+   "tur": "yoz",
+   "q": "Ijtimoiy xavfi katta bo‘lmagan jinoyatni birinchi marta sodir etgan voyaga yetmagan javobgarlikdan ozod qilinib, ish ___ masalalari bo‘yicha komissiyaga topshirilishi mumkin. Bo‘sh joyga bitta so‘z yozing.",
+   "w": "bolalar",
+   "len": 7,
+   "e": "Qonun bunday voyaga yetmagan shaxsning ishini bolalar masalalari bo‘yicha komissiyada ko‘rishga topshirish imkonini beradi.",
+   "asos": "JK 87-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-15-80",
+   "tur": "tr",
+   "q": "Voyaga yetmaganlarga nisbatan qo‘llanadigan asosiy jazolarni qonundagi tartibda joylashtiring.",
+   "o": [
+    "Jarima",
+    "Majburiy jamoat ishlari",
+    "Axloq tuzatish ishlari",
+    "Ozodlikni cheklash",
+    "Ozodlikdan mahrum qilish"
+   ],
+   "e": "Qonun voyaga yetmaganlarga jarima, majburiy jamoat ishlari, axloq tuzatish ishlari, ozodlikni cheklash va ozodlikdan mahrum qilishni shu tartibda sanaydi.",
+   "asos": "JK 81-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

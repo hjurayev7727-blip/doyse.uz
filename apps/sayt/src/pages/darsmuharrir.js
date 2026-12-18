@@ -14,6 +14,7 @@ import { coinYangila } from '../ui/qobiq.js';
 import { ulashish } from '../ui/ulashish.js';
 import { savolYozish } from './savol-yozish.js';
 import { bosqichRasm } from './studiya-ish.js';
+import { darsUlashOldin } from '../ui/dars-ulash.js';
 import { mavzuSavollari } from './mavzu-select.js';
 import { darsTekshir, rasmlar } from '../core/savol-tekshir.js';
 
@@ -102,7 +103,7 @@ async function yangi(q) {
       const o = {};
       for (const k of ['tm', 'lb']) if (q.get(k) != null && q.get(k) !== '') o[k] = Number(q.get(k));
       if (q.get('mus') != null) o.mus = q.get('mus');
-      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0' });
+      l = await darsYasash({ set, tpl: q.get('tpl') || 'toliq', oyinlar: (q.get('oyin') || '').split(',').filter(Boolean), qs: q.get('oz') === '1' ? ozOl() : qsAI || null, sgAI, nom, kon: q.get('kon') === '1', o, uy: q.get('uy') !== '0', daq: Number(q.get('dq')) || 0 });
       if (l.err) return qayt("Dars yig'ilmadi", xm(l.err));
     }
     const F = await fanlar().catch(() => ({ fans: [] }));
@@ -124,17 +125,16 @@ function ozOl() {
 const SET_RE = /^[a-z0-9]{1,8}-[a-z0-9_]{1,24}$/;
 
 /** 15.12: darsni boshqa ustozga havola bilan berish — havola faqat shu bosilgach ishlaydi. */
-export const darsUlash = l =>
-  ulashish(l.nm, '/studiya/dars/' + l.id + '/nusxa', {
-    oldin: async () => {
-      const r = await api('web.dars.ulash', { token: S.token, id: l.id });
-      if (!r.ok) xabarnoma(xm(r.err), 'xato');
-      return !!r.ok;
-    },
-  });
+export const darsUlash = l => ulashish(l.nm, '/studiya/dars/' + l.id + '/nusxa', { oldin: darsUlashOldin(l) });
 
 /** Ulashilgan dars: tarkibi va «O'zimga nusxalash». */
 export async function nusxaSahifa({ p }) {
+  // 17.12: dars ochiq bo'lsa — eski havola yangi doyse.uz/<fan>/<nom> ga o'tadi
+  const ye = await apiGet('dars', { id: p.id }, { ttl: 15_000 });
+  if (!ye.err && ye.fk && ye.sl) {
+    bor('/' + ye.fk + '/' + ye.sl, { almashtir: true });
+    return { title: ye.nm, node: h('div') };
+  }
   const bosh0 = nom => sarlavha({ yol: YOL, nom });
   if (!kirganmi()) return { title: 'Ulashilgan dars', node: h('div.sahifa', bosh0('Ulashilgan dars'), kirishKerak('Darsni nusxalash')) };
   const r = await api('web.dars.korish', { token: S.token, id: p.id });
@@ -205,6 +205,7 @@ export const tekshirRoyxati = (R, och) =>
 
 function muharrir(l, fans, query) {
   let vaqt;
+  let havolaYangila;
   let oqim = Promise.resolve(); // saqlashlar ketma-ket: kechikkan eski so'rov yangisini bosib ketmasin
   const holat = h('span.dm-holat', { 'aria-live': 'polite' }, 'Saqlangan');
   const saqla = () => {
@@ -217,8 +218,14 @@ function muharrir(l, fans, query) {
     clearTimeout(vaqt);
     return (oqim = oqim.then(async () => {
       const r = await api('web.dars.save', { token: S.token, les: l });
-      holat.textContent = r.ok ? 'Saqlandi' : 'Saqlanmadi: ' + xm(r.err);
+      holat.textContent = r.ok ? 'Saqlandi' : 'Saqlanmadi: ' + (r.err === 'band' ? 'bu havola nomi band' : xm(r.err));
       holat.classList.toggle('dm-holat--xato', !r.ok);
+      if (r.ok && r.les) {
+        l.sl = r.les.sl;
+        l.fk = r.les.fk;
+        if (typeof havolaYangila === 'function') havolaYangila();
+      }
+      if (r.err === 'band' && l.sl0 !== undefined) l.sl = l.sl0;
       return !!r.ok;
     }));
   };
@@ -334,17 +341,20 @@ function muharrir(l, fans, query) {
   // 17.12 (Sultan, 15-karta): ma'ruza vositalari — alohida bo'lim, bir bosishda tayyor namunali bosqich
   const vosita = (ikonka, nom, izoh, yasa) =>
     h('button.dm-vosita', { type: 'button', onclick: () => (l.sg.length >= 20 ? (holat.textContent = 'Ko‘pi bilan 20 bosqich') : (l.sg.push(yasa()), ozgar(), setTimeout(() => node.querySelector('.dm-bosqich:last-child details.dm-mazmun')?.setAttribute('open', ''), 50))) }, ikon(ikonka, { o: 22 }), h('strong', nom), h('small', izoh));
+  const vositaBolim = (sar, izoh, ...tugmalar) => h('section.dm-karta.dm-vositalar', h('h2.dm-sar', sar), h('p.dm-meta-qator', izoh), h('div.dm-vositalar__q', ...tugmalar));
   const vositalar = h(
-    'section.dm-karta.dm-vositalar',
-    h('h2.dm-sar', 'Ma’ruza vositalari'),
-    h('p.dm-meta-qator', 'Bosing — darsning oxiriga namunali bosqich qo‘shiladi, «Mazmuni»da o‘zgartirasiz.'),
-    h(
-      'div.dm-vositalar__q',
+    'div.dm-vositalar-ikki',
+    vositaBolim(
+      'Ma’ruza vositalari',
+      'Bosing — darsning oxiriga namunali bosqich qo‘shiladi, «Mazmuni»da o‘zgartirasiz.',
       vosita('monitor', 'Slaydlar', 'M12 ko‘rinishi: rasm fon, vaqt chizig‘i, ag‘darma kartalar, jadval, iqtibos', () => ({ t: 'taqdim', name: 'Ma’ruza slaydlari', n: 15, sl: [{ k: 't', no: 'I QISM', h: 'Sarlavha', txt: 'Birinchi band\nIkkinchi band' }] })),
       vosita('video', 'Video (mp4)', 'Faylni yuklaysiz — saytning o‘zida, reklamasiz', () => ({ t: 'video', name: 'Video', n: 5 })),
-      vosita('bolga', 'Siz sudyasiz', 'Kazus, 30 soniya taymer, ovozlar foizi va hukm', () => ({ t: 'sudya', name: 'Siz sudyasiz', n: 3, txt: '', q: 'Qanday hukm chiqarasiz?', o: ['', ''], tm: 30, c: 0, e: '' })),
-      vosita('tasdiq', 'Shartlar ro‘yxati', 'Talaba bajarilgan shartlarni telefonda belgilaydi', () => ({ t: 'shart', name: 'Shartlar', n: 4, txt: '', q: 'Qaysi shartlar bajarilgan?', o: ['', ''], ok: [] })),
       vosita('kubok', 'Duel turnir', '12 savol, 4 bosqich: guruh → chorak → yarim final → final; chempionga sertifikat', () => ({ t: 'turnir', name: 'Duel turnir', n: 12 })),
+    ),
+    vositaBolim(
+      'Seminar vositalari',
+      'Talabalar ishlaydigan bosqichlar: bosing — darsning oxiriga qo‘shiladi.',
+      vosita('bolga', 'Siz sudyasiz', 'Kazus, 30 soniya taymer, ovozlar foizi va hukm', () => ({ t: 'sudya', name: 'Siz sudyasiz', n: 3, txt: '', q: 'Qanday hukm chiqarasiz?', o: ['', ''], tm: 30, c: 0, e: '' })),
       vosita('ustunlar', 'Qaror daraxti', 'Har tugunda Ha / Yo‘q ovozi, oxirida qaror', () => ({ t: 'daraxt', name: 'Qaror daraxti', n: 6, txt: '', q: 'Qaysi modda qo‘llanadi?', nd: [{ q: '', to: ['', ''] }] })),
     ),
   );
@@ -370,10 +380,37 @@ function muharrir(l, fans, query) {
   // 15.12: yozilgan bo'lsa, darsning hamma o'yinlari mavzu banki o'rniga shu savollar bilan o'tadi
   const ozSavol = savolYozish({ saqlangan: l.qs, turlar: ['test', 'tf'], ozgar: () => ((l.qs = ozSavol.tayyor()), saqla()) });
   const efirUrl = '/studiya/dars/' + encodeURIComponent(l.id) + '/efir';
+  // 17.12: ochiqlik (Ochiq / Faqat havola / Yopiq) va havola nomi — doyse.uz/<fan>/<nom>
+  l.oc = l.oc || 'ochiq';
+  const slKir = h('input.kiritma', {
+    value: l.sl || '',
+    maxlength: 14,
+    placeholder: 'havola nomi',
+    'aria-label': 'Havola nomi',
+    onchange: e => {
+      const v = e.target.value.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 14);
+      e.target.value = v;
+      if (v && v !== l.sl) {
+        l.sl0 = l.sl;
+        l.sl = v;
+        saqla();
+      }
+    },
+  });
+  const slOld = h('span.kichik');
+  havolaYangila = () => {
+    slKir.value = l.sl || '';
+    slOld.textContent = l.sl && l.fk ? 'doyse.uz/' + l.fk + '/' + l.sl : 'Birinchi saqlashdan keyin havola paydo bo‘ladi';
+  };
+  const OC = { ochiq: 'Ochiq — hamma ko‘radi, qidiruvda chiqadi', havola: 'Faqat havola — havolasi borlar ko‘radi', yopiq: 'Yopiq — faqat o‘zingiz' };
+  const ocTanla = h('select.kiritma', { 'aria-label': 'Ochiqlik', onchange: e => ((l.oc = e.target.value), saqla()) }, ...Object.entries(OC).map(([k, v]) => h('option', { value: k, selected: k === l.oc }, v)));
+  havolaYangila();
+  const ckKat = h('input', { type: 'checkbox', checked: !!l.ck, onchange: e => ((l.ck = e.target.checked ? 1 : 0), saqla()) });
+  const havolaBlok = h('section.dm-karta.dm-havola', h('div.dm-havola__qator', maydon('Ochiqlik', ocTanla), maydon('Havola nomi', slKir)), slOld, h('label.dm-ck', ckKat, h('span', 'Muallif (Creator) ismini ko‘rsatish')));
   const ozBlok = h('section.dm-karta', h('details.dm-oz', { open: !!l.qs?.length }, h('summary.dm-sar', 'O‘z savollarim (ixtiyoriy)'), ozSavol.node));
   chiz();
   const node = h(
-    'div.sahifa.dm',
+    'div.sahifa.dm' + (localStorage.getItem('dy_dm_batafsil') === '1' ? '' : '.dm--oddiy'),
     sarlavha({ yol: [...YOL, { nom: 'Ishlarim', url: '/studiya?tab=mening' }], nom: l.nm }),
     h(
       'section.dm-bosh',
@@ -399,7 +436,9 @@ function muharrir(l, fans, query) {
     ),
     tek,
     h('section.dm-karta', h('h2.dm-sar', 'Bosqichlar'), ro, qosh),
+    h('button.btn.btn--oq.btn--kichik.dm-batafsil', { type: 'button', onclick: e => { const y = !node.classList.toggle('dm--oddiy'); localStorage.setItem('dy_dm_batafsil', y ? '1' : '0'); e.currentTarget.textContent = y ? 'Oddiy ko‘rinish' : 'Batafsil'; } }, localStorage.getItem('dy_dm_batafsil') === '1' ? 'Oddiy ko‘rinish' : 'Batafsil'),
     vositalar,
+    havolaBlok,
     ozBlok,
   );
   // doskadagi tekshiruvdan kelgan havola: ?savol=3 yoki ?bosqich=2

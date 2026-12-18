@@ -9,7 +9,10 @@
   "O‘zbekiston Respublikasi Oliy sudi Plenumining 30.04.1999 yildagi 6-son «O‘zgalar mulkini o‘g‘rilik, talonchilik va bosqinchilik bilan talon-toroj qilish jinoyat ishlari bo‘yicha sud amaliyoti to‘g‘risida»gi qarori, amaldagi tahrir (lex.uz/docs/-7469894), 1, 2, 3, 6, 7-bandlar",
   "S.M. Jo‘rayev. Ma’ruza matni M04: Jinoyatning obyekti va obyektiv tomoni (Cyber University, 2026); M03, 5–6-bo‘limlar (jinoyat tarkibi)",
   "M.X. Rustambayev, G.B. Nurmuhammedova. Jinoyat huquqi. Umumiy va Maxsus qism: darslik (2026), IV bob 2–3-§, V bob, VI bob",
-  "Jinoyat huquqi 1 fan dasturi, 3-mavzu (jinoyat tarkibi) va 4-mavzu: Jinoyat obyekti va obyektiv tomoni"
+  "Jinoyat huquqi 1 fan dasturi, 3-mavzu (jinoyat tarkibi) va 4-mavzu: Jinoyat obyekti va obyektiv tomoni",
+  "O‘zbekiston Respublikasi Jinoyat kodeksi, 2, 4, 31, 32, 55, 56, 97, 105, 116, 117, 164, 166, 169, 266, 296-moddalar (lex.uz/docs/-111453, amaldagi matn, 2026-dekabr)",
+  "S.M. Jo‘rayev. Ma’ruza matni M04: Jinoyat tarkibining obyekti va obyektiv tomoni (Cyber University, 2026)",
+  "Jinoyat huquqi 1 fan dasturi, 4-mavzu: Jinoyat obyekti va obyektiv tomon"
  ],
  "savollar": [
   {
@@ -825,6 +828,406 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": true
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra jinoyat obyekti «nimaga tajovuz qilindi?» degan savolga javob bersa, obyektiv tomon qaysi savolga javob beradi?",
+   "o": [
+    "Tajovuz qanday ruhiy munosabatda bo‘ldi?",
+    "Tajovuz kim tomonidan amalga oshirildi?",
+    "Bu tajovuz qanday amalga oshirildi?",
+    "Tajovuz uchun qanday jazo belgilanadi?"
+   ],
+   "c": 2,
+   "e": "Obyektiv tomon tajovuzning tashqi ko‘rinishini — kuzatish va isbotlash mumkin bo‘lgan qirrasini ifodalaydi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-51"
+  },
+  {
+   "tur": "test",
+   "q": "Eshonov Rustam janjalda Karimovning ko‘kragiga pichoq bilan 3 marta zarba berdi. Himoyachi uning o‘ldirish qasdi yo‘qligini ta’kidlamoqda. Ma’ruzaga ko‘ra tergov qasd haqidagi xulosani nimaga tayanib chiqaradi?",
+   "o": [
+    "Qilmishning tashqi ko‘rinishiga: zarba joyi va soniga",
+    "Sudlanuvchining o‘z izohi va tushuntirishlariga",
+    "Jabrlanuvchining shaxsiy fikri va xohishiga",
+    "Jinoyat sodir etilgan joyning geografik xususiyatiga"
+   ],
+   "c": 0,
+   "e": "Ong ichidagi jarayonlarni bevosita ko‘rib bo‘lmaydi, shuning uchun qasd obyektiv tomon belgilaridan kelib chiqib isbotlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-52"
+  },
+  {
+   "tur": "test",
+   "q": "Tergovchi Rustamov Jasur formal tarkibli jinoyat bo‘yicha ishni ko‘rmoqda. Ma’ruzaga ko‘ra jinoiy oqibat va sababiy bog‘lanish bunday tarkibda qanday maqomga ega?",
+   "o": [
+    "Subyektiv tomonning belgilari",
+    "Zaruriy (konstitutiv) belgilar",
+    "Jazoni og‘irlashtiruvchi belgilar",
+    "Fakultativ (qo‘shimcha) belgilar"
+   ],
+   "c": 3,
+   "e": "Moddiy tarkibda oqibat va sababiy bog‘lanish zaruriy, formal tarkibda esa fakultativ belgi hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-53"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Yakubov A.S. (2009) darsligida obyektiv tomonning «asosiy» belgisi sifatida nima ko‘rsatiladi?",
+   "o": [
+    "Ijtimoiy xavfli oqibat va uning og‘irligi darajasi",
+    "Ijtimoiy xavfli harakat yoki harakatsizlik",
+    "Sababiy bog‘lanishning mavjudligi va turi",
+    "Jinoyat sodir etish joyi, vaqti va holati"
+   ],
+   "c": 1,
+   "e": "Yakubov darsligida asosiy belgi sifatida faqat qilmish ko‘rsatiladi, oqibat va sababiy bog‘lanish esa fakultativ belgilar qatoriga kiritiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-54"
+  },
+  {
+   "tur": "test",
+   "q": "Harbiy xizmatchi Hamroyev Sarvar jangovar vaziyatda o‘ziga ishonib topshirilgan texnikani qasddan nobud qildi (JK 296). Ma’ruzaga ko‘ra «jangovar vaziyat» bu tarkibda obyektiv tomonning qaysi belgisi va qanday ahamiyatga ega?",
+   "o": [
+    "Holat belgisi; kvalifikatsiyani og‘irlashtiruvchi belgi",
+    "Vaqt belgisi; asosiy qismdagi zaruriy belgi hisoblanadi",
+    "Qurol belgisi; qilmishni yengillashtiruvchi belgi",
+    "Joy belgisi; jazo tayinlashda hisobga olinadigan belgi"
+   ],
+   "c": 0,
+   "e": "Jangovar vaziyat moddaning 3-qismida ko‘rsatilgan, shu sababli holat belgisi sifatida qilmishni og‘irroq tarkib bo‘yicha kvalifikatsiya qilishga olib keladi.",
+   "asos": "JK 296-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-04-57"
+  },
+  {
+   "tur": "test",
+   "q": "Mirzayev Shavkat elektr energiyasini hisobga olish asbobining plombasini buzib, ko‘rsatkichlarini o‘zgartirish maqsadida unga aralashdi va iste’mol qilgan energiyasini yashirdi. Qilmish JK qaysi normasining belgisiga mos keladi?",
+   "o": [
+    "JK 164-moddasi 1-qismi (bosqinchilik)",
+    "JK 166-moddasi 2-qismi «a» bandi (talonchilik)",
+    "JK 169-moddasi 2-qismi «d» bandi (o‘g‘rilik)",
+    "JK 168-moddasi 1-qismi (firibgarlik)"
+   ],
+   "c": 2,
+   "e": "Elektr energiyasini hisobga olish asboblariga shikast yetkazish yoki ko‘rsatkichlarini o‘zgartirish yo‘li bilan talon-toroj qilish o‘g‘rilikning alohida bandida nazarda tutilgan.",
+   "asos": "JK 169-modda 2-qism «d» bandi",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-04-58"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra uzoqqa cho‘zilgan jinoyat davomli jinoyatdan nimasi bilan farqlanadi?",
+   "o": [
+    "Oqibati qilmishdan keyin uzoq vaqt o‘tib yuzaga keladigan jinoyat",
+    "Umumiy qasd bilan qamrab olingan, bir-biriga o‘xshash bir necha qilmishdan iborat",
+    "Turli vaqtlarda sodir etilgan, sudlanmagan shaxsning ikki jinoyatidan iborat",
+    "Epizodlarga bo‘linmaydi: vazifani uzoq vaqt bajarmaslikdan iborat uzluksiz tarkib"
+   ],
+   "c": 3,
+   "e": "Uzoqqa cho‘zilgan jinoyatda qilmish epizodlarga bo‘linmaydi; davomli jinoyat esa o‘xshash bir necha harakatdan iborat.",
+   "asos": "JK 32-modda 3-, 4-qismlar",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-59"
+  },
+  {
+   "tur": "test",
+   "q": "Shifokor Yusupov Bahrom navbatchilikda kasalga yordam ko‘rsatishi shart edi, ammo shu paytda boshqa og‘ir bemorga shoshilinch operatsiya o‘tkazayotgani uchun kelgan kasalga yordam ko‘rsata olmadi; kasalning sog‘lig‘iga o‘rtacha og‘ir shikast yetdi. Ma’ruzaga ko‘ra qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Javobgar: kasbiy vazifa har qanday holatda ham bajarilishi shart bo‘lgan",
+    "Uzrli sabab mavjud, JK 116-moddasi 2-qismi bo‘yicha javobgar emas",
+    "Javobgar, ammo jazosi yengillashtirilgan holda tayinlanadi",
+    "Javobgar emas: kasalga yordam qonunda nazarda tutilmagan"
+   ],
+   "c": 1,
+   "e": "Javobgarlik yordamni «uzrli sababsiz» ko‘rsatmaslik uchun belgilangan (JK 116-modda 2-qism); shoshilinch yordam bilan bandlik uzrli sababga kiradi.",
+   "asos": "JK 116-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-04-60"
+  },
+  {
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra quyidagilardan qaysi biri harakatsizlik uchun javobgarlikka asos bo‘luvchi huquqiy majburiyat manbai hisoblanmaydi?",
+   "o": [
+    "Do‘stona yoki qo‘shnichilik munosabatlari mavjudligi",
+    "Kasbiy yoki xizmat yuzasidan yuklangan vazifa",
+    "Tomonlar o‘rtasida tuzilgan va amaldagi shartnoma",
+    "Jabrlanuvchini xavfli ahvolga solgan oldingi harakat"
+   ],
+   "c": 0,
+   "e": "Majburiyat qonundan, kasbiy vazifadan, shartnomadan, oilaviy munosabatlardan yoki oldingi xatti-harakatdan kelib chiqadi; ma’naviy aloqalar yetarli emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-61"
+  },
+  {
+   "tur": "test",
+   "q": "Tergovchi Alimova Dildora bosqinchilik ishida mulkiy munosabatlar bilan birga shaxsning hayoti va sog‘lig‘iga zarar yetkazilganini aniqladi. Ma’ruzaga ko‘ra qo‘shimcha obyekt kvalifikatsiyada qanday ahamiyatga ega?",
+   "o": [
+    "Ahamiyatga ega emas: u jazo tayinlashdagina e’tiborga olinadi",
+    "Hal qiluvchi: bosqinchilikni talonchilikdan ajratadi",
+    "Qilmishni jinoyat emas deb topish uchun asos bo‘ladi",
+    "Qilmishni Maxsus qismning boshqa bobiga o‘tkazishga asos bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Bosqinchilikning qo‘shimcha obyekti — shaxsning hayoti va sog‘lig‘i; aynan u tarkibni boshqa mulkka qarshi tajovuzlardan ajratadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-63"
+  },
+  {
+   "tur": "test",
+   "q": "Talaba Sodiqova Nilufar Maxsus qismdagi yangi moddaning obyektini aniqlamoqchi. Ma’ruzaga ko‘ra uning uchun birlamchi ko‘rsatkich nima?",
+   "o": [
+    "Moddaning Kodeksga kiritilgan sanasi",
+    "Moddaning sanksiyasidagi jazo turi",
+    "Moddadagi qismlar va bandlar soni",
+    "Moddaning Maxsus qismdagi o‘rni"
+   ],
+   "c": 3,
+   "e": "Maxsus qism tajovuz obyektining turiga qarab bo‘limlarga va boblarga bo‘lingan, shu sababli modda o‘rni obyektni belgilashda dastlabki mo‘ljal bo‘ladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-64"
+  },
+  {
+   "tur": "test",
+   "q": "Prokuror Valiyev Anvar qilmish bir vaqtning o‘zida Kodeksning 2 ta normasi doirasiga tushishini aniqladi. Ma’ruzaga ko‘ra qaysi norma qo‘llanishini ko‘pincha nima hal qiladi?",
+   "o": [
+    "Jabrlanuvchining shaxsiy xohishi va roziligi",
+    "Qilmish aniqlangan paytdagi tergov holati",
+    "Qo‘riqlanadigan asosiy obyektning tabiati",
+    "Sanksiyadagi jarima miqdorining kattaligi"
+   ],
+   "c": 2,
+   "e": "Obyekt normalar konkurensiyasini hal etish omillaridan biri: ko‘pincha asosiy obyektning tabiati qaysi norma qo‘llanishini belgilaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-65"
+  },
+  {
+   "tur": "test",
+   "q": "Jinoyat kodeksining 117-moddasida (xavf ostida qoldirish) jabrlanuvchining qaysi belgisi tarkibning zaruriy unsuri hisoblanadi?",
+   "o": [
+    "Xavf ostida qolgani va o‘zini himoya qila olmasligi",
+    "Aybdorga qarindoshlik rishtalari bilan bog‘liqligi",
+    "Voyaga yetmaganligi va ayol jinsiga mansubligi",
+    "Aybdor bilan bir mahallada doimiy yashashi va tanishligi"
+   ],
+   "c": 0,
+   "e": "Modda dispozitsiyasida jabrlanuvchi hayoti yoki sog‘lig‘i xavf ostida qolgan va o‘zini himoya qila olmaydigan shaxs bo‘lishi shart deb ko‘rsatilgan.",
+   "asos": "JK 117-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-66"
+  },
+  {
+   "tur": "test",
+   "q": "Kasalxonada Nazarov Behruz allaqachon vafot etgan jabrlanuvchini haqorat qilib urdi, keyin esa uning o‘limi uchun javobgar bo‘lishi mumkinmi, degan savol tug‘ildi. Ma’ruzaga ko‘ra sababiy bog‘lanishning qaysi belgisi bu savolga javob beradi?",
+   "o": [
+    "Qilmish aybdan keyin aniqlanadi",
+    "Sababiy bog‘lanish obyektiv kategoriya",
+    "Sabab oqibatdan oldin keladi",
+    "Oqibat qilmishdan oldin yuz beradi"
+   ],
+   "c": 2,
+   "e": "Oqibatdan keyin sodir etilgan qilmish shu oqibatning sababi bo‘la olmaydi, shuning uchun Nazarovning keyingi harakati o‘limning sababi emas.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-68"
+  },
+  {
+   "tur": "test",
+   "q": "Mirzayev Doston o‘rtacha og‘ir shikast yetkazish qasdida zarba berdi, ammo ekspertiza JK 105-moddasida ko‘rsatilgan oqibat yuz bermaganini aniqladi. Ma’ruzaga ko‘ra moddiy tarkib bo‘yicha qanday xulosa to‘g‘ri?",
+   "o": [
+    "Qilmish formal tarkib bo‘yicha kvalifikatsiya qilinadi",
+    "Tamom jinoyat: zarba berilgan paytdan jinoyat tamom bo‘ladi",
+    "Qilmish kesik tarkib bo‘yicha tamom bo‘lgan hisoblanadi",
+    "Tamom jinoyat emas: moddiy tarkibda oqibat majburiy belgi"
+   ],
+   "c": 3,
+   "e": "Moddiy tarkibda dispozitsiyadagi oqibat yuz berishi bilan jinoyat tamom bo‘ladi; oqibat bo‘lmasa, uni isbotlamay turib tamom bo‘lgan jinoyat deb bo‘lmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-69"
+  },
+  {
+   "tur": "test",
+   "q": "Jinoyat obyektining umumiy darajasi — Jinoyat kodeksi bilan qo‘riqlanadigan barcha ijtimoiy munosabatlar majmuining normativ ro‘yxati Kodeksning qaysi moddasida berilgan?",
+   "o": [
+    "1-moddasida",
+    "2-moddasida",
+    "14-moddasida",
+    "16-moddasida"
+   ],
+   "c": 1,
+   "e": "Umumiy obyektning normativ ro‘yxati Kodeksning vazifalari berilgan 2-moddada keltirilgan.",
+   "asos": "JK 2-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-70"
+  },
+  {
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra obyektiv tomonning fakultativ belgilari dispozitsiyada bevosita ko‘rsatilgan bo‘lsa, ular zaruriy belgiga aylanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Joy, vaqt, usul, qurol kabi belgilar qonunda bevosita ko‘rsatilgan hollarda tarkibning zaruriy belgisi hisoblanadi va isbotlanishi shart.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-71"
+  },
+  {
+   "tur": "tf",
+   "q": "Harakatsizlik uchun jinoiy javobgarlikda shaxs majburiyatni bajarish imkoniyatiga ega bo‘lmasa ham javobgarlik yuzaga keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Harakatsizlik uchun javobgarlikda majburiyatning mavjudligi bilan birga uni bajarish imkoniyati ham bo‘lishi shart (masalan, JK 117).",
+   "asos": "JK 117-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-72"
+  },
+  {
+   "tur": "tf",
+   "q": "Tergovchi Rashidov Jahongir sababiy bog‘lanishni aniqlashda avval ayb shaklini tekshirib, undan keyingina obyektiv bog‘lanishni aniqlash kerak, degan xulosaga keldi. Ma’ruzaga ko‘ra bu xulosa to‘g‘ri.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Sababiy bog‘lanish ayb masalasidan oldin va undan mustaqil hal etiladi: avval obyektiv bog‘lanish, keyin subyektiv munosabat aniqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false,
+   "id": "jh1-04-73"
+  },
+  {
+   "tur": "yoz",
+   "q": "Aybdor qilmishni sodir etishda foydalangan uslub va yo‘llar majmui ma’ruzaga ko‘ra obyektiv tomonning fakultativ belgisi sifatida nima deb ataladi? (bitta so‘z)",
+   "w": "usul",
+   "len": 4,
+   "e": "Usul fakultativ belgilar orasida eng ko‘p qo‘llaniladigani bo‘lib, o‘xshash tarkiblarni chegaralash mezoni vazifasini bajaradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-75"
+  },
+  {
+   "tur": "yoz",
+   "q": "Qonunda nazarda tutilmagan qilmishga o‘xshash normani qo‘llash JK 4-moddasiga ko‘ra taqiqlanadi. Bunday usul nima deb ataladi? (bitta so‘z)",
+   "w": "analogiya",
+   "len": 9,
+   "e": "Analogiya yo‘li bilan javobgarlik belgilash qonuniylik prinsipiga zid va taqiqlangan.",
+   "asos": "JK 4-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-76"
+  },
+  {
+   "tur": "sl",
+   "q": "Jangovar vaziyatda harbiy mulkni qasddan nobud qilish uchun JK 296-moddasi 3-qismida ozodlikdan mahrum qilishning eng kam muddati necha yil?",
+   "v": 10,
+   "mn": 1,
+   "mx": 20,
+   "tol": 0,
+   "e": "Jangovar vaziyatda sodir etilgan qilmish uchun 10 yildan 15 yilgacha ozodlikdan mahrum qilish belgilangan.",
+   "asos": "JK 296-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-77"
+  },
+  {
+   "tur": "sl",
+   "q": "Ekspert Sharipov Ulug‘bek JK 105-moddasi 1-qismidagi o‘rtacha og‘ir shikastni baholamoqda. Sog‘liqning uzoq vaqt yomonlashuvi kamida necha kun davom etishi kerak?",
+   "v": 21,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Modda sog‘liqning kamida 21 kun, ammo 4 oydan ko‘p bo‘lmagan davrda yomonlashuvini o‘rtacha og‘ir shikast belgisi sifatida ko‘rsatadi.",
+   "asos": "JK 105-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true,
+   "id": "jh1-04-78"
+  },
+  {
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra quyidagi sababiy zanjirni vaqt tartibida, sabab oldin va oqibat keyin kelishi bo‘yicha joylashtiring.",
+   "o": [
+    "Haydovchi yo‘l harakati qoidalarini buzdi",
+    "Avtomobil piyodani urib yubordi",
+    "Piyodada og‘ir shikast yuzaga keldi",
+    "Piyoda kasalxonada shu shikast tufayli vafot etdi"
+   ],
+   "e": "Sabab oqibatdan oldin keladi: qoidabuzarlik, to‘qnashuv, shikast va o‘lim ketma-ketligi sababiy zanjirni tashkil qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false,
+   "id": "jh1-04-79"
+  },
+  {
+   "tur": "tr",
+   "q": "Mulkka qarshi jinoyatlarni 1-qismdagi ozodlikdan mahrum qilishning eng ko‘p muddati ortib borishi bo‘yicha joylashtiring.",
+   "o": [
+    "O‘g‘rilik (JK 169-m. 1-q.)",
+    "Talonchilik (JK 166-m. 1-q.)",
+    "Bosqinchilik (JK 164-m. 1-q.)"
+   ],
+   "e": "O‘g‘rilik uchun 3 yilgacha, talonchilik uchun 5 yilgacha, bosqinchilik uchun 8 yilgacha ozodlikdan mahrum qilish nazarda tutilgan.",
+   "asos": "JK 164-modda 1-qism; JK 166-modda 1-qism; JK 169-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true,
+   "id": "jh1-04-80"
   }
  ],
  "kazuslar": [

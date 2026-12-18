@@ -9,6 +9,7 @@ import { bor } from '../core/router.js';
 import { tugma, bosh, skelet, xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { ulashishOch } from '../ui/ulashish.js';
+import { darsUlashOldin } from '../ui/dars-ulash.js';
 import { DOSKA_NOM, oyinNomi } from '../core/darsQurish.js';
 
 const CLS_K = 'dy_ef_cls';
@@ -109,13 +110,7 @@ function darsKarta(l, d, G, qayta) {
       kop(
         band('Tahrir', 'qalam', { href: '/studiya/dars/' + l.id }),
         band('Ulashish', 'ulash', {
-          onclick: ulashishOch(l.nm, '/studiya/dars/' + l.id + '/nusxa', {
-            oldin: async () => {
-              const r = await api('web.dars.ulash', { token: S.token, id: l.id });
-              if (!r.ok) xabarnoma(xatoMatni(r.err), 'xato');
-              return !!r.ok;
-            },
-          }),
+          onclick: ulashishOch(l.nm, '/studiya/dars/' + l.id + '/nusxa', { oldin: darsUlashOldin(l) }),
         }),
         band('Nusxa olish', 'nusxa', { onclick: nusxa }),
         band('Repetitsiya', 'monitor', { href: efir + '?sinov=1' }),

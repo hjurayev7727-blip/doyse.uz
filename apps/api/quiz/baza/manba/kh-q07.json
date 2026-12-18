@@ -826,6 +826,493 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "kh-10-51",
+   "tur": "test",
+   "q": "Karimova Zilola «Baraka Savdo» MChJda ishlaydi. Korxona uning kichik bolasi borligi sababli uni ishdan bo‘shatdi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Taqiqlanadi: bolasi borligi uchun ayolni ishdan bo‘shatib bo‘lmaydi",
+    "Joiz: ish beruvchi xodimlar sonini o‘zi mustaqil belgilashga haqli",
+    "Joiz: agar ayolga ogohlantirish va 1 oylik ish haqi to‘lansa",
+    "Taqiqlanadi: agar bola hali 3 yoshga to‘lmagan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Bolasi borligi sababli ayolni ishdan bo‘shatish Konstitutsiyada to‘g‘ridan-to‘g‘ri taqiqlangan; bu taqiq bolaning yoshiga bog‘lanmagan.",
+   "asos": "Konstitutsiya 42-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-52",
+   "tur": "test",
+   "q": "Hokim buyrug‘i bilan Rahimov Salimning uyi sud qarorisiz buzildi. Hokimlik buni «davlat ehtiyoji» deb tushuntirdi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Qonuniy: davlat ehtiyoji uchun hokim buyrug‘i yetarli asos hisoblanadi",
+    "Noqonuniy: uy-joydan mahrum etish sud qarori va qonun asosida bo‘ladi",
+    "Qonuniy: agar mulkdorga keyinroq boshqa kvartira berilsa",
+    "Noqonuniy: lekin uy qiymati to‘langan bo‘lsa, qonuniy hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Hech kim sud qarorisiz va qonunga zid tarzda uy-joyidan mahrum etilishi mumkin emas; keyinroq kvartira berish yoki qiymatni to‘lash sud qarorini o‘rnini bosmaydi.",
+   "asos": "Konstitutsiya 47-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-53",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat jismoniy tarbiya va sportni rivojlantirish uchun qanday chorani ko‘radi?",
+   "o": [
+    "Sport bilan shug‘ullanishni majburiy qilib belgilaydi",
+    "Barcha sport tashkilotlarini davlat mulkiga o‘tkazadi",
+    "Rivojlantirish uchun shart-sharoitlar yaratadi",
+    "Sport inshootlaridan foydalanishni bepul qilib qo‘yadi"
+   ],
+   "c": 2,
+   "e": "Davlat jismoniy tarbiya va sportni rivojlantirish uchun shart-sharoitlar yaratadi; majburiylik yoki bepullik Konstitutsiyada nazarda tutilmagan.",
+   "asos": "Konstitutsiya 48-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-54",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat sog‘liqni saqlash tizimining qaysi shakllarini rivojlantirish choralarini ko‘radi?",
+   "o": [
+    "Davlat shaklini, nodavlat shakllarni esa cheklaydi",
+    "Nodavlat shakllarni, davlat shaklini esa kamaytiradi",
+    "Davlat va xususiy shakllarni yagona davlat tizimiga birlashtiradi",
+    "Uning davlat va nodavlat shakllarini rivojlantirish choralarini"
+   ],
+   "c": 3,
+   "e": "Davlat sog‘liqni saqlash tizimini, uning davlat va nodavlat shakllarini rivojlantirish choralarini ko‘radi; nodavlat shakl cheklanmaydi.",
+   "asos": "Konstitutsiya 48-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-55",
+   "tur": "test",
+   "q": "Mahalla faoli Ergashev Dilshod hududdagi qurilish atrof-muhitga zarar yetkazishidan xavotirda. Konstitutsiyaga ko‘ra davlat shaharsozlik sohasida qanday imkoniyat uchun shart-sharoit yaratadi?",
+   "o": [
+    "Jamoatchilik nazoratini amalga oshirish",
+    "Prokuratura tomonidan nazoratni amalga oshirish",
+    "Parlament tomonidan nazoratni amalga oshirish",
+    "Maxsus davlat ekspertizasini o‘tkazish"
+   ],
+   "c": 0,
+   "e": "Davlat atrof-muhitga zarar yetmasligi uchun shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish shart-sharoitlarini yaratadi.",
+   "asos": "Konstitutsiya 49-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-56",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat qanday ta’lim tizimining rivojlanishini ta’minlaydi?",
+   "o": [
+    "Majburiy bosqichlardan iborat yagona ta’lim tizimining",
+    "Uzluksiz ta’lim tizimining va uning turlarining",
+    "Yagona davlat nazoratidagi ta’lim tizimining",
+    "Bepul va majburiy bosqichli ta’lim tizimining"
+   ],
+   "c": 1,
+   "e": "Davlat uzluksiz ta’lim tizimi, uning turli tur va shakllari hamda davlat va nodavlat ta’lim tashkilotlarining rivojlanishini ta’minlaydi.",
+   "asos": "Konstitutsiya 50-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-57",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagi ta’lim turlaridan qaysilari davlat nazoratida bo‘ladi?",
+   "o": [
+    "Umumiy o‘rta ta’lim hamda boshlang‘ich professional ta’lim",
+    "Maktabgacha ta’lim va tarbiya hamda oliy ta’lim",
+    "Maktabgacha ta’lim va tarbiya hamda umumiy o‘rta ta’lim",
+    "Professional ta’lim, oliy ta’lim hamda doktorantura"
+   ],
+   "c": 2,
+   "e": "Konstitutsiyada davlat nazoratidagi ta’lim turlari sifatida maktabgacha ta’lim va tarbiya hamda umumiy o‘rta ta’lim ko‘rsatilgan.",
+   "asos": "Konstitutsiya 50-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-58",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat o‘qituvchilarning kasbiy jihatdan o‘sishi bilan birga yana nimalar haqida g‘amxo‘rlik qiladi?",
+   "o": [
+    "Ularning ish haqini har yili oshirib borish haqida",
+    "Ularning bepul uy-joy bilan ta’minlanishi haqida",
+    "Ularning soliq imtiyozlaridan foydalanishi haqida",
+    "Ularning ijtimoiy va moddiy farovonligi haqida"
+   ],
+   "c": 3,
+   "e": "Davlat o‘qituvchilarning ijtimoiy va moddiy farovonligi hamda kasbiy jihatdan o‘sishi haqida g‘amxo‘rlik qiladi.",
+   "asos": "Konstitutsiya 52-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-59",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra davlat jamiyatning qaysi sohalardagi rivojlanishi haqida g‘amxo‘rlik qiladi?",
+   "o": [
+    "Madaniy, ilmiy va texnikaviy rivojlanishi",
+    "Iqtisodiy, ijtimoiy va ekologik rivojlanishi",
+    "Siyosiy, harbiy va madaniy rivojlanishi",
+    "Axloqiy, diniy va ma’rifiy rivojlanishi"
+   ],
+   "c": 0,
+   "e": "Davlat jamiyatning madaniy, ilmiy va texnikaviy rivojlanishi haqida g‘amxo‘rlik qiladi.",
+   "asos": "Konstitutsiya 53-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-60",
+   "tur": "test",
+   "q": "Viloyat hokimligi rahbar lavozimga nomzod Qodirova Gulnorani ayol bo‘lgani uchun ko‘rib chiqmadi. Konstitutsiyaga ko‘ra bu holat qanday baholanadi?",
+   "o": [
+    "Mos: rahbar lavozimlarga jinsga ko‘ra tanlash joiz hisoblanadi",
+    "Zid: davlat boshqaruvida ayollarga teng imkoniyat ta’minlanadi",
+    "Mos: tenglik faqat saylanadigan lavozimlarda ta’minlanadi",
+    "Mos: nomzodni ko‘rib chiqish hokimlik ixtiyoridagi masala hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda tenglik huquq va imkoniyatlarni ta’minlaydi.",
+   "asos": "Konstitutsiya 58-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-61",
+   "tur": "test",
+   "q": "Fuqaro Soliyev Anvar ishi bo‘yicha barcha sud instansiyalaridan o‘tdi, ammo huquqi tiklanmadi. U inson huquqlarini himoya qiluvchi xalqaro organga murojaat qilmoqchi. Bunga haqlimi?",
+   "o": [
+    "Haqli emas: xalqaro organga murojaat qilish davlat vakili vakolatida",
+    "Haqli emas: avval Prezidentdan ruxsat olish zarur",
+    "Haqli: ichki huquqiy himoya vositalaridan foydalanib bo‘lingan",
+    "Haqli: ichki vositalardan foydalanmasdan ham murojaat etiladi"
+   ],
+   "c": 2,
+   "e": "Har kim ichki huquqiy himoya vositalaridan foydalanib bo‘lingan bo‘lsa, inson huquqlarini himoya qiluvchi xalqaro organlarga murojaat etishga haqli.",
+   "asos": "Konstitutsiya 55-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-62",
+   "tur": "test",
+   "q": "Nazarova Dildoraning huquqi buzilgani haqidagi ishi sudda 3 yil davomida ko‘rib chiqilmay yotibdi. Konstitutsiyaga ko‘ra uning qaysi kafolati buzilmoqda?",
+   "o": [
+    "Ishi uning yashash joyidagi sudda ko‘rib chiqilishi kafolati",
+    "Ishi ommaviy axborot vositalari ishtirokida ko‘rilishi",
+    "Ishi albatta 2 instansiyada qayta ko‘rilishi kafolati",
+    "Ishi belgilangan muddatlarda mustaqil va xolis sud tomonidan ko‘rilishi"
+   ],
+   "c": 3,
+   "e": "Buzilgan huquqlarni tiklash uchun ish qonunda belgilangan muddatlarda vakolatli, mustaqil va xolis sud tomonidan ko‘rib chiqilishi huquqi kafolatlanadi.",
+   "asos": "Konstitutsiya 55-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-63",
+   "tur": "test",
+   "q": "Karimova Zilolaning 2 yoshli bolasi bor, ish beruvchi tashabbusi bilan u bilan mehnat shartnomasi bekor qilindi. Mehnat kodeksiga ko‘ra uning qaysi huquqi saqlanib qoladi?",
+   "o": [
+    "Bola parvarishlash nafaqasini olish huquqi",
+    "Avvalgi ish joyiga 1 yil davomida qaytarilish huquqi",
+    "Bekor qilinganda 12 oylik ish haqi kompensatsiyasi huquqi",
+    "Bola uchun bepul maktabgacha ta’lim olish huquqi"
+   ],
+   "c": 0,
+   "e": "3 yoshgacha bolasi bor ayol bilan shartnoma bekor qilinganda uning bola parvarishlash nafaqasini olish huquqi saqlanib qoladi.",
+   "asos": "Mehnat kodeksi 409-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-64",
+   "tur": "test",
+   "q": "Mehnat kodeksiga ko‘ra quyidagilardan qaysi biri majburiy mehnat tushunchasiga kirmaydi?",
+   "o": [
+    "Jazo tahdidi ostida talab etilgan va ixtiyoriy taklif qilinmagan ish",
+    "Favqulodda yoki harbiy holat joriy etilishi sabab bo‘lgan ishni bajarish",
+    "Ish beruvchi topshirig‘i bilan haq to‘lanadigan majburiy qo‘shimcha ish",
+    "Davlat organi talabi bilan ixtiyoriy bo‘lmagan mavsumiy ishga jalb etish"
+   ],
+   "c": 1,
+   "e": "Favqulodda yoki harbiy holat joriy etilishi sabab bo‘lgan ish majburiy mehnat hisoblanmaydi; jazo tahdidi ostida talab etilgan ixtiyoriy bo‘lmagan ish esa majburiy mehnat.",
+   "asos": "Mehnat kodeksi 5-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-65",
+   "tur": "test",
+   "q": "Abituriyent Rustamov Jasur ota-onasi yuridik kasbga undayotgan bo‘lsa-da, shifokor bo‘lishni xohlaydi. U Konstitutsiyaning qaysi huquqiga tayanishi mumkin?",
+   "o": [
+    "Ishsizlikdan himoyalanish va ijtimoiy ta’minot huquqiga",
+    "Haq to‘lanadigan yillik ta’til olish huquqiga",
+    "Kasb va faoliyat turini erkin tanlash huquqiga",
+    "Mulkdor bo‘lish va meros qoldirish huquqiga"
+   ],
+   "c": 2,
+   "e": "Har kim kasb va faoliyat turini erkin tanlash huquqiga ega; yaqinlarning tavsiyasi bu huquqni cheklamaydi.",
+   "asos": "Konstitutsiya 42-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-66",
+   "tur": "test",
+   "q": "13 yoshli Aliyev Doniyor telekanal loyihasida film suratga olinishda qatnashmoqchi. Mehnat kodeksiga ko‘ra u bilan mehnat shartnomasi qanday shartlarda tuzilishi mumkin?",
+   "o": [
+    "Ota-onadan birining yozma roziligi va maktab ma’muriyati ruxsati bilan",
+    "Tuman hokimligining yozma ruxsati va ota roziligi bilan",
+    "Bolaning o‘z roziligi va maktab direktorining ruxsati bilan",
+    "Ikkala ota-ona roziligi va vasiylik organining ruxsati bilan"
+   ],
+   "c": 3,
+   "e": "15 yoshga to‘lmagan shaxslar bilan ommaviy axborot vositalarida asarlarni yaratishda ishtirok etish uchun ota-onaning ikkalasi roziligi va vasiylik hamda homiylik organi ruxsati bilan shartnoma tuziladi.",
+   "asos": "Mehnat kodeksi 118-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-67",
+   "tur": "test",
+   "q": "Tuman madaniyat bo‘limi rassom Tursunov Akmaldan chizadigan rasmlari mavzusini oldindan kelishib olishni talab qildi. Konstitutsiyaning qaysi kafolati buzilmoqda?",
+   "o": [
+    "Badiiy ijod erkinligi kafolati",
+    "Intellektual mulk muhofazasi kafolati",
+    "Ta’lim olish huquqi kafolati",
+    "Mulkdor bo‘lish huquqi kafolati"
+   ],
+   "c": 0,
+   "e": "Har kimga ilmiy, texnikaviy va badiiy ijod erkinligi kafolatlanadi; mavzuni oldindan kelishib olish talabi bu erkinlikni cheklaydi.",
+   "asos": "Konstitutsiya 53-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-68",
+   "tur": "test",
+   "q": "Tikuv sexi yopilgani sababli ishsiz qolgan Abdullayeva Malika davlatdan himoya talab qilmoqda. U Konstitutsiyaning qaysi huquqiga tayanadi?",
+   "o": [
+    "Kasb va faoliyat turini erkin tanlash va o‘zgartirish huquqiga",
+    "Ishsizlikdan qonunda belgilangan tartibda himoyalanish huquqiga",
+    "Mehnat haqining eng kam miqdoridan kam bo‘lmagan haq olish huquqiga",
+    "Haq to‘lanadigan yillik mehnat ta’tili olish huquqiga"
+   ],
+   "c": 1,
+   "e": "Har kim ishsizlikdan qonunda belgilangan tartibda himoyalanish huquqiga ega; kasb tanlash, ish haqi va ta’til huquqlari bu holatga bevosita daxldor emas.",
+   "asos": "Konstitutsiya 42-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "kh-10-69",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra quyidagi holatlardan qaysi biri ijtimoiy ta’minot huquqi yuzaga keladigan holatlar qatoriga bevosita kiritilmagan?",
+   "o": [
+    "Qariganda, ya’ni keksalik yoshiga yetganda",
+    "Ishsizlikda, ya’ni ish topolmay qolganda",
+    "Ish joyini yoki yashash joyini o‘zgartirganda",
+    "Mehnat qobiliyatini yo‘qotganda"
+   ],
+   "c": 2,
+   "e": "Ijtimoiy ta’minot huquqi qariganda, mehnat qobiliyatini yo‘qotganda, ishsizlikda va boquvchisini yo‘qotganda yuzaga keladi; ish joyini o‘zgartirish bu holatlar qatorida emas.",
+   "asos": "Konstitutsiya 46-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-70",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi fuqarolari davlat xizmatiga kirishda qanday huquqqa egadirlar?",
+   "o": [
+    "Hududiy kvota asosidagi huquqqa",
+    "Yoshiga ko‘ra ustuvor huquqqa",
+    "Staj asosidagi imtiyozli huquqqa",
+    "Boshqalar bilan teng huquqqa"
+   ],
+   "c": 3,
+   "e": "Fuqarolar davlat xizmatiga kirishda tenghuquqlidirlar; davlat xizmatini o‘tash bilan bog‘liq cheklovlar qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 37-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "kh-10-71",
+   "tur": "tf",
+   "q": "«Baraka Savdo» MChJ kichik bolasi borligi sababli Karimova Zilolaning ish haqini kamaytirdi. Bu harakat Konstitutsiyaga ko‘ra taqiqlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bolasi borligi sababli ayollarning ish haqini kamaytirish ham Konstitutsiyada taqiqlangan.",
+   "asos": "Konstitutsiya 42-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-10-72",
+   "tur": "tf",
+   "q": "Fuqaro Hasanov Bobur hokimning qonunga xilof qarori ustidan sudga shikoyat qilish huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Har kimga davlat organlari va mansabdor shaxslarining qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlanadi.",
+   "asos": "Konstitutsiya 55-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "kh-10-73",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra ijtimoiy ta’minot huquqi faqat O‘zbekiston Respublikasi fuqarolariga tegishli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ijtimoiy ta’minot huquqi «har kim»ga berilgan va fuqarolik bilan cheklanmagan.",
+   "asos": "Konstitutsiya 46-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-74",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra har kim o‘z huquq va erkinliklarini faqat sud orqali himoya qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Har kim huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli; sud orqali himoya bu usullardan biri.",
+   "asos": "Konstitutsiya 55-modda 1-qism, 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-75",
+   "tur": "tf",
+   "q": "Konstitutsiyaga ko‘ra xotin-qizlar va erkaklar tenghuquqlidirlar.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xotin-qizlar va erkaklar tenghuquqli, deb Konstitutsiyaning o‘zida belgilangan.",
+   "asos": "Konstitutsiya 58-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-76",
+   "tur": "yoz",
+   "q": "Davlat jismoniy tarbiya va sportni rivojlantirish bilan birga aholi o‘rtasida sog‘lom qanday tarzni shakllantirish uchun sharoit yaratadi? («sog‘lom ___ tarzi», bitta so‘z)",
+   "w": "turmush",
+   "len": 7,
+   "e": "Davlat jismoniy tarbiya va sportni rivojlantirish, aholi o‘rtasida sog‘lom turmush tarzini shakllantirish uchun shart-sharoitlar yaratadi.",
+   "asos": "Konstitutsiya 48-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-77",
+   "tur": "yoz",
+   "q": "Yollanib ishlovchilarning dam olish huquqi dam olish va ishlanmaydigan qanday kunlarni belgilash orqali ham ta’minlanadi? (bitta so‘z)",
+   "w": "bayram",
+   "len": 6,
+   "e": "Dam olish huquqi ish vaqti davomiyligi, dam olish va ishlanmaydigan bayram kunlari hamda haq to‘lanadigan har yilgi ta’tilni belgilash orqali ta’minlanadi.",
+   "asos": "Konstitutsiya 45-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-78",
+   "tur": "sl",
+   "q": "Mehnat kodeksiga ko‘ra bola parvarishlash ta’tilidan chiqqan xodim bilan lavozimiga loyiq emasligi sababli shartnomani bekor qilish ta’tildan chiqqan kundan necha yil ichida mumkin emas?",
+   "v": 1,
+   "mn": 1,
+   "mx": 5,
+   "tol": 0,
+   "e": "Bunday asosda mehnat shartnomasini bekor qilish ta’tildan chiqqan kundan e’tiboran 1 yil ichida yo‘l qo‘yilmaydi.",
+   "asos": "Mehnat kodeksi 409-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-79",
+   "tur": "tr",
+   "q": "Quyidagi konstitutsiyaviy qoidalarni Konstitutsiyada joylashish tartibida joylashtiring.",
+   "o": [
+    "Atrof-muhit holati to‘g‘risida ishonchli axborotga ega bo‘lish huquqi",
+    "Alohida ta’lim ehtiyojlari bor bolalar uchun inklyuziv ta’lim va tarbiya",
+    "Davlat ta’lim tashkilotlarida tanlov asosida davlat hisobidan oliy ma’lumot olish",
+    "O‘qituvchi mehnatining jamiyat va davlatni rivojlantirish asosi sifatida e’tirof etilishi",
+    "Intellektual mulkning qonun bilan muhofaza qilinishi"
+   ],
+   "e": "Tartib moddalar bo‘yicha: 49 (atrof-muhit), 50 (ta’lim), 51 (oliy ma’lumot), 52 (o‘qituvchi mehnati) va 53 (ijod va intellektual mulk).",
+   "asos": "Konstitutsiya 49-modda; 50-modda; 51-modda; 52-modda; 53-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "kh-10-80",
+   "tur": "tr",
+   "q": "Inson huquqlari himoyasiga oid quyidagi kafolatlarni 55-modda qismlari tartibida joylashtiring.",
+   "o": [
+    "Huquq va erkinliklarni qonunda taqiqlanmagan barcha usullar bilan himoya qilish",
+    "Davlat organlarining qonunga xilof qarorlari ustidan sudga shikoyat qilish",
+    "Ishning qonunda belgilangan muddatlarda mustaqil va xolis sud tomonidan ko‘rilishi",
+    "Ichki vositalar tugagach xalqaro organlarga murojaat etish",
+    "Qonunga xilof qarorlar tufayli yetkazilgan zararni davlat tomonidan qoplash"
+   ],
+   "e": "55-moddada tartib: avval himoya usullari, so‘ng sudga shikoyat, ishni muddatda ko‘rish, xalqaro organlarga murojaat va yetkazilgan zararni qoplash.",
+   "asos": "Konstitutsiya 55-modda 1-qism, 2-qism, 3-qism, 4-qism, 5-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

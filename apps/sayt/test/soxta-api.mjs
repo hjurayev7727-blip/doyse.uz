@@ -3,8 +3,10 @@
 const USTCLS = [{ id: 'c1aaaaaa', nom: '3-guruh JH', fan: 'jh', ochiq: 0, kod: 'abc123', on: 1, n: 3, t: 1, avg: 66 }, { id: 'c2bbbbbb', nom: 'Seminar: Konstitutsiya', fan: 'kh', ochiq: 1, kod: 'def456', on: 1, n: 0, t: 0, avg: null }, { id: 'c3cccccc', nom: 'Eski guruh', fan: 'fh', ochiq: 0, kod: 'ghi789', on: 0, n: 7 }];
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
+import { bazaDars } from '../../api/src/baza.mjs'; // 17.12: Studiya darsi — haqiqiy baza (prod bilan bir xil javob)
 
 const ROL = process.env.SOXTA_ROL || 'talaba';
+let ISM1 = process.env.SOXTA_ISM1 === '1';
 const PORT = Number(process.env.PORT || 8787);
 // Katalog — haqiqiy manbadan (apps/api/src): 29 fan, mavzu nomlari, 422 o'yin to'plami. Yurgizish: npm run soxta-api (cfstub bilan)
 const { FAN_DEF } = await import('../../api/src/fan.mjs');
@@ -161,7 +163,12 @@ const POST = {
   'web.ak.me': () => ({ ok: 1, daraja: { asosiy: { n: 'Asosiy', narx: 149000, t: 'Barcha darslar, testlar va sertifikat' }, optimal: { n: 'Optimal', narx: 249000, t: 'Asosiy + amaliy topshiriqlarni ustoz tekshiradi' }, ekspert: { n: 'Ekspert', narx: 449000, t: 'Optimal + ustoz bilan shaxsiy sessiya' } } }),
   'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
-  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: 'Sardor Aliyev', prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
+  // 17.12: SOXTA_ISM1=1 — ism-familiya hali tasdiqlanmagan (majburiy oyna); botdagi «Brauzerda davom etish» (#wo=) havolasi
+  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
+  'web.fio': b => ((ISM1 = 0), { ok: 1, name: String(b.name || '') }),
+  'web.login.start': () => ({ ok: 1, code: 'abcdefgh23', k: 'k'.repeat(24), num: 482193, bot: 'doyse_uz_bot' }),
+  'web.login.poll': () => ({ ok: 1, wait: 1 }),
+  'web.login.once': b => (/^[a-z0-9]{32}$/.test(String(b.t || '')) ? { ok: 1, token: 'w'.repeat(32), name: 'Sardor' } : { err: 'expired' }),
   // 17.12: sayt ⇄ mini app sozlamalari (xotirada)
   'web.pref': j => ((globalThis.PREF = { v: { ...(globalThis.PREF?.v || {}), ...j.v }, ts: Date.now() }), { ok: 1, ts: globalThis.PREF.ts }),
   'web.use': () => ({ ok: 1, stok: 'S' }),
@@ -369,6 +376,7 @@ createServer((q, s) => {
     if (a === 'musiqa') return yoz({ ok: 1, l: MUS.map(x => ({ k: x.k, n: x.n })) });
     if (a === 'bayram') return yoz({ ok: 1, m: process.env.BAYRAM || 'auto' }); // Y2 (15.12)
     if (a === 'oyinlar') return yoz({ ok: 1, list: OYINLAR });
+    if (a === 'baza') { const g = bazaDars(u.searchParams.get('set'), u.searchParams.get('n')); return yoz(g || { err: 'set' }); }
     if (a === 'ak') {
       const kod = u.searchParams.get('kod');
       if (!kod) return yoz({ ok: 1, kurslar: AK });

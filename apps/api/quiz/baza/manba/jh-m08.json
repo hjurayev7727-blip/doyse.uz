@@ -818,6 +818,490 @@
    "daraja": 2,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "jh1-08-51",
+   "tur": "test",
+   "q": "Omborxona qo‘riqchisi Salim Nurmatov o‘g‘rilar bilan oldindan kelishib, kechasi omborxona eshigini ataylab ochiq qoldirdi. Sheriklari tovarlarni o‘g‘irladi. Salimning qilmishi qanday baholanadi?",
+   "o": [
+    "Daxldor shaxs: faol harakat qilmagani uchun jinoyatga daxldor",
+    "Yordamchi: majburiyatini ataylab bajarmay ko‘maklashgan",
+    "Dalolatchi: o‘g‘rilarni jinoyatga ongli ravishda ko‘ndirgan",
+    "Javobgar emas: harakatsizlik jinoyatga sabab bo‘la olmaydi"
+   ],
+   "c": 1,
+   "e": "Zimmasida majburiyat bo‘lgan shaxs oldindan til biriktirib uni ataylab bajarmasa, bu harakatsizlik shaklidagi ko‘maklashish bo‘lib, u yordamchilik hisoblanadi.",
+   "asos": "JK 28-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-52",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, kelishilgan jinoyat bilan bir turdagi, biroq og‘irroq jinoyatni bajaruvchi sodir etishi qanday eksses deyiladi?",
+   "o": [
+    "Miqdoriy eksses",
+    "Sifat eksses",
+    "Aralash eksses",
+    "Obyektiv eksses"
+   ],
+   "c": 0,
+   "e": "Miqdoriy ekssesda jinoyat turi o‘zgarmaydi, ammo u og‘irroq shaklda sodir etiladi; sifat ekssesida esa butunlay boshqa turdagi jinoyat sodir etiladi.",
+   "asos": "JK 30-modda 4-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-53",
+   "tur": "test",
+   "q": "Aziz Tursunov Botirni do‘konni o‘g‘irlashga ko‘ndirdi. Botir deraza orqali kirayotganda qo‘riqchi tomonidan ushlandi va o‘g‘irlik tugallanmadi. Azizning javobgarligi qanday?",
+   "o": [
+    "O‘g‘rilikka suiqasdga dalolatchi sifatida javobgar bo‘ladi",
+    "Tamom bo‘lgan o‘g‘rilikka dalolatchi sifatida javobgar bo‘ladi",
+    "Javobgar bo‘lmaydi, chunki jinoyat tamom bo‘lmagan",
+    "Jinoyatga daxldorlik uchun javobgar bo‘ladi"
+   ],
+   "c": 0,
+   "e": "Ishtirokchilar tamom bo‘lmagan jinoyatda ham javob beradi: bajaruvchi suiqasd qilgan bo‘lsa, dalolatchi ham suiqasdga dalolatchi sifatida javobgar bo‘ladi.",
+   "asos": "JK 25-modda; JK 28-modda 4-qism; JK 30-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-54",
+   "tur": "test",
+   "q": "Mansabdor bo‘lmagan Dilshod Karimov tanishi, mansabdor shaxs Sardorga rasmiy hujjatga soxta ma’lumot kiritishda maslahat berib yordam berdi (JK 209-modda). Dilshodning roli qanday?",
+   "o": [
+    "Bajaruvchi: hujjatni o‘zi tayyorlagan bo‘lgani uchun",
+    "Javobgar emas: mansabdor shaxs bo‘lmagani uchun",
+    "Tashkilotchi: jinoyatga rahbarlik qilgani uchun",
+    "Yordamchi: bajaruvchi bo‘la olmaydi, lekin ishtirokchi"
+   ],
+   "c": 3,
+   "e": "Maxsus subyektli jinoyatda subyektga xos belgisi bo‘lmagan shaxs bajaruvchi bo‘la olmaydi, lekin dalolatchi yoki yordamchi sifatida ishtirokchi bo‘ladi.",
+   "asos": "JK 209-modda; JK 28-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-55",
+   "tur": "test",
+   "q": "Uyushgan guruh rahbari Bahodir Sodiqov guruhga o‘g‘rilik qilishni buyurgan edi. Guruh a’zosi Kamol o‘z ixtiyori bilan, Bahodirning niyatiga kirmagan holda, qo‘riqchini o‘ldirdi. Bahodir qotillik uchun javob beradimi?",
+   "o": [
+    "Ha: rahbar guruh sodir etgan jinoyatlar uchun javob beradi",
+    "Ha: guruhning ichki qoidasi buzilgani uchun",
+    "Yo‘q: qotillik uning jinoiy niyati bilan qamrab olinmagan",
+    "Yo‘q: rahbar o‘g‘rilik uchun ham javob bermaydi"
+   ],
+   "c": 2,
+   "e": "Guruh tashkilotchisi yoki rahbari barcha jinoyatlar uchun faqat ular uning niyati bilan qamrab olingan bo‘lsa javob beradi, aks holda qilmishni sodir etgan kishi javobgar bo‘ladi.",
+   "asos": "JK 30-modda 3, 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-56",
+   "tur": "test",
+   "q": "Oldindan til biriktirgan guruh a’zosi Nodir Sultonov guruhning 1va 2-jinoyatida qatnashgan, 3-jinoyatida esa mutlaqo qatnashmagan. Nodir qaysi jinoyatlar uchun javobgar bo‘ladi?",
+   "o": [
+    "Uchala jinoyat uchun, chunki guruh a’zosi",
+    "1va 2-jinoyat uchun, o‘zi qatnashgani sababli",
+    "Ikkinchi jinoyat uchun, oxirgi qatnashgani sababli",
+    "Hech qaysi jinoyat uchun, chunki guruh tarqalgan"
+   ],
+   "c": 1,
+   "e": "Oddiy a’zolar tayyorgarlik ko‘rilishi yoki sodir etilishida o‘zlari qatnashgan jinoyatlar uchun javob beradi; ular rahbarga qaraganda torroq doirada javobgar.",
+   "asos": "JK 30-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-57",
+   "tur": "test",
+   "q": "Buyurtmachi Aziz Mamatov pul to‘lab, Nodirdan Elyorni o‘ldirishni topshirdi va Nodir uni o‘ldirdi. Plenum tushuntirishiga ko‘ra Azizning harakati qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "28-modda va 97-moddaning tegishli qismi bilan",
+    "Mustaqil 97-modda bilan, 28-moddaga havolasiz",
+    "Bajaruvchi sifatida, 97-moddaning tegishli qismi bilan",
+    "31-modda bo‘yicha jinoyatga daxldorlik sifatida"
+   ],
+   "c": 0,
+   "e": "Qotillik uchun haq va’da qilgan tashkilotchi (buyurtmachi) harakati uning sabablariga qarab 28-moddaga va 97-moddaning tegishli qismiga havola bilan baholanadi.",
+   "asos": "Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 14-band; JK 28-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-58",
+   "tur": "test",
+   "q": "Ravshan Mo‘minov tamagirlik niyatida Elyorni o‘ldirdi. Do‘sti Timur tamagirlik haqida oldindan kelishmagan holda unga pichoq berib yordam bergan. Timurning harakati qanday kvalifikatsiya qilinadi?",
+   "o": [
+    "28-modda va 97-modda tamagirlik bandi bilan birga",
+    "Mustaqil 97-modda tamagirlik bandi bilan, 28-modda siz",
+    "28-modda va 97-modda tegishli qismi, tamagirlik bandisiz",
+    "Javobgarlikka tortilmaydi, chunki oldindan kelishmagan"
+   ],
+   "c": 2,
+   "e": "Tamagirlik haqida kelishilmagan bo‘lsa, bu band faqat bajaruvchiga qo‘llanadi, boshqa ishtirokchilar esa shu bandsiz moddaning tegishli qismi bo‘yicha javob beradi.",
+   "asos": "Oliy sud Plenumining 24.09.2004 yildagi 13-son qarori, 14-band",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, ishtirokchilik qaysi vaqt chegarasida mumkin?",
+   "o": [
+    "Jinoyat tamom bo‘lganidan keyin ham, yashirish davomida",
+    "Tayyorgarlik bosqichidan jinoyat tamom bo‘lgunga qadar",
+    "Jinoyat boshlangan paytdan keyin, tayyorgarliksiz",
+    "Jinoyat tamom bo‘lgandan so‘ng sud boshlanguncha"
+   ],
+   "c": 1,
+   "e": "Ishtirokchining qilmishi jinoyatdan oldin yoki uning sodir etilishi vaqtida bo‘lishi kerak; keyingi ko‘mak odatda daxldorlik bo‘ladi, oldindan va’da bo‘lsa esa yordamchilik.",
+   "asos": "JK 27-modda; JK 28-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-60",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, yordamchining qilmishi ishtirokchilik deb baholanishi uchun jinoyat bilan uning o‘rtasida qanday bog‘lanish bo‘lishi shart?",
+   "o": [
+    "Bevosita jabrlanuvchiga zarar yetkazuvchi bog‘lanish bo‘lishi",
+    "Bajaruvchining harakatidan oldin sodir etilgan bog‘lanish",
+    "Jinoyat tamom bo‘lgandan so‘ng isbotlanadigan bog‘lanish",
+    "Tasodifiy emas, zaruriy xarakterdagi sabab-natija bog‘lanishi"
+   ],
+   "c": 3,
+   "e": "Yordamchi bergan vosita jinoyatda real hissa qo‘shmasa, ishtirokchilik masalasi qayta ko‘rib chiqiladi; aloqa tasodifiy emas, zaruriy bo‘lishi lozim.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-61",
+   "tur": "test",
+   "q": "Fotima Yo‘ldosheva tanishi Bobirga «bu mening telefonim, olib kel» deb aldab, begona shaxsning telefonini olib kelishni so‘radi. Bobir bu begona narsa ekanini bilmagan. Fotimaning roli qanday?",
+   "o": [
+    "Dalolatchi, Bobir bilan ishtirokchilikda javob beradi",
+    "Yordamchi: Bobirning jinoyatiga ko‘mak bergan shaxs",
+    "Bilvosita bajaruvchi, o‘g‘rilik uchun yolg‘iz javobgar",
+    "Tashkilotchi: Bobirning jinoyatiga rahbarlik qilgan"
+   ],
+   "c": 2,
+   "e": "Aldangan, aybsiz shaxsdan vosita sifatida foydalangan kishi bajaruvchi hisoblanadi; ishtirokchilik yo‘q, chunki ikkinchi shaxsda jinoiy qasd bo‘lmagan.",
+   "asos": "JK 28-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-62",
+   "tur": "test",
+   "q": "Uyushgan guruh a’zosi Elyor guruh rahbarining topshirig‘i bilan yolg‘iz o‘zi o‘g‘rilik qildi va pulni guruh jamg‘armasiga topshirdi. Ma’ruzaga ko‘ra bu o‘g‘rilik qaysi belgi bilan kvalifikatsiya qilinadi?",
+   "o": [
+    "Oldindan til biriktirgan guruh tomonidan sodir etilgan belgi bilan",
+    "Uyushgan guruh manfaatini ko‘zlab sodir etilgan belgi bilan",
+    "Oddiy o‘g‘rilik sifatida, guruhiy belgisiz kvalifikatsiya",
+    "Takroran sodir etilgan o‘g‘rilik belgisi bilan"
+   ],
+   "c": 1,
+   "e": "Qonun «uning manfaatlarini ko‘zlab» iborasini ham qo‘shgani uchun jinoyat yolg‘iz shaxs tomonidan sodir etilsa ham, guruh manfaatiga qaratilgan bo‘lsa, guruh belgisi qo‘llanadi.",
+   "asos": "JK 169-modda 4-qism «v» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-63",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, ishtirokchilik shakllari qanday 2 mezon asosida tasniflanadi?",
+   "o": [
+    "Jinoyatning og‘irligi va jabrlanuvchilar soni bo‘yicha",
+    "Ishtirokchilar yoshi va ularning ijtimoiy mavqei",
+    "Jinoyat sodir etilgan joyi va davomiyligi",
+    "Oldindan kelishuv bor-yo‘qligi va birlashma barqarorligi"
+   ],
+   "c": 3,
+   "e": "Shakllar oldindan kelishuvning bor-yo‘qligiga hamda guruhning barqarorlik va uyushganlik darajasiga ko‘ra og‘irlashib boradi.",
+   "asos": "JK 29-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-64",
+   "tur": "test",
+   "q": "JK 28-moddaning 2-qismiga ko‘ra bajaruvchi deb kim topiladi?",
+   "o": [
+    "Jinoyat sodir etilishiga boshqalarni qiziqtirgan va undagan shaxs",
+    "Jinoyat uchun vositalar va maslahat bilan ta’minlab ko‘maklashgan shaxs",
+    "Jinoyat tayyorgarligiga va sodir etilishiga rahbarlik qilgan shaxs",
+    "Jinoyatni to‘la yoki qisman o‘zi yoki vositalar bilan sodir etgan shaxs"
+   ],
+   "c": 3,
+   "e": "Bajaruvchi jinoyat tarkibining obyektiv tomonini amalga oshiradi, shu jumladan javobgarlikka tortilishi mumkin bo‘lmagan shaxsdan vosita sifatida foydalangan holda.",
+   "asos": "JK 28-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-65",
+   "tur": "test",
+   "q": "Dilshod Raimov va Ravshan Saidov oldindan kelishib, bir necha kishini aldab, ularning pulini oldi. Ularning qilmishida firibgarlik moddasining qaysi alomati bo‘ladi?",
+   "o": [
+    "Oldindan til biriktirgan guruh tomonidan sodir etilgan",
+    "Uyushgan guruh tomonidan yoki uning manfaatlarida sodir etilgan",
+    "Jinoiy uyushma tomonidan yoki uning manfaatlarida sodir etilgan",
+    "Ommaviy tartibsizliklar jarayonida sodir etilgan"
+   ],
+   "c": 0,
+   "e": "Ikki shaxs jinoyatdan oldin kelishgan bo‘lsa, murakkab ishtirokchilik bo‘ladi va firibgarlikning 2-qismi «b» bandi bo‘yicha malakalanadi.",
+   "asos": "JK 168-modda 2-qism «b» bandi; JK 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-66",
+   "tur": "test",
+   "q": "Baxtiyor Olimov sherigi uchun uyning signalizatsiyasini oldindan o‘chirib qo‘ydi, sherigi esa kvartirada o‘g‘rilik qildi. Baxtiyorning roli qanday?",
+   "o": [
+    "Bajaruvchi: o‘g‘rilikni o‘zi to‘liq boshlagan",
+    "Dalolatchi: sherigini o‘g‘rilikka ko‘ndirgan",
+    "Yordamchi: to‘siqlarni yo‘qotib ko‘maklashgan",
+    "Tashkilotchi: jinoyatga rahbarlik qilgan shaxs"
+   ],
+   "c": 2,
+   "e": "Qonunga ko‘ra to‘siqlarni yo‘qotish yoki vositalar berish orqali jinoyat sodir etilishiga ko‘maklashgan shaxs yordamchi hisoblanadi.",
+   "asos": "JK 28-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-67",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, birgalikdagi faoliyat qaysi uch unsurdan tashkil topadi?",
+   "o": [
+    "Harakatlar to‘ldiruvchiligi, natija umumiyligi, sabab-natija bog‘lanishi",
+    "Rollar taqsimoti, rahbar mavjudligi, umumiy jamg‘arma mavjudligi",
+    "Yagona maqsad, bir vaqtdagi harakat, bir joyda qatnashish va rahbar bo‘lishi",
+    "Kelishuv shakli, guruh nomi, a’zolar soni va muddati"
+   ],
+   "c": 0,
+   "e": "Ishtirokchilar qilmishi bir-birini to‘ldiradi, oqibat bo‘linmas bo‘ladi va har bir qilmish natija yuzaga kelishining zaruriy sharti hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-68",
+   "tur": "test",
+   "q": "Murakkab ishtirokchilik (oldindan til biriktirgan guruh) uchun ishtirokchilar o‘rtasidagi kelishuv qanday shaklda bo‘lishi mumkin?",
+   "o": [
+    "Notarial tasdiqlangan yozma kelishuv ko‘rinishida",
+    "Og‘zaki, yozma yoki messenjer orqali, shakli farqsiz",
+    "Guvohlar ishtirokida tuzilgan og‘zaki shartnoma shaklida",
+    "Shaxsan uchrashuv chog‘idagi suhbat ko‘rinishida"
+   ],
+   "c": 1,
+   "e": "Muhimi — jinoyat boshlanmasidan oldin umumiy jinoiy niyat bo‘yicha kelishilishi; kelishuv shakli huquqiy ahamiyatga ega emas.",
+   "asos": "JK 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, quyidagilardan qaysi biri uyushgan guruhga xos belgi hisoblanmaydi?",
+   "o": [
+    "Tarkibning nisbatan o‘zgarmas bo‘lishi va barqarorligi",
+    "Rahbarning mavjudligi va rollarning barqaror taqsimoti",
+    "Bitta aniq jinoyatni sodir etgach tarqalib ketishi",
+    "Ichki intizom qoidalarining doimiy amal qilishi"
+   ],
+   "c": 2,
+   "e": "Bitta aniq jinoyat uchun tuziladigan va uni sodir etgach tarqaladigan birlashma oldindan til biriktirgan guruhga xos; uyushgan guruh esa barqaror va bir necha jinoyatga mo‘ljallangan.",
+   "asos": "JK 29-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-70",
+   "tur": "test",
+   "q": "Kamol Yusupov Jasur bilan Shermatni urib qo‘rqitishga kelishgan edi. Jasur Shermatni o‘ldirdi. Kamolning qo‘rqitishga bo‘lgan niyatida o‘ldirish yo‘q edi. Kamol nima uchun javob beradi?",
+   "o": [
+    "O‘ldirish uchun, chunki jinoyatda birga qatnashgan",
+    "Hech narsa uchun, chunki Jasur kelishuvni buzgan",
+    "O‘ldirishga dalolatchilik uchun javob beradi",
+    "Kelishilgan qilmish uchun, o‘ldirish uchun emas"
+   ],
+   "c": 3,
+   "e": "Bajaruvchining boshqa ishtirokchilar niyati bilan qamrab olinmagan qilmishi (eksses) uchun faqat uni sodir etgan shaxs javobgar bo‘ladi.",
+   "asos": "JK 30-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-71",
+   "tur": "tf",
+   "q": "Dalolatchi o‘z rolini bajaruvchidan yashirgan taqdirda ham u ishtirokchi hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ma’ruzaga ko‘ra, bajaruvchining boshqa ishtirokchilardan xabardor bo‘lishi har doim shart emas, dalolatchining o‘zi esa bajaruvchi qilmishidan xabardor bo‘lishi kerak.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-72",
+   "tur": "tf",
+   "q": "Murakkab ishtirokchilikda rollarning taqsimlanishi kuzatiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Oldindan til biriktirilganda bir shaxs bajaruvchi, boshqasi yordamchi yoki tashkilotchi bo‘lishi mumkin, shu bois bunday shakl murakkab deb ataladi.",
+   "asos": "JK 29-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-73",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, bajaruvchining qilmishisiz ishtirokchilik mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ishtirokchilar qilmishi bajaruvchi amalga oshiradigan obyektiv tomonga bog‘liq, shu bois bajaruvchi harakati bo‘lmasa ishtirokchilik masalasi tug‘ilmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-74",
+   "tur": "tf",
+   "q": "Jinoiy uyushmaning struktura birligi alohida shaxs bo‘lib, uyushgan guruh emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Jinoiy uyushma ikki yoki undan ortiq uyushgan guruhning birlashmasi bo‘lgani uchun uning struktura birligi uyushgan guruhdir.",
+   "asos": "JK 29-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-75",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, jinoyatni yashirish haqida oldindan berilgan va’da bajaruvchiga qanday ko‘mak hisoblanadi? (bitta so‘z)",
+   "w": "ma’naviy",
+   "len": 8,
+   "e": "Va’da bajaruvchining jinoiy qat’iyatini mustahkamlaydi, shuning uchun uni yordamchilik deb baholash asoslangan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-76",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, javobgarlikka tortilishi mumkin bo‘lmagan shaxsdan foydalangan bajaruvchi qavs ichida qanday ataladi: bilvosita (___) bajaruvchi? (bitta so‘z)",
+   "w": "mediat",
+   "len": 6,
+   "e": "Bunday bajaruvchi yagona jinoyat subyekti bo‘lib qoladi va ishtirokchilik yuzaga kelmaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-77",
+   "tur": "sl",
+   "q": "Fuqaro Anvar Hakimov o‘zi oldindan va’da bermagan holda og‘ir jinoyatni yashirdi. Yashirganlik uchun JK 241-moddasining 2-qismida ozodlikdan mahrum qilishning eng ko‘p muddati necha yil?",
+   "v": 5,
+   "mn": 0,
+   "mx": 15,
+   "tol": 0,
+   "e": "Og‘ir yoki o‘ta og‘ir jinoyatni oldindan va’da bermasdan yashirish uchun 5 yilgacha ozodlikdan mahrum qilish nazarda tutilgan.",
+   "asos": "JK 241-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-78",
+   "tur": "sl",
+   "q": "Fuqaro Farrux Rahimov uyushgan qurolli guruhda ishtirok etdi. Shu jinoyat uchun JK 242-moddasining 2-qismida ozodlikdan mahrum qilishning eng ko‘p muddati necha yil?",
+   "v": 15,
+   "mn": 0,
+   "mx": 25,
+   "tol": 0,
+   "e": "Uyushgan qurolli guruh tuzish, unga rahbarlik qilish yoki unda ishtirok etish 10 yildan 15 yilgacha ozodlikdan mahrum qilish bilan jazolanadi.",
+   "asos": "JK 242-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-08-79",
+   "tur": "tr",
+   "q": "Murakkab ishtirokchilikda jinoyat tayyorlanishi va sodir etilishining mantiqiy ketma-ketligini joylashtiring.",
+   "o": [
+    "Tashkilotchi jinoyatni rejalashtiradi",
+    "Dalolatchi bajaruvchini jinoyatga undaydi",
+    "Yordamchi vosita yoki to‘siqsizlik bilan ta’minlaydi",
+    "Bajaruvchi jinoyatni sodir etadi"
+   ],
+   "e": "Odatda avval reja tuziladi, so‘ng qasd uyg‘otiladi, shart-sharoit yaratiladi va bajaruvchi jinoyatni sodir etadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-08-80",
+   "tur": "tr",
+   "q": "Jinoyat kodeksi Umumiy qismi VII bobi moddalarini joylashuv tartibida ko‘rsating.",
+   "o": [
+    "Ishtirokchilik tushunchasi",
+    "Ishtirokchilarning turlari",
+    "Ishtirokchilikning shakllari",
+    "Ishtirok etganlik uchun javobgarlik doirasi"
+   ],
+   "e": "VII bob 27-moddada ishtirokchilik tushunchasini, 28-moddada turlarini, 29-moddada shakllarini, 30-moddada javobgarlik doirasini beradi.",
+   "asos": "JK 27–30-moddalar",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

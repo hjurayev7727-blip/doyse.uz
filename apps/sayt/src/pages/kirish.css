@@ -37,6 +37,28 @@
   height: 1px;
   background: var(--chiziq);
 }
+.kirish__qr {
+  display: grid;
+  justify-items: center;
+  gap: var(--s2);
+  text-align: center;
+}
+.kirish__qr[hidden] {
+  display: none;
+}
+.kirish__qr-rasm {
+  display: block;
+  width: 220px;
+  padding: 10px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid var(--chiziq);
+}
+.kirish__qr-rasm svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .kirish__google {
   display: flex;
   min-width: 0;

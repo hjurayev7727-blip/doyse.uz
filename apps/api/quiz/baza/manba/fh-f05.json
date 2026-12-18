@@ -8,7 +8,10 @@
   "Fuqarolik huquqi 1 o‘quv dasturi (2026–2027), M5/A5 «Bitimlar: tushunchasi, ahamiyati, shakli va turlari»",
   "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 8, 101–112, 114, 116, 119, 123, 134, 135, 141, 262, 292, 353, 366-moddalar — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/docs/-111189. 101–112-moddalar 2025-yil 7-fevraldagi O‘RQ-1025-son Qonun bilan o‘zgartirilmagan (amaldagi tahrir 2019-yil O‘RQ-586 va 2021-yil O‘RQ-683 qonunlari bilan kiritilgan o‘zgartishlarni o‘z ichiga oladi)",
   "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 480, 488, 490, 491, 502–504, 513, 531, 539, 565, 574, 580, 733, 854, 1120, 1121, 1124, 1127-moddalar — lex.uz, amaldagi rasmiy matn: https://lex.uz/docs/-180552",
-  "O‘zbekiston Respublikasi Oliy sudi Plenumining 22.12.2006 yildagi 17-son «Sud amaliyotida bitimlarni tartibga soluvchi qonunchilik normalarini tatbiq qilishda vujudga keladigan ayrim masalalar to‘g‘risida»gi qarori (2, 3, 8, 9, 19-bandlar), amaldagi tahrir: https://lex.uz/docs/-1590543"
+  "O‘zbekiston Respublikasi Oliy sudi Plenumining 22.12.2006 yildagi 17-son «Sud amaliyotida bitimlarni tartibga soluvchi qonunchilik normalarini tatbiq qilishda vujudga keladigan ayrim masalalar to‘g‘risida»gi qarori (2, 3, 8, 9, 19-bandlar), amaldagi tahrir: https://lex.uz/docs/-1590543",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 8, 106–109, 111, 112, 134, 135, 141, 292-moddalar — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/uz/docs/-111189",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 490, 491, 531, 580, 733, 1121, 1127-moddalar — lex.uz, amaldagi rasmiy matn: https://lex.uz/uz/docs/-180552",
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M5/A5 «Bitimlar: tushunchasi, ahamiyati, shakli va turlari»"
  ],
  "savollar": [
   {
@@ -815,6 +818,486 @@
    ],
    "e": "Huquqning kelib chiqishi noma’lum holatga bog‘langan bitimda hadya oluvchining talab huquqi shart yuz berganidan keyin vujudga keladi va shundan so‘ng ijro amalga oshiriladi.",
    "asos": "FK 104-modda 1-qism; FK 504-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-05-51",
+   "tur": "test",
+   "q": "Metro bekatida Aliyev Doniyor kassadan jeton sotib olib, turniketga tashladi. Jeton berish bilan tasdiqlangan bitim FKga ko‘ra qaysi shaklda tuzilgan hisoblanadi?",
+   "o": [
+    "Og‘zaki shaklda, agar qonunchilikda boshqacha tartib belgilanmagan bo‘lsa",
+    "Oddiy yozma shaklda, chunki jeton shartnoma nusxasi o‘rnini bosadi",
+    "Notarial tasdiqlangan shaklda, chunki xizmat jamoat transportida ko‘rsatiladi",
+    "Yozma shaklda, agar jeton davlat ro‘yxatidan o‘tkazilgan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Jeton yoki odatda qabul qilingan boshqa belgi berish bilan tasdiqlangan bitim, qonunchilikda boshqacha tartib bo‘lmasa, og‘zaki shaklda tuzilgan hisoblanadi.",
+   "asos": "FK 106-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-52",
+   "tur": "test",
+   "q": "«Nur Tex» MChJ va «Sam Savdo» MChJ yetkazib berish shartnomasini bitta umumiy hujjat imzolamasdan, har biri o‘z imzosi bilan tasdiqlagan hujjatlarni ayirboshlab tuzdi. Yozma shakl talabiga rioya qilinganmi?",
+   "o": [
+    "Yo‘q, yozma bitim bitta umumiy hujjatni imzolash bilan tuziladi",
+    "Yo‘q, ayirboshlangan hujjatlarni notarius tasdiqlagan va muhr bosilgan bo‘lishi kerak",
+    "Ha, ikki taraflama bitim hujjatlarni ayirboshlash yo‘li bilan ham tuzilishi mumkin",
+    "Ha, lekin ayirboshlangandan keyin hujjatlar davlat ro‘yxatidan o‘tishi lozim"
+   ],
+   "c": 2,
+   "e": "Ikki taraflama bitim har birini berayotgan taraf imzolagan hujjatlarni o‘zaro ayirboshlash yo‘li bilan ham tuzilishi mumkin.",
+   "asos": "FK 107-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-53",
+   "tur": "test",
+   "q": "Karimov Jasur Sodiqov Anvar bilan notarial tasdiqlanishi shart bo‘lgan shartnoma tuzib, uni to‘liq bajardi, Anvar esa notarial rasmiylashtirishdan bosh tortmoqda. Sud Jasurning talabi bilan nima qilishga haqli?",
+   "o": [
+    "Bitimni haqiqiy emas deb topib, bajarilganni qaytarishni buyurishga",
+    "Anvarni notarial rasmiylashtirishga majburlab, ijroni to‘xtatishga",
+    "Bitimni notarial tasdiqlangan deb hisoblab, ro‘yxatdan o‘tkazishni buyurishga",
+    "Bitimni haqiqiy deb hisoblashga: keyin notarial rasmiylashtirish talab qilinmaydi"
+   ],
+   "c": 3,
+   "e": "Bitimni to‘la yoki qisman bajargan taraf talabi bilan sud bitimni haqiqiy deb hisoblashi mumkin; bu holda keyinchalik notarial rasmiylashtirish talab qilinmaydi.",
+   "asos": "FK 112-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-54",
+   "tur": "test",
+   "q": "Xaridor Valiyeva Sevara va sotuvchi Ahmedov Rustam davlat ro‘yxatidan o‘tkazilishi talab etiladigan bitimni kerakli shaklda tuzdi, ammo Rustam uni ro‘yxatdan o‘tkazishdan bosh tortmoqda. Sud Sevaraning talabi bilan nima qiladi?",
+   "o": [
+    "Bitimni haqiqiy emas deb topadi, chunki u ro‘yxatdan o‘tkazilmagan",
+    "Ro‘yxatdan o‘tkazish haqida qaror chiqaradi, bitim shu qaror bilan ro‘yxatdan o‘tadi",
+    "Sotuvchi o‘rniga ro‘yxatdan o‘tkazish uchun xaridorga ishonchnoma beradi",
+    "Ro‘yxatdan o‘tkazishni rad etib, taraflarni yangi shartnoma tuzishga majburlashga haqli"
+   ],
+   "c": 1,
+   "e": "Kerakli shaklda tuzilgan bitimni ro‘yxatdan o‘tkazishdan taraf bosh tortsa, sud ikkinchi tarafning talabi bilan ro‘yxatdan o‘tkazish haqida qaror chiqarishi mumkin.",
+   "asos": "FK 112-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-55",
+   "tur": "test",
+   "q": "Quyidagi bitimlardan qaysi biri FK 111-moddasiga ko‘ra davlat ro‘yxatidan o‘tkazilishi kerak?",
+   "o": [
+    "Yer uchastkasini uzoq muddatga ijaraga berish shartnomasi",
+    "Shaxsiy kompyuterni sotib olish bo‘yicha oddiy yozma shartnoma",
+    "Bankdan iste’mol kreditini olish haqidagi kredit shartnomasi",
+    "Uy hayvonini boqish uchun xizmat ko‘rsatish shartnomasi"
+   ],
+   "c": 0,
+   "e": "Yer uchastkalari va boshqa ko‘chmas mol-mulk bilan bog‘liq bitimlar, jumladan uzoq muddatli ijara, davlat ro‘yxatidan o‘tkazilishi kerak.",
+   "asos": "FK 111-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-56",
+   "tur": "test",
+   "q": "Siddiqov Rustam 1-martda kvartira sotib olish shartnomasini tuzdi. Pul 7-martda to‘liq to‘landi, shartnoma 5-martda davlat ro‘yxatidan o‘tkazildi, kvartira 10-martda topshirildi. Kvartiraga huquq qaysi paytdan vujudga keladi?",
+   "o": [
+    "1-martdan: shartnoma tuzilgan paytdan",
+    "7-martdan: pul to‘liq to‘langan paytdan",
+    "10-martdan: kvartira topshirilgan paytdan",
+    "5-martdan: ro‘yxatdan o‘tkazilgan paytdan"
+   ],
+   "c": 3,
+   "e": "Davlat ro‘yxatidan o‘tkazilishi shart bo‘lgan mol-mulkka huquqlar, boshqacha tartib bo‘lmasa, ro‘yxatdan o‘tkazilgan paytdan boshlab vujudga keladi.",
+   "asos": "FK 8-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-57",
+   "tur": "test",
+   "q": "«Bahor Don» MChJ ustavida faoliyat maqsadi don va un savdosi deb ko‘rsatilgan. Direktor Eshonov Jamshid MChJ nomidan yengil avtomobil ishlab chiqarish bitimlarini tuzish uchun Hakimov Dilshodga ishonchnoma bermoqchi. Bu mumkinmi?",
+   "o": [
+    "Ha, ishonchnoma yuridik shaxs nomidan har qanday bitim uchun berilishi mumkin",
+    "Yo‘q: ishonchnoma ustavdagi faoliyat maqsadlariga zid bo‘lmagan bitimlar uchun beriladi",
+    "Ha, agar ishonchnomani MChJ ishtirokchilarining umumiy yig‘ilishi tasdiqlasa",
+    "Yo‘q, chunki yuridik shaxs nomidan ishonchnoma berish taqiqlangan"
+   ],
+   "c": 1,
+   "e": "Yuridik shaxs nomidan ishonchnoma faqat uning ustavida ko‘rsatilgan faoliyat maqsadlariga zid bo‘lmagan bitimlarni tuzish uchun berilishi mumkin.",
+   "asos": "FK 134-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-58",
+   "tur": "test",
+   "q": "Yuridik shaxsga nisbatan harakatlarni amalga oshirish uchun ishonchnoma beriladi. FK 135-moddasiga ko‘ra (136–138-moddalardagi hollar bundan mustasno) ishonchnoma qaysi shaklda bo‘lishi kerak?",
+   "o": [
+    "Oddiy yozma shakl yetarli, notarial tasdiqlash talab qilinmaydi",
+    "Og‘zaki shaklda berilib, yuridik shaxsning muhri bilan tasdiqlanadi",
+    "Notarial tasdiqlangan bo‘lishi kerak, chunki harakat yuridik shaxsga nisbatan",
+    "Davlat ro‘yxatidan o‘tkazilgan, ro‘yxat guvohnomasi ilova qilingan bo‘lishi kerak"
+   ],
+   "c": 2,
+   "e": "Notarial shaklni talab qiluvchi bitimlar yoki yuridik shaxslarga nisbatan harakatlar uchun berilgan ishonchnoma notarial tasdiqlangan bo‘lishi kerak.",
+   "asos": "FK 135-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-59",
+   "tur": "test",
+   "q": "Vakil Ergashev Sardor ishonch bildiruvchi Tursunova Dilnoza bilan: «ishonchnomadan voz kechish huquqimdan voz kechaman», deb yozma bitim tuzdi. Bu bitim qanday baholanadi?",
+   "o": [
+    "Haqiqiy emas: vakil ishonchnomadan istalgan vaqtda voz kechishi mumkin",
+    "Haqiqiy, agar ishonch bildiruvchi unga oldindan yozma rozilik bergan bo‘lsa",
+    "Haqiqiy, chunki taraflar shartnoma erkinligi tamoyiliga tayanadi",
+    "Haqiqiy emas, chunki vakil ishonchnomadan voz kecha olmaydi"
+   ],
+   "c": 0,
+   "e": "Ishonchnoma berilgan shaxs undan istagan vaqtda voz kechishi mumkin; bu huquqdan voz kechish haqidagi bitim haqiqiy emas.",
+   "asos": "FK 141-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-60",
+   "tur": "test",
+   "q": "Vakil Normatov Akmal ishonchnoma bo‘yicha vakolatlarini qayta ishonch tartibida Ismoilov Davronga o‘tkazdi. Keyin ishonch bildiruvchi asosiy ishonchnomani bekor qildi. Davronning vakolati qanday holatda?",
+   "o": [
+    "Davron vakolatni asosiy ishonchnoma muddati tugaguncha saqlaydi",
+    "Qayta ishonch ham o‘z kuchini yo‘qotadi va Davronning vakolati tugaydi",
+    "Vakolat ishonch bildiruvchi yangi ishonchnoma bergunga qadar saqlanadi",
+    "Qayta ishonch Akmalning roziligi bilan kuchda qolishi mumkin"
+   ],
+   "c": 1,
+   "e": "Ishonchnomaning amal qilishi bekor bo‘lishi bilan uni boshqa shaxsga o‘tkazish ham o‘z kuchini yo‘qotadi.",
+   "asos": "FK 141-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-61",
+   "tur": "test",
+   "q": "Sanjarov Doniyor do‘sti Azimov Botirning bank oldidagi qarzi uchun javob berishini bankka og‘zaki aytdi, yozma hujjat tuzilmadi. Bu kafillik shartnomasi qanday holatda?",
+   "o": [
+    "Haqiqiy, og‘zaki shakl guvohlarning ko‘rsatuvlari bilan tasdiqlanadi",
+    "Haqiqiy, agar Botir bankka buning uchun oldindan yozma rozilik bergan bo‘lsa",
+    "Haqiqiy, lekin bank uni sud orqali tasdiqlatishi lozim",
+    "Haqiqiy emas, chunki kafillik shartnomasi yozma shaklda tuzilishi kerak"
+   ],
+   "c": 3,
+   "e": "Kafillik shartnomasi yozma shaklda tuzilishi kerak, aks holda u haqiqiy bo‘lmaydi.",
+   "asos": "FK 292-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-62",
+   "tur": "test",
+   "q": "Vakolatli davlat organi qaroriga ko‘ra tanlov asosida «Yulduz» korxonasini sotish shartnomasi tuzilmoqda; taraflar notarial tasdiqlashni talab qilmagan. Shartnoma shakli haqida qaysi qoida to‘g‘ri?",
+   "o": [
+    "Bitta hujjat bo‘ladi, notarial tasdiqlanib, ro‘yxatdan o‘tkaziladi",
+    "Hujjatlar ayirboshlanadi, notarial tasdiqlanadi va ro‘yxatdan o‘tkaziladi",
+    "Bitta hujjat bo‘ladi, ro‘yxatdan o‘tkaziladi, notarial tasdiqlash shart emas",
+    "Og‘zaki tuzilishi mumkin, ro‘yxatdan o‘tkazilishi ham shart emas"
+   ],
+   "c": 2,
+   "e": "Tanlov asosida tuziladigan korxonani sotish shartnomasi bitta hujjat bo‘lib, davlat ro‘yxatidan o‘tkaziladi; notarial guvohlantirish shart emas (taraf talabi bundan mustasno).",
+   "asos": "FK 490-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-63",
+   "tur": "test",
+   "q": "Normatov Sarvar va Hasanova Zarina korxonani sotish shartnomasini bitta hujjat qilib imzoladi, lekin notarial tasdiqlatmay, ro‘yxatdan o‘tkazmay ijroni boshladi. Sarvar bajargan taraf sifatida sudda bitimni haqiqiy deb topishni so‘radi. Sud qanday hal qiladi?",
+   "o": [
+    "Talabni qanoatlantiradi, chunki Sarvar shartnomani to‘liq bajargan",
+    "Talabni qanoatlantirib, shartnomani ro‘yxatdan o‘tkazish haqida qaror chiqaradi",
+    "Shartnomani qisman haqiqiy deb, bajarilgan qismini saqlab qoladi",
+    "Talabni rad etadi: shartnoma o‘z-o‘zidan haqiqiy emas, 112-modda qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "Korxonani sotish shartnomasi talab qilingan shaklga rioya etilmasa, o‘z-o‘zidan haqiqiy bo‘lmaydi va uni bajarishga yo‘l qo‘yilmaydi.",
+   "asos": "FK 490-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-64",
+   "tur": "test",
+   "q": "Korxonani sotish shartnomasi imzolangunga qadar taraflar qaysi hujjatlarni tuzgan va ko‘rib chiqqan bo‘lishi kerak?",
+   "o": [
+    "Buxgalteriya balansi, korxona ustavi nusxasi va ta’sischilar ro‘yxati",
+    "Inventarizatsiya dalolatnomasi, balans, auditor xulosasi, baho hisoboti va hokimlik xati",
+    "Inventarizatsiya dalolatnomasi, balans, auditor xulosasi, baho hisoboti, qarz ro‘yxati",
+    "Auditor xulosasi, baholash hisoboti va xodimlarning rozilik arizalari"
+   ],
+   "c": 2,
+   "e": "Taraflar shartnoma imzolanguncha inventarizatsiya dalolatnomasi, buxgalteriya balansi, auditorlik xulosasi, baholash hisoboti hamda majburiyatlar ro‘yxatini tuzgan va ko‘rib chiqqan bo‘lishi kerak.",
+   "asos": "FK 491-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-65",
+   "tur": "test",
+   "q": "Keksa Ismoilova Gulchehra kvartirasini umrbod ta’minlash sharti bilan Nazarov Otabekka berish shartnomasini tuzmoqda. Shartnoma qanday rasmiylashtirilishi lozim?",
+   "o": [
+    "Oddiy yozma shaklda tuzilishi va tasdiqlanmasligi mumkin",
+    "Yozma shaklda tuzilib, notarial tasdiqlanishi lozim",
+    "Og‘zaki kelishuv bilan tuziladi, kvartira topshirilganda kuchga kiradi",
+    "Yozma shaklda tuzilib, mahalla fuqarolar yig‘ini tasdiqlaydi"
+   ],
+   "c": 1,
+   "e": "Umrbod ta’minlash sharti bilan uy-joyni (kvartirani) boshqa shaxsga berish shartnomasi yozma shaklda tuzilib, notarial tasdiqlanishi lozim.",
+   "asos": "FK 531-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-66",
+   "tur": "test",
+   "q": "Taraflar «Mehr Tekstil» MChJ korxonasini ijaraga berish shartnomasini bitta hujjat qilib imzoladi, ammo davlat ro‘yxatidan o‘tkazmasdan ijrosini boshladi. Shartnoma qanday baholanadi?",
+   "o": [
+    "Haqiqiy emas: shartnoma davlat ro‘yxatidan o‘tkazilishi lozim",
+    "Haqiqiy, ro‘yxatdan o‘tkazish bitimning tuzilgan paytiga ta’sir qilmaydi",
+    "Haqiqiy, lekin ijara muddati 1 yildan oshmasligi kerak",
+    "Haqiqiy emas, uni sud keyinchalik qayta tiklay olmaydi"
+   ],
+   "c": 0,
+   "e": "Korxonani ijaraga berish shartnomasi ro‘yxatdan o‘tkazilgan paytdan boshlab tuzilgan hisoblanadi; shaklga rioya etmaslik uning haqiqiy bo‘lmasligiga olib keladi.",
+   "asos": "FK 580-modda 2-qism, 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-67",
+   "tur": "test",
+   "q": "Fuqaro Qosimov Ulug‘bek «Kredit Plyus» MChJga bazaviy hisoblash miqdorining 2 baravariga teng summani qarzga berdi. Qarz shartnomasi qanday shaklda tuzilishi shart?",
+   "o": [
+    "Og‘zaki shaklda, chunki qarz summasi unchalik katta emas",
+    "Notarial tasdiqlangan shaklda, chunki taraflardan biri yuridik shaxs",
+    "Davlat ro‘yxatidan o‘tkazilgan shaklda, chunki MChJ ishtirok etadi",
+    "Yozma shaklda, chunki taraflardan biri yuridik shaxs"
+   ],
+   "c": 3,
+   "e": "Taraflardan biri yuridik shaxs bo‘lsa, qarz shartnomasi summasidan qat’i nazar yozma shaklda tuzilishi shart.",
+   "asos": "FK 733-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-68",
+   "tur": "test",
+   "q": "Fuqarolar Ibragimov Otabek va Raximova Sabohat o‘rtasida bazaviy hisoblash miqdorining 20 baravaridan ortiq qarz berildi; shartnoma alohida tuzilmadi, ammo Otabek pulni olganini tasdiqlovchi tilxat yozib berdi. Yozma shakl haqida nima deyish mumkin?",
+   "o": [
+    "Shartnoma yozma shaklda tuzilmagani uchun haqiqiy emas, tilxat ahamiyatga ega emas",
+    "Tilxat mavjud bo‘lgani uchun shartnoma yozma shaklda tuzilgan hisoblanadi",
+    "Tilxat shartnoma shaklini almashtirmaydi, notarial tasdiq zarur",
+    "Yozma shakl talab qilinmaydi, chunki qarz fuqarolar o‘rtasida berilgan"
+   ],
+   "c": 1,
+   "e": "Qarz oluvchining tilxati yoki qarz summasi topshirilganini tasdiqlovchi boshqa hujjat mavjud bo‘lsa, qarz shartnomasi yozma shaklda tuzilgan hisoblanadi.",
+   "asos": "FK 733-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-69",
+   "tur": "test",
+   "q": "Vasiyat qiluvchi Normatov Olim uy-joyini nabirasi Sherzodga «agar Sherzod giyohvandlik bilan shug‘ullanmasa» sharti bilan vasiyat qildi. Bu shart qanday baholanadi?",
+   "o": [
+    "Haqiqiy emas, chunki vasiyatnoma merosxo‘rga shartsiz tuzilishi kerak",
+    "Haqiqiy, agar shartni notarius vasiyatnomada alohida guvohlantirsa",
+    "Qonuniy shart: vasiyat qiluvchi merosxo‘r xulq-atvoriga shart qo‘yishga haqli",
+    "Haqiqiy, lekin sud uni merosxo‘r talabi bilan bekor qilishi mumkin"
+   ],
+   "c": 2,
+   "e": "Vasiyat qiluvchi merosning olinishi uchun merosxo‘r xulq-atvorining xususiyatini qonuniy ravishda shart qilib qo‘yishga haqli.",
+   "asos": "FK 1121-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-70",
+   "tur": "test",
+   "q": "Salimov Aziz 2020-yilda birinchi vasiyatnomani tuzdi, 2022-yilda unga zid ikkinchisini tuzib oldingisini bekor qildi, 2024-yilda ikkinchisini ham bekor qildi (yangisini tuzmadi). Birinchi vasiyatnoma holati qanday?",
+   "o": [
+    "Qayta tiklanmaydi: bekor qilingan vasiyatnoma o‘z kuchini qaytarmaydi",
+    "Ikkinchisi bekor bo‘lgani uchun birinchisi o‘z-o‘zidan qayta tiklanadi",
+    "Qayta tiklanadi, agar notarius vasiyatnoma nusxasini saqlagan bo‘lsa",
+    "Qayta tiklanadi, agar Aziz vafotigacha uni o‘zgartirmagan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Yangi vasiyatnoma tuzish orqali bekor qilingan oldingi vasiyatnoma, keyingisi bekor qilingan yoki o‘zgartirilgan bo‘lsa ham, qayta tiklanmaydi.",
+   "asos": "FK 1127-modda 4-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-71",
+   "tur": "tf",
+   "q": "Ishonchnoma og‘zaki shaklda berilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ishonchnoma yozma vakolat hisoblanadi va oddiy yozma yoki notarial shaklda rasmiylashtiriladi.",
+   "asos": "FK 134-modda 1-qism; FK 135-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-72",
+   "tur": "tf",
+   "q": "Notarial tasdiqlashdan asossiz bosh tortgan taraf bitim tuzilishi kechiktirilgani tufayli ikkinchi tarafga yetkazilgan zararni to‘lashi lozim.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Notarial tasdiqlash yoki davlat ro‘yxatidan o‘tkazishdan asossiz bosh tortayotgan taraf kechiktirish tufayli yetkazilgan zararni to‘laydi.",
+   "asos": "FK 112-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-73",
+   "tur": "tf",
+   "q": "Vasiyat qiluvchi istalgan vaqtda o‘z vasiyatnomasini to‘liq bekor qilishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Vasiyat qiluvchi vasiyatnomani istalgan vaqtda to‘liq bekor qilishi yoki ayrim farmoyishlarini bekor qilishi, o‘zgartirishi va to‘ldirishi mumkin.",
+   "asos": "FK 1127-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-74",
+   "tur": "tf",
+   "q": "Qarz shartnomasining yozma shakliga rioya qilmaslik shartnomaning haqiqiy bo‘lmasligiga olib keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qarz shartnomasining yozma shakliga rioya qilmaslik bitimning oddiy yozma shakliga rioya qilmaslik oqibatlariga olib keladi: shartnoma haqiqiy bo‘lishi saqlanadi, guvohlar ko‘rsatuvi bilan isbotlash huquqi esa yo‘qoladi.",
+   "asos": "FK 733-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-75",
+   "tur": "yoz",
+   "q": "FK 107-moddasiga ko‘ra qonunchilik yoki taraflar kelishuvi bitim muayyan shakldagi ... da tuzilishi va muhr bosib tasdiqlanishi kabi qo‘shimcha talablar belgilashi mumkin. Nuqtalar o‘rniga 1 so‘z yozing.",
+   "w": "blanka",
+   "len": 6,
+   "e": "Bitim shakliga qo‘shimcha talablar sifatida muayyan shakldagi blankada tuzilish va muhr bosib (muhr mavjud bo‘lsa) tasdiqlanish ko‘rsatilishi mumkin.",
+   "asos": "FK 107-modda 5-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-76",
+   "tur": "yoz",
+   "q": "FK 490-moddasiga ko‘ra vakolatli davlat organi qaroriga binoan tanlov asosida tuziladigan korxona sotish shartnomasida tanlov qavs ichida qaysi so‘z bilan ataladi? (1 so‘z)",
+   "w": "tender",
+   "len": 6,
+   "e": "Modda tanlovni qavs ichida «tender» deb ataydi: bunday shartnoma notarial guvohlantirilishi shart emas.",
+   "asos": "FK 490-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-77",
+   "tur": "yoz",
+   "q": "FK 106-moddasiga ko‘ra jeton yoki odatda qabul qilingan boshqa belgi bilan bir qatorda qaysi belgi berish bilan tasdiqlangan bitim ham og‘zaki shaklda tuzilgan hisoblanadi? (1 so‘z)",
+   "w": "patta",
+   "len": 5,
+   "e": "Jeton, patta yoki odatda qabul qilingan boshqa belgi berish yo‘li bilan tasdiqlangan bitim, boshqacha tartib bo‘lmasa, og‘zaki shaklda tuzilgan hisoblanadi.",
+   "asos": "FK 106-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-78",
+   "tur": "sl",
+   "q": "Fuqarolar o‘rtasidagi bitim bazaviy hisoblash miqdorining necha baravaridan ortiq summada bo‘lsa, oddiy yozma shaklda tuzilishi shart?",
+   "v": 10,
+   "mn": 1,
+   "mx": 100,
+   "tol": 0,
+   "e": "Fuqarolar o‘rtasidagi bazaviy hisoblash miqdorining 10 baravaridan ortiq summadagi bitimlar oddiy yozma shaklda tuziladi.",
+   "asos": "FK 108-modda 1-qism 2-band",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-79",
+   "tur": "sl",
+   "q": "FK 141-moddasi 1-qismida ishonchnomaning amal qilishi bekor bo‘ladigan nechta hol sanab o‘tilgan?",
+   "v": 7,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Modda muddat tugashi, ishonch bildiruvchining bekor qilishi, vakilning voz kechishi, yuridik shaxslar faoliyati to‘xtatilishi hamda fuqarolar layoqati yoki vafoti bilan bog‘liq holatlarni jami 7 bandda keltiradi.",
+   "asos": "FK 141-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-05-80",
+   "tur": "tr",
+   "q": "Korxonani sotish shartnomasini tuzish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Taraflar korxonani inventarizatsiya qilib, inventarizatsiya dalolatnomasi va balansni ko‘rib chiqadi",
+    "Taraflar shartnomani bitta yozma hujjat tarzida imzolaydi",
+    "Shartnoma notarial guvohlantiriladi",
+    "Shartnoma davlat ro‘yxatidan o‘tkaziladi"
+   ],
+   "e": "Avval korxona tarkibi va qiymati hujjatlar asosida aniqlanadi, so‘ng shartnoma bitta hujjat bo‘lib imzolanadi, notarial guvohlantiriladi va oxirida davlat ro‘yxatidan o‘tkaziladi.",
+   "asos": "FK 491-modda 1-qism, 2-qism; FK 490-modda 1-qism; FK 366-modda 2-qism",
    "daraja": 3,
    "vaziyat": false,
    "sert": false

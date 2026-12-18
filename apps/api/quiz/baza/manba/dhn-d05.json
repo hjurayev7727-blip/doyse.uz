@@ -8,7 +8,9 @@
   "Fan dasturi 2026-2027: M5/S5 «Davlatning shakllari. Davlat shakli tushunchasi. Davlat boshqaruvi shakli. Davlatning tuzilish shakli. Siyosiy rejim»",
   "Ma’ruza M05, S.M. Jo‘rayev (Cyber university, 2026)",
   "DHN darslik, 5-bob «Davlatning shakllari»",
-  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 3, 15, 22, 84, 85, 87, 88, 89, 90, 106, 109, 111, 112, 113, 114, 116, 133-moddalar (lex.uz, 2026-dekabr, 2026-yil 13-iyuldagi O‘RQ-1158-son tahriri bilan), https://lex.uz/docs/6445145"
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 3, 15, 22, 84, 85, 87, 88, 89, 90, 106, 109, 111, 112, 113, 114, 116, 133-moddalar (lex.uz, 2026-dekabr, 2026-yil 13-iyuldagi O‘RQ-1158-son tahriri bilan), https://lex.uz/docs/6445145",
+  "Fan dasturi 2026-2027: M5/S5 «Davlatning shakllari»",
+  "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 7-moddalar (lex.uz, 2026-dekabr), https://lex.uz/docs/6445145"
  ],
  "savollar": [
   {
@@ -821,6 +823,486 @@
    "e": "Bosh vazir nomzodini Qonunchilik palatasi ko‘rib chiqadi va ma’qullaydi, palata Bosh vazirga ishonchsizlik votumi bildirishi mumkin; tuzilish shakli esa unitarligicha qolgan.",
    "asos": "",
    "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-51",
+   "tur": "test",
+   "q": "Talaba Karimov Aziz hokimiyat hududda qanday joylashtirilganini, ya’ni markaz va joylar o‘rtasida qanday taqsimlanganini aniqlamoqda. Ma’ruzaga ko‘ra u davlat shaklining qaysi elementini o‘rganmoqda?",
+   "o": [
+    "Davlat boshqaruvi shaklini",
+    "Davlat tuzilishi shaklini",
+    "Siyosiy (davlat-huquqiy) rejimni",
+    "Davlat mexanizmi tuzilmasini"
+   ],
+   "c": 1,
+   "e": "Tuzilish shakli «hokimiyat hududda qanday joylashtirilgan?» degan savolga javob beradi; boshqaruv shakli hokimiyat kimga tegishli ekanini, rejim esa uning qanday usullar bilan amalga oshirilishini ochadi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-52",
+   "tur": "test",
+   "q": "Talaba Rahimova Madina: «Buyuk Britaniya monarxiya, demak, u yerda demokratik rejim bo‘lishi mumkin emas», dedi. Ma’ruzaga ko‘ra bu fikr qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: monarxiya demokratik rejim bilan uyg‘unlashmaydi",
+    "To‘g‘ri: demokratik rejim respublika shakliga xos belgidir",
+    "Noto‘g‘ri, chunki Buyuk Britaniya hozir respublika hisoblanadi",
+    "Noto‘g‘ri: boshqaruv shakli rejimni bir ma’noda belgilamaydi"
+   ],
+   "c": 3,
+   "e": "Uch element tizimli bog‘liq, ammo bu bog‘liqlik qat’iy emas: Buyuk Britaniya monarxiya bo‘lsa-da, eng barqaror demokratik rejimlardan biriga ega.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-53",
+   "tur": "test",
+   "q": "Kanada hududi katta va mintaqalarga yoyilgan. Ma’ruzaga ko‘ra hudud hajmi va geografik joylashuv omili bunday davlatlarda qaysi modelga moyillikni kuchaytiradi?",
+   "o": [
+    "Federativ davlat modeliga",
+    "Unitar davlat modeliga",
+    "Konfederativ ittifoq modeliga",
+    "Teokratik monarxiya modeliga"
+   ],
+   "c": 0,
+   "e": "Katta hududga ega davlatlar (Rossiya, AQSh, Kanada, Hindiston) boshqaruvni samarali tashkil etish uchun federativ modelga moyil bo‘ladi; kichik hududli davlatlarda unitar shakl ustunlik qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-54",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Germaniya va Yaponiya konstitutsiyaviy tuzumining shakllanishida qaysi omil hal qiluvchi rol o‘ynagan?",
+   "o": [
+    "Diniy va mafkuraviy omil",
+    "Aholining milliy va etnik tarkibi",
+    "Tashqi ta’sir va xalqaro omil",
+    "Iqtisodiy rivojlanish darajasi"
+   ],
+   "c": 2,
+   "e": "Mustamlakachilik merosi, harbiy mag‘lubiyat va xalqaro shartnomalar kabi tashqi omillar bu ikki davlat konstitutsiyaviy tuzumining shakllanishida hal qiluvchi bo‘lgan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-55",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra boshqaruv shaklini aniqlashda hal qiluvchi mezon nima?",
+   "o": [
+    "Davlat boshlig‘ining vakolat doirasi",
+    "Qonun chiqaruvchi organ palatalari soni",
+    "Davlat boshlig‘i lavozimini egallash usuli",
+    "Hukumat tarkibidagi vazirliklar soni va nomi"
+   ],
+   "c": 2,
+   "e": "Davlat boshlig‘i lavozimi meros bo‘yicha o‘tsa — monarxiya, saylov yo‘li bilan egallansa — respublika; shu mezon bo‘yicha barcha zamonaviy davlatlar ikki guruhga ajratiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-56",
+   "tur": "test",
+   "q": "Monarxning farmoni tufayli fuqaro Saidov Bobur mol-mulkidan mahrum bo‘ldi va monarxni sudga tortmoqchi. Ma’ruzaga ko‘ra monarxiyaning qaysi belgisi bunga to‘siq bo‘ladi?",
+   "o": [
+    "Monarx daxlsizligi va javobgarlik yo‘qligi",
+    "Hokimiyatning merosiyligi va muddatsizligi",
+    "Hokimiyatning yakkaligi va mustaqil manbasi",
+    "Taxt vorisligi tartibining qonunda belgilanishi"
+   ],
+   "c": 0,
+   "e": "Monarx shaxsi daxlsiz deb e’lon qilinadi va u o‘z qarorlari uchun siyosiy hamda yuridik javobgarlik tutmaydi; respublikada esa davlat boshlig‘i javobgarlikka tortilishi mumkin.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-57",
+   "tur": "test",
+   "q": "Rim papasi ham davlat boshlig‘i, ham katolik cherkovining boshlig‘i bo‘lib, hayotlik davriga saylanadi. Ma’ruzaga ko‘ra bu monarxiyaning qaysi turiga misol?",
+   "o": [
+    "Dualistik monarxiya",
+    "Parlamentar monarxiya",
+    "Mutlaq monarxiya",
+    "Teokratik monarxiya"
+   ],
+   "c": 3,
+   "e": "Teokratik monarxiyada dunyoviy hokimiyat diniy hokimiyat bilan bir shaxsda birlashadi; Vatikanda esa papa meros bo‘yicha emas, saylov tartibida lavozimni egallaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-58",
+   "tur": "test",
+   "q": "Davlat boshlig‘i Konstitutsiyada belgilangan asoslar va tartibda javobgarlikka tortildi. Ma’ruzaga ko‘ra bu respublikaning qaysi belgisiga mos keladi?",
+   "o": [
+    "Davlat boshlig‘ining saylanuvchanligi",
+    "Davlat boshlig‘i javobgarligi belgisi",
+    "Vakolat muddatining cheklanganligi",
+    "Hokimiyat manbaining xalq ekanligi"
+   ],
+   "c": 1,
+   "e": "Respublikada davlat boshlig‘i konstitutsiyada belgilangan asoslar va tartibda javobgarlikka tortilishi mumkin; bu monarxning daxlsizligidan farq qiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra prezidentlik respublikasi modelining zaif tomoni nimadan iborat?",
+   "o": [
+    "Prezident va parlament turli kuchlarga mansubligidagi to‘qnashuv",
+    "Ijro hokimiyatining beqarorligi va qarorlarning sekin qabul qilinishi",
+    "Hukumatning parlament oldida doimiy siyosiy javobgarligi",
+    "Davlat boshlig‘ining ramziy vakolatlar bilan cheklanib qolishi"
+   ],
+   "c": 0,
+   "e": "Prezident va parlament ko‘pchiligi turli siyosiy kuchlarga mansub bo‘lganda institutsional to‘qnashuv xavfi yuzaga keladi; modelning kuchli tomoni esa ijro hokimiyatining barqarorligi va qaror qabul qilish tezligidir.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-60",
+   "tur": "test",
+   "q": "Italiyada ko‘ppartiyaviy koalitsiya buzilib, hukumat tez-tez iste’foga chiqmoqda. Ma’ruzaga ko‘ra bu parlamentar respublikaning qaysi kamchiligiga misol?",
+   "o": [
+    "Ijro hokimiyatining prezident qo‘lida jamlanishi",
+    "Parlamentni tarqatib yuborish huquqining yo‘qligi",
+    "Hukumat barqarorligining pasayishi",
+    "Davlat boshlig‘ining mutlaq veto huquqiga egaligi"
+   ],
+   "c": 2,
+   "e": "Ko‘ppartiyaviy tizim sharoitida koalitsiyalarning tez-tez buzilishi parlamentar respublikada hukumat barqarorligini pasaytiradi va boshqaruv beqarorligini keltirib chiqaradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-61",
+   "tur": "test",
+   "q": "Viloyat hokimligi o‘z konstitutsiyasini qabul qilib, uni davlat konstitutsiyasidan ustun qo‘ymoqchi. Ma’ruzaga ko‘ra unitar davlatda bunday imkoniyat nima sababdan yo‘q?",
+   "o": [
+    "Bunday vakolat shahar hokimliklarigagina berilgan",
+    "Birliklar o‘z konstitutsiyasi va suverenitetiga ega emas",
+    "Unitar davlatda konstitutsiya yozma shaklda bo‘lmaydi",
+    "Konstitutsiya qabul qilish mahalliy kengashlar vakolatida"
+   ],
+   "c": 1,
+   "e": "Unitar davlatda ma’muriy-hududiy birliklar siyosiy mustaqillikka, ya’ni o‘z konstitutsiyasi va suverenitetiga ega emas; yagona konstitutsiya va yagona qonunchilik tizimi amal qiladi.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-62",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra federatsiyalarda parlamentning yuqori palatasi, qoida tariqasida, kimning manfaatlarini ifodalaydi?",
+   "o": [
+    "Federal ijro hokimiyatining",
+    "Siyosiy partiyalar rahbariyatining",
+    "Davlat boshlig‘i ma’muriyatining",
+    "Federatsiya subyektlarining"
+   ],
+   "c": 3,
+   "e": "Federatsiyada parlament odatda ikki palatali bo‘ladi va yuqori palata subyektlarning manfaatlarini ifodalaydi; bu ikki darajali hokimiyat tizimining belgilaridan biridir.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-63",
+   "tur": "test",
+   "q": "Federatsiya tarkibida ham respublikalar, ham o‘lka va viloyatlar mavjud. Ma’ruzaga ko‘ra u tashkil etilish asosiga ko‘ra qaysi turga kiradi?",
+   "o": [
+    "Milliy asosdagi federatsiya",
+    "Hududiy asosdagi federatsiya",
+    "Shartnomaviy federatsiya",
+    "Aralash asosdagi federatsiya"
+   ],
+   "c": 3,
+   "e": "Aralash asosdagi federatsiyada milliy va iqtisodiy-geografik mezonlar birga qo‘llaniladi; ma’ruzada Rossiya Federatsiyasi shunday federatsiyaning eng ko‘p keltiriladigan misoli sifatida ko‘rsatiladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-64",
+   "tur": "test",
+   "q": "Metropoliya va mustamlakalar o‘rtasidagi tengsiz munosabatlarga asoslangan, kuch bilan tuzilgan murakkab davlat tuzilmasi ma’ruzada qanday ataladi?",
+   "o": [
+    "Hamdo‘stlik uyushmasi",
+    "Imperiya tuzilmasi",
+    "Real uniya birlashuvi",
+    "Muxtoriyat maqomi"
+   ],
+   "c": 1,
+   "e": "Imperiya markaz va unga bo‘ysundirilgan hududlar o‘rtasidagi tengsiz munosabatlarga tayanadi; uning yemirilishi mustaqil milliy davlatlarning vujudga kelishiga olib keladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-65",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra tarixiy tajriba konfederatsiyaning qanday tuzilma ekanini va uning yakuni qanday bo‘lishini ko‘rsatadi?",
+   "o": [
+    "Barqaror: u asrlar davomida o‘zgarmay saqlanadi",
+    "Barqaror: u tez orada unitar davlatga aylanadi",
+    "Beqaror: federatsiyaga aylanadi yoki tarqaladi",
+    "Beqaror: u odatda imperiyaga aylanadi"
+   ],
+   "c": 2,
+   "e": "Konfederatsiya yo federatsiyaga aylanadi, yo tarqalib ketadi; shu bois zamonaviy dunyoda sof konfederatsiya deyarli uchramaydi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-66",
+   "tur": "test",
+   "q": "Davlatda diniy institutlar hokimiyatni o‘ziga bo‘ysundirgan, diniy normalar dunyoviy qonunchilikdan ustun qo‘yilgan. Ma’ruzaga ko‘ra bu qaysi antidemokratik rejimga mos keladi?",
+   "o": [
+    "Teokratik-avtoritar rejim",
+    "Fashistik rejim ko‘rinishi",
+    "Harbiy diktatura turi",
+    "Totalitar rejim ko‘rinishi"
+   ],
+   "c": 0,
+   "e": "Teokratik-avtoritar rejimda davlat hokimiyati diniy institutlarga bo‘ysundiriladi va diniy normalar majburiy huquqiy kuchga ega bo‘lib, dunyoviy qonunchilikdan ustun qo‘yiladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-67",
+   "tur": "test",
+   "q": "Deputat Qurbonov Sherzod: «Davlat hokimiyatining manbai Oliy Majlisdir, chunki u qonun chiqaradi», dedi. Konstitutsiyaga ko‘ra bu fikr qanday baholanadi?",
+   "o": [
+    "To‘g‘ri: manba parlament, chunki u qonun chiqaradi",
+    "To‘g‘ri: manba Prezident, chunki u davlat boshlig‘i",
+    "Noto‘g‘ri: hokimiyatning birdan-bir manbai xalq",
+    "Noto‘g‘ri: manba hukumat, chunki u qonunlarni ijro etadi"
+   ],
+   "c": 2,
+   "e": "Xalq davlat hokimiyatining birdan-bir manbaidir; Oliy Majlis, Prezident va boshqa organlar hokimiyatni xalq manfaatlarini ko‘zlab, vakolat berilgan doirada amalga oshiradi.",
+   "asos": "Konstitutsiya 7-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-05-68",
+   "tur": "test",
+   "q": "Guruh shaxslar Konstitutsiyada nazarda tutilmagan tartibda hokimiyat organlari faoliyatini to‘xtatib, hokimiyatning yangi parallel tarkibini tuzdi. Konstitutsiyaga ko‘ra bunday harakat qanday baholanadi?",
+   "o": [
+    "Xalq manfaatlarini ko‘zlasa, qonuniy hisoblanadi",
+    "Faqat Oliy Majlis ma’qullasagina qonuniy bo‘ladi",
+    "Vaqtinchalik bo‘lsa, javobgarlik asosi bo‘lmaydi",
+    "Konstitutsiyaga xilof, javobgarlik asosi bo‘ladi"
+   ],
+   "c": 3,
+   "e": "Konstitutsiyada nazarda tutilmagan tartibda hokimiyat vakolatlarini o‘zlashtirish, hokimiyat organlari faoliyatini to‘xtatish yoki hokimiyatning yangi va parallel tarkiblarini tuzish Konstitutsiyaga xilof hisoblanadi va qonunga binoan javobgarlikka tortish asosi bo‘ladi.",
+   "asos": "Konstitutsiya 7-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "dhn1-05-69",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra Konstitutsiyaning 1-moddasi O‘zbekistonda boshqaruvning qaysi shaklini bevosita mustahkamlaydi?",
+   "o": [
+    "Respublika shaklini, uning turini ko‘rsatmay",
+    "Aralash respublika shaklini, turi bilan",
+    "Parlamentar respublika shaklini va turini",
+    "Prezidentlik respublikasi shaklini va turini"
+   ],
+   "c": 0,
+   "e": "1-modda faqat boshqaruvning respublika shaklini belgilaydi; respublikaning aniq turi Prezident, Oliy Majlis va Vazirlar Mahkamasiga oid boblar tahlili orqali aniqlanadi.",
+   "asos": "Konstitutsiya 1-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "dhn1-05-70",
+   "tur": "test",
+   "q": "Talaba Qoraqalpog‘iston Respublikasi suveren deb e’tirof etilgani va o‘z Konstitutsiyasi borligini asos qilib, O‘zbekistonni federativ davlat dedi. Ma’ruzaga ko‘ra uning asosiy metodologik xatosi nimada?",
+   "o": [
+    "Qoraqalpog‘istonning o‘z Konstitutsiyasi borligini noto‘g‘ri talqin qilgan",
+    "Bitta belgidan butun tuzilish shakli haqida xulosa chiqargan",
+    "Federatsiyani konfederatsiya bilan almashtirib yuborgan",
+    "Rossiya Federatsiyasi tuzilishini noto‘g‘ri bayon etgan"
+   ],
+   "c": 1,
+   "e": "Tuzilish shaklini aniqlashda alohida belgi emas, belgilar tizimi baholanadi: federatsiyada butun hudud subyektlardan iborat bo‘ladi, O‘zbekistonda esa Qoraqalpog‘iston yagona istisno bo‘lgani uchun u murakkab unitar davlat hisoblanadi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-71",
+   "tur": "yoz",
+   "q": "Respublikada davlat boshlig‘ini konstitutsiyada belgilangan asoslar va tartibda javobgarlikka tortish instituti ma’ruzada qanday ataladi?",
+   "w": "impichment",
+   "len": 10,
+   "e": "Davlat boshlig‘ining yuridik javobgarligi respublika belgilaridan biri bo‘lib, u impichment instituti orqali amalga oshiriladi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-72",
+   "tur": "yoz",
+   "q": "Konfederatsiyada a’zo davlatning ittifoqdan erkin chiqish huquqi ma’ruzada qaysi atama bilan ataladi?",
+   "w": "seressiya",
+   "len": 9,
+   "e": "A’zolar o‘z suverenitetini saqlagani uchun ittifoqdan erkin chiqish huquqiga ega; bu huquq seressiya deb ataladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-73",
+   "tur": "yoz",
+   "q": "Kuchli davlat homiyligidagi, tashqi siyosat yoki mudofaa vakolatlari qisman boshqa davlatga topshirilgan hududiy tuzilma ma’ruzada qanday ataladi?",
+   "w": "protektorat",
+   "len": 11,
+   "e": "Protektorat va assotsiatsiyalashgan davlat davlatlarning boshqa uyushmalari qatorida ko‘rsatiladi: ularda tashqi siyosat yoki mudofaa vakolatlari qisman boshqa davlatga o‘tadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-74",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra respublikaning nechta belgisi sanab o‘tilgan?",
+   "v": 5,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Ma’ruzada saylanuvchanlik, vakolat muddatining cheklanganligi, hokimiyat manbaining xalq ekanligi, yuridik javobgarlik va hokimiyatlar bo‘linishiga tayanish belgilari keltirilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-75",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra davlat shakliga ta’sir etuvchi nechta omil sanab o‘tilgan?",
+   "v": 6,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Omillar: tarixiy an’analar, milliy va etnik tarkib, hudud hajmi va geografik joylashuv, tashqi ta’sir, iqtisodiy rivojlanish darajasi hamda diniy va mafkuraviy omil.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-76",
+   "tur": "sl",
+   "q": "Ma’ruzaga ko‘ra monarxiyaning nechta turi ajratib ko‘rsatilgan?",
+   "v": 4,
+   "mn": 1,
+   "mx": 10,
+   "tol": 0,
+   "e": "Monarxiya mutlaq, dualistik, parlamentar va teokratik ko‘rinishlarda namoyon bo‘ladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-77",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra parlamentar monarxiyada monarx hukumat boshlig‘ini rasman tayinlaydi, biroq bu tayinlash parlament irodasini qayd etishdan iborat.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hukumat parlament saylovlarida ko‘pchilikni olgan partiya yoki koalitsiya tomonidan shakllantiriladi va parlament oldida javobgar bo‘ladi; monarxning tayinlovi rasmiyatchilik xarakteriga ega.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-78",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra antidemokratik rejim rasmiy tuzilish shaklidan qat’i nazar hokimiyatni joylarga o‘tkazishga intiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Antidemokratik rejim hokimiyatni markazda jamlashga intiladi; demokratik rejim esa mahalliy o‘zini o‘zi boshqarishning rivojlanishiga va vakolatlarni markazdan joylarga o‘tkazishga turtki beradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-79",
+   "tur": "tr",
+   "q": "Ma’ruzaga ko‘ra monarxiyaning tarixiy bosqichlarini ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Qadimgi Sharq despotiyasi",
+    "Erta feodal monarxiya",
+    "Votchina monarxiyasi",
+    "Tabaqa-vakillik monarxiyasi"
+   ],
+   "e": "Qadimgi Sharqda despotiya shakli kuzatilgan, o‘rta asrlar Yevropasida esa avval erta feodal, so‘ng votchina va oxirida tabaqa-vakillik monarxiyasi shakllangan.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "dhn1-05-80",
+   "tur": "tr",
+   "q": "Demokratik rejim belgilarining dastlabki 4 tasini ma’ruzadagi tartibda joylashtiring.",
+   "o": [
+    "Xalqning hokimiyat yagona manbai deb tan olinishi",
+    "Siyosiy va mafkuraviy plyuralizm",
+    "Muntazam, erkin va adolatli saylovlar",
+    "Hokimiyatlar bo‘linishining amalda ta’minlanishi"
+   ],
+   "e": "Ma’ruzada demokratik rejim belgilari shu tartibda sanab o‘tiladi; keyingi belgilar inson huquqlari kafolati, ozchilik huquqi, mahalliy o‘zini o‘zi boshqarish, OAV erkinligi va oshkoralikdir.",
+   "asos": "",
+   "daraja": 3,
    "vaziyat": false,
    "sert": false
   }

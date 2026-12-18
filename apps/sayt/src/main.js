@@ -92,6 +92,9 @@ yol('/nazorat/:id', () => import('./pages/nazorat.js'), { ichki: true, toliq: tr
 yol('/u/:id', darvozali(() => import('./pages/ugoyin.js')), { ichki: true });
 yol('/studiya/pult', () => import('./pages/pult.js'), { ichki: true });
 yol('/studiya/dars/:id', () => import('./pages/darsmuharrir.js'), { ichki: true });
+// 17.12: dars havolalari — doyse.uz/<fan>/<nom> (kirmagan odamga ochiq) va /darslar ro'yxati
+for (const f of ['jh', 'dhn', 'fh', 'kh', 'mah']) yol('/' + f + '/:sl', () => import('./pages/dars-ochiq.js').then(m => ({ default: m.ochiqDars })));
+yol('/darslar/:fan?', () => import('./pages/dars-ochiq.js').then(m => ({ default: m.darslarRoyxati })));
 yol('/studiya/dars/:id/nusxa', () => import('./pages/darsmuharrir.js').then(m => ({ default: m.nusxaSahifa })));
 yol('/studiya/dars/:id/efir', () => import('./pages/efir.js'), { ichki: true, toliq: true });
 yol('/studiya/ai-savol', () => import('./pages/ai-savol.js')); // 16.12
@@ -294,7 +297,11 @@ async function ishga() {
     window.__joriy = r;
     chiz(r);
   });
-  yuklash(); // V1 (13.12, Sultan): ism so'ralmaydi — Telegram ismi ishlatiladi, Profilda o'zgartiriladi
+  // 17.12 (Sultan, kirish 6-karta): Telegram nik emas — ism-familiya tasdiqlanmagan bo'lsa bir marta, majburiy so'raladi (V1 bekor)
+  const ismTekshir = () => S.ism1 && S.token && import('./ui/ismsor.js').then(m => m.ismSora());
+  kuzat(ismTekshir);
+  jimKuzat(ismTekshir);
+  yuklash();
   yangilikKuzat();
   // Eski service worker va keshlar (K9) — sw-tozalash.js ni sw.js o'rniga ro'yxatdan o'tkazamiz
   // Eski service worker (K9): faqat oldingi saytdan qolgan bo'lsa — tozalovchi sw.js eski keshlarni o'chirib, o'zini o'chiradi

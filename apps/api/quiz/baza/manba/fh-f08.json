@@ -9,7 +9,8 @@
   "O‘zbekiston Respublikasi Fuqarolik kodeksi (2-qism), 392, 480, 488-moddalar — https://lex.uz/docs/180552 (oyinlar/lex/fk2.txt)",
   "O‘zbekiston Respublikasi Konstitutsiyasi, 65, 66-moddalar — https://lex.uz/docs/6445145",
   "O‘zbekiston Respublikasi Oliy xo‘jalik sudi Plenumining 2010-yil 19-noyabrdagi 220-son \"Mulk huquqini tan olishga oid ishlarni ko‘rishda iqtisodiy sudlar tomonidan qonun hujjatlari qo‘llanilishining ayrim masalalari to‘g‘risida\"gi qarori (Oliy sud Plenumining 2018-yil 19-maydagi 17-son, 2020-yil 19-dekabrdagi 37-son, 2025-yil 29-apreldagi 10-son qarorlari bilan kiritilgan o‘zgarishlar bilan) — https://lex.uz/uz/docs/-1947974. Qaror iqtisodiy sudlar uchun, shu sababli unga tayangan savollarda taraflar yuridik shaxslar",
-  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M8/A8 mavzusi"
+  "Fuqarolik huquqi 1 o‘quv dasturi (CSU), M8/A8 mavzusi",
+  "O‘zbekiston Respublikasi Fuqarolik kodeksi (1-qism), 164–206-moddalar (13–15-boblar: mulk huquqining umumiy qoidalari, servitut — 173, 173-1…173-7-moddalar, operativ boshqarish huquqi, mulk huquqining vujudga kelishi va bekor bo‘lishi) — lex.uz, 2026-dekabr holatidagi rasmiy o‘zbekcha matn: https://lex.uz/uz/docs/-111189. Eslatma: xo‘jalik yuritish huquqi (176, 177, 179-moddalar) 2025-yil 8-maydan o‘z kuchini yo‘qotgan, savollarda so‘ralmaydi; operativ boshqarish faqat davlat muassasalariga tegishli"
  ],
  "savollar": [
   {
@@ -826,6 +827,492 @@
    "e": "Egasiz ko‘chmas ashyo vakolatli organ arizasiga ko‘ra ko‘chmas mulkni ro‘yxatga oluvchi organ tomonidan hisobga olinadi, 1 yil o‘tgach davlat mol-mulkini boshqaruvchi organ yoki o‘zini o‘zi boshqarish organi sudga murojaat qiladi.",
    "asos": "FK 191-modda 1-qism, 3-qism, 4-qism",
    "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-51",
+   "tur": "test",
+   "q": "FK 169-moddaga ko‘ra quyidagilardan qaysi biri mulk bo‘lishi mumkin bo‘lgan obyektlar qatorida nomlangan?",
+   "o": [
+    "Fuqaroning sha’ni va ishchanlik obro‘si",
+    "Shaxsning hayoti, sog‘lig‘i va shaxsiy daxlsizligi",
+    "Havo bo‘shlig‘i, yer osti boyliklari va suvlar",
+    "Fuqaroning ismi va unga bo‘lgan shaxsiy huquq"
+   ],
+   "c": 2,
+   "e": "Mulk bo‘lishi mumkin obyektlar sifatida yer, yer osti boyliklari, suvlar, havo bo‘shlig‘i, o‘simlik va hayvonot dunyosi, korxonalar, ashyolar, pul, qimmatli qog‘ozlar va intellektual mulk obyektlari ko‘rsatilgan. Shaxsiy nomulkiy ne’matlar bu ro‘yxatda yo‘q.",
+   "asos": "FK 169-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-52",
+   "tur": "test",
+   "q": "«Kamolot Logistika» MChJ yagona yirik omborga egalik qilib, raqobatchilarga ombor xizmatini ataylab 2 barobar qimmat narxda taklif qildi. FKga ko‘ra bu harakat qanday baholanadi?",
+   "o": [
+    "Ustunlik mavqeyini suiiste’mol qilish sifatida mulkdorga ruxsat etilmaydi",
+    "Mulkdorning o‘z mol-mulkini xohlaganicha tasarruf etishi sifatida ruxsat etiladi",
+    "Faqat shartnomada taqiqlangan bo‘lsa noqonuniy hisoblanadi",
+    "Ruxsat etiladi, chunki FK mulkdorning raqobatchilarga munosabatini tartibga solmaydi"
+   ],
+   "c": 0,
+   "e": "Mulkdor o‘zining ustunlik mavqeyini suiiste’mol qilishga, boshqa shaxslarning huquqlari va qonun bilan qo‘riqlanadigan manfaatlarini kamsitadigan harakatlarni qilishga haqli emas. Ombor egasining raqobatchilarni kamsitishi shu taqiqqa zid.",
+   "asos": "FK 172-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-53",
+   "tur": "test",
+   "q": "Qurbonov Sherzod o‘ziga qarashli avtomobilni hech kimga bermadi va u bilan bog‘liq hech qanday shartnoma tuzmadi. FKga ko‘ra avtomobilni saqlash vazifasi kimning zimmasida bo‘ladi?",
+   "o": [
+    "Avtomobilni ro‘yxatdan o‘tkazgan davlat organi zimmasida",
+    "Yo‘l harakati xavfsizligini nazorat qiluvchi organ zimmasida",
+    "Qurbonovning yaqin qarindoshlari zimmasida",
+    "Mulkdor Qurbonov Sherzodning o‘zi zimmasida"
+   ],
+   "c": 3,
+   "e": "O‘ziga qarashli mol-mulkni saqlash, qonunchilikda yoki shartnomada boshqacha tartib nazarda tutilmagan bo‘lsa, mulkdor zimmasida bo‘ladi. Bu holda boshqacha tartib yo‘q.",
+   "asos": "FK 174-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-54",
+   "tur": "test",
+   "q": "Qonun hujjatlarida boshqacha qoida bo‘lmasa, mol-mulk yangi mulkdorga o‘tganda sobiq mulkdorning huquq va burchlari bilan nima bo‘ladi?",
+   "o": [
+    "Faqat huquqlari o‘tadi, burchlari sobiq mulkdorda qoladi",
+    "Ular ham universal huquqiy vorislik tartibida yangi mulkdorga o‘tadi",
+    "Ular o‘tmaydi, yangi mulkdor yangidan huquq va burchlarga ega bo‘ladi",
+    "Ularning o‘tishi uchun har safar sud qarori talab etiladi"
+   ],
+   "c": 1,
+   "e": "Mol-mulk yangi mulkdorga o‘tganda, qonun hujjatlarida boshqacha qoida bo‘lmasa, sobiq mulkdorning huquq va burchlari ham universal huquqiy vorislik tartibida unga o‘tadi.",
+   "asos": "FK 184-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-55",
+   "tur": "test",
+   "q": "«Termiz Don» MChJ xaridor «Qarshi Non» MChJ ko‘rsatgan ekspeditor Alimov Dilshodga ashyoni 12-mayda amalda topshirdi. Ashyo xaridorning o‘ziga 15-mayda yetib bordi. Ashyo oluvchiga qaysi kundan topshirilgan hisoblanadi?",
+   "o": [
+    "15-maydan, ya’ni xaridorning o‘ziga yetib borgan paytdan",
+    "Shartnoma tuzilgan kundan, ashyo qachon berilganidan qat’i nazar",
+    "12-maydan, ya’ni ekspeditor ixtiyoriga amalda tushgan paytdan",
+    "Ashyo uchun haq to‘langan kundan, topshirish faktidan qat’i nazar"
+   ],
+   "c": 2,
+   "e": "Ashyo oluvchining yoki u ko‘rsatgan shaxsning ixtiyoriga amalda tushgan paytdan boshlab oluvchiga topshirilgan hisoblanadi. Ekspeditor xaridor ko‘rsatgan shaxs bo‘lgani uchun topshirish 12-mayda sodir bo‘lgan.",
+   "asos": "FK 186-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-56",
+   "tur": "test",
+   "q": "Sud hal qiluv qarori bilan egasiz bino davlat mulkiga o‘tmagan deb topildi. Binoni oldin tashlab ketgan «Sirdaryo Qurilish» MChJ endi nima qilishi mumkin?",
+   "o": [
+    "Bino uning egaligi, foydalanishi va tasarrufiga yana qabul qilinishi mumkin",
+    "Binoga huquqini tiklash uchun uni davlatdan qaytadan sotib olishi shart",
+    "Binoga hech qanday huquqi qolmaydi, u avtomatik tarzda uchinchi shaxsga o‘tadi",
+    "Faqat binoning bozor qiymatini davlatdan talab qilishi mumkin, binoga emas"
+   ],
+   "c": 0,
+   "e": "Sud qarori bilan davlat mulkiga o‘tmagan deb hisoblangan egasiz ko‘chmas ashyo uni tashlab ketgan mulkdorning egaligiga, foydalanishiga va tasarrufiga yana qabul qilinishi yoki egalik muddati asosida qo‘lga kiritilishi mumkin.",
+   "asos": "FK 191-modda 5-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-57",
+   "tur": "test",
+   "q": "Rahimov Otabek tutib olgan qarovsiz buzoq uning ehtiyotsizligi tufayli nobud bo‘ldi. Buzoqning narxi 5 000 000 so‘m, egasining ko‘rgan zarari esa 8 000 000 so‘m. Otabek qancha miqdorda javobgar bo‘ladi?",
+   "o": [
+    "8 000 000 so‘m, ya’ni zararning to‘liq hajmida",
+    "4 000 000 so‘m, ya’ni zararning yarmi hajmida",
+    "Javobgar bo‘lmaydi, chunki hayvon unga tegishli emas edi",
+    "5 000 000 so‘m, ya’ni hayvonning narxi doirasida"
+   ],
+   "c": 3,
+   "e": "Qarovsiz hayvonlarni tutib olgan shaxs ularni lozim darajada saqlashi shart va hayvon nobud bo‘lishi yoki shikastlanishi uchun aybdor bo‘lsa, hayvonlarning narxi doirasida javobgar bo‘ladi.",
+   "asos": "FK 195-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-58",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri FK 197-moddaga ko‘ra mulk huquqining bekor bo‘lish asoslari qatorida ko‘rsatilgan?",
+   "o": [
+    "Mulkdorning mol-mulkdan uzoq vaqt davomida foydalanmaganligi",
+    "Mulkdorning mol-mulk taqdirini hal qiladigan bir tomonlama qarori",
+    "Mulkdorning yashash joyini boshqa shahar yoki viloyatga o‘zgartirishi",
+    "Mol-mulkning bank kreditini ta’minlash uchun garovga qo‘yilishi"
+   ],
+   "c": 1,
+   "e": "Mulk huquqi mulkdorning majburiyatni ixtiyoriy bajarishi, mol-mulk taqdirini hal qiladigan bir tomonlama qaror qabul qilishi, sud qarori bilan olib qo‘yish yoki qonun asosida bekor bo‘lishi mumkin. Qolgan holatlar bunday asos emas.",
+   "asos": "FK 197-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-59",
+   "tur": "test",
+   "q": "Ergashev Jasur o‘ziga tegishli eskirgan velosipedni bo‘laklarga ajratib tashladi. Qonunga zid bo‘lmagan bu harakat mulk huquqiga qanday ta’sir qiladi?",
+   "o": [
+    "Mol-mulk yo‘q qilingani uchun mulk huquqi bekor bo‘ladi",
+    "Mulk huquqi saqlanib qoladi, chunki yo‘q qilish taqiqlangan",
+    "Mulk huquqi faqat sud qarori bilan bekor bo‘lishi mumkin",
+    "Mulk huquqi avtomatik tarzda davlat mulkiga o‘tib ketadi"
+   ],
+   "c": 0,
+   "e": "Mol-mulkni yo‘q qilish natijasida mulk huquqini bekor qilishga qonunlarga zid bo‘lmagan hollarda yo‘l qo‘yiladi. Oddiy eskirgan buyumni yo‘q qilish qonunga zid emas.",
+   "asos": "FK 198-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-60",
+   "tur": "test",
+   "q": "«Nur Lojistika» MChJ eskirgan uskunani balans hisobidan chiqarish orqali unga mulk huquqini bekor qilmoqchi. Bu qanday tartibda amalga oshiriladi?",
+   "o": [
+    "Faqat sud qarori bilan, boshqa hech qanday tartib mavjud emas",
+    "Direktorning og‘zaki buyrug‘i bilan, hech qanday shartlarsiz",
+    "Qonun yoki ta’sis hujjatlarida nazarda tutilgan tartib va shartlarda",
+    "Faqat soliq organining yozma ruxsati bilan, boshqa shartlarsiz"
+   ],
+   "c": 2,
+   "e": "Mol-mulkni yuridik shaxsning balans hisobidan chiqarish natijasida mulk huquqining bekor qilinishi qonunchilikda yoki ta’sis hujjatlarida nazarda tutilgan tartibda va shartlarda amalga oshiriladi.",
+   "asos": "FK 198-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-61",
+   "tur": "test",
+   "q": "Quyidagilardan qaysi biri FK 199-modda 1-qismida mol-mulkni mulkdordan olib qo‘yishning qonuniy asosi sifatida ko‘rsatilmagan?",
+   "o": [
+    "Mulkdorning majburiyatlari bo‘yicha undiruvni uning mol-mulkiga qaratish",
+    "Qo‘shni talabiga ko‘ra mol-mulkni haq to‘lamay olib qo‘yish",
+    "Natsionalizatsiya qilish tartibida mol-mulkni olib qo‘yish",
+    "Rekvizitsiya qilish tartibida mol-mulkni olib qo‘yish"
+   ],
+   "c": 1,
+   "e": "Qonunda nazarda tutilgan hollarda va tartibda mol-mulk undiruv qaratilganda, shuningdek natsionalizatsiya, rekvizitsiya va musodara tartibida olib qo‘yilishi mumkin. Qo‘shni talabi bunday asos emas.",
+   "asos": "FK 199-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-62",
+   "tur": "test",
+   "q": "Soliq organi «Qizil Don» MChJning byudjetga qarzini qonunchilikda nazarda tutilgan tartibda nizosiz undirish haqida qaror chiqardi. MChJ qarorga rozi emas. FKga ko‘ra u nima qilishga haqli?",
+   "o": [
+    "Qarorga e’tiroz bildirishga haqli emas, uni bajarishi shart",
+    "Faqat yuqori turuvchi soliq organiga shikoyat qilishi mumkin",
+    "Qarzni mulkdan voz kechish orqali bekor qilishi mumkin",
+    "Qaror ustidan sudga murojaat qilish huquqiga ega"
+   ],
+   "c": 3,
+   "e": "Qonunchilikda nazarda tutilgan hollarda qarzni nizosiz tartibda undirishga yo‘l qo‘yiladi. Mulkdor bunday qarorga rozi bo‘lmasa, sudga murojaat qilishga haqli.",
+   "asos": "FK 200-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-63",
+   "tur": "test",
+   "q": "Tolipov Zafar ko‘chmas mulkka 6 yildan beri o‘ziniki kabi halol, oshkora egalik qilmoqda (egalik muddati hali o‘tmagan). Uchinchi shaxs Rasulov Karim, egalik qilishga hech qanday asosi yo‘q holda, Zafarni mulkdan chiqarmoqchi. Zafar egaligini himoya qila oladimi?",
+   "o": [
+    "Ha, chunki Rasulov mulkdor emas va egalik huquqiga ega emas",
+    "Yo‘q, egalik himoyasi faqat egalik muddati to‘liq o‘tgach vujudga keladi",
+    "Yo‘q, egalikni himoya qilishni faqat mulkdorning o‘zi talab qila oladi",
+    "Ha, lekin faqat Rasulov bilan sud orqali kelishuv tuzilgandagina"
+   ],
+   "c": 0,
+   "e": "Egalik muddati tufayli mulk huquqini olguncha o‘ziniki kabi egalik qilib turgan shaxs o‘z egaligini mulkdor bo‘lmagan va egalik qilish huquqiga ega bo‘lmagan uchinchi shaxslardan himoya qilishga haqli.",
+   "asos": "FK 187-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-64",
+   "tur": "test",
+   "q": "«Yangiyer Gaz» MChJ va Ismoilov Davron o‘rtasida gaz quvuri o‘tkazish servituti belgilanmoqda. FKga ko‘ra servitut belgilanganda nimani ko‘rsatish shart?",
+   "o": [
+    "Servitutni sotish yoki garovga qo‘yish mumkin bo‘lgan narxni",
+    "Uchastka egasining kredit tarixi va mol-mulk hisobotini",
+    "Uchastkaning maydoni va servitut uchun haq to‘lash tartibini",
+    "Servitutdan foydalanuvchining oilaviy ahvoli haqidagi ma’lumotni"
+   ],
+   "c": 2,
+   "e": "Servitut belgilanganda uchastka maydoni, muhandislik-kommunikatsiya obyektlaridan foydalanish shartlari, zararni qoplash va haq to‘lash tartibi, uchastkadan foydalanishdagi cheklovlar ko‘rsatilishi shart.",
+   "asos": "FK 173-2-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-65",
+   "tur": "test",
+   "q": "Servitut «Chilonzor Suv» MChJ manfaatida belgilangan uchastkada ichimlik suvi quvuri mavjud va uchastka egalari bu tarmoqdan birgalikda foydalanish huquqiga ega. Tarmoqni kim saqlashi kerak?",
+   "o": [
+    "Uchastka egalaridan biri, o‘z hisobidan va navbatma-navbat tartibda",
+    "Servitut manfaatida belgilangan MChJ, boshqalar foydalanishini ta’minlab",
+    "Mahalliy hokimiyat organi, har qanday holatda va shartsiz",
+    "Servitut belgilangan uchastka egasi, MChJdan haq olmasdan, o‘z hisobidan"
+   ],
+   "c": 1,
+   "e": "Agar yer egalari va boshqalar muhandislik-kommunikatsiya tarmoqlaridan birgalikda foydalanish huquqiga ega bo‘lsa, servitut kimning manfaatlarini ko‘zlab belgilangan bo‘lsa, o‘sha shaxs tarmoqlarni, ulardan foydalanish imkoniyatini ta’minlagan holda saqlashi kerak.",
+   "asos": "FK 173-4-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-66",
+   "tur": "test",
+   "q": "Ikki tomon servitut shartnomasini bekor qilishga kelishdi. FKga ko‘ra servitutning bekor qilinishi qanday rasmiylashtirilishi lozim?",
+   "o": [
+    "Ro‘yxatdan o‘tkazish shart emas, taraflarning yozma kelishuvi yetarli bo‘ladi",
+    "Faqat notarial tasdiqlash bilan, davlat ro‘yxatidan o‘tkazish talab etilmaydi",
+    "Davlat organining ruxsatnomasi bilan, ro‘yxatsiz amalga oshiriladi",
+    "Ko‘chmas mulk huquqlari uchun belgilangan tartibda ro‘yxatdan o‘tkaziladi"
+   ],
+   "c": 3,
+   "e": "Servitutni o‘zgartirish va bekor qilish ko‘chmas mulkka bo‘lgan huquqlarni ro‘yxatdan o‘tkazish uchun belgilangan tartibda ro‘yxatdan o‘tkazilishi lozim.",
+   "asos": "FK 173-6-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-67",
+   "tur": "test",
+   "q": "Zokirov Hasanning yer uchastkasida qo‘shni «Zarbdor Agro» MChJ foydasiga servitut belgilandi. Uchastkaning servitut belgilangan qismi uchun yer solig‘ini kim to‘laydi?",
+   "o": [
+    "Uchastka egasi Zokirov Hasan o‘zi to‘laydi",
+    "Foydalanuvchi «Zarbdor Agro» MChJ to‘laydi",
+    "Soliq ikkala tomon o‘rtasida teng taqsimlanadi",
+    "Soliqni davlat o‘z hisobidan qoplab beradi"
+   ],
+   "c": 0,
+   "e": "Yer uchastkasining servitut belgilangan qismi uchun yer solig‘i (ijara haqi) yer egalari, yerdan foydalanuvchilar va mulkdorlar tomonidan to‘lanadi.",
+   "asos": "FK 173-3-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-68",
+   "tur": "test",
+   "q": "Mulkdor «Buxoro Kasb-hunar Maktabi» davlat muassasasiga biriktirilgan binoni qaytarib olish haqida qaror chiqardi. Bu muassasaning operativ boshqarish huquqiga qanday ta’sir qiladi?",
+   "o": [
+    "Huquq faqat muassasa roziligi bilan bekor bo‘ladi",
+    "Huquq saqlanib qoladi, chunki uni bekor qilish mumkin emas",
+    "Huquq mulkdorning qaroriga ko‘ra bekor qilinadi",
+    "Huquq faqat sud qarori bilan bekor qilinadi"
+   ],
+   "c": 2,
+   "e": "Mol-mulkni operativ boshqarish huquqi mulkdorning qaroriga va qonunchilikda nazarda tutilgan boshqa asoslarga ko‘ra bekor qilinadi.",
+   "asos": "FK 181-modda 3-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-69",
+   "tur": "test",
+   "q": "Hokim qarori bilan «Bo‘ston Meva» MChJning bog‘i joylashgan yer uchastkasi yo‘l qurilishi uchun olib qo‘yiladigan bo‘ldi. Qonunda MChJga qanday huquq berilgan?",
+   "o": [
+    "Faqat uchastkaning boshlang‘ich qiymatini va hech qanday boshqa zararni olmaydi",
+    "Teng qimmatli mol-mulk va zararlarni qoplash yoki zararni to‘liq qoplash",
+    "Hech narsa olmaydi, chunki davlat qarori bahsli bo‘lishi mumkin emas",
+    "Uchastka qiymatining yarmini olish, qolgani davlat foydasiga o‘tadi"
+   ],
+   "c": 1,
+   "e": "Davlat organining mol-mulkni olib qo‘yishga bevosita qaratilmagan qarori bilan mulk huquqi bekor qilinganda mulkdorga teng qimmatli mol-mulk beriladi va boshqa zararlari to‘lanadi yoki zarar to‘liq hajmda qoplanadi.",
+   "asos": "FK 206-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-70",
+   "tur": "test",
+   "q": "Arxeolog Bekmurodov Ilhom xizmat vazifasi doirasida qazishma olib borib xazina topdi. FK 196-moddasidagi xazinaga oid qoidalar unga nisbatan qo‘llanadimi?",
+   "o": [
+    "Qo‘llaniladi: xazina topuvchi bilan yer egasi o‘rtasida teng bo‘linadi",
+    "Qo‘llaniladi, lekin mukofot qiymatning 50 foizidan oshmaydi",
+    "Qo‘llanilmaydi, chunki xazina har doim davlat mulkiga o‘tadi",
+    "Qo‘llanilmaydi, chunki qazishma uning xizmat vazifasiga kiradi"
+   ],
+   "c": 3,
+   "e": "Xazina topish uchun qazishma va qidiruv ishlarini olib borish mehnat yoki xizmat vazifalariga kiradigan shaxslarga nisbatan FK 196-moddasi qoidalari qo‘llanilmaydi.",
+   "asos": "FK 196-modda 5-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "fh1-08-71",
+   "tur": "tf",
+   "q": "Mol-mulk bir vaqtning o‘zida ikki va undan ortiq shaxsga mulk huquqi asosida qarashli bo‘lishi mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Mol-mulk mulk huquqi asosida bir shaxsga yoki ikki va undan ortiq shaxslarga qarashli bo‘lishi mumkin.",
+   "asos": "FK 168-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-72",
+   "tur": "tf",
+   "q": "Mamatov Jasur topgan qarovsiz otning egasi qidirilayotgan vaqtda uni saqlash va foydalanish uchun o‘zida qoldirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Hayvonlarning egasi qidirilayotgan vaqtda ular saqlash va foydalanish uchun tutib olgan shaxsda qoldirilishi yoki zarur sharoiti bo‘lgan boshqa shaxsga topshirilishi mumkin.",
+   "asos": "FK 195-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-73",
+   "tur": "tf",
+   "q": "Qimmatbaho metallar va toshlarga mulk huquqining vujudga kelishi va bekor bo‘lishiga oid FK 201-moddadagi maxsus qoidalar zargarlik buyumlariga ham tatbiq etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Xom va ishlov berilgan qimmatbaho metallar va toshlarga maxsus qoidalar belgilanadi, ammo zargarlik va boshqa maishiy buyumlar bundan mustasno.",
+   "asos": "FK 201-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-74",
+   "tur": "tf",
+   "q": "Topib olingan hujjat uni olishga haqli shaxsning o‘zi uchungina qimmatga ega bo‘lsa, topuvchining mukofot miqdori kelishuv asosida, kelishuvga erishilmasa sud orqali belgilanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday hujjatlar yoki ashyolar uchun mukofot miqdori olishga haqli shaxs bilan kelishuv asosida, kelishuv bo‘lmasa sud orqali belgilanadi.",
+   "asos": "FK 194-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-75",
+   "tur": "yoz",
+   "q": "Egasi bo‘lmagan yoki egasi noma’lum ashyo FKda qanday ashyo hisoblanadi? (bitta so‘z, sifat)",
+   "w": "egasiz",
+   "len": 6,
+   "e": "Egasi bo‘lmagan yoki egasi noma’lum ashyo egasiz ashyo hisoblanadi.",
+   "asos": "FK 191-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-76",
+   "tur": "yoz",
+   "q": "Natsionalizatsiya qilingan mol-mulk keyinchalik davlat mulkidan chiqarilishi FKda qanday ataladi? (bitta so‘z)",
+   "w": "denatsionalizatsiya",
+   "len": 19,
+   "e": "Natsionalizatsiya qilingan mol-mulk keyinchalik denatsionalizatsiya qilinsa, qonunda boshqacha tartib bo‘lmasa, sobiq mulkdorlar uni qaytarishni talab qilishga haqli.",
+   "asos": "FK 202-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-77",
+   "tur": "sl",
+   "q": "Qosimov Alisher va xazina yashirilgan uchastka egasi Rasulova Mahbuba o‘rtasida kelishuv yo‘q. Xazina (madaniy meros obyekti emas) qiymati 80 million so‘m. Xazinadan Alisherga necha million so‘m tegadi?",
+   "v": 40,
+   "mn": 0,
+   "mx": 80,
+   "tol": 0,
+   "e": "Egasi aniqlanishi mumkin bo‘lmagan xazina, kelishuv bo‘lmasa, uchastka mulkdori va topgan shaxsning mulkiga teng ulushlarda o‘tadi: 80 million so‘mning yarmi 40 million so‘m.",
+   "asos": "FK 196-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-78",
+   "tur": "sl",
+   "q": "Moddiy madaniy meros obyekti bo‘lgan xazina topilib, davlat mulkiga topshirildi. Qiymati 120 million so‘m. Yer egasi va topgan shaxs o‘rtasida kelishuv yo‘q. Topgan shaxsga necha million so‘m mukofot tegadi?",
+   "v": 30,
+   "mn": 0,
+   "mx": 120,
+   "tol": 0,
+   "e": "Yer egasi va topgan shaxs birgalikda xazina qiymatining 50 foizi, ya’ni 60 million so‘m mukofot oladi. Kelishuv bo‘lmasa u teng taqsimlanadi, topgan shaxsga 30 million so‘m tegadi.",
+   "asos": "FK 196-modda 3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-79",
+   "tur": "tr",
+   "q": "Qarovsiz chorva mollarini tutib olgan shaxsning harakatlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Shaxs qarovsiz chorva molini tutib oladi",
+    "Hayvonning egasi yoki uning qayerdaligi noma’lum ekani aniqlanadi",
+    "Tutib olgan shaxs bu haqda vakolatli organlarga xabar qiladi",
+    "Vakolatli organ hayvon egasini qidirish choralarini ko‘radi",
+    "Egasi qidirilayotgan vaqtda hayvon tutib olgan shaxsda saqlanadi"
+   ],
+   "e": "Hayvonning egasi yoki qayerdaligi noma’lum bo‘lsa, tutib olgan shaxs ichki ishlar organi yoki tegishli organga xabar qiladi; organlar egasini qidiradi, shu vaqtda hayvon saqlash uchun tutib olgan shaxsda qoldirilishi mumkin.",
+   "asos": "FK 195-modda 1-qism, 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "fh1-08-80",
+   "tur": "tr",
+   "q": "Taraflar servitut shartlari bo‘yicha kelisha olmagan holda servitut belgilanish bosqichlarini to‘g‘ri tartibda joylashtiring.",
+   "o": [
+    "Ko‘chmas mulk egasi qo‘shni uchastka egasidan servitut berishni talab qiladi",
+    "Taraflar servitut belgilash yoki uning shartlari bo‘yicha kelisha olmaydi",
+    "Servitut talab qilgan shaxs sudga da’vo beradi",
+    "Sud servitut belgilash bo‘yicha nizoni hal etadi",
+    "Servitut ko‘chmas mulkka huquqlarni ro‘yxatdan o‘tkazish tartibida ro‘yxatdan o‘tkaziladi"
+   ],
+   "e": "Servitut taraflar kelishuvi bilan, kelisha olinmasa servitut talab qilayotgan shaxsning da’vosi bo‘yicha sud tomonidan belgilanadi. Servitut ko‘chmas mulkka huquqlarni ro‘yxatdan o‘tkazish uchun belgilangan tartibda ro‘yxatdan o‘tkazilishi lozim.",
+   "asos": "FK 173-modda 1-qism, 4-qism",
+   "daraja": 3,
    "vaziyat": false,
    "sert": false
   }

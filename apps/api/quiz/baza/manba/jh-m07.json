@@ -826,6 +826,490 @@
    "daraja": 1,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "jh1-07-51",
+   "tur": "test",
+   "q": "Sardor Toshev uyushgan qurolli guruh tuzish niyatida tanishlarini yig‘ib, qurol sotib oldi, ammo guruh tuzilmasdan ushlandi. Qilmishning bosqichi qaysi?",
+   "o": [
+    "Tamom jinoyat: qurol sotib olish bilan tarkib yakunlanadi",
+    "Jinoyat emas: guruh a’zolari qurol ishlatmagan",
+    "Tamom jinoyat: tashkilotchilik niyati bildirilgan",
+    "Tamom bo‘lmagan: guruh tuzilmaguncha tamom bo‘lmaydi"
+   ],
+   "c": 3,
+   "e": "Bunday jinoyat guruh tuzilgan paytdan tamom bo‘ladi; tuzilmay to‘xtatilgan harakatlar tamom bo‘lmagan jinoyat sifatida baholanadi.",
+   "asos": "JK 25-modda; JK 242-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-52",
+   "tur": "test",
+   "q": "Yoqub Hamidov raqibini o‘ldirish niyatida folbinga borib, uning ismiga duo-afsun o‘qitdi, ammo hech narsa yuz bermadi. Ma’ruzaga ko‘ra qilmish qanday baholanadi?",
+   "o": [
+    "Yaroqsiz vosita bilan suiqasd sifatida javobgarlik kelib chiqadi",
+    "Odam o‘ldirishga tayyorgarlik sifatida javobgarlik kelib chiqadi",
+    "Ixtiyoriy qaytish sifatida javobgarlik istisno qilinadi",
+    "Mutlaqo yaroqsiz vosita: javobgarlik kelib chiqmaydi"
+   ],
+   "c": 3,
+   "e": "Obyektiv jihatdan hech qanday sababiy bog‘lanish hosil qila olmaydigan vositalar (duo, afsun) ijtimoiy xavfli emas, shu bois bunday qilmish jinoyat hisoblanmaydi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-53",
+   "tur": "test",
+   "q": "Tamom bo‘lmagan jinoyat uchun jazo tayinlashda sud umumiy asoslardan tashqari yana nimalarni hisobga oladi?",
+   "o": [
+    "Jinoyat sodir etilgan vaqt, joy va jabrlanuvchi roziligi",
+    "Og‘ir-yengilligi, niyat amalga oshish darajasi, to‘xtash sabablari",
+    "Aybdorning ma’lumoti, oilaviy ahvoli va lavozimi",
+    "Jinoyatga sarflangan mablag‘, ishtirokchilar soni va qo‘lga olish usuli"
+   ],
+   "c": 1,
+   "e": "Sud jazoni individuallashtirishda niyat qay darajada amalga oshganini va jinoyat nega tugallanmaganini ham baholaydi.",
+   "asos": "JK 58-modda 1-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-54",
+   "tur": "test",
+   "q": "Jinoyatga tayyorgarlik ko‘rish yoki suiqasd qilgan shaxsning javobgarligi qaysi moddalar bo‘yicha hal etiladi?",
+   "o": [
+    "Alohida 25-modda bo‘yicha, Maxsus qism moddasisiz",
+    "Maxsus qismning engilroq alohida moddasi bo‘yicha",
+    "Maxsus qismning tamom jinoyat moddasi bo‘yicha",
+    "Ma’muriy javobgarlik to‘g‘risidagi kodeks moddalari bo‘yicha"
+   ],
+   "c": 2,
+   "e": "Tamom bo‘lmagan jinoyat alohida tarkib emas: u Maxsus qismdagi tamom jinoyat moddasi bo‘yicha, Umumiy qismning 25-moddasiga ishora qilib malakalanadi.",
+   "asos": "JK 25-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-55",
+   "tur": "test",
+   "q": "Shuhrat Ahmedov ommaviy qirg‘in quroli yaratishda foydalaniladigan materiallarni kontrabanda qilishga suiqasd qildi. Sud jazo tayinlashda eng ko‘p jazoning 3/4 qismi qoidasini qo‘llaydimi?",
+   "o": [
+    "Qo‘llaydi: suiqasdda jazo eng ko‘p jazoning 3/4 qismidan oshmaydi",
+    "Qo‘llaydi, lekin eng ko‘p jazoning 1/2 qismi bilan cheklanadi",
+    "Qo‘llamaydi: qonun bu jinoyatlar uchun qoidani istisno qilgan",
+    "Qo‘llamaydi: bunday jinoyatga suiqasd uchun jazo tayinlanmaydi"
+   ],
+   "c": 2,
+   "e": "3/4 qoidasi tinchlik va xavfsizlikka qarshi tamom bo‘lmagan jinoyatlar hamda ommaviy qirg‘in qurolini kontrabanda qilish kabi jinoyatlar uchun qo‘llanmaydi.",
+   "asos": "JK 58-modda 2-qism «b» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-56",
+   "tur": "test",
+   "q": "Laziz Karimov o‘g‘irlik uchun derazani buzib kirmoqchi bo‘ldi, ammo jazodan qo‘rqib, to‘sqinliksiz o‘z xohishi bilan to‘xtadi. Qilmishi qanday baholanadi?",
+   "o": [
+    "Suiqasd: jazodan qo‘rqib to‘xtash ixtiyoriylikni yo‘qotadi",
+    "Ixtiyoriy qaytish: sabab ahamiyatsiz, javobgarlik istisno etiladi",
+    "Tayyorgarlik: qo‘rquv tufayli to‘xtash qat’iylikni istisno qiladi",
+    "Tugallanmagan suiqasd: pushaymonlik bo‘lmagani uchun"
+   ],
+   "c": 1,
+   "e": "Qilmishni oxiriga yetkazish mumkinligini anglab, o‘z irodasi bilan to‘xtatish yetarli; sababi vijdon azobimi yoki qo‘rquvmi, bundan qat’i nazar, javobgarlik istisno etiladi.",
+   "asos": "JK 26-modda 1–2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-57",
+   "tur": "test",
+   "q": "JK 25-moddaga ko‘ra jinoyat sodir etishga suiqasd deb qaysi qilmish topiladi?",
+   "o": [
+    "Boshlangan jinoyat shaxsning o‘z xohishi bilan oxiriga yetkazilmagan",
+    "Shart-sharoit yaratilib, jinoyat boshlanmay to‘xtatilgan",
+    "Ehtiyotsizlik oqibatida zarar yetkazilib, to‘xtagan",
+    "Boshlangan jinoyat shaxsga bog‘liq bo‘lmagan holat tufayli tugamagan"
+   ],
+   "c": 3,
+   "e": "Suiqasdda jinoyat boshlangan, ammo uni oxiriga yetkazishga aybdorning irodasiga bog‘liq bo‘lmagan holat to‘sqinlik qilgan bo‘ladi.",
+   "asos": "JK 25-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-58",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, formal tarkibli jinoyat qachon tamom bo‘lgan hisoblanadi?",
+   "o": [
+    "Qonunda ko‘rsatilgan qilmish sodir etilgan paytdan",
+    "Qonunda ko‘rsatilgan oqibat yuz bergan paytdan boshlab",
+    "Aybdor ko‘zlagan maqsadga erishgan paytdan boshlab",
+    "Jabrlanuvchi ariza bergan paytdan boshlab hisoblanadi"
+   ],
+   "c": 0,
+   "e": "Formal tarkibda jinoyat qilmishning o‘zi bilan tugaydi va zararli oqibatning kelishi uning tamom bo‘lishi uchun shart emas.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-59",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, davomli jinoyat qaysi paytdan tamom bo‘lgan hisoblanadi?",
+   "o": [
+    "Qilmish birinchi marta boshlangan paytdan boshlab",
+    "Jabrlanuvchi uni sezib qolgan paytdan boshlab",
+    "Oxirgi zararli oqibat yuz bergan paytdan boshlab",
+    "Qilmish to‘xtatilgan yoki aybdor ushlangan paytdan"
+   ],
+   "c": 3,
+   "e": "Davomli jinoyat uzoq davom etadigan holat bo‘lgani uchun u faoliyatning to‘xtatilishi yoki aybdorning ushlanishi bilan tugagan deb hisoblanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-60",
+   "tur": "test",
+   "q": "Murod Salimov odamni o‘ldirish niyatida uni bog‘lab qo‘ydi, so‘ng fikridan qaytib, ixtiyoriy ravishda ozod qildi. Murodning javobgarligi qanday?",
+   "o": [
+    "Javobgarlikka tortilmaydi, chunki fikridan ixtiyoriy qaytgan",
+    "O‘ldirishdan qaytgani uchun javobgar emas, bog‘lash uchun javobgar",
+    "Odam o‘ldirishga suiqasd uchun to‘liq javobgarlikka tortiladi",
+    "Odam o‘ldirishga tayyorgarlik uchun javobgarlikka tortiladi"
+   ],
+   "c": 1,
+   "e": "Ixtiyoriy qaytish o‘ldirish uchun javobgarlikni istisno qiladi, lekin amalda sodir etilgan qilmishda boshqa jinoyat tarkibi bo‘lsa, shu tarkib bo‘yicha javobgarlik saqlanadi.",
+   "asos": "JK 26-modda 2–3-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-61",
+   "tur": "test",
+   "q": "JK 25-moddaga ko‘ra jinoyatga tayyorgarlik ko‘rish deb qaysi qilmish topiladi?",
+   "o": [
+    "Shart-sharoit yaratilib, jinoyat boshlanmay to‘xtatilgan",
+    "Jinoyat boshlanib, shaxs o‘z xohishi bilan to‘xtagan qilmish",
+    "Jinoyatga bevosita harakat boshlanib, oqibati yuz bergan qilmish",
+    "Jinoyat niyatini boshqalarga so‘zda bildirgan qilmish"
+   ],
+   "c": 0,
+   "e": "Tayyorgarlikda shart-sharoit yaratiladi, ammo jinoyatning o‘zi hali boshlanmaydi va bu aybdorga bog‘liq bo‘lmagan holatlar tufayli to‘xtatiladi.",
+   "asos": "JK 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-62",
+   "tur": "test",
+   "q": "Bahrom Yunusov talonchilik qilish uchun niqob va qo‘lqop sotib oldi, ammo bankka kirmasdan ichki ishlar xodimlari tomonidan ushlandi. Qilmishi qanday baholanadi?",
+   "o": [
+    "Talonchilikka suiqasd qilish",
+    "Tamom bo‘lgan talonchilik jinoyati",
+    "Talonchilikka tayyorgarlik ko‘rish",
+    "Talonchilikdan ixtiyoriy qaytish"
+   ],
+   "c": 2,
+   "e": "Niqob va qo‘lqop topish jinoyatni sodir etish uchun shart-sharoit yaratishdir, jinoyatning o‘zi esa hali boshlanmagan.",
+   "asos": "JK 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-63",
+   "tur": "test",
+   "q": "Alisher Nurmatov 5 yoshli bolani mashinaga o‘tqazib olib ketmoqchi bo‘ldi, ammo qo‘shni ayol bolani tortib oldi. Alisherning qilmishi qaysi?",
+   "o": [
+    "Odam o‘g‘irlashga tayyorgarlik",
+    "Odam o‘g‘irlashga suiqasd",
+    "Tamom bo‘lgan odam o‘g‘irlash",
+    "Odam o‘g‘irlashdan ixtiyoriy qaytish"
+   ],
+   "c": 1,
+   "e": "Jinoyatni bajarishga bevosita qaratilgan harakatlar boshlangan, ammo uchinchi shaxsning aralashuvi tufayli oxiriga yetkazilmagan.",
+   "asos": "JK 25-modda 2-qism; JK 137-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-64",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, yaroqsiz obyekt yoki yaroqsiz vosita bilan qilingan suiqasd nima uchun jinoiy javobgarlikka sabab bo‘ladi?",
+   "o": [
+    "Oqibatning kelishi obyektiv jihatdan aniq imkoniyatga ega bo‘lgani uchun",
+    "Niyat real, harakat xavfli, oqibat aybdorning adashuvi tufayli kelmagan",
+    "Jabrlanuvchi qilmishdan jiddiy zarar ko‘rgani uchun",
+    "Vositaning xususiyatidan qat’i nazar, niyat bildirilgani uchun"
+   ],
+   "c": 1,
+   "e": "Aybdor haqiqiy holatga nisbatan adashgan bo‘lsa-da, uning jinoiy niyati to‘liq va qilmishi obyektiv xavfli; jinoyat uning irodasiga bog‘liq bo‘lmagan holat tufayli tugamagan.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-65",
+   "tur": "test",
+   "q": "Ma’ruzaga ko‘ra, jinoyat sodir etishdan ixtiyoriy qaytish chin ko‘ngildan pushaymon bo‘lishdan nimasi bilan farq qiladi?",
+   "o": [
+    "Qaytish javobgarlikni istisno qiladi, pushaymonlikda ozod qilish mumkin",
+    "Qaytishda sud ozod qilishi mumkin, pushaymonlikda esa ozod qilish shart",
+    "Ikkalasi ham jinoyat tamom bo‘lgandan keyin qo‘llanadi",
+    "Ikkalasi ham og‘ir jinoyatlarga nisbatan qo‘llanadi"
+   ],
+   "c": 0,
+   "e": "Ixtiyoriy qaytish imperativ, jinoyat tamom bo‘lmaguncha yuzaga keladi va javobgarlikni istisno qiladi; pushaymonlik esa dispozitiv bo‘lib, tamom bo‘lgan jinoyatdan keyin qo‘llanadi.",
+   "asos": "JK 26-modda 2-qism; JK 66-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-66",
+   "tur": "test",
+   "q": "Sarvar Haydarov o‘ta xavfli retsidivist bo‘lib, o‘g‘irlikka suiqasd qildi. Sud jazo tayinlashda eng ko‘p jazoning 3/4 qismi qoidasiga amal qilishi kerakmi?",
+   "o": [
+    "Ha: bu qoida suiqasd qilgan shaxslarga taalluqli",
+    "Ha: jinoyat o‘g‘irlik bo‘lgani uchun qo‘llanadi",
+    "Yo‘q: suiqasd uchun jazo tayinlanmaydi",
+    "Yo‘q: o‘ta xavfli retsidivistga qoida qo‘llanmaydi"
+   ],
+   "c": 3,
+   "e": "O‘ta xavfli retsidivistlar, uyushgan guruh yoki jinoiy uyushma a’zolari uchun jazoni 3/4 qismi bilan cheklovchi qoida o‘rnatilmagan.",
+   "asos": "JK 58-modda 2-qism «a» bandi",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-67",
+   "tur": "test",
+   "q": "Anvar Mirzayev qasddan odam o‘ldirishga (JK 97-modda 2-qism, sanksiyada umrbod ham bor) suiqasd qildi. Sud unga umrbod ozodlikdan mahrum qilish tayinlay oladimi?",
+   "o": [
+    "Ha, agar jinoyat o‘ta og‘ir jinoyatlar toifasiga kirsa",
+    "Ha, agar aybdorning ilgari sudlanganligi aniqlansa",
+    "Yo‘q: bunday jinoyatga umrbod jazo tayinlanmaydi",
+    "Ha, agar jabrlanuvchi 2 nafar yoki undan ko‘p bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Qonun tamom bo‘lmagan jinoyatlar uchun umrbod ozodlikdan mahrum qilishni tayinlashni taqiqlaydi, shu bois sanksiyada nazarda tutilgan boshqa muddatli jazo qo‘llanadi.",
+   "asos": "JK 58-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-68",
+   "tur": "test",
+   "q": "Sohib Nabiyev kechasi uyga kirib o‘g‘irlik qilmoqchi bo‘ldi, ammo vijdon azobi tufayli to‘xtadi. U atrofda patrul yaqinlashayotganini bilmagan edi. Ma’ruzaga ko‘ra qilmishni qanday baholash to‘g‘ri?",
+   "o": [
+    "Ixtiyoriy qaytish: xavfni bilmay, o‘zi to‘xtagan",
+    "Suiqasd: patrulning kelishi qilmishni majburan to‘xtatgan",
+    "Tayyorgarlik: u hali jinoyatni boshlamagan edi",
+    "Tamom bo‘lgan o‘g‘irlik: uyga kirish yakunlangan"
+   ],
+   "c": 0,
+   "e": "Ixtiyoriylikni baholashda aybdorning o‘zi anglagan holat hal qiluvchi: u xavfni bilmay, o‘z irodasi bilan to‘xtagan bo‘lsa, qaytish ixtiyoriy hisoblanadi.",
+   "asos": "JK 26-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-69",
+   "tur": "test",
+   "q": "Nurali Hamidov Yoqubni o‘ldirish niyatida zaharlab, keyin fikridan qaytdi va o‘zi darhol antidot berib uning hayotini saqlab qoldi. Ma’ruzaga ko‘ra bunda qanday huquqiy baho to‘g‘ri?",
+   "o": [
+    "Tugallangan suiqasd: zahar berilgani uchun",
+    "Tamom bo‘lgan qotillik: oqibat boshlangani uchun",
+    "Ixtiyoriy qaytish: oqibatning oldini o‘zi olgan",
+    "Tayyorgarlik: zarar yetkazilmagani uchun"
+   ],
+   "c": 2,
+   "e": "Jinoiy oqibat kelib chiqishi mumkinligini anglagan holda shaxs uning oldini olsa, bu ham ixtiyoriy qaytish sanaladi; ammo oqibatni qutqaruvchi harakatlar ixtiyoriy va o‘z vaqtida bo‘lishi shart.",
+   "asos": "JK 26-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-70",
+   "tur": "test",
+   "q": "JK 58-modda 2-qismidagi 3/4 qoidasi quyidagi shaxslardan qaysi biriga nisbatan qo‘llanmaydi?",
+   "o": [
+    "Uyushgan guruh yoki jinoiy uyushma a’zosiga",
+    "Birinchi marta jinoyat sodir etgan shaxsga",
+    "Ilgari 1 marta sudlangan voyaga yetgan shaxsga",
+    "Jinoyatda yordamchi sifatida qatnashgan shaxsga"
+   ],
+   "c": 0,
+   "e": "Qonun bu qoidaga istisno sifatida o‘ta xavfli retsidivistlar, uyushgan guruh yoki jinoiy uyushma a’zolarini ko‘rsatgan.",
+   "asos": "JK 58-modda 2-qism «a» bandi",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-71",
+   "tur": "tf",
+   "q": "Chin ko‘ngildan pushaymon bo‘lish jinoyat sodir etishdan ixtiyoriy qaytish kabi har holda javobgarlikni istisno qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Pushaymonlik asosida javobgarlikdan ozod qilish, qoida tariqasida, sudning ixtiyoridagi masala va muayyan shartlar mavjud bo‘lganda qo‘llanadi.",
+   "asos": "JK 66-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-72",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, uzoqqa cho‘zilgan jinoyat yagona jinoiy niyat qamrab olgan oxirgi epizod bajarilgan paytdan tamom bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bunday jinoyatda bir necha epizod yagona niyat bilan birlashadi va tamom bo‘lish payti oxirgi epizodning bajarilishi bilan belgilanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-73",
+   "tur": "tf",
+   "q": "Jinoyatga tayyorgarlik ko‘rishda aybdor hali jinoyatning o‘zini boshlagan hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tayyorgarlikda faqat shart-sharoit yaratiladi; jinoyatni bevosita bajarishga qaratilgan harakatlar boshlansa, u suiqasd bo‘ladi.",
+   "asos": "JK 25-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-74",
+   "tur": "tf",
+   "q": "Ma’ruzaga ko‘ra, davomli jinoyatda ham suiqasd bosqichi boshlanish bosqichida mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Davomli jinoyat uzoq davom etgani uchun uning dastlabki bosqichida jinoyatni boshlagan, ammo tugatmagan shaxsning qilmishi suiqasd bo‘lishi mumkin.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-75",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, jinoyat tamom bo‘lgan deb topiladigan payt sun’iy ravishda oldinga surilgan tarkib qanday tarkib deyiladi? (bitta so‘z)",
+   "w": "qisqartirilgan",
+   "len": 14,
+   "e": "Qonun chiqaruvchi yuqori xavfliligi sababli tugallanish paytini oldinga suradi, shu bois bunday tarkibda suiqasd bosqichi amalda yo‘q yoki juda tor.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-76",
+   "tur": "yoz",
+   "q": "Ma’ruzaga ko‘ra, jinoiy faoliyatning butunlay va yakuniy ravishda to‘xtatilishini bildiruvchi belgi qanday ataladi? (bitta so‘z)",
+   "w": "qat’iylik",
+   "len": 9,
+   "e": "Faoliyatni qulayroq paytga ko‘chirish uchun vaqtincha to‘xtatish bu belgiga to‘g‘ri kelmaydi, chunki jinoiy niyat saqlanib qoladi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-77",
+   "tur": "sl",
+   "q": "Fuqaro Sanjar Yoqubov Maxsus qism moddasida eng ko‘p 12 yil ozodlikdan mahrum qilish nazarda tutilgan jinoyatga suiqasd qildi. Unga tayinlanadigan jazo eng ko‘pi bilan necha yil bo‘lishi mumkin?",
+   "v": 9,
+   "mn": 0,
+   "mx": 15,
+   "tol": 0,
+   "e": "Suiqasd uchun jazo muddati moddada nazarda tutilgan eng ko‘p jazoning 3/4 qismidan oshmaydi, ya’ni 12 yilning 3/4 qismi 9 yil.",
+   "asos": "JK 58-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-78",
+   "tur": "sl",
+   "q": "Fuqaro Zafar Ismoilov JK 164-moddasining 1-qismida nazarda tutilgan bosqinchilikka (ozodlikdan mahrum 5 yildan 8 yilgacha) suiqasd qildi. Unga ozodlikdan mahrum qilish eng ko‘pi bilan necha yil tayinlanishi mumkin?",
+   "v": 6,
+   "mn": 0,
+   "mx": 10,
+   "tol": 0,
+   "e": "Eng ko‘p jazo 8 yil bo‘lgani uchun suiqasd bo‘yicha uning 3/4 qismi, ya’ni 6 yildan oshmagan jazo tayinlanadi.",
+   "asos": "JK 58-modda 2-qism; JK 164-modda 1-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "jh1-07-79",
+   "tur": "tr",
+   "q": "Tamom bo‘lmagan jinoyat uchun jazoning yuqori chegarasini aniqlashda sud harakatlarini mantiqiy tartibda joylashtiring.",
+   "o": [
+    "Maxsus qism moddasidagi eng ko‘p jazoni aniqlash",
+    "3/4 qoidasi istisnolari mavjudligini tekshirish",
+    "Eng ko‘p jazoning 3/4 qismini hisoblash",
+    "Shu chegara doirasida jazo miqdorini belgilash"
+   ],
+   "e": "Avval moddaning eng og‘ir sanksiyasi topiladi, so‘ng qoida istisnolari tekshiriladi, shundan keyin 3/4 hisoblanadi va jazo shu chegarada belgilanadi.",
+   "asos": "JK 58-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "jh1-07-80",
+   "tur": "tr",
+   "q": "Jinoyat kodeksidagi quyidagi moddalarni joylashuv tartibiga ko‘ra tartiblang.",
+   "o": [
+    "Tayyorgarlik ko‘rish va suiqasd qilish",
+    "Ixtiyoriy qaytish",
+    "Ishtirokchilik tushunchasi",
+    "Ishtirokchilarning turlari"
+   ],
+   "e": "25-modda tamom bo‘lmagan jinoyatni, 26-modda ixtiyoriy qaytishni, 27-modda ishtirokchilik tushunchasini va 28-modda uning turlarini beradi.",
+   "asos": "JK 25–28-moddalar",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
   }
  ],
  "kazuslar": [

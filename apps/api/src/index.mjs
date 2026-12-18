@@ -51,7 +51,7 @@ import { PUBLIC_Y8, ADMIN_Y8 } from './y8.mjs'; // 25.11: 8 ta yangi imkoniyat
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
 import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
-import { PUBLIC_DARS } from './dars.mjs';
+import { PUBLIC_DARS, darsOchiq, darslarOchiq } from './dars.mjs';
 import { PUBLIC_KUTUBXONA } from './kutubxona.mjs'; // 16.12: ochiq kutubxona
 import { PUBLIC_TALABASAVOL } from './talabasavol.mjs'; // 16.12: talabalar savoli
 import { PUBLIC_TOPLAM } from './toplam.mjs';
@@ -510,6 +510,19 @@ const app = {
       if (ip && !(await rl(S, 'oy:' + ip, 120, 3600))) return reply(req, { err: 'slow' }, 429);
       const g = oyinGet(u.searchParams.get('id'));
       return reply(req, g || { err: 'id' }, g ? 200 : 404);
+    }
+    if (req.method === 'GET' && u.searchParams.get('action') === 'dars') {
+      // 17.12: dars havolasi doyse.uz/<fan>/<nom> — kirishsiz ochiq sahifa
+      const g = await darsOchiq(
+        S,
+        String(u.searchParams.get('fan') || ''),
+        String(u.searchParams.get('sl') || ''),
+        u.searchParams.get('id'),
+      );
+      return reply(req, g || { err: 'id' }, g ? 200 : 404);
+    }
+    if (req.method === 'GET' && u.searchParams.get('action') === 'darslar') {
+      return reply(req, { ok: 1, list: await darslarOchiq(S, String(u.searchParams.get('fan') || '')) });
     }
     if (req.method === 'GET' && u.searchParams.get('action') === 'baza') {
       // 17.12: Studiya darsi — yangi bazadan mavzu savollari (barcha turlar), kazus va sudya; tasodifiy to'plam, IP bo'yicha limit

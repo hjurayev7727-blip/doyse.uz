@@ -824,6 +824,484 @@
    "daraja": 3,
    "vaziyat": false,
    "sert": false
+  },
+  {
+   "id": "mah1-01-51",
+   "tur": "test",
+   "q": "Konstitutsiyaning 14-moddasiga ko‘ra davlat o‘z faoliyatini qaysi prinsiplar asosida amalga oshiradi?",
+   "o": [
+    "Qonuniylik, ijtimoiy adolat va birdamlik",
+    "Qonuniylik, tenglik va diniy bag‘rikenglik",
+    "Kuchlar muvozanati, oshkoralik va markazlashuv",
+    "Federalizm, ijtimoiy adolat va yakkaboshchilik"
+   ],
+   "c": 0,
+   "e": "Davlat faoliyatining maqsadi inson farovonligi va jamiyatning barqaror rivojlanishini ta’minlashdir.",
+   "asos": "Konstitutsiya 14-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-52",
+   "tur": "test",
+   "q": "Fuqaro Hakimova Nigora o‘ziga daxldor qarorning nusxasi bilan tanishishni so‘rab tuman hokimligiga murojaat qildi. Konstitutsiyaga ko‘ra hokimlik qanday majburiyatga ega?",
+   "o": [
+    "Hujjatni ko‘rsatishni prokuror ruxsatiga bog‘lash",
+    "Daxldor hujjatlar bilan tanishishni ta’minlash",
+    "Tanishuv uchun davlat boji to‘lashni talab etish",
+    "Tanishuvni hokim farmoyishi chiqquncha kechiktirish"
+   ],
+   "c": 1,
+   "e": "Davlat organlari har kimga uning huquq va qonuniy manfaatlariga daxldor hujjatlar bilan tanishish imkoniyatini ta’minlashi shart.",
+   "asos": "Konstitutsiya 34-modda",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-53",
+   "tur": "test",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi davlat hokimiyati tizimi qaysi prinsipga asoslanadi?",
+   "o": [
+    "Hokimiyatning bir markazda jamlanishi",
+    "Hokimiyatning hududiy federal bo‘linishi",
+    "Hokimiyatning uch tarmoqqa bo‘linishi",
+    "Hokimiyatning ikki palataga bo‘linishi"
+   ],
+   "c": 2,
+   "e": "Hokimiyat qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linadi; ma’muriy huquq ijro etuvchi hokimiyat faoliyatini tartibga soladi.",
+   "asos": "Konstitutsiya 11-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-54",
+   "tur": "test",
+   "q": "Sanoat nazorati inspektori kichik kafe egasi Normatov Rustamga oddiy kamchilik uchun kafeni butunlay yopishni buyurdi. Konstitutsiyaga ko‘ra inson nisbatan qo‘llanadigan huquqiy ta’sir choralari qaysi prinsipga asoslanishi kerak?",
+   "o": [
+    "Kollegiallik",
+    "Ixtiyoriylik",
+    "Markazlashuv",
+    "Mutanosiblik"
+   ],
+   "c": 3,
+   "e": "Ta’sir choralari qonunda ko‘zda tutilgan maqsadga erishish uchun yetarli bo‘lishi kerak, ortiqcha qattiqlik mutanosiblikka zid.",
+   "asos": "Konstitutsiya 20-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-55",
+   "tur": "test",
+   "q": "Darslikka ko‘ra fransuz doktrinasi ma’muriy huquqni ko‘p jihatdan qanday huquq sifatida tavsiflaydi?",
+   "o": [
+    "Sudyalar huquqi",
+    "Kodekslar huquqi",
+    "Parlament huquqi",
+    "Fuqarolar huquqi"
+   ],
+   "c": 0,
+   "e": "Fransiyada ma’muriy huquq asosan Davlat kengashi va Nizolar tribunalining sud amaliyoti orqali yaratilgan.",
+   "asos": "",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-56",
+   "tur": "test",
+   "q": "Darslikka ko‘ra rus doktrinasi ma’muriy huquq metodini imperativ usul deb ta’riflaydi. Shu bilan birga unda yana qaysi unsurlar qayd etiladi?",
+   "o": [
+    "Jazolash, musodara va ogohlantirish",
+    "Tavsiya, rag‘batlantirish, kelishuv",
+    "Tanlov, auksion va erkin savdo-sotiq",
+    "Garov, kafolat va ishonchli vakillik"
+   ],
+   "c": 1,
+   "e": "Bu unsurlar imperativ asosni inkor etmaydi, balki uni to‘ldiradi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-57",
+   "tur": "test",
+   "q": "Darslikka ko‘ra moliya huquqi ma’muriy huquq bilan qaysi yo‘nalishda kesishadi?",
+   "o": [
+    "Davlat xizmatchilarining xizmat munosabatlari orqali",
+    "Mulk va shartnoma masalalari orqali",
+    "Soliq va budjet ma’muriyatchiligi orqali",
+    "Saylov jarayonini tashkil etish orqali"
+   ],
+   "c": 2,
+   "e": "Soliq va budjet sohasidagi boshqaruv ommaviy vakolatni amalga oshirish bilan bog‘liq, shu sababli ma’muriy huquq bilan kesishadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-58",
+   "tur": "test",
+   "q": "Hokimlik «Baraka Savdo» MChJ bilan ofis binosini ijaraga olish shartnomasini tuzdi. Darslikka ko‘ra bu munosabat ma’muriy huquq predmetidan nima sababdan chetda qolishi mumkin?",
+   "o": [
+    "Shartnoma tomonlaridan biri xususiy yuridik shaxs hisoblanadi",
+    "To‘lov budjet mablag‘i hisobidan amalga oshiriladi",
+    "Shartnoma ma’muriy hujjat shaklida rasmiylashtirilmagan",
+    "Organ ommaviy vakolatni emas, mulkiy huquqni amalga oshiradi"
+   ],
+   "c": 3,
+   "e": "Chegaralash mezoni: munosabatda ommaviy vakolat amalga oshiriladimi yoki yo‘qmi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-59",
+   "tur": "test",
+   "q": "Darslikda keltirilgan Yevropa ma’muriy huquqi bo‘yicha tadqiqotda turli milliy tizimlardan qaysi umumiy prinsiplar ajratib ko‘rsatilgan?",
+   "o": [
+    "Qonuniylik, mutanosiblik, qonuniy kutishlarni himoya qilish, sudga murojaat",
+    "Qonuniylik, kollegiallik, qonuniy kutishlarni himoya qilish va tinglanish",
+    "Mutanosiblik, ochiqlik, shartnoma erkinligi va sudga murojaat qilish",
+    "Qonuniylik, oshkoralik, bir martalik javobgarlik va sudga bevosita murojaat qilish"
+   ],
+   "c": 0,
+   "e": "Darslik bu prinsiplarni O‘zbekiston modelini qiyosiy baholash uchun tayanch sifatida keltiradi.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-60",
+   "tur": "test",
+   "q": "Darslikka ko‘ra raqamli transformatsiya sharoitida ma’muriy huquq uchun asosiy savol nima?",
+   "o": [
+    "Elektron imzo qaysi xalqaro standartda yaratilishi",
+    "Algoritm natijasiga qanday kafolatlar tatbiq etilishi",
+    "Server ma’lumotlari qaysi hududda saqlanishi lozimligi",
+    "Dasturiy ta’minotga qaysi turdagi litsenziya berilishi"
+   ],
+   "c": 1,
+   "e": "Algoritm chiqargan natija ma’muriy hujjat hisoblanadimi va unga tinglanish, asoslash, shikoyat kafolatlari qanday tatbiq etiladi - shu asosiy savol.",
+   "asos": "",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-61",
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra quyidagilardan qaysi biri qonunosti hujjati hisoblanadi?",
+   "o": [
+    "Oliy Majlis palatasining qarori",
+    "Konstitutsiyaviy qonun",
+    "Vazirlar Mahkamasining qarori",
+    "Ma’muriy javobgarlik kodeksi"
+   ],
+   "c": 2,
+   "e": "Palatalarning qarorlari qonun hujjatlari qatoriga kiradi, VM qarori esa qonunosti hujjatidir.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 7-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-62",
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra qonunlar qanday tartibda qabul qilinadi?",
+   "o": [
+    "Prezident farmoni yoki Vazirlar Mahkamasi qarori bilan",
+    "Qonunchilik palatasi va Prezidentning qo‘shma qarori bilan",
+    "Adliya vazirligi ekspertizasidan keyin Prezident tomonidan",
+    "Oliy Majlis tomonidan yoki referendum yo‘li bilan"
+   ],
+   "c": 3,
+   "e": "Qonunlar eng muhim va barqaror ijtimoiy munosabatlarni tartibga soladi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 9-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-63",
+   "tur": "test",
+   "q": "Vazirlikning Samarqand viloyat boshqarmasi boshlig‘i Hakimov Anvar viloyatda ijaraga oid yangi umummajburiy qoidalarni tasdiqladi. Bu hujjat nima sababdan qonunga zid?",
+   "o": [
+    "Hududiy organ normativ hujjat qabul qilishga haqli emas",
+    "Hujjat qog‘ozda emas, elektron shaklda tuzilgan va saqlangan",
+    "Hujjatni boshqarma boshlig‘i yakka tartibda, kengashsiz imzolagan",
+    "Hujjat boshqa viloyatlar hududiga tatbiq etilmaydi"
+   ],
+   "c": 0,
+   "e": "Vazirliklar va idoralarning tarkibiy bo‘linmalari hamda hududiy organlari normativ-huquqiy hujjat qabul qilishga haqli emas.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 14-modda 7-qism",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-64",
+   "tur": "test",
+   "q": "Inspektor Mamatov Sardor «Baraka Savdo» MChJ ga vazirlikning rasmiy e’lon qilinmagan hujjati asosida jarima soldi. Bu jarima qonunga zid bo‘lishining asosiy sababi nima?",
+   "o": [
+    "Hujjat qonun emas, qonunosti hujjati",
+    "Hujjat rasmiy tarzda e’lon qilinmagan",
+    "Hujjat ikki tilda qabul qilinmagan",
+    "Hujjatni inspektor shaxsan imzolamagan"
+   ],
+   "c": 1,
+   "e": "Normativ-huquqiy hujjatning e’lon qilinishi uni qo‘llashning majburiy sharti; e’lon qilinmagan hujjat asosida jazolash mumkin emas.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 38-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-65",
+   "tur": "test",
+   "q": "Shahar Kengashi qarori 2026-yil 1-iyuldan kuchga kirib, ilgari javobgarlikka sabab bo‘lmagan xatti-harakat uchun javobgarlik joriy etdi. Fuqaro Ibragimova Zarnigor shu qaror bilan javobgarlikka tortildi. Bu qanday baholanadi?",
+   "o": [
+    "Qaror e’lon qilingan kundan har qanday holatda orqaga qaytadi",
+    "Orqaga qaytish kuchini Adliya vazirligi belgilaydi",
+    "Qonunga orqaga qaytish kuchini berishga yo‘l qo‘yilmaydi",
+    "Qaror orqaga qaytmaydi, ammo javobgarlik 1 yilgacha qo‘llanadi"
+   ],
+   "c": 2,
+   "e": "Normativ-huquqiy hujjatlar orqaga qaytish kuchiga ega emas; javobgarlikni joriy etish yoki kuchaytirishda bunga yo‘l qo‘yilmaydi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 41-modda",
+   "daraja": 3,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-66",
+   "tur": "test",
+   "q": "Germaniya fuqarosi Klaus Weber Toshkentda xususiy klinika ochdi. Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra O‘zbekiston normativ hujjatlari unga nisbatan qanday amal qiladi?",
+   "o": [
+    "Tatbiq etilmaydi, chunki u O‘zbekiston fuqarosi hisoblanmaydi",
+    "Tatbiq etilmaydi: u o‘z davlatining qonunchiligiga bo‘ysunadi",
+    "Qisman tatbiq etiladi, tadbirkorlik qoidalari bundan mustasno",
+    "Xalqaro shartnomada boshqacha qoida bo‘lmasa, tatbiq etiladi"
+   ],
+   "c": 3,
+   "e": "Hujjat O‘zbekiston hududidagi chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarga ham tatbiq etiladi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 44-modda",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-67",
+   "tur": "test",
+   "q": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra quyidagilardan qaysi biri qonunning asosiy prinsiplari qatoriga kirmaydi?",
+   "o": [
+    "Mutanosiblik",
+    "Oshkoralik",
+    "Qonuniylik",
+    "Barqarorlik"
+   ],
+   "c": 0,
+   "e": "Qonunning prinsiplari: konstitutsiyaviylik, qonuniylik, huquqlar ustuvorligi, oshkoralik, ilmiylik, tizimlilik va barqarorlik.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 5-modda",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-68",
+   "tur": "test",
+   "q": "Yer qa’ridan foydalanishga ruxsat berishni tartibga soluvchi maxsus qonun hujjat nusxasini topshirish muddatini belgilamagan. Ma’muriy tartib-taomillar to‘g‘risidagi qonunga ko‘ra bu masalada qaysi normalar qo‘llanadi?",
+   "o": [
+    "Fuqarolik kodeksining umumiy normalari",
+    "Ma’muriy tartib-taomillar qonuni normalari",
+    "Organning ichki yo‘riqnomasi qoidalari",
+    "Hokim farmoyishi bilan belgilangan alohida tartib"
+   ],
+   "c": 1,
+   "e": "Maxsus qonunchilik tartibga solmagan hollarda umumiy qonun normalari qo‘llaniladi.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-69",
+   "tur": "test",
+   "q": "Inspeksiya xodimi Sharipova Mohiraga qoida xo‘jalik yurituvchi subyektda hujjatlarni talab qilib olish huquqini beradi. Darslikka ko‘ra bu norma dispozitsiyasi xususiyatiga ko‘ra qaysi turga kiradi?",
+   "o": [
+    "Rag‘batlantiruvchi",
+    "Tavsiya etuvchi",
+    "Vakolat beruvchi",
+    "Majburlovchi"
+   ],
+   "c": 2,
+   "e": "Majburlovchi, taqiqlovchi, vakolat beruvchi va rag‘batlantiruvchi normalar farqlanadi.",
+   "asos": "",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": false
+  },
+  {
+   "id": "mah1-01-70",
+   "tur": "test",
+   "q": "Vazirlik yangi qoidani qo‘llashning aniqlashtiruvchi jihatlarini belgilash uchun hujjat tayyorladi. Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra bu hujjat qaysi nom bilan yuritiladi?",
+   "o": [
+    "Reglament",
+    "Nizom",
+    "Strategiya",
+    "Yo‘riqnoma"
+   ],
+   "c": 3,
+   "e": "Reglament esa organlarning ish tartibi va ma’muriy tartib-taomillarni amalga oshirish tartibini belgilaydi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 17-modda 4-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-71",
+   "tur": "tf",
+   "q": "Tadbirkor Yusupov Anvar tuman hokimligiga ariza berdi. Konstitutsiyaga ko‘ra bu ariza qonunda belgilangan tartibda va muddatlarda ko‘rib chiqilishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ariza, taklif va shikoyatlarni ko‘rib chiqish tartibi hamda muddatlari qonun bilan belgilanadi.",
+   "asos": "Konstitutsiya 40-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-72",
+   "tur": "tf",
+   "q": "Maxsus «Nur Dori» MChJ uchun belgilangan maxsus qonun ma’muriy tartib-taomillardagi holatini Ma’muriy tartib-taomillar to‘g‘risidagi qonunga nisbatan yomonlashtirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Maxsus ma’muriy tartib-taomillarni belgilovchi qonunchilik shaxslarning holatini yomonlashtirmasligi kerak.",
+   "asos": "Ma’muriy tartib-taomillar to‘g‘risidagi qonun 2-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-73",
+   "tur": "tf",
+   "q": "Normativ-huquqiy hujjat qonunchilikka muvofiq qabul qilingan, umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilashga, o‘zgartirishga yoki bekor qilishga qaratilgan rasmiy hujjatdir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu qonundagi tushunchaning asosiy belgisi hujjatning umummajburiyligidir.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 3-modda",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-74",
+   "tur": "tf",
+   "q": "Normativ-huquqiy hujjat, agar uning matnida boshqacha izoh berilmagan bo‘lsa, 5 yil muddatga amal qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Matnida boshqacha izoh bo‘lmasa, hujjat amal qilish muddati cheklanmagan holda amal qiladi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 43-modda 1-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-75",
+   "tur": "yoz",
+   "q": "Konstitutsiyaga ko‘ra har kim davlat organlarining qonunga xilof qarorlari, harakatlari va qaysi holati ustidan sudga shikoyat qilishi mumkin? (bitta so‘z)",
+   "w": "harakatsizlik",
+   "len": 13,
+   "e": "Bu uchlik shikoyat predmetini tashkil etadi.",
+   "asos": "Konstitutsiya 55-modda 2-qism",
+   "daraja": 1,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-76",
+   "tur": "yoz",
+   "q": "Normativ-huquqiy hujjatning rasmiy e’lon qilinishi uni qo‘llashning qanday shartidir? (bitta so‘z)",
+   "w": "majburiy",
+   "len": 8,
+   "e": "E’lon qilinmagan hujjat huquqiy oqibat keltirmaydi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 38-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-77",
+   "tur": "yoz",
+   "q": "Vazirlik rahbari yakka tartibda qabul qiladigan, qonunda nazarda tutilgan hujjat nomi nima? (bitta so‘z)",
+   "w": "buyruq",
+   "len": 6,
+   "e": "Kollegial organ nomidan esa boshqa nomdagi hujjat qabul qilinadi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 14-modda 3-qism",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-78",
+   "tur": "sl",
+   "q": "Tadbirkor Ahmedov Sobir zimmasiga yangi majburiyat yuklovchi hujjat rasmiy e’lon qilindi. Normativ-huquqiy hujjatlar to‘g‘risidagi qonunga ko‘ra u e’londan kamida necha oydan keyin kuchga kiradi?",
+   "v": 3,
+   "mn": 1,
+   "mx": 12,
+   "tol": 0,
+   "e": "Tadbirkorlik tartib-taomilini murakkablashtiruvchi hujjatlarga bunday kechiktirish qo‘llanadi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 40-modda 2-qism",
+   "daraja": 2,
+   "vaziyat": true,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-79",
+   "tur": "sl",
+   "q": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonunning 6-moddasida normativ-huquqiy hujjatlarning nechta turi sanab o‘tilgan?",
+   "v": 8,
+   "mn": 1,
+   "mx": 15,
+   "tol": 0,
+   "e": "Ro‘yxat Konstitutsiyadan mahalliy davlat hokimiyati organlarining qarorlarigacha davom etadi.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 6-modda",
+   "daraja": 2,
+   "vaziyat": false,
+   "sert": true
+  },
+  {
+   "id": "mah1-01-80",
+   "tur": "sl",
+   "q": "Adliya vazirligi vazirliklar va idoralarning normativ-huquqiy hujjatlarini huquqiy ekspertizadan o‘tkazish va davlat ro‘yxatiga olishni ular kelib tushgan sanadan necha kun ichida amalga oshiradi?",
+   "v": 20,
+   "mn": 1,
+   "mx": 60,
+   "tol": 0,
+   "e": "Qo‘shimcha o‘rganish talab qilinsa, bu muddat 10 kungacha uzaytirilishi mumkin.",
+   "asos": "Normativ-huquqiy hujjatlar to‘g‘risidagi qonun 28-modda 2-qism",
+   "daraja": 3,
+   "vaziyat": false,
+   "sert": true
   }
  ],
  "kazuslar": [

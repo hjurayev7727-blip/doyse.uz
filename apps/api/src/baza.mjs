@@ -95,6 +95,7 @@ export function bazaDars(set, n = 40) {
   // jonli xonada savol matni 240 belgigacha (jonli-sozlama.mjs savolTekshir) — uzunroqlari Studiyaga berilmaydi
   const qs = shuf(T.qs.filter(x => x.q.length <= 240)).slice(0, n);
   const kz = shuf(T.kz)[0] || null;
-  const sd = shuf(T.sd)[0] || null;
-  return { ok: 1, set, title: T.name, qs, kz, sd, jami: T.qs.length };
+  const sds = shuf(T.sd).slice(0, 3); // 17.12: seminar qolipi — 2 ta «Siz sudyasiz» bosqichi
+  const sd = sds[0] || null;
+  return { ok: 1, set, title: T.name, qs, kz, sd, sds, jami: T.qs.length };
 }
