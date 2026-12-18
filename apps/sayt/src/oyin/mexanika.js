@@ -63,6 +63,19 @@ function savol(X, q, { sek = 20, pick, kichik = false, olib = [] } = {}) {
     sek > 0 && h('div.o-taymer', chiziq),
     h('div.o-javoblar', tugmalar),
   );
+  // 18.12 (Sultan): Viktorinada javob minbar ekranida — matn ekranga sig'guncha shrift kichrayadi (10 px gacha)
+  const sigdir = () => {
+    if (!node.closest('.oj-tel--podium')) return;
+    for (const b of tugmalar) {
+      const s = b.lastChild;
+      if (!s.clientHeight) continue;
+      s.style.fontSize = '';
+      for (let f = 18; f >= 11 && (s.scrollHeight > s.clientHeight + 1 || s.scrollWidth > s.clientWidth + 1); f--) s.style.fontSize = f + 'px';
+    }
+  };
+  requestAnimationFrame(sigdir);
+  setTimeout(sigdir, 250);
+  document.fonts?.ready.then(sigdir);
   let qoldi = sek;
   if (sek > 0)
     X.tick(() => {

@@ -1182,3 +1182,43 @@
   filter: drop-shadow(0 3px 3px rgb(0 0 0 / 30%));
 }
 .oj--bordoska .oj-son { color: #ffd43b; }
+
+/* 18.12 kech (Sultan: «qizil kartani olib tashlab minbarni karta kattaligida qo'y, matn shuni ustida»):
+   telefonda Viktorina javobi = butun minbar rasmi, javob uning oq ekranida (doskadagidek). Uzun javoblar (bir ustun) — eski ko'rinish. */
+.oj-tel--podium .o-javoblar:not(.jl-bir) .o-jav {
+  position: relative;
+  display: block;
+  min-height: 0;
+  aspect-ratio: 345 / 336;
+  padding: 0;
+  background: var(--ti) center / 100% 100% no-repeat;
+  box-shadow: none;
+  outline: 0;
+  color: #14161b;
+  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 35%));
+}
+.oj-tel--podium .o-javoblar:not(.jl-bir) .o-jav::before { display: none; }
+.oj-tel--podium .o-javoblar:not(.jl-bir) .o-jav span {
+  position: absolute;
+  /* minbar ekrani pastga kattalashtirilgan: oq ekran + old panelning yuqori qismi — uzun javob ham o'qiladigan shriftda */
+  left: 17%;
+  width: 66%;
+  top: 31%;
+  height: 50%;
+  padding: 4px 6px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background: linear-gradient(#fbfbfc, #e9eaee);
+  box-shadow: inset 0 0 0 2px rgb(0 0 0 / 12%), inset 0 3px 6px rgb(0 0 0 / 10%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font: 800 18px/1.12 var(--f-sarlavha, inherit);
+  text-align: center;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: auto;
+}
+.oj-tel--podium .o-javoblar:not(.jl-bir) .o-jav--togri { filter: drop-shadow(0 0 10px #22c55e) drop-shadow(0 0 4px #22c55e); animation: o-ok 0.45s var(--ease); }
+.oj-tel--podium .o-javoblar:not(.jl-bir) .o-jav--xato { opacity: 0.75; filter: grayscale(0.7) drop-shadow(0 0 6px #ef4444); }

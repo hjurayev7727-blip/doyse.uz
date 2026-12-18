@@ -12,7 +12,26 @@ import { addAct } from './engage.mjs';
 import { raqamla } from './raqam.mjs';
 import { XKS, sertYoz, xkDueIds } from './takror.mjs';
 
-export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60 };
+export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60, variant: 40 };
+// 18.12 (Sultan): imtihon formatida 40 ta qat'iy variant. Har tur bo'yicha bazadagi id lar bitta qat'iy aralash tartibda,
+// N-variant shu tartibdan (N-1)*k dan boshlab k tasini oladi — variantlar o'zaro iloji boricha takrorlanmaydi.
+// Urinish sert_urinish.qonun = 'v:N' (chempionat qonun = manba kodi, oddiy sinov — NULL).
+const seedShuf = (a, seed) => {
+  const b = a.slice();
+  let x = seed >>> 0 || 1;
+  const r = () => ((x = (Math.imul(x, 1664525) + 1013904223) >>> 0), x / 4294967296);
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(r() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+};
+export const variantIds = (ids, v, k, seed) => {
+  const P = seedShuf([...ids].sort(), seed);
+  if (P.length <= k) return P;
+  const s = ((v - 1) * k) % P.length;
+  return Array.from({ length: k }, (_, i) => P[(s + i) % P.length]);
+};
 export const MAVZU = { y: 400, o: 100, soniya: 60 }; // 12.12 (Sultan): qonun testida bazadagi hamma savol; har savolga 1 daqiqa
 const AI_KUN = 60; // bitta foydalanuvchi (yoki IP) uchun kunlik AI baholash
 const TURLAR = ['y1', 'y2', 'o'];
@@ -173,7 +192,15 @@ export const PUBLIC_SERT = {
         )
         .bind(who.tg)
         .all();
-      for (const r of R.results || []) best[r.tur === 'rasmiy' ? '_rasmiy' : r.qonun] = r.p;
+      for (const r of R.results || []) {
+        if (r.tur !== 'rasmiy') best[r.qonun] = r.p;
+        else if (r.qonun && !String(r.qonun).startsWith('v:'))
+          continue; // chempionat
+        else {
+          if (r.qonun) best[r.qonun] = r.p; // 'v:N' — variant natijasi
+          best._rasmiy = Math.max(best._rasmiy ?? -1, r.p);
+        }
+      }
       // P62 (12.12): haftalik o'sish — oxirgi 7 kun (Toshkent vaqti), har kun: ishlangan savol va o'rtacha %
       const kun = 86400000,
         tz = 5 * 3600000;
@@ -199,6 +226,11 @@ export const PUBLIC_SERT = {
         best: best[q.id] ?? null,
       })),
       bestRasmiy: best._rasmiy ?? null,
+      variantlar: Object.fromEntries(
+        Object.entries(best)
+          .filter(([k]) => k.startsWith('v:'))
+          .map(([k, v]) => [k.slice(2), v]),
+      ),
       hafta,
     };
   },
@@ -252,7 +284,28 @@ export const PUBLIC_SERT = {
         .then(r => r.results || []);
     let Q = null,
       parts;
-    if (rasmiy) parts = await Promise.all([pick('y1', RASMIY.y1), pick('y2', RASMIY.y2), pick('o', RASMIY.o)]);
+    const vn = Math.floor(Number(b.variant));
+    const variant = rasmiy && vn >= 1 && vn <= RASMIY.variant ? vn : 0;
+    if (variant) {
+      const ids = await S.db
+        .prepare("SELECT id, tur FROM sert_savol WHERE holat = 'ok' AND tur IN ('y1','y2','o')")
+        .all();
+      const by = { y1: [], y2: [], o: [] };
+      for (const r of ids.results || []) by[r.tur]?.push(r.id);
+      const tanla = await Promise.all(
+        ['y1', 'y2', 'o'].map(async (t, k) => {
+          const L = variantIds(by[t], variant, RASMIY[t], 4049 + k * 101);
+          if (!L.length) return [];
+          const R = await S.db
+            .prepare(`SELECT id, tur, q, o FROM sert_savol WHERE id IN (${L.map(() => '?').join(',')})`)
+            .bind(...L)
+            .all();
+          const m = new Map((R.results || []).map(r => [r.id, r]));
+          return L.map(i => m.get(i)).filter(Boolean);
+        }),
+      );
+      parts = tanla;
+    } else if (rasmiy) parts = await Promise.all([pick('y1', RASMIY.y1), pick('y2', RASMIY.y2), pick('o', RASMIY.o)]);
     else {
       Q = await qonunOf(S, b.qonun);
       if (!Q) return { err: 'qonun' };
@@ -279,7 +332,7 @@ export const PUBLIC_SERT = {
         id,
         who?.tg || null,
         rasmiy ? 'rasmiy' : 'mavzu',
-        Q?.id || null,
+        variant ? 'v:' + variant : Q?.id || null,
         JSON.stringify(items.map(x => [x.r.id, x.ix])),
         L.length,
         vaqt,
@@ -290,7 +343,8 @@ export const PUBLIC_SERT = {
       ok: 1,
       id,
       vaqt,
-      title: rasmiy ? 'Rasmiy formatdagi sinov' : Q.nom,
+      title: variant ? variant + '-variant' : rasmiy ? 'Rasmiy formatdagi sinov' : Q.nom,
+      variant: variant || undefined,
       savollar: items.map((x, i) => ({
         i,
         tur: x.r.tur,

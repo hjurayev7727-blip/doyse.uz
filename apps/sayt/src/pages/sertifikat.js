@@ -9,6 +9,7 @@ import { ikon } from '../ui/ikon.js';
 import { bor } from '../core/router.js';
 import './sertifikat.css';
 import { imkonBolim, SERT_IMKON } from '../ui/imkon.js';
+import { muallifKitoblar } from '../ui/muallif-kitob.js';
 import NOTES from '../data/sert-notes.json';
 import GIPER from '../data/sert-giper.json';
 import { petKayfiyat } from '../ui/pet.js';
@@ -113,6 +114,7 @@ export default async function sertifikat({ p }) {
       ichi,
       qonunlar,
       imkonBolim(SERT_IMKON), // 18.12 (Sultan): Fanlardagidek «Yana nimalar bor» — sertifikat bazasi bilan
+      muallifKitoblar(), // 18.12 (Sultan): 3 kitob — elektron va bosma sotib olish
     ),
   };
 }
