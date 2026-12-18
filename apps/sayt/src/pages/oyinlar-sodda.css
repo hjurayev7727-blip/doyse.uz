@@ -170,3 +170,6 @@
   animation: oyp-nafas 2.6s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) { .oyl-katta__tugma { animation: none; } }
+.oyp-tarif { margin: 4px 0 0; font-size: 12px; color: var(--matn-2, #64748b); }
+.oyp-tarif:empty { display: none; }
+.oyp-tarif a { font-weight: 700; color: #8a6a00; }
