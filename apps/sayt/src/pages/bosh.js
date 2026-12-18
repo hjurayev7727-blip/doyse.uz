@@ -102,8 +102,9 @@ export default async function bosh() {
     h('div.uy-hero__kichik', rasmKartalar(kartalar.slice(0, 8), { kichik: true, nom: 'Tezkor kirish' })),
   );
 
-  // 17.12 (Sultan): telefon va mini app — yangi tartibli Bosh sahifa (bosh-tel.js); kompyuter ko'rinishi quyida o'zgarmaydi
-  if (matchMedia('(max-width: 1023px)').matches)
+  // 17.12 (Sultan): telefon va mini app — yangi tartibli Bosh sahifa (bosh-tel.js).
+  // 18.12 (Sultan): «butun tizim yagona dizaynda bo'lishi kerak» — kompyuterda ham shu sahifa; eski kompyuter ko'rinishi ishlatilmaydi.
+  if (true)
     return {
       title: '',
       desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",

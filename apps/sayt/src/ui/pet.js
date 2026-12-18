@@ -32,11 +32,17 @@ let uygaT;
 let chizilganO = 0;
 
 /** Uycha ekranda ko'rinib turgan bo'lsa — uning o'lchamlari (telefon, tablar ko'rinadigan sahifa) */
+// 18.12 (Sultan): kompyuterda ham uycha bor — chap menyu pastida (.panel__uy). Qaysi biri ko'rinsa, o'sha.
+const UY_JOY = '.tablar .tab--markaz .uy, .panel .panel__uy .uy';
+function uyEl() {
+  for (const u of document.querySelectorAll(UY_JOY)) {
+    const r = u.getBoundingClientRect();
+    if (r.width && r.bottom > 0 && getComputedStyle(u.closest('.tablar, .panel')).display !== 'none') return u;
+  }
+  return null;
+}
 function uyRect() {
-  const u = document.querySelector('.tablar .tab--markaz .uy');
-  if (!u) return null;
-  const r = u.getBoundingClientRect();
-  return r.width && r.bottom > 0 && getComputedStyle(u.closest('.tablar')).display !== 'none' ? r : null;
+  return uyEl()?.getBoundingClientRect() || null;
 }
 const uydami = () => !!(holat.uyda && uyRect());
 const olch = () => (uydami() ? UY_O : holat.o);
@@ -612,7 +618,7 @@ function boshqaruv() {
     if (!bosh.surildi && uydami()) {
       // 18.12 (Sultan): uychani bosish = Studio, ichida Doysecha tursa ham (Studio'ga kirish o'zgarmagan)
       bosh = null;
-      document.querySelector('.tablar .tab--markaz')?.click();
+      uyEl()?.closest('a')?.click();
       return;
     }
     const iz = bosh.iz;
