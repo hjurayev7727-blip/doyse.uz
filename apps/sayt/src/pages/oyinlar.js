@@ -120,7 +120,7 @@ async function oyinSahifa(o) {
   // 18.12 14:47 (Sultan + 5 karta): surgich mavzudagi HAMMA savolgacha, ustida tarif belgilari
   // (Bepul 5 · Premium 20 · VIP hammasi); o'z chegarangizdan yuqorisi qulfli, u yerga surilsa — taklif.
   const sonRaqam = h('strong.oyp-surgich__son');
-  const surgich = h('input.oyp-surgich__kirit', { type: 'range', min: 5, max: 50, step: 1, value: son, 'aria-label': 'Savollar soni' });
+  const surgich = h('input.oyp-surgich__kirit', { type: 'range', min: 0, max: 1000, step: 1, value: 0, 'aria-label': 'Savollar soni' });
   const belgilar = h('div.oyp-belgilar', { 'aria-hidden': 'true' });
   const taklif = h('div.oyp-taklif', { role: 'status' });
   const sonChiplar = h('div.oyp-surgich', h('div.oyp-surgich__bosh', sonRaqam, h('span', 'ta savol')), h('div.oyp-surgich__iz', surgich, belgilar), taklif);
@@ -134,7 +134,15 @@ async function oyinSahifa(o) {
   ];
   let maks = 50;
   let qulfga = false; // oxirgi surishda qulfli qismga urindimi
-  const foiz = x => ((x - 5) / Math.max(1, maks - 5)) * 100;
+  // 18.12 (Sultan): belgilar ustma-ust tushmasin — mavzuda savol ko'p bo'lsa shkala bo'lakli:
+  // 5–20 surgichning 30% i, 20–hammasi qolgan 70% i (Premium hech qachon boshiga yopishmaydi)
+  const bolakli = () => maks > 40;
+  const foiz = x => (bolakli() ? (x <= 20 ? ((x - 5) / 15) * 30 : 30 + ((x - 20) / (maks - 20)) * 70) : ((x - 5) / Math.max(1, maks - 5)) * 100);
+  const sonDan = f => {
+    const v = bolakli() ? (f <= 30 ? 5 + (f / 30) * 15 : 20 + ((f - 30) / 70) * (maks - 20)) : 5 + (f / 100) * (maks - 5);
+    const q = v > 200 ? 5 : 1;
+    return Math.max(5, Math.min(maks, Math.round(v / q) * q));
+  };
   const taklifChiz = () => {
     // Bepul → Premium (20) VA VIP (hammasi) ikkalasi; Premium → VIP
     if (LIMIT === Infinity || maks <= LIMIT) return taklif.replaceChildren();
@@ -158,10 +166,11 @@ async function oyinSahifa(o) {
     const chegara = Math.min(LIMIT, maks);
     const eslangan = Number(localStorage.getItem('dy_oy_son')) || son;
     son = Math.max(5, Math.min(chegara, eslangan));
-    surgich.max = String(maks);
-    surgich.step = String(maks > 200 ? 5 : 1);
-    surgich.value = String(son);
+    surgich.max = '1000';
+    surgich.step = '1';
+    surgich.value = String(Math.round(foiz(son) * 10));
     sonRaqam.textContent = String(son);
+    surgich.setAttribute('aria-valuetext', son + ' ta savol');
     surgich.style.setProperty('--f', foiz(son) + '%');
     surgich.style.setProperty('--q', (LIMIT === Infinity ? 100 : foiz(chegara)) + '%');
     belgilar.replaceChildren(
@@ -189,16 +198,17 @@ async function oyinSahifa(o) {
     izoh.textContent = m?.val() ? '' : 'Mavzu tanlanmasa — butun fandan aralash savollar.';
   };
   surgich.addEventListener('input', () => {
-    let v = Number(surgich.value);
+    let v = sonDan(Number(surgich.value) / 10);
     qulfga = v > LIMIT;
     if (qulfga) {
       v = Math.min(LIMIT, maks);
-      surgich.value = String(v);
+      surgich.value = String(Math.round(foiz(v) * 10));
       navigator.vibrate?.([10, 30, 10]);
     } else navigator.vibrate?.(4);
     son = v;
     localStorage.setItem('dy_oy_son', String(son));
     sonRaqam.textContent = String(son);
+    surgich.setAttribute('aria-valuetext', son + ' ta savol');
     surgich.style.setProperty('--f', foiz(son) + '%');
     taklifChiz();
   });
