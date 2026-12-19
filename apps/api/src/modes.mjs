@@ -48,10 +48,10 @@ export async function usedToday(S, pk, tg) {
   return u;
 }
 // Bepul foydalanish: ruxsat bo'lsa — belgilaydi; bo'lmasa {err:'limit', offer?}
-export async function freeUse(S, w, m) {
+export async function freeUse(S, w, m, n) {
   const p = await premiumOf(S, w.gr, w.pk);
   if (p.on) return { ok: 1, prem: 1 };
-  if (KVOTA_REJIM.has(m)) return kvotaOl(S, w, m, DARS_N);
+  if (KVOTA_REJIM.has(m)) return kvotaOl(S, w, m, n || DARS_N);
   const k = fuKey(w.pk),
     u = (await S.get(k)) || {};
   if (u[m]) {
@@ -297,9 +297,12 @@ export const PUBLIC_MODES = {
     if (b.bank === 'sert') {
       // 26.11 (egasi 4-poll): «Milliy sertifikat» rejimida Blits — sertifikat banki (sert_savol, bir javobli), qoidasi fanlardagi bilan bir xil
       if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
-      const f = await freeUse(S, w, 'b');
+      const f = await freeUse(S, w, 'b', b.sprint ? SPRINT_N : BLITZ_N); // 19.12: sprint ham haqiqiy savol soni bilan
       if (f.err) return f;
-      const qs = await sertQs(S, rng('bzs' + w.pk + now()), b.sprint ? { n: SPRINT_N } : {});
+      const qs = (await sertQs(S, rng('bzs' + w.pk + now()), b.sprint ? { n: SPRINT_N } : {})).slice(
+        0,
+        f.n || SPRINT_N,
+      );
       if (qs.length < 5) return { err: 'kam' };
       ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
       return { ok: 1, sec: b.sprint ? SPRINT_SEC : blitzSec(qs), qs, sid: await bzSave(S, w.pk, qs) };
@@ -307,12 +310,12 @@ export const PUBLIC_MODES = {
     const nj = notJh(w);
     if (nj) return nj;
     if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
-    const f = await freeUse(S, w, 'b');
+    const f = await freeUse(S, w, 'b', b.sprint ? SPRINT_N : BLITZ_N); // 19.12: sprint ham haqiqiy savol soni bilan
     if (f.err) return f;
     const ts = await topicsOf(S, w.gr),
       pool = (await getQZ(S)).filter(q => !ts.length || ts.includes(q.t)),
       r = rng('bz' + w.pk + now());
-    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, b.sprint ? SPRINT_N : BLITZ_N);
+    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, Math.min(b.sprint ? SPRINT_N : BLITZ_N, f.n || SPRINT_N));
     await seenAdd(
       S,
       w.pk,
