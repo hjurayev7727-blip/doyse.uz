@@ -98,6 +98,8 @@ function temaQo() {
 
 export const initData = () => WA?.initData || '';
 /** t.me/<bot>?startapp=<param> bilan ochilganda — param (A+ bot kirishi uchun) */
+/** Har bir ochilishning belgisi: initData auth_date (bitta ochilishda qayta yuklansa ham o'zgarmaydi) */
+export const ochilishId = () => String(WA?.initDataUnsafe?.auth_date || new URLSearchParams(WA?.initData || '').get('auth_date') || '');
 export const startParam = () => WA?.initDataUnsafe?.start_param || new URLSearchParams(location.search).get('tgWebAppStartParam') || '';
 
 /** K3 (12.12, X9 o'rniga): Telegram «Orqaga» tugmasi ichki sahifalarda ko'rinadi va saytdagi strelka bilan bir xil ishlaydi.

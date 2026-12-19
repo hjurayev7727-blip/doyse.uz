@@ -48,9 +48,10 @@ export async function usedToday(S, pk, tg) {
   return u;
 }
 // Bepul foydalanish: ruxsat bo'lsa — belgilaydi; bo'lmasa {err:'limit', offer?}
-export async function freeUse(S, w, m) {
+export async function freeUse(S, w, m, n) {
   const p = await premiumOf(S, w.gr, w.pk);
   if (p.on) return { ok: 1, prem: 1 };
+  if (KVOTA_REJIM.has(m)) return kvotaOl(S, w, m, n || DARS_N);
   const k = fuKey(w.pk),
     u = (await S.get(k)) || {};
   if (u[m]) {
@@ -70,6 +71,28 @@ export async function freeUse(S, w, m) {
   u[m] = 1;
   await S.set(k, u);
   return { ok: 1 };
+}
+// 19.12 (Sultan, karta «Kuniga 20 savol + kunlik test»): bepul tarifda mashq rejimlari (blits, diagnostika, aqlli,
+// mavzu, qonun…) uchun BITTA umumiy kunlik kvota — 20 savol. Har rejim kuniga 1 marta qoidasi o'rniga.
+// Kunlik test (dt.get) kvotaga kirmaydi. Hisob: kv fq_<kun>_<pk> = ishlatilgan savollar soni.
+export const BEPUL_SAVOL = 20;
+const KVOTA_REJIM = new Set(['b', 'd', 's', 'm', 't', 'q']);
+const fqKey = pk => 'fq_' + dayTK() + '_' + pk;
+export async function kvotaQoldi(S, pk) {
+  return Math.max(0, BEPUL_SAVOL - (Number(await S.get(fqKey(pk))) || 0));
+}
+export async function kvotaOl(S, w, m, n) {
+  const p = await premiumOf(S, w.gr, w.pk);
+  if (p.on) return { ok: 1, prem: 1 };
+  const k = fqKey(w.pk),
+    used = Number(await S.get(k)) || 0;
+  if (used >= BEPUL_SAVOL) {
+    ev(S, w, 'limit.reached', { limit_type: 'savol', mode: m, limit: BEPUL_SAVOL });
+    return { err: 'limit', max: BEPUL_SAVOL, offer: await limitOffer(S, w.pk) };
+  }
+  const ol = Math.min(Math.max(1, Number(n) || DARS_N), BEPUL_SAVOL - used);
+  await S.set(k, used + ol);
+  return { ok: 1, n: ol, qoldi: BEPUL_SAVOL - used - ol };
 }
 // Birinchi marta limitga yetganda — bir martalik 24 soat −20% (avvalgi arzonroq taklif bo'lsa — tegilmaydi)
 export async function limitOffer(S, pk) {
@@ -217,6 +240,19 @@ async function sertDiag(S, w, b) {
 }
 
 export const PUBLIC_MODES = {
+  // 19.12: brauzerda yuklanadigan mashqlar (mavzu, qonun) uchun bepul kvota — boshlashdan oldin
+  async 'kvota.ol'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    if (!rateOk('kv:' + w.pk, 30)) return { err: 'slow' };
+    return kvotaOl(S, w, 'q', b.n);
+  },
+  async 'kvota.holat'(S, b) {
+    const w = await whoAuth(S, b);
+    if (!w) return { err: 'auth' };
+    if ((await premiumOf(S, w.gr, w.pk)).on) return { ok: 1, prem: 1 };
+    return { ok: 1, qoldi: await kvotaQoldi(S, w.pk), max: BEPUL_SAVOL };
+  },
   async 'mode.home'(S, b) {
     const w = await whoAuth(S, b);
     if (!w) return { err: 'auth' };
@@ -261,9 +297,12 @@ export const PUBLIC_MODES = {
     if (b.bank === 'sert') {
       // 26.11 (egasi 4-poll): «Milliy sertifikat» rejimida Blits — sertifikat banki (sert_savol, bir javobli), qoidasi fanlardagi bilan bir xil
       if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
-      const f = await freeUse(S, w, 'b');
+      const f = await freeUse(S, w, 'b', b.sprint ? SPRINT_N : BLITZ_N); // 19.12: sprint ham haqiqiy savol soni bilan
       if (f.err) return f;
-      const qs = await sertQs(S, rng('bzs' + w.pk + now()), b.sprint ? { n: SPRINT_N } : {});
+      const qs = (await sertQs(S, rng('bzs' + w.pk + now()), b.sprint ? { n: SPRINT_N } : {})).slice(
+        0,
+        f.n || SPRINT_N,
+      );
       if (qs.length < 5) return { err: 'kam' };
       ev(S, w, 'practice.started', { mode: 'blits', subject: 'sert' });
       return { ok: 1, sec: b.sprint ? SPRINT_SEC : blitzSec(qs), qs, sid: await bzSave(S, w.pk, qs) };
@@ -271,12 +310,12 @@ export const PUBLIC_MODES = {
     const nj = notJh(w);
     if (nj) return nj;
     if (!rateOk('bz:' + w.pk, 6)) return { err: 'slow' };
-    const f = await freeUse(S, w, 'b');
+    const f = await freeUse(S, w, 'b', b.sprint ? SPRINT_N : BLITZ_N); // 19.12: sprint ham haqiqiy savol soni bilan
     if (f.err) return f;
     const ts = await topicsOf(S, w.gr),
       pool = (await getQZ(S)).filter(q => !ts.length || ts.includes(q.t)),
       r = rng('bz' + w.pk + now());
-    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, b.sprint ? SPRINT_N : BLITZ_N);
+    const qs = (await seenOrder(S, w.pk, pool, r)).slice(0, Math.min(b.sprint ? SPRINT_N : BLITZ_N, f.n || SPRINT_N));
     await seenAdd(
       S,
       w.pk,

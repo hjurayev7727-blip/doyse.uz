@@ -17,6 +17,16 @@ import { obGet } from './onboard.mjs';
 import { fioClean, fioDone, fioSet, fioUsed, nameOfTg } from './fio.mjs';
 import { aplusAdopt } from './apbor.mjs';
 import { stokGet } from './stok.mjs';
+import { ev, track } from './ph.mjs';
+// 19.12: saytdan qabul qilinadigan analitika hodisalari (web.ev)
+const WEB_EV = new Set([
+  'paywall.viewed',
+  'paywall.plan',
+  'checkout.click',
+  'pricing.viewed',
+  'trial.click',
+  'lock.click',
+]);
 import { APLUS_ACTIONS, APLUS_FORWARD_KEYS, APLUS_RO_OK } from '@doyse/api/actions';
 
 const MIN = 60e3,
@@ -460,6 +470,27 @@ export const PUBLIC_SAYT = {
     const ts = now();
     await S.set('pref_' + s.tg, { v: yangi, ts });
     return { ok: 1, ts };
+  },
+  // 19.12 (Sultan «tuzat hammasini», sotuv tahlili): yangi saytda analitika yo'q edi — to'lov voronkasi ko'rinmasdi.
+  // Faqat ro'yxatdagi hodisalar; kirganlar — tg_hash, mehmonlar — tasodifiy aid (shaxsiy ma'lumot yuborilmaydi).
+  async 'web.ev'(S, b) {
+    const e = String(b?.e || '');
+    if (!WEB_EV.has(e)) return { err: 'e' };
+    const pr = {};
+    for (const [k, x] of Object.entries(b?.p && typeof b.p === 'object' ? b.p : {}).slice(0, 8))
+      if (/^[a-z_]{1,20}$/.test(k) && (typeof x === 'number' || (typeof x === 'string' && x.length <= 60))) pr[k] = x;
+    pr.surface = 'sayt';
+    const s = b?.token ? await who(S, b.token) : null;
+    if (s?.tg) {
+      if (!(await rl(S, 'we:' + s.tg, 120, 3600))) return { ok: 1 };
+      ev(S, { tg: s.tg }, e, pr);
+      return { ok: 1 };
+    }
+    const aid = String(b?.aid || '');
+    if (!/^[a-z0-9]{8,24}$/.test(aid)) return { ok: 1 };
+    if (b?._ip && !(await rl(S, 'we:' + b._ip, 300, 3600))) return { ok: 1 };
+    if (!S.dev) track(S.env, S.ctx, 'g_' + aid, e, { ...pr, mehmon: 1 });
+    return { ok: 1 };
   },
   // Q7 (12.12): «Ism Familiya»ni bir marta so'rash — tasdiqlangan ism hamma joyga (fan profillari, tg_user, to'lovlar)
   async 'web.fio'(S, b) {

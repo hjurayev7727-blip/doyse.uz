@@ -21,7 +21,7 @@ import { h, mount } from './core/dom.js';
 import { yol, boshla, bor, qulfUlash } from './core/router.js';
 import { qulfTutqich } from './ui/tolov-oyna.js'; // 18.12: qulf bosilsa — pastdan to'lov oynasi
 import { S, kuzat, jimKuzat, yuklash, tayyorKut } from './core/sessiya.js';
-import { tgBoshlash, orqagaTugma, startParam } from './core/tg.js';
+import { tgBoshlash, orqagaTugma, startParam, ochilishId } from './core/tg.js';
 import { QISQA, startYoli, ulashYoli } from './core/havola.js';
 import { ulashish } from './ui/ulashish.js';
 import { ota, zanjir, nomEsla } from './core/orqaga.js';
@@ -272,12 +272,16 @@ async function chiz(r) {
 }
 
 /** t.me/doyse_uz_bot?startapp=<sahifa> — mos sahifa. Bir marta: ilova yangilanganda foydalanuvchi turgan joyida qoladi. */
+// 19.12 (Sultan: chempionat e'lonini bosganda «Kod bilan kirish» ochildi): Telegram ilovani avvalgi sahifasida
+// (masalan /kod) qayta ochsa ham havoladagi sahifa ochilsin. Belgi = start param + ochilish vaqti (auth_date):
+// yangi havola bosilganda — yangi belgi, shu ochilishda sahifa yangilansa — o'sha belgi (foydalanuvchi turgan joyida qoladi).
 function startOch() {
   const sp = startParam();
-  const y = location.pathname === '/' && startYoli(sp);
-  if (!y || sessionStorage.getItem('dy_start') === sp) return;
-  sessionStorage.setItem('dy_start', sp);
-  history.replaceState(null, '', y);
+  const y = startYoli(sp);
+  const belgi = sp + '|' + ochilishId();
+  if (!y || sessionStorage.getItem('dy_start') === belgi) return;
+  sessionStorage.setItem('dy_start', belgi);
+  if (location.pathname + location.search !== y) history.replaceState(null, '', y);
 }
 
 async function ishga() {
