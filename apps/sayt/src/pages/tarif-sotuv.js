@@ -8,6 +8,7 @@ import { statistika } from '../core/malumot.js';
 import { xabarnoma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { tolovBlok, YO_NOM } from '../ui/tolov-oyna.js';
+import { hodisa } from '../core/hodisa.js';
 
 export default async function tarifSotuv() {
   const qs = new URLSearchParams(location.search);
@@ -23,6 +24,7 @@ export default async function tarifSotuv() {
   const sinovOl = async e => {
     const btn = e.currentTarget;
     btn.disabled = true;
+    hodisa('trial.click');
     const r = await api('sub.trial', { stok: S.stok });
     if (r.ok) {
       xabarnoma('VIP ' + (s.p?.trial || 3) + ' kunga ochildi', 'ok');

@@ -256,6 +256,8 @@ const POST = {
   ...((globalThis.ISMLAR = ['Jasur T.', 'Malika R.', 'Sardor', 'Bekzod', 'Dilnoza A.', 'Aziz', 'Madina', 'Shahzod', 'Nilufar', 'Otabek', 'Kamola', 'Javohir', 'Sevara', 'Bobur', 'Zarina', 'Umid', 'Feruza', 'Doniyor', 'Laylo', 'Ulug‘bek']), {}),
   'web.live.new': b => ({ ok: 1, code: b.chain ? '222222' : '482913' }),
   'web.live.soni': () => ({ ok: 1, n: Number(process.env.SOXTA_DARSDA ?? 32) }),
+  'kvota.ol': (b) => ({ ok: 1, n: Number(b?.n) || 10, qoldi: 10 }),
+  'web.ev': () => ({ ok: 1 }),
   'live.join': () => ({ ok: 1, pid: 'p' + Math.random().toString(36).slice(2, 8), title: 'Zaruriy mudofaa' }),
   'live.state': b => {
     if (b.code === '000000') { globalThis.LB ||= Date.now(); const k = Math.min(ISMLAR.length, Math.floor((Date.now() - LB) / 700)); return { ok: 1, title: 'Zaruriy mudofaa', ph: 'lobby', i: 0, n: 10, board: ISMLAR.slice(0, k).map(n => ({ n, s: 0, ok: 0, no: 0 })) }; }

@@ -75,6 +75,8 @@ const T = {
     chatNo: '⛔ Buni faqat o‘qituvchi qila oladi.',
     trial1d:
       '⏳ <b>{n}, Premium sinovingiz ertaga tugaydi.</b>\n\nHozircha cheksiz mashq, xatolar jildi va shaxsiy tahlil ochiq. Davom ettirish uchun — Premium ({d} kun): {pt}.\n\n<b>Premium’da:</b>\n• cheksiz mashq — barcha fanlar va mavzular\n• xatolar jildi — xato savol 1, 3 va 7 kundan keyin qaytadi\n• shaxsiy tahlil — qaysi mavzu bo‘sh\n• imtihon rejimi va sertifikat',
+    oldOffer:
+      '🎁 <b>{n}, sizga bir martalik taklif.</b>\n\n24 soat ichida Premium birinchi oy <b>{p} so‘m</b> (odatda {f} so‘m).{proof}\n\n<b>Premium’da:</b>\n• cheksiz mashq — barcha fanlar va mavzular\n• xatolar jildi va shaxsiy tahlil\n• imtihon rejimi va sertifikat',
     trialEnd:
       '🔒 <b>{n}, 3 kunlik sinov tugadi.</b>\n\n24 soat ichida birinchi oy <b>{p} so‘m</b> (odatda {f} so‘m).{proof}\n\n<b>Premium’da:</b>\n• cheksiz mashq — barcha fanlar va mavzular\n• xatolar jildi — xato savol 1, 3 va 7 kundan keyin qaytadi\n• shaxsiy tahlil — qaysi mavzu bo‘sh\n• imtihon rejimi va sertifikat',
     rosterPin:
@@ -201,6 +203,8 @@ const T = {
     chatNo: '⛔ Это может сделать только преподаватель.',
     trial1d:
       '⏳ <b>{n}, ваш пробный Premium заканчивается завтра.</b>\n\nПока открыты безлимитная практика, папка ошибок и личный анализ. Чтобы продолжить — Premium ({d} дн.): {pt}.\n\n<b>В Premium:</b>\n• безлимитная практика — все предметы и темы\n• папка ошибок — вопрос с ошибкой вернётся через 1, 3 и 7 дней\n• личный анализ — какая тема слабая\n• режим экзамена и сертификат',
+    oldOffer:
+      '🎁 <b>{n}, разовое предложение для вас.</b>\n\nВ течение 24 часов первый месяц Premium — <b>{p} сум</b> (обычно {f} сум).{proof}\n\n<b>В Premium:</b>\n• безлимитная практика по всем предметам\n• папка ошибок и личный анализ\n• режим экзамена и сертификат',
     trialEnd:
       '🔒 <b>{n}, 3-дневный пробный период закончился.</b>\n\nВ течение 24 часов первый месяц — <b>{p} сум</b> (обычно {f} сум).{proof}\n\n<b>В Premium:</b>\n• безлимитная практика — все предметы и темы\n• папка ошибок — вопрос с ошибкой вернётся через 1, 3 и 7 дней\n• личный анализ — какая тема слабая\n• режим экзамена и сертификат',
     rosterPin:
@@ -323,6 +327,8 @@ const T = {
     chatNo: '⛔ Only the teacher can do this.',
     trial1d:
       '⏳ <b>{n}, your Premium trial ends tomorrow.</b>\n\nUnlimited practice, the mistakes folder and personal analysis are open until then. To keep them — Premium ({d} days): {pt}.\n\n<b>Premium includes:</b>\n• unlimited practice — all subjects and topics\n• mistakes folder — missed questions return after 1, 3 and 7 days\n• personal analysis — which topic is weak\n• exam mode and certificate',
+    oldOffer:
+      '🎁 <b>{n}, a one-time offer for you.</b>\n\nFor the next 24 hours your first Premium month is <b>{p} UZS</b> (usually {f} UZS).{proof}\n\n<b>Premium includes:</b>\n• unlimited practice in every subject\n• mistakes folder and personal analysis\n• exam mode and certificate',
     trialEnd:
       '🔒 <b>{n}, your 3-day trial has ended.</b>\n\nFor the next 24 hours your first month is <b>{p} UZS</b> (normally {f} UZS).{proof}\n\n<b>Premium includes:</b>\n• unlimited practice — all subjects and topics\n• mistakes folder — missed questions return after 1, 3 and 7 days\n• personal analysis — which topic is weak\n• exam mode and certificate',
     rosterPin:

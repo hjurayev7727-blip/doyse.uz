@@ -10,6 +10,7 @@ import { S, kirganmi, chiqish, kuzat } from '../core/sessiya.js';
 import { ikon } from './ikon.js';
 import { PANEL, TABLAR, faolmi } from './nav.js';
 import { uycha } from './uycha.js';
+import { tarifBelgi, tarifKod } from './tarif-belgi.js';
 import { ota, otaNomi, orqagaQayt } from '../core/orqaga.js';
 import { bor } from '../core/router.js';
 
@@ -229,7 +230,7 @@ export function foydalanuvchi() {
   );
   const tugma = h(
     'button.avatar.avatar--tugma',
-    { type: 'button', 'aria-label': 'Profil menyusi: ' + S.ism, 'aria-haspopup': 'menu', 'aria-expanded': 'false', title: S.ism, onclick: avatarAlmashtir, dataset: { fr: S.uy?.fr || '' } },
+    { type: 'button', 'aria-label': 'Profil menyusi: ' + S.ism, 'aria-haspopup': 'menu', 'aria-expanded': 'false', title: S.ism, onclick: avatarAlmashtir, dataset: { fr: S.uy?.fr || '', tarif: tarifKod() } },
     harflar(S.ism),
   );
   el.avatarTugma = tugma;
@@ -247,7 +248,7 @@ function avatarAlmashtir(e) {
       'a.ochma__bosh',
       { href: '/kabinet', role: 'menuitem' },
       h('span.avatar', { dataset: { fr: S.uy?.fr || '' } }, harflar(S.ism)),
-      h('span', h('strong', S.ism), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
+      h('span', h('strong', S.ism, tarifBelgi()), h('small', tarif + ' · ' + son(S.tanga) + ' coin')),
     ),
     // U6 (13.12): avatar menyusi — 6 band: Profil, Ustoz kabineti, Doyse coin, To'lovlar va tarif, Sozlamalar, Chiqish
     ...[
