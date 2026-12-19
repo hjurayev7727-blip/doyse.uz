@@ -34,7 +34,7 @@ const FISHKA = [
 ];
 
 /** Yangi telefon Bosh sahifasi. kirgan=false — mehmon uchun sotuv sahifasi. */
-export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
+export function boshTel({ kirgan, st, ish, kun, ichki }) {
   return h(
     'div.sahifa.ut',
     kirgan ? salom(kun) : mehmonHero(st, kun),
@@ -44,7 +44,6 @@ export function boshTel({ kirgan, st, ish, kun, shop, ichki }) {
     ichki?.takror,
     fishkalar(),
     oyinlar(),
-    tadbir(kirgan, kirgan && shop?.season && !shop.season.staff ? shop.season : null),
     !kirgan ? qandayIshlaydi() : null,
     // 17.12 03:28 (Sultan karta): do'stlar faolligi va ustoz kanali Chat → Lentada; bu yerda bitta qator
     // 18.12 (Sultan): «Lenta nomiga mos, joyida aylanib tursin» — kanal yangiliklari almashadi + doim «A'zo bo'l»
@@ -142,17 +141,6 @@ function oyinlar() {
 /** 17.12 karta: karusel tekis — chapdan boshlanadi, aylanmaydi, sahifa «o'ynamaydi» */
 function karusel3d(ul) {
   return ul;
-}
-
-/* ---------- 6. tadbir: faqat coin mavsum poygasi (18.12 Sultan: Yangi yil marafoni olib tashlandi) ---------- */
-function tadbir(kirgan, sez) {
-  if (!sez) return null;
-  const iz = sez.place ? `Siz ${sez.place}-o‘rinda · ${son(sez.mine)} coin` : 'Coin toping va sovg‘a yutib oling';
-  return h(
-    'div.ut-marafon',
-    h('a.ut-marafon__asos', { href: kirgan ? '/coin/sovgalar' : '/kirish' }, h('span.ut-poyga__ik', ikon('kubok', { o: 20 })), h('span.ut-marafon__m', h('strong', sez.name), h('small', iz))),
-    kirgan && h('a.ut-poyga__ok', { href: '/coin/sovgalar' }, 'Sovg‘alar'),
-  );
 }
 
 /* ---------- mehmon: sotuv hero, qanday ishlaydi, raqamlar ---------- */
