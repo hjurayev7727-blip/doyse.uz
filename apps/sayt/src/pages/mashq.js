@@ -71,7 +71,7 @@ export const REJIM = {
   xatolar: { nom: 'Xato kitobi', izoh: 'Adashgan savollaringiz 1, 3, 7 va 14 kundan keyin qaytadi.', start: () => ['xk.due', { n: 10 }] },
 };
 const XATO = {
-  limit: "Bugungi bepul urinish ishlatildi. Ertaga yoki Premium bilan cheksiz davom eting.",
+  limit: "Bugungi 20 ta bepul savol tugadi. Ertaga yana davom eting yoki Premium bilan cheksiz ishlang.",
   fan: "Bu rejim Jinoyat huquqi savollari bo'yicha. Faningiz mashqlari Fanlar bo'limida.",
   kam: "Savollar hali yetarli emas.",
   nosess: 'Sessiya topilmadi. Qaytadan boshlang.',
@@ -88,7 +88,15 @@ export default async function mashq({ p, query }) {
   const yol = p.rejim === 'qonun' ? [{ nom: 'Qonunlar', url: '/sertifikat/qonunlar' }] : sert(query) ? [{ nom: 'Sertifikat', url: '/sertifikat' }] : p.rejim === 'duel' ? YOL_DUEL : YOL;
   if (!kirganmi()) return { title: nom, node: h('div.sahifa', sarlavha({ yol, nom }), kirishKerak(nom)) };
   let r;
-  if (R.yukla) r = await R.yukla(query);
+  if (R.yukla) {
+    r = await R.yukla(query);
+    // 19.12 (Sultan): bepul tarifda kuniga 20 savol — brauzerda yuklanadigan mashqlar ham shu kvotadan
+    if (r.ok && r.qs?.length && !S.premium && !S.vip) {
+      const k = await api('kvota.ol', { stok: S.stok, n: r.qs.length });
+      if (k.err === 'limit') r = { err: 'limit' };
+      else if (k.ok && k.n) r.qs = r.qs.slice(0, k.n);
+    }
+  }
   else {
     const [a, body] = R.start(query);
     r = await api(a, { stok: S.stok, ...body });
