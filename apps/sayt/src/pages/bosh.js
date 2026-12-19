@@ -28,11 +28,10 @@ const R = id => `/rasm/oyin/${id}.webp`;
 
 export default async function bosh() {
   const kirgan = kirganmi();
-  const [st, sert, ish, shop] = await Promise.all([
+  const [st, sert, ish] = await Promise.all([
     statistika(),
     kirgan ? sertUy().catch(() => null) : null,
     kirgan ? bugungiIsh().catch(() => null) : null,
-    kirgan && S.stok ? api('y9.shop', { stok: S.stok }).catch(() => ({})) : null,
   ]);
   const kun = imtihongacha(st.exam);
   const fanSoni = (st.fans || []).length || 29;
@@ -109,7 +108,7 @@ export default async function bosh() {
     return {
       title: '',
       desc: "Huquq milliy sertifikatiga tayyorlov, 29 ta yuridik fan, kurslar, darslar va o'yinlar — Doyse.",
-      node: boshTel({ kirgan, st, ish, kun, shop, ichki: { takror: kirgan ? takrorJoy() : null, dostlar: kirgan ? faollikLenta() : null } }),
+      node: boshTel({ kirgan, st, ish, kun, ichki: { takror: kirgan ? takrorJoy() : null, dostlar: kirgan ? faollikLenta() : null } }),
     };
 
   return {
@@ -145,7 +144,6 @@ export default async function bosh() {
         kirgan && h('div.uy-kom-progress', progressKarta()),
         kitobMuqovalar(), // Q26
         lentaAylana({ ichkiUrl: kirgan ? '/chat?k=lenta' : 'https://t.me/huquq_juraev' }), // 18.12 (Sultan): aylanuvchi Lenta, telefon bilan bir xil
-        poygaBanner(shop?.season),
       ),
       // kirgan odamga avval kunlik ishi: raqam va narx sahifa oxirida; obunachiga narx ko'rsatilmaydi
       kirgan && raqamBlok(st),
@@ -318,18 +316,6 @@ function bugunKarta(ish, kun) {
       kun != null && h('a.bugun__st.shisha', { href: '/sertifikat' }, 'Imtihongacha', h('b', { 'data-sanoq': '' }, son(kun)), 'kun'),
       h('a.bugun__st.shisha', { href: '/kabinet/natijalar' }, ikon('olov', { o: 16 }), 'Seriya', h('b', son(S.seriya || 0)), 'kun'),
     ),
-  );
-}
-
-/** J11: mavsum poygasi — kichik banner, coin markazidagi Sovg'alarga olib boradi. */
-function poygaBanner(s) {
-  if (!s || s.staff) return null;
-  return h(
-    'a.poyga-banner',
-    { href: '/coin/sovgalar' },
-    h('span.poyga-banner__ik', ikon('kubok', { o: 22 })),
-    h('span.poyga-banner__mt', h('strong', s.name), h('span', s.place ? `Siz ${s.place}-o‘rinda · ${son(s.mine)} coin topdingiz` : 'Coin toping va sovg‘a yutib oling')),
-    h('span.poyga-banner__ok', 'Sovg‘alar', ikon('ong', { o: 16 })),
   );
 }
 

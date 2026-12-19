@@ -1,6 +1,6 @@
 // Doyse coin markazi (12.12, J6–J11, J14–J15, J22): yuqoridagi tangani bosganda — butun coin tizimi bitta joyda.
 // Hamyon (balans, Olish, Yuborish, Tarix, bepul topish) · Shop (bezaklar + sovg'alar + coin paketlari, bitta ro'yxat, narx bo'yicha) ·
-// Bozor (o'zaro sotish) · Auksion · Sovg'alar (mavsum poygasi va buyurtmalar) · Afsonalar.
+// Bozor (o'zaro sotish) · Auksion · Sovg'alar (buyurtmalar) · Afsonalar.
 // Manba — mavjud API: v33.home (bezaklar, egalik), y9.shop/y9.buy/y9.hist/y9.gift/y9.coin.buy, shop.buy/equip, bz.*, au.*, y9.ann, y8.pas, m6.fr.
 import '../styles/coin.css';
 import { h, mount, son, sana } from '../core/dom.js';
@@ -25,7 +25,7 @@ export const BOLIM = [
   { id: 'transport', nom: 'Transport', ikon: 'strelka', izoh: 'Poygadagi o‘z transportingiz' },
   { id: 'bozor', nom: 'Bozor', ikon: 'ulash', izoh: 'Bezaklarni o‘zaro sotish' },
   { id: 'auksion', nom: 'Auksion', ikon: 'soat', izoh: '24 soatlik lotlar, haftalik Doyse auksioni' },
-  { id: 'sovgalar', nom: 'Sovg‘alar', ikon: 'kubok', izoh: 'Mavsum poygasi va buyurtmalarim' },
+  { id: 'sovgalar', nom: 'Sovg‘alar', ikon: 'kubok', izoh: 'Buyurtmalarim' },
   { id: 'afsonalar', nom: 'Afsonalar', ikon: 'olov', izoh: 'Noyob bezak olganlar' },
 ];
 const RAR = { o: ['Oddiy', 'r-o'], n: ['Noyob', 'r-n'], e: ['Epik', 'r-e'], a: ['Afsonaviy', 'r-a'] };
@@ -87,7 +87,7 @@ export default async function coin({ p = {} }) {
   // hammasi ketma-ket bloklar. Eski /coin/<bo'lim> havolalari shu sahifani ochib, kerakli blokka aylantiradi.
   const hero = h(
     'section.coin-hero',
-    h('div.coin-hero__chap', h('span.coin-hero__tanga', tangaBelgi(56)), h('div', h('span.kichik', 'Balansingiz'), h('div.coin-hero__qator', balansEl, h('span', 'coin')), poygaQisqa(D.shop.season))),
+    h('div.coin-hero__chap', h('span.coin-hero__tanga', tangaBelgi(56)), h('div', h('span.kichik', 'Balansingiz'), h('div.coin-hero__qator', balansEl, h('span', 'coin')))),
     h(
       'nav.coin-hero__amallar',
       { 'aria-label': 'Coin amallari' },
@@ -131,11 +131,6 @@ export default async function coin({ p = {} }) {
 
 function sakra(id) {
   document.getElementById('c-' + (id || 'hamyon'))?.scrollIntoView({ block: 'start', behavior: 'smooth' });
-}
-
-function poygaQisqa(s) {
-  if (!s || s.staff) return null;
-  return h('a.coin-hero__poyga', { href: '/coin/sovgalar' }, ikon('kubok', { o: 16 }), s.place ? `${s.name}: ${s.place}-o‘rin · ${son(s.mine)} coin topdingiz` : `${s.name} — poygaga qo‘shiling`);
 }
 
 const UYUM = [1, 3, 6, 10];
@@ -560,22 +555,11 @@ const QISM = {
     );
   },
 
-  // Sovg'alar (J11): mavsum poygasi (bosh sovrin + mening o'rnim) va buyurtmalarim
+  // Sovg'alar (J11): buyurtmalarim. 19.12 (Sultan): mavsum poygasi va bosh sovrin tugadi — olib tashlandi
   async sovgalar(D) {
-    const s = D.shop.season;
-    const bosh_ = (D.shop.items || []).find(x => x.grand);
     const ST = { new: 'Kutilmoqda', done: 'Topshirildi', no: 'Rad etildi (coin qaytdi)' };
     return h(
       'div',
-      s
-        ? h(
-            'section.karta.poyga',
-            h('div.poyga__bosh', h('span.coin-ik', ikon('kubok', { o: 26 })), h('div', h('h2.h2', s.name), h('span.kichik', 'Tugaydi: ' + sana(s.until))), !s.staff && h('div.poyga__men', h('strong', s.place ? s.place + '-o‘rin' : '—'), h('span.kichik', son(s.mine) + ' coin topdingiz'))),
-            bosh_ && h('p.poyga__sovrin', ikon('yulduz', { o: 18 }), 'Bosh sovrin: ', h('strong', bosh_.n), bosh_.d ? ' — ' + bosh_.d : ''),
-            h('p.kichik', 'Mavsumda topilgan coin hisoblanadi (sarflangani ayirilmaydi). Ustoz va adminlar qatnashmaydi.'),
-            h('ol.poyga__top', ...(s.top || []).slice(0, 10).map((x, i) => h('li', { class: x.me ? 'men' : '' }, h('span.poyga__o', i + 1), h('span', x.name), h('strong', son(x.yb))))),
-          )
-        : bosh({ ikonka: 'kubok', nom: 'Mavsum hali boshlanmagan', matn: 'Yangi mavsum ochilganda shu yerda poyga va bosh sovrin chiqadi.' }),
       h(
         'section.blok',
         h('h3.h3', 'Buyurtmalarim'),
