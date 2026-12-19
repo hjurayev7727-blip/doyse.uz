@@ -170,6 +170,8 @@ async function mark(S, k) {
   return r.meta.changes > 0;
 }
 
+const OLD_DAYS = 120,
+  OLD_PER = 25;
 export async function growHourly(S, force = false, camp = false) {
   const env = S.env || {};
   if (!env.BOT_TOKEN || !env.OUTBOX) return { skip: 'bot' };
@@ -240,6 +242,35 @@ export async function growHourly(S, force = false, camp = false) {
     );
     stat.end++;
   }
+  // 2b) 19.12 (Sultan «tuzat hammasini»): bonusi 3 kundan ilgari tugagan, hech qachon taklif olmaganlarga — BIR MARTALIK 24 soatlik taklif.
+  // Belgi gn_old_ (qayta yuborilmaydi), soatiga ko'pi bilan OLD_PER kishi (bot va Payme yuklamasi bir tekis bo'lsin).
+  const { results: bo } = await S.db
+    .prepare(
+      `SELECT s.pk, u.tg, u.lang, u.name, u.gr, MAX(s.until) mu ${base} GROUP BY s.pk HAVING mu <= ?1 AND mu > ?2 ORDER BY mu DESC LIMIT 200`,
+    )
+    .bind(n - 3 * DAY, n - OLD_DAYS * DAY)
+    .all();
+  let oldK = 0;
+  for (const x of bo) {
+    if (oldK >= OLD_PER) break;
+    if (await freeGr(x.gr)) continue;
+    if ((await marked(S, 'gn_end_' + x.pk)) || (await marked(S, 'gn_old_' + x.pk))) continue;
+    if ((await premiumOf(S, x.gr, x.pk)).on) continue;
+    if (await S.db.prepare("SELECT 1 FROM pay WHERE pk = ? AND status = 'paid' AND amount > 0").bind(x.pk).first())
+      continue;
+    if (!(await capTake(S, x.tg, 'norm')) || !(await mark(S, 'gn_old_' + x.pk))) continue;
+    if (OFFER_PRICE < plan.price) await S.set('of_' + x.pk, { price: OFFER_PRICE, until: n + OFFER_MS, k: 'old' });
+    const p = Math.min(OFFER_PRICE, plan.price);
+    out.push(
+      msg(
+        x.tg,
+        t(x.lang, 'oldOffer', { n: first(x.name), p: fmtSum(p), f: fmtSum(plan.price), proof: proof(x.lang) }),
+        payKb(env, x.lang, p, plan),
+      ),
+    );
+    oldK++;
+  }
+  stat.old = oldK;
   // 2a) 9 900 taklifi 3 soat ichida tugaydi — bitta eslatma (Premium olmaganlarga)
   const { results: ox } = await S.db
     .prepare(`SELECT substr(k.k, 4) pk, k.v, u.tg, u.lang, u.name, u.gr FROM kv k JOIN tgu u ON u.pk = substr(k.k, 4) AND u.r = 's' AND u.st = 'ok' AND u.blocked = 0

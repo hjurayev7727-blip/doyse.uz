@@ -10,6 +10,7 @@ import { statistika } from '../core/malumot.js';
 import { tolovgaOt } from '../core/tolov.js';
 import { kirishUrl, xabarnoma } from './komponent.js';
 import { ikon } from './ikon.js';
+import { hodisa } from '../core/hodisa.js'; // 19.12: to'lov voronkasi (PostHog, server orqali)
 
 export const YO_NOM = { s: 'Milliy sertifikat', f: 'Fanlar' };
 // Joriy sahifadan yo'nalish: sertifikat bo'limi — 's', qolgani — 'f'
@@ -132,6 +133,7 @@ export async function tolovBlok({ yo = joriyYo(), tarif = 'premium', sahifa = fa
   }
   let band = false;
   async function ol() {
+    hodisa('checkout.click', { tarif: vip ? 'vip' : 'premium', muddat: k, yo: y, summa: narx(k), mehmon: kirganmi() ? 0 : 1 });
     if (!kirganmi()) return location.assign(kirishUrl(location.pathname + location.search));
     if (band) return;
     band = true;
@@ -143,6 +145,7 @@ export async function tolovBlok({ yo = joriyYo(), tarif = 'premium', sahifa = fa
     xabarnoma(r.err === 'slow' ? 'Biroz kutib, qayta urinib ko‘ring' : 'To‘lov ochilmadi, qayta urinib ko‘ring', 'xato');
   }
   chiz();
+  hodisa(sahifa ? 'pricing.viewed' : 'paywall.viewed', { tarif: vip ? 'vip' : 'premium', yo: y, joy: location.pathname.slice(0, 60) });
   return d;
 }
 

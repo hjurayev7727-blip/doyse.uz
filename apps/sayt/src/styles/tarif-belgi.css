@@ -1,0 +1,32 @@
+/* 19.12: ism yonidagi tarif belgisi — faqat brend ranglari */
+.tarif-belgi {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-inline-start: 6px;
+  padding: 2px 8px 2px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.tarif-belgi svg {
+  flex: none;
+}
+.tarif-belgi--premium {
+  background: #ffc800;
+  color: #0f172a;
+}
+.tarif-belgi--vip {
+  background: #0f172a;
+  color: #ffc800;
+}
+.avatar[data-tarif='premium'] {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #ffc800;
+}
+.avatar[data-tarif='vip'] {
+  box-shadow: 0 0 0 2px #ffc800, 0 0 0 4px #0f172a;
+}

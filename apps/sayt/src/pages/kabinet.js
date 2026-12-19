@@ -10,6 +10,7 @@ import { petOchiq } from '../ui/pet.js';
 import { tugilganOl, tugilganQoy, petStat, petIsm, petIsmQoy, bosqichOl, BOSQICH, kitobXp } from '../ui/pet-xislat.js';
 import { maskot } from '../ui/maskot.js';
 import { KIYIMLAR } from '../ui/pet.js';
+import { tarifBelgi, tarifKod } from '../ui/tarif-belgi.js';
 import { yozuv, yozuvQoy } from '../core/yozuv.js';
 import { KABINET, kabUrl } from '../ui/nav.js';
 import { kunlikMaqsad, MAQSADLAR, maqsadQoy } from '../core/maqsad.js';
@@ -53,8 +54,8 @@ async function karta() {
   const fr = S.uy?.fr || '';
   return h(
     'section.karta.talaba-karta',
-    h('span.avatar.avatar--katta', { 'data-fr': fr || null }, harflar(S.ism)),
-    h('div', h('strong.h2', S.ism), h('p.kichik', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul tarif', S.joriyFan ? ' · ' + (fanNom.get(S.joriyFan) || '') : '')),
+    h('span.avatar.avatar--katta', { 'data-fr': fr || null, 'data-tarif': tarifKod() || null }, harflar(S.ism)),
+    h('div', h('strong.h2', S.ism, tarifBelgi()), h('p.kichik', S.vip ? 'VIP' : S.premium ? 'Premium' : 'Bepul tarif', S.joriyFan ? ' · ' + (fanNom.get(S.joriyFan) || '') : '')),
     h(
       'ul.talaba-karta__son',
       // 19.12 (karta 4A): har karta o'z rangida (ts--*), raqamlar sanab chiqadi, to'g'ri javob — halqa (kompyuterda)
