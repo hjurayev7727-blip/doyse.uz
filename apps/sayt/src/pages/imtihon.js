@@ -24,6 +24,7 @@ const XATO = {
   closed: 'Chempionat yakunlangan. Natijalarni /chempionat sahifasida ko‘ring.',
   done: 'Siz bu chempionatda qatnashib bo‘lgansiz. Har kishiga bitta urinish.',
   id: 'Bu test topilmadi. Yangisini boshlang.',
+  ikki: 'Test boshqa oynada ochilgan. Bitta oynada ishlang.',
 };
 const xm = e => XATO[e] || xatoMatni(e);
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
@@ -48,7 +49,7 @@ export default async function imtihon({ p, query }) {
     const v = Number(query.get('v'));
     if (v >= 1 && v <= 40) body.variant = v; // 18.12: 40 ta qat'iy variant; v siz — tasodifiy variant
   }
-  else if (tur === 'chempionat') body.tur = 'chemp';
+  else if (tur === 'chempionat') return chempQoida(nom, body);
   else body.qonun = query.get('id') || '';
   const r = await api('sert.test', body);
   if (r.err || !r.savollar?.length)
@@ -61,6 +62,117 @@ export default async function imtihon({ p, query }) {
       ),
     };
   return { title: r.title, node: testEkran(r, tur) };
+}
+
+// 20.12 (Sultan): chempionat — avval qoidalar, «Boshlash» bosilgandagina urinish ochiladi. Chiqib qayta kirish yo'q.
+const QOIDA = [
+  '45 ta savol, rasmiy T-760 namunasi tartibida: 1–32 bir javobli (A–D), 33–35 bitta vaziyat bo‘yicha (A–F), 36–45 ochiq javob.',
+  'Vaqt — 90 daqiqa, 21:30 da test hamma uchun yopiladi.',
+  'Har kishiga bitta urinish. Testdan chiqsangiz, sahifani yopsangiz yoki yangilasangiz — test o‘sha paytdagi javoblaringiz bilan yakunlanadi, qayta kira olmaysiz.',
+  'Savollar bitta sahifada, pastga aylantirib (scroll) ishlaysiz. Javoblaringiz har belgilashda saqlanadi.',
+  'Yakunlashdan oldin javoblaringiz imtihondagi kabi javoblar varaqasida (titulda) ko‘rsatiladi — tekshirib, keyin topshirasiz.',
+  'Ochiq javoblarni qisqa yozing: son, so‘z yoki kasr (masalan, 1/3).',
+  'G‘oliblar: ko‘p to‘g‘ri javob, teng bo‘lsa — tezroq topshirgan. To‘g‘ri javoblar 21:32 dan keyin ochiladi.',
+];
+function chempQoida(nom, body) {
+  const ildiz = h('div.sahifa');
+  const xato = h('p.imt-ogoh', { hidden: true });
+  const bosh_ = tugma('Qoidalarga roziman, boshlash', {
+    keng: true,
+    onclick: async () => {
+      bosh_.disabled = true;
+      const r = await api('sert.test', { ...body, tur: 'chemp' });
+      if (r.err || !r.savollar?.length) {
+        bosh_.disabled = false;
+        xato.hidden = false;
+        xato.textContent =
+          r.err === 'chiqdi'
+            ? 'Siz testdan chiqib ketgansiz — qayta kirish mumkin emas. Test saqlangan javoblaringiz bilan yakunlandi' + (r.jami ? ': ' + r.togri + ' / ' + r.jami + ' to‘g‘ri.' : '.')
+            : xm(r.err || 'kam');
+        if (r.err === 'chiqdi' || r.err === 'done' || r.err === 'closed') bosh_.remove();
+        return;
+      }
+      document.title = r.title;
+      ildiz.replaceWith(testEkran(r, 'chempionat'));
+      scrollTo({ top: 0 });
+    },
+  });
+  mount(
+    ildiz,
+    sarlavha({ yol: [{ nom: 'Chempionat', url: '/chempionat' }], nom }),
+    h('section.karta.ch-qoida', h('h2.h3', 'Chempionat qoidalari'), h('ol.ch-qoida__r', QOIDA.map(q => h('li', q))), xato, bosh_),
+  );
+  return { title: nom, node: ildiz };
+}
+
+// 20.12 (Sultan): yakunlashdan oldin javoblar T-760 javoblar varaqasi (titul) ko'rinishida
+const TITUL_KATAK = 30; // ochiq javob: bitta to'liq qator
+const TITUL_W = 760; // varaqa qog'ozdagi kengligi; telefonda zoom bilan kichrayadi
+
+/** Milliy sertifikat javoblar varaqasi (T-760): tepada 1–35 doirachalar 7 ustun × 5 qator (ustun bo'ylab),
+ *  33–35 da A–F; pastda 36–45 har biri bitta to'liq katakcha qatori. onRaqam(i) — raqam bosilsa shu savolga. */
+export function titul(t, javob, onRaqam, kalit) {
+  const raqam = i =>
+    onRaqam ? h('button.tl-n', { type: 'button', 'aria-label': i + 1 + '-savolga o‘tish', onclick: () => onRaqam(i) }, String(i + 1)) : h('span.tl-n', String(i + 1));
+  const doiralar = [],
+    ochiq = [];
+  t.savollar.forEach((s, i) => {
+    const a = javob[i];
+    if (!s.o) {
+      const matn = String(a ?? '').trim().toUpperCase().slice(0, 60);
+      const L = Math.max(TITUL_KATAK, matn.length);
+      const x = kalit?.get(i);
+      ochiq.push(
+        h(
+          'div.tl-q.tl-q--o',
+          { class: x ? (x.ok ? 'tl-q--t' : 'tl-q--x') : '' },
+          raqam(i),
+          h('span.tl-kataklar', Array.from({ length: L }, (_, k) => h('span.tl-k', matn[k] && matn[k] !== ' ' ? matn[k] : ''))),
+          x ? h('span.tl-belgi', { title: x.ok ? 'To‘g‘ri' : 'To‘g‘ri javob: ' + (x.javob || '') }, x.ok ? '✓' : '✗') : null,
+        ),
+      );
+      if (x && !x.ok && x.javob) ochiq.push(h('div.tl-kalit', 'To‘g‘ri javob: ', h('b', String(x.javob))));
+      return;
+    }
+    const harf = s.tur === 'y2' || s.o.length > 4 ? 'ABCDEF' : 'ABCD',
+      tan = Number.isInteger(a) ? a : -1;
+    const x = kalit?.get(i),
+      c = x && Number.isInteger(x.c) ? x.c : -1;
+    doiralar.push(
+      h(
+        'div.tl-q',
+        { class: tan < 0 ? 'tl-q--bosh' : '' },
+        raqam(i),
+        ...[...harf].map((y, k) => h('span.tl-d', { class: [tan === k ? 'tl-d--b' : '', tan === k && x && !x.ok ? 'tl-d--x' : '', c === k ? 'tl-d--t' : ''].join(' ').trim() }, y)),
+      ),
+    );
+  });
+  const kun = new Date().toLocaleDateString('uz', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  const varaqa = h(
+    'div.tl',
+    h(
+      'header.tl-bosh',
+      h('div.tl-bosh__nom', h('strong', 'MILLIY SERTIFIKAT · HUQUQ'), h('span', 'JAVOBLAR VARAQASI')),
+      h(
+        'div.tl-maydon',
+        h('div.tl-maydon--keng', h('small', 'F.I.Sh.'), h('b', S.ism || '—')),
+        h('div', h('small', 'ID'), h('b', String(t.id || '').replace(/[^0-9a-z]/gi, '').slice(0, 8).toUpperCase() || '—')),
+        h('div', h('small', 'Variant'), h('b', t.variant || 'CH-' + String(new Date().getDate()).padStart(2, '0') + '.' + String(new Date().getMonth() + 1).padStart(2, '0'))),
+        h('div', h('small', 'Sana'), h('b', kun)),
+        h('div', h('small', 'Namuna'), h('b', 'T-760')),
+      ),
+    ),
+    h('section.tl-bolim', h('h3', '1–35 · javobingizni bo‘yang'), h('div.tl-panjara', doiralar)),
+    h('section.tl-bolim', h('h3', '36–45 · javobni yozing (har katakka bitta belgi)'), h('div.tl-ochiq', ochiq)),
+  );
+  const qobiq = h('div.tl-qobiq', varaqa);
+  // telefonda butun varaqa kenglikka sig'adi (qog'ozdagidek 7 ustun saqlanadi)
+  const moslash = () => {
+    const w = qobiq.clientWidth;
+    if (w) varaqa.style.zoom = String(Math.min(1, w / TITUL_W));
+  };
+  new ResizeObserver(moslash).observe(qobiq);
+  return qobiq;
 }
 
 // Fan imtihoni (sim.start / sim.finish, haftasiga 1 bepul): savollar bir xil ekranda, natija baho (2–5) va sertifikat bilan.
@@ -128,6 +240,22 @@ export function testEkran(t, tur) {
     }
   }, 1000);
 
+  // 20.12: chempionat — javoblar serverga saqlanadi (chiqib ketsa shu bilan yakunlanadi)
+  const chemp = tur === 'chempionat';
+  const Aol = () => javob.map((a, i) => (t.savollar[i].o ? (Number.isInteger(a) ? a : null) : a == null ? null : String(a)));
+  let saqT = null;
+  const saqlaChemp = (darhol = false) => {
+    if (!chemp || yuborildi) return;
+    clearTimeout(saqT);
+    const yoz = () => api('sert.saqla', { token: S.token, id: t.id, javoblar: Aol() });
+    if (darhol) {
+      try {
+        fetch('/api', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ a: 'sert.saqla', token: S.token, id: t.id, javoblar: Aol() }), credentials: 'same-origin' });
+      } catch {}
+    } else saqT = setTimeout(yoz, 700);
+  };
+  if (chemp) addEventListener('pagehide', () => saqlaChemp(true), { once: true });
+
   const javobBormi = i => {
     const a = javob[i];
     return a != null && a !== -1 && String(a).trim() !== '';
@@ -172,6 +300,7 @@ export function testEkran(t, tur) {
               onclick: () => {
                 javob[i] = javob[i] === k && !t.saqla ? null : k;
                 t.saqla?.(i, k);
+                saqlaChemp();
                 tebranish();
                 savolChiz(sec, s, i);
                 holat();
@@ -188,6 +317,7 @@ export function testEkran(t, tur) {
       ta.addEventListener('input', () => {
         javob[i] = ta.value;
         holat();
+        saqlaChemp();
       });
       javobQism = ta;
     }
@@ -214,8 +344,28 @@ export function testEkran(t, tur) {
   }
 
   const tasdiq = h('dialog.imt-tasdiq', { 'aria-label': 'Testni yakunlash' });
+  tasdiq.addEventListener('close', () => tasdiq.classList.remove('imt-tasdiq--titul'));
+  // 20.12 (Sultan): javoblar varaqasi — tepadagi «Varaqa» tugmasi (istalgan payt) va Yakunlashdan oldin
+  function varaqaKor(yakun) {
+    const qolgan = N - javob.filter((_, i) => javobBormi(i)).length;
+    mount(
+      tasdiq,
+      h('h2.h3', yakun ? 'Javoblar varaqangizni tekshiring' : 'Javoblar varaqasi'),
+      h('p', qolgan ? qolgan + ' ta savol belgilanmagan' + (yakun ? ' — ular xato hisoblanadi.' : '. Raqamni bossangiz, shu savolga o‘tasiz.') : 'Barcha savollar belgilangan.'),
+      titul(t, javob, i => (tasdiq.close(), ot(i))),
+      h(
+        'div.imt-tasdiq__amal',
+        yakun
+          ? [tugma('Tuzatish', { tur: 'oq', onclick: () => tasdiq.close() }), tugma('Topshirish', { onclick: () => (tasdiq.close(), yubor(false)) })]
+          : tugma('Testga qaytish', { onclick: () => tasdiq.close() }),
+      ),
+    );
+    tasdiq.classList.add('imt-tasdiq--titul');
+    tasdiq.showModal();
+  }
   function yakunlashSora() {
     const qolgan = N - javob.filter((_, i) => javobBormi(i)).length;
+    if (chemp) return varaqaKor(true);
     mount(
       tasdiq,
       h('h2.h3', 'Testni yakunlaysizmi?'),
@@ -229,10 +379,11 @@ export function testEkran(t, tur) {
     mount(
       tasdiq,
       h('h2.h3', 'Testdan chiqasizmi?'),
-      h('p', t.saqla ? 'Javoblaringiz saqlangan, keyin davom ettirasiz.' : 'Javoblaringiz saqlanmaydi va natija hisoblanmaydi.'),
+      h('p', chemp ? 'Chiqsangiz, test hozirgi javoblaringiz bilan yakunlanadi va qayta kira olmaysiz.' : t.saqla ? 'Javoblaringiz saqlangan, keyin davom ettirasiz.' : 'Javoblaringiz saqlanmaydi va natija hisoblanmaydi.'),
       h(
         'div.imt-tasdiq__amal',
-        tugma('Chiqish', {
+        chemp && tugma('Chiqish va topshirish', { tur: 'kulrang', onclick: () => (tasdiq.close(), yubor(false)) }),
+        !chemp && tugma('Chiqish', {
           tur: 'kulrang',
           onclick: () => {
             tasdiq.close();
@@ -271,6 +422,15 @@ export function testEkran(t, tur) {
     document.documentElement.classList.remove('toliq-ekran');
     mount(ildiz, t.natija ? t.natija(r) : natijaEkran(t, A, r, tur));
     scrollTo({ top: 0 });
+    // 20.12: chempionatda tahlil (to'g'ri javoblar) chempionat yopilgach beriladi — sahifa ochiq tursa, o'zi yangilanadi
+    if (r.yopiq && !t.natija) {
+      const kut = Math.max(5e3, r.yopiq - Date.now() + 15e3);
+      if (kut < 3 * 3600e3)
+        setTimeout(async () => {
+          const r2 = await api('sert.finish', { token: S.token, id: t.id, javoblar: A });
+          if (!r2.err && r2.res && ildiz.isConnected) mount(ildiz, natijaEkran(t, A, r2, tur));
+        }, kut);
+    }
   }
 
   const panel = h(
@@ -284,6 +444,7 @@ export function testEkran(t, tur) {
       tugma('Yakunlash', { kichik: true, onclick: yakunlashSora }),
     ),
     kataklar,
+    chemp ? h('button.ix-varaqa', { type: 'button', onclick: () => varaqaKor(false) }, 'Javoblar varaqasi (T-760)') : null,
   );
   mount(ildiz, panel, h('main.ix-tana', ...bolim, h('div.ix-oxir', tugma('Testni yakunlash', { keng: true, onclick: yakunlashSora }), muallif({ tuzgan: DOYSE_MUALLIF }))), tasdiq);
   t.tugat = () => yubor(true);
@@ -316,7 +477,7 @@ function natijaEkran(t, A, r, tur) {
   const zaif = h('div');
   const zaifChiz = nomi => mount(zaif, zaifGrafik(guruhla((r.res || []).map(x => ({ ok: x.ok, nom: nomi.get(x.qo) || String(x.s || '').split(/[,;]|\s+\d/)[0].trim() })))));
   if ((r.res || []).some(x => x.qo)) sertUy().then(u => zaifChiz(new Map((u?.qonunlar || []).map(q => [q.id, q.nom]))));
-  else zaifChiz(new Map());
+  else if (!r.yopiq) zaifChiz(new Map());
   const qayta = tur === 'qonun' ? '/imtihon/qonun' + location.search : tur === 'sinov' ? '/imtihon/sinov' + location.search : null;
   const fan = tur === 'fan';
   return h(
@@ -337,7 +498,12 @@ function natijaEkran(t, A, r, tur) {
       ),
     ),
     zaif,
-    h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
+    tur === 'chempionat' && !r.yopiq && r.res?.length
+      ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Javoblar varaqangiz'), h('p.imt-tl-izoh', 'Yashil halqa — to‘g‘ri javob, qizil — xato belgilagan javobingiz.'), titul(t, A, null, new Map(r.res.map(x => [x.i, x]))))
+      : null,
+    r.yopiq
+      ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Savollar tahlili'), h('p', 'Natijangiz saqlandi. To‘g‘ri javoblar va tahlil chempionat yakunlangach, ' + new Date(r.yopiq).toLocaleTimeString('uz', { hour: '2-digit', minute: '2-digit' }) + ' dan keyin ochiladi — bu sahifani yopmasangiz, shu yerda o‘zi chiqadi. Boshqalar hali yechayotgani uchun javoblar oldinroq ko‘rsatilmaydi.'))
+      : h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
     muallif({ tuzgan: DOYSE_MUALLIF }),
   );
 }

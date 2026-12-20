@@ -2097,3 +2097,204 @@ i.imt-n {
 .iv-bosh__amal > :only-child {
   grid-column: 1 / -1;
 }
+
+/* 20.12 (Sultan): chempionat — qoidalar va T-760 javoblar varaqasi (titul) */
+.ch-qoida__r {
+  margin: var(--s3) 0 var(--s4);
+  padding-left: 1.3em;
+  display: grid;
+  gap: var(--s2);
+  line-height: 1.5;
+}
+.imt-tasdiq--titul {
+  width: min(808px, calc(100vw - 16px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: var(--s4);
+}
+/* Javoblar varaqasi: rasmiy blankdek pushti-qizil chiziqlar, bo'yalgani to'q */
+.tl-qobiq {
+  width: 100%;
+  margin-bottom: var(--s4);
+}
+.tl {
+  --tl: #d23c6a;
+  --tl-och: #fde8ef;
+  --tl-siyoh: #1d2333;
+  width: 760px;
+  box-sizing: border-box;
+  border: 2px solid var(--tl);
+  border-radius: 6px;
+  background: #fffafb;
+  color: var(--tl);
+  padding: 14px 16px 16px;
+  font-variant-numeric: tabular-nums;
+}
+.tl-bosh {
+  border-bottom: 2px solid var(--tl);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+.tl-bosh__nom {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+.tl-maydon {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1fr 1fr;
+  gap: 6px;
+  margin-top: 8px;
+}
+.tl-maydon > div {
+  border: 1px solid var(--tl);
+  background: #fff;
+  border-radius: 3px;
+  padding: 3px 6px;
+  display: grid;
+  min-width: 0;
+}
+.tl-maydon small {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.tl-maydon b {
+  font-size: 13px;
+  color: var(--tl-siyoh);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tl-bolim h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 8px 0 6px;
+  color: var(--tl);
+}
+/* 1–35: 7 ustun × 5 qator, raqamlar ustun bo'ylab pastga (1–5, 6–10, …) */
+.tl-panjara {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(5, auto);
+  grid-template-columns: repeat(7, auto);
+  justify-content: space-between;
+  gap: 5px 6px;
+  background: var(--tl-och);
+  border: 1px solid var(--tl);
+  border-radius: 4px;
+  padding: 8px 6px;
+}
+.tl-q {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.tl-n {
+  min-width: 18px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: right;
+  margin-right: 2px;
+  color: var(--tl);
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button.tl-n {
+  cursor: pointer;
+}
+.tl-d {
+  width: 15px;
+  height: 15px;
+  border: 1.2px solid var(--tl);
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 8px;
+  font-weight: 700;
+}
+.tl-d--b {
+  background: var(--tl-siyoh);
+  border-color: var(--tl-siyoh);
+  color: var(--tl-siyoh);
+}
+/* 36–45: har savolga bitta to'liq qator */
+.tl-ochiq {
+  display: grid;
+  gap: 4px;
+  background: var(--tl-och);
+  border: 1px solid var(--tl);
+  border-radius: 4px;
+  padding: 8px 6px;
+}
+.tl-q--o .tl-n {
+  min-width: 22px;
+}
+.tl-kataklar {
+  display: flex;
+  flex: 1;
+}
+.tl-k {
+  flex: 1;
+  height: 24px;
+  border: 1px solid var(--tl);
+  background: #fff;
+  margin-left: -1px;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--tl-siyoh);
+  font-family: ui-monospace, monospace;
+}
+/* natijada: to'g'ri javob yashil halqa, xato belgilangani qizil */
+.tl-d--t {
+  box-shadow: 0 0 0 2.5px #16a34a;
+}
+.tl-d--x {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #dc2626;
+}
+.tl-belgi {
+  width: 20px;
+  text-align: center;
+  font-weight: 800;
+  color: #16a34a;
+}
+.tl-q--x .tl-belgi {
+  color: #dc2626;
+}
+.tl-kalit {
+  margin: -2px 0 2px 26px;
+  font-size: 11px;
+  color: #16a34a;
+}
+.tl-kalit b {
+  color: var(--tl-siyoh);
+}
+.imt-tl-izoh {
+  margin: 0 0 var(--s3);
+  color: var(--matn-2, #5b6782);
+}
+.ix-varaqa {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px 10px;
+  border: 1.5px solid #d23c6a;
+  border-radius: 10px;
+  background: #fde8ef;
+  color: #b02a55;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}

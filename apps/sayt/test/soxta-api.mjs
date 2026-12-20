@@ -190,17 +190,21 @@ const POST = {
   'sert.set': () => ({ ok: 1, title: 'Konstitutsiya', q: MQ(8).map(x => ({ q: x.q, o: x.o, c: 0, e: x.e, s: x.s })), p: [['Prezident', 'Davlat rahbari'], ['Senat', 'Yuqori palata'], ['Oliy Majlis', 'Parlament']], t: [], w: [] }),
   'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, rasmiy: { y1: 32, y2: 3, o: 10, vaqt: 5400, variant: 40 }, variantlar: { 1: 67, 2: 80, 3: 44 }, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 2, lex: 'https://lex.uz/docs/6445145', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'bayroq', n: 2, nom: 'Davlat bayrog‘i to‘g‘risida', bolim: 2, soni: { y1: 20, y2: 5, o: 10 }, best: null }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 3, lex: 'https://lex.uz/docs/111453', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'sert.test': b => {
-    const n = b.tur === 'rasmiy' ? 45 : 18;
+    const n = b.tur === 'rasmiy' || b.tur === 'chemp' ? 45 : 18;
     const sv = Array.from({ length: n }, (_, i) => {
-      const o = i % 9 === 8;
-      return { i, tur: o ? 'o' : i % 7 === 3 ? 'y2' : 'y1', q: o ? `${i + 1}. Konstitutsiyaning qaysi moddasi so'z erkinligini kafolatlaydi? (raqam bilan)` : `${i + 1}. O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, quyidagilardan qaysi biri Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi?`, o: o ? null : ["Konstitutsiyaga o'zgartish kiritish", 'Hukumatni tuzish', "Sudyalarni lavozimga tayinlash", 'Prokurorni saylash'] };
+      const t760 = n === 45,
+        o = t760 ? i >= 35 : i % 9 === 8,
+        y2 = t760 ? i >= 32 && i < 35 : i % 7 === 3;
+      if (y2 && t760) return { i, tur: 'y2', q: `${i + 1}. Vaziyat: Malika xususiy korxonaga ishga kirmoqchi. To'g'ri xulosani aniqlang.`, o: ['A javob', 'B javob', 'C javob', 'D javob', 'E javob', 'F javob'] };
+      return { i, tur: o ? 'o' : y2 ? 'y2' : 'y1', q: o ? `${i + 1}. Konstitutsiyaning qaysi moddasi so'z erkinligini kafolatlaydi? (raqam bilan)` : `${i + 1}. O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, quyidagilardan qaysi biri Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi?`, o: o ? null : ["Konstitutsiyaga o'zgartish kiritish", 'Hukumatni tuzish', "Sudyalarni lavozimga tayinlash", 'Prokurorni saylash'] };
     });
     // 18.12: raqamlangan fikrli savol namunasi (bazadagi Senat savoli kabi)
     sv[0] = { i: 0, tur: 'y1', q: 'Quyidagilardan qaysilari Senatning mutlaq vakolatlariga kiradi?\n1) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash\n2) Prezidentning taqdimiga binoan Markaziy bank boshqaruvi raisini tayinlash va lavozimidan ozod etish\n3) Prezidentning taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish\n4) Vazirlar Mahkamasining taqdimiga binoan Davlat byudjetini qabul qilish\n5) mahalliy vakillik organlarining qonunchilikka mos bo‘lmagan qarorlarini bekor qilish\n(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonunning 9-moddasi)', o: ['1, 2, 4', '2, 3, 5', '1, 3, 5', '3, 4, 5'] };
-    sv[2] = { i: 2, tur: 'y2', q: 'Quyidagilardan jismoniy shaxslar (a) va yuridik shaxslar (b) ni aniqlang.\n1) O‘zbekiston Respublikasining fuqarolari\n2) maktablar\n3) fuqaroligi bo‘lmagan shaxslar\n4) quruvchi tashkilotlar\n5) boshqa davlatlarning fuqarolari\n6) xayriya jamg‘armalari', o: ['(a) – 1, 5; (b) – 2, 3, 4, 6', '(a) – 1, 2, 5; (b) – 3, 4, 6', '(a) – 1, 3, 5; (b) – 2, 4, 6', '(a) – 3, 5; (b) – 1, 2, 4, 6'] };
+    if (n !== 45) sv[2] = { i: 2, tur: 'y2', q: 'Quyidagilardan jismoniy shaxslar (a) va yuridik shaxslar (b) ni aniqlang.\n1) O‘zbekiston Respublikasining fuqarolari\n2) maktablar\n3) fuqaroligi bo‘lmagan shaxslar\n4) quruvchi tashkilotlar\n5) boshqa davlatlarning fuqarolari\n6) xayriya jamg‘armalari', o: ['(a) – 1, 5; (b) – 2, 3, 4, 6', '(a) – 1, 2, 5; (b) – 3, 4, 6', '(a) – 1, 3, 5; (b) – 2, 4, 6', '(a) – 3, 5; (b) – 1, 2, 4, 6'] };
     SERT_T = sv;
     return { ok: 1, id: 'u1', vaqt: b.tur === 'rasmiy' ? 5400 : n * 60, title: b.variant ? b.variant + '-variant' : b.tur === 'rasmiy' ? 'Rasmiy formatdagi sinov' : 'Konstitutsiya', savollar: sv };
   },
+  'sert.saqla': () => ({ ok: 1 }),
   'sert.check': b => ({ ok: b.j === 1 ? 1 : 0, c: 1, e: '9-modda: Markaziy bank raisini tayinlash, amnistiya va mahalliy vakillik organlari qarorlarini bekor qilish — Senatning mutlaq vakolatlari.', s: 'Senat to‘g‘risidagi Konstitutsiyaviy qonun, 9-modda' }),
   'sert.finish': b => {
     const res = (SERT_T || []).map((s, i) => {
