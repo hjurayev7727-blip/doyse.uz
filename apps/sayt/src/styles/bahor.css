@@ -33,7 +33,12 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-soat { display: inline-flex; gap: 6px; align-items: center; padding: 6px 12px; border-radius: 99px; background: var(--sariq-och); }
 .bh-soat.kam { background: #d6283a; color: #fff; }
 .bh-mavzu { margin: 0; align-self: flex-start; padding: 5px 10px; border-radius: 99px; background: var(--sariq-och); font-size: 12px; font-weight: 700; }
-.bh-savol { margin: 0; font: 700 clamp(17px, 2.4vw, 20px)/1.45 var(--f-sarlavha); }
+.bh-savol { margin: 0; font: 700 clamp(16px, 2vw, 18px)/1.5 var(--f-sarlavha); text-wrap: pretty; }
+.bh-rasmiy { margin: 0; align-self: flex-start; padding: 4px 10px; border-radius: 99px; background: var(--navy, #0F172A); color: #fff; font-size: 12px; font-weight: 700; }
+.bh-kontekst { margin: 0; padding: 12px 14px; border-radius: 12px; background: #f5f7fa; font-size: 15px; line-height: 1.55; }
+.bh-bandlar { display: flex; flex-direction: column; gap: 6px; }
+.bh-bandlar p { margin: 0; font-size: 15px; line-height: 1.5; }
+@media (min-width: 560px) { .bh-bandlar p, .bh-kontekst { text-align: justify; } }
 .bh-var { display: flex; flex-direction: column; gap: 10px; }
 .bh-var button {
   display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; text-align: left; font: inherit; color: var(--matn);
@@ -64,8 +69,7 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 
 .bh-oqim { position: relative; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
 .bh-oqim::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--sariq); }
-.bh-oqim__rasm { position: absolute; right: 12px; top: 12px; width: 72px; height: 72px; object-fit: contain; pointer-events: none; }
-.bh-oqim .h2 { margin: 0; padding-right: 84px; }
+.bh-oqim .h2 { margin: 0; }
 .bh-teg { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sariq-bos); }
 .bh-tezlik, .bh-narxlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .bh-tezlik button, .bh-narxlar button {
@@ -100,3 +104,15 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .ap-karta-yol > summary::after { content: '+'; font-size: 22px; font-weight: 700; color: var(--sariq-bos); }
 .ap-karta-yol[open] > summary::after { content: '−'; }
 .ap-karta-yol[open] { display: flex; flex-direction: column; gap: 12px; }
+
+/* 20.12: BAHOR yozilish — /tariflar oynasi uslubida */
+.ap-bahor .to-hero { padding-top: 22px; }
+.ap-bahor__belgi { display: block; width: 96px; height: 96px; margin: 0 auto 6px; filter: drop-shadow(0 8px 16px rgba(15, 23, 42, .18)); }
+.ap-bahor .to-ost { display: block; }
+.ap-bahor .to-reja { position: relative; }
+.ap-bahor__eski { display: block; margin-top: 2px; color: #94a3b8; font-size: 13px; font-weight: 600; }
+.ap-bahor__karta { align-self: center; margin-top: 2px; padding: 6px 10px; border: 0; background: none; color: var(--matn-2, #475467); font: 600 14px/1.3 inherit; cursor: pointer; }
+.ap-bahor__karta:hover { color: var(--to-kok, #0F172A); }
+.ap-bahor__chek { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid #eef0f3; }
+.ap-bahor__maydon { display: grid; gap: 8px; }
+.bh-ilmoq__savol { margin: 0; text-align: center; }

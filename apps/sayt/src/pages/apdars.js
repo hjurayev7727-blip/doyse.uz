@@ -5,6 +5,7 @@
 import '../styles/bolimlar.css';
 import './imtihon.css';
 import '../styles/bahor.css';
+import '../styles/tolov-oyna.css';
 import { h, mount, son } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -411,7 +412,7 @@ async function yozilish(query) {
   const st = { g: tanlangan?.id || G[0].id, o: query.get('o') || null, img: null }; // 20.12: /bahor dan tanlangan tarif
   const joy = h('div.ap-yoz');
   const xabar = h('div');
-  const ism = h('input.kiritma', { maxlength: 120, autocomplete: 'name', value: J.name || '', 'aria-label': 'Ism-familiya' });
+  const ism = h('input.kiritma', { maxlength: 120, autocomplete: 'name', value: J.name || '', placeholder: 'Ism-familiya', 'aria-label': 'Ism-familiya' });
   const tel = J.has_phone ? null : h('input.kiritma', { type: 'tel', inputmode: 'tel', autocomplete: 'tel', placeholder: '90 123 45 67', 'aria-label': 'Telefon' });
   const chegirma = x => (x.list_price_uzs ? 1 - x.price_uzs / x.list_price_uzs : 0);
   const fayl = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: e => rasm(e.target.files[0]) });
@@ -454,19 +455,82 @@ async function yozilish(query) {
     }
     mount(joy, bosh({ ikonka: 'tasdiq', nom: 'Chek qabul qilindi', matn: x.message || 'Tasdiqlangach guruhga avtomatik qo‘shilasiz.', amal: tugma('Darsga qaytish', { href: '/dars' }) }));
   }
+  // 20.12 (Sultan «tariflar sahifasidek kreativ»): BAHOR oqimiga yozilish — /tariflar oynasi uslubida bitta sotuv kartasi
+  const bahorMi = tanlangan && /bahor/i.test(tanlangan.name);
+  let kartaOchiq = false;
+  function bahorChiz(g, O, o) {
+    const off = x => Math.round(chegirma(x) * 100);
+    const payme = async e => {
+      const b = e.currentTarget;
+      b.disabled = true;
+      b.classList.add('to-yuklanmoqda');
+      const x = await ap('dars.payme', { group: st.g, option: st.o });
+      b.disabled = false;
+      b.classList.remove('to-yuklanmoqda');
+      if (x.url) location.assign(x.url);
+      else mount(xabar, h('p.imt-ogoh', 'Payme hozir ishlamayapti — karta orqali to‘lang.'));
+    };
+    const ICH = [['vazifa', 'Test'], ['soat', '21:00'], ['ustoz', 'Ma’ruza'], ['kubok', 'Liga']];
+    mount(
+      joy,
+      h(
+        'div.to-sahifa-joy',
+        J.status === 'rejected' ? h('p.imt-ogoh', 'Oldingi so‘rov rad etilgan — to‘g‘ri chekni qayta yuboring.') : null,
+        h(
+          'section.to-oyna.to-sahifa.to-oyna--a.ap-bahor',
+          h(
+            'div.to-hero',
+            h('img.ap-bahor__belgi', { src: '/rasm/bezak/bahor.webp', alt: 'A+ BAHOR 2027', width: 96, height: 96, decoding: 'async' }),
+            h('strong.to-sarlavha', 'A+ BAHOR 2027'),
+            h('span.to-ost', [g.name.replace(/^A\+ BAHOR\s*·\s*/i, ''), g.members ? g.members + ' a’zo' : null, '13-martgacha'].filter(Boolean).join(' · ')),
+            h('ul.to-royxat', ...ICH.map(([e, t]) => h('li', h('span.to-royxat__ikon', { 'aria-hidden': 'true' }, ikon(e, { o: 20 })), t))),
+          ),
+          h(
+            'div.to-tana',
+            h(
+              'div.to-rejalar',
+              ...O.map(x =>
+                h(
+                  'button.to-reja',
+                  { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) },
+                  off(x) ? h('i.to-reja__nishon', '−' + off(x) + '%') : null,
+                  h('span.to-reja__nom', /paket|imtihon/i.test(x.code + x.title) ? '13-martgacha' : tarifNom(x.title)),
+                  h('b.to-reja__narx', son(x.price_uzs)),
+                  x.list_price_uzs ? h('s.ap-bahor__eski', son(x.list_price_uzs)) : null,
+                ),
+              ),
+            ),
+            J.payme ? h('button.to-cta', { type: 'button', onclick: payme }, h('span', 'Olish · ' + (o ? som(o.price_uzs) : ''))) : null,
+            J.payme ? h('div.to-ishonch', h('span', ikon('qulf', { o: 14 }), 'Payme · darhol guruhga qo‘shilasiz')) : null,
+            xabar,
+            J.card && J.payme ? h('button.ap-bahor__karta', { type: 'button', onclick: () => ((kartaOchiq = !kartaOchiq), chiz()) }, 'Karta orqali to‘lash') : null,
+            J.card && (kartaOchiq || !J.payme)
+              ? h(
+                  'div.ap-bahor__chek',
+                  h('div.ap-bahor__maydon', ism, tel),
+                  h('button.qator', { type: 'button', onclick: () => navigator.clipboard?.writeText(J.card.number) }, h('span.qator__ikon', ikon('hamyon')), h('span.qator__matn', h('strong', J.card.number), h('small', (J.card.holder || '') + ' · nusxalash'))),
+                  h('label.ap-chek', fayl, st.img ? [h('img', { src: st.img, alt: 'Chek' }), h('span', 'Chek tanlandi · almashtirish')] : [h('strong', 'Chek rasmi'), h('small.kichik', (o ? som(o.price_uzs) : '') + ' o‘tkazib, skrinshotini yuklang')]),
+                  tugma('Chekni yuborish', { tur: J.payme ? 'oq' : 'sariq', keng: true, onclick: yubor }),
+                )
+              : null,
+          ),
+        ),
+      ),
+    );
+  }
   function chiz() {
     const g = G.find(x => x.id === st.g) || G[0];
     const O = g.options || [];
     const eng = O.reduce((b, o) => (!b || chegirma(o) >= chegirma(b) ? o : b), null);
     const o = O.find(x => x.code === st.o) || eng;
     st.o = o?.code;
+    if (bahorMi) return bahorChiz(g, O, o);
     mount(
       joy,
       J.status === 'rejected' ? h('p.imt-ogoh', 'Oldingi so‘rov rad etilgan — to‘g‘ri chekni qayta yuboring.') : null,
       // 20.12 (Sultan «faqat matndan iborat sahifa»): guruh oldindan tanlangan bo'lsa (/bahor dan) — ro'yxat emas, rasmli guruh kartasi
       tanlangan
         ? h('section.karta.bh-oqim.ap-guruh-karta',
-            h('img.bh-oqim__rasm', { src: '/rasm/bezak/dars.webp', alt: '', 'aria-hidden': 'true', width: 120, height: 120, decoding: 'async' }),
             h('p.bh-teg', /bahor/i.test(g.name) ? 'A+ BAHOR 2027' : 'Guruh'),
             h('h2.h2', g.name),
             h('div.bh-ustoz', h('span.bh-av', 'SJ'), h('span', h('b', g.teacher_name || 'Sultan Juraev'), h('small', [g.members ? g.members + ' a’zo' : null, '21:00 nazorat'].filter(Boolean).join(' · ')))))
@@ -517,6 +581,7 @@ async function yozilish(query) {
     );
   }
   chiz();
+  if (bahorMi) return { title: 'A+ BAHOR 2027 · yozilish', node: h('div.sahifa', joy) };
   return sahifa(nom, joy);
 }
 

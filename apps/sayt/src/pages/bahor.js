@@ -1,6 +1,6 @@
 // 20.12 (Sultan, 42 poll): A+ BAHOR 2027 sotuv voronkasi — /bahor. Doyse ichida (Dars tabi), alohida subdomen emas.
-// Ilmoq (60s) → 5 savollik test (9-poll) → Telegram bilan kirish (10) → natija: foiz + zaif mavzular (11) → oqim taklifi.
-// Oqim = A+ dagi ochiq guruh, nomida «BAHOR» (A+ admin ochadi, narx variantlari guruhning o'zida: 99 000 / 299 000 / 69 000).
+// Ilmoq (5 daqiqa, T-760 formatidagi savollar) → 5 savollik test (9-poll) → Telegram bilan kirish (10) → natija: foiz + zaif mavzular (11) → oqim taklifi.
+// Oqim = A+ dagi ochiq guruh, nomida «BAHOR» (A+ admin ochadi, narx variantlari guruhning o'zida: oylik 69 000 (list 99 000) / paket 179 000 (list 297 000)).
 // To'lov — mavjud /dars/yozilish oqimi (Payme yoki karta + chek). Tezlik (Standart/Turbo, 6d–6h) hozircha brauzerda saqlanadi.
 import '../styles/bahor.css';
 // 20.12 13:19 (Sultan): «platforma stilidan va brend rangidan uzoqlashgan» → oq fon, sariq rasmli sarlavha, oq kartalar, kam matn
@@ -11,7 +11,7 @@ import { kirishUrl, sarlavha, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { hodisa } from '../core/hodisa.js';
 
-const VAQT = 60;
+const VAQT = 300; // 20.12: haqiqiy imtihon savollari — 5 daqiqa (imtihonda ~2 daqiqa/savol)
 const ASOSCHI = 100; // 19-poll: birinchi 100 kishiga asoschi narxi
 const K_JAVOB = 'dy_bahor_javob';
 const K_TEZLIK = 'dy_bahor_tezlik';
@@ -75,10 +75,10 @@ export default async function bahor() {
 
   /* ---------- 1. ilmoq ---------- */
   function ilmoq() {
-    bosh('Sertifikatdan necha ball olasiz?', 'A+ BAHOR 2027 · 13-mart imtihoniga'), mount(joy,
+    bosh('A+ BAHOR 2027', 'Sertifikatdan necha ball olasiz? · 13-mart imtihoniga tayyorlov'), mount(joy,
       h('section.karta.bh-ilmoq',
-        h('div.bh-tiles', tile('vazifa', '5', 'savol'), tile('soat', '60', 'soniya'), tile('kubok', '0', 'so‘m')),
-        h('div.bh-ustoz', h('span.bh-av', 'SJ'), h('span', h('b', 'Sultan Juraev'), h('small', 'Imtihonga o‘zim kirganman'))),
+        h('h2.h2.bh-ilmoq__savol', 'Sertifikatdan necha ball olasiz?'),
+        h('div.bh-tiles', tile('vazifa', '5', 'savol'), tile('soat', '5', 'daqiqa'), tile('kubok', '0', 'so‘m')),
         tugma('Testni boshlash', { keng: true, ikonka: 'strelka', onclick: test }),
       ),
     );
@@ -91,19 +91,19 @@ export default async function bahor() {
     const r = await api('web.bahor.test', {}).catch(() => null);
     if (!r?.ok) {
       if (btn) btn.disabled = false;
-      return bosh('Sertifikatdan necha ball olasiz?'), mount(joy, h('section.karta.bh-ilmoq', h('p', 'Savollarni yuklab bo‘lmadi.'), tugma('Qayta urinish', { keng: true, onclick: test })));
+      return bosh('A+ BAHOR 2027'), mount(joy, h('section.karta.bh-ilmoq', h('p', 'Savollarni yuklab bo‘lmadi.'), tugma('Qayta urinish', { keng: true, onclick: test })));
     }
     hodisa('bahor.test_start');
     const Q = r.qs;
     const javob = [];
     let i = 0;
     let qoldi = VAQT;
-    const soat = h('b', '1:00');
+    const soat = h('b', '5:00');
     const tik = setInterval(() => {
       if (!joy.isConnected) return clearInterval(tik); // sahifadan chiqib ketdi
       qoldi--;
       soat.textContent = Math.floor(qoldi / 60) + ':' + String(qoldi % 60).padStart(2, '0');
-      soat.parentNode?.classList.toggle('kam', qoldi <= 15);
+      soat.parentNode?.classList.toggle('kam', qoldi <= 30);
       if (qoldi <= 0) tugat();
     }, 1000);
     let tugadi = false;
@@ -127,14 +127,17 @@ export default async function bahor() {
         ),
         h('section.karta.bh-test',
           r.nom?.[q.t] ? h('p.bh-mavzu', r.nom[q.t]) : null,
-          h('p.bh-savol', q.q),
+          q.r ? h('p.bh-rasmiy', 'T-760 · rasmiy namuna') : null,
+          h('p.bh-savol', `${i + 1}. ${q.q}`),
+          q.k ? h('p.bh-kontekst', q.k) : null,
+          q.b?.length ? h('div.bh-bandlar', ...q.b.map(x => h('p', x))) : null,
           h('div.bh-var', ...q.o.map((v, k) =>
             h('button', { type: 'button', onclick: ev => {
               if (javob[i] != null) return;
               javob[i] = k;
               ev.currentTarget.classList.add(k === q.c ? 'ok' : 'xato');
               if (k !== q.c) ev.currentTarget.parentNode.children[q.c]?.classList.add('ok');
-              setTimeout(() => !tugadi && (++i < Q.length ? chiz() : tugat()), 700);
+              setTimeout(() => !tugadi && (++i < Q.length ? chiz() : tugat()), 1400);
             } }, h('b', HARF[k] || ''), h('span', v)))),
         ),
       );
@@ -144,7 +147,7 @@ export default async function bahor() {
 
   /* ---------- 3. kirish darvozasi (10-poll) ---------- */
   function darvoza() {
-    bosh('Natijangiz tayyor'), mount(joy,
+    bosh('A+ BAHOR 2027', 'Natijangiz tayyor'), mount(joy,
       h('section.karta.bh-ilmoq.bh-markaz',
         h('div.bh-halqa.yopiq', { style: { '--p': '0%' } }, h('div', h('b', '?'), h('span', 'ball'))),
         h('p', 'Natijani ko‘rish uchun Telegram bilan kiring'),
@@ -186,7 +189,6 @@ export default async function bahor() {
       mount(
         taklifJoy,
         h('section.karta.bh-oqim',
-          h('img.bh-oqim__rasm', { src: '/rasm/bezak/dars.webp', alt: '', 'aria-hidden': 'true', width: 120, height: 120, decoding: 'async' }),
           h('p.bh-teg', 'Sizning oqimingiz'),
           h('h2.h2', g.name),
           h('div.bh-tiles.bh-tiles--kichik', tile('soat', '30', 'daqiqa/kun'), tile('kalendar', '21:00', 'nazorat'), tile('ustoz', '2', 'ma’ruza/hafta')),
@@ -219,5 +221,5 @@ export default async function bahor() {
 
   if (query.get('natija') && ol(K_JAVOB)) kirganmi() ? natija() : darvoza();
   else ilmoq();
-  return { title: 'A+ BAHOR 2027', desc: 'Sertifikatdan necha ball olasiz? 60 soniyalik test va sizga mos oqim.', node: h('div.sahifa.bh-sahifa', tepa, joy) };
+  return { title: 'A+ BAHOR 2027', desc: 'Sertifikatdan necha ball olasiz? Haqiqiy imtihon savollari bilan 5 daqiqalik test va sizga mos oqim.', node: h('div.sahifa.bh-sahifa', tepa, joy) };
 }
