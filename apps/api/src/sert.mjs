@@ -394,10 +394,31 @@ export const PUBLIC_SERT = {
     return { ok: j === c ? 1 : 0, c, javob: o[r.c] || '', e: r.e || '', s: r.modda || '' };
   },
 
+  // 20.12: chempionatda javoblar har belgilashda serverga saqlanadi (tekshirmasdan) — chiqib ketsa, shu javoblar bilan yakunlanadi
+  async 'sert.saqla'(S, b) {
+    const U = await S.db
+      .prepare('SELECT id, tg, qonun, tugadi, jami FROM sert_urinish WHERE id = ?')
+      .bind(str(b.id, 40))
+      .first();
+    if (!U || !chempK(U.qonun)) return { err: 'id' };
+    if (U.tugadi) return { err: 'done' };
+    const who = await webWho(S, b);
+    if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
+    const A = (Array.isArray(b.javoblar) ? b.javoblar : [])
+      .slice(0, U.jami || 45)
+      .map(a => (Number.isInteger(a) ? a : a == null ? null : str(a, 300)));
+    await S.db
+      .prepare('UPDATE sert_urinish SET javoblar = ? WHERE id = ? AND tugadi IS NULL')
+      .bind(JSON.stringify(A), U.id)
+      .run();
+    return { ok: 1 };
+  },
+
   // P51: tugallanmagan mashqni davom ettirish — savollar (o'sha tartibda) va berilgan javoblar
   async 'sert.resume'(S, b) {
     const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
     if (!U || U.tugadi) return { err: 'id' };
+    if (chempK(U.qonun)) return { err: 'id' }; // 20.12: chempionatga qayta kirish yo'q
     const who = await webWho(S, b);
     if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
     const L = J(U.savollar, []);

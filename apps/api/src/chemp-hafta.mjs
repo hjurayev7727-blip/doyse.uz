@@ -84,32 +84,34 @@ export async function chempBoshla(S, b) {
   if (t > H.close) return { err: 'closed' };
   const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE qonun = ? AND tg = ?').bind(H.k, who.tg).first();
   if (U?.tugadi) return { err: 'done' };
-  const ids = U ? J(U.savollar, []).map(x => x[0]) : await toplam(S, H);
+  // 20.12 (Sultan): «chiqib kirishni yop» — testdan chiqqan (sahifani yopgan, yangilagan) odam qayta kira olmaydi:
+  // urinish saqlangan javoblar (sert.saqla) bilan shu zahoti yakunlanadi va natijasi ko'rsatiladi.
+  if (U) {
+    const { PUBLIC_SERT } = await import('./sert.mjs');
+    const r = await PUBLIC_SERT['sert.finish'](S, { ...b, id: U.id, javoblar: J(U.javoblar, []) || [] });
+    return { err: 'chiqdi', togri: r?.togri, jami: r?.jami };
+  }
+  const ids = await toplam(S, H);
   if (!ids.length) return { err: 'kam', bor: 0 };
   const R = await S.db
       .prepare(`SELECT id, tur, q, o FROM sert_savol WHERE id IN (${ids.map(() => '?').join(',')})`)
       .bind(...ids)
       .all(),
     by = new Map((R.results || []).map(r => [r.id, r]));
-  const L = U
-    ? J(U.savollar, [])
-    : ids.map(id => {
-        const o = J(by.get(id)?.o, null);
-        return [id, o ? shuf(o.map((_, i) => i)) : null];
-      });
-  const id = U?.id || crypto.randomUUID(),
-    ts = U?.ts || t,
-    vaqt = Math.max(60, Math.floor((Math.min(H.close, ts + CH_SERT.min * 60e3) - t) / 1000));
-  if (!U) {
-    // 20.12: bitta odamga bitta urinish — ikki marta tez bosilsa ham (INSERT ... WHERE NOT EXISTS bitta atomar amal)
-    const ins = await S.db
-      .prepare(
-        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) SELECT ?, ?, ?, ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM sert_urinish WHERE qonun = ? AND tg = ?)',
-      )
-      .bind(id, who.tg, 'rasmiy', H.k, JSON.stringify(L), L.length, vaqt, t, H.k, who.tg)
-      .run();
-    if (!ins.meta?.changes) return chempBoshla(S, b); // parallel so'rov allaqachon yaratgan — o'shani davom ettiramiz
-  }
+  const L = ids.map(id => {
+    const o = J(by.get(id)?.o, null);
+    return [id, o ? shuf(o.map((_, i) => i)) : null];
+  });
+  const id = crypto.randomUUID(),
+    vaqt = Math.max(60, Math.floor((Math.min(H.close, t + CH_SERT.min * 60e3) - t) / 1000));
+  // 20.12: bitta odamga bitta urinish — ikki marta tez bosilsa ham (INSERT ... WHERE NOT EXISTS bitta atomar amal)
+  const ins = await S.db
+    .prepare(
+      'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) SELECT ?, ?, ?, ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM sert_urinish WHERE qonun = ? AND tg = ?)',
+    )
+    .bind(id, who.tg, 'rasmiy', H.k, JSON.stringify(L), L.length, vaqt, t, H.k, who.tg)
+    .run();
+  if (!ins.meta?.changes) return { err: 'ikki' }; // parallel so'rov (ikki marta bosish / ikkinchi oyna) — test birinchisida ochilgan
   return {
     ok: 1,
     id,
