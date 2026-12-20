@@ -30,7 +30,7 @@ const BANNER = {
 const BEZAK = { kabinet: 'profil', coin: 'hamyon', kazus: 'tarozi', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'yulduz', duel: 'kubok', musobaqa: 'kubok', kitob: 'kitob' };
 // 19.12 (Sultan): kompyuter bannerida Gemini'da chizilgan bo'lim rasmi (faqat brend ranglarida), telefonda ko'rinmaydi
 // 19.12: Gemini bezak rasmlari (faqat brend ranglari)
-const BEZAK_RASM = { kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'tariflar', duel: 'chempionat', musobaqa: 'chempionat', chempionat: 'chempionat' };
+const BEZAK_RASM = { bahor: 'sertifikat', kabinet: 'kabinet', coin: 'coin', kazus: 'kazus', kurslar: 'kurslar', fanlar: 'fanlar', sertifikat: 'sertifikat', dars: 'dars', oyinlar: 'oyinlar', studiya: 'studiya', chat: 'chat', tariflar: 'tariflar', duel: 'chempionat', musobaqa: 'chempionat', chempionat: 'chempionat' };
 export function sarlavha({ yol = [], nom, izoh, amal, tab, ichi } = {}) {
   const bk = typeof location !== 'undefined' ? location.pathname.split('/')[1] || 'bosh' : 'bosh';
   const ban = typeof location !== 'undefined' && BANNER[location.pathname.replace(/\/$/, '') || '/'];

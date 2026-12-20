@@ -4,6 +4,7 @@
 // API o'zgarmaydi: web.aplus x = dars.home | dars.read | dars.start | attempt | answer | finish | mock.save | mock.finish | contest.*.
 import '../styles/bolimlar.css';
 import './imtihon.css';
+import '../styles/bahor.css';
 import { h, mount, son } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -462,10 +463,17 @@ async function yozilish(query) {
     mount(
       joy,
       J.status === 'rejected' ? h('p.imt-ogoh', 'Oldingi so‘rov rad etilgan — to‘g‘ri chekni qayta yuboring.') : null,
-      h('section.karta', h('h2.h3', '1. Guruh'), h('div.ruyxat', G.map(x => h('button.qator', { type: 'button', 'aria-pressed': String(x.id === g.id), class: x.id === g.id ? 'ap-tanlangan' : '', onclick: () => ((st.g = x.id), (st.o = null), chiz()) }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo'].filter(Boolean).join(' · '))), x.id === g.id ? ikon('tasdiq', { o: 18 }) : null)))),
+      // 20.12 (Sultan «faqat matndan iborat sahifa»): guruh oldindan tanlangan bo'lsa (/bahor dan) — ro'yxat emas, rasmli guruh kartasi
+      tanlangan
+        ? h('section.karta.bh-oqim.ap-guruh-karta',
+            h('img.bh-oqim__rasm', { src: '/rasm/bezak/dars.webp', alt: '', 'aria-hidden': 'true', width: 120, height: 120, decoding: 'async' }),
+            h('p.bh-teg', /bahor/i.test(g.name) ? 'A+ BAHOR 2027' : 'Guruh'),
+            h('h2.h2', g.name),
+            h('div.bh-ustoz', h('span.bh-av', 'SJ'), h('span', h('b', g.teacher_name || 'Sultan Juraev'), h('small', [g.members ? g.members + ' a’zo' : null, '21:00 nazorat'].filter(Boolean).join(' · ')))))
+        : h('section.karta', h('h2.h3', '1. Guruh'), h('div.ruyxat', G.map(x => h('button.qator', { type: 'button', 'aria-pressed': String(x.id === g.id), class: x.id === g.id ? 'ap-tanlangan' : '', onclick: () => ((st.g = x.id), (st.o = null), chiz()) }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo'].filter(Boolean).join(' · '))), x.id === g.id ? ikon('tasdiq', { o: 18 }) : null)))),
       h(
         'section.karta',
-        h('h2.h3', '2. Tarif'),
+        h('h2.h3', tanlangan ? 'Tarif' : '2. Tarif'),
         h(
           'div.ap-tarif',
           O.map(x => {
@@ -475,12 +483,11 @@ async function yozilish(query) {
         ),
         J.credit ? h('p.kichik', 'Premium qoldig‘ingiz (' + som(J.credit) + ') narxdan ayirilgan.') : null,
       ),
-      h('section.karta.ap-kirish', h('h2.h3', '3. Ma’lumotlar'), h('label.maydon', h('span', 'Ism-familiya'), ism), tel ? h('label.maydon', h('span', 'Telefon'), tel) : null),
+      h('section.karta.ap-kirish', h('h2.h3', tanlangan ? 'Ma’lumotlar' : '3. Ma’lumotlar'), h('label.maydon', h('span', 'Ism-familiya'), ism), tel ? h('label.maydon', h('span', 'Telefon'), tel) : null),
       J.payme
         ? h(
             'section.karta.ap-kirish',
-            h('h2.h3', 'Payme orqali'),
-            h('p.kichik', 'Karta bilan onlayn to‘lov — tasdiq avtomatik, chek kerak emas.'),
+            h('h2.h3', 'To‘lov'),
             tugma('Payme · ' + (o ? som(o.price_uzs) : ''), {
               keng: true,
               onclick: async e => {
@@ -495,13 +502,13 @@ async function yozilish(query) {
         : null,
       J.card
         ? h(
-            'section.karta.ap-kirish',
-            h('h2.h3', 'Karta orqali'),
+            // 20.12 (Sultan «faqat matn»): Payme bor bo'lsa karta+chek yo'li yig'ilgan holda
+            J.payme ? 'details.karta.ap-kirish.ap-karta-yol' : 'section.karta.ap-kirish',
+            J.payme ? h('summary.h3', 'Karta orqali (chek bilan)') : h('h2.h3', 'Karta orqali'),
             h('p.kichik', (o ? som(o.price_uzs) + 'ni' : 'To‘lovni') + ' kartaga o‘tkazing va chek rasmini yuklang.' + (J.card.note ? ' ' + J.card.note : '')),
             h('button.qator', { type: 'button', onclick: () => navigator.clipboard?.writeText(J.card.number) }, h('span.qator__ikon', ikon('hamyon')), h('span.qator__matn', h('strong', J.card.number), h('small', (J.card.holder || '') + ' · nusxalash'))),
             h('label.ap-chek', fayl, st.img ? [h('img', { src: st.img, alt: 'Chek' }), h('span', 'Chek tanlandi · almashtirish')] : [h('strong', 'Chek rasmini tanlang'), h('small.kichik', 'JPG, PNG · telefon skrinshoti ham bo‘ladi')]),
             tugma('Chekni yuborish', { tur: J.payme ? 'oq' : 'sariq', keng: true, onclick: yubor }),
-            h('p.kichik', 'Chekni admin tekshiradi. Soxta yoki takroriy chek rad etiladi.'),
           )
         : null,
       xabar,

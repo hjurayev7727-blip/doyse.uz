@@ -5,6 +5,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
 import { beforeAll, describe, expect, it } from "vitest";
+import { premiumKredit } from "../src/lib/d1/rpc/money";
+// 20.12: prodda Premium krediti o'chiq; bu testlar eski kredit hisobining paritetini tekshiradi
+premiumKredit.on = true;
 import { diffStats, exportChunk, newStats, orderBy, statsOf } from "../scripts/d1/transfer";
 import { deferredCols, tableOrderRt } from "../scripts/d1/order";
 import { RPCS } from "../src/lib/d1/rpc";
