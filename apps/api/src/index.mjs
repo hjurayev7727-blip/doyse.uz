@@ -73,6 +73,7 @@ import { growHourly, ADMIN_GROW } from './grow.mjs';
 import { engageHourly } from './engage.mjs';
 import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from './center.mjs';
 import { kanalBahor } from './kanalbahor.mjs';
+import { kanalSeriya } from './kanalseriya.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -462,6 +463,10 @@ const app = {
       ctx.waitUntil(chSertAward(S).catch(e => console.error('chSert', e?.stack || e)));
     }
     // 20.12 (Sultan «chiqar»): kanalga motivatsiya posti — deploydan keyingi birinchi so'rovda (kv belgisi bilan bir marta)
+    if (!globalThis.__ks2012) {
+      globalThis.__ks2012 = 1;
+      ctx.waitUntil(kanalSeriya(S).catch(e => console.error('ks2012', e?.stack || e)));
+    }
     if (!globalThis.__kp2012) {
       globalThis.__kp2012 = 1;
       ctx.waitUntil(kanalBahor(S).catch(e => console.error('kp2012', e?.stack || e)));
@@ -771,6 +776,7 @@ const app = {
           ['liga', s => weeklyLiga(s, false)],
           ['once', onceCron],
           ['chAnn', s => chAnnounce(s)],
+          ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
           ['chSert', s => chSertAward(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
           ['freeEnd', freeEndHourly],
