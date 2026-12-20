@@ -65,19 +65,22 @@ export default async function imtihon({ p, query }) {
 }
 
 // 20.12 (Sultan): chempionat — avval qoidalar, «Boshlash» bosilgandagina urinish ochiladi. Chiqib qayta kirish yo'q.
+// 20.12 (Sultan): qoidalar qisqa va kreativ — 4 ta plitka + 3 ta qator, uzun matn yo'q
+const QOIDA_PLITKA = [
+  ['45', 'savol', 'T-760 tartibida'],
+  ['90', 'daqiqa', '21:30 gacha'],
+  ['1', 'urinish', 'qayta kirish yo‘q'],
+  ['A–F', 'varaqa', 'topshirishdan oldin'],
+];
 const QOIDA = [
-  '45 ta savol, rasmiy T-760 namunasi tartibida: 1–32 bir javobli (A–D), 33–35 bitta vaziyat bo‘yicha (A–F), 36–45 ochiq javob.',
-  'Vaqt — 90 daqiqa, 21:30 da test hamma uchun yopiladi.',
-  'Har kishiga bitta urinish. Testdan chiqsangiz, sahifani yopsangiz yoki yangilasangiz — test o‘sha paytdagi javoblaringiz bilan yakunlanadi, qayta kira olmaysiz.',
-  'Savollar bitta sahifada, pastga aylantirib (scroll) ishlaysiz. Javoblaringiz har belgilashda saqlanadi.',
-  'Yakunlashdan oldin javoblaringiz imtihondagi kabi javoblar varaqasida (titulda) ko‘rsatiladi — tekshirib, keyin topshirasiz.',
-  'Ochiq javoblarni qisqa yozing: son, so‘z yoki kasr (masalan, 1/3).',
-  'G‘oliblar: ko‘p to‘g‘ri javob, teng bo‘lsa — tezroq topshirgan. To‘g‘ri javoblar 21:32 dan keyin ochiladi.',
+  ['⛔', 'Chiqib ketsangiz yoki sahifani yangilasangiz — test yakunlanadi.'],
+  ['💾', 'Har bir javob darhol saqlanadi.'],
+  ['🏆', 'Ko‘p to‘g‘ri + tezroq = g‘olib. Javoblar 21:32 da.'],
 ];
 function chempQoida(nom, body) {
   const ildiz = h('div.sahifa');
   const xato = h('p.imt-ogoh', { hidden: true });
-  const bosh_ = tugma('Qoidalarga roziman, boshlash', {
+  const bosh_ = tugma('Roziman, boshlash', {
     keng: true,
     onclick: async () => {
       bosh_.disabled = true;
@@ -100,7 +103,18 @@ function chempQoida(nom, body) {
   mount(
     ildiz,
     sarlavha({ yol: [{ nom: 'Chempionat', url: '/chempionat' }], nom }),
-    h('section.karta.ch-qoida', h('h2.h3', 'Chempionat qoidalari'), h('ol.ch-qoida__r', QOIDA.map(q => h('li', q))), xato, bosh_),
+    h(
+      'section.cq',
+      h('span.cq__nur', { 'aria-hidden': 'true' }),
+      h('div.cq__ust', h('span.cq__teg', 'YAKSHANBA CHEMPIONATI'), h('h2.cq__sar', 'Tayyormisiz?'), h('span.cq__kubok', { 'aria-hidden': 'true' }, '🏆')),
+      h(
+        'div.cq__plitka',
+        QOIDA_PLITKA.map(([son, nom, izoh]) => h('div.cq__p', h('strong', son), h('span', nom), h('small', izoh))),
+      ),
+      h('ul.cq__r', QOIDA.map(([b, m]) => h('li', h('span', { 'aria-hidden': 'true' }, b), m))),
+      xato,
+      bosh_,
+    ),
   );
   return { title: nom, node: ildiz };
 }
