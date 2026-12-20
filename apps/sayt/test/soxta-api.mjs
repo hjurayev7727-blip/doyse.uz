@@ -68,6 +68,7 @@ const APLUS = {
   'dars.read': () => ({ ok: 1 }),
   'dars.start': j => (j.id === 102 ? { ok: 0, reason: 'template' } : { ok: 1, id: j.id === 3 ? 902 : 901 }),
   'dars.join': () => ({ ok: 1, message: 'Chek admin tekshiruviga yuborildi.' }),
+  'dars.tempo': j => ({ ok: 1, tempo: j.tempo }),
   'dars.payme': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   attempt: j => ({ ok: 1, attempt: { id: +j.id, mode: +j.id === 902 ? 'mock' : 'practice', question_ids: AQ.map(q => q.id), deadline_at: new Date(Date.now() + 5400e3).toISOString(), finished_at: +j.id === 903 ? 1 : null, correct_count: 3, scaled_score: 61, grade: 'B', breakdown: { byDoc: [{ title: 'Jinoyat kodeksi', earned: 8, max: 10 }, { title: 'JPK', earned: 4, max: 10 }] } }, questions: AQ, answers: [] }),
   answer: j => ({ ok: 1, correct: j.q === 1 ? (j.response.index === 2) : true, answer: j.q === 1 ? { index: 2 } : j.response, explanation: 'JK 16-modda: obyekt, obyektiv tomon, subyekt, subyektiv tomon.', sourceNote: 'JK 16-m.' }),

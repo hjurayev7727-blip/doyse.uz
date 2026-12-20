@@ -18,6 +18,7 @@ import { giperTick } from "@/lib/giper-yubor";
 import { ulashYoqilgan } from "@/lib/doyse-ulash";
 import { doyseKochish, menyuSinx } from "@/lib/doyse-kochish";
 import { doyseAdminTekshir, doyseWebhookYangila } from "@/lib/doyse-guruh";
+import { bahorTick } from "@/lib/bahor";
 
 export const maxDuration = 60;
 
@@ -61,7 +62,9 @@ export async function POST(request: NextRequest) {
     if (!r?.ok) await db.from("bot_notices").delete().eq("key", "doyse_webhook:edited"); // keyingi tick qayta urinadi
     return r;
   })().catch(() => null);
+  // 20.12 (A+ BAHOR 2027): haftalik avto-oqim — soatiga bir marta (:13), app_settings.bahor.on bo'lsa (src/lib/bahor.ts)
+  const bahor = new Date().getMinutes() === 13 ? await bahorTick().catch((e) => recordFailure("bahor", e)) : null;
   // 11.12 (APL-0008): GIPER material, quiz, test, kalit va natija. Oxirida: quiz to'lqini ~30 s oladi, boshqa ishlar kutmasin
   const giper = await giperTick(api).catch((e) => recordFailure("giper", e));
-  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu, doyseAdmin, webhook });
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu, doyseAdmin, webhook, bahor });
 }

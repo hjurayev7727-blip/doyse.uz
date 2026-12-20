@@ -40,6 +40,11 @@ const tezlikOl = () => {
   }
 };
 
+/** Tanlangan tezlikni A+ ga saqlash (Turbo — kurs topshirig'ida 2 barobar savol); kirmagan bo'lsa jim */
+const tezlikYubor = t => {
+  if (kirganmi()) api('web.aplus', { token: S.token, x: 'dars.tempo', tempo: t }).catch(() => null);
+};
+
 /** A+ dagi ochiq BAHOR oqimi (eng yangisi) va asoschi joylari; kirmagan yoki A+ o'chiq bo'lsa — null */
 async function oqimOl() {
   if (!kirganmi()) return null;
@@ -180,6 +185,7 @@ export default async function bahor() {
               try {
                 localStorage.setItem(K_TEZLIK, k);
               } catch {}
+              tezlikYubor(k);
               chiz();
             } }, h('b', x.nom), h('small', x.izoh)))),
           O.length > 1 && h('div.bh-narxlar', ...O.map(x =>
@@ -190,7 +196,7 @@ export default async function bahor() {
           o.asoschiQoldi > 0 && h('p.bh-asoschi', h('i.bh-nuqta'), `Asoschi narxi · ${o.asoschiQoldi} / ${ASOSCHI} joy qoldi`),
           h('a.bh-tugma', {
             href: '/dars/yozilish?g=' + g.id + '&f=1' + (v ? '&o=' + encodeURIComponent(v.code) : ''),
-            onclick: () => hodisa('bahor.checkout', { g: g.id, o: v?.code || '', tezlik, pct }),
+            onclick: () => (tezlikYubor(tezlik), hodisa('bahor.checkout', { g: g.id, o: v?.code || '', tezlik, pct })),
           }, 'Joyni band qilish' + (v ? ' · ' + som(v.price_uzs) + ' so‘m' : '')),
           h('p.bh-izoh', 'Har kuni 30 daqiqa, nazoratda. Istalgan vaqt to‘xtatish mumkin.'),
         ),
