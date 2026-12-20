@@ -7,6 +7,7 @@ import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
+import { formatKartalar } from '../ui/formatlar.js';
 import { kodForma } from './kod.js';
 import { qrTugma } from '../core/qr.js';
 import { vazifaUrl } from './dosye.js';
@@ -189,7 +190,7 @@ export default async function dars({ p, query }) {
         izoh: 'A+ guruh, repetitor va seminar darslari',
         qidiruv: 'Mavzu yoki topshiriq qidiring',
       }),
-      !faqatGuruh && !aplus?.student && !ustozmi ? bahorPlitka() : null,
+      ...(!faqatGuruh && !aplus?.student && !ustozmi ? [bahorPlitka(), formatKartalar({ sarlavha: 'A+ sertifikat darslari' })] : []),
       kod, // 39A: kod bilan kirish eng tepada
       ...[ichi].flat(),
       ...ustozQism,

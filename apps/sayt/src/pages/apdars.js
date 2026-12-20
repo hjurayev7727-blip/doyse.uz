@@ -6,6 +6,7 @@ import '../styles/bolimlar.css';
 import './imtihon.css';
 import '../styles/bahor.css';
 import '../styles/tolov-oyna.css';
+import { FORMATLAR, formatTop } from '../ui/formatlar.js';
 import { h, mount, son } from '../core/dom.js';
 import { api } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -404,7 +405,10 @@ async function yozilish(query) {
   if (J.status === 'closed' || !G.length) return sahifa(nom, bosh({ ikonka: 'odamlar', nom: 'Hozir yozilish yopiq', matn: 'Yangi guruh ochilganda A+ botda xabar beramiz.', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
   // P12 (12.12): guruh bosilganda avval guruh haqida sahifa, keyin «Yozilish» — to'lov formasi
   const gq = Number(query.get('g')) || null;
-  const tanlangan = G.find(x => x.id === gq);
+  // 20.12 22:46: ?k=bahor|live|individual — format kartalaridan (guruh id ni bilmasdan); bir nechta bo'lsa eng yangisi
+  const kf = FORMATLAR.find(f => f.k === query.get('k'));
+  const tanlangan = G.find(x => x.id === gq) || (kf ? G.filter(x => kf.rx.test(x.name || '')).sort((a, b) => b.id - a.id)[0] : null);
+  if (kf && !tanlangan) return sahifa(nom, bosh({ ikonka: 'odamlar', nom: kf.nom + ' — yozilish tez orada', matn: 'Joylar ochilganda A+ botda xabar beramiz.', amal: tugma('Darsga qaytish', { href: '/dars', tur: 'oq' }) }));
   if (!query.get('f')) {
     if (tanlangan) return guruhHaqida(tanlangan);
     return sahifa(nom, h('div.ruyxat', G.map(x => h('a.qator', { href: '/dars/yozilish?g=' + x.id }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo', narxDan(x)].filter(Boolean).join(' · '))), ikon('ong', { o: 18, sinf: 'qator__strelka' })))));
@@ -456,7 +460,8 @@ async function yozilish(query) {
     mount(joy, bosh({ ikonka: 'tasdiq', nom: 'Chek qabul qilindi', matn: x.message || 'Tasdiqlangach guruhga avtomatik qo‘shilasiz.', amal: tugma('Darsga qaytish', { href: '/dars' }) }));
   }
   // 20.12 (Sultan «tariflar sahifasidek kreativ»): BAHOR oqimiga yozilish — /tariflar oynasi uslubida bitta sotuv kartasi
-  const bahorMi = tanlangan && /bahor/i.test(tanlangan.name);
+  const fmt = tanlangan ? formatTop(tanlangan.name) : null;
+  const bahorMi = !!fmt;
   let kartaOchiq = false;
   function bahorChiz(g, O, o) {
     const off = x => Math.round(chegirma(x) * 100);
@@ -470,7 +475,11 @@ async function yozilish(query) {
       if (x.url) location.assign(x.url);
       else mount(xabar, h('p.imt-ogoh', 'Payme hozir ishlamayapti — karta orqali to‘lang.'));
     };
-    const ICH = [['vazifa', 'Test'], ['soat', '21:00'], ['ustoz', 'Ma’ruza'], ['kubok', 'Liga']];
+    const ICH = {
+      bahor: [['vazifa', 'Test'], ['soat', '21:00'], ['ustoz', 'Ma’ruza'], ['kubok', 'Liga']],
+      live: [['ustoz', 'Seminar'], ['vazifa', 'Tekshiruv'], ['odamlar', '12 kishi'], ['kalendar', 'Haftada 3']],
+      individual: [['ustoz', '1:1'], ['kalendar', 'Vaqt'], ['vazifa', 'Reja'], ['kubok', 'Natija']],
+    }[fmt.k];
     mount(
       joy,
       h(
@@ -480,9 +489,9 @@ async function yozilish(query) {
           'section.to-oyna.to-sahifa.to-oyna--a.ap-bahor',
           h(
             'div.to-hero',
-            h('img.ap-bahor__belgi', { src: '/rasm/bezak/bahor.webp', alt: 'A+ BAHOR 2027', width: 96, height: 96, decoding: 'async' }),
-            h('strong.to-sarlavha', 'A+ BAHOR 2027'),
-            h('span.to-ost', [g.name.replace(/^A\+ BAHOR\s*·\s*/i, ''), g.members ? g.members + ' a’zo' : null, '13-martgacha'].filter(Boolean).join(' · ')),
+            h('img.ap-bahor__belgi', { src: '/rasm/bezak/' + fmt.rasm + '.webp', alt: fmt.nom, width: 96, height: 96, decoding: 'async' }),
+            h('strong.to-sarlavha', fmt.k === 'bahor' ? 'A+ BAHOR 2027' : fmt.nom),
+            h('span.to-ost', (fmt.k === 'bahor' ? [g.name.replace(/^A\+ BAHOR\s*·\s*/i, ''), g.members ? g.members + ' a’zo' : null, '13-martgacha'] : [fmt.teg, g.seats ? Math.max(0, g.seats - (Number(g.members) || 0)) + ' joy qoldi' : null]).filter(Boolean).join(' · ')),
             h('ul.to-royxat', ...ICH.map(([e, t]) => h('li', h('span.to-royxat__ikon', { 'aria-hidden': 'true' }, ikon(e, { o: 20 })), t))),
           ),
           h(
@@ -494,7 +503,7 @@ async function yozilish(query) {
                   'button.to-reja',
                   { type: 'button', 'aria-pressed': String(x.code === o?.code), onclick: () => ((st.o = x.code), chiz()) },
                   off(x) ? h('i.to-reja__nishon', '−' + off(x) + '%') : null,
-                  h('span.to-reja__nom', /paket|imtihon/i.test(x.code + x.title) ? '13-martgacha' : tarifNom(x.title)),
+                  h('span.to-reja__nom', fmt.k === 'bahor' && /paket|imtihon/i.test(x.code + x.title) ? '13-martgacha' : tarifNom(x.title)),
                   h('b.to-reja__narx', son(x.price_uzs)),
                   x.list_price_uzs ? h('s.ap-bahor__eski', son(x.list_price_uzs)) : null,
                 ),
@@ -581,7 +590,7 @@ async function yozilish(query) {
     );
   }
   chiz();
-  if (bahorMi) return { title: 'A+ BAHOR 2027 · yozilish', node: h('div.sahifa', joy) };
+  if (bahorMi) return { title: (fmt.k === 'bahor' ? 'A+ BAHOR 2027' : fmt.nom) + ' · yozilish', node: h('div.sahifa', joy) };
   return sahifa(nom, joy);
 }
 
