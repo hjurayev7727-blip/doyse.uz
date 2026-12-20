@@ -627,7 +627,8 @@ export function bahorSavollar(rows, n = 5, r = Math.random) {
       .toLowerCase();
     return t ? t[0].toUpperCase() + t.slice(1) : 'Huquq nazariyasi';
   };
-  const out = [], bor = new Set();
+  const out = [],
+    bor = new Set();
   let rasmiy = 0;
   for (const x of rows) {
     if (out.length >= n) break;
@@ -649,7 +650,16 @@ export function bahorSavollar(rows, n = 5, r = Math.random) {
     bor.add(t);
     if (t760) rasmiy++;
     const tar = [0, 1, 2, 3].sort(() => r() - 0.5);
-    out.push({ id: 'q' + x.id, t, q: String(x.stem), k: x.context ? String(x.context) : '', b, o: tar.map(i => o[i]), c: tar.indexOf(c), r: t760 ? 1 : 0 });
+    out.push({
+      id: 'q' + x.id,
+      t,
+      q: String(x.stem),
+      k: x.context ? String(x.context) : '',
+      b,
+      o: tar.map(i => o[i]),
+      c: tar.indexOf(c),
+      r: t760 ? 1 : 0,
+    });
   }
   return out;
 }
