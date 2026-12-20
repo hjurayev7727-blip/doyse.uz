@@ -10,7 +10,7 @@ const KANAL = '-1003824613070', // @huquq_juraev
 
 export const SO_RASM = 'https://doyse.uz/rasm/kanal/bahor-sotuv-2012.jpg';
 export const SO_MATN =
-  "<b>🏆 Doyse tarixidagi ilk Yakshanba chempionati natijalari e'lon qilindi!</b>\n45 ta savol. 90 daqiqa. Haqiqiy imtihon muhiti.\nG'oliblarni chin dildan tabriklayman! 🎉 Bu hali boshlanishi.\n\n<b>🚀 Va nihoyat! Doyse'da RASMAN SOTUV OCHILDI!</b>\n\n💎 PREMIUM (Sertifikat yoki Fanlar):\n• 1 oy — 14 900 so'm\n• 3 oy — 37 900 so'm\n• 1 yil — 89 900 so'm (ikkala yo'nalish ham ochiq)\n\n👑 VIP — 49 990 so'm/oy, barcha imkoniyatlar cheksiz.\n\n🎁 Yangi foydalanuvchilarga 3 kun VIP BEPUL!\n\nIchida: 40 ta imtihon varianti, 40 qonun testlari, AI ustoz, xatolar ustida ishlash, o'yinlar, duel va har yakshanba chempionat.\n\n👇 Pastdagi tugmani bosing!";
+  "🏆 Bugungi ilk Doyse Yakshanba chempionati g'oliblari va barcha qatnashchilarni tabriklayman!\n\n<b>🔥 A+ BAHOR 2027 — SOTUV OCHILDI!</b>\n13-mart imtihoniga tayyorgarlikni bugundan boshlaymiz.\n\n📌 Tizim oddiy, nazorat qat'iy:\n• Har kuni 30 daqiqa tayyorgarlik\n• Har kuni Standart 20 yoki Turbo 40 savollik test\n• Yakshanba — 45 savollik imtihon sinovi\n• Haftasiga 2 ta jonli ma'ruza — shaxsan men bilan\n• Har kuni 21:00 da nazorat\nBarchasi Doyse ichida, bitta community'da 🚀\n\n💰 Asoschi narxi: oyiga 69 000 so'm (keyin 99 000). Faqat birinchi 100 kishiga!\n🎯 Imtihongacha to'liq paket — 179 000 so'm.\n\nAvval 5 daqiqalik bepul test: sertifikatdan necha ball olasiz?\n👇 Pastdagi tugma orqali testni ishlab, joyingizni band qiling!";
 export const SO_KB = {
   inline_keyboard: [[{ text: '🎯 Testni ishlash va joy band qilish', url: 'https://doyse.uz/bahor' }]],
 };
