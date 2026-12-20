@@ -26,6 +26,12 @@ const WEB_EV = new Set([
   'pricing.viewed',
   'trial.click',
   'lock.click',
+  // 20.12: A+ BAHOR 2027 voronkasi (/bahor): ilmoq → test → natija → taklif → to'lov
+  'bahor.viewed',
+  'bahor.test_start',
+  'bahor.test_done',
+  'bahor.offer',
+  'bahor.checkout',
 ]);
 import { APLUS_ACTIONS, APLUS_FORWARD_KEYS, APLUS_RO_OK } from '@doyse/api/actions';
 
@@ -473,6 +479,20 @@ export const PUBLIC_SAYT = {
   },
   // 19.12 (Sultan «tuzat hammasini», sotuv tahlili): yangi saytda analitika yo'q edi — to'lov voronkasi ko'rinmasdi.
   // Faqat ro'yxatdagi hodisalar; kirganlar — tg_hash, mehmonlar — tasodifiy aid (shaxsiy ma'lumot yuborilmaydi).
+  // 20.12 (A+ BAHOR 2027, 9-poll): /bahor ilmoq testi — kirishsiz, 5 ta sertifikat savoli (har biri boshqa qonundan).
+  // Javoblar mijozda tekshiriladi (boshqa mashqlardagidek); natija qonun nomlari bilan «zaif mavzular» uchun.
+  async 'web.bahor.test'(S) {
+    const { sertQs } = await import('./modes.mjs');
+    const { rng } = await import('./gameq.mjs');
+    const qs = await sertQs(S, rng('bahor' + now() + Math.random()), { per: 1, n: 5 });
+    if (qs.length < 5) return { err: 'kam' };
+    const ids = [...new Set(qs.map(q => q.t))];
+    const R = await S.db
+      .prepare(`SELECT id, nom FROM sert_qonun WHERE id IN (${ids.map(() => '?').join(',')})`)
+      .bind(...ids)
+      .all();
+    return { ok: 1, qs, nom: Object.fromEntries((R.results || []).map(x => [x.id, x.nom])) };
+  },
   async 'web.ev'(S, b) {
     const e = String(b?.e || '');
     if (!WEB_EV.has(e)) return { err: 'e' };

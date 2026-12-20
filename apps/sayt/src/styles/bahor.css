@@ -1,0 +1,117 @@
+/* 20.12: A+ BAHOR 2027 voronkasi (/bahor) — faqat brend ranglari: to'q ko'k #0F172A, sariq #FFC800, qizil #D6283A, oq. Kam matn. */
+.bh-sahifa { max-width: 520px; margin: 0 auto; }
+/* sotuv ekranida maskot pufakchasi narx va tugmani yopmasin */
+html:has(.bh-sahifa) .pet { display: none; }
+.bh { --y: #ffc800; --n: #0f172a; --r: #d6283a; }
+.bh-ekran {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; flex-direction: column; gap: 14px;
+  min-height: min(640px, calc(100dvh - 140px));
+  padding: 28px 22px 22px; border-radius: 28px;
+  background: var(--n); color: #fff;
+  font-family: var(--f-matn, Inter, system-ui, sans-serif);
+}
+.bh-ekran::before {
+  content: ''; position: absolute; z-index: -1; width: 520px; height: 520px; left: -90px; top: -160px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 200, 0, 0.3) 0, rgba(255, 200, 0, 0) 65%);
+}
+.bh-ekran::after {
+  content: ''; position: absolute; z-index: -1; inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px; mask: linear-gradient(#000, transparent 70%);
+}
+.bh-pill {
+  align-self: flex-start; display: inline-flex; gap: 8px; align-items: center;
+  padding: 7px 12px; border-radius: 99px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 12px; font-weight: 700;
+}
+.bh-nuqta { width: 8px; height: 8px; border-radius: 50%; background: var(--r); box-shadow: 0 0 0 4px rgba(214, 40, 58, 0.3); flex: none; }
+.bh-nuqta.sariq { background: var(--y); box-shadow: 0 0 0 4px rgba(255, 200, 0, 0.3); }
+.bh-h1 { margin: 10px 0 0; font: 900 clamp(38px, 11vw, 48px) / 1 'Montserrat Variable', Montserrat, sans-serif; letter-spacing: -0.02em; color: #fff; }
+.bh-h1 em { font-style: normal; color: var(--y); }
+.bh-katta { font: 900 clamp(90px, 28vw, 124px) / 0.9 'Montserrat Variable', Montserrat, sans-serif; color: var(--y); letter-spacing: -0.04em; text-shadow: 0 10px 40px rgba(255, 200, 0, 0.35); }
+.bh-kichik { margin: 0; color: #cbd5e1; font-weight: 600; }
+.bh-ustoz { margin-top: auto; display: flex; gap: 12px; align-items: center; }
+.bh-ustoz b { display: block; font: 800 15px 'Montserrat Variable', Montserrat, sans-serif; }
+.bh-ustoz small { color: #94a3b8; font-size: 12px; }
+.bh-av { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--y); color: var(--n); font: 900 17px 'Montserrat Variable', Montserrat, sans-serif; box-shadow: 0 0 0 3px var(--n), 0 0 0 5px var(--y); }
+.bh-cta {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%;
+  padding: 18px 20px; border: 0; border-radius: 22px; cursor: pointer; text-align: left; text-decoration: none;
+  background: var(--y); color: var(--n); box-shadow: 0 14px 40px rgba(255, 200, 0, 0.3);
+  font: 900 19px 'Montserrat Variable', Montserrat, sans-serif;
+}
+.bh-cta:hover, .bh-tugma:hover { text-decoration: none; filter: brightness(1.04); }
+.bh-cta:disabled { opacity: 0.6; }
+.bh-cta small { display: block; margin-top: 2px; font: 600 12px var(--f-matn, Inter, sans-serif); opacity: 0.7; }
+.bh-strelka { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--n); color: var(--y); font-size: 22px; }
+
+/* test */
+.bh-bar { display: flex; gap: 6px; }
+.bh-bar i { flex: 1; height: 6px; border-radius: 9px; background: rgba(255, 255, 255, 0.14); }
+.bh-bar i.on { background: var(--y); }
+.bh-qn { margin: 8px 0 0; color: var(--y); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.bh-savol { margin: 0; font: 800 clamp(19px, 5.4vw, 23px) / 1.25 'Montserrat Variable', Montserrat, sans-serif; }
+.bh-var { display: grid; gap: 10px; margin-top: 6px; }
+.bh-var button {
+  display: flex; gap: 12px; align-items: center; width: 100%; padding: 14px 16px; text-align: left; cursor: pointer;
+  border-radius: 18px; border: 1.5px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05); color: #fff;
+  font: 600 15px/1.35 var(--f-matn, Inter, sans-serif); transition: transform 0.15s, background 0.15s;
+}
+.bh-var b { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; flex: none; background: rgba(255, 255, 255, 0.1); font-weight: 800; }
+.bh-var button.ok { background: var(--y); border-color: var(--y); color: var(--n); transform: scale(1.02); }
+.bh-var button.ok b { background: var(--n); color: var(--y); }
+.bh-var button.xato { background: var(--r); border-color: var(--r); }
+.bh-vaqt { margin-top: auto; display: flex; justify-content: space-between; color: #94a3b8; font-size: 13px; font-weight: 700; }
+.bh-vaqt em { font-style: normal; color: #fff; }
+
+/* natija */
+.bh-halqa {
+  --p: 0%; position: relative; width: 180px; height: 180px; margin: 8px auto 0; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--y) 0 var(--p), rgba(255, 255, 255, 0.1) var(--p) 100%);
+}
+.bh-halqa::after { content: ''; position: absolute; inset: 14px; border-radius: 50%; background: var(--n); }
+.bh-halqa > div { position: relative; z-index: 1; text-align: center; }
+.bh-halqa b { display: block; font: 900 52px/1 'Montserrat Variable', Montserrat, sans-serif; }
+.bh-halqa span { color: #94a3b8; font-size: 12px; font-weight: 700; }
+.bh-halqa.yopiq b { color: var(--y); }
+.bh-markaz { margin: 0; text-align: center; color: #cbd5e1; font-weight: 600; }
+.bh-zaif { padding: 12px 14px; border-radius: 16px; background: rgba(214, 40, 58, 0.14); border: 1px solid rgba(214, 40, 58, 0.4); }
+.bh-zaif small { color: #fca5a5; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+.bh-zaif ul { margin: 6px 0 0; padding-left: 18px; font-weight: 600; font-size: 14px; }
+.bh-yuklan { color: #94a3b8; text-align: center; padding: 18px 0; }
+.bh-karta { display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 24px; background: #fff; color: var(--n); }
+.bh-karta h3 { margin: 0; font: 900 24px/1.1 'Montserrat Variable', Montserrat, sans-serif; color: var(--n); }
+.bh-teg { margin: 0; color: #64748b; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; }
+.bh-chip { display: flex; flex-wrap: wrap; gap: 6px; }
+.bh-chip span { padding: 6px 10px; border-radius: 99px; background: #f1f5f9; font-size: 12px; font-weight: 700; }
+.bh-kichik-q { margin: 4px 0 0; font-size: 12px; font-weight: 800; color: #64748b; }
+.bh-tezlik, .bh-narxlar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.bh-narxlar { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+.bh-tezlik button, .bh-narxlar button {
+  display: flex; flex-direction: column; gap: 2px; padding: 12px; text-align: left; cursor: pointer;
+  border-radius: 16px; border: 2px solid #e2e8f0; background: #fff; color: var(--n); font-family: inherit;
+}
+.bh-tezlik b, .bh-narxlar b { font: 900 17px 'Montserrat Variable', Montserrat, sans-serif; }
+.bh-tezlik small, .bh-narxlar small { color: #64748b; font-size: 12px; font-weight: 600; }
+.bh-narxlar s { color: #94a3b8; font-size: 12px; }
+.bh-tezlik button.on, .bh-narxlar button.on { border-color: var(--y); background: #fff8d6; }
+.bh-asoschi { margin: 0; display: flex; gap: 8px; align-items: center; color: var(--r); font-size: 13px; font-weight: 800; }
+.bh-tugma {
+  display: block; padding: 16px; border-radius: 16px; text-align: center; text-decoration: none;
+  background: var(--n); color: var(--y); font: 900 16px 'Montserrat Variable', Montserrat, sans-serif;
+}
+.bh-izoh { margin: 0; color: #64748b; font-size: 12px; text-align: center; }
+
+/* Dars tabidagi plitka */
+.bh-plitka {
+  position: relative; overflow: hidden; display: flex; align-items: center; gap: 14px;
+  padding: 18px; border-radius: 22px; text-decoration: none; background: #0f172a; color: #fff;
+}
+.bh-plitka:hover { text-decoration: none; }
+.bh-plitka::before { content: ''; position: absolute; width: 260px; height: 260px; right: -90px; top: -120px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 200, 0, 0.35), rgba(255, 200, 0, 0) 65%); }
+.bh-plitka__matn { position: relative; flex: 1; }
+.bh-plitka__matn small { color: #ffc800; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; }
+.bh-plitka__matn strong { display: block; margin-top: 2px; font: 900 20px/1.15 'Montserrat Variable', Montserrat, sans-serif; }
+.bh-plitka__matn span { display: block; margin-top: 4px; color: #cbd5e1; font-size: 13px; }
+.bh-plitka__60 { position: relative; font: 900 40px 'Montserrat Variable', Montserrat, sans-serif; color: #ffc800; }
