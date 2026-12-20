@@ -1001,3 +1001,22 @@
   object-position: 50% 30%;
   box-shadow: 0 0 0 2px rgba(255, 214, 90, 0.6), 0 6px 16px rgba(255, 184, 0, 0.35);
 }
+
+/* 20.12 (Sultan): A+ BAHOR 2027 sotuvi — chempionat lentasi o'rnida (to'q ko'k + sariq) */
+.chm-uy--bahor {
+  background: radial-gradient(120% 160% at 0% 0%, #1e2a4a 0%, #0f172a 70%);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.28);
+}
+.chm-uy__bahor {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+.chm-uy--bahor .chm-uy__m small {
+  color: #ffc800;
+}
+.chm-uy--bahor .chm-uy__tug {
+  background: #ffc800;
+  color: #0f172a;
+}

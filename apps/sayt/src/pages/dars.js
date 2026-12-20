@@ -6,6 +6,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { songgiQosh } from '../core/malumot.js';
 import { api } from '../core/api.js';
 import { blok, qator, kirishKerak, bosh, tugma, bolimBosh } from '../ui/komponent.js';
+import { ikon } from '../ui/ikon.js';
 import { kodForma } from './kod.js';
 import { qrTugma } from '../core/qr.js';
 import { vazifaUrl } from './dosye.js';
@@ -188,6 +189,7 @@ export default async function dars({ p, query }) {
         izoh: 'A+ guruh, repetitor va seminar darslari',
         qidiruv: 'Mavzu yoki topshiriq qidiring',
       }),
+      !faqatGuruh && !aplus?.student && !ustozmi ? bahorPlitka() : null,
       kod, // 39A: kod bilan kirish eng tepada
       ...[ichi].flat(),
       ...ustozQism,
@@ -198,13 +200,15 @@ export default async function dars({ p, query }) {
   };
 }
 
+// 20.12 (Sultan): A+ BAHOR 2027 sotuvi — Dars tabining eng tepasida (A+ guruhida bo'lmaganlarga)
+const bahorPlitka = () =>
+  h('a.bh-plitka', { href: '/bahor' }, h('img.bh-plitka__belgi', { src: '/rasm/bezak/bahor.webp', alt: '', 'aria-hidden': 'true', width: 64, height: 64, decoding: 'async' }), h('span.bh-plitka__matn', h('small', 'Sotuv ochildi'), h('strong', 'A+ BAHOR 2027'), h('span', 'Bepul test · 5 daqiqa')), ikon('strelka', { o: 20, sinf: 'bh-plitka__str' }));
+
 /** M17 + U25 (13.12): guruhsiz yoki mehmon — qadamlar bir qatorda, ochiq guruhlar; mehmonga «Bepul sinab ko'rish» yo'q (kirish yetarli). */
 function guruhsiz(join, mehmon = false) {
   const ochiq = join?.status === 'open' ? join.groups || [] : [];
   const yozil = '/dars/yozilish';
   return [
-    // 20.12 (Sultan: «Dars tabida»): A+ BAHOR 2027 voronkasiga kirish — 60 soniyalik test
-    h('a.bh-plitka', { href: '/bahor' }, h('span.bh-plitka__matn', h('small', 'A+ BAHOR 2027'), h('strong', 'Sertifikatdan necha ball olasiz?'), h('span', '5 savol · natija va sizga mos oqim')), h('span.bh-plitka__60', '60s')),
     h('p.dars-qadam-qator.kichik', 'Guruhni tanlang → yoziling, ustoz tasdiqlaydi → har kuni dars va topshiriq.'),
     blok(
       'Ochiq guruhlar',

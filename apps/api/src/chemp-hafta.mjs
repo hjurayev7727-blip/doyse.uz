@@ -170,6 +170,12 @@ export async function chempMukofot(S, t = Date.now()) {
         ),
       ]);
   }
+  // 20.12 (Sultan): A+ BAHOR 2027 sotuvi chempionat natijalaridan keyin ochiladi — har bir qatnashchiga o'z natijasi bilan taklif (bir marta, chpz belgisi ostida)
+  try {
+    out.bahor = await bahorTaklif(S, H);
+  } catch (e) {
+    console.error('chbahor', e?.stack || e);
+  }
   return out;
 }
 
@@ -205,3 +211,28 @@ export async function chempEloni(S, t = Date.now()) {
     if (await capSend(S, u.tg, [msgOf(u.tg, MATN[k], kb)], k === 'go' ? 'must' : k === 'rem' ? 'imp' : 'promo')) n++;
   return { [k]: n };
 }
+
+/** Chempionat qatnashchilariga A+ BAHOR 2027 taklifi: natija + /bahor tugmasi. */
+export async function bahorTaklif(S, H) {
+  const env = S.env || {};
+  if (!env.BOT_TOKEN || !env.OUTBOX) return 0;
+  const { results } = await S.db
+    .prepare(
+      'SELECT u.tg, MAX(u.togri) togri, MAX(u.jami) jami FROM sert_urinish u WHERE u.qonun = ? AND u.tugadi IS NOT NULL AND u.tg IS NOT NULL GROUP BY u.tg',
+    )
+    .bind(H.k)
+    .all();
+  const kb = {
+    inline_keyboard: [
+      [{ text: '🅰️ A+ BAHOR 2027 · joy band qilish', url: 'https://t.me/' + botName(env) + '?startapp=bahor' }],
+    ],
+  };
+  let n = 0;
+  for (const r of results || []) {
+    enqueue(S, [msgOf(r.tg, BAHOR_MATN.replace('{b}', r.togri + '/' + (r.jami || 45)), kb)]);
+    n++;
+  }
+  return n;
+}
+export const BAHOR_MATN =
+  '📊 <b>Chempionatdagi natijangiz: {b}</b>\n\n13-martgacha bu ballni A+ darajaga olib chiqamiz — <b>A+ BAHOR 2027</b> ochildi:\n• har kuni 30 daqiqalik test\n• 21:00 da nazorat\n• haftasiga 2 jonli ma’ruza\n\nAsoschi narxi: <b>69 000 so‘m/oy</b> — faqat birinchi 100 kishiga.';
