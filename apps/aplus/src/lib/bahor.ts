@@ -4,7 +4,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
  * 20.12 (Sultan, «FAQAT A+ BAHOR 2027» voronkasi, 2-bosqich): haftalik avto-oqim.
  * Guruh darajaga emas, QO'SHILGAN HAFTAGA qarab: ochiq oqim 7 kun yoki 15 kishi bo'lganda yopiladi va yangisi ochiladi.
  * 3 kishidan kam oqim (lekin bo'sh emas) oldingi oqimga qo'shiladi — «1 kishi bo'lsa ham davom etadi».
- * Sozlama: app_settings 'bahor' = { on, teacher_id, plan_id?, start?: 'YYYY-MM-DD', seats?: 15, days?: 7, min?: 3, options? }.
+ * Sozlama: app_settings 'bahor' = { on, teacher_id, plan_id?, start?: 'YYYY-MM-DD' (yo'q bo'lsa reja kalendar bo'yicha — shift 0; 20.12 Sultan: hammasi 13.03.2027 imtihongacha), seats?: 15, days?: 7, min?: 3, options? }.
  * Yo'q yoki on=false bo'lsa — hech narsa qilinmaydi.
  */
 export type BahorCfg = { on?: boolean; teacher_id?: string; plan_id?: number | null; start?: string | null; seats?: number; days?: number; min?: number; options?: unknown };
