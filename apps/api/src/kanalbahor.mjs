@@ -18,7 +18,9 @@ export const KP_MATN =
   '🎁 3 kun VIP bepul, keyin Premium oyiga 14 900 so‘m.\n\n' +
   '<b>Men sizga ishonaman. Bahorga tayyorgarlikni bugun boshlang 👇</b>';
 export const KP_KB = {
-  inline_keyboard: [[{ text: '🎓 Doyse imtihon — boshlash', url: 'https://t.me/doyse_uz_bot?startapp=sertifikat__sinov' }]],
+  inline_keyboard: [
+    [{ text: '🎓 Doyse imtihon — boshlash', url: 'https://t.me/doyse_uz_bot?startapp=sertifikat__sinov' }],
+  ],
 };
 
 export async function kanalBahor(S, t = now()) {
