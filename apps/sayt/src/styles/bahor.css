@@ -130,3 +130,53 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-ilmoq__savol { margin: 0; text-align: center; }
 .bh-plitka__belgi { position: relative; flex: none; width: 64px; height: 64px; object-fit: contain; }
 .bh-plitka__str { position: relative; flex: none; color: #ffc800; }
+
+/* 20.12 21:53 Sultan «juda oddiy, vau bo'lsin»: natija — to'q ko'k karta, sariq nur, sanaladigan halqa; taklif — joylar chizig'i, chegirma belgisi, yaltiroq tugma.
+   Faqat brend ranglari: to'q #0F172A, sariq #FFC800, qizil #D6283A, oq (+ yashil faqat to'g'ri javob). */
+.bh-natija--vau {
+  position: relative; overflow: hidden; padding: 26px 20px 22px; border-radius: 24px; color: #fff;
+  background: radial-gradient(120% 70% at 50% -10%, rgba(255, 200, 0, .28), rgba(255, 200, 0, 0) 60%), #0f172a;
+  box-shadow: 0 18px 40px -18px rgba(15, 23, 42, .55);
+}
+.bh-natija--vau::after { content: ''; position: absolute; inset: auto -60px -80px auto; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 200, 0, .18), rgba(255, 200, 0, 0) 70%); pointer-events: none; }
+.bh-natija__belgi { position: absolute; top: 14px; left: 14px; width: 44px; height: 44px; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .35)); }
+.bh-halqa--toq { width: 196px; height: 196px; background: conic-gradient(var(--sariq, #ffc800) var(--p), rgba(255, 255, 255, .1) 0); box-shadow: 0 0 40px rgba(255, 200, 0, .25); }
+.bh-halqa--toq > div { width: 156px; height: 156px; background: #0f172a; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+.bh-halqa--toq b { color: #fff; font-size: 48px; }
+.bh-halqa--toq span { color: #cbd5e1; }
+.bh-nuqtalar { display: flex; gap: 8px; }
+.bh-nuqtalar i {
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: 800 14px/1 var(--f-sarlavha); font-style: normal; color: #fff;
+  animation: bh-pop .35s calc(var(--k) * 90ms + .5s) both cubic-bezier(.3, 1.6, .5, 1);
+}
+.bh-nuqtalar i.ok { background: var(--ok, #17803d); }
+.bh-nuqtalar i.xato { background: #d6283a; }
+@keyframes bh-pop { from { transform: scale(0); opacity: 0; } }
+.bh-daraja { display: flex; flex-direction: column; gap: 2px; }
+.bh-daraja b { font: 800 20px/1.2 var(--f-sarlavha); color: var(--sariq, #ffc800); }
+.bh-daraja span { font-size: 14px; color: #e2e8f0; }
+.bh-natija--vau .bh-zaif small { color: #ff8a96; }
+.bh-natija--vau .bh-chiplar span { background: rgba(214, 40, 58, .18); color: #fff; box-shadow: inset 0 0 0 1px rgba(214, 40, 58, .55); }
+.bh-kun { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 16px; background: rgba(255, 255, 255, .07); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+.bh-kun > b { font: 900 34px/1 var(--f-sarlavha); color: var(--sariq, #ffc800); }
+.bh-kun > span { display: flex; flex-direction: column; text-align: left; font-weight: 800; }
+.bh-kun small { font-size: 12px; font-weight: 600; color: #cbd5e1; }
+
+.bh-oqim { border-radius: 24px; box-shadow: 0 18px 40px -22px rgba(15, 23, 42, .35); }
+.bh-oqim__tepa { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.bh-oqim__tepa > div { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.bh-jonli { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 99px; background: #fdeaea; color: #8f1422; font-size: 12px; font-weight: 800; }
+.bh-jonli .bh-nuqta { animation: bh-puls 1.6s infinite; }
+@keyframes bh-puls { 50% { box-shadow: 0 0 0 7px rgba(214, 40, 58, 0); } }
+.bh-joylar { display: flex; flex-direction: column; gap: 6px; }
+.bh-joylar__chiziq { height: 10px; border-radius: 99px; background: var(--sariq-och); overflow: hidden; }
+.bh-joylar__chiziq i { display: block; height: 100%; min-width: 10px; border-radius: inherit; background: linear-gradient(90deg, var(--sariq, #ffc800), #f59e0b); }
+.bh-joylar small { font-size: 13px; color: var(--matn-2, #475467); }
+.bh-joylar small b { color: var(--matn); }
+.bh-narxlar button { position: relative; }
+.bh-narxlar b small { font: 700 13px var(--f-matn, inherit); color: var(--matn-2, #475467); }
+.bh-chegirma { position: absolute; top: -9px; right: 10px; padding: 3px 8px; border-radius: 99px; background: #d6283a; color: #fff; font: 800 11px/1.2 var(--f-sarlavha); font-style: normal; }
+.bh-cta { position: relative; overflow: hidden; box-shadow: 0 10px 24px -10px rgba(255, 200, 0, .9); }
+.bh-cta::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .55) 50%, transparent 70%); transform: translateX(-100%); animation: bh-yalt 2.8s 1.2s infinite; }
+@keyframes bh-yalt { 40%, 100% { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .bh-nuqtalar i, .bh-jonli .bh-nuqta, .bh-cta::after { animation: none; } }
