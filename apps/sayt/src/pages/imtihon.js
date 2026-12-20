@@ -271,6 +271,15 @@ export function testEkran(t, tur) {
     document.documentElement.classList.remove('toliq-ekran');
     mount(ildiz, t.natija ? t.natija(r) : natijaEkran(t, A, r, tur));
     scrollTo({ top: 0 });
+    // 20.12: chempionatda tahlil (to'g'ri javoblar) chempionat yopilgach beriladi — sahifa ochiq tursa, o'zi yangilanadi
+    if (r.yopiq && !t.natija) {
+      const kut = Math.max(5e3, r.yopiq - Date.now() + 15e3);
+      if (kut < 3 * 3600e3)
+        setTimeout(async () => {
+          const r2 = await api('sert.finish', { token: S.token, id: t.id, javoblar: A });
+          if (!r2.err && r2.res && ildiz.isConnected) mount(ildiz, natijaEkran(t, A, r2, tur));
+        }, kut);
+    }
   }
 
   const panel = h(
@@ -316,7 +325,7 @@ function natijaEkran(t, A, r, tur) {
   const zaif = h('div');
   const zaifChiz = nomi => mount(zaif, zaifGrafik(guruhla((r.res || []).map(x => ({ ok: x.ok, nom: nomi.get(x.qo) || String(x.s || '').split(/[,;]|\s+\d/)[0].trim() })))));
   if ((r.res || []).some(x => x.qo)) sertUy().then(u => zaifChiz(new Map((u?.qonunlar || []).map(q => [q.id, q.nom]))));
-  else zaifChiz(new Map());
+  else if (!r.yopiq) zaifChiz(new Map());
   const qayta = tur === 'qonun' ? '/imtihon/qonun' + location.search : tur === 'sinov' ? '/imtihon/sinov' + location.search : null;
   const fan = tur === 'fan';
   return h(
@@ -337,7 +346,9 @@ function natijaEkran(t, A, r, tur) {
       ),
     ),
     zaif,
-    h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
+    r.yopiq
+      ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Savollar tahlili'), h('p', 'Natijangiz saqlandi. To‘g‘ri javoblar va tahlil chempionat yakunlangach, ' + new Date(r.yopiq).toLocaleTimeString('uz', { hour: '2-digit', minute: '2-digit' }) + ' dan keyin ochiladi — bu sahifani yopmasangiz, shu yerda o‘zi chiqadi. Boshqalar hali yechayotgani uchun javoblar oldinroq ko‘rsatilmaydi.'))
+      : h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
     muallif({ tuzgan: DOYSE_MUALLIF }),
   );
 }

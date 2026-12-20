@@ -40,11 +40,27 @@ const shuf = (a, r = Math.random) => {
   return b;
 };
 
-/** Hafta savollari — birinchi kirgan odam tanlaydi va kv ga yozadi, qolganlar o'shani oladi (hamma uchun bir xil). */
+// 20.12 (Sultan): chempionat savollari T-760 rasmiy namunasi tartibida, qiyin, 19.12 imtihonida tushganlar bilan — oldindan tuzilgan to'plam.
+// 1–5 huquq nazariyasi, 6–32 qonunlar T-760 ketma-ketligida (JK, OK, MK, Konstitutsiya, ramzlar, fuqarolik, ... tabiat, saylov, xalqaro),
+// 33–35 bitta kazusga 3 savol, 36–45 ochiq. Yangi/import savollar sert_savol da holat='yashirin' (manba 'chemp20261220:*') —
+// mashq va 40 variantga tushmaydi, chempionat boshlanmaguncha hech qayerda ko'rinmaydi. 19.12 tushganlar: 3 (JK 148), 26 va 42 (MJtK 56¹),
+// 31 (Saylov kodeksi 93¹), 39 (Iste'mol qonuni 19-modda, 20 kun), 15 (mahalliy hokimiyat), 17 va 32 (xalqaro shartnomalar).
+export const TOPLAM = {
+  chemp20261220: [
+    4342, 4343, 4354, 4344, 4345, 230, 349, 1582, 38, 1517, 1267, 19, 1905, 2361, 1359, 1725, 1607, 347, 269, 256, 2336, 2198, 2204,
+    2355, 1271, 4355, 224, 302, 1660, 284, 4357, 1351, 4346, 4347, 4348, 4349, 4350, 1118, 4358, 4351, 4352, 4356, 4353, 1083, 1198,
+  ],
+};
+
+/** Hafta savollari — tayyor to'plam (TOPLAM) bo'lsa o'sha, bo'lmasa birinchi kirgan odam tasodifiy tanlaydi va kv ga yozadi (hamma uchun bir xil). */
 async function toplam(S, H) {
   const kk = 'chs_' + H.k,
     bor = await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(kk).first();
   if (bor) return J(bor.v, []);
+  if (TOPLAM[H.k]) {
+    await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(kk, JSON.stringify(TOPLAM[H.k])).run();
+    return J((await S.db.prepare('SELECT v FROM kv WHERE k = ?').bind(kk).first())?.v, TOPLAM[H.k]);
+  }
   const pick = (tur, n) =>
     S.db
       .prepare("SELECT id FROM sert_savol WHERE holat = 'ok' AND tur = ? ORDER BY RANDOM() LIMIT ?")
@@ -83,13 +99,16 @@ export async function chempBoshla(S, b) {
   const id = U?.id || crypto.randomUUID(),
     ts = U?.ts || t,
     vaqt = Math.max(60, Math.floor((Math.min(H.close, ts + CH_SERT.min * 60e3) - t) / 1000));
-  if (!U)
-    await S.db
+  if (!U) {
+    // 20.12: bitta odamga bitta urinish — ikki marta tez bosilsa ham (INSERT ... WHERE NOT EXISTS bitta atomar amal)
+    const ins = await S.db
       .prepare(
-        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        'INSERT INTO sert_urinish (id, tg, tur, qonun, savollar, jami, vaqt, ts) SELECT ?, ?, ?, ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM sert_urinish WHERE qonun = ? AND tg = ?)',
       )
-      .bind(id, who.tg, 'rasmiy', H.k, JSON.stringify(L), L.length, vaqt, t)
+      .bind(id, who.tg, 'rasmiy', H.k, JSON.stringify(L), L.length, vaqt, t, H.k, who.tg)
       .run();
+    if (!ins.meta?.changes) return chempBoshla(S, b); // parallel so'rov allaqachon yaratgan — o'shani davom ettiramiz
+  }
   return {
     ok: 1,
     id,

@@ -55,6 +55,19 @@ const str = (v, n) =>
     .trim()
     .slice(0, n);
 
+// 20.12: yakshanba chempionati urinishlari (qonun = 'chempYYYYMMDD'). Savollar hamma uchun bir xil, shuning uchun
+// chempionat yopilguncha (close + 2 daqiqa) natijada to'g'ri javoblar, izohlar va qaysi savol to'g'ri/xato ekani berilmaydi —
+// erta tugatgan odam javoblarni boshqalarga tarqata olmasin. Ball (togri/jami, tur bo'yicha) darhol ko'rinadi.
+export const chempK = q => /^chemp\d{8}$/.test(String(q || ''));
+export function chempYop(U, natija, t = Date.now()) {
+  if (!chempK(U?.qonun)) return natija;
+  const k = String(U.qonun).slice(5),
+    close = Date.UTC(+k.slice(0, 4), +k.slice(4, 6) - 1, +k.slice(6, 8), 15, 0) + 90 * 60e3; // 20:00 TK = 15:00 UTC, 90 daqiqa
+  if (t > close + 2 * 60e3) return natija;
+  const { res, ...qolgan } = natija || {};
+  return { ...qolgan, yopiq: close + 2 * 60e3 };
+}
+
 // Ochiq javobni solishtirish uchun: kichik harf, tutuq belgisi bir xil, tinish belgilarsiz, bitta bo'shliq
 export const norm = s =>
   String(s ?? '')
@@ -359,6 +372,8 @@ export const PUBLIC_SERT = {
     const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
     if (!U) return { err: 'id' };
     if (U.tugadi) return { err: 'done' };
+    // 20.12: chempionatda (hamma uchun bir xil savollar) bittalab tekshirish yo'q — aks holda javoblar test paytida ochilib qoladi
+    if (chempK(U.qonun)) return { err: 'chemp' };
     const who = await webWho(S, b);
     if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
     const L = J(U.savollar, []),
@@ -418,7 +433,7 @@ export const PUBLIC_SERT = {
   async 'sert.finish'(S, b) {
     const U = await S.db.prepare('SELECT * FROM sert_urinish WHERE id = ?').bind(str(b.id, 40)).first();
     if (!U) return { err: 'id' };
-    if (U.tugadi) return { ok: 1, ...J(U.natija, {}), takror: 1 };
+    if (U.tugadi) return { ok: 1, ...chempYop(U, J(U.natija, {})), takror: 1 };
     const who = await webWho(S, b);
     if (U.tg && U.tg !== who?.tg) return { err: 'auth' };
     let L = J(U.savollar, []),
@@ -450,7 +465,10 @@ export const PUBLIC_SERT = {
       const a = A[i];
       if (r.tur === 'o') {
         const acc = J(r.javob, []),
-          ok = a != null && String(a).trim() !== '' && (mos(a, acc) || (await aiMos(S, b, who, r.q, acc, a)));
+          ochiq = String(a ?? '').trim(),
+          // 20.12: chempionatda AI faqat qisqa javobga (son/so'z/modda) — uzun matn bilan AI'ni «aldash» yo'li yopiq
+          aiMumkin = !chempK(U.qonun) || (ochiq.length <= 60 && !/\n/.test(ochiq)),
+          ok = ochiq !== '' && (mos(a, acc) || (aiMumkin && (await aiMos(S, b, who, r.q, acc, a))));
         res.push({
           i,
           qo: r.qonun,
@@ -499,7 +517,7 @@ export const PUBLIC_SERT = {
       .run();
     if (!up.meta?.changes) {
       const again = await S.db.prepare('SELECT natija FROM sert_urinish WHERE id = ?').bind(U.id).first();
-      return { ok: 1, ...J(again?.natija, natija), takror: 1 }; // parallel ikkinchi yuborish — birinchi natija qoladi
+      return { ok: 1, ...chempYop(U, J(again?.natija, natija)), takror: 1 }; // parallel ikkinchi yuborish — birinchi natija qoladi
     }
     // 26.11 (egasi 4-poll): sertifikat testi fanlar bilan bitta tizimda — faollik, seriya, XP (2×), tanga (to'g'ri javob),
     // haftalik reyting, OTM ligasi, mavsum poygasi va vazifalar addAct orqali (mini6 m6.tq.done bilan bir xil qoida)
@@ -516,7 +534,7 @@ export const PUBLIC_SERT = {
           .filter(x => x.tur === 'y1' && Number.isInteger(A[x.i]) && A[x.i] >= 0)
           .map(x => ({ id: L[x.i][0], ok: x.ok })),
       );
-    return { ok: 1, ...natija, ...(pk ? { xp: 2 * togri, coin: togri } : {}) };
+    return { ok: 1, ...chempYop(U, natija), ...(pk ? { xp: 2 * togri, coin: togri } : {}) };
   },
 
   // 26.11 (egasi 4-poll): «Aqlli mashq» sertifikat rejimida — oxirgi 30 ta testdagi xato bir javobli savollar (10 tagacha)
