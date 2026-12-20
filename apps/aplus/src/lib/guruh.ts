@@ -87,6 +87,11 @@ export function uzNow(d = new Date()) {
   return { day: uzDate(d), h: p.getHours(), m: p.getMinutes(), dow: p.getDay(), mins: p.getHours() * 60 + p.getMinutes() };
 }
 
+/** Kechki nazorat soati: A+ BAHOR oqimlari — 21:00, qolgan guruhlar — 20:00 */
+export const eveningHour = (g: Pick<CourseGroup, "name">): 20 | 21 => (/bahor/i.test(g.name) ? 21 : 20);
+/** Matndagi «20:00» — guruhning nazorat soati bilan */
+const soat = (g: Pick<CourseGroup, "name">, t: string) => (eveningHour(g) === 21 ? t.replace(/20:00/g, "21:00") : t);
+
 export async function courseGroups(): Promise<CourseGroup[]> {
   const { data } = await db().from("group_courses").select("groups!inner(id, name, tg_chat_id, free_code, teacher_id, archived_at, quiz_days, personal_care)")
     .returns<{ groups: CourseGroup & { archived_at: string | null } }[]>();
@@ -303,7 +308,7 @@ export async function morningPost(g: CourseGroup, day: string, deadline = Date.n
   const miss = missAll.filter((m) => !staff.has(m.id));
   const left = daysLeft(day);
   const greet = `☀️ <b>${pick(day, MORNING_GREET)}</b>`;
-  const push = pick(`${day}p`, MORNING_PUSH(left));
+  const push = soat(g, pick(`${day}p`, MORNING_PUSH(left)));
   const head = `<b>${dayLabel(day)}${topic ? ` · ${esc(topic)}` : ""}</b>`;
   const list = [
     ...(pdf ? ["1. O‘qish materiali (PDF — pastda)"] : []),
@@ -364,7 +369,7 @@ export async function taskPost(g: CourseGroup, day: string, t: DayTask): Promise
   const due = dueDay === day ? "Bugun 23:59 gacha" : `${WEEK[new Date(`${dueDay}T12:00:00Z`).getUTCDay()]}, ${dueLabel(t.due_at)} gacha`;
   const close = t.kind === "modul"
     ? "Bu modulning yakuni, jiddiy yondashing!"
-    : pick(`${day}${t.kind}`, TASK_CLOSE);
+    : soat(g, pick(`${day}${t.kind}`, TASK_CLOSE));
   const text = [
     `${pick(`${day}e${t.kind}`, ["☝️", "📌", "🔔", "⚡️", "📝"])} <b>${pick(`${day}${t.kind}h`, TASK_HEAD)}</b>`,
     ...[await everyone(g)].filter(Boolean),
@@ -429,7 +434,7 @@ export async function eveningPost(g: CourseGroup, day: string): Promise<void> {
   const base = (!lazy.length
     ? `${pick(`${day}a`, ALL_DONE(done.map(name).join(", "), left))}${heroLine.length ? `\n\n${heroLine[0]}` : ""}${quiz ? "\n\n21:00 da quizda ko‘rishamiz." : ""}`
     : [
-        layout === 2 ? `⏳ <b>Imtihonga ${left} kun. 20:00 hisobi:</b>` : pick(`${day}eh`, EVENING_HEAD),
+        layout === 2 ? `⏳ <b>Imtihonga ${left} kun. ${eveningHour(g)}:00 hisobi:</b>` : pick(`${day}eh`, EVENING_HEAD),
         ...(heroLine.length && layout !== 2 ? ["", heroLine[0]] : []),
         ...blocks.filter((b) => b.length).flatMap((b) => ["", ...b]),
         ...(heroLine.length && layout === 2 ? ["", heroLine[0]] : []),
@@ -932,7 +937,7 @@ export async function greetNewMember(chatId: number, u: TgUser): Promise<void> {
       text: `👋 <b>Xush kelibsiz, ${mention(u.id, cleanName(nameOf(u), u.username))}!</b>\n\nTanishtiruv guruh tepasida qadalgan postda. Bugungi dars va topshiriqlar pastdagi tugmada 👇`,
     });
     const { data: p } = await db().from("profiles").select("id").eq("telegram_id", u.id).maybeSingle<{ id: string }>();
-    if (p) await notifyUser(p.id, `👋 <b>${esc(cleanName(nameOf(u), u.username))}, «${esc(g.name)}» guruhiga xush kelibsiz!</b>\n\nKunlik tartib: 06:00 dars · 09:00 test · 14:00 vazifa · 20:00 hisob · 21:00 quiz.\nBoshlash uchun bugungi darsni oching 👇`, { text: "📖 Bugungi dars", path: "/app/dars" }, [], "group");
+    if (p) await notifyUser(p.id, `👋 <b>${esc(cleanName(nameOf(u), u.username))}, «${esc(g.name)}» guruhiga xush kelibsiz!</b>\n\nKunlik tartib: ${eveningHour(g) === 21 ? "06:00 dars · 09:00 test · 14:00 vazifa · 21:00 nazorat" : "06:00 dars · 09:00 test · 14:00 vazifa · 20:00 hisob · 21:00 quiz"}.\nBoshlash uchun bugungi darsni oching 👇`, { text: "📖 Bugungi dars", path: "/app/dars" }, [], "group");
   } catch (e) {
     console.error("greet", (e as Error).message);
   }
@@ -958,13 +963,19 @@ export async function runTick(d = new Date()): Promise<Record<string, unknown>> 
   if (now.mins >= 12 * 60 && now.mins < 12 * 60 + 10 && (await once(`invite:${now.day}`))) {
     for (const g of groups) out.invited = await inviteMissing(g).catch(() => 0);
   }
-  // 20:00 — guruhda bajarmaganlar, shaxsiy eslatma, qarzlar; juma — reyting
+  // 20:00 — guruhda bajarmaganlar, shaxsiy eslatma, qarzlar; juma — reyting.
+  // 20.12 (Sultan, 31-poll): A+ BAHOR oqimlarida nazorat 21:00 da (shaxsiy eslatma 20:00 da qoladi — nazoratdan 1 soat oldin)
   if (now.mins >= 20 * 60 && now.mins < 20 * 60 + 30) {
-    for (const g of groups) await eveningPost(g, now.day).catch(failed("tick evening"));
+    for (const g of groups.filter((x) => eveningHour(x) === 20)) await eveningPost(g, now.day).catch(failed("tick evening"));
     if (await once(`pending:${now.day}`)) {
       out.pending = await remindCoursePending();
-      for (const g of groups) await debtReminders(g).catch(failed("tick debts"));
+      for (const g of groups.filter((x) => eveningHour(x) === 20)) await debtReminders(g).catch(failed("tick debts"));
     }
+  }
+  if (now.mins >= 21 * 60 && now.mins < 21 * 60 + 30) {
+    const late = groups.filter((x) => eveningHour(x) === 21);
+    for (const g of late) await eveningPost(g, now.day).catch(failed("tick evening 21"));
+    if (late.length && (await once(`pending21:${now.day}`))) for (const g of late) await debtReminders(g).catch(failed("tick debts 21"));
   }
   // Juma 20:20 — reyting (20:00 hisobidan alohida, keyin)
   if (now.dow === 5 && now.mins >= 20 * 60 + 20 && now.mins < 20 * 60 + 50) for (const g of groups) await fridayRating(g, now.day).catch(failed("tick rating"));

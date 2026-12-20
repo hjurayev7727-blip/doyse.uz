@@ -12,6 +12,7 @@ import { vazifaUrl } from './dosye.js';
 import GIPER from '../data/sert-giper.json';
 import { komp, fanMuqova, darsTur, GURUH_RANG, ustMatn } from '../ui/komp.js';
 import './dars.css';
+import '../styles/bahor.css';
 
 
 // S41 (12.12): 3 ta katta plitka olib tashlandi — Bugun kartasi, kod maydoni va vazifalar to'g'ridan-to'g'ri sahifada.
@@ -202,6 +203,8 @@ function guruhsiz(join, mehmon = false) {
   const ochiq = join?.status === 'open' ? join.groups || [] : [];
   const yozil = '/dars/yozilish';
   return [
+    // 20.12 (Sultan: «Dars tabida»): A+ BAHOR 2027 voronkasiga kirish — 60 soniyalik test
+    h('a.bh-plitka', { href: '/bahor' }, h('span.bh-plitka__matn', h('small', 'A+ BAHOR 2027'), h('strong', 'Sertifikatdan necha ball olasiz?'), h('span', '5 savol · natija va sizga mos oqim')), h('span.bh-plitka__60', '60s')),
     h('p.dars-qadam-qator.kichik', 'Guruhni tanlang → yoziling, ustoz tasdiqlaydi → har kuni dars va topshiriq.'),
     blok(
       'Ochiq guruhlar',

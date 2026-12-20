@@ -172,7 +172,10 @@ async function startAssignment(sql: Sql, a: A) {
   const docs = ids(asg.doc_numbers);
   let qs: number[];
   if (docs.length > 0) {
-    qs = [...(await pickDoc(sql, user, docs, asg.question_count ?? 10, false)), ...(await pickDoc(sql, user, docs, asg.written_count, true))];
+    // 20.12 (A+ BAHOR 2027): Turbo tezlikdagi o‘quvchiga kunlik test (kind quiz) 2 barobar savol (60 tagacha); haftalik/modul emas; faqat BAHOR oqimlarida
+    const n = Number(asg.question_count ?? 10);
+    const turbo = asg.course_item_id != null && asg.kind === "quiz" && (await one(sql, `SELECT 1 FROM groups g JOIN app_settings s ON s.key = 'tempo:' || ? WHERE g.id = ? AND lower(g.name) LIKE '%bahor%' AND s.value LIKE '%"turbo"%'`, [user, asg.group_id]));
+    qs = [...(await pickDoc(sql, user, docs, turbo ? Math.min(60, n * 2) : n, false)), ...(await pickDoc(sql, user, docs, asg.written_count, true))];
   } else {
     if (asg.topic_id == null) return { ok: false, reason: "no_topic" };
     qs = await pickPractice(sql, user, asg.topic_id, asg.question_count ?? 10);

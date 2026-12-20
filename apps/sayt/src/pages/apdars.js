@@ -407,7 +407,7 @@ async function yozilish(query) {
     if (tanlangan) return guruhHaqida(tanlangan);
     return sahifa(nom, h('div.ruyxat', G.map(x => h('a.qator', { href: '/dars/yozilish?g=' + x.id }, h('span.qator__ikon', ikon('odamlar')), h('span.qator__matn', h('strong', x.name), h('small', [x.teacher_name, x.members && x.members + ' a’zo', narxDan(x)].filter(Boolean).join(' · '))), ikon('ong', { o: 18, sinf: 'qator__strelka' })))));
   }
-  const st = { g: tanlangan?.id || G[0].id, o: null, img: null };
+  const st = { g: tanlangan?.id || G[0].id, o: query.get('o') || null, img: null }; // 20.12: /bahor dan tanlangan tarif
   const joy = h('div.ap-yoz');
   const xabar = h('div');
   const ism = h('input.kiritma', { maxlength: 120, autocomplete: 'name', value: J.name || '', 'aria-label': 'Ism-familiya' });

@@ -126,6 +126,7 @@ for (const s of ['vazifalar', 'bildirishnomalar', 'tolovlar', 'sozlamalar']) yol
 yol('/tariflar', () => import('./pages/tarif-sotuv.js')); // 18.12: Premium/VIP sotuv sahifasi
 yol('/maqolalar', () => P.shaxsiy().then(m => ({ default: c => m.default({ ...c, sahifa: 'maqolalar' }) })));
 yol('/yordam', P.yordam);
+yol('/bahor', () => import('./pages/bahor.js'), { ichki: true }); // 20.12: A+ BAHOR 2027 voronkasi (test → natija → oqim)
 yol('/aplus', () => import('./pages/aplus.js')); // 12.12: @aplushuquq_bot kirish nuqtasi (tanishuv → o'z joyi)
 yol('/diplom', () => import('./pages/diplom.js'), { ichki: true, toliq: true });
 for (const y of ['/maxfiylik', '/shartlar']) yol(y, () => import('./pages/huquqiy.js'));

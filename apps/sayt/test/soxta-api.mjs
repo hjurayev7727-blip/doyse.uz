@@ -68,6 +68,7 @@ const APLUS = {
   'dars.read': () => ({ ok: 1 }),
   'dars.start': j => (j.id === 102 ? { ok: 0, reason: 'template' } : { ok: 1, id: j.id === 3 ? 902 : 901 }),
   'dars.join': () => ({ ok: 1, message: 'Chek admin tekshiruviga yuborildi.' }),
+  'dars.tempo': j => ({ ok: 1, tempo: j.tempo }),
   'dars.payme': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   attempt: j => ({ ok: 1, attempt: { id: +j.id, mode: +j.id === 902 ? 'mock' : 'practice', question_ids: AQ.map(q => q.id), deadline_at: new Date(Date.now() + 5400e3).toISOString(), finished_at: +j.id === 903 ? 1 : null, correct_count: 3, scaled_score: 61, grade: 'B', breakdown: { byDoc: [{ title: 'Jinoyat kodeksi', earned: 8, max: 10 }, { title: 'JPK', earned: 4, max: 10 }] } }, questions: AQ, answers: [] }),
   answer: j => ({ ok: 1, correct: j.q === 1 ? (j.response.index === 2) : true, answer: j.q === 1 ? { index: 2 } : j.response, explanation: 'JK 16-modda: obyekt, obyektiv tomon, subyekt, subyektiv tomon.', sourceNote: 'JK 16-m.' }),
@@ -258,6 +259,13 @@ const POST = {
   'web.live.soni': () => ({ ok: 1, n: Number(process.env.SOXTA_DARSDA ?? 32) }),
   'kvota.ol': (b) => ({ ok: 1, n: Number(b?.n) || 10, qoldi: 10 }),
   'web.ev': () => ({ ok: 1 }),
+  'web.bahor.test': () => ({ ok: 1, nom: { 1: 'Jinoyat kodeksi', 2: 'Konstitutsiya', 3: 'Fuqarolik kodeksi', 4: 'Mehnat kodeksi', 5: 'Oila kodeksi' }, qs: [
+    { id: 's1', t: 1, q: 'Umumiy qoidaga ko‘ra jinoiy javobgarlik necha yoshdan boshlanadi?', o: ['14 yoshdan', '16 yoshdan', '18 yoshdan', '13 yoshdan'], c: 1 },
+    { id: 's2', t: 2, q: 'O‘zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?', o: ['5 yil', '7 yil', '4 yil', '6 yil'], c: 1 },
+    { id: 's3', t: 3, q: 'Fuqarolik muomala layoqati to‘liq hajmda necha yoshdan vujudga keladi?', o: ['16', '18', '21', '14'], c: 1 },
+    { id: 's4', t: 4, q: 'Haftalik ish vaqtining normal muddati necha soatdan oshmasligi kerak?', o: ['36', '40', '42', '48'], c: 1 },
+    { id: 's5', t: 5, q: 'Nikoh yoshi umumiy qoidaga ko‘ra necha yosh?', o: ['17', '18', '19', '16'], c: 1 },
+  ] }),
   'live.join': () => ({ ok: 1, pid: 'p' + Math.random().toString(36).slice(2, 8), title: 'Zaruriy mudofaa' }),
   'live.state': b => {
     if (b.code === '000000') { globalThis.LB ||= Date.now(); const k = Math.min(ISMLAR.length, Math.floor((Date.now() - LB) / 700)); return { ok: 1, title: 'Zaruriy mudofaa', ph: 'lobby', i: 0, n: 10, board: ISMLAR.slice(0, k).map(n => ({ n, s: 0, ok: 0, no: 0 })) }; }
@@ -286,7 +294,7 @@ const POST = {
   'web.cls.my': () => ({ ok: 1, list: ROL === 'mehmon' ? [] : [{ id: 'c1', nom: '3-guruh', fan: 'jh', ustoz: 'Aziz Karimov' }] }),
   'web.cls.view': () => ({ ok: 1, nom: '3-guruh', rating: [{ o: 1, name: 'Madina', ball: 320 }, { o: 2, name: 'Sardor', ball: 290, me: 1 }] }),
   'web.aplus': j =>
-    APLUS[j.x] ? APLUS[j.x](j) : j.x === 'dars.home' && ROL === 'guruhsiz' ? { ok: 1, join: { status: 'open', name: 'Sardor Aliyev', has_phone: 0, payme: 1, card: { number: '8600 1234 5678 9012', holder: 'A. Karimov', note: '' }, groups: [{ id: 7, name: 'A+ 4-guruh', teacher_name: 'Aziz Karimov', members: 18, options: [{ code: 'm1', title: '1 oy', price_uzs: 290000 }, { code: 'm3', title: '3 oy', price_uzs: 690000, list_price_uzs: 870000 }] }] } } :
+    APLUS[j.x] ? APLUS[j.x](j) : j.x === 'dars.home' && ROL === 'guruhsiz' ? { ok: 1, join: { status: 'open', name: 'Sardor Aliyev', has_phone: 0, payme: 1, card: { number: '8600 1234 5678 9012', holder: 'A. Karimov', note: '' }, groups: [{ id: 7, name: 'A+ 4-guruh', teacher_name: 'Aziz Karimov', members: 18, options: [{ code: 'm1', title: '1 oy', price_uzs: 290000 }, { code: 'm3', title: '3 oy', price_uzs: 690000, list_price_uzs: 870000 }] }, { id: 9, name: 'A+ BAHOR · 1-oqim', teacher_name: 'Sultan Juraev', members: 11, options: [{ code: 'oy', title: 'Oylik', price_uzs: 69000, list_price_uzs: 99000 }, { code: 'paket', title: 'Imtihongacha', price_uzs: 299000 }] }] } } :
     j.x === 'dars.home'
       ? { ok: 1, student: { group: { id: 1, name: 'A+ 3-guruh', paid_until: new Date(Date.now() + 7 * 864e5).toISOString() }, is_today: 1, topic: 'Jinoyat tarkibi', steps: [{ key: 'read', n: 1, title: 'Material o‘qish', state: 'done' }, { key: 'quiz', n: 2, title: 'Test 20 savol', state: 'todo', assignmentId: 101, chip: 'Boshlash' }, { key: 'kazus', n: 3, title: 'Kazus', state: 'todo', assignmentId: 102 }], debts: [{ id: 9, title: 'Kazus: o‘g‘irlik', sub: '2 kun kechikdi' }], rating: [{ place: 1, name: 'Madina', total: 410 }, { place: 2, name: 'Sardor', total: 380, me: 1 }], my_place: 2, past: [], material: { id: 55, topic: 'Jinoyat tarkibi', label: '11-dekabr materiali', read: 0, files: [{ title: 'Jinoyat tarkibi — konspekt', url: 'https://example.com/a.pdf' }, { title: 'Sud amaliyoti', url: '' }], key_numbers: [{ n: 'JK 14', l: 'jinoyat tushunchasi' }, { n: 'JK 16', l: 'tarkib' }] }, live: { title: 'Jonli quiz: tarkib', mine: 8, total: 10, place: 3 } } }
       : { ok: 1, tasks: [{ id: 3, title: 'Haftalik test', question_count: 30, due_at: new Date(Date.now() + 3 * 864e5).toISOString(), done: false }], attendance: [{ day: '09.12', ok: true }, { day: '10.12', ok: false }], questions: [], paid_until: new Date(Date.now() + 7 * 864e5).toISOString() },

@@ -152,6 +152,13 @@ export async function darsAction(a: AplusAction, b: Body, me: Me, tg: number) {
       const { env } = await import("@/lib/env");
       return { url: paymeCheckoutUrl(cfg, { code: r.code, amountUzs: r.amount_uzs }, `${env().NEXT_PUBLIC_SITE_URL}/app/dars?payme=${r.code}`) };
     }
+    case "dars.tempo": {
+      // 20.12 (A+ BAHOR 2027, 6d–6h): o'quvchi tezligi — Standart (20 savol) yoki Turbo (2 barobar). Migratsiyasiz: app_settings «tempo:<uid>».
+      const tempo = b.tempo === "turbo" ? "turbo" : b.tempo === "standart" ? "standart" : null;
+      if (!tempo) return { err: "tempo" };
+      const { error } = await admin.from("app_settings").upsert({ key: `tempo:${uid}`, value: { t: tempo } });
+      return error ? { err: "fail" } : { ok: 1, tempo };
+    }
     case "dars.remind": {
       // S46/S47 (12.12): ustoz qarzdorga (full_name) yoki barcha qarzdorlarga bot orqali eslatma; har o'quvchiga kuniga bir marta
       const taught = await teacherGroups(uid);
