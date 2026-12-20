@@ -244,6 +244,30 @@ const CRON_DAILY = '0 19 * * *',
 const MAX_BODY = 30000,
   MAX_ADMIN_BODY = 2e6; // katta tana faqat zaxirani tiklash (bk.import) uchun
 
+// 20.12 (Sultan: kanaldagi havoladan kirsa har safar qayta kirish so'raladi): token faqat localStorage da edi — iOS Safari
+// (ITP) uni 7 kunda o'chiradi, Telegram ichki brauzeri ham saqlamasligi mumkin. Endi kirish tokeni server qo'ygan HttpOnly cookie'da
+// ham turadi (400 kun, server cookie'si ITP cheklovidan tashqarida): localStorage bo'sh bo'lsa sayt web.login.cookie bilan tiklaydi.
+// dy_k — JS ko'radigan belgi (tokensiz): «cookie bor, tiklashga urin». Chiqishda ikkalasi o'chiriladi.
+const CK_TOKEN = 'dy_t',
+  CK_BELGI = 'dy_k',
+  CK_MUDDAT = 400 * 86400;
+const CK_BERADI = new Set(['web.login.poll', 'web.login.once', 'web.login.tg', 'web.login.cookie']);
+function cookieOl(req, nom) {
+  const m = new RegExp('(?:^|;\\s*)' + nom + '=([a-z0-9]{32})(?:;|$)').exec(req.headers.get('Cookie') || '');
+  return m ? m[1] : '';
+}
+function cookieQoy(r, b, res) {
+  const a = String(b.a || '');
+  let tok = null;
+  if (CK_BERADI.has(a) && res && typeof res.token === 'string' && /^[a-z0-9]{32}$/.test(res.token)) tok = res.token;
+  else if (a === 'web.logout' || (a === 'web.login.cookie' && res?.err === 'auth')) tok = '';
+  if (tok == null) return r;
+  const yosh = tok ? CK_MUDDAT : 0;
+  r.headers.append('Set-Cookie', `${CK_TOKEN}=${tok}; Max-Age=${yosh}; Path=/api; HttpOnly; Secure; SameSite=Lax`);
+  r.headers.append('Set-Cookie', `${CK_BELGI}=${tok ? 1 : ''}; Max-Age=${yosh}; Path=/; Secure; SameSite=Lax`);
+  return r;
+}
+
 function reply(req, body, status = 200) {
   const headers = {
     'Content-Type': 'application/json; charset=utf-8',
@@ -335,7 +359,13 @@ const KO_BLOCK = new Set([
 ]);
 // 09.12 (DOY-0043): kirish oynasi har 2 s da poll yuboradi (10 daqiqada 300 ta), umumiy 60 lik chegara esa 2 daqiqada tugab, tasdiqdan keyin
 // ham sayt kirmasdi; bir Wi-Fi yoki mobil NAT ortidagilar bir-birini to'sardi. Kod, k, havola va Telegram imzosi taxmin qilinmaydi — keng chegara
-const OCHIQ_KIRISH = new Set(['web.login.start', 'web.login.poll', 'web.login.once', 'web.login.init']);
+const OCHIQ_KIRISH = new Set([
+  'web.login.start',
+  'web.login.poll',
+  'web.login.once',
+  'web.login.init',
+  'web.login.cookie',
+]);
 // 16-poll (11): sayt amallariga IP bo'yicha limit — izolyat xotirasida (D1 ga yozuvsiz); kirish/token amallari qattiqroq
 function ipSlow(a, ip, kim) {
   if (!ip || !/^(web\.|tg\.alogin|pay\.|stripe\.)/.test(a)) return false;
@@ -705,6 +735,7 @@ const app = {
     )
       return reply(req, { err: 'big' }); // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
     b._ip = req.headers.get('CF-Connecting-IP') || ''; // mijoz yuborgan _ip e'tiborga olinmaydi
+    b._ck = cookieOl(req, CK_TOKEN); // 20.12: sessiya cookie'si (HttpOnly) — faqat sarlavhadan, tanadagi _ck ustidan yoziladi
     b._ua = (req.headers.get('User-Agent') || '').slice(0, 300); // 20.11: bot tasdiqlash xabarida qurilma ko'rsatiladi
     // 16.11: A+ ko'prigi imzosi (apbridge.mjs) — sarlavhadan; mijoz tanada yuborgan _apsig ustidan yoziladi
     b._apsig = String(b.a || '').startsWith('ap.')
@@ -747,7 +778,7 @@ const app = {
             [{ t: Date.now(), a: String(b.a).slice(0, 32), ms }, ...L].slice(0, 50),
           ).catch(() => {}),
         );
-      return reply(req, res);
+      return cookieQoy(reply(req, res), b, res);
     } catch (e) {
       console.error(e?.stack || e);
       count('err');

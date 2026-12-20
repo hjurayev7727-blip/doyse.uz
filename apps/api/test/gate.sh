@@ -24,6 +24,7 @@ run baza.unit.mjs node --import ./test/_cfstub.mjs test/baza.unit.mjs   # 17.12:
 run pet.unit.mjs node --import ./test/_cfstub.mjs test/pet.unit.mjs   # 17.12: Doysecha yashirin savol va taymer
 run savolbank.unit.mjs node --import ./test/_cfstub.mjs test/savolbank.unit.mjs   # S37 (12.12): savol banki avtotekshiruvi
 run raqam.unit.mjs node test/raqam.unit.mjs   # 15.12: savollarda son raqam bilan
+run kirishcookie.unit.mjs node --import ./test/_cfstub.mjs test/kirishcookie.unit.mjs   # 20.12: kirish tokeni HttpOnly cookie'da ham (localStorage o'chsa tiklanadi)
 run bazajavob.unit.mjs node --import ./test/_cfstub.mjs test/bazajavob.unit.mjs   # 09.12 (DOY-0043): AI javob bermasa — bazadagi modda yoki savol
 run sertplus.unit.mjs node --import ./test/_cfstub.mjs test/sertplus.unit.mjs   # 01.12 (DOY-0041): kun savoli, seriya, variant xatolari
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar

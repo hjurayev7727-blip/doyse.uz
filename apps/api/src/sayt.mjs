@@ -581,6 +581,13 @@ export const PUBLIC_SAYT = {
     if (!s) return { err: 'auth' };
     return { ok: 1, name: s.name, res: (await S.get('wr_' + s.tg)) || [], best: (await S.get('wb_' + s.tg)) || {} };
   },
+  // 20.12: localStorage o'chib ketgan brauzer — HttpOnly cookie'dagi tokendan sessiyani tiklaydi; token bilan chaqirilsa —
+  // shu (tirik) token cookie'ga yoziladi (avval kirganlar uchun). Cookie'ni index.mjs qo'yadi/o'chiradi (cookieQoy).
+  async 'web.login.cookie'(S, b) {
+    const tok = String(b.token || b._ck || '');
+    const s = await who(S, tok);
+    return s ? { ok: 1, token: tok, name: s.name || '' } : { err: 'auth' };
+  },
   async 'web.logout'(S, b) {
     if (await who(S, b.token)) {
       await S.del(await wsKey(b.token));

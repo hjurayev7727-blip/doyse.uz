@@ -74,6 +74,20 @@ function snapYoz() {
   } catch {}
 }
 
+const cookieBor = () => {
+  try {
+    return /(?:^|;\s*)dy_k=1(?:;|$)/.test(document.cookie);
+  } catch {
+    return false;
+  }
+};
+// tirik token cookie'ga ham yoziladi: cookie yo'q bo'lsa darhol, bor bo'lsa 30 kunda bir marta (400 kunlik muddat uzayadi)
+const K_CK = 'dy_ck';
+function cookieYangila() {
+  if (cookieBor() && Date.now() - (Number(ol(K_CK)) || 0) < 30 * 864e5) return;
+  api('web.login.cookie', { token: S.token }).then(r => r.ok && yoz(K_CK, String(Date.now())));
+}
+
 export const kirganmi = () => !!S.token && S.rol !== 'mehmon';
 // 18.12 (Sultan, 15 karta): Premium — bitta yo'nalish; VIP va ustoz/admin — hammasi
 export const ochiq = y => S.rol === 'admin' || S.vip || (S.premium && (!S.yo || S.yo === y));
@@ -82,6 +96,12 @@ export async function yuklash() {
   // Telegram ichida, kirilmagan bo'lsa: initData orqali kirish (qayta so'ramasdan)
   if (!S.token && telegramdami() && initData()) {
     const r = await api('web.login.init', { init: initData() });
+    if (r.token) tokenQoy(r.token);
+  }
+  // 20.12 (Sultan: kanal havolasidan kirsa qayta kirish so'raladi): localStorage o'chgan bo'lsa (iOS Safari ITP, Telegram
+  // ichki brauzeri) — server qo'ygan HttpOnly cookie'dan tiklanadi. dy_k belgisi yo'q bo'lsa so'rov yuborilmaydi (mehmonlar uchun tekin).
+  if (!S.token && cookieBor()) {
+    const r = await api('web.login.cookie');
     if (r.token) tokenQoy(r.token);
   }
   if (!S.token) return tugat();
@@ -106,6 +126,7 @@ export async function yuklash() {
     return tugat();
   }
   if (f.err) return tugat(); // tarmoq: mehmon ko'rinishida, keyin qayta urinish (visibilitychange)
+  cookieYangila();
   sinxBoshla(S.token, f.pref); // 17.12: sayt ⇄ mini app sozlamalari
   S.ism = f.name || '';
   S.ism1 = !!f.ism1; // Q7: familiya yo'q — bir marta so'raladi
@@ -156,7 +177,7 @@ function tugat() {
 export function tokenQoy(t) {
   S.token = t || null;
   yoz(K_TOKEN, t || null);
-  if (!t) yoz(K_SNAP, null);
+  if (!t) (yoz(K_SNAP, null), yoz(K_CK, null));
   if (!t) Object.assign(S, { rol: 'mehmon', ism: '', stok: null, uy: null, fanlarim: [], premium: false, yo: '', vip: false });
 }
 
