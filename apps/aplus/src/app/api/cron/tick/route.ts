@@ -42,7 +42,8 @@ export async function POST(request: NextRequest) {
   // 10.10 (Ads voronka): reklama/hamkor kogortasiga 10 kunlik isitish — har 10 daqiqada, kuniga 1 xabar
   const ads = new Date().getMinutes() % 10 === 8 && !(await paused("ads")) ? await sendAdsNurture().catch((e) => recordFailure("adsNurture", e)) : null;
   // Har 5 daqiqada: to'lovni boshlab to'lamaganlarga (1 soat / 24 soat + QAYT10) va chegirmasi tugayotganlarga eslatma (08–22)
-  const nudge = new Date().getMinutes() % 5 === 2 && !(await paused("payNudge")) ? { pay: await sendPaymentNudges().catch((e) => recordFailure("payNudge", e)), ending: await sendDiscountEndingReminders().catch((e) => recordFailure("discountEnding", e)) } : null;
+  // 20.12: A+ bot yopiq (DOYSE_ULASH=1) bo'lsa ham guruh to'lovini boshlab to'lamaganlarga eslatma ketadi (sendPaymentNudges faqat dars'ni oladi)
+  const nudge = new Date().getMinutes() % 5 === 2 && (ulashYoqilgan() || !(await paused("payNudge"))) ? { pay: await sendPaymentNudges().catch((e) => recordFailure("payNudge", e)), ending: ulashYoqilgan() ? 0 : await sendDiscountEndingReminders().catch((e) => recordFailure("discountEnding", e)) } : null;
   // Har 5 daqiqada: ops ogohlantirishlari (cheklar, xatolar, quiz, Mini App xatolari) — admin chatiga
   const ops = new Date().getMinutes() % 5 === 0 ? await runOpsChecks().catch((e) => recordFailure("ops", e)) : null;
   // Har soatda: o'tgan haftalik liga yakunlanadi (takroriy chaqiruv xavfsiz; my_league() ham dangasa yakunlaydi). Migratsiya 098 bo'lmasa — jim.
