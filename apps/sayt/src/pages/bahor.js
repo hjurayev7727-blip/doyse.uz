@@ -16,6 +16,21 @@ const ASOSCHI = 100; // 19-poll: birinchi 100 kishiga asoschi narxi
 const K_JAVOB = 'dy_bahor_javob';
 const K_TEZLIK = 'dy_bahor_tezlik';
 const HARF = ['A', 'B', 'C', 'D', 'E'];
+const IMTIHON = Date.parse('2027-03-13T09:00:00+05:00'); // 13-mart sertifikat imtihoni
+
+/** Natija halqasini 0 dan foizgacha sanab to'ldiradi (harakat kamaytirilgan bo'lsa darhol) */
+function sanash(raqam, halqa, pct) {
+  const tez = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const t0 = performance.now();
+  const qadam = t => {
+    const x = tez ? 1 : Math.min(1, (t - t0) / 1200);
+    const v = Math.round(pct * (1 - (1 - x) ** 3));
+    raqam.textContent = v + '%';
+    halqa.style.setProperty('--p', v + '%');
+    if (x < 1) requestAnimationFrame(qadam);
+  };
+  requestAnimationFrame(qadam);
+}
 const TEZLIK = {
   standart: { nom: 'Standart', izoh: '20 savol + 1 o‘qish · ~30 daqiqa' },
   turbo: { nom: 'Turbo', izoh: '40 savol + 2 o‘qish · ~60 daqiqa' },
@@ -165,15 +180,25 @@ export default async function bahor() {
     const zaif = [...new Set(d.res.filter(x => !x.ok && x.nom).map(x => x.nom))].slice(0, 3);
     let tezlik = tezlikOl() || (pct >= 60 ? 'turbo' : 'standart'); // 6h: tizim taklif qiladi, o'quvchi tasdiqlaydi
     const taklifJoy = h('div.bh-taklif', h('section.karta.bh-yuklan', 'Oqimingiz tayyorlanmoqda…'));
+    // 20.12 21:53 Sultan «juda oddiy, vau bo'lsin» → to'q ko'k natija kartasi: sanaladigan halqa, savollar nuqtalari, daraja, imtihongacha kunlar
+    const raqam = h('b', '0%');
+    const halqa = h('div.bh-halqa.bh-halqa--toq', { style: { '--p': '0%' } }, h('div', raqam, h('span', `${ok} / ${d.res.length} to‘g‘ri`)));
+    const daraja = pct >= 80 ? ['Kuchli daraja', 'A+ ga juda yaqinsiz'] : pct >= 50 ? ['O‘rta daraja', 'Bir oyda A+ darajasiga chiqish mumkin'] : ['Boshlang‘ich daraja', 'Hali vaqt bor: har kuni 30 daqiqa yetadi'];
+    const kun = Math.max(0, Math.ceil((IMTIHON - Date.now()) / 864e5));
     bosh('Sizning natijangiz', 'A+ BAHOR 2027'), mount(joy,
       h('div.bh-grid',
-        h('section.karta.bh-natija',
-          h('div.bh-halqa', { style: { '--p': pct + '%' } }, h('div', h('b', pct + '%'), h('span', `${ok} / ${d.res.length}`))),
-          zaif.length ? h('div.bh-zaif', h('small', 'Zaif mavzular'), h('div.bh-chiplar', ...zaif.map(z => h('span', z)))) : h('p.bh-zaif', 'Zo‘r boshlanish!'),
+        h('section.bh-natija.bh-natija--vau',
+          h('img.bh-natija__belgi', { src: '/rasm/bezak/bahor.webp', alt: '', 'aria-hidden': 'true', width: 56, height: 56, decoding: 'async' }),
+          halqa,
+          h('div.bh-nuqtalar', { 'aria-label': `${ok} ta to‘g‘ri, ${d.res.length - ok} ta xato` }, ...d.res.map((x, k) => h('i', { class: x.ok ? 'ok' : 'xato', style: { '--k': k } }, x.ok ? '✓' : '✕'))),
+          h('div.bh-daraja', h('b', daraja[0]), h('span', daraja[1])),
+          zaif.length ? h('div.bh-zaif', h('small', 'Shu mavzulardan boshlaymiz'), h('div.bh-chiplar', ...zaif.map(z => h('span', z)))) : null,
+          kun > 0 ? h('div.bh-kun', h('b', String(kun)), h('span', 'kun qoldi', h('small', '13-mart imtihonigacha'))) : null,
         ),
         taklifJoy,
       ),
     );
+    sanash(raqam, halqa, pct);
     const o = await oqimOl();
     hodisa('bahor.offer', { pct, bor: o?.g ? 1 : 0 });
     if (o?.azo) return mount(taklifJoy, h('section.karta.bh-oqim', h('p.bh-teg', 'Siz oqimdasiz'), h('h2.h2', o.azo.name), tugma('Bugungi vazifa', { keng: true, href: '/dars' })));
@@ -189,8 +214,11 @@ export default async function bahor() {
       mount(
         taklifJoy,
         h('section.karta.bh-oqim',
-          h('p.bh-teg', 'Sizning oqimingiz'),
-          h('h2.h2', g.name),
+          h('div.bh-oqim__tepa',
+            h('div', h('p.bh-teg', 'Sizga mos oqim'), h('h2.h2', g.name)),
+            h('span.bh-jonli', h('i.bh-nuqta'), 'Ochiq')),
+          h('div.bh-joylar', h('div.bh-joylar__chiziq', h('i', { style: { width: Math.round(((joyJami - joyQoldi) * 100) / joyJami) + '%' } })),
+            h('small', h('b', `${joyJami - joyQoldi} kishi`), ` qo‘shildi · ${joyQoldi} joy qoldi`)),
           h('div.bh-tiles.bh-tiles--kichik', tile('soat', '30', 'daqiqa/kun'), tile('kalendar', '21:00', 'nazorat'), tile('ustoz', '2', 'ma’ruza/hafta')),
           h('div.bh-tezlik', { role: 'radiogroup', 'aria-label': 'Tezlik' }, ...Object.entries(TEZLIK).map(([k, x]) =>
             h('button', { type: 'button', role: 'radio', 'aria-checked': String(k === tezlik), class: k === tezlik ? 'on' : '', onclick: () => {
@@ -203,15 +231,16 @@ export default async function bahor() {
             } }, h('b', x.nom), h('small', x.izoh)))),
           O.length > 1 && h('div.bh-narxlar', ...O.map(x =>
             h('button', { type: 'button', class: x.code === v.code ? 'on' : '', onclick: () => ((tanlov = x.code), chiz()) },
+              x.list_price_uzs > x.price_uzs ? h('em.bh-chegirma', '−' + Math.round(100 - (x.price_uzs * 100) / x.list_price_uzs) + '%') : null,
               h('small', x.title),
-              h('b', som(x.price_uzs)),
+              h('b', som(x.price_uzs), h('small', ' so‘m')),
               x.list_price_uzs && x.list_price_uzs > x.price_uzs ? h('s', som(x.list_price_uzs)) : null))),
           o.asoschiQoldi > 0 && h('p.bh-asoschi', h('i.bh-nuqta'), `Asoschi narxi · ${o.asoschiQoldi} joy qoldi`),
           tugma('Joyni band qilish' + (v ? ' · ' + som(v.price_uzs) + ' so‘m' : ''), {
             keng: true,
+            tur: 'sariq.bh-cta',
             href: '/dars/yozilish?g=' + g.id + '&f=1' + (v ? '&o=' + encodeURIComponent(v.code) : ''),
           }),
-          h('p.bh-izoh', `Oqimda ${joyQoldi} / ${joyJami} joy bo‘sh`),
         ),
       );
       taklifJoy.querySelector('a.btn')?.addEventListener('click', () => (tezlikYubor(tezlik), hodisa('bahor.checkout', { g: g.id, o: v?.code || '', tezlik, pct })));
