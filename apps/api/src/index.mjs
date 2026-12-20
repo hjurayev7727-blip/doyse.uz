@@ -76,6 +76,7 @@ import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
 import { kanalChemp } from './kanalchemp.mjs';
+import { chempAplus } from './chempaplus.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -465,6 +466,10 @@ const app = {
       ctx.waitUntil(chSertAward(S).catch(e => console.error('chSert', e?.stack || e)));
     }
     // 20.12 (Sultan «chiqar»): kanalga motivatsiya posti — deploydan keyingi birinchi so'rovda (kv belgisi bilan bir marta)
+    if (!globalThis.__cha2012) {
+      globalThis.__cha2012 = 1;
+      ctx.waitUntil(chempAplus(S).catch(e => console.error('cha2012', e?.stack || e)));
+    }
     if (!globalThis.__ks2012) {
       globalThis.__ks2012 = 1;
       ctx.waitUntil(kanalSeriya(S).catch(e => console.error('ks2012', e?.stack || e)));
@@ -778,6 +783,7 @@ const app = {
           ['liga', s => weeklyLiga(s, false)],
           ['once', onceCron],
           ['chAnn', s => chAnnounce(s)],
+          ['cha2012', s => chempAplus(s)], // 20.12: chempionat — A+ bot foydalanuvchilariga
           ['kc2012', s => kanalChemp(s)], // 20.12 18:00: chempionat posti (albom + tugma)
           ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
