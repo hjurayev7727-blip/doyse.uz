@@ -116,3 +116,5 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .ap-bahor__chek { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid #eef0f3; }
 .ap-bahor__maydon { display: grid; gap: 8px; }
 .bh-ilmoq__savol { margin: 0; text-align: center; }
+.bh-plitka__belgi { position: relative; flex: none; width: 64px; height: 64px; object-fit: contain; }
+.bh-plitka__str { position: relative; flex: none; color: #ffc800; }

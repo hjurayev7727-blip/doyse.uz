@@ -7,6 +7,7 @@ import { ikon } from './ikon.js';
 export const OY = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 const KUN = ['Yakshanba', 'Dushanba', 'Seshanba', 'Chorshanba', 'Payshanba', 'Juma', 'Shanba'];
 /** Toshkent vaqti bo'yicha hafta kuni nomi */
+const BAHOR_DAN = Date.parse('2026-12-20T16:30:00Z'); // 20.12 21:30 Toshkent — birinchi chempionat yopilishi
 export const kunNom = t => KUN[new Date(t + 5 * 3600e3).getUTCDay()];
 export const bosHarf = s =>
   String(s || '?')
@@ -78,6 +79,18 @@ export function chempionLenta() {
         );
       } else {
         const bugun = kunNom(r.open) === kunNom(Date.now()) && r.open - Date.now() < 86400e3;
+        // 20.12 (Sultan): A+ BAHOR sotuvi birinchi chempionat natijalaridan keyin ochiladi va bosh sahifada chempionat e'loni o'rnida turadi
+        if (!bugun && Date.now() >= BAHOR_DAN) {
+          a.className = 'chm-uy chm-uy--bahor';
+          a.href = '/bahor';
+          a.setAttribute('aria-label', 'A+ BAHOR 2027');
+          a.replaceChildren(
+            h('img.chm-uy__bahor', { src: '/rasm/bezak/bahor.webp', alt: '', 'aria-hidden': 'true', decoding: 'async', width: 56, height: 56 }),
+            h('span.chm-uy__m', h('small', 'Sotuv ochildi'), h('strong', 'A+ BAHOR 2027')),
+            h('span.chm-uy__tug', '69 000', ikon('strelka', { o: 16 })),
+          );
+          return void (a.hidden = false);
+        }
         a.classList.toggle('chm-uy--bugun', bugun);
         a.replaceChildren(
           h('img.chm-uy__kubok', { src: '/rasm/chempion/fon.webp', alt: '', 'aria-hidden': 'true', decoding: 'async' }),
