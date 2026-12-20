@@ -2254,3 +2254,47 @@ button.tl-n {
   color: var(--tl-siyoh);
   font-family: ui-monospace, monospace;
 }
+/* natijada: to'g'ri javob yashil halqa, xato belgilangani qizil */
+.tl-d--t {
+  box-shadow: 0 0 0 2.5px #16a34a;
+}
+.tl-d--x {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #dc2626;
+}
+.tl-belgi {
+  width: 20px;
+  text-align: center;
+  font-weight: 800;
+  color: #16a34a;
+}
+.tl-q--x .tl-belgi {
+  color: #dc2626;
+}
+.tl-kalit {
+  margin: -2px 0 2px 26px;
+  font-size: 11px;
+  color: #16a34a;
+}
+.tl-kalit b {
+  color: var(--tl-siyoh);
+}
+.imt-tl-izoh {
+  margin: 0 0 var(--s3);
+  color: var(--matn-2, #5b6782);
+}
+.ix-varaqa {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px 10px;
+  border: 1.5px solid #d23c6a;
+  border-radius: 10px;
+  background: #fde8ef;
+  color: #b02a55;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -111,7 +111,7 @@ const TITUL_W = 760; // varaqa qog'ozdagi kengligi; telefonda zoom bilan kichray
 
 /** Milliy sertifikat javoblar varaqasi (T-760): tepada 1–35 doirachalar 7 ustun × 5 qator (ustun bo'ylab),
  *  33–35 da A–F; pastda 36–45 har biri bitta to'liq katakcha qatori. onRaqam(i) — raqam bosilsa shu savolga. */
-export function titul(t, javob, onRaqam) {
+export function titul(t, javob, onRaqam, kalit) {
   const raqam = i =>
     onRaqam ? h('button.tl-n', { type: 'button', 'aria-label': i + 1 + '-savolga o‘tish', onclick: () => onRaqam(i) }, String(i + 1)) : h('span.tl-n', String(i + 1));
   const doiralar = [],
@@ -121,12 +121,31 @@ export function titul(t, javob, onRaqam) {
     if (!s.o) {
       const matn = String(a ?? '').trim().toUpperCase().slice(0, 60);
       const L = Math.max(TITUL_KATAK, matn.length);
-      ochiq.push(h('div.tl-q.tl-q--o', raqam(i), h('span.tl-kataklar', Array.from({ length: L }, (_, k) => h('span.tl-k', matn[k] && matn[k] !== ' ' ? matn[k] : '')))));
+      const x = kalit?.get(i);
+      ochiq.push(
+        h(
+          'div.tl-q.tl-q--o',
+          { class: x ? (x.ok ? 'tl-q--t' : 'tl-q--x') : '' },
+          raqam(i),
+          h('span.tl-kataklar', Array.from({ length: L }, (_, k) => h('span.tl-k', matn[k] && matn[k] !== ' ' ? matn[k] : ''))),
+          x ? h('span.tl-belgi', { title: x.ok ? 'To‘g‘ri' : 'To‘g‘ri javob: ' + (x.javob || '') }, x.ok ? '✓' : '✗') : null,
+        ),
+      );
+      if (x && !x.ok && x.javob) ochiq.push(h('div.tl-kalit', 'To‘g‘ri javob: ', h('b', String(x.javob))));
       return;
     }
     const harf = s.tur === 'y2' || s.o.length > 4 ? 'ABCDEF' : 'ABCD',
       tan = Number.isInteger(a) ? a : -1;
-    doiralar.push(h('div.tl-q', { class: tan < 0 ? 'tl-q--bosh' : '' }, raqam(i), ...[...harf].map((x, k) => h('span.tl-d', { class: tan === k ? 'tl-d--b' : '' }, x))));
+    const x = kalit?.get(i),
+      c = x && Number.isInteger(x.c) ? x.c : -1;
+    doiralar.push(
+      h(
+        'div.tl-q',
+        { class: tan < 0 ? 'tl-q--bosh' : '' },
+        raqam(i),
+        ...[...harf].map((y, k) => h('span.tl-d', { class: [tan === k ? 'tl-d--b' : '', tan === k && x && !x.ok ? 'tl-d--x' : '', c === k ? 'tl-d--t' : ''].join(' ').trim() }, y)),
+      ),
+    );
   });
   const kun = new Date().toLocaleDateString('uz', { day: '2-digit', month: '2-digit', year: 'numeric' });
   const varaqa = h(
@@ -326,20 +345,27 @@ export function testEkran(t, tur) {
 
   const tasdiq = h('dialog.imt-tasdiq', { 'aria-label': 'Testni yakunlash' });
   tasdiq.addEventListener('close', () => tasdiq.classList.remove('imt-tasdiq--titul'));
+  // 20.12 (Sultan): javoblar varaqasi — tepadagi «Varaqa» tugmasi (istalgan payt) va Yakunlashdan oldin
+  function varaqaKor(yakun) {
+    const qolgan = N - javob.filter((_, i) => javobBormi(i)).length;
+    mount(
+      tasdiq,
+      h('h2.h3', yakun ? 'Javoblar varaqangizni tekshiring' : 'Javoblar varaqasi'),
+      h('p', qolgan ? qolgan + ' ta savol belgilanmagan' + (yakun ? ' — ular xato hisoblanadi.' : '. Raqamni bossangiz, shu savolga o‘tasiz.') : 'Barcha savollar belgilangan.'),
+      titul(t, javob, i => (tasdiq.close(), ot(i))),
+      h(
+        'div.imt-tasdiq__amal',
+        yakun
+          ? [tugma('Tuzatish', { tur: 'oq', onclick: () => tasdiq.close() }), tugma('Topshirish', { onclick: () => (tasdiq.close(), yubor(false)) })]
+          : tugma('Testga qaytish', { onclick: () => tasdiq.close() }),
+      ),
+    );
+    tasdiq.classList.add('imt-tasdiq--titul');
+    tasdiq.showModal();
+  }
   function yakunlashSora() {
     const qolgan = N - javob.filter((_, i) => javobBormi(i)).length;
-    if (chemp) {
-      mount(
-        tasdiq,
-        h('h2.h3', 'Javoblar varaqangizni tekshiring'),
-        h('p', qolgan ? qolgan + ' ta savol belgilanmagan — ular xato hisoblanadi.' : 'Barcha savollar belgilangan.'),
-        titul(t, javob, i => (tasdiq.close(), ot(i))),
-        h('div.imt-tasdiq__amal', tugma('Tuzatish', { tur: 'oq', onclick: () => tasdiq.close() }), tugma('Topshirish', { onclick: () => (tasdiq.close(), yubor(false)) })),
-      );
-      tasdiq.classList.add('imt-tasdiq--titul');
-      tasdiq.showModal();
-      return;
-    }
+    if (chemp) return varaqaKor(true);
     mount(
       tasdiq,
       h('h2.h3', 'Testni yakunlaysizmi?'),
@@ -418,6 +444,7 @@ export function testEkran(t, tur) {
       tugma('Yakunlash', { kichik: true, onclick: yakunlashSora }),
     ),
     kataklar,
+    chemp ? h('button.ix-varaqa', { type: 'button', onclick: () => varaqaKor(false) }, 'Javoblar varaqasi (T-760)') : null,
   );
   mount(ildiz, panel, h('main.ix-tana', ...bolim, h('div.ix-oxir', tugma('Testni yakunlash', { keng: true, onclick: yakunlashSora }), muallif({ tuzgan: DOYSE_MUALLIF }))), tasdiq);
   t.tugat = () => yubor(true);
@@ -471,6 +498,9 @@ function natijaEkran(t, A, r, tur) {
       ),
     ),
     zaif,
+    tur === 'chempionat' && !r.yopiq && r.res?.length
+      ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Javoblar varaqangiz'), h('p.imt-tl-izoh', 'Yashil halqa — to‘g‘ri javob, qizil — xato belgilagan javobingiz.'), titul(t, A, null, new Map(r.res.map(x => [x.i, x]))))
+      : null,
     r.yopiq
       ? h('section.karta.imt-tahlil-blok', h('h2.h3', 'Savollar tahlili'), h('p', 'Natijangiz saqlandi. To‘g‘ri javoblar va tahlil chempionat yakunlangach, ' + new Date(r.yopiq).toLocaleTimeString('uz', { hour: '2-digit', minute: '2-digit' }) + ' dan keyin ochiladi — bu sahifani yopmasangiz, shu yerda o‘zi chiqadi. Boshqalar hali yechayotgani uchun javoblar oldinroq ko‘rsatilmaydi.'))
       : h('section.karta.imt-tahlil-blok', h('div.imt-tahlil-bosh', h('h2.h3', 'Savollar tahlili'), h('label.imt-filtr', faqatXato, 'Faqat xatolar')), royxat),
