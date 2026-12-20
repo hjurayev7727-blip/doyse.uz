@@ -75,6 +75,7 @@ import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from
 import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
+import { kanalTugma } from './kanaltugma.mjs';
 import { kanalChemp } from './kanalchemp.mjs';
 import { chempAplus } from './chempaplus.mjs';
 import { kanalChempJonli } from './kanalchempjonli.mjs';
@@ -509,6 +510,10 @@ const app = {
       globalThis.__ks2012 = 1;
       ctx.waitUntil(kanalSeriya(S).catch(e => console.error('ks2012', e?.stack || e)));
     }
+    if (!globalThis.__kt876) {
+      globalThis.__kt876 = 1;
+      ctx.waitUntil(kanalTugma(S).catch(e => console.error('kt876', e?.stack || e)));
+    }
     if (!globalThis.__kp2012) {
       globalThis.__kp2012 = 1;
       ctx.waitUntil(kanalBahor(S).catch(e => console.error('kp2012', e?.stack || e)));
@@ -822,6 +827,7 @@ const app = {
           ['kcj2012', s => kanalChempJonli(s)], // 20.12: kanalga «chempionat boshlandi»
           ['cha2012', s => chempAplus(s)], // 20.12: chempionat — A+ bot foydalanuvchilariga
           ['kc2012', s => kanalChemp(s)], // 20.12 18:00: chempionat posti (albom + tugma)
+          ['kt876', s => kanalTugma(s)], // 20.12: BAHOR posti tugmasi Mini App ga
           ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
