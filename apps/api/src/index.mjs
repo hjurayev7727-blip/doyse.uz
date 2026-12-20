@@ -75,6 +75,7 @@ import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from
 import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
+import { kanalChemp } from './kanalchemp.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -777,6 +778,7 @@ const app = {
           ['liga', s => weeklyLiga(s, false)],
           ['once', onceCron],
           ['chAnn', s => chAnnounce(s)],
+          ['kc2012', s => kanalChemp(s)], // 20.12 18:00: chempionat posti (albom + tugma)
           ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
