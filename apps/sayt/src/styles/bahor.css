@@ -9,7 +9,7 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-markaz p { margin: 0; font-weight: 600; }
 
 .bh-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.bh-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px; border-radius: var(--r-sm); background: var(--sariq-och); }
+.bh-tile { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px; border-radius: var(--r-sm); background: var(--sariq-och); }
 .bh-tile__ik { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--sariq); color: #16140f; }
 .bh-tile b { font: 800 26px/1 var(--f-sarlavha); color: var(--matn); }
 .bh-tile small { font-size: 13px; color: var(--matn-2, #475467); font-weight: 600; }
@@ -17,6 +17,12 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-tiles--kichik .bh-tile__ik { width: 32px; height: 32px; border-radius: 10px; }
 .bh-tiles--kichik .bh-tile b { font-size: 16px; }
 .bh-tiles--kichik .bh-tile small { font-size: 11px; }
+.bh-tile small { overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .bh-tiles { gap: 8px; }
+  .bh-tiles--kichik .bh-tile { flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 10px 6px; }
+  .bh-tiles--kichik .bh-tile small { line-height: 1.2; }
+}
 
 .bh-ustoz { display: flex; align-items: center; gap: 12px; }
 .bh-ustoz b { display: block; font-weight: 800; }
@@ -47,14 +53,18 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 }
 .bh-var button:hover { border-color: var(--sariq); }
 .bh-var button b { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 10px; background: var(--sariq-och); font-weight: 800; }
-.bh-var button.ok { border-color: var(--sariq); background: var(--sariq-och); }
-.bh-var button.ok b { background: var(--sariq); }
+.bh-var button.ok, .bh-var button.ok:hover { border-color: var(--ok, #17803d); background: var(--ok-och, #e6f4ea); }
+.bh-var button.ok b { background: var(--ok, #17803d); color: #fff; }
+.bh-var button.xato:hover { border-color: #d6283a; }
 .bh-var button.xato { border-color: #d6283a; background: #fdeaea; }
 .bh-var button.xato b { background: #d6283a; color: #fff; }
 
 /* natija */
 .bh-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 16px; align-items: start; }
-@media (max-width: 760px) { .bh-grid { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .bh-grid { grid-template-columns: minmax(0, 1fr); } }
+/* 20.12 Sultan «qiyshiq sahifa»: telefonda hech narsa ekrandan chiqib ketmasin */
+.bh, .bh-grid > *, .bh-taklif, .bh-oqim, .bh-natija { min-width: 0; max-width: 100%; }
+.bh-sahifa { overflow-x: clip; }
 .bh-natija { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
 .bh-halqa { --p: 0%; width: 180px; height: 180px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--sariq) var(--p), var(--sariq-och) 0); }
 .bh-halqa > div { width: 140px; height: 140px; border-radius: 50%; background: var(--yuza); display: grid; place-content: center; box-shadow: var(--soya); }
@@ -64,7 +74,7 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-zaif { margin: 0; display: flex; flex-direction: column; gap: 8px; font-weight: 700; }
 .bh-zaif small { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: #d6283a; }
 .bh-chiplar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
-.bh-chiplar span { padding: 6px 10px; border-radius: 99px; background: #fdeaea; color: #8f1422; font-size: 13px; }
+.bh-chiplar span { max-width: 100%; overflow-wrap: anywhere; text-align: center; padding: 6px 10px; border-radius: 99px; background: #fdeaea; color: #8f1422; font-size: 13px; }
 .bh-yuklan { color: var(--matn-2, #475467); }
 
 .bh-oqim { position: relative; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
@@ -74,8 +84,10 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-tezlik, .bh-narxlar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .bh-tezlik button, .bh-narxlar button {
   display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; text-align: left; font: inherit; color: var(--matn); cursor: pointer;
-  background: var(--yuza); border: 1.5px solid var(--chiziq); border-radius: var(--r-sm);
+  background: var(--yuza); border: 1.5px solid var(--chiziq); border-radius: var(--r-sm); min-width: 0;
 }
+.bh-tezlik small { overflow-wrap: anywhere; }
+@media (max-width: 520px) { .bh-tezlik button, .bh-narxlar button { padding: 10px 12px; } .bh-narxlar b { font-size: 20px; } }
 .bh-tezlik button.on, .bh-narxlar button.on { border-color: var(--sariq); background: var(--sariq-och); box-shadow: 0 0 0 1px var(--sariq) inset; }
 .bh-tezlik b { font-weight: 800; }
 .bh-tezlik small, .bh-narxlar small { font-size: 12px; color: var(--matn-2, #475467); }
