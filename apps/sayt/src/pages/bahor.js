@@ -10,6 +10,7 @@ import { S, kirganmi } from '../core/sessiya.js';
 import { kirishUrl, sarlavha, tugma } from '../ui/komponent.js';
 import { ikon } from '../ui/ikon.js';
 import { hodisa } from '../core/hodisa.js';
+import { formatKartalar } from '../ui/formatlar.js';
 
 const VAQT = 300; // 20.12: haqiqiy imtihon savollari — 5 daqiqa (imtihonda ~2 daqiqa/savol)
 const ASOSCHI = 100; // 19-poll: birinchi 100 kishiga asoschi narxi
@@ -96,6 +97,8 @@ export default async function bahor() {
         h('div.bh-tiles', tile('vazifa', '5', 'savol'), tile('soat', '5', 'daqiqa'), tile('kubok', '0', 'so‘m')),
         tugma('Testni boshlash', { keng: true, ikonka: 'strelka', onclick: test }),
       ),
+      // 20.12 22:46 (Sultan): faqat mustaqil emas — LIVE va 1:1 ham shu sahifada
+      formatKartalar({ sarlavha: 'Formatni tanlang' }),
     );
   }
 
@@ -197,6 +200,7 @@ export default async function bahor() {
         ),
         taklifJoy,
       ),
+      formatKartalar({ faqat: ['live', 'individual'], sarlavha: 'Ustoz bilan o‘qish' }),
     );
     sanash(raqam, halqa, pct);
     const o = await oqimOl();

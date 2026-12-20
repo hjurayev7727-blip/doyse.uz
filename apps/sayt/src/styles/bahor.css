@@ -180,3 +180,36 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 .bh-cta::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .55) 50%, transparent 70%); transform: translateX(-100%); animation: bh-yalt 2.8s 1.2s infinite; }
 @keyframes bh-yalt { 40%, 100% { transform: translateX(100%); } }
 @media (prefers-reduced-motion: reduce) { .bh-nuqtalar i, .bh-jonli .bh-nuqta, .bh-cta::after { animation: none; } }
+
+/* 20.12 22:46 (Sultan): uchta format — Mustaqil / LIVE / 1:1 */
+.fmt { display: grid; gap: 12px; }
+.fmt__sarlavha { margin: 0; }
+.fmt__qator { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+@media (max-width: 559px) {
+  .fmt__qator { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 10px; scrollbar-width: none; }
+  .fmt__qator::-webkit-scrollbar { display: none; }
+  .fmt-karta { flex: 0 0 78%; scroll-snap-align: start; }
+}
+.fmt-karta {
+  position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px; border-radius: 22px;
+  text-decoration: none; color: #0f172a; background: #fff; border: 1px solid #eef0f3; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+.fmt-karta:hover { text-decoration: none; border-color: #ffc800; }
+.fmt-karta--bahor { background: #0f172a; color: #fff; border-color: #0f172a; }
+.fmt-karta--individual { background: #fff5d6; border-color: #f0e2b0; }
+.fmt-karta__belgi { width: 56px; height: 56px; object-fit: contain; margin-bottom: 4px; }
+.fmt-karta__teg { color: #d6283a; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.fmt-karta--bahor .fmt-karta__teg { color: #ffc800; }
+.fmt-karta__nom { font: 900 22px/1.15 'Montserrat Variable', Montserrat, sans-serif; }
+.fmt-karta__ruyxat { display: grid; gap: 4px; margin: 4px 0 6px; padding: 0; list-style: none; font-size: 14px; }
+.fmt-karta__ruyxat li { display: flex; align-items: center; gap: 6px; }
+.fmt-karta__ruyxat svg { color: #ffc800; flex: none; }
+.fmt-karta--individual .fmt-karta__ruyxat svg { color: #0f172a; }
+.fmt-karta__narx b { font: 900 24px 'Montserrat Variable', Montserrat, sans-serif; }
+.fmt-karta__narx small { color: #64748b; font-weight: 600; }
+.fmt-karta--bahor .fmt-karta__narx small { color: #cbd5e1; }
+.fmt-karta__tug {
+  margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 11px 14px;
+  border-radius: 999px; background: #ffc800; color: #0f172a; font-weight: 800;
+}
+.fmt-karta--individual .fmt-karta__tug { background: #0f172a; color: #fff; }
