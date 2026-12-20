@@ -170,7 +170,7 @@ html:has(.bh-sahifa) .pet { display: none; } /* maskot pufakchasi narx va tugman
 @keyframes bh-puls { 50% { box-shadow: 0 0 0 7px rgba(214, 40, 58, 0); } }
 .bh-joylar { display: flex; flex-direction: column; gap: 6px; }
 .bh-joylar__chiziq { height: 10px; border-radius: 99px; background: var(--sariq-och); overflow: hidden; }
-.bh-joylar__chiziq i { display: block; height: 100%; min-width: 10px; border-radius: inherit; background: linear-gradient(90deg, var(--sariq, #ffc800), #f59e0b); }
+.bh-joylar__chiziq i { display: block; height: 100%; min-width: 10px; border-radius: inherit; background: var(--sariq, #ffc800); }
 .bh-joylar small { font-size: 13px; color: var(--matn-2, #475467); }
 .bh-joylar small b { color: var(--matn); }
 .bh-narxlar button { position: relative; }
