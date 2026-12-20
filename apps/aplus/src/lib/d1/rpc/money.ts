@@ -52,8 +52,12 @@ export async function discountCodeFor(sql: Sql, user: string, scope: string): Pr
   return (r?.discount_code as string | undefined) ?? null;
 }
 
+/** testlar eski kredit hisobini tekshirishi uchun yoqadi */
+export const premiumKredit = { on: false };
 /** public.premium_credit: faol to'langan Premium obunalarning qolgan qismi (so'mda, 1000 ga pastga) */
 export async function premiumCredit(sql: Sql, user: string, now = iso()): Promise<number> {
+  // 20.12 (Sultan): Premium/VIP obunalari va A+ sertifikat darslari ALOHIDA mahsulot — Premium qoldig'i guruh narxidan ayirilmaydi
+  if (!premiumKredit.on) return 0;
   const subs = await sql.all(
     `SELECT id, plan, payment_id, starts_at, ends_at FROM subscriptions WHERE user_id = ? AND source = 'payment' AND plan <> 'guruh' AND ends_at > ?`,
     [user, now],

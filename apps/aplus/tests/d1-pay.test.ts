@@ -1,5 +1,8 @@
 // D1: «pay» guruhi RPC lari (src/lib/d1/rpc/pay.ts) Postgres bilan bir xil natija va yozuv beradi
 import { beforeAll, describe, expect, it } from "vitest";
+import { premiumKredit } from "../src/lib/d1/rpc/money";
+// 20.12: prodda Premium krediti o'chiq; bu testlar eski kredit hisobining paritetini tekshiradi
+premiumKredit.on = true;
 import { RPCS_PAY } from "../src/lib/d1/rpc/pay";
 import { norm, parity } from "./helpers/parity";
 

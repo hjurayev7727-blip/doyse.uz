@@ -481,17 +481,20 @@ export const PUBLIC_SAYT = {
   // Faqat ro'yxatdagi hodisalar; kirganlar — tg_hash, mehmonlar — tasodifiy aid (shaxsiy ma'lumot yuborilmaydi).
   // 20.12 (A+ BAHOR 2027, 9-poll): /bahor ilmoq testi — kirishsiz, 5 ta sertifikat savoli (har biri boshqa qonundan).
   // Javoblar mijozda tekshiriladi (boshqa mashqlardagidek); natija qonun nomlari bilan «zaif mavzular» uchun.
+  // 20.12 (Sultan): savollar haqiqiy imtihon darajasida — rasmiy T-760 namunasi va shu formatdagi mock variantlardan (A+ questions, sert-mock:*)
   async 'web.bahor.test'(S) {
-    const { sertQs } = await import('./modes.mjs');
-    const { rng } = await import('./gameq.mjs');
-    const qs = await sertQs(S, rng('bahor' + now() + Math.random()), { per: 1, n: 5 });
-    if (qs.length < 5) return { err: 'kam' };
-    const ids = [...new Set(qs.map(q => q.t))];
     const R = await S.db
-      .prepare(`SELECT id, nom FROM sert_qonun WHERE id IN (${ids.map(() => '?').join(',')})`)
-      .bind(...ids)
+      .prepare(
+        `SELECT q.id, q.stem, q.context, q.payload, q.answer, q.legacy_key FROM questions q
+         WHERE q.pool = 'variant' AND q.type = 'single' AND q.status = 'published' AND q.legacy_key LIKE 'sert-mock:%'
+           AND q.stem NOT LIKE '%jadval%' AND q.stem NOT LIKE '%diagramma%' AND q.stem NOT LIKE '%ajratib%'
+           AND q.stem NOT LIKE '%rasm%' AND q.stem NOT LIKE '%sxema%' AND q.stem NOT LIKE '%Atamalar%'
+         ORDER BY (q.legacy_key LIKE 'sert-mock:21-%') DESC, random() LIMIT 80`,
+      )
       .all();
-    return { ok: 1, qs, nom: Object.fromEntries((R.results || []).map(x => [x.id, x.nom])) };
+    const qs = bahorSavollar(R.results || []);
+    if (qs.length < 5) return { err: 'kam' };
+    return { ok: 1, qs, nom: Object.fromEntries(qs.map(q => [q.t, q.t])) };
   },
   async 'web.ev'(S, b) {
     const e = String(b?.e || '');
@@ -604,3 +607,59 @@ export const PUBLIC_SAYT = {
     return { ok: 1, act: m ? 1 : 0 };
   },
 };
+
+/** T-760 formatidagi savollardan 5 tasini tanlaydi: har xil qonun, 2 tasi rasmiy namunadan, javob variantlari aralashtiriladi */
+export function bahorSavollar(rows, n = 5, r = Math.random) {
+  const kod = v => /^(?=.*\d)[\sa-hIV0-9,;.\-–]+$/.test(String(v)); // «a-1, 6; b-2, 5», «2, 4»
+  const qonun = (stem, ctx) => {
+    const m = String(stem + ' ' + (ctx || '')).match(/\(([^()]*?(?:kodeks|qonun|Konstitutsiya)[^(),]*)/i);
+    if (!m) return 'Huquq nazariyasi';
+    const t = m[1]
+      .replace(/O‘zbekiston Respublikasi(ning|da)?\s*/g, '')
+      .replace(/["“”«»]/g, '')
+      .replace(/\s+\d.*$/, '')
+      .replace(/^(da|ning)\s+/i, '')
+      .replace(/\bKonstitutsiyasi\b/i, 'Konstitutsiya')
+      .replace(/\bkodeksi(ning)?\b/i, 'kodeksi')
+      .replace(/\bqonuni\b/, 'qonun')
+      .replace(/^Mamuriy/, 'Ma’muriy')
+      .trim()
+      .toLowerCase();
+    return t ? t[0].toUpperCase() + t.slice(1) : 'Huquq nazariyasi';
+  };
+  const out = [],
+    bor = new Set();
+  let rasmiy = 0;
+  for (const x of rows) {
+    if (out.length >= n) break;
+    let p, a;
+    try {
+      p = JSON.parse(x.payload || '{}');
+      a = JSON.parse(x.answer || '{}');
+    } catch {
+      continue;
+    }
+    const o = Array.isArray(p.options) ? p.options.map(String) : [];
+    const b = Array.isArray(p.statements) ? p.statements.map(String) : [];
+    const c = Number(a.index);
+    if (o.length !== 4 || !(c >= 0 && c < 4)) continue;
+    if (o.some(kod) && b.length < 2) continue; // «1, 3» kabi javoblar bandlarsiz ma'nosiz
+    const t = qonun(x.stem, x.context);
+    const t760 = String(x.legacy_key).startsWith('sert-mock:21-');
+    if (bor.has(t) || (t760 && rasmiy >= 2)) continue;
+    bor.add(t);
+    if (t760) rasmiy++;
+    const tar = [0, 1, 2, 3].sort(() => r() - 0.5);
+    out.push({
+      id: 'q' + x.id,
+      t,
+      q: String(x.stem),
+      k: x.context ? String(x.context) : '',
+      b,
+      o: tar.map(i => o[i]),
+      c: tar.indexOf(c),
+      r: t760 ? 1 : 0,
+    });
+  }
+  return out;
+}
