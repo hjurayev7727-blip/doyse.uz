@@ -74,6 +74,7 @@ import { engageHourly } from './engage.mjs';
 import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from './center.mjs';
 import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
+import { kanalSotuv } from './kanalsotuv.mjs';
 import { ADMIN_LEADS } from './leads.mjs';
 import { PUBLIC_NAMES, ADMIN_NAMES } from './names.mjs';
 import { ADMIN_ROSTER, rosterApply, runV2 } from './roster.mjs';
@@ -776,6 +777,7 @@ const app = {
           ['liga', s => weeklyLiga(s, false)],
           ['once', onceCron],
           ['chAnn', s => chAnnounce(s)],
+          ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
           ['chSert', s => chSertAward(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
