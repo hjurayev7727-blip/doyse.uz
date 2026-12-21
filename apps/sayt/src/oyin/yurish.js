@@ -222,3 +222,76 @@ export function matoIzi(g, w, hh, kuch = 0.07) {
   g.fillStyle = v;
   g.fillRect(0, 0, w, hh);
 }
+
+/**
+ * 21.12 (Sultan: «savollarni o'qish qiyin bo'lmasin, qorong'i bo'lmasin»): qahramon tepasidagi savol —
+ * och qog'oz o'ram (ikki yonida yog'och dasta), to'q katta yozuv, pastida vaqt chizig'i.
+ * Kanvas 1024×470; q — savol, qoldi/sek — vaqt.
+ */
+export function savolOram(g, w, hh, q, qoldi, sek) {
+  const x0 = 44;
+  const x1 = w - 44;
+  const y0 = 18;
+  const y1 = hh - 64;
+  // soya
+  g.fillStyle = 'rgba(0,0,0,0.28)';
+  g.beginPath();
+  g.roundRect(x0 + 6, y0 + 10, x1 - x0, y1 - y0, 14);
+  g.fill();
+  // qog'oz
+  const qg = g.createLinearGradient(0, y0, 0, y1);
+  qg.addColorStop(0, '#f3e9d2');
+  qg.addColorStop(0.5, '#efe2c4');
+  qg.addColorStop(1, '#e6d2a6');
+  g.fillStyle = qg;
+  g.beginPath();
+  g.roundRect(x0, y0, x1 - x0, y1 - y0, 10);
+  g.fill();
+  // chetlari biroz qoraygan (eski qog'oz)
+  const v = g.createRadialGradient(w / 2, (y0 + y1) / 2, (y1 - y0) * 0.45, w / 2, (y0 + y1) / 2, w * 0.55);
+  v.addColorStop(0, 'rgba(160,110,40,0)');
+  v.addColorStop(1, 'rgba(160,110,40,0.22)');
+  g.fillStyle = v;
+  g.fillRect(x0, y0, x1 - x0, y1 - y0);
+  // oltin hoshiya
+  g.strokeStyle = '#c99a2e';
+  g.lineWidth = 4;
+  g.strokeRect(x0 + 16, y0 + 14, x1 - x0 - 32, y1 - y0 - 28);
+  // yog'och dastalar
+  for (const x of [x0 - 8, x1 + 8]) {
+    const dg = g.createLinearGradient(x - 22, 0, x + 22, 0);
+    dg.addColorStop(0, '#5a3418');
+    dg.addColorStop(0.5, '#a0622e');
+    dg.addColorStop(1, '#4a2a12');
+    g.fillStyle = dg;
+    g.beginPath();
+    g.roundRect(x - 20, y0 - 12, 40, y1 - y0 + 24, 18);
+    g.fill();
+    g.fillStyle = '#d8a524';
+    for (const y of [y0 - 14, y1 + 2]) {
+      g.beginPath();
+      g.roundRect(x - 24, y, 48, 12, 6);
+      g.fill();
+    }
+  }
+  // ko'rsatkich (qahramonga)
+  g.fillStyle = '#e6d2a6';
+  g.beginPath();
+  g.moveTo(w / 2 - 28, y1 - 1);
+  g.lineTo(w / 2, hh - 12);
+  g.lineTo(w / 2 + 28, y1 - 1);
+  g.fill();
+  // matn
+  const s = sigdir(g, q.q, x1 - x0 - 90, y1 - y0 - 86, { max: 56, min: 22, qalin: 800 });
+  matnChiz(g, s, w / 2, y0 + (y1 - y0 - 30) / 2 + 2, '#24170b', null);
+  // vaqt chizig'i
+  const u = Math.max(0, qoldi / sek);
+  g.fillStyle = 'rgba(90,60,20,0.18)';
+  g.beginPath();
+  g.roundRect(x0 + 40, y1 - 40, x1 - x0 - 80, 12, 6);
+  g.fill();
+  g.fillStyle = u > 0.3 ? '#2e9e44' : '#e21b3c';
+  g.beginPath();
+  g.roundRect(x0 + 40, y1 - 40, Math.max(12, (x1 - x0 - 80) * u), 12, 6);
+  g.fill();
+}

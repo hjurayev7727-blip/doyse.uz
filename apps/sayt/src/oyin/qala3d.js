@@ -63,7 +63,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { h, mount } from '../core/dom.js';
 import { ovozlar } from './ovoz.js';
-import { boshqaruv, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
+import { savolOram, boshqaruv, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
 import './qala3d.css';
 
 const YOL = '/rasm/oyin/qala3d/';
@@ -1346,7 +1346,7 @@ function jang(X, n, _opt, A, R) {
   for (const b of javobBayroq) b.asl = Float32Array.from(b.mato.geometry.attributes.position.array);
 
   // ----- qo'mondon tepasidagi savol -----
-  const savolMat = new SpriteMaterial({ transparent: true, depthTest: false, depthWrite: false });
+  const savolMat = new SpriteMaterial({ transparent: true, depthTest: false, depthWrite: false, toneMapped: false });
   const savolSprite = new Sprite(savolMat);
   savolSprite.renderOrder = 10;
   savolSprite.visible = false;
@@ -1354,31 +1354,7 @@ function jang(X, n, _opt, A, R) {
   let savolTex = null;
   const savolChiz = (q, qoldi) => {
     savolTex?.dispose();
-    savolTex = kanvasTex(1024, 470, (g, w, hh) => {
-      const r0 = 38;
-      g.beginPath();
-      g.roundRect(6, 6, w - 12, hh - 60, r0);
-      g.fillStyle = 'rgba(15, 23, 42, 0.82)';
-      g.fill();
-      g.lineWidth = 5;
-      g.strokeStyle = 'rgba(255, 200, 0, 0.9)';
-      g.stroke();
-      // pastga ko'rsatkich (qo'mondonga)
-      g.beginPath();
-      g.moveTo(w / 2 - 30, hh - 56);
-      g.lineTo(w / 2, hh - 10);
-      g.lineTo(w / 2 + 30, hh - 56);
-      g.fillStyle = 'rgba(255, 200, 0, 0.9)';
-      g.fill();
-      const s = sigdir(g, q.q, w - 110, hh - 150, { max: 54, min: 22, qalin: 750 });
-      matnChiz(g, s, w / 2, (hh - 90) / 2 + 4, '#fff', null);
-      // vaqt chizig'i
-      const u = Math.max(0, qoldi / SEK);
-      g.fillStyle = 'rgba(255,255,255,0.18)';
-      g.fillRect(48, hh - 92, w - 96, 12);
-      g.fillStyle = u > 0.3 ? '#ffc800' : '#ff4d4d';
-      g.fillRect(48, hh - 92, (w - 96) * u, 12);
-    });
+    savolTex = kanvasTex(1024, 470, (g, w, hh) => savolOram(g, w, hh, q, qoldi, SEK));
     savolMat.map = savolTex;
     savolMat.needsUpdate = true;
   };
@@ -1564,7 +1540,7 @@ function jang(X, n, _opt, A, R) {
     const sw = tor ? 4.6 : 5.6;
     savolSprite.scale.set(sw, sw * (470 / 1024), 1);
     savolSprite.position.set(qomP.x, 2.35 + (sw * 470) / 1024 / 2 + Math.sin(vaqt * 2) * 0.06, qomP.z);
-    savolMat.opacity += ((kuch > 0.05 ? 0.78 : 1) - savolMat.opacity) * Math.min(1, dt * 5);
+    savolMat.opacity += ((kuch > 0.05 ? 0.95 : 1) - savolMat.opacity) * Math.min(1, dt * 5);
   }
   /** Kamera: savol paytida qo'mondon ortidan (3-shaxs), jangda — dala tomondan, tepadan qiyshiq. */
   function kameraQoy(dt, sk) {

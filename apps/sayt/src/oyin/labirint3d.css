@@ -37,7 +37,9 @@
   background: rgba(15, 23, 42, 0.72);
   color: #fff;
   font-size: 13px;
-  white-space: nowrap;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  text-align: center;
   pointer-events: none;
   transition: opacity 0.6s;
 }
