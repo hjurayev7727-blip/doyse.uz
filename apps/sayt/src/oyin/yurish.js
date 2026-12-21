@@ -353,7 +353,10 @@ export function oyinHud(ildiz, sahna, { tanla, rang = JAVOB_RANG, rejimFn } = {}
   };
   joyYoz();
   const ekran = tugma('', 'To‘liq ekran', () => toliq(!ildiz.classList.contains('o-hud--toliq')));
-  const panel = h('div.o-hud__panel', kichik, katta, joy, ekran);
+  // to'liq ekranda sahifaning ✕ tugmasi ostida qoladi — o'zimizdagi ✕ o'shani bosadi
+  const chiq = tugma('✕', 'O‘yindan chiqish', () => document.querySelector('.o-yop')?.click());
+  chiq.classList.add('o-hud__chiq');
+  const panel = h('div.o-hud__panel', kichik, katta, joy, ekran, chiq);
   sahna.append(savolP, javoblar, panel);
 
   // ----- to'liq ekran: CSS bilan (Telegram iOS'da Fullscreen API div uchun ishlamaydi).

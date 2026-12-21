@@ -231,3 +231,13 @@ html.o-hud-band body {
   padding: 0 !important;
   animation: none !important;
 }
+/* to'liq ekranda ostidagi sahifaning ✕ tugmasi o'yin ostida qoladi — yashirin; chiqish — paneldagi ✕ */
+html.o-hud-band .o-yuqori button {
+  visibility: hidden;
+}
+.o-hud__chiq {
+  display: none;
+}
+.o-hud--toliq .o-hud__chiq {
+  display: inline-block;
+}
