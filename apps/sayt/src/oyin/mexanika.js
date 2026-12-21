@@ -147,6 +147,22 @@ function webgl() {
   }
   return gl;
 }
+// Labirint (oddiy): har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
+function labirint2d(X, n) {
+  let siz = 0;
+  let quv = -2;
+  const N = n;
+  zanjir(X, n, {
+    sahna: () => h('div.o-sahna.o-labirint', Array.from({ length: N + 1 }, (_, k) => h('i.o-katak', { class: [k === siz && 'siz', k === quv && 'quv', k === N && 'chiqish'].filter(Boolean).join(' ') }))),
+    qadam: g => {
+      if (g) siz++;
+      else quv++;
+      quv++;
+      return quv < siz;
+    },
+    yakun: ok => X.fin(ok / N, N),
+  });
+}
 // Qal'a himoyasi (oddiy): to'g'ri javob — coin; har 2 coin — qo'riqchi; xato — devor shikastlanadi
 function qala2d(X, n) {
   let coin = 0;
@@ -283,21 +299,14 @@ export const MEX = {
       qadam: g => void (g && ok++),
     });
   },
-  // Labirint: har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
+  // 21.12 (Sultan): Labirint 3D — WebGL bo'lsa sharqona madrasa yo'laklari, bo'lmasa (eski telefon) oddiy katakli labirint
   maze(X, n) {
-    let siz = 0;
-    let quv = -2;
-    const N = n;
-    zanjir(X, n, {
-      sahna: () => h('div.o-sahna.o-labirint', Array.from({ length: N + 1 }, (_, k) => h('i.o-katak', { class: [k === siz && 'siz', k === quv && 'quv', k === N && 'chiqish'].filter(Boolean).join(' ') }))),
-      qadam: g => {
-        if (g) siz++;
-        else quv++;
-        quv++;
-        return quv < siz;
-      },
-      yakun: ok => X.fin(ok / N, N),
-    });
+    // jonli sinfda (telefonlar) — oddiy labirint; 3D faqat O'yinlar bo'limida
+    if (!webgl() || X.el.closest('.jl')) return labirint2d(X, n);
+    mount(X.el, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Labirint qurilmoqda…')));
+    import('./labirint3d.js')
+      .then(m => X.el.isConnected && m.labirint3d(X, n, { savol }))
+      .catch(() => X.el.isConnected && labirint2d(X, n));
   },
   // Normani to'ldir: savol ichidagi bo'sh joy (____) — tanlangan so'z qo'yiladi
   norma(X, n) {

@@ -5,6 +5,7 @@
 // Oltinga himoyachi qo'yiladi: kamonchi, nayzador, manjanik.
 // Modellar: KayKit Adventurers (CC0, Kay Lousberg), ot — three.js namunasi (Horse.glb). Fon va devor — Gemini.
 // Lazy chunk: faqat Qal'a himoyasi ochilganda yuklanadi.
+// Modellar meshopt'siz (faqat KHR_mesh_quantization): sayt CSP'si WebAssembly'ga ruxsat bermaydi.
 import {
   ACESFilmicToneMapping,
   AnimationMixer,
@@ -39,7 +40,6 @@ import {
   WebGLRenderer,
 } from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { clone as skClone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { h, mount } from '../core/dom.js';
 import './qala3d.css';
@@ -199,7 +199,12 @@ function uvOlcham(geo, sx, sy) {
 
 function yukla() {
   const l = new GLTFLoader();
-  l.setMeshoptDecoder(MeshoptDecoder);
+  // GLB ichidagi teksturalar blob: orqali olinadi. Sayt CSP'sida connect-src'da blob: yo'q (fetch to'siladi),
+  // img-src'da esa bor — shuning uchun ImageBitmapLoader (fetch) o'rniga TextureLoader (<img>) ishlatiladi.
+  l.register(parser => {
+    parser.textureLoader = new TextureLoader(parser.options.manager);
+    return { name: 'dy_img_tekstura' };
+  });
   const ol = f => l.loadAsync(YOL + f + '.glb');
   return Promise.all(['knight', 'rogue', 'barbarian', 'ot', 'harakat'].map(ol)).then(([knight, rogue, barbarian, ot, harakat]) => ({ knight, rogue, barbarian, ot, harakat }));
 }
