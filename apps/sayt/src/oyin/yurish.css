@@ -1,0 +1,50 @@
+/* 21.12: 3D o'yinlarda qahramonni yurgizish — telefonda chap joystik */
+.o-yur {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.o-yur__tayanch {
+  position: absolute;
+  width: 112px;
+  height: 112px;
+  margin: -56px 0 0 -56px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05));
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.o-yur__tayanch.faol {
+  opacity: 1;
+}
+.o-yur__dasta {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  margin: -25px 0 0 -25px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.o-yur__yoriq {
+  position: absolute;
+  top: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 24px);
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.6);
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  transition: opacity 0.8s;
+}
+.o-yur--korindi .o-yur__yoriq {
+  opacity: 0;
+}

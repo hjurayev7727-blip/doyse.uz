@@ -38,6 +38,10 @@ import {
   PMREMGenerator,
   Quaternion,
   MirroredRepeatWrapping,
+  Raycaster,
+  RingGeometry,
+  Sprite,
+  SpriteMaterial,
   RepeatWrapping,
   Scene,
   Shape,
@@ -59,6 +63,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { h, mount } from '../core/dom.js';
 import { ovozlar } from './ovoz.js';
+import { boshqaruv, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
 import './qala3d.css';
 
 const YOL = '/rasm/oyin/qala3d/';
@@ -68,7 +73,7 @@ const NARX = { kamonchi: 2, nayzador: 3, manjanik: 5 };
 const JOY = {
   kamonchi: [-5, 5, -8.5, 8.5, -12, 12, -3.4, 3.4].map(x => [x, 5.05, 1.5]),
   nayzador: [-2.4, 2.4, -4.6, 4.6].map(x => [x, 0, -2.6]),
-  manjanik: [-7, 7, -12].map(x => [x, 0, 6.5]),
+  manjanik: [-7, 7, -12].map(x => [x, 0, 9.5]), // 21.12: hovli oldi — javob bayroqlari uchun bo'sh
 };
 const KUCH = { taran: 4, fil: 3, otliq: 2, manjanik: 1, piyoda: 0 };
 
@@ -250,7 +255,7 @@ export function qala3d(X, n, opt) {
   });
 }
 
-function jang(X, n, { savol }, A, R) {
+function jang(X, n, _opt, A, R) {
   const qs = X.take('q', n);
   const N = qs.length;
   const kuchli = kuchlimi();
@@ -259,7 +264,7 @@ function jang(X, n, { savol }, A, R) {
   const canvas = h('canvas.o-q3__kanvas');
   const tolqinChip = h('span.o-q3__chip');
   const oltinChip = h('span.o-q3__chip.o-q3__oltin');
-  const maslahat = h('p.o-q3__maslahat', 'To‘g‘ri javob — oltin va otliqlar jangga chiqadi. Oltinga himoyachi qo‘ying');
+  const maslahat = h('p.o-q3__maslahat', 'To‘g‘ri javob bayrog‘i ostiga boring — qo‘mondon otga minib jangga chiqadi. Oltinga himoyachi qo‘ying');
   const flesh = h('i.o-q3__flesh');
   const sahna = h('div.o-q3__sahna', canvas, h('div.o-q3__chiplar', tolqinChip, oltinChip), maslahat, flesh);
   const qurTugma = {};
@@ -271,12 +276,11 @@ function jang(X, n, { savol }, A, R) {
       ['manjanik', 'Manjanik', '🪨'],
     ].map(([k, nom, ik]) => (qurTugma[k] = h('button.o-q3__qur', { type: 'button', onclick: () => sotibOl(k) }, h('span.o-q3__qur-ik', ik), h('strong', nom), h('span.o-q3__narx', '🪙 ' + NARX[k])))),
   );
-  const savolJoy = h('div.o-q3__savol');
   const ovoz = ovozlar();
   const ovozTugma = h('button.o-q3__ovoz', { type: 'button', 'aria-label': 'Ovoz', onclick: () => (ovozTugma.textContent = ovoz.almashtir() ? '🔊' : '🔇') }, ovoz.yoq ? '🔊' : '🔇');
   sahna.append(ovozTugma);
   ovoz.musiqa(true);
-  mount(X.el, sahna, qurish, savolJoy);
+  mount(X.el, sahna, qurish);
 
   // ---------- Renderer ----------
   const r = new WebGLRenderer({ canvas, antialias: kuchli, powerPreference: kuchli ? 'high-performance' : 'low-power' });
@@ -485,7 +489,7 @@ function jang(X, n, { savol }, A, R) {
   };
   const darvoza = { chap: tabaqa(-1), ong: tabaqa(1), och: 0, ochQ: 0, silk: 0 };
   // qal'a ichi: Kalta minor, gumbazli bino, Islom Xo'ja minorasi, bayroqlar
-  mesh(uvOlcham(new CylinderGeometry(2.4, 2.9, 7, 28), 2, 1), M.minor, 4.5, 3.5, 12, qala);
+  mesh(uvOlcham(new CylinderGeometry(2.4, 2.9, 7, 28), 2, 1), M.minor, -13.2, 3.5, 17, qala); // 21.12: hovli o'rtasidan chetga — qo'mondon kamerasini to'smasin
   quti(5, 4, 5, M.devor, 12, 2, 8, qala);
   const gum = mesh(new SphereGeometry(2.4, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), M.gumbaz, 12, 4, 8, qala);
   gum.scale.y = 1.15;
@@ -1211,6 +1215,382 @@ function jang(X, n, { savol }, A, R) {
     }
   }
 
+  // ---------- Qo'mondon (o'yinchi) ----------
+  // 21.12 (Sultan: «savollar o'yin ichida chiqsin, o'zi yursin — GTA 6, PUBG Mobile dek»): o'yinchi qo'mondonni
+  // qal'a hovlisida yurgizadi. Savol — qo'mondon tepasida suzib turadi, javoblar — devor oldidagi 4 bayroqda.
+  // Bayroq ostiga kirib bir oz tursa — javob tanlanadi. To'g'ri javobda qo'mondon otga minib otliqlar bilan jangga chiqadi.
+  const SEK = 45; // Sultan: yurish uchun 30 + 15 soniya
+  const plash = c => {
+    // qo'mondon belgisi: yelkadagi adras plash
+    const geo = new PlaneGeometry(0.66, 1.08, 1, 6);
+    geo.translate(0, -0.54, 0);
+    const p = geo.attributes.position;
+    for (let k = 0; k < p.count; k++) p.setZ(k, -Math.pow(Math.max(0, -p.getY(k)), 1.4) * 0.16);
+    geo.computeVertexNormals();
+    const m = new Mesh(geo, M.adrasIkki);
+    m.castShadow = kuchli;
+    c.o.updateMatrixWorld(true);
+    m.position.set(0, 1.58, -0.17);
+    c.o.add(m);
+    c.o.updateMatrixWorld(true);
+    (c.s.Spine2 || c.s.Spine1 || c.s.Spine)?.attach(m);
+    return m;
+  };
+  M.adrasIkki = new MeshStandardMaterial(R.adras ? { map: R.adras, roughness: 0.8, side: DoubleSide } : { color: '#1f4f9a', roughness: 0.8, side: DoubleSide });
+  const qom = odam('knight');
+  plash(qom);
+  qom.o.scale.setScalar(1.06);
+  const qomP = qom.o.position;
+  const QOM_UY = new Vector3(0, 0, 10.5);
+  qomP.copy(QOM_UY);
+  qom.o.rotation.y = Math.PI;
+  qom.ijro('Idle');
+  scene.add(qom.o);
+  // qo'mondon oti: to'g'ri javobda otliqlar bilan chiqadi
+  const qomOt = chavandoz('knight');
+  plash(qomOt.odam);
+  qomOt.g.position.set(0, 0, 6.6);
+  qomOt.g.rotation.y = Math.PI;
+  qomOt.g.visible = false;
+  qomOt.uy = new Vector3(0, 0, 6.6);
+  scene.add(qomOt.g);
+  bizOtliq.push(qomOt);
+
+  // hovli chegaralari va to'siqlar (minor, bino, minora, manjaniklar)
+  const TOSIQ = [
+    [-13.2, 17, 3.3],
+    [15, 15, 1.7],
+  ];
+  const yurOl = (p, rr = 0.45) => {
+    p.x = Math.max(-15.3, Math.min(15.3, p.x));
+    p.z = Math.max(3.75, Math.min(18.6, p.z));
+    for (const [x, z, t] of [...TOSIQ, ...himoya.manjanik.map(m => [m.g.position.x, m.g.position.z, 1.6])]) {
+      const dx = p.x - x;
+      const dz = p.z - z;
+      const d = Math.hypot(dx, dz);
+      if (d < t + rr && d > 1e-4) (p.x = x + (dx / d) * (t + rr)), (p.z = z + (dz / d) * (t + rr));
+    }
+    // gumbazli bino (12, 8), 5×5
+    const bx = Math.max(9.5, Math.min(14.5, p.x));
+    const bz = Math.max(5.5, Math.min(10.5, p.z));
+    const dx = p.x - bx;
+    const dz = p.z - bz;
+    const d = Math.hypot(dx, dz);
+    if (d < rr) {
+      if (d > 1e-4) (p.x = bx + (dx / d) * rr), (p.z = bz + (dz / d) * rr);
+      else p.z = 10.5 + rr;
+    }
+  };
+
+  // ----- javob bayroqlari -----
+  const bayroqTexJavob = (j, matn) =>
+    kanvasTex(512, 704, (g, w, hh) => {
+      const rang = JAVOB_RANG[j % 4];
+      g.fillStyle = rang;
+      g.fillRect(0, 0, w, hh);
+      // yuqori va pastki koshin hoshiya
+      g.fillStyle = 'rgba(255,255,255,0.9)';
+      g.fillRect(0, 26, w, 6);
+      g.fillRect(0, hh - 64, w, 6);
+      for (let x = 16; x < w; x += 44) {
+        g.beginPath();
+        g.moveTo(x, hh - 50);
+        g.lineTo(x + 14, hh - 22);
+        g.lineTo(x + 28, hh - 50);
+        g.fill();
+      }
+      // harf doirasi
+      g.beginPath();
+      g.arc(w / 2, 112, 62, 0, Math.PI * 2);
+      g.fillStyle = '#fff';
+      g.fill();
+      g.fillStyle = rang;
+      g.font = '900 78px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(HARF[j], w / 2, 116);
+      const s = sigdir(g, matn, w - 64, hh - 300, { max: 58, min: 22, qalin: 800 });
+      matnChiz(g, s, w / 2, 196 + (hh - 270) / 2);
+      matoIzi(g, w, hh, 0.06);
+    });
+  const JAVOB_X = n => (n <= 4 ? [-9, -3, 3, 9].slice((4 - n) >> 1, ((4 - n) >> 1) + n) : Array.from({ length: n }, (_, k) => -11 + (22 * k) / (n - 1)));
+  const BAYROQ_Z = 4.35;
+  const javobBayroq = Array.from({ length: 4 }, (_, j) => {
+    const o = new Group();
+    mesh(new CylinderGeometry(0.08, 0.1, 7.3, 8), M.qoraYogoch, 0, 3.65, 0, o);
+    mesh(new SphereGeometry(0.18, 12, 8), M.oltin, 0, 7.4, 0, o);
+    quti(3.25, 0.1, 0.1, M.qoraYogoch, 0, 6.75, 0.08, o);
+    mesh(new CylinderGeometry(0.55, 0.7, 0.35, 16), M.tosh, 0, 0.17, 0, o);
+    const mat = new MeshStandardMaterial({ roughness: 0.85, side: DoubleSide });
+    const geo = new PlaneGeometry(3.05, 4.2, 10, 6);
+    geo.translate(0, -2.1, 0);
+    const mato = mesh(geo, mat, 0, 6.7, 0.14, o);
+    mato.castShadow = false;
+    mato.userData.j = j;
+    // yerdagi halqa: yaqinlashganda yonadi, tanlash davomida to'ladi
+    const halqaMat = new MeshBasicMaterial({ color: JAVOB_RANG[j], transparent: true, opacity: 0.35, depthWrite: false });
+    const halqa = new Mesh(new RingGeometry(0.85, 1.1, 40), halqaMat);
+    halqa.rotation.x = -Math.PI / 2;
+    halqa.position.set(0, 0.04, 1.05);
+    o.add(halqa);
+    const tolMat = new MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.85, depthWrite: false });
+    const tol = new Mesh(new RingGeometry(0.62, 0.84, 40, 1, 0, 0.001), tolMat);
+    tol.rotation.x = -Math.PI / 2;
+    tol.position.set(0, 0.05, 1.05);
+    o.add(tol);
+    o.position.set([-9, -3, 3, 9][j], 0, BAYROQ_Z);
+    scene.add(o);
+    return { o, mato, mat, halqa, tol, j };
+  });
+  // hilpirash uchun asl koordinatalar
+  for (const b of javobBayroq) b.asl = Float32Array.from(b.mato.geometry.attributes.position.array);
+
+  // ----- qo'mondon tepasidagi savol -----
+  const savolMat = new SpriteMaterial({ transparent: true, depthTest: false, depthWrite: false });
+  const savolSprite = new Sprite(savolMat);
+  savolSprite.renderOrder = 10;
+  savolSprite.visible = false;
+  scene.add(savolSprite);
+  let savolTex = null;
+  const savolChiz = (q, qoldi) => {
+    savolTex?.dispose();
+    savolTex = kanvasTex(1024, 470, (g, w, hh) => {
+      const r0 = 38;
+      g.beginPath();
+      g.roundRect(6, 6, w - 12, hh - 60, r0);
+      g.fillStyle = 'rgba(15, 23, 42, 0.82)';
+      g.fill();
+      g.lineWidth = 5;
+      g.strokeStyle = 'rgba(255, 200, 0, 0.9)';
+      g.stroke();
+      // pastga ko'rsatkich (qo'mondonga)
+      g.beginPath();
+      g.moveTo(w / 2 - 30, hh - 56);
+      g.lineTo(w / 2, hh - 10);
+      g.lineTo(w / 2 + 30, hh - 56);
+      g.fillStyle = 'rgba(255, 200, 0, 0.9)';
+      g.fill();
+      const s = sigdir(g, q.q, w - 110, hh - 150, { max: 54, min: 22, qalin: 750 });
+      matnChiz(g, s, w / 2, (hh - 90) / 2 + 4, '#fff', null);
+      // vaqt chizig'i
+      const u = Math.max(0, qoldi / SEK);
+      g.fillStyle = 'rgba(255,255,255,0.18)';
+      g.fillRect(48, hh - 92, w - 96, 12);
+      g.fillStyle = u > 0.3 ? '#ffc800' : '#ff4d4d';
+      g.fillRect(48, hh - 92, (w - 96) * u, 12);
+    });
+    savolMat.map = savolTex;
+    savolMat.needsUpdate = true;
+  };
+
+  // ----- yaqinlashganda pastda katta matn -----
+  const yaqinHarf = h('b.o-q3__yaqin-harf');
+  const yaqinMatn = h('span.o-q3__yaqin-matn');
+  const yaqin = h('div.o-q3__yaqin', yaqinHarf, yaqinMatn);
+  const vaqtChip = h('span.o-q3__chip.o-q3__vaqt');
+  sahna.querySelector('.o-q3__chiplar').append(vaqtChip);
+  sahna.append(yaqin);
+  const bosh = boshqaruv(sahna);
+  const nur = new Raycaster();
+  const ekranNuqta = new Vector2();
+
+  const Q = { faol: false, q: null, qoldi: 0, chizildi: -1, nishon: null, tanlov: -1, ushlash: 0, javobFn: null };
+  let kamYaw = 0;
+  let kamEgish = 0;
+  let kamRejim = 'jang';
+  const kamPos = new Vector3(19, 13.5, -26);
+  const kamQara = new Vector3(-3, 2, -7);
+  const _k1 = new Vector3();
+  const _k2 = new Vector3();
+
+  function savolKorsat(q, javobFn) {
+    Object.assign(Q, { faol: true, q, qoldi: SEK, chizildi: -1, nishon: null, tanlov: -1, ushlash: 0, javobFn });
+    const xs = JAVOB_X(Math.min(4, q.o.length));
+    javobBayroq.forEach((b, j) => {
+      const bor = j < q.o.length && j < 4;
+      b.o.visible = bor;
+      if (!bor) return;
+      b.o.position.x = xs[j];
+      b.mat.map?.dispose();
+      b.mat.map = bayroqTexJavob(j, q.o[j]);
+      b.mat.color.set('#ffffff');
+      b.mat.emissive?.set('#000000');
+      b.mat.needsUpdate = true;
+      b.halqa.material.opacity = 0.35;
+    });
+    qomP.copy(QOM_UY);
+    qom.o.rotation.y = Math.PI;
+    kamYaw = 0;
+    kamEgish = 0;
+    kamRejim = 'qomondon';
+    savolChiz(q, SEK);
+    savolSprite.visible = true;
+    vaqtChip.hidden = false;
+  }
+  function tanla(j) {
+    if (!Q.faol) return;
+    Q.faol = false;
+    const q = Q.q;
+    const g = j === q.c;
+    savolSprite.visible = false;
+    vaqtChip.hidden = true;
+    yaqin.classList.remove('bor');
+    javobBayroq.forEach(b => {
+      b.tol.geometry.dispose();
+      b.tol.geometry = new RingGeometry(0.62, 0.84, 40, 1, 0, 0.001);
+      if (b.j === q.c) {
+        b.mat.emissive.set('#3a2a00');
+        b.halqa.material.opacity = 0.9;
+      } else if (b.j === j) {
+        b.mat.color.set('#777');
+        b.halqa.material.opacity = 0.1;
+      } else {
+        b.mat.color.set('#aaa');
+        b.halqa.material.opacity = 0.1;
+      }
+    });
+    qom.ijro(g ? 'Cheer' : 'Idle', { bir: true });
+    X.hit(g, q);
+    const tez = Q.qoldi / SEK;
+    const fn = Q.javobFn;
+    keyinroq(g ? 900 : 600, () => ((kamRejim = 'jang'), fn(g, tez)));
+  }
+  bosh.raqam(j => Q.faol && javobBayroq[j]?.o.visible && (Q.nishon = j));
+  bosh.bosildi((x, y) => {
+    if (!Q.faol) return;
+    const b = sahna.getBoundingClientRect();
+    ekranNuqta.set((x / b.width) * 2 - 1, -(y / b.height) * 2 + 1);
+    nur.setFromCamera(ekranNuqta, kamera);
+    const hit = nur.intersectObjects(javobBayroq.filter(t => t.o.visible).map(t => t.o), true)[0];
+    if (!hit) return;
+    let o = hit.object;
+    while (o && !javobBayroq.some(t => t.o === o)) o = o.parent;
+    const t = javobBayroq.find(t => t.o === o);
+    if (t) Q.nishon = t.j;
+  });
+
+  const _m = new Vector3();
+  let yurAnim = 'Idle';
+  function qomYangila(dt) {
+    qom.mix.update(dt);
+    // qo'mondon oti chiqqanda piyoda qo'mondon yashirinadi
+    qom.o.visible = !qomOt.g.visible;
+    // bayroqlar hilpiraydi
+    for (const b of javobBayroq) {
+      if (!b.o.visible) continue;
+      const p = b.mato.geometry.attributes.position;
+      for (let k = 0; k < p.count; k++) {
+        const x = b.asl[k * 3];
+        const y = b.asl[k * 3 + 1];
+        p.setZ(k, Math.sin(x * 1.6 + y * 0.9 - vaqt * 3 + b.j) * 0.07 * (-y / 4.2) + Math.sin(vaqt * 1.3 + b.j) * 0.05 * (-y / 4.2));
+      }
+      p.needsUpdate = true;
+    }
+    if (!Q.faol) {
+      if (yurAnim !== 'Idle' && kamRejim !== 'qomondon') (qom.ijro('Idle'), (yurAnim = 'Idle'));
+      return;
+    }
+    // vaqt
+    Q.qoldi -= dt;
+    const sek = Math.ceil(Math.max(0, Q.qoldi));
+    if (sek !== Q.chizildi) {
+      Q.chizildi = sek;
+      vaqtChip.textContent = '⏳ ' + sek;
+      vaqtChip.classList.toggle('kam', sek <= 10);
+      savolChiz(Q.q, Q.qoldi);
+    }
+    if (Q.qoldi <= 0) return tanla(-1);
+    // kamera burilishi
+    kamYaw += bosh.burilish(dt);
+    kamEgish = Math.max(-0.5, Math.min(0.9, kamEgish + bosh.egilish()));
+    // harakat: joystik/klaviatura kameraga nisbatan; bo'lmasa — bosilgan bayroq tomon o'zi boradi
+    const { yon, old } = bosh.holat;
+    const fx = -Math.sin(kamYaw);
+    const fz = -Math.cos(kamYaw);
+    let mx = fx * old + Math.cos(kamYaw) * yon;
+    let mz = fz * old - Math.sin(kamYaw) * yon;
+    if (Math.abs(yon) + Math.abs(old) > 0.05) Q.nishon = null;
+    else if (Q.nishon !== null) {
+      const t = javobBayroq[Q.nishon].o.position;
+      const dx = t.x - qomP.x;
+      const dz = t.z + 1.05 - qomP.z;
+      const d = Math.hypot(dx, dz);
+      if (d > 0.25) (mx = dx / d), (mz = dz / d);
+    }
+    const kuch = Math.min(1, Math.hypot(mx, mz));
+    if (kuch > 0.05) {
+      const v = 4.6 * kuch;
+      qomP.x += (mx / Math.hypot(mx, mz)) * v * dt;
+      qomP.z += (mz / Math.hypot(mx, mz)) * v * dt;
+      yurOl(qomP);
+      let farq = Math.atan2(mx, mz) - qom.o.rotation.y;
+      farq = Math.atan2(Math.sin(farq), Math.cos(farq));
+      qom.o.rotation.y += farq * Math.min(1, dt * 10);
+      const kerak = kuch > 0.55 ? 'Running_A' : 'Walking_A';
+      if (yurAnim !== kerak) (qom.ijro(kerak), (yurAnim = kerak));
+    } else if (yurAnim !== 'Idle') (qom.ijro('Idle'), (yurAnim = 'Idle'));
+    // bayroq yonida: pastda katta matn, ichida tursa — tanlov to'ladi
+    let eng = null;
+    let engD = 1e9;
+    for (const b of javobBayroq) {
+      if (!b.o.visible) continue;
+      const d = Math.hypot(b.o.position.x - qomP.x, b.o.position.z + 1.05 - qomP.z);
+      b.halqa.material.opacity = d < 3.2 ? 0.75 + Math.sin(vaqt * 6) * 0.2 : 0.35;
+      if (d < engD) (engD = d), (eng = b);
+    }
+    if (eng && engD < 3.4) {
+      if (Q.tanlov !== eng.j || !yaqin.classList.contains('bor')) {
+        yaqinHarf.textContent = HARF[eng.j];
+        yaqinHarf.style.background = JAVOB_RANG[eng.j % 4];
+        yaqinMatn.textContent = Q.q.o[eng.j];
+        yaqin.classList.add('bor');
+      }
+    } else yaqin.classList.remove('bor');
+    const ichida = eng && engD < 1.05;
+    if (ichida && Q.tanlov === eng.j) Q.ushlash += dt;
+    else Q.ushlash = 0;
+    if (eng && engD < 3.4) Q.tanlov = eng.j;
+    for (const b of javobBayroq) {
+      const u = b === eng && ichida ? Math.min(1, Q.ushlash / 0.8) : 0;
+      if ((b.tol.userData.u || 0) !== u) {
+        b.tol.userData.u = u;
+        b.tol.geometry.dispose();
+        b.tol.geometry = new RingGeometry(0.62, 0.84, 40, 1, Math.PI / 2, Math.max(0.001, u * Math.PI * 2));
+      }
+    }
+    if (ichida && Q.ushlash >= 0.8) tanla(eng.j);
+    // savol qo'mondon tepasida suzadi; yurganda biroz shaffof — oldidagi bayroqlar ko'rinsin
+    const tor = kamera.aspect < 1.15;
+    const sw = tor ? 4.6 : 5.6;
+    savolSprite.scale.set(sw, sw * (470 / 1024), 1);
+    savolSprite.position.set(qomP.x, 2.35 + (sw * 470) / 1024 / 2 + Math.sin(vaqt * 2) * 0.06, qomP.z);
+    savolMat.opacity += ((kuch > 0.05 ? 0.78 : 1) - savolMat.opacity) * Math.min(1, dt * 5);
+  }
+  /** Kamera: savol paytida qo'mondon ortidan (3-shaxs), jangda — dala tomondan, tepadan qiyshiq. */
+  function kameraQoy(dt, sk) {
+    const tor = kamera.aspect < 1.15;
+    const fov = kamRejim === 'qomondon' ? (tor ? 66 : 55) : tor ? 64 : 52;
+    if (Math.abs(kamera.fov - fov) > 0.05) {
+      kamera.fov += (fov - kamera.fov) * Math.min(1, dt * 3);
+      kamera.updateProjectionMatrix();
+    }
+    if (kamRejim === 'qomondon') {
+      const d = (tor ? 8.2 : 8.6) - kamEgish * 1.5;
+      const bal = (tor ? 8.4 : 8) + kamEgish * 3;
+      _k1.set(qomP.x + Math.sin(kamYaw) * d, bal, qomP.z + Math.cos(kamYaw) * d);
+      _k2.set(qomP.x - Math.sin(kamYaw) * 7, 2.2, qomP.z - Math.cos(kamYaw) * 7);
+    } else {
+      const sway = Math.sin(vaqt * 0.15) * 0.8;
+      _k1.set((tor ? 14 : 19) + sway, tor ? 15 : 13.5, tor ? -25 : -26);
+      _k2.set((tor ? -4 : -3) + sway * 0.3, tor ? 1 : 2, tor ? -5 : -7);
+    }
+    const f = Math.min(1, dt * (kamRejim === 'qomondon' ? 6 : 2.2));
+    kamPos.lerp(_k1, f);
+    kamQara.lerp(_k2, f);
+    kamera.position.set(kamPos.x + (Math.random() - 0.5) * sk, kamPos.y + (Math.random() - 0.5) * sk, kamPos.z);
+    kamera.lookAt(kamQara);
+  }
+
   // ---------- Kirish moslashuvi ----------
   const ol = new ResizeObserver(() => {
     const { width, height } = sahna.getBoundingClientRect();
@@ -1238,6 +1618,9 @@ function jang(X, n, { savol }, A, R) {
     kompozer?.dispose();
     r.dispose();
     ovoz.yop();
+    bosh.yop();
+    savolTex?.dispose();
+    javobBayroq.forEach(b => b.mat.map?.dispose());
   };
   const yurgiz = (b, dt) => {
     if (!b.yur) return false;
@@ -1412,18 +1795,10 @@ function jang(X, n, { savol }, A, R) {
       bayram -= dt;
       if (Math.random() < dt * 3) mushak(new Vector3((Math.random() - 0.5) * 26, 14 + Math.random() * 6, -4 - Math.random() * 12));
     }
-    // kamera: qal'a ortidan, tepadan qiyshiq
+    // kamera
     silkinish *= 1 - Math.min(1, dt * 5);
-    const sk = silkinish * 0.3;
-    const tor = kamera.aspect < 1.15;
-    if (kamera.fov !== (tor ? 64 : 52)) {
-      kamera.fov = tor ? 64 : 52;
-      kamera.updateProjectionMatrix();
-    }
-    const sway = Math.sin(vaqt * 0.15) * 0.8;
-    // dala tomondan, tepadan qiyshiq: darvoza peshtoqi, devordagi kamonchilar, jang maydoni va ortda tog'lar
-    kamera.position.set((tor ? 14 : 19) + sway + (Math.random() - 0.5) * sk, (tor ? 15 : 13.5) + (Math.random() - 0.5) * sk, tor ? -25 : -26);
-    kamera.lookAt((tor ? -4 : -3) + sway * 0.3, tor ? 1 : 2, tor ? -5 : -7);
+    qomYangila(dt);
+    kameraQoy(dt, silkinish * 0.3);
     if (import.meta.env.DEV && globalThis.__q3?.kam) (kamera.position.set(...globalThis.__q3.kam[0]), kamera.lookAt(...globalThis.__q3.kam[1]));
     if (kompozer) kompozer.render();
     else r.render(scene, kamera);
@@ -1442,8 +1817,8 @@ function jang(X, n, { savol }, A, R) {
     const q = qs[i];
     tolqinChip.textContent = 'To‘lqin ' + (i + 1) + ' / ' + N;
     tolqin(i);
-    mount(savolJoy, savol(X, q, { sek: 30, pick: (j, g, tez) => javob(g, tez) }));
-    if (i === 1) maslahat.classList.add('yoq');
+    savolKorsat(q, javob);
+    if (i === 0) keyinroq(9000, () => maslahat.classList.add('yoq'));
   }
   async function javob(g, tez) {
     if (g) {
@@ -1468,6 +1843,6 @@ function jang(X, n, { savol }, A, R) {
     }
     savolBer();
   }
-  if (import.meta.env.DEV) globalThis.__q3 = { ...globalThis.__q3, yovlar, himoya, bizOtliq, yov, javob: g => javob(g, 1), oltin: k => ((oltin += k), yangilaQurish()) };
+  if (import.meta.env.DEV) globalThis.__q3 = { ...globalThis.__q3, qomP, tanla, Q, setYaw: y => (kamYaw = y), yovlar, himoya, bizOtliq, yov, javob: g => javob(g, 1), oltin: k => ((oltin += k), yangilaQurish()) };
   savolBer();
 }
