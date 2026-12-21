@@ -33,7 +33,7 @@ export function mavzuPanel(m, { savol = 0, oqish } = {}) {
       ...L.map(x =>
         h(
           'a.mt-oyin',
-          { href: '/oyin/' + x.id + '?set=' + set + '&go=1' },
+          { href: '/oyin/' + x.id + '?set=' + set + '&go=1&yk=1' },
           h('img', { src: x.rasm, alt: '', loading: 'lazy', width: 96, height: 64, onerror: e => e.target.remove() }),
           h('strong', x.nom),
           h('span.kichik', x.tavsif),

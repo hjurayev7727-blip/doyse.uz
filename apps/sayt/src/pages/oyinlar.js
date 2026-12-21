@@ -88,7 +88,7 @@ function oyinXizmat(id) {
       rasm: o.rasm,
       ikonka: o.ikonka || 'oyinlar',
       vaqt: o.tur === 'sinf' ? '10–15 daqiqa' : '5 daqiqa',
-      boshlash: MEXANIKA.some(x => x.id === id) ? (kirganmi() ? () => mavzuTanla(o) : '/oyin/' + id) : NATIV[id] || '/oyinlar',
+      boshlash: MEXANIKA.some(x => x.id === id) ? (kirganmi() ? () => mavzuTanla(o) : '/oyin/' + id + '?yk=1') : NATIV[id] || '/oyinlar',
       bloklar: [
         { nom: 'Qanday o‘ynaladi', ichi: o.tavsif + '. Avval fan va mavzuni tanlaysiz, keyin savollar shu mexanikada beriladi.' },
         { nom: 'Kim uchun', ichi: o.tur === 'sinf' ? "Ustoz sinf bilan jonli o'tkazadi: o'quvchilar kod bilan qo'shiladi." : "Yakka o'zingiz yoki do'stingiz bilan." },
@@ -226,7 +226,7 @@ async function oyinSahifa(o) {
       const tas = [...mos].filter(k => k.startsWith(fan + '-'));
       const set = m.val() || (testmi ? '' : tas[Math.floor(Math.random() * tas.length)] || '');
       const n = testmi ? '&n=' + son : '';
-      location.assign('/oyin/' + o.id + (set ? '?set=' + set : '?aralash=' + fan) + n + '&go=1');
+      location.assign('/oyin/' + o.id + (set ? '?set=' + set : '?aralash=' + fan) + n + '&go=1&yk=1'); // yk=1: eski 30 kunlik keshdagi URL'dan farqlash (21.12)
     },
   });
   const mqJoy = h('div.oyp-mavzu');
@@ -312,7 +312,7 @@ async function mavzuTanla(o) {
   const chizM = () =>
     mount(
       ruyxat,
-      ...mos.filter(m => m.fan === fan).map(m => h('a.qator', { href: '/oyin/' + o.id + '?set=' + m.id + '&go=1', onclick: () => d.close() }, h('span.qator__matn', h('strong', m.nom)), ikon('ong', { o: 18, sinf: 'qator__strelka' }))),
+      ...mos.filter(m => m.fan === fan).map(m => h('a.qator', { href: '/oyin/' + o.id + '?set=' + m.id + '&go=1&yk=1', onclick: () => d.close() }, h('span.qator__matn', h('strong', m.nom)), ikon('ong', { o: 18, sinf: 'qator__strelka' }))),
     );
   const d = h(
     'dialog.mt-oyna',

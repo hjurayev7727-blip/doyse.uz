@@ -83,7 +83,7 @@ export default async function fanSahifa({ p, query }) {
       h(
         'div.fh-oyin__qator',
         aiPlitka({ kichik: true }),
-        ...oyinlar.map(x => h('a.fh-oyin__k', { href: '/oyin/' + x.id + '?set=' + f.id + '-' + keyingi.t + '&go=1' }, h('img', { src: x.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', x.nom))),
+        ...oyinlar.map(x => h('a.fh-oyin__k', { href: '/oyin/' + x.id + '?set=' + f.id + '-' + keyingi.t + '&go=1&yk=1' }, h('img', { src: x.rasm, alt: '', loading: 'lazy', decoding: 'async' }), h('strong', x.nom))),
       ),
     );
 
