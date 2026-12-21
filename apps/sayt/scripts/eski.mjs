@@ -44,7 +44,15 @@ for (const f of ['doska.html', 'shtab.html', 'panel.html']) {
 // Xavfsizlik sarlavhalari — eski saytdagi siyosat o'zgarmaydi
 if (existsSync(join(ESKI, '_headers'))) {
   // Yangi sayt (/ va /index.html ham) Telegram ichida telegram-web-app.js ni yuklaydi (core/tg.js) — CSP da telegram.org bo'lmasa mini appda Telegram kirishi ishlamaydi.
-  const hd = readFileSync(join(ESKI, '_headers'), 'utf8').replace(/script-src 'self'(?! https:\/\/telegram\.org)/g, "script-src 'self' https://telegram.org");
+  let hd = readFileSync(join(ESKI, '_headers'), 'utf8').replace(/script-src 'self'(?! https:\/\/telegram\.org)/g, "script-src 'self' https://telegram.org");
+  // 21.12 (Sultan: «nega oddiy» — deploydan keyin ham eski o'yin): eski saytning «/oyin/* — 30 kun kesh» qoidasi
+  // yangi saytning o'yin sahifalariga (/oyin/maze?...) ham tushib, brauzer eski HTML va eski JS'ni 30 kun ushlab turardi.
+  // Endi 30 kunlik kesh faqat eski /oyin/ rasmlariga — har fayl alohida qoida, sahifalar har safar yangilanadi.
+  const oyinFayllar = existsSync(join(ESKI, 'oyin')) ? readdirSync(join(ESKI, 'oyin'), { withFileTypes: true }) : [];
+  const oyinQoida = oyinFayllar.map(f => (f.isDirectory() ? `/oyin/${f.name}/*` : `/oyin/${f.name}`) + '\n  Cache-Control: public, max-age=2592000').join('\n');
+  const eskiQoida = '/oyin/*\n  Cache-Control: public, max-age=2592000';
+  if (!hd.includes(eskiQoida)) throw new Error("_headers: /oyin/* qoidasi topilmadi — eski.mjs ni yangilang");
+  hd = hd.replace(eskiQoida, oyinQoida);
   // 18.12 (bot sekin ochilishi): Vite /assets/ fayllari nomida hash bor — 1 yil immutable (ikkinchi ochilishdan kod tarmoqdan olinmaydi)
   const assets = '\n/assets/*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n';
   writeFileSync(join(OUT, '_headers'), hd + assets);
