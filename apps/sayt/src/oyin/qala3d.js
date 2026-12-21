@@ -63,7 +63,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { h, mount } from '../core/dom.js';
 import { ovozlar } from './ovoz.js';
-import { savolOram, boshqaruv, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
+import { savolOram, boshqaruv, oyinHud, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
 import './qala3d.css';
 
 const YOL = '/rasm/oyin/qala3d/';
@@ -280,7 +280,8 @@ function jang(X, n, _opt, A, R) {
   const ovozTugma = h('button.o-q3__ovoz', { type: 'button', 'aria-label': 'Ovoz', onclick: () => (ovozTugma.textContent = ovoz.almashtir() ? '🔊' : '🔇') }, ovoz.yoq ? '🔊' : '🔇');
   sahna.append(ovozTugma);
   ovoz.musiqa(true);
-  mount(X.el, sahna, qurish);
+  const ildiz = h('div.o-q3__ildiz', sahna, qurish);
+  mount(X.el, ildiz);
 
   // ---------- Renderer ----------
   const r = new WebGLRenderer({ canvas, antialias: kuchli, powerPreference: kuchli ? 'high-performance' : 'low-power' });
@@ -295,18 +296,20 @@ function jang(X, n, _opt, A, R) {
   const scene = new Scene();
   scene.background = kanvas(4, 256, (g, w, hh) => {
     const gr = g.createLinearGradient(0, 0, 0, hh);
-    gr.addColorStop(0, '#4f8fd0');
-    gr.addColorStop(0.6, '#a9cbe8');
-    gr.addColorStop(1, '#e8dcc0');
+    // 22.12 (Sultan: «muqovadagi qasrdek vau»): muqovadagidek oltin shom osmoni
+    gr.addColorStop(0, '#34407a');
+    gr.addColorStop(0.42, '#b9667a');
+    gr.addColorStop(0.72, '#f39a58');
+    gr.addColorStop(1, '#ffd79a');
     g.fillStyle = gr;
     g.fillRect(0, 0, w, hh);
   });
-  scene.fog = new Fog('#b89a74', 50, 190);
+  scene.fog = new Fog('#e8ae7c', 60, 210);
   const kamera = new PerspectiveCamera(50, 1, 0.5, 400);
 
-  scene.add(new HemisphereLight('#dbe8ff', '#8a6f48', 1.25));
-  const quyosh = new DirectionalLight('#fff0d4', 2.6);
-  quyosh.position.set(26, 32, -30);
+  scene.add(new HemisphereLight('#ffe0c0', '#7a5a3e', 1.2));
+  const quyosh = new DirectionalLight('#ffc98a', 3.1);
+  quyosh.position.set(34, 20, -34); // past shom quyoshi — devorlar oltin rangda yonadi
   quyosh.target.position.set(0, 0, -6);
   quyosh.castShadow = kuchli;
   quyosh.shadow.mapSize.set(2048, 2048);
@@ -347,7 +350,7 @@ function jang(X, n, _opt, A, R) {
   // ---------- Materiallar ----------
   const koshin = koshinTex();
   const M = {
-    yer: new MeshStandardMaterial(R.yer ? { map: tex(R.yer, 48, 48), color: '#d2c3a4', roughness: 1 } : { color: '#b9a374', roughness: 1 }),
+    yer: new MeshStandardMaterial(R.yer ? { map: tex(R.yer, 48, 48), color: '#e6c48a', roughness: 1 } : { color: '#b9a374', roughness: 1 }),
     barg: new MeshStandardMaterial(R.barg ? { map: R.barg, alphaTest: 0.45, side: DoubleSide, roughness: 0.8 } : { color: '#5f8a35', side: DoubleSide }),
     utlar: new MeshStandardMaterial(R.utlar ? { map: R.utlar, alphaTest: 0.4, side: DoubleSide, roughness: 1 } : { color: '#9a9a5a', side: DoubleSide }),
     yol: new MeshStandardMaterial({ map: yolTex(), roughness: 1 }),
@@ -411,7 +414,7 @@ function jang(X, n, _opt, A, R) {
     // Gemini panoramasi: dasht va tog'lar — uzoqdagi yarim silindrda
     const t = tex(R.fon);
     // 21.12: butun aylana (oldin yarmi — o'ng tomonda bo'sh ko'k osmon qolardi); rasm ko'zgu bilan takrorlanadi, chok ko'rinmaydi
-    const fon = new Mesh(new CylinderGeometry(190, 190, 230, 64, 1, true), new MeshBasicMaterial({ map: t, side: DoubleSide, fog: false, toneMapped: false }));
+    const fon = new Mesh(new CylinderGeometry(190, 190, 230, 64, 1, true), new MeshBasicMaterial({ map: t, side: DoubleSide, fog: false, toneMapped: false, color: '#ffc58f' }));
     t.wrapS = MirroredRepeatWrapping;
     t.wrapT = 1001;
     t.repeat.set(4, 1);
@@ -442,41 +445,70 @@ function jang(X, n, _opt, A, R) {
     const geo = uvOlcham(new BoxGeometry(2.6, DH, 18), 18 / 4, DH / 4);
     mesh(geo, M.devor, s * 17.4, DH / 2, 10, qala);
   }
-  const burj = (x, z, rr, hh) => {
-    const geo = uvOlcham(new CylinderGeometry(rr * 0.82, rr, hh, 24), (rr * 6) / 4, hh / 4);
+  // 22.12 (Sultan: «muqovadagi qasrdek vau»): baland yumaloq burjlar — ravoqli derazalar qatori, koshin belbog'
+  const derazaGeo = new BoxGeometry(0.5, 1.15, 0.5);
+  const derazaM = new MeshStandardMaterial({ color: '#2a1a10', roughness: 1 });
+  const burj = (x, z, rr, hh, deraza = true) => {
+    const geo = uvOlcham(new CylinderGeometry(rr * 0.82, rr, hh, 28), (rr * 6) / 4, hh / 4);
     mesh(geo, M.devor, x, hh / 2, z, qala);
-    for (let k = 0; k < 16; k++) {
-      const a = (k / 16) * Math.PI * 2;
-      mesh(G.tishla, M.paxsa, x + Math.cos(a) * rr * 0.78, hh + 0.36, z + Math.sin(a) * rr * 0.78, qala);
+    mesh(uvOlcham(new CylinderGeometry(rr * 0.86, rr * 0.86, 0.7, 28), rr * 2, 0.3), M.koshin, x, hh - 0.75, z, qala);
+    mesh(new CylinderGeometry(rr * 0.92, rr * 0.86, 0.35, 28), M.paxsa, x, hh - 0.2, z, qala);
+    if (deraza) {
+      const n = Math.max(6, Math.round(rr * 3.2));
+      for (let k = 0; k < n; k++) {
+        const a = (k / n) * Math.PI * 2;
+        const d = mesh(derazaGeo, derazaM, x + Math.cos(a) * rr * 0.83, hh * 0.68, z + Math.sin(a) * rr * 0.83, qala);
+        d.rotation.y = -a;
+        d.castShadow = false;
+      }
+    }
+    const n = Math.round(rr * 6.5);
+    for (let k = 0; k < n; k++) {
+      const a = (k / n) * Math.PI * 2;
+      mesh(G.tishla, M.paxsa, x + Math.cos(a) * rr * 0.8, hh + 0.36, z + Math.sin(a) * rr * 0.8, qala);
     }
   };
-  burj(-17, 1.4, 2.8, 6.4);
-  burj(17, 1.4, 2.8, 6.4);
-  burj(-10.5, 0.6, 1.7, 5.8);
-  burj(10.5, 0.6, 1.7, 5.8);
-  // darvoza: ikki yon burj + koshinli peshtoq, ravoqli o'tish
-  burj(-3.9, 0.2, 1.9, 6.9);
-  burj(3.9, 0.2, 1.9, 6.9);
+  burj(-17, 1.4, 3.3, 9.6);
+  burj(17, 1.4, 3.3, 9.6);
+  burj(-11.8, 0.6, 2.1, 7.6);
+  burj(11.8, 0.6, 2.1, 7.6);
+  burj(-6.4, 0.5, 2.3, 9);
+  burj(6.4, 0.5, 2.3, 9);
+  // darvoza yonida ikki ingichka firuza koshin minora (muqovadagidek), tepasida tishli shox va gumbazcha
+  for (const sx of [-1, 1]) {
+    const x = sx * 3.15;
+    mesh(uvOlcham(new CylinderGeometry(0.95, 1.05, 11.6, 24), 2, 10), M.koshin, x, 5.8, 0.2, qala);
+    mesh(new CylinderGeometry(1.22, 1.0, 0.6, 24), M.paxsa, x, 11.9, 0.2, qala);
+    for (let k = 0; k < 10; k++) {
+      const a = (k / 10) * Math.PI * 2;
+      mesh(G.tishla, M.koshin, x + Math.cos(a) * 1.05, 12.5, 0.2 + Math.sin(a) * 1.05, qala);
+    }
+    const g = mesh(new SphereGeometry(0.75, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.gumbaz, x, 12.2, 0.2, qala);
+    g.scale.y = 1.4;
+  }
   {
     const s = new Shape();
     s.moveTo(-2.4, 0);
     s.lineTo(2.4, 0);
-    s.lineTo(2.4, 6.6);
-    s.lineTo(-2.4, 6.6);
+    s.lineTo(2.4, 10);
+    s.lineTo(-2.4, 10);
     s.lineTo(-2.4, 0);
     const yo = new Shape();
     yo.moveTo(-1.5, 0);
     yo.lineTo(1.5, 0);
-    yo.lineTo(1.5, 3.4);
-    yo.quadraticCurveTo(1.45, 4.5, 0, 5);
-    yo.quadraticCurveTo(-1.45, 4.5, -1.5, 3.4);
+    yo.lineTo(1.5, 4.9);
+    yo.quadraticCurveTo(1.45, 6.6, 0, 7.4);
+    yo.quadraticCurveTo(-1.45, 6.6, -1.5, 4.9);
     yo.lineTo(-1.5, 0);
     s.holes.push(yo);
     const geo = new ExtrudeGeometry(s, { depth: 3.4, bevelEnabled: false, curveSegments: 10 });
     uvOlcham(geo, 0.35, 0.35);
     const p = mesh(geo, [M.koshin, M.devor], 0, 0, -0.3, qala);
     p.material = [M.koshin, M.devor];
-    for (let x = -2.1; x <= 2.15; x += 0.85) mesh(G.tishla, M.koshin, x, 6.95, -0.1, qala);
+    for (let x = -2.1; x <= 2.15; x += 0.85) mesh(G.tishla, M.koshin, x, 10.35, -0.1, qala);
+    // eshik ustidagi panjara (ravoq ichi)
+    const pj = quti(3, 2.6, 0.2, M.koshin, 0, 6.1, 0.15, qala);
+    pj.castShadow = false;
   }
   // darvoza tabaqalari (ichkariga ochiladi)
   const tabaqa = s => {
@@ -490,18 +522,20 @@ function jang(X, n, _opt, A, R) {
   const darvoza = { chap: tabaqa(-1), ong: tabaqa(1), och: 0, ochQ: 0, silk: 0 };
   // qal'a ichi: Kalta minor, gumbazli bino, Islom Xo'ja minorasi, bayroqlar
   mesh(uvOlcham(new CylinderGeometry(2.4, 2.9, 7, 28), 2, 1), M.minor, -13.2, 3.5, 17, qala); // 21.12: hovli o'rtasidan chetga — qo'mondon kamerasini to'smasin
-  quti(5, 4, 5, M.devor, 12, 2, 8, qala);
-  const gum = mesh(new SphereGeometry(2.4, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), M.gumbaz, 12, 4, 8, qala);
-  gum.scale.y = 1.15;
-  mesh(uvOlcham(new CylinderGeometry(0.75, 1.25, 17, 20), 1, 4), M.minor, 15, 8.5, 15, qala);
-  mesh(new CylinderGeometry(1.1, 0.8, 1.3, 20), M.koshin, 15, 17.4, 15, qala);
-  mesh(new ConeGeometry(0.9, 1.2, 20), M.gumbaz, 15, 18.6, 15, qala);
+  quti(6.4, 5.5, 6.4, M.devor, 11.5, 2.75, 9, qala);
+  mesh(new CylinderGeometry(2.9, 2.9, 1.6, 28), M.koshin, 11.5, 6.3, 9, qala);
+  const gum = mesh(new SphereGeometry(3.1, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), M.gumbaz, 11.5, 7.1, 9, qala);
+  gum.scale.y = 1.3;
+  // Islom Xo'ja minorasi — muqovadagidek baland, yo'l-yo'l
+  mesh(uvOlcham(new CylinderGeometry(0.95, 1.7, 25, 24), 1, 6), M.minor, 15, 12.5, 15, qala);
+  mesh(new CylinderGeometry(1.45, 1.0, 1.6, 24), M.koshin, 15, 25.6, 15, qala);
+  mesh(new ConeGeometry(1.1, 1.5, 24), M.gumbaz, 15, 27.2, 15, qala);
   const bayroqlar = [];
   for (const [x, y, z] of [
-    [-17, 6.9, 1.4],
-    [17, 6.9, 1.4],
-    [-3.9, 7.4, 0.2],
-    [3.9, 7.4, 0.2],
+    [-17, 9.9, 1.4],
+    [17, 9.9, 1.4],
+    [-6.4, 9.3, 0.5],
+    [6.4, 9.3, 0.5],
   ]) {
     const o = new Group();
     o.position.set(x, y, z);
@@ -1367,6 +1401,11 @@ function jang(X, n, _opt, A, R) {
   sahna.querySelector('.o-q3__chiplar').append(vaqtChip);
   sahna.append(yaqin);
   const bosh = boshqaruv(sahna);
+  // 22.12: to'liq ekran, A−/A+, savol tepada, pastda 4 katta javob (bosilsa qo'mondon o'sha bayroqqa yuradi)
+  const hud = oyinHud(ildiz, sahna, {
+    tanla: j => Q.faol && javobBayroq[j]?.o.visible && (Q.nishon = j),
+    rejimFn: r => (savolSprite.visible = Q.faol && r === 'qahramon'),
+  });
   const nur = new Raycaster();
   const ekranNuqta = new Vector2();
 
@@ -1375,7 +1414,7 @@ function jang(X, n, _opt, A, R) {
   let kamEgish = 0;
   let kamRejim = 'jang';
   const kamPos = new Vector3(19, 13.5, -26);
-  const kamQara = new Vector3(-3, 2, -7);
+  const kamQara = new Vector3(-3, 4.5, -7);
   const _k1 = new Vector3();
   const _k2 = new Vector3();
 
@@ -1400,8 +1439,11 @@ function jang(X, n, _opt, A, R) {
     kamEgish = 0;
     kamRejim = 'qomondon';
     savolChiz(q, SEK);
-    savolSprite.visible = true;
+    hud.savol(q);
+    hud.vaqt(SEK, SEK);
+    savolSprite.visible = hud.rejim() === 'qahramon';
     vaqtChip.hidden = false;
+    maslahat.classList.add('yoq');
   }
   function tanla(j) {
     if (!Q.faol) return;
@@ -1411,6 +1453,7 @@ function jang(X, n, _opt, A, R) {
     savolSprite.visible = false;
     vaqtChip.hidden = true;
     yaqin.classList.remove('bor');
+    hud.yashir();
     javobBayroq.forEach(b => {
       b.tol.geometry.dispose();
       b.tol.geometry = new RingGeometry(0.62, 0.84, 40, 1, 0, 0.001);
@@ -1473,7 +1516,8 @@ function jang(X, n, _opt, A, R) {
       Q.chizildi = sek;
       vaqtChip.textContent = '⏳ ' + sek;
       vaqtChip.classList.toggle('kam', sek <= 10);
-      savolChiz(Q.q, Q.qoldi);
+      if (hud.rejim() === 'qahramon') savolChiz(Q.q, Q.qoldi);
+      hud.vaqt(Q.qoldi, SEK);
     }
     if (Q.qoldi <= 0) return tanla(-1);
     // kamera burilishi
@@ -1520,8 +1564,9 @@ function jang(X, n, _opt, A, R) {
         yaqinHarf.style.background = JAVOB_RANG[eng.j % 4];
         yaqinMatn.textContent = Q.q.o[eng.j];
         yaqin.classList.add('bor');
+        hud.yaqin(eng.j);
       }
-    } else yaqin.classList.remove('bor');
+    } else if (yaqin.classList.contains('bor')) (yaqin.classList.remove('bor'), hud.yaqin(-1));
     const ichida = eng && engD < 1.05;
     if (ichida && Q.tanlov === eng.j) Q.ushlash += dt;
     else Q.ushlash = 0;
@@ -1551,14 +1596,16 @@ function jang(X, n, _opt, A, R) {
       kamera.updateProjectionMatrix();
     }
     if (kamRejim === 'qomondon') {
-      const d = (tor ? 8.2 : 8.6) - kamEgish * 1.5;
-      const bal = (tor ? 8.4 : 8) + kamEgish * 3;
+      // 22.12: telefonda savol tepada, javoblar pastda — qo'mondon o'rtada ko'rinsin (uzoqroq, pastroqqa qaraydi)
+      const d = (tor ? 11 : 8.6) - kamEgish * 1.5;
+      const bal = (tor ? 9 : 8) + kamEgish * 3;
+      const ol = tor ? 3 : 7;
       _k1.set(qomP.x + Math.sin(kamYaw) * d, bal, qomP.z + Math.cos(kamYaw) * d);
-      _k2.set(qomP.x - Math.sin(kamYaw) * 7, 2.2, qomP.z - Math.cos(kamYaw) * 7);
+      _k2.set(qomP.x - Math.sin(kamYaw) * ol, tor ? 1 : 2.2, qomP.z - Math.cos(kamYaw) * ol);
     } else {
       const sway = Math.sin(vaqt * 0.15) * 0.8;
       _k1.set((tor ? 14 : 19) + sway, tor ? 15 : 13.5, tor ? -25 : -26);
-      _k2.set((tor ? -4 : -3) + sway * 0.3, tor ? 1 : 2, tor ? -5 : -7);
+      _k2.set((tor ? -4 : -3) + sway * 0.3, tor ? 3 : 4.5, tor ? -5 : -7); // 22.12: osmon va baland minoralar ko'rinsin
     }
     const f = Math.min(1, dt * (kamRejim === 'qomondon' ? 6 : 2.2));
     kamPos.lerp(_k1, f);
@@ -1587,6 +1634,7 @@ function jang(X, n, _opt, A, R) {
   const vaqtincha = new Vector3();
   const tozala = () => {
     ol.disconnect();
+    hud.yop();
     scene.traverse(o => o.geometry?.dispose());
     for (const m of Object.values(M)) (m.map?.dispose(), m.dispose());
     scene.background?.dispose();
@@ -1620,7 +1668,7 @@ function jang(X, n, _opt, A, R) {
     return false;
   };
   const sikl = now => {
-    if (!canvas.isConnected) return tozala();
+    if (!canvas.isConnected || !hud.joyda()) return tozala();
     requestAnimationFrame(sikl);
     const dt = Math.min(0.1, (now - oldingi) / 1000);
     oldingi = now;

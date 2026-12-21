@@ -289,3 +289,10 @@
 .o-l3-qah__ik {
   font-size: 22px;
 }
+/* 22.12: javoblar endi pastdagi umumiy panelda (oyinHud) — eski pastki yozuv kerak emas */
+.o-l3 .o-l3__yaqin {
+  display: none;
+}
+.o-l3__ildiz {
+  position: relative;
+}

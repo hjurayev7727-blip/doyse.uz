@@ -49,7 +49,7 @@ import {
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { clone as skClone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { h, mount } from '../core/dom.js';
-import { savolOram, boshqaruv, sigdir, kanvasTex, matnChiz } from './yurish.js';
+import { savolOram, boshqaruv, oyinHud, sigdir, kanvasTex, matnChiz } from './yurish.js';
 import './labirint3d.css';
 
 // 21.12 (Sultan: «bahaybat, premium, cheksizdek»): yo'laklar uzun va baland, eshiklar katta
@@ -441,7 +441,8 @@ function oyna(X, n, _opt, joyId, A) {
   const yaqinMatn = h('span.o-l3__yaqin-matn');
   const yaqin = h('div.o-l3__yaqin', yaqinHarf, yaqinMatn);
   sahna.append(h('div.o-l3__chiplar', xonaChip, vaqtChip), yaqin);
-  mount(X.el, sahna);
+  const ildiz = h('div.o-l3__ildiz', sahna);
+  mount(X.el, ildiz);
 
   // ---------- Renderer ----------
   const r = new WebGLRenderer({ canvas, antialias: kuchli, powerPreference: kuchli ? 'high-performance' : 'low-power' });
@@ -908,12 +909,19 @@ function oyna(X, n, _opt, joyId, A) {
     savolSprite.visible = false;
     vaqtChip.hidden = true;
     yaqin.classList.remove('bor');
+    hud.yashir();
     const q = qs[i];
     const g = j === q.c;
     X.hit(g, q);
     javobFn?.(j, g);
   };
   bosh.raqam(k => tanlashMumkin && joriy?.eshiklar[k] && (nishon = k));
+  // 22.12: to'liq ekran, A−/A+, savol tepada, pastda 4 katta javob (bosilsa qahramon o'sha eshikka yuradi)
+  const hud = oyinHud(ildiz, sahna, {
+    rang: RANG,
+    tanla: k => tanlashMumkin && joriy?.eshiklar[k] && (nishon = k),
+    rejimFn: r => (savolSprite.visible = tanlashMumkin && r === 'qahramon'),
+  });
   bosh.bosildi((x, y) => {
     if (!tanlashMumkin || !joriy) return;
     const b = sahna.getBoundingClientRect();
@@ -947,7 +955,8 @@ function oyna(X, n, _opt, joyId, A) {
       chizildi = sek;
       vaqtChip.textContent = '⏳ ' + sek;
       vaqtChip.classList.toggle('kam', sek <= 10);
-      savolChiz(qs[i], qoldi);
+      if (hud.rejim() === 'qahramon') savolChiz(qs[i], qoldi);
+      hud.vaqt(qoldi, SEK);
     }
     if (qoldi <= 0) return (tanla(-1), 0);
     kamYaw = Math.max(-1.2, Math.min(1.2, kamYaw + bosh.burilish(dt)));
@@ -993,11 +1002,10 @@ function oyna(X, n, _opt, joyId, A) {
     if (tanlov >= 0) {
       if (yaqinHarf.textContent !== HARF[tanlov] || !yaqin.classList.contains('bor')) {
         yaqinHarf.textContent = HARF[tanlov];
-        yaqinHarf.style.background = RANG[tanlov % 4];
-        yaqinMatn.textContent = qs[i].o[tanlov];
         yaqin.classList.add('bor');
+        hud.yaqin(tanlov);
       }
-    } else yaqin.classList.remove('bor');
+    } else if (yaqin.classList.contains('bor')) (yaqin.classList.remove('bor'), hud.yaqin(-1));
     return kuch;
   }
 
@@ -1018,13 +1026,14 @@ function oyna(X, n, _opt, joyId, A) {
   const tozala = () => {
     ol.disconnect();
     bosh.yop();
+    hud.yop();
     savolTex?.dispose();
     scene.traverse(o => o.geometry?.dispose());
     for (const m of Object.values(M)) (m.map?.dispose(), m.dispose());
     r.dispose();
   };
   const sikl = now => {
-    if (!canvas.isConnected) return tozala();
+    if (!canvas.isConnected || !hud.joyda()) return tozala();
     requestAnimationFrame(sikl);
     const dt = Math.min(0.05, (now - oldingi) / 1000);
     oldingi = now;
@@ -1148,10 +1157,12 @@ function oyna(X, n, _opt, joyId, A) {
     chizildi = -1;
     javobFn = tanlandi;
     savolChiz(q, SEK);
-    savolSprite.visible = true;
+    hud.savol(q);
+    hud.vaqt(SEK, SEK);
+    savolSprite.visible = hud.rejim() === 'qahramon';
     vaqtChip.hidden = false;
     tanlashMumkin = true;
-    if (i === 0) X.later(() => maslahat.classList.add('yoq'), 9000);
+    maslahat.classList.add('yoq');
   }
 
   async function otish(e) {

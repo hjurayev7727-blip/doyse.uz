@@ -31,7 +31,7 @@
 }
 .o-yur__yoriq {
   position: absolute;
-  top: 52px;
+  top: 46%;
   left: 50%;
   transform: translateX(-50%);
   width: max-content;
@@ -47,4 +47,187 @@
 }
 .o-yur--korindi .o-yur__yoriq {
   opacity: 0;
+}
+
+/* 22.12: umumiy o'yin paneli — to'liq ekran, A−/A+, savol tepada, pastda 4 katta javob */
+.o-hud-uy > .o-hud--toliq {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: #0f172a;
+}
+.o-hud-uy > .o-hud--toliq > [class$='__sahna'] {
+  flex: 1;
+  height: auto !important;
+  min-height: 0;
+  border-radius: 0 !important;
+}
+html.o-hud-band,
+html.o-hud-band body {
+  overflow: hidden;
+}
+.o-hud__panel {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 6;
+  display: flex;
+  gap: 6px;
+}
+.o-hud__t {
+  min-width: 40px;
+  height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+  font: 800 14px/1 system-ui, sans-serif;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+.o-hud__t:active {
+  transform: scale(0.95);
+}
+.o-hud__savol {
+  position: absolute;
+  top: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: min(920px, calc(100% - 20px));
+  padding: calc(12px * var(--hk, 1)) calc(18px * var(--hk, 1)) 14px;
+  border-radius: 14px;
+  background: linear-gradient(#f6eedb, #eadbb8);
+  border: 2px solid #c99a2e;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.o-hud__savol-matn {
+  margin: 0;
+  color: #24170b;
+  font: 800 calc(18px * var(--hk, 1)) / 1.3 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  text-align: center;
+  max-height: 38dvh;
+  overflow: auto;
+}
+.o-hud__vaqt {
+  display: block;
+  height: 6px;
+  margin-top: 10px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+.o-hud__chiziq {
+  display: block;
+  height: 100%;
+  background: #2e9e44;
+  transform-origin: left;
+  transition: transform 0.3s linear;
+}
+.o-hud__chiziq.kam {
+  background: #e21b3c;
+}
+.o-hud--qahramon .o-hud__savol {
+  display: none;
+}
+.o-hud__javoblar {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.o-hud__javob {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--jr);
+  color: #fff;
+  text-align: left;
+  font: 700 calc(15px * var(--hk, 1)) / 1.25 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25), 0 6px 16px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.o-hud__javob b {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--jr);
+  font-size: 15px;
+}
+.o-hud__javob.yaqin {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 0 3px #ffc800, 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+.o-hud__savol[hidden],
+.o-hud__javoblar[hidden] {
+  display: none;
+}
+@media (max-width: 720px) {
+  .o-hud__javoblar {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .o-hud__javob {
+    min-height: 46px;
+    font-size: calc(13.5px * var(--hk, 1));
+  }
+  .o-hud__savol {
+    top: 50px;
+  }
+  .o-hud__savol-matn {
+    font-size: calc(16px * var(--hk, 1));
+  }
+  .o-hud__t {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 8px;
+    font-size: 14px;
+  }
+  /* telefonda tepadagi chiplar bilan to'qnashmasin — o'ng chetda tik ustun */
+  .o-hud__panel,
+  .o-q3 .o-hud__panel {
+    top: 42%;
+    right: 6px;
+    flex-direction: column;
+  }
+  .o-hud__joy-matn {
+    display: none;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .o-hud__javoblar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .o-hud__savol {
+    top: 44px;
+  }
+  .o-hud__savol-matn {
+    max-height: 26dvh;
+  }
+}
+.o-hud-uy {
+  position: static !important;
+  transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  animation: none !important;
 }
