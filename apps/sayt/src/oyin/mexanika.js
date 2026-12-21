@@ -135,6 +135,35 @@ const chip = (...ichi) => h('span.o-chip', ...ichi);
 const SEKIN = 45; // harakatli o'yinlar: savolni bemalol o'qib ulgurish uchun (soniya)
 const BOTLAR = ['Malika', 'Javohir', 'Dilnoza'];
 
+let gl;
+/** WebGL bor-yo'qligi (bir marta tekshiriladi). */
+function webgl() {
+  if (gl !== undefined) return gl;
+  try {
+    const c = document.createElement('canvas');
+    gl = !!(c.getContext('webgl2') || c.getContext('webgl'));
+  } catch {
+    gl = false;
+  }
+  return gl;
+}
+// Labirint (oddiy): har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
+function labirint2d(X, n) {
+  let siz = 0;
+  let quv = -2;
+  const N = n;
+  zanjir(X, n, {
+    sahna: () => h('div.o-sahna.o-labirint', Array.from({ length: N + 1 }, (_, k) => h('i.o-katak', { class: [k === siz && 'siz', k === quv && 'quv', k === N && 'chiqish'].filter(Boolean).join(' ') }))),
+    qadam: g => {
+      if (g) siz++;
+      else quv++;
+      quv++;
+      return quv < siz;
+    },
+    yakun: ok => X.fin(ok / N, N),
+  });
+}
+
 export const MEX = {
   // Viktorina: tez javob — ko'proq ball (1000 gacha)
   quiz(X, n) {
@@ -252,21 +281,14 @@ export const MEX = {
       qadam: g => void (g && ok++),
     });
   },
-  // Labirint: har to'g'ri javob — bir qadam oldinga, xato — quvg'inchi yaqinlashadi
+  // 21.12 (Sultan): Labirint 3D — WebGL bo'lsa sharqona madrasa yo'laklari, bo'lmasa (eski telefon) oddiy katakli labirint
   maze(X, n) {
-    let siz = 0;
-    let quv = -2;
-    const N = n;
-    zanjir(X, n, {
-      sahna: () => h('div.o-sahna.o-labirint', Array.from({ length: N + 1 }, (_, k) => h('i.o-katak', { class: [k === siz && 'siz', k === quv && 'quv', k === N && 'chiqish'].filter(Boolean).join(' ') }))),
-      qadam: g => {
-        if (g) siz++;
-        else quv++;
-        quv++;
-        return quv < siz;
-      },
-      yakun: ok => X.fin(ok / N, N),
-    });
+    // jonli sinfda (telefonlar) — oddiy labirint; 3D faqat O'yinlar bo'limida
+    if (!webgl() || X.el.closest('.jl')) return labirint2d(X, n);
+    mount(X.el, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Labirint qurilmoqda…')));
+    import('./labirint3d.js')
+      .then(m => X.el.isConnected && m.labirint3d(X, n, { savol }))
+      .catch(() => X.el.isConnected && labirint2d(X, n));
   },
   // Normani to'ldir: savol ichidagi bo'sh joy (____) — tanlangan so'z qo'yiladi
   norma(X, n) {
