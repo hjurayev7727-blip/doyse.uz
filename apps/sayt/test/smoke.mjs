@@ -310,7 +310,10 @@ if (kerak('oyin'))
             const s = document.querySelector('.o-sahna-ichi');
             if (!s || s.innerText.trim().length < 5) return false;
             const kor = [...s.querySelectorAll('button, [role=button], li, .o-karta')].filter(e => e.offsetWidth && !e.disabled);
-            return kor.length >= 2 && (!q || [...s.querySelectorAll('.o-savol__matn, p, h2')].some(e => e.innerText.trim().length > 8));
+            // 21.12 (Sultan): 3D o'yinlarda (Qal'a, Labirint) savol va javoblar o'yin dunyosida — tugma emas, qahramon yuradi;
+            // .o-yur (yurish boshqaruvi) bor bo'lsa — kanvasning o'zi bosiladigan narsa
+            const yuradi = !!s.querySelector('.o-yur') && !!s.querySelector('canvas');
+            return (kor.length >= 2 || yuradi) && (!q || [...s.querySelectorAll('.o-savol__matn, p, h2')].some(e => e.innerText.trim().length > 8));
           }, MEX_TALAB[o.id] === 'q', { timeout: 20000 })
           .catch(() => null);
         if (!tayyor) return p.xato('o‘yin birinchi savolgacha boshlanmadi — ekranda: ' + (await p.evaluate(() => document.querySelector('#main')?.innerText.replace(/\s+/g, ' ').slice(0, 120))));

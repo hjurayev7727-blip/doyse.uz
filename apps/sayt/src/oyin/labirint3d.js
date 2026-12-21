@@ -1,11 +1,15 @@
 // 21.12 (Sultan: «bor o'yinimizni 3D qilsak — Labirint»): 3D Labirint, sharqona madrasa yo'laklari.
-// Qahramon yo'lak oxiridagi eshiklarga yuguradi, har eshik — javob (rangi tugma rangi bilan bir xil, ustida harf).
+// Yo'lak oxirida eshiklar, har eshik — javob (rangli ramka, ustida harf va javob matni yozilgan lavha).
 // To'g'ri eshik ochilib keyingi yo'lakka o'tiladi; xato eshik ortida g'isht devor, qora soya yaqinlashadi.
-// Boshqaruv: javob tugmalari, eshikni bosish, ← → / surish bilan tanlash, Enter / yuqoriga surish bilan kirish.
+// 21.12 (Sultan: «savollar o'yin ichida, o'zi yursin»): qahramon — realistik talaba (yigit yoki qiz, Mixamo modeli),
+// o'yinchi uni yo'lakda o'zi yurgizadi (joystik/WASD). Savol qahramon tepasida suzadi, javoblar — eshiklar ustidagi
+// lavhalarda. Eshikka kirib borilsa — javob tanlanadi.
 // Grafika qurilmaga qarab: kuchli qurilmada soya va silliqlash, kuchsizda yengil (FPS past bo'lsa o'zi pasayadi).
 // Lazy chunk: faqat Labirint ochilganda yuklanadi (birinchi ochilish byudjetiga kirmaydi).
 import {
   ACESFilmicToneMapping,
+  AnimationMixer,
+  Box3,
   BoxGeometry,
   CanvasTexture,
   CapsuleGeometry,
@@ -26,25 +30,36 @@ import {
   Path,
   PerspectiveCamera,
   PlaneGeometry,
+  Quaternion,
   Raycaster,
+  MirroredRepeatWrapping,
   RepeatWrapping,
   Scene,
   Shape,
   ShapeGeometry,
   SphereGeometry,
+  Sprite,
+  SpriteMaterial,
   SRGBColorSpace,
+  TextureLoader,
   Vector2,
   Vector3,
   WebGLRenderer,
 } from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { clone as skClone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { h, mount } from '../core/dom.js';
+import { savolOram, boshqaruv, sigdir, kanvasTex, matnChiz } from './yurish.js';
 import './labirint3d.css';
 
-const L = 14; // yo'lak uzunligi
-const W = 11; // yo'lak kengligi
-const H = 5.5; // devor balandligi
-const ESH_H = 3.5; // eshik balandligi
-const TOX = -L + 3.2; // savol paytida qahramon turadigan joy (yo'lak boshidan)
+// 21.12 (Sultan: «bahaybat, premium, cheksizdek»): yo'laklar uzun va baland, eshiklar katta
+const L = 22; // yo'lak uzunligi
+const W = 12; // yo'lak kengligi
+const H = 10; // devor balandligi
+const ESH_H = 4.9; // eshik balandligi
+const OX_H = 7.4; // oxirgi devor yon devorlardan past — ortida osmon va keyingi ulkan yo'lak ko'rinadi
+const TOX = -L + 12; // savol boshida qahramon turadigan joy (yo'lak boshidan)
+const SEK = 45; // 21.12 Sultan: yurish uchun 45 soniya
 const RANG = ['#e21b3c', '#1368ce', '#d89e00', '#26890c'];
 const HARF = 'ABCDEFGH';
 
@@ -334,7 +349,8 @@ TEX.osmonR = (a, b, c) =>
 /** O'yin boshida tanlanadigan 3 ta joy (21.12, Sultan: «2–3 tadan bittasini tanlash mumkin bo'lsin»). */
 export const JOYLAR = {
   madrasa: { nom: 'Sharqona madrasa', izoh: 'Ko‘k koshin, ravoqlar, gumbazlar', fon: 'linear-gradient(160deg,#5fb2ea,#d7b47c 60%,#16467e)', osmon: ['#5fb2ea', '#a9d6f2', '#f6e3b8'], tuman: '#efdcb2', hemi: ['#fff4de', '#9a7250', 1.25], quyosh: ['#ffe0ad', 2.4] },
-  qasr: { nom: 'Qadimiy qasr', izoh: 'Tosh devorlar, mash’alalar, minoralar', fon: 'linear-gradient(160deg,#2b2d5c,#e98b5a 55%,#5d5a60)', osmon: ['#23264f', '#7a5a8a', '#f0a070'], tuman: '#6e5f75', hemi: ['#ffd9b8', '#3a3040', 1.0], quyosh: ['#ffb27a', 2.0] },
+  // 21.12: qasr ham kunduzi — qorong'i «robot» kayfiyat emas, yorqin va haqiqiy (Sultan)
+  qasr: { nom: 'Qadimiy qasr', izoh: 'Tosh devorlar, mash’alalar, minoralar', fon: 'linear-gradient(160deg,#5aa6e0,#e7c48a 55%,#8a7a62)', osmon: ['#4f9fe0', '#a8d3f2', '#f3e2c0'], tuman: '#e6d9c2', hemi: ['#fff1dc', '#8a7458', 1.3], quyosh: ['#ffe6bf', 2.5] },
   bog: { nom: 'Yashil bog‘', izoh: 'Buta labirinti, gullar, daraxtlar', fon: 'linear-gradient(160deg,#4fa8e8,#6fa64a 55%,#2d5e2a)', osmon: ['#3f9ee6', '#9ed2f5', '#e6f5ff'], tuman: '#d6ebf5', hemi: ['#ffffff', '#5a7a3a', 1.35], quyosh: ['#fff3d6', 2.5] },
 };
 
@@ -360,18 +376,42 @@ function ravoqYol(P, cx, w, hh, teskari) {
   return P;
 }
 
+const QAHRAMON = { yigit: 'Talaba yigit', qiz: 'Talaba qiz' };
+function yukla(kim) {
+  const l = new GLTFLoader();
+  // CSP: blob: fetch yo'q — teksturalar <img> orqali (qala3d.js bilan bir xil)
+  l.register(parser => {
+    parser.textureLoader = new TextureLoader(parser.options.manager);
+    return { name: 'dy_img_tekstura' };
+  });
+  return Promise.all([l.loadAsync('/rasm/oyin/l3/talaba-' + kim + '.glb'), l.loadAsync('/rasm/oyin/qala3d/harakat2.glb')]).then(([qah, harakat]) => ({ qah, harakat }));
+}
+
 export function labirint3d(X, n, opt) {
   X.el.className = 'o-sahna-ichi o-l3';
   X.el.style.removeProperty('--sahna-fon');
   const eski = localStorage.getItem('dy_l3_joy');
+  let kim = localStorage.getItem('dy_l3_qah') === 'qiz' ? 'qiz' : 'yigit';
   const tanla = id => {
     localStorage.setItem('dy_l3_joy', id);
-    oyna(X, n, opt, id);
+    localStorage.setItem('dy_l3_qah', kim);
+    mount(X.el, h('div.o-l3-tanlov', h('div.imt-kutish__aylana'), h('h2', 'Labirint ochilmoqda…')));
+    yukla(kim)
+      .then(A => X.el.isConnected && oyna(X, n, opt, id, A))
+      .catch(() => X.el.isConnected && oyna(X, n, opt, id, null));
   };
+  const qahTugma = Object.entries(QAHRAMON).map(([k, nom]) =>
+    h('button.o-l3-qah', { type: 'button', class: k === kim ? 'tanlangan' : '', 'aria-pressed': String(k === kim), onclick: e => {
+      kim = k;
+      for (const b of e.currentTarget.parentNode.children) (b.classList.toggle('tanlangan', b === e.currentTarget), b.setAttribute('aria-pressed', String(b === e.currentTarget)));
+    } }, h('span.o-l3-qah__ik', k === 'qiz' ? '👩‍🎓' : '👨‍🎓'), nom),
+  );
   mount(
     X.el,
     h(
       'div.o-l3-tanlov',
+      h('h2', 'Qahramoningiz'),
+      h('div.o-l3-tanlov__qah', qahTugma),
       h('h2', 'Labirint joyini tanlang'),
       h(
         'div.o-l3-tanlov__royxat',
@@ -383,37 +423,40 @@ export function labirint3d(X, n, opt) {
   );
 }
 
-function oyna(X, n, { savol }, joyId) {
+function oyna(X, n, _opt, joyId, A) {
   const J = JOYLAR[joyId] || JOYLAR.madrasa;
   const qs = X.take('q', n);
   const N = qs.length;
   const kuchli = kuchlimi();
-  const sensor = matchMedia('(pointer: coarse)').matches;
 
   // ---------- DOM ----------
   const canvas = h('canvas.o-l3__kanvas');
   const xonaChip = h('span.o-l3__chip');
-  const maslahat = h('p.o-l3__maslahat', sensor ? 'Eshikni bosing yoki chapga-o‘ngga surib tanlang' : '← → bilan tanlang, Enter — kirish. Yoki eshikni bosing');
+  const maslahat = h('p.o-l3__maslahat', 'To‘g‘ri javob eshigiga kirib boring. Xato eshik ortida — devor va qora soya');
   const flesh = h('i.o-l3__flesh');
   const qorongu = h('i.o-l3__qorongu');
-  const sahna = h('div.o-l3__sahna', canvas, qorongu, xonaChip, maslahat, flesh);
-  const savolJoy = h('div.o-l3__savol');
-  mount(X.el, sahna, savolJoy);
+  const sahna = h('div.o-l3__sahna', canvas, qorongu, maslahat, flesh);
+  const vaqtChip = h('span.o-l3__chip.o-l3__vaqt');
+  const yaqinHarf = h('b.o-l3__yaqin-harf');
+  const yaqinMatn = h('span.o-l3__yaqin-matn');
+  const yaqin = h('div.o-l3__yaqin', yaqinHarf, yaqinMatn);
+  sahna.append(h('div.o-l3__chiplar', xonaChip, vaqtChip), yaqin);
+  mount(X.el, sahna);
 
   // ---------- Renderer ----------
   const r = new WebGLRenderer({ canvas, antialias: kuchli, powerPreference: kuchli ? 'high-performance' : 'low-power' });
   let piksel = Math.min(devicePixelRatio || 1, kuchli ? 2 : 1.25);
   r.setPixelRatio(piksel);
   r.toneMapping = ACESFilmicToneMapping;
-  r.toneMappingExposure = 1.05;
+  r.toneMappingExposure = 1.18;
   r.outputColorSpace = SRGBColorSpace;
   r.shadowMap.enabled = kuchli;
   r.shadowMap.type = PCFSoftShadowMap;
 
   const scene = new Scene();
   scene.background = TEX.osmonR(...J.osmon);
-  scene.fog = new Fog(J.tuman, 26, 85);
-  const kamera = new PerspectiveCamera(58, 1, 0.1, 200);
+  scene.fog = new Fog(J.tuman, 40, 170);
+  const kamera = new PerspectiveCamera(58, 1, 0.1, 400);
 
   const hemi = new HemisphereLight(...J.hemi);
   scene.add(hemi);
@@ -429,20 +472,26 @@ function oyna(X, n, { savol }, joyId) {
   polT.repeat.set(W / 2, (L + 1.4) / 2);
   const gilamT = joyId === 'qasr' ? TEX.gilamQasr() : joyId === 'bog' ? TEX.yolBog() : TEX.gilam();
   gilamT.repeat.set(1, (L + 1.4) / 3);
-  const devorT = t => (joyId === 'qasr' ? TEX.devorQasr(t) : joyId === 'bog' ? TEX.devorBog() : TEX.devor(t));
-  const yonT = devorT(true);
-  yonT.repeat.set(L / 4, 1);
-  const oxirT = devorT(false);
-  oxirT.repeat.set(1 / 4, 1 / H);
+  // Gemini teksturalari (<img> orqali — CSP: blob/WASM yo'q)
+  const rasmT = (nom, rx, ry) => {
+    const t = new TextureLoader().load(`/rasm/oyin/l3/${nom}.webp`);
+    t.colorSpace = SRGBColorSpace;
+    t.wrapS = t.wrapT = RepeatWrapping;
+    t.anisotropy = kuchli ? 8 : 2;
+    t.repeat.set(rx, ry);
+    return t;
+  };
+  const bogmi = joyId === 'bog';
+  const madrasami = joyId === 'madrasa';
   const koshinT = TEX.koshin();
   koshinT.repeat.set(1.2, 1.2);
   const gishtT = TEX.gisht();
   gishtT.repeat.set(0.7, 0.7);
   const M = {
-    pol: new MeshStandardMaterial({ map: polT, roughness: 0.9 }),
+    pol: new MeshStandardMaterial({ map: bogmi ? polT : rasmT('marmar', W / 3, (L + 1.4) / 3), roughness: bogmi ? 0.9 : 0.35 }),
     gilam: new MeshStandardMaterial({ map: gilamT, roughness: 1 }),
-    yon: new MeshStandardMaterial({ map: yonT, roughness: 0.95 }),
-    oxir: new MeshStandardMaterial({ map: oxirT, roughness: 0.95 }),
+    yon: new MeshStandardMaterial({ map: rasmT(bogmi ? 'buta' : 'tosh', L / 4, H / 4), roughness: 0.95 }),
+    oxir: new MeshStandardMaterial({ map: rasmT(bogmi ? 'buta' : 'tosh', 1 / 4, 1 / 4), roughness: 0.95 }),
     yogoch: new MeshStandardMaterial({ map: TEX.yogoch(), roughness: 0.75, side: DoubleSide }),
     gisht: new MeshStandardMaterial({ map: gishtT, roughness: 1 }),
     qorongi: new MeshBasicMaterial({ color: '#1a1410' }),
@@ -458,10 +507,31 @@ function oyna(X, n, { savol }, joyId) {
     barg: new MeshStandardMaterial({ color: '#3e7d34', roughness: 1, flatShading: true }),
     gul: new MeshStandardMaterial({ color: '#f28cb3', roughness: 0.8 }),
     toj: new MeshStandardMaterial({ color: '#e8c36a', roughness: 0.4, metalness: 0.4 }),
+    // ulkan yo'lak bezaklari: ustunlar, ravoqli tokchalar, hoshiya
+    ustun: new MeshStandardMaterial({ map: rasmT(madrasami ? 'koshin' : 'tosh', 0.35, H / 2.5), roughness: madrasami ? 0.45 : 0.9 }),
+    tokcha: new MeshStandardMaterial({ map: rasmT(madrasami ? 'koshin' : 'tosh', 1 / 1.8, 1 / 1.8), roughness: madrasami ? 0.4 : 0.9, color: madrasami ? '#ffffff' : '#cdbba0' }),
+    hoshiya: new MeshStandardMaterial({ color: madrasami ? '#e8c36a' : '#b89a6e', roughness: 0.4, metalness: madrasami ? 0.45 : 0.1 }),
   };
   const ramkaM = RANG.map(c => new MeshStandardMaterial({ color: c, map: koshinT, roughness: 0.5, emissive: new Color(c), emissiveIntensity: 0 }));
-  const belgiM = {};
-  const belgi = k => (belgiM[k] ||= new MeshBasicMaterial({ map: TEX.belgi(HARF[k], RANG[k % 4]), transparent: true }));
+  const lavhaTex = (k, matn, nisbat) =>
+    kanvasTex(Math.round(300 * nisbat), 300, (g, w, hh) => {
+      g.fillStyle = '#fbf3df';
+      g.fillRect(0, 0, w, hh);
+      g.lineWidth = 14;
+      g.strokeStyle = RANG[k % 4];
+      g.strokeRect(7, 7, w - 14, hh - 14);
+      g.beginPath();
+      g.arc(w / 2, 58, 36, 0, Math.PI * 2);
+      g.fillStyle = RANG[k % 4];
+      g.fill();
+      g.fillStyle = '#fff';
+      g.font = '900 44px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(HARF[k], w / 2, 61);
+      const t = sigdir(g, matn, w - 44, hh - 120, { max: 40, min: 16, qalin: 800 });
+      matnChiz(g, t, w / 2, 100 + (hh - 112) / 2, '#1d1d1f', null);
+    });
 
   // ---------- Uzoqdagi shahar (gumbazlar, minoralar) — kamera bilan birga yuradi ----------
   const uzoq = new Group();
@@ -524,6 +594,7 @@ function oyna(X, n, { savol }, joyId) {
   // joyga qarab uzoqdagi manzara
   const katta = joyId === 'qasr' ? (rr, x, z) => qalaMinora(rr * 2.2, x, z) : joyId === 'bog' ? (rr, x, z) => daraxt(rr * 2, x, z) : gumbaz;
   const ingichka = joyId === 'qasr' ? (hh, x, z) => qalaMinora(hh * 0.8, x, z) : joyId === 'bog' ? (hh, x, z) => daraxt(hh * 0.6, x, z) : minora;
+  // 21.12: bahaybat va cheksiz — uzoqdagi gumbaz/minoralar 1,7 barobar katta va uzoqroqda
   [
     [9, -30, -62],
     [6, 22, -70],
@@ -531,18 +602,33 @@ function oyna(X, n, { savol }, joyId) {
     [7, -55, -40],
     [5, 60, -30],
     [8, -12, -85],
-  ].forEach(([rr, x, z]) => katta(rr, x, z));
+    [10, 80, -95],
+    [9, -85, -100],
+  ].forEach(([rr, x, z]) => katta(rr * 1.7, x * 1.5, z * 1.5));
   [
     [30, -18, -66],
     [26, 34, -60],
     [22, -44, -52],
     [34, 8, -80],
-  ].forEach(([hh, x, z]) => ingichka(hh, x, z));
+    [28, -70, -90],
+    [30, 62, -110],
+  ].forEach(([hh, x, z]) => ingichka(hh * 1.7, x * 1.5, z * 1.5));
+  // Gemini panoramasi (tog'lar, osmon) — kamera bilan yuradigan ulkan silindr
+  {
+    const t = new TextureLoader().load('/rasm/oyin/qala3d/fon.webp');
+    t.colorSpace = SRGBColorSpace;
+    t.wrapS = MirroredRepeatWrapping;
+    t.repeat.set(4, 1);
+    const fon = new Mesh(new CylinderGeometry(300, 300, 363, 64, 1, true), new MeshBasicMaterial({ map: t, side: DoubleSide, fog: false, toneMapped: false, color: bogmi ? '#f4fff0' : '#ffffff' }));
+    fon.position.y = 30;
+    uzoq.add(fon);
+  }
   scene.add(uzoq);
 
   // ---------- Yo'lak bo'lagi (xona) ----------
   const segmentlar = [];
-  function segment(O, soni) {
+  function segment(O, javoblar) {
+    const soni = javoblar.length;
     const g = new Group();
     g.position.copy(O);
     const qosh = (geo, mat, soya = true) => {
@@ -559,9 +645,33 @@ function oyna(X, n, { savol }, joyId) {
     gilam.position.set(0, 0.01, pol.position.z);
     for (const s of [-1, 1]) {
       const d = qosh(new PlaneGeometry(L + 0.6, H), M.yon);
+      d.castShadow = false;
       d.rotation.y = s * -Math.PI / 2;
       d.position.set((s * W) / 2, H / 2, -L / 2 + 0.3);
-      for (const z of [-3.5, -9]) {
+      // bahaybat ravoqli devor: har 5,5 m da ustun, oralig'ida baland o'tkir ravoq tokcha, tepada karniz
+      if (joyId !== 'bog') {
+        for (let z = -0.2; z > -L - 0.1; z -= 5.5) {
+          const u = qosh(new BoxGeometry(0.7, H, 0.7), M.ustun);
+          u.position.set(s * (W / 2 - 0.3), H / 2, z);
+          u.castShadow = kuchli;
+          const b = qosh(new BoxGeometry(0.9, 0.5, 0.9), M.ustun);
+          b.position.set(s * (W / 2 - 0.3), 0.25, z);
+        }
+        for (let z = -2.95; z > -L + 1; z -= 5.5) {
+          const tk = qosh(new ShapeGeometry(ravoqYol(new Shape(), 0, 3.6, 7.2), 16), M.tokcha);
+          tk.rotation.y = s * -Math.PI / 2;
+          tk.position.set(s * (W / 2 - 0.02), 0.9, z);
+          const rm = new Shape();
+          ravoqYol(rm, 0, 4.1, 7.6);
+          rm.holes.push(ravoqYol(new Path(), 0, 3.6, 7.2, true));
+          const ram = qosh(new ExtrudeGeometry(rm, { depth: 0.22, bevelEnabled: false, curveSegments: 16 }), M.hoshiya);
+          ram.rotation.y = s * -Math.PI / 2;
+          ram.position.set(s * (W / 2 - 0.22), 0.7, z);
+        }
+        const kr = qosh(new BoxGeometry(0.9, 0.55, L + 0.6), M.ustun);
+        kr.position.set(s * (W / 2 - 0.25), H - 0.27, -L / 2 + 0.3);
+      }
+      for (const z of [-3, -8.5, -14, -19.5]) {
         const x = s * (W / 2 - 0.9);
         if (joyId === 'qasr') {
           // devordagi mash'ala
@@ -603,17 +713,19 @@ function oyna(X, n, { savol }, joyId) {
     const devor = new Shape();
     devor.moveTo(-W / 2, 0);
     devor.lineTo(W / 2, 0);
-    devor.lineTo(W / 2, H);
-    devor.lineTo(-W / 2, H);
+    devor.lineTo(W / 2, OX_H);
+    devor.lineTo(-W / 2, OX_H);
     devor.lineTo(-W / 2, 0);
     for (const x of dx) devor.holes.push(ravoqYol(new Path(), x, ew, ESH_H, true));
     const oxir = qosh(new ShapeGeometry(devor, 24), M.oxir);
     oxir.position.z = -L;
+    const kz = qosh(new BoxGeometry(W + 0.4, 0.5, 0.8), M.ustun);
+    kz.position.set(0, OX_H + 0.25, -L);
     // peshtoq ustidagi ko'k gumbaz (devor ortida, yon tomonda)
     const tomon = segmentlar.length % 2 ? 1 : -1;
-    if (joyId === 'qasr') (qalaMinora(10, tomon * 12, -L * 0.55, g), qalaMinora(8, -tomon * 10, -L * 0.3, g));
-    else if (joyId === 'bog') (daraxt(9, tomon * 11, -L * 0.55, g), daraxt(7, -tomon * 9.5, -L * 0.3, g));
-    else (gumbaz(3.6, tomon * 13.5, -L * 0.55, g), minora(13, -tomon * 9.5, -L * 0.3, g));
+    if (joyId === 'qasr') (qalaMinora(15, tomon * 13, -L * 0.55, g), qalaMinora(12, -tomon * 11, -L * 0.3, g));
+    else if (joyId === 'bog') (daraxt(14, tomon * 12, -L * 0.55, g), daraxt(11, -tomon * 10.5, -L * 0.3, g));
+    else (gumbaz(5.5, tomon * 14, -L * 0.55, g), minora(21, -tomon * 10, -L * 0.3, g));
     const eshiklar = dx.map((x, k) => {
       const ramka = new Shape();
       ravoqYol(ramka, x, ew + 0.5, ESH_H + 0.32);
@@ -645,8 +757,11 @@ function oyna(X, n, { savol }, joyId) {
       };
       const chap = tabaqa(1);
       const ong = tabaqa(-1);
-      const b = new Mesh(new PlaneGeometry(0.78, 0.78), belgi(k));
-      b.position.set(x, ESH_H + 0.78, -L + 0.02);
+      // 21.12: eshik ustidagi lavha — harf va javob matni (o'yin ichida)
+      const lw = sp * 0.96;
+      const b = new Mesh(new PlaneGeometry(lw, 1.3), new MeshBasicMaterial({ map: lavhaTex(k, javoblar[k], lw / 1.3), toneMapped: false }));
+      b.position.set(x, ESH_H + 0.32 + 0.78, -L + 0.03);
+      b.userData.k = k;
       g.add(rm, tub, b);
       rm.userData.k = k;
       return { x, chap, ong, ramka: rm, tub, k, ochiq: 0, ochQ: 0, mat: ramkaM[k % 4] };
@@ -657,47 +772,64 @@ function oyna(X, n, { savol }, joyId) {
     return s;
   }
 
-  // ---------- Qahramon (talaba: sariq kofta, to'q ko'k shim, ryukzak) ----------
-  const tana = (geo, rang) => {
-    const m = new Mesh(geo, new MeshStandardMaterial({ color: rang, roughness: 0.7 }));
-    m.castShadow = kuchli;
-    return m;
-  };
+  // ---------- Qahramon: realistik talaba (yigit yoki qiz) ----------
+  // 21.12: Mixamo modeli; animatsiya — Qal'adagi harakat2.glb (Idle, Walk). Faqat aylanishlar olinadi
+  // (boshqa skelet o'lchami — joy siljishlari qo'llanmaydi).
   const qah = new Group();
-  const gav = tana(new CapsuleGeometry(0.3, 0.5, 6, 12), '#FFC800');
-  gav.position.y = 1.15;
-  const bosh = tana(new SphereGeometry(0.26, 18, 14), '#e8b98a');
-  bosh.position.y = 1.72;
-  const soch = tana(new SphereGeometry(0.275, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), '#2b1d14');
-  soch.position.y = 1.74;
-  soch.rotation.x = 0.25;
-  const ryuk = tana(new BoxGeometry(0.46, 0.52, 0.22), '#0F172A');
-  ryuk.position.set(0, 1.2, 0.3);
-  const oyoq = s => {
-    const p = new Group();
-    p.position.set(s * 0.14, 0.78, 0);
-    const o = tana(new CapsuleGeometry(0.11, 0.42, 4, 8), '#0F172A');
-    o.position.y = -0.36;
-    const t = tana(new BoxGeometry(0.2, 0.12, 0.32), '#f5f5f5');
-    t.position.set(0, -0.72, -0.06);
-    p.add(o, t);
-    qah.add(p);
-    return p;
-  };
-  const qol = s => {
-    const p = new Group();
-    p.position.set(s * 0.38, 1.42, 0);
-    const o = tana(new CapsuleGeometry(0.085, 0.42, 4, 8), '#FFC800');
-    o.position.y = -0.3;
-    const k = tana(new SphereGeometry(0.09, 10, 8), '#e8b98a');
-    k.position.y = -0.6;
-    p.add(o, k);
-    qah.add(p);
-    return p;
-  };
-  qah.add(gav, bosh, soch, ryuk);
-  const oyoqlar = [oyoq(-1), oyoq(1)];
-  const qollar = [qol(-1), qol(1)];
+  let qahMix = null;
+  let qahIdle = null;
+  let qahYur = null;
+  if (A) {
+    const o = skClone(A.qah.scene);
+    o.updateMatrixWorld(true);
+    const bal = new Box3().setFromObject(o).getSize(new Vector3()).y || 1;
+    o.scale.multiplyScalar(1.78 / bal);
+    o.rotation.y = Math.PI; // model +z ga qaraydi, qahramon esa -z (eshiklar) tomonga
+    o.traverse(m => {
+      if (m.isMesh) {
+        m.castShadow = kuchli;
+        m.frustumCulled = false;
+      }
+    });
+    qah.add(o);
+    qahMix = new AnimationMixer(o);
+    // Hips (ildiz) aylanishi skeletlar orasida farq qiladi (armatura burilishi) — tinch holat farqi bilan tuzatiladi
+    const suyak = (sc, nom) => {
+      let t = null;
+      sc.traverse(m => !t && m.name === nom && (t = m));
+      return t;
+    };
+    const hS = suyak(A.harakat.scene, 'mixamorigHips');
+    const hT = suyak(o, 'mixamorigHips');
+    const tuz = hS && hT ? hT.quaternion.clone().multiply(hS.quaternion.clone().invert()) : null;
+    const _q = new Quaternion();
+    const klip = Object.fromEntries(
+      A.harakat.animations.map(c => {
+        const k = c.clone();
+        k.tracks = k.tracks.filter(t => t.name.endsWith('.quaternion')).map(t => {
+          if (!tuz || t.name !== 'mixamorigHips.quaternion') return t;
+          const tt = t.clone();
+          for (let j = 0; j < tt.values.length; j += 4) {
+            _q.fromArray(tt.values, j).premultiply(tuz);
+            _q.toArray(tt.values, j);
+          }
+          return tt;
+        });
+        return [c.name, k];
+      }),
+    );
+    qahIdle = qahMix.clipAction(klip.Idle);
+    qahYur = qahMix.clipAction(klip.Walk);
+    qahIdle.play();
+    qahYur.play();
+    qahYur.setEffectiveWeight(0);
+  } else {
+    // modellar yuklanmasa — oddiy shakl
+    const m = new Mesh(new CapsuleGeometry(0.3, 1.1, 6, 12), new MeshStandardMaterial({ color: '#FFC800', roughness: 0.7 }));
+    m.position.y = 0.85;
+    m.castShadow = kuchli;
+    qah.add(m);
+  }
   scene.add(qah);
 
   // ---------- Qora soya (quvg'inchi) ----------
@@ -753,48 +885,121 @@ function oyna(X, n, { savol }, joyId) {
   let joriy = null;
   let tanlov = -1;
   let tanlashMumkin = false;
-  let savolNode = null;
-
+  
   const kamPoz = new Vector3(0, 3.1, 6);
+  const _kp = new Vector3();
+  const _kq = new Vector3();
   const kamQara = new Vector3(0, 1.6, -4);
 
-  // ---------- Kirish: klaviatura, surish, bosish ----------
-  const belgila = k => {
-    if (!tanlashMumkin || !joriy) return;
-    tanlov = Math.max(0, Math.min(joriy.eshiklar.length - 1, k));
-    savolNode?.tugmalar.forEach((b, j) => b.classList.toggle('o-jav--tanlangan', j === tanlov));
-    yur(joriy.O.x + joriy.dx[tanlov], joriy.O.z + TOX, 5);
-  };
-  const kir = k => tanlashMumkin && savolNode && k >= 0 && savolNode.tanla(k);
-  const tugma = e => {
-    if (!canvas.isConnected) return removeEventListener('keydown', tugma);
-    if (!tanlashMumkin || !joriy) return;
-    if (e.key === 'ArrowLeft') (belgila(tanlov < 0 ? Math.floor((joriy.eshiklar.length - 1) / 2) : tanlov - 1), e.preventDefault());
-    else if (e.key === 'ArrowRight') (belgila(tanlov < 0 ? Math.ceil((joriy.eshiklar.length - 1) / 2) : tanlov + 1), e.preventDefault());
-    else if ((e.key === 'Enter' || e.key === 'ArrowUp' || e.key === ' ') && tanlov >= 0) (kir(tanlov), e.preventDefault());
-    else if (/^[1-8]$/.test(e.key)) kir(+e.key - 1);
-  };
-  addEventListener('keydown', tugma);
+  // ---------- Boshqaruv: qahramonni o'yinchi yurgizadi ----------
+  const bosh = boshqaruv(sahna, { nishon: 'eshigiga' });
   const ray = new Raycaster();
-  let bos = null;
-  canvas.addEventListener('pointerdown', e => (bos = { x: e.clientX, y: e.clientY, t: performance.now() }));
-  canvas.addEventListener('pointerup', e => {
-    if (!bos || !joriy) return;
-    const dxp = e.clientX - bos.x;
-    const dyp = e.clientY - bos.y;
-    bos = null;
-    if (Math.abs(dxp) > 30 && Math.abs(dxp) > Math.abs(dyp)) {
-      const bosh0 = tanlov < 0 ? (dxp < 0 ? Math.floor((joriy.eshiklar.length - 1) / 2) + 1 : Math.ceil((joriy.eshiklar.length - 1) / 2) - 1) : tanlov;
-      return belgila(bosh0 + (dxp < 0 ? -1 : 1));
-    }
-    if (dyp < -40 && tanlov >= 0) return kir(tanlov);
-    // bosish: qaysi eshikka tegdi
-    const b = canvas.getBoundingClientRect();
-    ray.setFromCamera(new Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), kamera);
-    const hit = ray.intersectObjects(joriy.g.children, true).find(x => x.object.userData.k !== undefined);
-    if (hit) kir(hit.object.userData.k);
+  const ekranN = new Vector2();
+  let kamYaw = 0;
+  let kamEgish = 0;
+  let nishon = -1; // bosilgan eshik — qahramon o'zi yurib boradi
+  let qoldi = SEK;
+  let chizildi = -1;
+  let javobFn = null;
+  const tanla = j => {
+    if (!tanlashMumkin) return;
+    tanlashMumkin = false;
+    nishon = -1;
+    savolSprite.visible = false;
+    vaqtChip.hidden = true;
+    yaqin.classList.remove('bor');
+    const q = qs[i];
+    const g = j === q.c;
+    X.hit(g, q);
+    javobFn?.(j, g);
+  };
+  bosh.raqam(k => tanlashMumkin && joriy?.eshiklar[k] && (nishon = k));
+  bosh.bosildi((x, y) => {
+    if (!tanlashMumkin || !joriy) return;
+    const b = sahna.getBoundingClientRect();
+    ekranN.set((x / b.width) * 2 - 1, -(y / b.height) * 2 + 1);
+    ray.setFromCamera(ekranN, kamera);
+    const hit = ray.intersectObjects(joriy.g.children, true).find(t => t.object.userData.k !== undefined);
+    if (hit) nishon = hit.object.userData.k;
   });
+
+  // ----- qahramon tepasidagi savol -----
+  const savolMat = new SpriteMaterial({ transparent: true, depthTest: false, depthWrite: false, toneMapped: false });
+  const savolSprite = new Sprite(savolMat);
+  savolSprite.renderOrder = 10;
+  savolSprite.visible = false;
+  scene.add(savolSprite);
+  let savolTex = null;
+  const savolChiz = (q, qol) => {
+    savolTex?.dispose();
+    savolTex = kanvasTex(1024, 470, (g, w, hh) => savolOram(g, w, hh, q, qol, SEK));
+    savolMat.map = savolTex;
+    savolMat.needsUpdate = true;
+  };
   canvas.style.touchAction = 'none';
+  sahna.style.touchAction = 'none';
+
+  /** O'yinchi boshqaruvi: kameraga nisbatan yurish, yo'lak chegarasi, eshikka kirish — tanlov. */
+  function qolda(dt) {
+    qoldi -= dt;
+    const sek = Math.ceil(Math.max(0, qoldi));
+    if (sek !== chizildi) {
+      chizildi = sek;
+      vaqtChip.textContent = '⏳ ' + sek;
+      vaqtChip.classList.toggle('kam', sek <= 10);
+      savolChiz(qs[i], qoldi);
+    }
+    if (qoldi <= 0) return (tanla(-1), 0);
+    kamYaw = Math.max(-1.2, Math.min(1.2, kamYaw + bosh.burilish(dt)));
+    kamEgish = Math.max(-0.4, Math.min(0.8, kamEgish + bosh.egilish()));
+    const { yon, old } = bosh.holat;
+    let mx = -Math.sin(kamYaw) * old + Math.cos(kamYaw) * yon;
+    let mz = -Math.cos(kamYaw) * old - Math.sin(kamYaw) * yon;
+    const O = joriy.O;
+    const tubZ = O.z - L + 0.75;
+    if (Math.abs(yon) + Math.abs(old) > 0.05) nishon = -1;
+    else if (nishon >= 0) {
+      const dx = O.x + joriy.dx[nishon] - poz.x;
+      const dz = tubZ - 0.3 - poz.z;
+      const d = Math.hypot(dx, dz);
+      (mx = dx / d), (mz = dz / d);
+    }
+    const kuch = Math.min(1, Math.hypot(mx, mz));
+    if (kuch > 0.05) {
+      const v = 3.8 * kuch;
+      poz.x += (mx / Math.hypot(mx, mz)) * v * dt;
+      poz.z += (mz / Math.hypot(mx, mz)) * v * dt;
+      let farq = Math.atan2(-mx, -mz) - qah.rotation.y;
+      farq = Math.atan2(Math.sin(farq), Math.cos(farq));
+      qah.rotation.y += farq * Math.min(1, dt * 10);
+    }
+    poz.x = Math.max(O.x - W / 2 + 0.45, Math.min(O.x + W / 2 - 0.45, poz.x));
+    poz.z = Math.min(O.z + 0.4, poz.z);
+    // oxirgi devor: eshik ichiga kirilsa — tanlov
+    let eng = -1;
+    let engD = 1e9;
+    joriy.dx.forEach((x, k) => {
+      const d = Math.hypot(O.x + x - poz.x, tubZ - poz.z);
+      if (d < engD) (engD = d), (eng = k);
+    });
+    if (poz.z < tubZ) {
+      if (eng >= 0 && Math.abs(O.x + joriy.dx[eng] - poz.x) < joriy.ew / 2 - 0.15) {
+        tanla(eng);
+        return kuch;
+      }
+      poz.z = tubZ;
+    }
+    tanlov = engD < 3 ? eng : -1;
+    if (tanlov >= 0) {
+      if (yaqinHarf.textContent !== HARF[tanlov] || !yaqin.classList.contains('bor')) {
+        yaqinHarf.textContent = HARF[tanlov];
+        yaqinHarf.style.background = RANG[tanlov % 4];
+        yaqinMatn.textContent = qs[i].o[tanlov];
+        yaqin.classList.add('bor');
+      }
+    } else yaqin.classList.remove('bor');
+    return kuch;
+  }
 
   // ---------- Kadr sikli ----------
   const ol = new ResizeObserver(() => {
@@ -812,7 +1017,8 @@ function oyna(X, n, { savol }, joyId) {
   let sekinKadr = 0;
   const tozala = () => {
     ol.disconnect();
-    removeEventListener('keydown', tugma);
+    bosh.yop();
+    savolTex?.dispose();
     scene.traverse(o => o.geometry?.dispose());
     for (const m of Object.values(M)) (m.map?.dispose(), m.dispose());
     r.dispose();
@@ -835,12 +1041,14 @@ function oyna(X, n, { savol }, joyId) {
         ol.observe(sahna);
       }
     }
-    // qahramon harakati
+    // qahramon harakati: skript (eshikdan o'tish) yoki o'yinchi
+    let tezlik = 0;
     if (maqsad) {
       const dx = maqsad.x - poz.x;
       const dz = maqsad.z - poz.z;
       const d = Math.hypot(dx, dz);
       const qadam = maqsad.v * dt;
+      tezlik = Math.min(1, maqsad.v / 5);
       if (d <= qadam) {
         poz.x = maqsad.x;
         poz.z = maqsad.z;
@@ -850,16 +1058,27 @@ function oyna(X, n, { savol }, joyId) {
       } else {
         poz.x += (dx / d) * qadam;
         poz.z += (dz / d) * qadam;
-        qah.rotation.y += (Math.atan2(-dx, -dz) * 0.6 - qah.rotation.y) * Math.min(1, dt * 10);
+        let farq = Math.atan2(-dx, -dz) - qah.rotation.y;
+        farq = Math.atan2(Math.sin(farq), Math.cos(farq));
+        qah.rotation.y += farq * Math.min(1, dt * 10);
       }
-    } else qah.rotation.y *= 1 - Math.min(1, dt * 6);
-    yugurish += ((maqsad ? 1 : 0) - yugurish) * Math.min(1, dt * 8);
-    const f = vaqt * 13;
-    oyoqlar[0].rotation.x = Math.sin(f) * 0.9 * yugurish;
-    oyoqlar[1].rotation.x = -Math.sin(f) * 0.9 * yugurish;
-    qollar[0].rotation.x = -Math.sin(f) * 0.8 * yugurish;
-    qollar[1].rotation.x = Math.sin(f) * 0.8 * yugurish;
-    qah.position.set(poz.x, Math.abs(Math.sin(f)) * 0.12 * yugurish + Math.sin(vaqt * 2) * 0.015, poz.z);
+    } else if (tanlashMumkin && joriy) tezlik = qolda(dt);
+    yugurish += (tezlik - yugurish) * Math.min(1, dt * 8);
+    if (qahMix) {
+      qahYur.setEffectiveWeight(Math.min(1, yugurish * 1.4));
+      qahIdle.setEffectiveWeight(1 - Math.min(1, yugurish * 1.4));
+      qahYur.timeScale = 0.9 + yugurish * 0.9;
+      qahMix.update(dt);
+    }
+    qah.position.set(poz.x, 0, poz.z);
+    // savol qahramon tepasida suzadi
+    if (savolSprite.visible) {
+      const tor = kamera.aspect < 1.1;
+      const sw = tor ? 2.7 : 3.3;
+      savolSprite.scale.set(sw, sw * (470 / 1024), 1);
+      savolSprite.position.set(poz.x, 1.95 + (sw * 470) / 1024 / 2 + Math.sin(vaqt * 2) * 0.04, poz.z);
+      savolMat.opacity += ((yugurish > 0.1 ? 0.95 : 1) - savolMat.opacity) * Math.min(1, dt * 5);
+    }
     // soya: orqada, xato ko'payganda yaqinlashadi
     // 0 xato — soya kamera ortida (ko'rinmaydi), har xatoda yaqinlashib ekran pastidan chiqadi
     const kerak = [9.5, 5.4, 3.7, 2.2][Math.min(3, xato)] - soyaHujum * 1.6;
@@ -896,8 +1115,10 @@ function oyna(X, n, { savol }, joyId) {
     // kamera — qahramon ortidan
     silkinish *= 1 - Math.min(1, dt * 5);
     const sk = silkinish * 0.25;
-    kamPoz.lerp(new Vector3(poz.x * 0.75, 3.4, poz.z + 7.2), Math.min(1, dt * 4));
-    kamQara.lerp(new Vector3(poz.x * 0.9, 1.5, poz.z - 5), Math.min(1, dt * 5));
+    // 21.12: 3-shaxs, orqadan yaqin; o'yinchi kamerani burishi mumkin
+    const kd = (kamera.aspect < 1.1 ? 4.6 : 4.2) - kamEgish * 0.8;
+    kamPoz.lerp(_kp.set(poz.x + Math.sin(kamYaw) * kd, 2.55 + kamEgish * 1.6, poz.z + Math.cos(kamYaw) * kd), Math.min(1, dt * 6));
+    kamQara.lerp(_kq.set(poz.x - Math.sin(kamYaw) * 4, 1.55, poz.z - Math.cos(kamYaw) * 4), Math.min(1, dt * 7));
     kamera.position.set(kamPoz.x + (Math.random() - 0.5) * sk, kamPoz.y + (Math.random() - 0.5) * sk, kamPoz.z);
     kamera.lookAt(kamQara);
     quyosh.position.set(poz.x + 9, 16, poz.z + 7);
@@ -910,7 +1131,7 @@ function oyna(X, n, { savol }, joyId) {
   // ---------- O'yin oqimi ----------
   let i = 0;
   let ok = 0;
-  joriy = segment(new Vector3(0, 0, 0), qs[0].o.length);
+  joriy = segment(new Vector3(0, 0, 0), qs[0].o);
   const flash = sinf => {
     flesh.className = 'o-l3__flesh';
     void flesh.offsetWidth;
@@ -921,18 +1142,23 @@ function oyna(X, n, { savol }, joyId) {
     const q = qs[i];
     xonaChip.textContent = 'Xona ' + (i + 1) + ' / ' + N;
     tanlov = -1;
-    savolNode = savol(X, q, { sek: 30, pick: (j, g) => tanlandi(j, g) });
-    mount(savolJoy, savolNode);
+    kamYaw = 0;
+    await yur(joriy.O.x, joriy.O.z + TOX, 5);
+    qoldi = SEK;
+    chizildi = -1;
+    javobFn = tanlandi;
+    savolChiz(q, SEK);
+    savolSprite.visible = true;
+    vaqtChip.hidden = false;
     tanlashMumkin = true;
-    await yur(joriy.O.x, joriy.O.z + TOX, 7);
-    if (i === 0) X.later(() => maslahat.classList.add('yoq'), 4500);
+    if (i === 0) X.later(() => maslahat.classList.add('yoq'), 9000);
   }
 
   async function otish(e) {
     // to'g'ri eshik: keyingi xona ortida quriladi, eshik ochiladi, qahramon o'tadi
     const s = joriy;
     e.tub.visible = false;
-    const keyingi = i + 1 < N ? segment(new Vector3(s.O.x + e.x, 0, s.O.z - L - 0.62), qs[i + 1].o.length) : null;
+    const keyingi = i + 1 < N ? segment(new Vector3(s.O.x + e.x, 0, s.O.z - L - 0.62), qs[i + 1].o) : null;
     e.ochQ = 1;
     e.yonsin = true;
     portla(new Vector3(s.O.x + e.x, 2.4, s.O.z - L + 0.6));
@@ -966,7 +1192,6 @@ function oyna(X, n, { savol }, joyId) {
       qorongu.style.opacity = String(Math.min(1, xato / 2.2));
       if (j >= 0) {
         const e = s.eshiklar[j];
-        await yur(s.O.x + e.x, s.O.z + TOX, 6);
         await yur(s.O.x + e.x, s.O.z - L + 1.1, 6);
         // xato eshik ortida g'isht devor
         const gd = new Mesh(new ShapeGeometry(ravoqYol(new Shape(), 0, s.ew, ESH_H), 12), M.gisht);
@@ -977,7 +1202,7 @@ function oyna(X, n, { savol }, joyId) {
         await kut(380);
         flash('xato');
         silkinish = 1;
-        await yur(s.O.x + e.x, s.O.z + TOX + 0.8, 9);
+        await yur(s.O.x + e.x, s.O.z - L + 3, 9);
         e.ochQ = 0;
       } else {
         flash('xato');
@@ -987,7 +1212,7 @@ function oyna(X, n, { savol }, joyId) {
       const c = s.eshiklar[qs[i].c];
       if (!c) return keyin();
       c.yonsin = true;
-      await yur(s.O.x + c.x, s.O.z + TOX, 6);
+      await yur(s.O.x + c.x, s.O.z - L + 2.6, 6);
       await otish(c);
     }
     keyin();
