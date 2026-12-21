@@ -69,7 +69,7 @@ import { PUBLIC_VIDEO, vidServe, kbServe } from './video.mjs';
 import { akademiya } from './akademiya.mjs';
 import { Q, loadGroups, GROUPS, isMission } from './game.mjs';
 import { ADMIN_RESULTS, closeStale, semXpRebuild } from './results.mjs';
-import { growHourly, ADMIN_GROW } from './grow.mjs';
+import { growHourly, payEslat, ADMIN_GROW } from './grow.mjs';
 import { engageHourly } from './engage.mjs';
 import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from './center.mjs';
 import { kanalBahor } from './kanalbahor.mjs';
@@ -833,6 +833,7 @@ const app = {
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
           ['chSert', s => chSertAward(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
           ['freeEnd', freeEndHourly],
+          ['payEsl', payEslat], // 21.12: tashlab ketilgan Payme to'lovi — 30 daqiqadan keyin bitta eslatma
           ['rr', dbWatch],
           ['dhn', dhnAutoSetup],
           ['arena', arenaAutoSetup],
@@ -845,6 +846,7 @@ const app = {
         await closeStale(S);
         for (const [k, f] of [
           ['grow', growHourly],
+          ['payEsl', payEslat],
           ['engage', engageHourly],
           ['news', newsHourly],
           ['contest', contestHourly],

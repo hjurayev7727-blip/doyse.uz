@@ -34,6 +34,7 @@ import {
   paymeOn,
   starsOn,
   onlineOrder,
+  payUrls,
 } from './premium.mjs';
 
 const DAY = 864e5,
@@ -160,6 +161,16 @@ const RTX = {
     pe_d: '⏳ {n}, your Doyse Premium ends on {d}.\n\nRenew now — <b>+{b} bonus days</b>. Mistakes folder, analysis and all practice continue without a break.',
   },
 };
+// 21.12 (Sultan, karta «Ha, 30 daqiqadan keyin 1 marta»): Payme to'lovini boshlab tashlab ketganlarga eslatma
+RTX.uz.pyEsl =
+  '{n}, to‘lovingiz yakunlanmay qoldi — {s} so‘m.\n\nDavom ettirish uchun pastdagi tugmani bosing. Muammo chiqqan bo‘lsa, shu yerga yozing — yordam beramiz.';
+RTX.ru.pyEsl =
+  '{n}, ваша оплата не завершена — {s} сум.\n\nНажмите кнопку ниже, чтобы продолжить. Если возникла проблема, напишите сюда — поможем.';
+RTX.en.pyEsl =
+  '{n}, your payment was not completed — {s} UZS.\n\nTap the button below to continue. If something went wrong, write here and we will help.';
+RTX.uz.btnPyEsl = 'Payme orqali davom ettirish';
+RTX.ru.btnPyEsl = 'Продолжить через Payme';
+RTX.en.btnPyEsl = 'Continue with Payme';
 for (const L of Object.keys(RTX)) Object.assign(GTX[L], RTX[L]);
 const GX = (L, k, v = {}) =>
   ((GTX[L] || GTX.uz)[k] ?? GTX.uz[k]).replace(/\{(\w+)\}/g, (_, x) => (v[x] === undefined ? '' : String(v[x])));
@@ -701,3 +712,48 @@ export const ADMIN_GROW = {
     return { ok: 1, ...(await growHourly(S, !!b.force, b.camp === 2 || b.camp === 3 ? b.camp : !!b.camp)) };
   },
 };
+
+// 21.12 (Sultan, karta «Ha, 30 daqiqadan keyin 1 marta»): Payme to'lovini boshlab, yakunlamaganlarga bitta eslatma.
+// Buyurtma 30 daqiqa – 24 soat oldin yaratilgan va hali 'new'; o'sha odam keyin boshqa to'lov qilmagan.
+// Tunda (22–08) yuborilmaydi — tunda tashlab ketilgani ertalab (24 soat ichida bo'lsa) ketadi.
+// Belgi: kv pe_<buyurtma> (shu buyurtmaga bir marta) va pe_<kun>_<tg> (bir kishiga kuniga bittadan ko'p emas).
+// Tugma — o'sha buyurtmaning Payme sahifasi (buyurtma hali ochiq, narx o'zgarmaydi).
+export const PAY_ESL_KECH = 30 * 60e3;
+export async function payEslat(S) {
+  const env = S.env || {};
+  if (!env.BOT_TOKEN || !env.OUTBOX) return { skip: 'bot' };
+  if (quietNow()) return { skip: 'quiet' };
+  const n = now(),
+    plan = await planOf(S),
+    out = [];
+  const { results } = await S.db
+    .prepare(
+      "SELECT p.id, p.pk, p.amount, p.ts, u.tg, u.lang, u.name FROM pay p JOIN tgu u ON u.pk = p.pk AND u.blocked = 0 WHERE p.status = 'new' AND p.method = 'payme' AND p.amount > 0 AND p.ts <= ?1 AND p.ts > ?2 ORDER BY p.ts DESC LIMIT 50",
+    )
+    .bind(n - PAY_ESL_KECH, n - DAY)
+    .all();
+  for (const x of results || []) {
+    if (await marked(S, 'pe_' + x.id)) continue;
+    const keyin = await S.db
+      .prepare("SELECT 1 FROM pay WHERE pk = ? AND status = 'paid' AND ts >= ? LIMIT 1")
+      .bind(x.pk, x.ts)
+      .first();
+    if (keyin) {
+      await mark(S, 'pe_' + x.id);
+      continue;
+    }
+    const url = payUrls(env, x, plan).payme; // Payme o'chirilgan bo'lsa — eslatma ham yo'q
+    if (!url) continue;
+    if (await marked(S, 'pe_' + dayTK(n) + '_' + x.tg)) continue;
+    if (!(await capTake(S, x.tg, 'pay'))) continue; // o'zi boshlagan to'lov — umumiy 3 ta me'yoridan tashqari (xabarcap XFREE)
+    if (!(await mark(S, 'pe_' + x.id))) continue;
+    await mark(S, 'pe_' + dayTK(n) + '_' + x.tg);
+    out.push(
+      msg(x.tg, GX(x.lang, 'pyEsl', { n: first(x.name), s: fmtSum(x.amount) }), {
+        inline_keyboard: [[{ text: GX(x.lang, 'btnPyEsl'), url }]],
+      }),
+    );
+  }
+  enqueue(S, out);
+  return { sent: out.length };
+}

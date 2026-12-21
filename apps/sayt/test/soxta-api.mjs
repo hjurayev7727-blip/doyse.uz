@@ -166,7 +166,7 @@ const POST = {
   'web.ak.buy': () => ({ ok: 1, url: 'https://checkout.paycom.uz/test' }),
   'web.ak.prog': () => ({ ok: 1, p: { 'ai-yurist': { m1d1: 90, m1d2: 80 } }, f: {}, c: {}, r: [] }),
   // 17.12: SOXTA_ISM1=1 — ism-familiya hali tasdiqlanmagan (majburiy oyna); botdagi «Brauzerda davom etish» (#wo=) havolasi
-  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
+  'web.fans': () => (ROL === 'mehmon' ? { err: 'auth' } : { ok: 1, name: ISM1 ? 'Sardor 🔥' : 'Sardor Aliyev', ism1: ISM1 ? 1 : 0, prem: process.env.SOXTA_LIMIT === '1' ? 0 : 1, my: [{ fan: 'jh' }, { fan: 'fh' }], last: 'jh', staff: ROL === 'ustoz', pref: globalThis.PREF || null }),
   'web.fio': b => ((ISM1 = 0), { ok: 1, name: String(b.name || '') }),
   'web.login.start': () => ({ ok: 1, code: 'abcdefgh23', k: 'k'.repeat(24), num: 482193, bot: 'doyse_uz_bot' }),
   'web.login.poll': () => ({ ok: 1, wait: 1 }),
@@ -190,6 +190,7 @@ const POST = {
   'sert.set': () => ({ ok: 1, title: 'Konstitutsiya', q: MQ(8).map(x => ({ q: x.q, o: x.o, c: 0, e: x.e, s: x.s })), p: [['Prezident', 'Davlat rahbari'], ['Senat', 'Yuqori palata'], ['Oliy Majlis', 'Parlament']], t: [], w: [] }),
   'sert.home': () => ({ ok: 1, bestRasmiy: 72, kirgan: 1, rasmiy: { y1: 32, y2: 3, o: 10, vaqt: 5400, variant: 40 }, variantlar: { 1: 67, 2: 80, 3: 44 }, qonunlar: [{ id: 'kons', n: 1, nom: 'Konstitutsiya', bolim: 2, lex: 'https://lex.uz/docs/6445145', soni: { y1: 40, y2: 30, o: 70 }, best: 82 }, { id: 'bayroq', n: 2, nom: 'Davlat bayrog‘i to‘g‘risida', bolim: 2, soni: { y1: 20, y2: 5, o: 10 }, best: null }, { id: 'jk', n: 13, nom: 'Jinoyat kodeksi', bolim: 3, lex: 'https://lex.uz/docs/111453', soni: { y1: 60, y2: 40, o: 100 }, best: 64 }] }),
   'sert.test': b => {
+    if (process.env.SOXTA_LIMIT === '1' && !b.mashq && b.tur !== 'chemp') return { err: 'limit', max: 1 }; // 21.12: kuniga 1 bepul test tugagan
     const n = b.tur === 'rasmiy' || b.tur === 'chemp' ? 45 : 18;
     const sv = Array.from({ length: n }, (_, i) => {
       const t760 = n === 45,
@@ -262,6 +263,7 @@ const POST = {
   'web.live.new': b => ({ ok: 1, code: b.chain ? '222222' : '482913' }),
   'web.live.soni': () => ({ ok: 1, n: Number(process.env.SOXTA_DARSDA ?? 32) }),
   'kvota.ol': (b) => ({ ok: 1, n: Number(b?.n) || 10, qoldi: 10 }),
+  'kvota.holat': () => ({ ok: 1, qoldi: process.env.SOXTA_LIMIT === '1' ? 0 : 10, max: 20 }),
   'web.ev': () => ({ ok: 1 }),
   'web.bahor.test': () => ({ ok: 1, nom: {}, qs: [
     { id: 'q12166', t: 'Huquq nazariyasi', r: 1, q: 'Biror bir mamlakat ichida amalga oshiriladigan funksiyalar davlatning ichki funksiyalari hisoblanadi. Quyidagilardan davlatning iqtisodiy (a) va ijtimoiy (b) sohadagi ichki funksiyalarini aniqlang.', k: '', b: ['1) iqtisodiy siyosatni ishlab chiqish va iqtisodiyotga ta’sir o‘tkazish;', '2) mulk daxlsizligini ta’minlash;', '3) aholining yordamga muhtoj qismini himoyalash;', '4) pul aylanmasi ustidan nazorat;', '5) aholini ijtimoiy ne’matlar bilan ta’minlash;', '6) bozor munosabatlarining huquqiy asoslari va narx siyosatini yo‘lga qo‘yish.'], o: ['a-1, 6; b-2, 5', 'a-1, 6; b-3, 5', 'a-1, 4; b-2, 3', 'a-3, 5; b-2, 4'], c: 1 },
