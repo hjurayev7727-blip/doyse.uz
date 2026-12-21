@@ -163,6 +163,24 @@ function labirint2d(X, n) {
     yakun: ok => X.fin(ok / N, N),
   });
 }
+// Qal'a himoyasi (oddiy): to'g'ri javob — coin; har 2 coin — qo'riqchi; xato — devor shikastlanadi
+function qala2d(X, n) {
+  let coin = 0;
+  let qoriqchi = 0;
+  let devor = 100;
+  zanjir(X, n, {
+    sahna: () => h('div.o-sahna', bar('Devor', devor, 100, devor < 40 ? 'xavf' : ''), h('div.o-sahna--qator.o-ichki', chip('Coin: ', coin), chip("Qo'riqchi: ", qoriqchi))),
+    qadam: g => {
+      if (g) {
+        coin++;
+        if (coin % 2 === 0) qoriqchi++;
+      }
+      devor -= Math.max(0, rnd(10, 25) - qoriqchi * 6) + (g ? 0 : 10);
+      return devor > 0;
+    },
+    yakun: ok => X.fin(ok / n, n),
+  });
+}
 
 export const MEX = {
   // Viktorina: tez javob — ko'proq ball (1000 gacha)
@@ -382,23 +400,13 @@ export const MEX = {
       yakun: (ok, N) => X.fin(ok / n, Math.max(N, n)),
     });
   },
-  // Qal'a himoyasi: to'g'ri javob — coin; har 2 coin — qo'riqchi; xato — devor shikastlanadi
+  // Qal'a himoyasi 3D (21.12): O'yinlar bo'limida realistik 3D qal'a — jonli sinfda (telefonlar) va WebGL yo'q bo'lsa oddiy versiya
   tower(X, n) {
-    let coin = 0;
-    let qoriqchi = 0;
-    let devor = 100;
-    zanjir(X, n, {
-      sahna: () => h('div.o-sahna', bar('Devor', devor, 100, devor < 40 ? 'xavf' : ''), h('div.o-sahna--qator.o-ichki', chip('Coin: ', coin), chip("Qo'riqchi: ", qoriqchi))),
-      qadam: g => {
-        if (g) {
-          coin++;
-          if (coin % 2 === 0) qoriqchi++;
-        }
-        devor -= Math.max(0, rnd(10, 25) - qoriqchi * 6) + (g ? 0 : 10);
-        return devor > 0;
-      },
-      yakun: ok => X.fin(ok / n, n),
-    });
+    if (!webgl() || X.el.closest('.jl')) return qala2d(X, n);
+    mount(X.el, h('div.o-yuklash', h('div.imt-kutish__aylana'), h('p', 'Qal’a qurilmoqda…')));
+    import('./qala3d.js')
+      .then(m => X.el.isConnected && m.qala3d(X, n, { savol }))
+      .catch(() => X.el.isConnected && qala2d(X, n));
   },
   // Baliq ovi: to'g'ri javob — qarmoq; tez javob — og'irroq baliq
   fish(X, n) {
