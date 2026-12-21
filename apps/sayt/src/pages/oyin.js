@@ -278,7 +278,7 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
     const xatoQator = q =>
       h(
         'li.oy-xato',
-        h('div', h('p', q.q), h('p.kichik', 'To‘g‘ri javob: ', h('strong', q.o?.[q.c] ?? ''))),
+        h('div.oy-xato__ich', h('p.oy-xato__savol', q.q), h('p.oy-xato__javob', h('span', 'To‘g‘ri javob'), h('strong', q.o?.[q.c] ?? ''))),
         h(
           'button.oy-xato__bor',
           {
@@ -293,27 +293,64 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           'Xato bor',
         ),
       );
+    // 21.12 (Sultan: «natijalari ham juda oddiy»): o'yin sahnasi fonida final ekran — g'alaba/mag'lubiyat, oltin yulduzlar, sanaladigan ball
+    const galaba = foiz >= 50 && !(yakka && H.jon <= 0);
+    const ich = bitta ? oyinIchi(bitta) : '';
+    const fon = bitta === 'tower' ? '/rasm/oyin/qala3d/muqova.webp' : (ich && SAHNA_FON[ich]) || (bitta ? '/rasm/oyin/' + bitta + '.webp' : '');
+    const sanoq = h('strong', '0');
+    const sana = () => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || !ball) return void (sanoq.textContent = String(ball));
+      const t0 = performance.now(), dav = Math.min(1600, 500 + ball * 2);
+      const qadam = t => {
+        const x = Math.min(1, (t - t0) / dav);
+        sanoq.textContent = String(Math.round(ball * (1 - Math.pow(1 - x, 3))));
+        if (x < 1 && sanoq.isConnected) requestAnimationFrame(qadam);
+      };
+      requestAnimationFrame(qadam);
+    };
+    const chip = (ik, matn, cls = '') => h('li' + cls, h('span.oy-final__chip-ik', ik), matn);
     mount(
       ekran.parentNode,
       h(
         'div.sahifa.imt-natija.oy-natija',
         h(
-          'section.karta.oy-bayram',
-          h('div.oy-bayram__yulduz', { 'aria-label': yulduz + ' ta yulduz' }, [0, 1, 2].map(i => h('span', { class: i < yulduz ? 'bor' : '' }, '★'))),
-          h('h1.h1', yangiRek ? 'Yangi rekord!' : foiz >= 80 ? 'A’lo natija!' : foiz >= 50 ? 'Yaxshi natija' : 'Yana urinib ko‘ring'),
-          h('p.oy-bayram__ball', h('strong', ball), ' ball'),
-          h('p.kichik', [ok + ' / ' + jami + ' to‘g‘ri', bitta && eski ? 'Rekord: ' + Math.max(eski, ball) : null, yakka && H.jon <= 0 ? 'Jonlar tugadi' : null].filter(Boolean).join(' · ')),
-          zanjir.length > 1 ? h('ul.imt-ball__tur', natija.map(x => h('li', h('span', mex(x.key)?.nom), h('strong', x.yoq ? "ma'lumot yo'q" : x.ok + ' / ' + x.n)))) : null,
+          'section.oy-final',
+          { class: galaba ? 'oy-final--galaba' : 'oy-final--maglub', style: fon ? { '--fon': 'url("' + fon + '")' } : {} },
+          h('div.oy-final__fon', { 'aria-hidden': 'true' }),
+          galaba ? h('div.oy-final__nur', { 'aria-hidden': 'true' }) : null,
+          galaba ? h('div.oy-final__konfetti', { 'aria-hidden': 'true' }, Array.from({ length: 28 }, (_, i) => h('i', { style: { '--i': i, '--x': ((i * 37) % 100) + '%', '--r': ((i * 53) % 360) + 'deg' } }))) : null,
           h(
-            'div.oy-bayram__amal',
-            tugma('Yana', { ikonka: 'strelka', keng: true, onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
-            tugma("Boshqa o'yin", { tur: 'oq', href: chiqish }),
-            tugma('Duel', { tur: 'oq', href: '/duel' }),
+            'div.oy-final__ich',
+            mex(bitta)?.nom || m.nom ? h('p.oy-final__oyin', mex(bitta)?.nom || m.nom) : null,
+            h('div.oy-final__yulduz', { 'aria-label': yulduz + ' ta yulduz' }, [0, 1, 2].map(i => h('span', { class: i < yulduz ? 'bor' : '' }, h('i', '★')))),
+            h('h1.oy-final__sarlavha', yangiRek ? 'Yangi rekord!' : foiz >= 80 ? 'A’lo natija!' : foiz >= 50 ? 'Yaxshi natija' : yakka && H.jon <= 0 ? 'Jonlar tugadi' : 'Yana urinib ko‘ring'),
+            h('p.oy-final__ball', sanoq, h('span', 'ball')),
+            h(
+              'ul.oy-final__chiplar',
+              chip('✓', ok + ' / ' + jami + ' to‘g‘ri', '.oy-final__chip--ok'),
+              bitta && (eski || yangiRek) ? chip('🏆', 'Rekord: ' + Math.max(eski, ball), yangiRek ? '.oy-final__chip--rek' : '') : null,
+              yakka && H.jon <= 0 && foiz >= 50 ? chip('♥', 'Jonlar tugadi', '.oy-final__chip--jon') : null,
+              H.xatolar.length ? chip('✕', H.xatolar.length + ' ta xato', '.oy-final__chip--xato') : null,
+            ),
+            zanjir.length > 1 ? h('ul.imt-ball__tur.oy-final__tur', natija.map(x => h('li', h('span', mex(x.key)?.nom), h('strong', x.yoq ? "ma'lumot yo'q" : x.ok + ' / ' + x.n)))) : null,
+            h(
+              'div.oy-bayram__amal.oy-final__amal',
+              tugma(galaba ? 'Yana o‘ynash' : 'Qayta urinish', { ikonka: 'strelka', keng: true, onclick: () => bor(location.pathname + location.search, { qayta: true }) }),
+              tugma("Boshqa o'yin", { tur: 'oq', href: chiqish }),
+              tugma('Duel', { tur: 'oq', href: '/duel' }),
+            ),
           ),
         ),
-        H.xatolar.length ? h('section.karta.oy-xatolar', h('h2.h3', 'Xatolar (' + H.xatolar.length + ')'), h('ul', H.xatolar.map(xatoQator))) : null,
+        H.xatolar.length
+          ? h(
+              'section.oy-xatolar',
+              h('div.oy-xatolar__bosh', h('h2', 'Xatolar ustida ishlash'), h('span.oy-xatolar__son', H.xatolar.length)),
+              h('ol', H.xatolar.map(xatoQator)),
+            )
+          : null,
       ),
     );
+    sana();
     scrollTo({ top: 0 });
   };
   if (!D.q.length && !D.p.length && !D.t.length && !D.w.length && !D.o.length) {
