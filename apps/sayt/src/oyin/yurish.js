@@ -14,7 +14,7 @@ export const HARF = ['A', 'B', 'C', 'D', 'E', 'F'];
  * Qaytaradi: { yon, old } — joystik/klaviatura (-1..1, ekranga nisbatan), burilish() — yig'ilgan burish (radian),
  * bosildi(fn) — qisqa bosish (x, y piksel, el ichida), raqam(fn) — klaviaturada 1..4, yop().
  */
-export function boshqaruv(el) {
+export function boshqaruv(el, { nishon = 'bayrog‘iga' } = {}) {
   const holat = { yon: 0, old: 0 };
   let burish = 0;
   let egish = 0;
@@ -24,7 +24,7 @@ export function boshqaruv(el) {
   const qatlam = h('div.o-yur');
   const tayanch = h('div.o-yur__tayanch', h('i.o-yur__dasta'));
   const dasta = tayanch.firstChild;
-  qatlam.append(tayanch, h('p.o-yur__yoriq', matnYoriq()));
+  qatlam.append(tayanch, h('p.o-yur__yoriq', matnYoriq(nishon)));
   el.append(qatlam);
   setTimeout(() => qatlam.classList.add('o-yur--korindi'), 6000);
 
@@ -146,9 +146,9 @@ export function boshqaruv(el) {
   };
 }
 
-function matnYoriq() {
+function matnYoriq(nishon) {
   const sensor = matchMedia('(pointer: coarse)').matches;
-  return sensor ? 'Chap barmoq — yurish, o‘ng barmoq — atrofga qarash. Javob bayrog‘iga bosish ham mumkin' : 'WASD / ← ↑ → ↓ — yurish, sichqoncha bilan surib — qarash. Javobga bosish yoki 1–4';
+  return sensor ? `Chap barmoq — yurish, o‘ng barmoq — atrofga qarash. Javob ${nishon} bosish ham mumkin` : 'WASD / ← ↑ → ↓ — yurish, sichqoncha bilan surib — qarash. Javobga bosish yoki 1–4';
 }
 
 /** Matnni kenglikka sig'diradi: shrift kichrayib boradi, qatorlar soʻz boʻyicha. */
