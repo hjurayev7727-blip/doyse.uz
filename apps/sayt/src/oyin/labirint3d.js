@@ -103,7 +103,7 @@ function yulduz(g, x, y, r, rang) {
   g.fill();
 }
 
-const TEX = {
+export const TEX = {
   pol: () =>
     kanvas(256, 256, (g, w) => {
       g.fillStyle = '#c4865a';

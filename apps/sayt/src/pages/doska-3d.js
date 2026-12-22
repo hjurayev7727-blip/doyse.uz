@@ -29,12 +29,14 @@ export function sahna3d(s2, k, o = {}) {
   let oxirgi = null;
   let d3 = null;
   import('../oyin/doska3d.js')
-    .then(m => {
-      d3 = m.doska3d(s2.node, mavzu, o);
+    .then(m => m.doska3d(s2.node, mavzu, o)) // modellar va teksturalar yuklangach 2D o'rniga 3D chiqadi
+    .then(d => {
+      d3 = d;
       if (oxirgi) d3.yangila(oxirgi);
     })
-    .catch(() => {
-      d3 = null; // 2D qoladi
+    .catch(e => {
+      console.warn('doska 3D:', e); // 2D qoladi
+      d3 = null;
     });
   return {
     node: s2.node,

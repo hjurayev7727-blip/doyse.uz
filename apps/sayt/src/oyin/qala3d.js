@@ -255,8 +255,24 @@ export function qala3d(X, n, opt) {
   });
 }
 
+/**
+ * 22.12 (Sultan: doskadagi 3D «hali juda oddiy»): doska uchun aynan shu o'yin dunyosi — qal'a, dala, osmon, otliqlar.
+ * O'yin oqimi ishlamaydi: dunyo va modellar qurilgach boshla(ctx) chaqiriladi (doska3d.js poygani o'zi boshqaradi).
+ */
+export function qalaDoska(boshla) {
+  const tex = new TextureLoader();
+  const rasm = f => new Promise(res => tex.load(YOL + f, res, undefined, () => res(null)));
+  const RN = ['fon', 'devor', 'yer2', 'qalqon-biz', 'qalqon-yov', 'adras', 'mato-yov', 'barg', 'ot-utlar'];
+  return Promise.all([yukla(), ...RN.map(f => rasm(f + '.webp'))]).then(([A, ...t]) => {
+    const [fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar] = t;
+    for (const x of [qalqonBiz, qalqonYov, adras, matoYov, barg, utlar]) if (x) x.colorSpace = SRGBColorSpace;
+    return jang({ el: document.createElement('div'), take: () => [] }, 0, { doska: boshla }, A, { fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar });
+  });
+}
+
 function jang(X, n, _opt, A, R) {
-  const qs = X.take('q', n);
+  const DOSKA = _opt?.doska;
+  const qs = DOSKA ? [] : X.take('q', n);
   const N = qs.length;
   const kuchli = kuchlimi();
 
@@ -276,7 +292,7 @@ function jang(X, n, _opt, A, R) {
       ['manjanik', 'Manjanik', '🪨'],
     ].map(([k, nom, ik]) => (qurTugma[k] = h('button.o-q3__qur', { type: 'button', onclick: () => sotibOl(k) }, h('span.o-q3__qur-ik', ik), h('strong', nom), h('span.o-q3__narx', '🪙 ' + NARX[k])))),
   );
-  const ovoz = ovozlar();
+  const ovoz = DOSKA ? { e() {}, musiqa() {}, yoq: false, almashtir: () => false, yop() {} } : ovozlar();
   const ovozTugma = h('button.o-q3__ovoz', { type: 'button', 'aria-label': 'Ovoz', onclick: () => (ovozTugma.textContent = ovoz.almashtir() ? '🔊' : '🔇') }, ovoz.yoq ? '🔊' : '🔇');
   sahna.append(ovozTugma);
   ovoz.musiqa(true);
@@ -882,6 +898,7 @@ function jang(X, n, _opt, A, R) {
     g.add(c.o);
     return { g, mixlar: [t.mix, c.mix], ot: t, odam: c };
   }
+  if (DOSKA) return DOSKA({ scene, kamera, r, kompozer, canvas, chavandoz, odam, kuchli, bayroqlar, darvoza, M });
 
   // ---------- Fil ----------
   function fil() {
