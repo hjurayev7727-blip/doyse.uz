@@ -57,6 +57,7 @@ import { h } from '../core/dom.js';
 import { avatarRang } from '../pages/doska-sahna.js';
 import { TEX } from './labirint3d.js';
 import { ovozlar } from './ovoz.js';
+import { qahQizmi, qahRang } from './qahramon.js';
 import { qalaDoska } from './qala3d.js';
 import './doska3d.css';
 
@@ -401,9 +402,9 @@ function qalaMoslama() {
         r.setSize(w, hh, false);
         kompozer?.setSize(w, hh);
       },
-      yarat(n) {
+      yarat(n, qh) {
         const c = chavandoz('knight');
-        const rang = avatarRang(n);
+        const rang = qahRang(qh) || avatarRang(n);
         // o'quvchi rangidagi bayroqcha va ot ostida halqa
         const bay = new Group();
         const ustun = new Mesh(new CylinderGeometry(0.035, 0.035, 2.6, 6), new MeshStandardMaterial({ color: '#4a3020' }));
@@ -805,8 +806,8 @@ async function labirintMoslama() {
       r.setSize(w, hh, false);
       kompozer.setSize(w, hh);
     },
-    yarat(n) {
-      const kim = hash(n) % 2 ? 'qiz' : 'yigit';
+    yarat(n, qh) {
+      const kim = qahQizmi(qh, hash(n) % 2 === 1) ? 'qiz' : 'yigit';
       const { m, k, ol } = MOD[kim];
       const o = skClone(m.scene);
       o.scale.setScalar(ol);
@@ -821,7 +822,7 @@ async function labirintMoslama() {
       });
       const g = new Group();
       g.add(o);
-      const halqa = new Mesh(new RingGeometry(0.62, 0.86, 32), new MeshBasicMaterial({ color: avatarRang(n), transparent: true, opacity: 0.9, side: DoubleSide, depthWrite: false }));
+      const halqa = new Mesh(new RingGeometry(0.62, 0.86, 32), new MeshBasicMaterial({ color: qahRang(qh) || avatarRang(n), transparent: true, opacity: 0.9, side: DoubleSide, depthWrite: false }));
       halqa.rotation.x = -Math.PI / 2;
       halqa.position.y = 0.05;
       g.add(halqa);
@@ -893,6 +894,10 @@ async function labirintMoslama() {
 // =====================================================================================
 export async function doska3d(host, mavzu, o = {}) {
   const qala = mavzu === 'tower';
+  // 22.12 (Sultan karta: «telefonda o'quvchining o'z qahramoni yuradi»): o.tel — bitta (o'z) qahramon, o'rtadagi yo'lakda,
+  // kamera doim uning ortidan; TOP-3, kino tugmasi va ovoz yo'q (sinfda 30 ta telefon baravar chalmasin)
+  const TEL = !!o.tel;
+  const TEL_J = 2;
   const A = await (qala ? qalaMoslama() : labirintMoslama());
   if (!A) throw new Error('3d');
   const { scene, kamera, canvas } = A;
@@ -901,7 +906,7 @@ export async function doska3d(host, mavzu, o = {}) {
   const ust = h('div.d3-ust', h('div.d3-top-sar', '🏁 Marraga eng yaqin'), top3);
   // Kino kamera (22.12 Sultan: «o'yin ichida yurgandek his qilsin»): kamera dunyo ichida uchadi —
   // umumiy → peshqadam ortidan → yonidan → marradan; kimdir marraga yaqinlashsa yoki yetsa — kino lahza.
-  let kino = localStorage.getItem('dy_d3_kino') !== '0';
+  let kino = TEL || localStorage.getItem('dy_d3_kino') !== '0';
   const kinoBtn = h('button.d3-kino', { type: 'button', title: 'Kamera' });
   const kinoYoz = () => (kinoBtn.textContent = kino ? '🎥 Kino' : '🗺️ Umumiy');
   kinoYoz();
@@ -914,11 +919,11 @@ export async function doska3d(host, mavzu, o = {}) {
   });
   const lahzaEl = h('div.d3-lahza');
   // 22.12 (karta): doskada ham musiqa va jang/yo'l ovozlari — ustoz 🔊 bilan o'chiradi
-  const ovoz = ovozlar(qala ? 'qala' : 'labirint');
+  const ovoz = TEL ? { e() {}, musiqa() {}, almashtir: () => false, yop() {}, yoq: false } : ovozlar(qala ? 'qala' : 'labirint');
   const ovozBtn = h('button.d3-ovoz', { type: 'button', title: 'Ovoz', onclick: () => (ovozBtn.textContent = ovoz.almashtir() ? '🔊' : '🔇') }, ovoz.yoq ? '🔊' : '🔇');
   ovoz.musiqa(true);
   let shovqinT = 3;
-  const qatlam = h('div.d3', canvas, ust, kinoBtn, ovozBtn, lahzaEl);
+  const qatlam = TEL ? h('div.d3.d3--tel', canvas) : h('div.d3', canvas, ust, kinoBtn, ovozBtn, lahzaEl);
   host.classList.add('ds-3d-on');
   host.append(qatlam);
 
@@ -953,8 +958,8 @@ export async function doska3d(host, mavzu, o = {}) {
     scene.add(s);
     pufaklar.push({ s, umr: 0 });
   }
-  function odamYarat(n, j) {
-    const m = A.yarat(n);
+  function odamYarat(n, j, qh) {
+    const m = A.yarat(n, qh);
     const yc = document.createElement('canvas');
     yc.width = 512;
     yc.height = 84;
@@ -968,7 +973,7 @@ export async function doska3d(host, mavzu, o = {}) {
     for (const u of m.urilish) u.userData.n = n;
     scene.add(m.g, yorliq);
     const p0 = A.joy(j, 0, false, son);
-    const t = { n, m, j, yorliq, yc, yt, p: new Vector3(p0.x, 0, p0.z), tp: new Vector3(p0.x, 0, p0.z), vy: 0, y: 0, kalit: '', vk: 0, yaw: Math.atan2(A.oldinga.x, A.oldinga.z), iz: [] };
+    const t = { n, m, j, yorliq, yc, yt, p: new Vector3(p0.x, 0, p0.z), tp: new Vector3(p0.x, 0, p0.z), vy: 0, y: 0, kalit: '', qh, vk: 0, yaw: Math.atan2(A.oldinga.x, A.oldinga.z), iz: [] };
     m.g.position.copy(t.p);
     return t;
   }
@@ -979,10 +984,12 @@ export async function doska3d(host, mavzu, o = {}) {
   let tugaganBor = false;
   function yangila(pl) {
     const ruyxat = pl.slice(0, 40);
-    const kor = new Set(ruyxat.map(x => x.n));
+    const kor = new Map(ruyxat.map(x => [x.n, x.qh || '']));
     let ozgardi = false;
+    const qayta = new Map(); // qahramonini almashtirganlar — joyi va yo'li saqlanadi
     for (const [n, t] of odamlar)
-      if (!kor.has(n)) {
+      if (!kor.has(n) || kor.get(n) !== t.qh) {
+        if (kor.has(n)) qayta.set(n, t);
         scene.remove(t.m.g, t.yorliq);
         t.yt.dispose();
         odamlar.delete(n);
@@ -990,14 +997,19 @@ export async function doska3d(host, mavzu, o = {}) {
       }
     for (const x of ruyxat) {
       if (odamlar.has(x.n)) continue;
-      const band = new Set([...odamlar.values()].map(u => u.j));
-      let j = 0;
-      while (band.has(j)) j++;
-      odamlar.set(x.n, odamYarat(x.n, j));
+      const eski = qayta.get(x.n);
+      let j = eski ? eski.j : TEL ? TEL_J : 0;
+      if (!eski && !TEL) {
+        const band = new Set([...odamlar.values()].map(u => u.j));
+        while (band.has(j)) j++;
+      }
+      const t = odamYarat(x.n, j, x.qh || '');
+      if (eski) Object.assign(t, { vk: eski.vk, yaw: eski.yaw, iz: eski.iz, to: eski.to, xo: eski.xo, v: eski.v, d: eski.d }), t.p.copy(eski.p);
+      odamlar.set(x.n, t);
       ozgardi = true;
     }
     if (ozgardi) urilish = [...odamlar.values()].flatMap(t => t.m.urilish);
-    const yangiSon = Math.max(1, ...[...odamlar.values()].map(t => t.j + 1));
+    const yangiSon = TEL ? TEL_J * 2 + 1 : Math.max(1, ...[...odamlar.values()].map(t => t.j + 1));
     if (yangiSon !== son) {
       son = yangiSon;
       joyla();
@@ -1008,7 +1020,7 @@ export async function doska3d(host, mavzu, o = {}) {
     tart.forEach((x, i) => {
       const t = odamlar.get(x.n);
       t.v = Math.max(0, Math.min(1, x.v || 0));
-      if (!birinchi && x.d && !t.d && ++yetganSon <= 3 && lahzaT <= 0) lahza(t, `🏆 ${x.n} marraga ${yetganSon}-bo'lib yetdi!`);
+      if (!TEL && !birinchi && x.d && !t.d && ++yetganSon <= 3 && lahzaT <= 0) lahza(t, `🏆 ${x.n} marraga ${yetganSon}-bo'lib yetdi!`);
       t.d = !!x.d;
       tugaganBor ||= t.d;
       t.orin = i + 1;
@@ -1091,7 +1103,7 @@ export async function doska3d(host, mavzu, o = {}) {
   const mo = new Object3D();
   const UP = new Vector3(0, 1, 0);
   const YON = new Vector3().crossVectors(UP, A.oldinga).normalize();
-  const SAHNALAR = A.sahnalar || [
+  const SAHNALAR = TEL ? [['orqa', 1e9]] : A.sahnalar || [
     ['keng', 5],
     ['orqa', 7],
     ['yon', 6],
@@ -1099,7 +1111,7 @@ export async function doska3d(host, mavzu, o = {}) {
     ['oldi', 6],
     ['marra', 5],
   ];
-  const [ORQA_B, ORQA_U] = A.orqaK || [2.4, 1.05];
+  const [ORQA_B, ORQA_U] = (A.orqaK || [2.4, 1.05]).map(x => (TEL && !A.burilsin ? x * 0.72 : x)); // telefonda Qal'a otlig'i yaqinroq
   let sahnaI = 0;
   let sahnaT = 0;
   let lahzaT = 0;
@@ -1140,10 +1152,11 @@ export async function doska3d(host, mavzu, o = {}) {
           const yuguruvchi = [...odamlar.values()].filter(u => !u.d);
           qahramon = Math.random() < 0.6 || !yuguruvchi.length ? peshqadam : yuguruvchi[Math.floor(Math.random() * yuguruvchi.length)];
         }
-        if (!qahramon || !odamlar.has(qahramon.n) || qahramon.d) qahramon = peshqadam;
+        if (TEL) qahramon = odamlar.values().next().value || null;
+        else if (!qahramon || !odamlar.has(qahramon.n) || qahramon.d) qahramon = peshqadam;
         tur = qahramon ? SAHNALAR[sahnaI][0] : 'keng';
         // marraga 15% qolganlar bo'lsa — marradan qarash
-        if (peshqadam && !peshqadam.d && (peshqadam.v || 0) > 0.85 && tur !== 'keng') {
+        if (!TEL && peshqadam && !peshqadam.d && (peshqadam.v || 0) > 0.85 && tur !== 'keng') {
           tur = 'marra';
           qahramon = peshqadam;
         }

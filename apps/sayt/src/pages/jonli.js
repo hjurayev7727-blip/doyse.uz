@@ -13,7 +13,8 @@ import './doska-oyin.css';
 import '@fontsource-variable/fredoka/wght.css';
 import './doska-vau.css';
 import { sahna, jamoala, mexSahna, sahnaNomi, sahnaRangi, MEX_SAHNA, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
-import { sahna3d } from './doska-3d.js';
+import { sahna3d, tel3d, SAHNA_3D } from './doska-3d.js';
+import { QAH_RANG, QAH_KALIT, qahSaqlangan } from '../oyin/qahramon.js';
 import { h, mount, son, append } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -114,6 +115,8 @@ async function oyinchi(kod) {
     mount(orinEl, h('span', i + 1 + '-o‘rin / ' + B.length + (old ? ' · oldingizda ' + old.n + ' (+' + son(Math.max(0, (old.s || 0) - (B[i].s || 0))) + ')' : ' · siz birinchisiz!')), h('span.ds-orin__iz', { style: { '--v': ((B[i].s || 0) / eng).toFixed(3) } }, h('i')));
   }
   const sahnaTel = telefonSahna();
+  let t3 = null; // 22.12: o'z tezligida 3D Labirint/Qal'a — telefonda o'z qahramoni
+  let qahYubor = '';
   document.documentElement.classList.add('toliq-ekran');
   mount(ildiz, h('header.o-yuqori', h('button.o-yop', { type: 'button', 'aria-label': 'Chiqish', onclick: () => (stop(), bor('/')) }, ikon('yop', { o: 20 })), avEl, h('div.o-yuqori__nom', nomEl, kodEl), orinChip, ballEl, bayrammi() ? girlyanda(16) : null), orinEl, maydon, sahnaTel.node);
 
@@ -203,6 +206,19 @@ async function oyinchi(kod) {
     const av = avatar(men(s), 'ds-av--kichik');
     if (avEl.title !== av.title) (avEl.replaceWith(av), (avEl = av)); // laqab yoki ustoz tuzatgan ism — doskadagi belgi bilan bir xil
     orin(s);
+    // 22.12 (Sultan karta: «ikkalasida ham»): telefonda savol ustida o'z qahramoni o'yin dunyosida yuradi
+    const uch = s.mode !== 'chain' && s.o?.rj === 'self' && SAHNA_3D[s.sc] ? s.sc : '';
+    if (uch && s.me) {
+      const qh = qahSaqlangan();
+      if (qh && s.me.qh !== qh && qahYubor !== qh) ((qahYubor = qh), api('live.qah', { code: kod, pid, qh }));
+    }
+    const uchKor = uch && s.ph === 'q' && s.me && !s.me.out;
+    if (uchKor && !t3) {
+      t3 = tel3d(uch);
+      if (t3) maydon.before(t3.node);
+    }
+    ildiz.classList.toggle('jl--3d', !!(t3 && uchKor));
+    if (t3 && uchKor) t3.yangila({ n: men(s), v: Math.min(1, (s.me.qi || 0) / (s.n || 1)), d: !!s.me.fin, s: s.me.s || 0, t: s.me.s || 0, qh: s.me.qh || qahSaqlangan() });
     pauzaOyna(ildiz, s.pz);
     s.mode === 'chain' ? zanjir(s) : savolXona(s);
   }
@@ -260,7 +276,44 @@ async function oyinchi(kod) {
       ogoh,
     );
   }
-  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s), ulov: s.o?.ul !== 0 ? transportTugma(s) : null });
+  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s), ulov: s.o?.ul !== 0 ? transportTugma(s) : null, qah: s.o?.rj === 'self' && SAHNA_3D[s.sc] ? qahTanlov(s) : null });
+
+  // 22.12 (Sultan karta: «o'quvchi qahramonini telefonda tanlaydi»): 3D Labirintda yigit/qiz, ikkalasida ham rang — doskada ham shu
+  function qahTanlov(s) {
+    const labirint = SAHNA_3D[s.sc] === 'maze';
+    let qh = s.me?.qh || qahSaqlangan() || 'y' + (Math.abs([...men(s)].reduce((a, c) => a * 31 + c.charCodeAt(0), 7)) % 8);
+    const el = h('div.jl-qah');
+    const qoy = async yangi => {
+      qh = yangi;
+      try {
+        localStorage.setItem(QAH_KALIT, qh);
+      } catch {}
+      chiz();
+      qahYubor = qh;
+      await api('live.qah', { code: kod, pid, qh });
+    };
+    const chiz = () =>
+      mount(
+        el,
+        h('p.jl-qah__sar', labirint ? 'Qahramoningiz' : 'Bayrog‘ingiz rangi'),
+        labirint
+          ? h(
+              'div.jl-qah__jins',
+              [
+                ['y', '🧑‍🎓 Yigit'],
+                ['q', '👩‍🎓 Qiz'],
+              ].map(([k, n]) => h('button', { type: 'button', class: qh[0] === k ? 'on' : '', onclick: () => qoy(k + qh[1]) }, n)),
+            )
+          : null,
+        h(
+          'div.jl-qah__rang',
+          QAH_RANG.map((r, i) => h('button', { type: 'button', 'aria-label': 'Rang ' + (i + 1), class: +qh[1] === i ? 'on' : '', style: { background: r }, onclick: () => qoy(qh[0] + i) })),
+        ),
+        h('p.jl-izoh', 'Doskada ham shu qahramon yuradi'),
+      );
+    chiz();
+    return el;
+  }
 
   // 17.12 (Sultan, do'kon 1A): kutish ekranida «Transportim» — tanlash/sotib olish shu yerda, keyin o'yinchi yozuvi yangilanadi
   function transportTugma(s) {
@@ -759,7 +812,7 @@ function pauzaOyna(ildiz, pz, davom) {
   if (!bor) ildiz.append(h('div.jl-pauza', { role: 'status' }, ikon('pauza', { o: 88 }), h('strong', 'Pauza'), davom ? tugma('Davom etish', { ikonka: 'strelka', onclick: davom }) : null));
 }
 
-function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab, ulov } = {}) {
+function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab, ulov, qah } = {}) {
   // S8 (12.12): kutish ekranida o'z avatari va to'liq ismi + qo'shilganlar ro'yxati
   return h(
     'div.jl-xabar',
@@ -769,6 +822,7 @@ function kutish(matn, ismlar = [], { chain, men = S.ism, jamoa, laqab, ulov } = 
     jamoa,
     h('p.jl-izoh', 'Doskada sizni shu belgi bilan qidiring'),
     ulov,
+    qah,
     h('h1', 'Siz o‘yindasiz!'),
     h('p', matn),
     laqab,

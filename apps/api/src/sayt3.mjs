@@ -506,6 +506,7 @@ async function liveBoard(S, code, R, host) {
       n: p.n,
       s: p.s,
       ...(p.u ? { u: p.u } : {}),
+      ...(p.qh ? { qh: p.qh } : {}),
       ...(host && p.hn ? { hn: p.hn } : {}),
       ...boardAcc(R, p, host),
     }))
@@ -1282,6 +1283,19 @@ export const PUBLIC_SAYT3 = {
     }
     return { ok: 1, u };
   },
+  // 22.12 (Sultan karta: «o'quvchi qahramonini telefonda tanlaydi»): 3D Labirint/Qal'a — yigit/qiz va rang (doskada ham shu)
+  async 'live.qah'(S, b) {
+    const code = String(b.code || '')
+        .replace(/\D/g, '')
+        .slice(0, 6),
+      k = pkey(code, b.pid),
+      p = b.pid ? await S.get(k) : null;
+    if (!p) return { err: 'pid' };
+    const qh = /^[yq][0-7]$/.test(String(b.qh || '')) ? String(b.qh) : '';
+    if (!qh) return { err: 'qh' };
+    if (p.qh !== qh) await S.set(k, { ...p, qh });
+    return { ok: 1, qh };
+  },
   async 'live.join'(S, b) {
     const code = String(b.code || '')
         .replace(/\D/g, '')
@@ -1477,7 +1491,11 @@ export const PUBLIC_SAYT3 = {
         ...(p.tm != null ? { tm: p.tm } : {}),
         ...(p.n ? { n: p.n } : {}),
       };
-      if (self) out.me.fin = (p.i || 0) >= R.qs.length ? 1 : 0;
+      if (self) {
+        out.me.fin = (p.i || 0) >= R.qs.length ? 1 : 0;
+        out.me.qi = p.i || 0; // 22.12: telefondagi 3D qahramon — o'z yo'lida qayerda
+        if (p.qh) out.me.qh = p.qh;
+      }
       const ko = q && !rev ? JS.korinadi(R, p.tm, b.pid, q) : null; // N11: hamkorlikda — variantlarning bir qismi
       if (ko) out.me.ko = ko;
     }

@@ -148,3 +148,7 @@
   cursor: pointer;
   backdrop-filter: blur(6px);
 }
+/* 22.12: telefonda o'z qahramoni — savol ustidagi 3D oyna */
+.d3--tel .d3-kanvas {
+  cursor: default;
+}
