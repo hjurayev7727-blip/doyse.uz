@@ -20,10 +20,13 @@ import {
   Fog,
   Group,
   HemisphereLight,
+  InstancedMesh,
+  Matrix4,
   Mesh,
   MeshBasicMaterial,
   MeshStandardMaterial,
   MirroredRepeatWrapping,
+  Object3D,
   PCFSoftShadowMap,
   PerspectiveCamera,
   PlaneGeometry,
@@ -212,6 +215,8 @@ function qalaMoslama() {
       scene,
       kamera,
       canvas,
+      oldinga: new Vector3(0, 0, 1),
+      marra: new Vector3(0, 0, Z1),
       render: () => (kompozer ? kompozer.render() : r.render(scene, kamera)),
       olcham(w, hh) {
         r.setSize(w, hh, false);
@@ -307,10 +312,54 @@ function qalaMoslama() {
 async function labirintMoslama() {
   const l = gltfYuklovchi();
   const [yigit, qiz, harakat] = await Promise.all(['/rasm/oyin/l3/talaba-yigit.glb', '/rasm/oyin/l3/talaba-qiz.glb', '/rasm/oyin/qala3d/harakat2.glb'].map(u => l.loadAsync(u)));
-  const L = 46;
+  // 22.12 Sultan: «haqiqiy labirint ichida» — har o'quvchining o'z yo'lagi baland devorlar orasida,
+  // ichida to'siqlar navbatma-navbat chap/o'ngdan chiqadi: yo'l ilon izi (labirint), tepadan qaralsa — labirint xaritasi.
+  const L = 60;
   const X0 = -L / 2;
   const X1 = L / 2;
-  const QADAM = 2.3;
+  const QADAM = 3.6; // yo'lak eni
+  const HW = 3.9; // devor balandligi (talaba 3 m — devor boshdan baland)
+  const NB = 9; // har yo'lakdagi to'siqlar
+  const SEG = L / (NB + 1);
+  const TOSIQ = QADAM * 0.68;
+  // har yo'lakning o'z ilon izi (to'siqlar joyi va tomoni yo'lakka qarab o'zgaradi — tepadan haqiqiy labirintdek):
+  // tosiqlar(j) → [{x, tomon}], yol(j) → [[x, dz]...] (yo'lak markaziga nisbatan)
+  const _tos = new Map();
+  const tosiqlar = j => {
+    if (!_tos.has(j)) {
+      let r = (j * 2654435761 + 97) >>> 0;
+      const tas = () => ((r = (r * 1103515245 + 12345) >>> 0), r / 4294967296);
+      const faza = j % 2;
+      const ar = [];
+      for (let i = 0; i < NB; i++) ar.push({ x: X0 + (i + 1) * SEG + (tas() - 0.5) * SEG * 0.55, tomon: (i + faza) % 2 ? 1 : -1 });
+      _tos.set(j, ar);
+    }
+    return _tos.get(j);
+  };
+  const _yol = new Map();
+  const yol = j => {
+    if (!_yol.has(j)) {
+      const Y = [[X0, 0]];
+      for (const t of tosiqlar(j)) {
+        const g = -t.tomon * QADAM * 0.27;
+        Y.push([t.x - 1.1, g], [t.x + 1.1, g]);
+      }
+      Y.push([X1, 0]);
+      const U = [0];
+      for (let i = 1; i < Y.length; i++) U.push(U[i - 1] + Math.hypot(Y[i][0] - Y[i - 1][0], Y[i][1] - Y[i - 1][1]));
+      _yol.set(j, { Y, U });
+    }
+    return _yol.get(j);
+  };
+  const yolNuqta = (j, v) => {
+    const { Y, U } = yol(j);
+    const s = Math.max(0, Math.min(1, v)) * U[U.length - 1];
+    let i = 1;
+    while (i < U.length - 1 && U[i] < s) i++;
+    const k = (s - U[i - 1]) / (U[i] - U[i - 1] || 1);
+    return [Y[i - 1][0] + (Y[i][0] - Y[i - 1][0]) * k, Y[i - 1][1] + (Y[i][1] - Y[i - 1][1]) * k];
+  };
+
 
   const canvas = document.createElement('canvas');
   const r = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
@@ -368,8 +417,11 @@ async function labirintMoslama() {
     tuvak: new MeshStandardMaterial({ color: '#b5653a', roughness: 0.8 }),
     suv: new MeshStandardMaterial({ color: '#4fb6d8', roughness: 0.08, metalness: 0.3, emissive: '#0b3b52' }),
     oq: new MeshBasicMaterial({ color: '#ffffff' }),
+    devorU: new MeshStandardMaterial({ map: yuk('/rasm/oyin/l3/tosh.webp', L / 4, 1), color: '#f1e4cc', roughness: 0.85 }),
+    devorT: new MeshStandardMaterial({ map: yuk('/rasm/oyin/l3/tosh.webp', 1, 1), color: '#f1e4cc', roughness: 0.85 }),
+    koshinH: new MeshStandardMaterial({ map: yuk('/rasm/oyin/l3/koshin.webp', L / 3, 0.3), roughness: 0.45 }),
   };
-  M.gilam.map.repeat.set(1, (L + 2) / 2.4);
+  M.gilam.map.repeat.set(1, 1.2);
   const qosh = (geo, mat, x, y, z, ota = scene, soya = true) => {
     const m = new Mesh(geo, mat);
     m.position.set(x, y, z);
@@ -407,10 +459,39 @@ async function labirintMoslama() {
     const zOld = W / 2 + 1.2;
     const pol = qosh(new PlaneGeometry(L + 20, W + 3), M.pol, 1, 0, 0, dunyo, false);
     pol.rotation.x = -Math.PI / 2;
-    // har o'quvchiga gilam yo'lak (uzunasiga)
-    const gilamGeo = new PlaneGeometry(QADAM * 0.62, L + 2);
+    // labirint: yo'laklar orasida uzun devorlar, ichida navbatma-navbat to'siqlar, devor ustida koshin hoshiya
+    const uzGeo = new BoxGeometry(L, HW, 0.36);
+    const hoshGeo = new BoxGeometry(L + 0.2, 0.32, 0.5);
+    for (let j = 0; j <= son; j++) {
+      const z = (j - son / 2) * QADAM;
+      qosh(uzGeo, M.devorU, 0, HW / 2, z, dunyo);
+      qosh(hoshGeo, M.koshinH, 0, HW + 0.16, z, dunyo, false);
+    }
+    const tGeo = new BoxGeometry(0.4, HW, TOSIQ);
+    const tHosh = new BoxGeometry(0.56, 0.32, TOSIQ + 0.1);
+    const tosiq = new InstancedMesh(tGeo, M.devorT, son * NB);
+    const tosiqH = new InstancedMesh(tHosh, M.koshinH, son * NB);
+    tosiq.castShadow = tosiq.receiveShadow = true;
+    const _o = new Object3D();
+    let k = 0;
     for (let j = 0; j < son; j++) {
-      const g = qosh(gilamGeo, M.gilam, 0, 0.02, (j - (son - 1) / 2) * QADAM, dunyo, false);
+      const zc = (j - (son - 1) / 2) * QADAM;
+      for (const { x, tomon } of tosiqlar(j)) {
+        // to'siq «tomon» devoridan chiqadi, yo'l teskari tomondan o'tadi
+        const z = zc + tomon * (QADAM / 2 - TOSIQ / 2);
+        _o.position.set(x, HW / 2, z);
+        _o.updateMatrix();
+        tosiq.setMatrixAt(k, _o.matrix);
+        _o.position.y = HW + 0.16;
+        _o.updateMatrix();
+        tosiqH.setMatrixAt(k++, _o.matrix);
+      }
+    }
+    dunyo.add(tosiq, tosiqH);
+    // har yo'lak boshida — o'quvchi rangidagi kirish ravog'i o'rniga yerda kichik gilam
+    const gilamGeo = new PlaneGeometry(QADAM * 0.8, 3);
+    for (let j = 0; j < son; j++) {
+      const g = qosh(gilamGeo, M.gilam, X0 - 1.2, 0.02, (j - (son - 1) / 2) * QADAM, dunyo, false);
       g.rotation.set(-Math.PI / 2, 0, Math.PI / 2);
     }
     // orqa devor: tokchali bloklar (har biri 4 × 5.5, ikki qavat)
@@ -576,26 +657,42 @@ async function labirintMoslama() {
         g,
         urilish,
         boy: 3.2,
-        yangila(dt, yuryapti, d, vaqt) {
+        yangila(dt, yuryapti, d, vaqt, yaw) {
           w += ((yuryapti ? 1 : 0) - w) * Math.min(1, dt * 6);
           yur.setEffectiveWeight(w);
           idle.setEffectiveWeight(1 - w);
           mix.update(dt);
-          o.rotation.y = d ? Math.PI * 1.1 + Math.sin(vaqt * 1.5) * 0.3 : Math.PI / 2;
+          o.rotation.y = d && !yuryapti ? Math.PI * 1.1 + Math.sin(vaqt * 1.5) * 0.3 : yaw;
         },
       };
     },
+    oldinga: new Vector3(1, 0, 0),
+    marra: new Vector3(X1, 0, 0),
+    burilsin: true,
+    orqaK: [1.7, 0.82],
+    sahnalar: [
+      ['keng', 5],
+      ['orqa', 8],
+      ['tepa', 6],
+      ['keng', 4],
+      ['orqa', 7],
+      ['marra', 5],
+    ],
     joy(j, v, d, son) {
-      return { x: d ? X1 + 3.4 + (j % 3) * 0.9 : X0 + v * L, z: (j - (son - 1) / 2) * QADAM };
+      const zc = (j - (son - 1) / 2) * QADAM;
+      if (d) return { x: X1 + 3.4 + (j % 3) * 0.9, z: zc };
+      const [x, dz] = yolNuqta(j, v);
+      return { x, z: zc + dz };
     },
     kameraJoyla(aspect, son) {
       qurish(son);
       const vy = Math.tan((kamera.fov * Math.PI) / 360);
       const hx = vy * aspect;
       const d = Math.max((L + 8) / 2 / hx + kenglik * 0.45, (kenglik * 0.62 + 8) / 2 / vy); // old qatorlar kameraga yaqin — kadrdan chiqmasin
-      const a = (32 * Math.PI) / 180;
-      kamera.position.set(2, Math.sin(a) * d + 1, Math.cos(a) * d + 1);
-      kamera.lookAt(2, 1.5, -0.5);
+      const a = (56 * Math.PI) / 180;
+      const d2 = Math.max(d * 0.82, (kenglik * Math.sin(a) + 10) / 2 / vy);
+      kamera.position.set(2, Math.sin(a) * d2 + 1, Math.cos(a) * d2 + 1);
+      kamera.lookAt(2, 0, 0.5);
       kamera.updateProjectionMatrix();
     },
     kadr(_dt, vaqt) {
@@ -622,7 +719,21 @@ export async function doska3d(host, mavzu, o = {}) {
   canvas.className = 'd3-kanvas';
   const top3 = h('ol.d3-top');
   const ust = h('div.d3-ust', h('div.d3-top-sar', '🏁 Marraga eng yaqin'), top3);
-  const qatlam = h('div.d3', canvas, ust);
+  // Kino kamera (22.12 Sultan: «o'yin ichida yurgandek his qilsin»): kamera dunyo ichida uchadi —
+  // umumiy → peshqadam ortidan → yonidan → marradan; kimdir marraga yaqinlashsa yoki yetsa — kino lahza.
+  let kino = localStorage.getItem('dy_d3_kino') !== '0';
+  const kinoBtn = h('button.d3-kino', { type: 'button', title: 'Kamera' });
+  const kinoYoz = () => (kinoBtn.textContent = kino ? '🎥 Kino' : '🗺️ Umumiy');
+  kinoYoz();
+  kinoBtn.addEventListener('click', () => {
+    kino = !kino;
+    localStorage.setItem('dy_d3_kino', kino ? '1' : '0');
+    kinoYoz();
+    sahnaT = 0;
+    sahnaI = 0;
+  });
+  const lahzaEl = h('div.d3-lahza');
+  const qatlam = h('div.d3', canvas, ust, kinoBtn, lahzaEl);
   host.classList.add('ds-3d-on');
   host.append(qatlam);
 
@@ -672,12 +783,13 @@ export async function doska3d(host, mavzu, o = {}) {
     for (const u of m.urilish) u.userData.n = n;
     scene.add(m.g, yorliq);
     const p0 = A.joy(j, 0, false, son);
-    const t = { n, m, j, yorliq, yc, yt, p: new Vector3(p0.x, 0, p0.z), tp: new Vector3(p0.x, 0, p0.z), vy: 0, y: 0, kalit: '' };
+    const t = { n, m, j, yorliq, yc, yt, p: new Vector3(p0.x, 0, p0.z), tp: new Vector3(p0.x, 0, p0.z), vy: 0, y: 0, kalit: '', vk: 0, yaw: Math.atan2(A.oldinga.x, A.oldinga.z), iz: [] };
     m.g.position.copy(t.p);
     return t;
   }
 
   let birinchi = true;
+  let yetganSon = 0;
   let peshqadam = null;
   let tugaganBor = false;
   function yangila(pl) {
@@ -711,6 +823,7 @@ export async function doska3d(host, mavzu, o = {}) {
     tart.forEach((x, i) => {
       const t = odamlar.get(x.n);
       t.v = Math.max(0, Math.min(1, x.v || 0));
+      if (!birinchi && x.d && !t.d && ++yetganSon <= 3 && lahzaT <= 0) lahza(t, `🏆 ${x.n} marraga ${yetganSon}-bo'lib yetdi!`);
       t.d = !!x.d;
       tugaganBor ||= t.d;
       t.orin = i + 1;
@@ -758,6 +871,13 @@ export async function doska3d(host, mavzu, o = {}) {
     A.olcham(w, hh);
     kamera.aspect = w / hh;
     A.kameraJoyla(kamera.aspect, son);
+    kengP.copy(kamera.position);
+    kengQ.copy(kamera.quaternion);
+    if (!kino || birinchiJoy) {
+      kamP.copy(kengP);
+      kamQ.copy(kengQ);
+      birinchiJoy = false;
+    }
     for (const t of odamlar.values()) {
       const p = A.joy(t.j, t.v || 0, t.d, son);
       t.tp.set(p.x, 0, p.z);
@@ -777,28 +897,172 @@ export async function doska3d(host, mavzu, o = {}) {
     if (t) o.tanla(t.object.userData.n);
   });
 
+  // ---- kino kamera ----
+  const kengP = new Vector3();
+  const kengQ = new Quaternion();
+  const kamP = new Vector3();
+  const kamQ = new Quaternion();
+  let birinchiJoy = true;
+  const mo = new Object3D();
+  const UP = new Vector3(0, 1, 0);
+  const YON = new Vector3().crossVectors(UP, A.oldinga).normalize();
+  const SAHNALAR = A.sahnalar || [
+    ['keng', 5],
+    ['orqa', 7],
+    ['yon', 6],
+    ['keng', 4],
+    ['oldi', 6],
+    ['marra', 5],
+  ];
+  const [ORQA_B, ORQA_U] = A.orqaK || [2.4, 1.05];
+  let sahnaI = 0;
+  let sahnaT = 0;
+  let lahzaT = 0;
+  let lahzaOdam = null;
+  let qahramon = null; // kamera kuzatayotgan o'quvchi
+  function lahza(t, matn) {
+    lahzaOdam = t;
+    lahzaT = 4.5;
+    lahzaEl.textContent = matn;
+    lahzaEl.classList.remove('on');
+    void lahzaEl.offsetWidth;
+    lahzaEl.classList.add('on');
+  }
+  const _a = new Vector3();
+  const _b = new Vector3();
+  const _c = new Vector3();
+  const _m = new Matrix4();
+  function nishon(pos, qara) {
+    _m.lookAt(pos, qara, UP);
+    mo.quaternion.setFromRotationMatrix(_m);
+    return mo.quaternion;
+  }
+  function kamera3(dt, dtW) {
+    let tur = 'keng';
+    let t = null;
+    if (kino) {
+      if (lahzaT > 0 && lahzaOdam) {
+        lahzaT -= dtW;
+        tur = 'lahza';
+        t = lahzaOdam;
+      } else {
+        sahnaT += dtW;
+        if (sahnaT > SAHNALAR[sahnaI][1]) {
+          sahnaT = 0;
+          sahnaI = (sahnaI + 1) % SAHNALAR.length;
+          // har gal boshqa o'quvchini ko'rsatamiz: ko'pincha peshqadam, ba'zan tasodifiy yuguruvchi
+          const yuguruvchi = [...odamlar.values()].filter(u => !u.d);
+          qahramon = Math.random() < 0.6 || !yuguruvchi.length ? peshqadam : yuguruvchi[Math.floor(Math.random() * yuguruvchi.length)];
+        }
+        if (!qahramon || !odamlar.has(qahramon.n) || qahramon.d) qahramon = peshqadam;
+        tur = qahramon ? SAHNALAR[sahnaI][0] : 'keng';
+        // marraga 15% qolganlar bo'lsa — marradan qarash
+        if (peshqadam && !peshqadam.d && (peshqadam.v || 0) > 0.85 && tur !== 'keng') {
+          tur = 'marra';
+          qahramon = peshqadam;
+        }
+        t = qahramon;
+      }
+    }
+    const f = A.oldinga;
+    let qP = kengP;
+    let qQ = kengQ;
+    if (t) {
+      const p = t.p;
+      const b = t.m.boy;
+      const lat = p.dot(YON);
+      const yonIs = lat >= 0 ? 1 : -1;
+      if (tur === 'orqa') {
+        // izidan orqaroqdagi nuqta — kamera qahramon yurgan yo'ldan ergashadi (burilishlarda devorga kirmaydi)
+        let iz = null;
+        for (let i = t.iz.length - 1; i >= 0; i--)
+          if (t.iz[i].distanceTo(p) >= b * ORQA_B) {
+            iz = t.iz[i];
+            break;
+          }
+        if (iz) _a.copy(iz);
+        else _a.copy(p).addScaledVector(f, -b * ORQA_B);
+        _a.addScaledVector(UP, b * ORQA_U);
+        if (!A.burilsin) _a.addScaledVector(YON, b * 0.5);
+        _c.subVectors(p, iz || _a).setY(0);
+        if (_c.lengthSq() < 1e-4) _c.copy(f);
+        _b.copy(p).addScaledVector(_c.normalize(), b * 4).addScaledVector(UP, b * 0.45);
+      } else if (tur === 'tepa') {
+        _a.copy(p).addScaledVector(f, -b * 1.6).addScaledVector(UP, b * 3.4);
+        _b.copy(p).addScaledVector(f, b * 1.2);
+      } else if (tur === 'yon') {
+        _a.copy(p).addScaledVector(YON, yonIs * b * 3.2).addScaledVector(f, b * 1.2).addScaledVector(UP, b * 0.55);
+        _b.copy(p).addScaledVector(UP, b * 0.45).addScaledVector(f, b * 0.3);
+      } else if (tur === 'oldi') {
+        _a.copy(p).addScaledVector(f, b * 3).addScaledVector(UP, b * 0.4).addScaledVector(YON, -yonIs * b * 1.1);
+        _b.copy(p).addScaledVector(UP, b * 0.5);
+      } else {
+        // marra / lahza: marra chizig'idan qahramonga qarab
+        if (A.burilsin) _a.copy(A.marra).addScaledVector(f, b * 0.8).addScaledVector(YON, lat).addScaledVector(UP, b * 2.1);
+        else _a.copy(A.marra).addScaledVector(f, b * 1.6).addScaledVector(YON, lat + yonIs * b * 2.2).addScaledVector(UP, b * 0.9);
+        _b.copy(p).addScaledVector(UP, b * 0.5);
+        if (tur === 'lahza') _a.lerp(_b, 0.25);
+      }
+      qP = _a;
+      qQ = nishon(_a, _b);
+    }
+    const k = 1 - Math.exp(-dt * (tur === 'keng' ? 1.6 : 2.2));
+    kamP.lerp(qP, k);
+    kamQ.slerp(qQ, k);
+    kamera.position.copy(kamP);
+    kamera.quaternion.copy(kamQ);
+    lahzaEl.classList.toggle('on', tur === 'lahza');
+    if (tur !== 'lahza' && lahzaT <= 0) lahzaOdam = null;
+  }
+
   let oldingi = performance.now();
   let vaqt = 0;
   let ulandi = false;
   let tirik = true;
   const _v = new Vector3();
+  const _eski = new Vector3();
   function kadr(hozir) {
     if (!tirik) return;
     if (qatlam.isConnected) ulandi = true;
     else if (ulandi) return tozala();
-    const dt = Math.min(0.05, (hozir - oldingi) / 1000);
+    const dtW = Math.min(0.5, (hozir - oldingi) / 1000); // sahna/lahza vaqti — haqiqiy soniya
+    const dt = Math.min(0.05, dtW);
     oldingi = hozir;
     vaqt += dt;
     const yS = qala ? 0.036 : 0.033; // yorliq balandligi — ekran balandligiga nisbatan (doim o'qiladi)
     for (const t of odamlar.values()) {
-      _v.subVectors(t.tp, t.p);
-      const yur = _v.length() > 0.08;
-      t.p.addScaledVector(_v, Math.min(1, dt * (qala ? 1.4 : 1.6)));
+      _eski.copy(t.p);
+      let yur;
+      if (t.d || t.vk >= 0.999) {
+        // marraga yetgan — saf joyiga
+        _v.subVectors(t.tp, t.p);
+        yur = _v.length() > 0.08;
+        t.p.addScaledVector(_v, Math.min(1, dt * (qala ? 1.4 : 1.6)));
+        if (t.d) t.vk = 1;
+      } else {
+        // yo'l bo'ylab (Labirintda ilon izi — devorlardan o'tib ketmaydi)
+        const dv = (t.v || 0) - t.vk;
+        yur = Math.abs(dv) > 0.002;
+        t.vk += dv * Math.min(1, dt * 1.3);
+        const q = A.joy(t.j, t.vk, false, son);
+        t.p.set(q.x, 0, q.z);
+      }
+      _v.subVectors(t.p, _eski);
+      if (A.burilsin && _v.lengthSq() > 1e-6) {
+        let dy = Math.atan2(_v.x, _v.z) - t.yaw;
+        dy = Math.atan2(Math.sin(dy), Math.cos(dy));
+        t.yaw += dy * Math.min(1, dt * 8);
+      }
+      const izO = t.iz[t.iz.length - 1];
+      if (!izO || izO.distanceToSquared(t.p) > 0.16) {
+        t.iz.push(t.p.clone());
+        if (t.iz.length > 40) t.iz.shift();
+      }
       t.vy -= 12 * dt;
       t.y = Math.max(0, t.y + t.vy * dt);
       if (t.y === 0) t.vy = Math.max(0, t.vy);
       t.m.g.position.set(t.p.x, t.y, t.p.z);
-      t.m.yangila(dt, yur, t.d, vaqt);
+      t.m.yangila(dt, yur, t.d, vaqt, t.yaw);
       // qo'shni yo'laklar yorliqlari ustma-ust tushmasin: Qal'ada 3 qator, Labirintda 2 qator
       if (qala) t.yorliq.position.set(t.p.x, t.m.boy + 0.35 + (t.d ? 0 : t.j % 3) * 2, t.p.z);
       else t.yorliq.position.set(t.p.x - 0.8, 0.5, t.p.z);
@@ -821,6 +1085,7 @@ export async function doska3d(host, mavzu, o = {}) {
       }
     }
     A.kadr?.(dt, vaqt, tugaganBor);
+    kamera3(dt, dtW);
     A.render();
     requestAnimationFrame(kadr);
   }
@@ -830,7 +1095,7 @@ export async function doska3d(host, mavzu, o = {}) {
     for (const t of odamlar.values()) t.yt.dispose();
     A.tozala();
   }
-  if (import.meta.env?.DEV) globalThis.__d3 = { scene, kamera, odamlar };
+  if (import.meta.env?.DEV) globalThis.__d3 = { scene, kamera, odamlar, kino: () => kino, sahna: i => ((sahnaI = i), (sahnaT = 0)), lahza: n => lahza(odamlar.get(n), `🏆 ${n} marraga yetdi!`) };
   joyla();
   requestAnimationFrame(kadr);
   return { yangila };

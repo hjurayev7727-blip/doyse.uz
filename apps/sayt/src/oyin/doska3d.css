@@ -100,3 +100,38 @@
     display: none;
   }
 }
+.d3-kino {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 99px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #ffc800;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+.d3-lahza {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  transform: translate(-50%, 20px) scale(0.9);
+  padding: 14px 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #ffc800;
+  font-size: clamp(20px, 3.2vw, 40px);
+  font-weight: 900;
+  white-space: nowrap;
+  box-shadow: 0 0 0 3px #ffc800, 0 16px 40px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s, transform 0.4s;
+}
+.d3-lahza.on {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
