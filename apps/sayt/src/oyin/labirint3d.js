@@ -8,9 +8,11 @@
 // Lazy chunk: faqat Labirint ochilganda yuklanadi (birinchi ochilish byudjetiga kirmaydi).
 import {
   ACESFilmicToneMapping,
+  AdditiveBlending,
   AnimationMixer,
   Box3,
   BoxGeometry,
+  BufferGeometry,
   CanvasTexture,
   CapsuleGeometry,
   CircleGeometry,
@@ -20,6 +22,7 @@ import {
   DirectionalLight,
   DoubleSide,
   ExtrudeGeometry,
+  Float32BufferAttribute,
   Fog,
   Group,
   HemisphereLight,
@@ -30,6 +33,8 @@ import {
   Path,
   PerspectiveCamera,
   PlaneGeometry,
+  Points,
+  PointsMaterial,
   Quaternion,
   Raycaster,
   MirroredRepeatWrapping,
@@ -50,6 +55,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { clone as skClone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { h, mount } from '../core/dom.js';
 import { savolOram, boshqaruv, oyinHud, sigdir, kanvasTex, matnChiz } from './yurish.js';
+import { ovozlar } from './ovoz.js';
 import './labirint3d.css';
 
 // 21.12 (Sultan: «bahaybat, premium, cheksizdek»): yo'laklar uzun va baland, eshiklar katta
@@ -443,6 +449,11 @@ function oyna(X, n, _opt, joyId, A) {
   sahna.append(h('div.o-l3__chiplar', xonaChip, vaqtChip), yaqin);
   const ildiz = h('div.o-l3__ildiz', sahna);
   mount(X.el, ildiz);
+  // 22.12 (Sultan karta: musiqa va jonli bezaklar): sokin dutor kuyi, eshik/soya/qadam ovozlari, 🔊 tugma
+  const ovoz = ovozlar('labirint');
+  const ovozTugma = h('button.o-l3__ovoz', { type: 'button', 'aria-label': 'Ovoz', onpointerdown: e => e.stopPropagation(), onclick: () => (ovozTugma.textContent = ovoz.almashtir() ? '🔊' : '🔇') }, ovoz.yoq ? '🔊' : '🔇');
+  sahna.append(ovozTugma);
+  ovoz.musiqa(true);
 
   // ---------- Renderer ----------
   const r = new WebGLRenderer({ canvas, antialias: kuchli, powerPreference: kuchli ? 'high-performance' : 'low-power' });
@@ -625,6 +636,58 @@ function oyna(X, n, _opt, joyId, A) {
     uzoq.add(fon);
   }
   scene.add(uzoq);
+
+  // ---------- 22.12: jonli bezaklar — kaptarlar galasi va havoda yaltiroq zarrachalar ----------
+  const kaptarlar = [];
+  {
+    const tanaG = new SphereGeometry(0.16, 10, 8);
+    tanaG.scale(1, 0.85, 1.9);
+    const boshG = new SphereGeometry(0.1, 8, 6);
+    const qanotG = new PlaneGeometry(0.42, 0.2);
+    qanotG.translate(0.21, 0, 0);
+    const rangi = bogmi ? ['#f4f4f0', '#d9d4cc', '#b8b2aa'] : ['#c9ccd3', '#e9e9ec', '#8f949e'];
+    const KS = kuchli ? 11 : 6;
+    for (let k = 0; k < KS; k++) {
+      const m = new MeshStandardMaterial({ color: rangi[k % 3], roughness: 0.8, side: DoubleSide });
+      const g = new Group();
+      const t = new Mesh(tanaG, m);
+      const b = new Mesh(boshG, m);
+      b.position.set(0, 0.08, -0.3);
+      const q1 = new Mesh(qanotG, m);
+      const q2 = new Mesh(qanotG, m);
+      q2.scale.x = -1;
+      g.add(t, b, q1, q2);
+      g.scale.setScalar(1.5);
+      scene.add(g);
+      kaptarlar.push({ g, q1, q2, a: (k / KS) * Math.PI * 2, r: 7 + Math.random() * 5, y: 7.5 + Math.random() * 3.5, v: 0.32 + Math.random() * 0.12, f: Math.random() * 6 });
+    }
+  }
+  const zarraSoni = kuchli ? 160 : 60;
+  const zarraPoz = new Float32Array(zarraSoni * 3);
+  for (let k = 0; k < zarraSoni; k++) zarraPoz.set([(Math.random() - 0.5) * 14, 0.3 + Math.random() * 6, (Math.random() - 0.5) * 16], k * 3);
+  const zarraGeo = new BufferGeometry();
+  zarraGeo.setAttribute('position', new Float32BufferAttribute(zarraPoz, 3));
+  const zarralar = new Points(
+    zarraGeo,
+    new PointsMaterial({
+      size: bogmi ? 0.11 : 0.07,
+      map: kanvas(64, 64, (g, w) => {
+        const gr = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
+        gr.addColorStop(0, 'rgba(255,255,255,1)');
+        gr.addColorStop(1, 'rgba(255,255,255,0)');
+        g.fillStyle = gr;
+        g.fillRect(0, 0, w, w);
+      }),
+      color: bogmi ? '#ffc6dc' : '#ffe6a3',
+      transparent: true,
+      opacity: 0.85,
+      depthWrite: false,
+      blending: AdditiveBlending,
+    }),
+  );
+  scene.add(zarralar);
+  const kaptarMarkaz = new Vector3();
+  let qanotT = 4;
 
   // ---------- Yo'lak bo'lagi (xona) ----------
   const segmentlar = [];
@@ -879,6 +942,7 @@ function oyna(X, n, _opt, joyId, A) {
   const yur = (x, z, v = 7) => new Promise(res => (maqsad = { x, z, v, res }));
   const kut = ms => new Promise(res => X.later(res, ms));
   let yugurish = 0;
+  let qadamT = 0;
   let silkinish = 0;
   let xato = 0;
   let soyaUzoq = 9;
@@ -1025,6 +1089,7 @@ function oyna(X, n, _opt, joyId, A) {
   let sekinKadr = 0;
   const tozala = () => {
     ol.disconnect();
+    ovoz.yop();
     bosh.yop();
     hud.yop();
     savolTex?.dispose();
@@ -1073,6 +1138,9 @@ function oyna(X, n, _opt, joyId, A) {
       }
     } else if (tanlashMumkin && joriy) tezlik = qolda(dt);
     yugurish += (tezlik - yugurish) * Math.min(1, dt * 8);
+    // qadam tovushi
+    qadamT -= dt * yugurish;
+    if (qadamT <= 0 && yugurish > 0.25) ((qadamT = 0.34), ovoz.e('qadam'));
     if (qahMix) {
       qahYur.setEffectiveWeight(Math.min(1, yugurish * 1.4));
       qahIdle.setEffectiveWeight(1 - Math.min(1, yugurish * 1.4));
@@ -1133,6 +1201,28 @@ function oyna(X, n, _opt, joyId, A) {
     quyosh.position.set(poz.x + 9, 16, poz.z + 7);
     quyosh.target.position.set(poz.x, 0, poz.z - 4);
     uzoq.position.set(kamera.position.x, 0, kamera.position.z);
+    // kaptarlar qahramon tepasida aylanadi, ba'zan pastroq sho'ng'iydi; zarrachalar sekin suzadi
+    kaptarMarkaz.lerp(poz, Math.min(1, dt * 0.6));
+    for (const k of kaptarlar) {
+      k.a += dt * k.v;
+      const y = k.y + Math.sin(vaqt * 0.5 + k.f) * 1.6;
+      const x = kaptarMarkaz.x + Math.cos(k.a) * k.r;
+      const z = kaptarMarkaz.z - 6 + Math.sin(k.a) * k.r * 0.7;
+      k.g.lookAt(x - Math.sin(k.a) * k.r, y, z + Math.cos(k.a) * k.r * 0.7);
+      k.g.position.set(x, y, z);
+      const qa = Math.sin(vaqt * 14 + k.f) * 0.9;
+      k.q1.rotation.z = qa;
+      k.q2.rotation.z = -qa;
+    }
+    qanotT -= dt;
+    if (qanotT <= 0) ((qanotT = 7 + Math.random() * 6), ovoz.e('qanot'));
+    zarralar.position.set(poz.x, 0, poz.z - 4);
+    zarralar.rotation.y = vaqt * 0.03;
+    for (let k = 1; k < zarraSoni * 3; k += 3) {
+      zarraPoz[k] += dt * 0.12;
+      if (zarraPoz[k] > 6.5) zarraPoz[k] = 0.3;
+    }
+    zarraGeo.attributes.position.needsUpdate = true;
     r.render(scene, kamera);
   };
   requestAnimationFrame(sikl);
@@ -1196,10 +1286,14 @@ function oyna(X, n, _opt, joyId, A) {
     if (g) {
       ok++;
       flash('ok');
+      ovoz.e('togri');
+      X.later(() => ovoz.e('eshik'), 250);
       await otish(s.eshiklar[j]);
     } else {
       xato++;
       soyaHujum = 1;
+      ovoz.e('xato');
+      X.later(() => ovoz.e('soya'), 300);
       qorongu.style.opacity = String(Math.min(1, xato / 2.2));
       if (j >= 0) {
         const e = s.eshiklar[j];
@@ -1233,6 +1327,7 @@ function oyna(X, n, _opt, joyId, A) {
     i++;
     if (i >= N) {
       portla(new Vector3(poz.x, 2, poz.z - 2), 40);
+      ovoz.e('olqish');
       return X.later(() => X.fin(ok / N, N), 700);
     }
     xona();

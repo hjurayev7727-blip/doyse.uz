@@ -296,3 +296,8 @@
 .o-l3__ildiz {
   position: relative;
 }
+
+/* 22.12: ovoz tugmasi (Qal'a bilan bir xil) */
+.o-l3__ovoz { position: absolute; top: 10px; right: 10px; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .35); background: rgba(15, 23, 42, .55); color: #fff; font-size: 18px; display: grid; place-items: center; cursor: pointer; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.o-l3__ovoz:hover { background: rgba(15, 23, 42, .75); }
+.o-l3 .o-hud__panel { right: 58px; }
