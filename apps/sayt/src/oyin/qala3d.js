@@ -1100,6 +1100,62 @@ function jang(X, n, _opt, A, R) {
   }
   const tiriklar = () => yovlar.filter(b => b.tirik);
 
+  // 22.12 (muqovadagidek «vau»): qal'a oldidagi chap dalada (jang kamerasida o'ng yuqorida) aylanib chopayotgan katta otliq qo'shin —
+  // faqat manzara (jangga aralashmaydi, nishon emas). Telefonda kamroq.
+  const toda = [];
+  const TODA = kuchli ? 22 : 8;
+  for (let k = 0; k < TODA; k++) {
+    const c = chavandoz('barbarian');
+    c.ot.a.timeScale = 1.35 + Math.random() * 0.25;
+    c.ot.a.time = Math.random();
+    scene.add(c.g);
+    toda.push({ c, f: (k / TODA) * Math.PI * 2 + Math.random() * 0.25, rx: 6 + Math.random() * 3, rz: 4 + Math.random() * 3, v: 0.16 + Math.random() * 0.04, chang: Math.random() });
+  }
+  const todaYangila = dt => {
+    for (const t of toda) {
+      t.f += t.v * dt;
+      const x = -13 + Math.cos(t.f) * t.rx;
+      const z = -19 + Math.sin(t.f) * t.rz;
+      t.c.g.position.set(x, 0, z);
+      t.c.g.rotation.y = Math.atan2(-Math.sin(t.f) * t.rx, Math.cos(t.f) * t.rz);
+      t.c.mixlar.forEach(m => m.update(dt));
+      if ((t.chang -= dt) < 0) {
+        t.chang = (kuchli ? 0.25 : 0.6) + Math.random() * 0.2;
+        tozon(x, z);
+      }
+    }
+    for (const b of bulut) {
+      if (b.t <= 0) continue;
+      b.t -= dt;
+      const u = 1 - b.t / b.umr;
+      b.s.scale.setScalar(1.2 + u * 4.5);
+      b.s.position.y += dt * 0.5;
+      b.s.material.opacity = Math.sin(Math.min(1, u * 1.2) * Math.PI) * 0.55;
+      b.s.visible = b.t > 0;
+    }
+  };
+  // tuyoq changi: yumshoq dumaloq bulutchalar (qayta ishlatiladigan Sprite'lar)
+  const changTex = kanvas(64, 64, (g, w, hh) => {
+    const r0 = g.createRadialGradient(w / 2, hh / 2, 0, w / 2, hh / 2, w / 2);
+    r0.addColorStop(0, 'rgba(236,206,160,0.9)');
+    r0.addColorStop(1, 'rgba(236,206,160,0)');
+    g.fillStyle = r0;
+    g.fillRect(0, 0, w, hh);
+  });
+  const bulut = Array.from({ length: kuchli ? 70 : 24 }, () => {
+    const s = new Sprite(new SpriteMaterial({ map: changTex, transparent: true, depthWrite: false, opacity: 0, color: '#f3d9b0' }));
+    s.visible = false;
+    scene.add(s);
+    return { s, t: 0, umr: 1 };
+  });
+  let bulutI = 0;
+  const tozon = (x, z) => {
+    const b = bulut[bulutI++ % bulut.length];
+    b.umr = b.t = 1.6 + Math.random() * 0.8;
+    b.s.position.set(x + (Math.random() - 0.5), 0.6, z + (Math.random() - 0.5));
+    b.s.visible = true;
+  };
+
   // ---------- Effektlar ----------
   const zGeo = new BoxGeometry(0.16, 0.16, 0.16);
   const tutun = new MeshBasicMaterial({ color: '#555', transparent: true, opacity: 0.6 });
@@ -1724,6 +1780,7 @@ function jang(X, n, _opt, A, R) {
         }
       }
     }
+    todaYangila(dt);
     // dushmanlar
     for (let k = yovlar.length - 1; k >= 0; k--) {
       const b = yovlar[k];
