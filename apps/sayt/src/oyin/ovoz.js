@@ -195,6 +195,9 @@ export function ovozlar(uslub = 'qala') {
       for (let i = 0; i < 7; i++) shov({ vaqt: t + i * 0.07, dav: 0.05, f: 1200, q: 0.7, bal: 0.07 });
     },
     qadam: () => shov({ dav: 0.06, f: 380, f2: 200, q: 1, tur: 'lowpass', bal: 0.09 }),
+    // 22.12 Labirint: tanga va kalit yig'ish, yashirin xona
+    tanga: () => [1318.5, 1975.5].forEach((f, i) => ton({ vaqt: t0() + i * 0.07, f, dav: 0.22, tur: 'triangle', bal: 0.11 })),
+    kalit: () => [880, 1108.73, 1318.5, 1760].forEach((f, i) => ton({ vaqt: t0() + i * 0.08, f, dav: 0.3, tur: 'triangle', bal: 0.12 })),
     karnay: () => [293.66, 293.66, 440].forEach((f, i) => ton({ vaqt: t0() + i * 0.28, f, dav: i === 2 ? 0.9 : 0.24, tur: 'sawtooth', bal: 0.09, vibrato: 3 })),
   };
 
