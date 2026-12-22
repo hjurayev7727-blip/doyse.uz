@@ -12,6 +12,7 @@ import {
   AnimationMixer,
   Box3,
   BoxGeometry,
+  BufferAttribute,
   CanvasTexture,
   CatmullRomCurve3,
   CircleGeometry,
@@ -536,9 +537,23 @@ function jang(X, n, _opt, A, R) {
     s.holes.push(yo);
     const geo = new ExtrudeGeometry(s, { depth: 3.4, bevelEnabled: false, curveSegments: 10 });
     uvOlcham(geo, 0.35, 0.35);
-    const p = mesh(geo, [M.koshin, M.devor], 0, 0, -0.3, qala);
-    p.material = [M.koshin, M.devor];
-    for (let x = -2.1; x <= 2.15; x += 0.85) mesh(G.tishla, M.koshin, x, 10.35, -0.1, qala);
+    // 22.12 (reeldagidek): peshtoq o'zi paxsa, koshin faqat ravoq atrofidagi panelda va pastki ikki lavhada
+    mesh(geo, M.devor, 0, 0, -0.3, qala);
+    const pn = new Shape();
+    pn.moveTo(-1.95, 4.4);
+    pn.lineTo(-1.5, 4.4);
+    pn.lineTo(-1.5, 4.9);
+    pn.quadraticCurveTo(-1.45, 6.6, 0, 7.4);
+    pn.quadraticCurveTo(1.45, 6.6, 1.5, 4.9);
+    pn.lineTo(1.5, 4.4);
+    pn.lineTo(1.95, 4.4);
+    pn.lineTo(1.95, 9.4);
+    pn.lineTo(-1.95, 9.4);
+    pn.lineTo(-1.95, 4.4);
+    const panel = mesh(uvOlcham(new ExtrudeGeometry(pn, { depth: 0.05, bevelEnabled: false, curveSegments: 10 }), 0.35, 0.35), M.koshin, 0, 0, -0.35, qala);
+    panel.castShadow = false;
+    for (const sx of [-1, 1]) quti(0.62, 1.1, 0.05, M.koshin, sx * 1.95, 1.0, -0.33, qala).castShadow = false;
+    for (let x = -2.1; x <= 2.15; x += 0.85) mesh(G.tishla, M.paxsa, x, 10.35, -0.1, qala);
     // eshik ustidagi panjara (ravoq ichi)
     const pj = quti(3, 2.6, 0.2, M.koshin, 0, 6.1, 0.15, qala);
     pj.castShadow = false;
@@ -871,24 +886,39 @@ function jang(X, n, _opt, A, R) {
     };
     return { o: ich, mix: { update: yangila }, ijro, s };
   }
-  // ot: Horse.glb tekis (low-poly) yuzli — uchlarini birlashtirib silliq normallar hisoblanadi, rang to'q jiyron
-  const otMat = new Map();
+  // ot: Horse.glb tekis (low-poly) yuzli — uchlarini birlashtirib silliq normallar hisoblanadi.
+  // 22.12 (Sultan: «real bo'lsin»): asl qizil rang o'rniga yorqinlik niqobi (gavda 1, yol/dum/tuyoq qoramtir, tumshuq ochroq)
+  // va har otga haqiqiy tus: to'riq, qora, jiyron, kulrang, bo'z.
+  const OT_TUS = ['#4a2817', '#2a1d16', '#1a1410', '#6a3418', '#7d7872', '#a8916e', '#4a2817'].map(
+    c => new MeshStandardMaterial({ vertexColors: true, color: c, roughness: 0.55, metalness: 0.02 }),
+  );
   A.ot.scene.traverse(m => {
     if (!m.isMesh || m.userData.silliq) return;
     m.userData.silliq = true;
     try {
       const g = mergeVertices(m.geometry, 1e-3);
+      const c = g.attributes.color;
+      if (c) {
+        const niqob = new Float32Array(c.count * 3);
+        for (let i = 0; i < c.count; i++) {
+          const l = (c.getX(i) + c.getY(i) + c.getZ(i)) / (97 / 255 + 27 / 255 + 10 / 255);
+          const v = Math.min(1.3, Math.max(0.18, l));
+          niqob[i * 3] = niqob[i * 3 + 1] = niqob[i * 3 + 2] = v;
+        }
+        g.setAttribute('color', new BufferAttribute(niqob, 3));
+      }
       g.computeVertexNormals();
       m.geometry = g;
     } catch {}
-    if (!otMat.has(m.material)) otMat.set(m.material, new MeshStandardMaterial({ color: '#3a2a1f', roughness: 0.6, metalness: 0.02 }));
-    m.material = otMat.get(m.material);
+    m.material = OT_TUS[0];
   });
   function ot(egar = M.adras) {
     const o = skClone(A.ot.scene);
     o.scale.setScalar(OT);
+    const tus = OT_TUS[(Math.random() * OT_TUS.length) | 0];
     o.traverse(m => {
       if (m.isMesh) {
+        m.material = tus;
         m.castShadow = kuchli;
         m.frustumCulled = false;
       }
