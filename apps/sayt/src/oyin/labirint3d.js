@@ -1300,6 +1300,41 @@ function oyna(X, n, _opt, joyId, A) {
     maslahat.classList.remove('yoq');
     ogohT = 2.2;
   };
+  // 22.12: yashirin xonadagi bonus savol — vaqt to'xtaydi, xato javob jon olmaydi
+  let bonusOchiq = false;
+  function bonusSavol(natijaFn) {
+    const q = X.take('q', 1)[0];
+    if (!q?.o?.length) return natijaFn(false);
+    bonusOchiq = true;
+    let tugadi = false;
+    const oyna = h('div.o-l3__bonus', { onpointerdown: e => e.stopPropagation() });
+    const tugmalar = q.o.map((o, k) =>
+      h(
+        'button.o-l3__bonus-j',
+        {
+          type: 'button',
+          style: { '--r': RANG[k % 4] },
+          onclick: () => {
+            if (tugadi) return;
+            tugadi = true;
+            const g = k === q.c;
+            tugmalar[q.c]?.classList.add('togri');
+            if (!g) tugmalar[k].classList.add('xato');
+            ovoz.e(g ? 'togri' : 'xato');
+            X.later(() => {
+              oyna.remove();
+              bonusOchiq = false;
+              natijaFn(g);
+            }, 1300);
+          },
+        },
+        h('b', HARF[k]),
+        h('span', o),
+      ),
+    );
+    mount(oyna, h('div.o-l3__bonus-k', h('p.o-l3__bonus-t', '🎁 Bonus savol · xato bo‘lsa jon ketmaydi'), h('p.o-l3__bonus-s', q.q), h('div.o-l3__bonus-js', tugmalar)));
+    sahna.append(oyna);
+  }
   function yigish() {
     const s = joriy;
     const lx = poz.x - s.O.x;
@@ -1308,6 +1343,7 @@ function oyna(X, n, _opt, joyId, A) {
       if (!t.ol && Math.hypot(t.x - lx, t.z - lz) < 0.85) {
         t.ol = true;
         tangaSon++;
+        X.bonus?.(10);
         ovoz.e('tanga');
         hisobYoz();
         hisobChip.classList.remove('urildi');
@@ -1331,11 +1367,18 @@ function oyna(X, n, _opt, joyId, A) {
         x.ochildi = true;
         x.qulf.visible = false;
         x.sandiq.visible = true;
-        tangaSon += 10;
         hisobYoz();
         ovoz.e('eshik');
-        X.later(() => (ovoz.e('kalit'), portla(new Vector3(s.O.x + x.tomon * (W / 2 - 0.8), 1.2, s.O.z + x.z), 30)), 500);
-        ogoh('✨ Yashirin xona ochildi: +10 tanga!');
+        // kartadagidek: yashirin xonada bonus savol — to'g'ri bo'lsa sandiqdan +10 tanga (+100 ball)
+        X.later(() => bonusSavol(ok => {
+          if (!ok) return ogoh('Sandiq bo‘sh chiqdi — keyingi kalitda omad!');
+          tangaSon += 10;
+          X.bonus?.(100);
+          hisobYoz();
+          ovoz.e('kalit');
+          portla(new Vector3(s.O.x + x.tomon * (W / 2 - 0.8), 1.2, s.O.z + x.z), 30);
+          ogoh('✨ Bonus savolga to‘g‘ri javob: +10 tanga!');
+        }), 700);
       } else if (x.ogoh <= 0) {
         x.ogoh = 6;
         ogoh('🔒 Yashirin xona — oldingi xonadagi kalit kerak');
@@ -1344,6 +1387,7 @@ function oyna(X, n, _opt, joyId, A) {
   }
 
   function qolda(dt) {
+    if (bonusOchiq) return 0;
     qoldi -= dt;
     const sek = Math.ceil(Math.max(0, qoldi));
     if (sek !== chizildi) {
@@ -1733,6 +1777,9 @@ function oyna(X, n, _opt, joyId, A) {
       },
       get tayyor() {
         return tanlashMumkin && !maqsad;
+      },
+      get bonus() {
+        return bonusOchiq;
       },
     };
   xona();
