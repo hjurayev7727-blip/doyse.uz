@@ -276,8 +276,9 @@ async function oyinchi(kod) {
       ogoh,
     );
   }
-  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s), ulov: s.o?.ul !== 0 ? transportTugma(s) : null, qah: s.o?.rj === 'self' && SAHNA_3D[s.sc] ? qahTanlov(s) : null });
+  const kutOyna = s => kutish('Ustoz o‘yinni boshlashini kuting', (s.board || []).map(x => x.n), { chain: s.chain, men: men(s), jamoa: (s.me?.tm ?? s.me?.t) != null ? jamoaBelgi(s.me.tm ?? s.me.t) : null, laqab: laqabMaydon(s), ulov: s.o?.ul !== 0 && !(s.o?.rj === 'self' && SAHNA_3D[s.sc]) ? transportTugma(s) : null, qah: s.o?.rj === 'self' && SAHNA_3D[s.sc] ? qahTanlov(s) : null });
 
+  // 22.12 (Sultan: «labirintda nega mashina tanlayapti»): 3D Labirint/Qal'ada transport yo'q — o'rniga qahramon.
   // 22.12 (Sultan karta: «o'quvchi qahramonini telefonda tanlaydi»): 3D Labirintda yigit/qiz, ikkalasida ham rang — doskada ham shu
   function qahTanlov(s) {
     const labirint = SAHNA_3D[s.sc] === 'maze';
