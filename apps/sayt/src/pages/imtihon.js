@@ -15,6 +15,7 @@ import { tebranish } from '../core/tg.js';
 import { sertUy, tozala } from '../core/malumot.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
 import { natijaMaskot } from '../ui/maskot.js';
+import { limitOyna } from '../ui/limit-oyna.js';
 
 const TUR_NOM = { y1: 'Bir javobli', y2: 'Murakkab', o: 'Ochiq javob' }; // faqat natija ekranidagi tur bo'yicha hisobda
 const XATO = {
@@ -25,6 +26,7 @@ const XATO = {
   done: 'Siz bu chempionatda qatnashib bo‘lgansiz. Har kishiga bitta urinish.',
   id: 'Bu test topilmadi. Yangisini boshlang.',
   ikki: 'Test boshqa oynada ochilgan. Bitta oynada ishlang.',
+  limit: 'Bugungi bepul test tugadi. Ertaga yana yeching yoki Premium bilan cheksiz ishlang.',
 };
 const xm = e => XATO[e] || xatoMatni(e);
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
@@ -52,13 +54,19 @@ export default async function imtihon({ p, query }) {
   else if (tur === 'chempionat') return chempQoida(nom, body);
   else body.qonun = query.get('id') || '';
   const r = await api('sert.test', body);
+  if (r.err === 'limit') limitOyna('s', 400);
   if (r.err || !r.savollar?.length)
     return {
       title: nom,
       node: h(
         'div.sahifa',
         sarlavha({ yol: YOL, nom }),
-        bosh({ ikonka: 'sertifikat', nom: 'Testni boshlab bo‘lmadi', matn: xm(r.err || 'kam'), amal: tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' }) }),
+        bosh({
+          ikonka: 'sertifikat',
+          nom: r.err === 'limit' ? 'Bugungi limit tugadi' : 'Testni boshlab bo‘lmadi',
+          matn: xm(r.err || 'kam'),
+          amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
+        }),
       ),
     };
   return { title: r.title, node: testEkran(r, tur) };
@@ -436,6 +444,7 @@ export function testEkran(t, tur) {
     document.documentElement.classList.remove('toliq-ekran');
     mount(ildiz, t.natija ? t.natija(r) : natijaEkran(t, A, r, tur));
     scrollTo({ top: 0 });
+    if (tur === 'sinov') limitOyna('s'); // 21.12: bepul tarifda kuniga 1 test — shu test bilan limit tugadi
     // 20.12: chempionatda tahlil (to'g'ri javoblar) chempionat yopilgach beriladi — sahifa ochiq tursa, o'zi yangilanadi
     if (r.yopiq && !t.natija) {
       const kut = Math.max(5e3, r.yopiq - Date.now() + 15e3);

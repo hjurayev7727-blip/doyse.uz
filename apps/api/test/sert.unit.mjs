@@ -195,6 +195,14 @@ ok(f3.togri === 0 && f3.res.every(r => r.javob), 'xato javoblar va to‘g‘ri j
     D.prepare('SELECT n FROM act WHERE pk = ?').get('u:7001:jh').n === f4.jami,
     'sert: qayta yuborish ikki marta sanamaydi',
   );
+  // 21.12 (Sultan karta): bepul tarifda kuniga 1 ta sertifikat testi; mashq rejimi (20 savol kvotasi) bunga kirmaydi
+  const t5 = await P['sert.test'](S(), { tur: 'rasmiy', stok: tok });
+  ok(t5.err === 'limit' && t5.max === 1, 'sert: bepul — kuniga 1 test, 2-si limit ' + JSON.stringify(t5.err));
+  const t6 = await P['sert.test'](S(), { qonun: 'konst', mashq: 1, stok: tok });
+  ok(t6.ok && t6.savollar?.length, 'sert: mashq rejimi kunlik test limitiga kirmaydi');
+  const g1 = await P['sert.test'](S(), { qonun: 'konst', _ip: '9.9.9.9' });
+  const g2 = await P['sert.test'](S(), { qonun: 'konst', _ip: '9.9.9.9' });
+  ok(g1.ok && g2.err === 'limit', 'sert: kirmagan — IP bo‘yicha kuniga 1 test');
   const { PUBLIC_MODES } = await import('../src/modes.mjs');
   const bz = await PUBLIC_MODES['blitz.start'](S(), { stok: tok, bank: 'sert' });
   ok(

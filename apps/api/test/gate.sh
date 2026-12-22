@@ -20,6 +20,7 @@ run mavzubog.unit.mjs node --import ./test/_cfstub.mjs test/mavzubog.unit.mjs   
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run kanalpost.unit.mjs node test/kanalpost.unit.mjs   # Q35 (12.12): kanal postlari
 run eslatma.unit.mjs node --import ./test/_cfstub.mjs test/eslatma.unit.mjs   # S53 (13.12): vazifa muddati eslatmasi
+run payeslat.unit.mjs node --import ./test/_cfstub.mjs test/payeslat.unit.mjs   # 21.12: tashlab ketilgan Payme to'loviga 30 daqiqalik eslatma
 run baza.unit.mjs node --import ./test/_cfstub.mjs test/baza.unit.mjs   # 17.12: yangi savol bazasi (src/baza.mjs) — o'yinlar va Studiya
 run pet.unit.mjs node --import ./test/_cfstub.mjs test/pet.unit.mjs   # 17.12: Doysecha yashirin savol va taymer
 run savolbank.unit.mjs node --import ./test/_cfstub.mjs test/savolbank.unit.mjs   # S37 (12.12): savol banki avtotekshiruvi

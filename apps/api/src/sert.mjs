@@ -11,6 +11,9 @@ import { rl, ask } from './sayt4.mjs';
 import { addAct } from './engage.mjs';
 import { raqamla } from './raqam.mjs';
 import { XKS, sertYoz, xkDueIds } from './takror.mjs';
+import { ugYo } from './sayt3.mjs';
+import { ev } from './ph.mjs';
+import { dayTK } from './util.mjs';
 
 export const RASMIY = { y1: 32, y2: 3, o: 10, vaqt: 90 * 60, variant: 40 };
 // 18.12 (Sultan): imtihon formatida 40 ta qat'iy variant. Har tur bo'yicha bazadagi id lar bitta qat'iy aralash tartibda,
@@ -172,6 +175,24 @@ async function chempStart(S, b) {
     }),
   };
 }
+
+// 21.12: bepul tarifda kuniga 1 ta sertifikat testi. Premium (Sertifikat yo'nalishi) va VIP — cheklovsiz.
+// Hisob: kv st1_<kun>_<tg> (kirmagan bo'lsa — IP bo'yicha). Limitda { err: 'limit', max: 1 } — sayt to'lov oynasini ochadi.
+export const BEPUL_TEST = 1;
+export async function sertBepul(S, b, who) {
+  if (who?.tg && (await ugYo(S, who.tg, 's'))) return null;
+  const kim = who?.tg || (b._ip ? 'ip' + b._ip : '');
+  if (!kim) return null;
+  const k = 'st1_' + dayTK() + '_' + kim,
+    n = Number(await S.get(k)) || 0;
+  if (n >= BEPUL_TEST) {
+    ev(S, who || {}, 'limit.reached', { limit_type: 'sert_test', limit: BEPUL_TEST });
+    return { err: 'limit', max: BEPUL_TEST };
+  }
+  await S.set(k, n + 1);
+  return null;
+}
+
 export const PUBLIC_SERT = {
   // chempionat reytingi: to'g'ri javoblar, keyin sarflangan vaqt; yopilgandan keyin yuborilganlar sanalmaydi
   async 'sert.top'(S) {
@@ -287,6 +308,12 @@ export const PUBLIC_SERT = {
     if (b._ip && !(await rl(S, 'serttest:' + b._ip, 30, 3600))) return { err: 'slow' };
     if (b.tur === 'chemp') return (await import('./chemp-hafta.mjs')).chempBoshla(S, b); // 18.12: har yakshanba 20:00, 90 daqiqa
     const rasmiy = b.tur === 'rasmiy';
+    // 21.12 (Sultan, karta «Kuniga 1 ta bepul test»): to'liq sertifikat testi bepul tarifda kuniga 1 marta.
+    // Mashq (b.mashq) — umumiy 20 savol kvotasida (kvota.ol), chempionat — yuqorida, cheklovsiz.
+    if (!b.mashq) {
+      const l = await sertBepul(S, b, await webWho(S, b));
+      if (l) return l;
+    }
     const pick = (tur, k, qonun) =>
       S.db
         .prepare(

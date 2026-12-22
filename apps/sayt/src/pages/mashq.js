@@ -19,6 +19,7 @@ import { tebranish } from '../core/tg.js';
 import { konfetti } from '../core/harakat.js';
 import { zaifGrafik, guruhla, tahlilQator } from '../ui/natija.js';
 import { natijaMaskot } from '../ui/maskot.js';
+import { limitOyna, kvotaTugasaOyna } from '../ui/limit-oyna.js';
 import { duelJuft } from '../ui/pet-xislat2.js';
 import { DOYSE_MUALLIF, ishonch, muallif } from '../ui/ishonch.js';
 
@@ -111,6 +112,7 @@ export default async function mashq({ p, query }) {
         : p.rejim === 'xatolar'
           ? "Hozircha takrorlanadigan xato yo'q. Mashq qiling — adashgan savollar shu yerga tushadi."
           : 'Savollar topilmadi.';
+    if (r.err === 'limit') limitOyna(sert(query) || p.rejim === 'qonun' ? 's' : 'f', 400);
     return {
       title: nom,
       node: h(
@@ -526,6 +528,7 @@ async function natijaYoz({ R, rejim, nom, yol, r, qs, query, res, fin, ildiz, an
   document.documentElement.classList.remove('toliq-ekran');
   mount(ildiz, natija({ nom, yol, n, ok, dg: rejim === 'diagnostika' && d?.ok ? d : null, fin, rejim, query, qs, res, dl: rejim === 'duel' ? { ...(d || {}), raqib: r.opp } : null }));
   scrollTo({ top: 0 });
+  if (rejim !== 'bugun' && rejim !== 'duel') kvotaTugasaOyna(sertBank || rejim === 'qonun' ? 's' : 'f');
   return fin;
 }
 
