@@ -26,7 +26,7 @@ const XATO = {
   done: 'Siz bu chempionatda qatnashib bo‘lgansiz. Har kishiga bitta urinish.',
   id: 'Bu test topilmadi. Yangisini boshlang.',
   ikki: 'Test boshqa oynada ochilgan. Bitta oynada ishlang.',
-  limit: 'Bugungi bepul test tugadi. Ertaga yana yeching yoki Premium bilan cheksiz ishlang.',
+  limit: 'Bepul test ishlatildi. Premium bilan testlarni cheksiz yeching.',
 };
 const xm = e => XATO[e] || xatoMatni(e);
 const YOL = [{ nom: 'Sertifikat', url: '/sertifikat' }];
@@ -63,7 +63,7 @@ export default async function imtihon({ p, query }) {
         sarlavha({ yol: YOL, nom }),
         bosh({
           ikonka: 'sertifikat',
-          nom: r.err === 'limit' ? 'Bugungi limit tugadi' : 'Testni boshlab bo‘lmadi',
+          nom: r.err === 'limit' ? 'Bepul test tugadi' : 'Testni boshlab bo‘lmadi',
           matn: xm(r.err || 'kam'),
           amal: h('div.imt-ball__amal', r.err === 'limit' && tugma('Premium olish', { href: '/tariflar' }), tugma('Sertifikatga qaytish', { href: '/sertifikat', tur: 'oq' })),
         }),
@@ -444,7 +444,7 @@ export function testEkran(t, tur) {
     document.documentElement.classList.remove('toliq-ekran');
     mount(ildiz, t.natija ? t.natija(r) : natijaEkran(t, A, r, tur));
     scrollTo({ top: 0 });
-    if (tur === 'sinov') limitOyna('s'); // 21.12: bepul tarifda kuniga 1 test — shu test bilan limit tugadi
+    if (tur === 'sinov') limitOyna('s'); // 22.12: bepul tarifda jami 1 test — shu test bilan limit tugadi
     // 20.12: chempionatda tahlil (to'g'ri javoblar) chempionat yopilgach beriladi — sahifa ochiq tursa, o'zi yangilanadi
     if (r.yopiq && !t.natija) {
       const kut = Math.max(5e3, r.yopiq - Date.now() + 15e3);
