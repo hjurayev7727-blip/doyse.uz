@@ -13,6 +13,7 @@ import './doska-oyin.css';
 import '@fontsource-variable/fredoka/wght.css';
 import './doska-vau.css';
 import { sahna, jamoala, mexSahna, sahnaNomi, sahnaRangi, MEX_SAHNA, reytingPanel, avatar, taymer, konfetti, SAHNALAR } from './doska-sahna.js';
+import { sahna3d } from './doska-3d.js';
 import { h, mount, son, append } from '../core/dom.js';
 import { api, apiGet, xatoMatni } from '../core/api.js';
 import { S, kirganmi } from '../core/sessiya.js';
@@ -1186,7 +1187,9 @@ export async function doskaSahifa(kod, o = {}) {
       tana = dgHub(s, dgCtx);
     } else if (s.ph === 'q' && s.o?.rj === 'self') {
       // N14: o'z tezligida — har kim o'z savolida, doskada poyga
-      jon.poyga = sahna(['race', 'plane', 'fish', 'yol', 'maze', 'poyga'].includes(s.sc) ? s.sc : 'race', sahnaOpt);
+      const psc = ['race', 'plane', 'fish', 'yol', 'maze', 'poyga', 'minora', 'tower'].includes(s.sc) ? s.sc : 'race';
+      // 22.12: Labirint va Qal'a — doskada 3D (kim qayerda, kim marraga yaqin); telefonda o'z savoli
+      jon.poyga = sahna3d(sahna(psc, sahnaOpt), psc, sahnaOpt);
       jon.pan = reytingPanel('Reyting');
       jon.poyga.yangila(poygaQator(pl, s.n));
       jon.pan.yangila(pl);
