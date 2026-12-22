@@ -241,3 +241,28 @@ html.o-hud-band .o-yuqori button {
 .o-hud--toliq .o-hud__chiq {
   display: inline-block;
 }
+/* to'liq ekranda jon va ball — chiplar qatorida */
+.o-hud__nusxa {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+  font: 800 13px/1.4 system-ui, sans-serif;
+}
+.o-hud--toliq .o-hud__nusxa {
+  display: inline-flex;
+}
+.o-hud__nusxa .o-hud__jon {
+  color: #ff4d5e;
+  letter-spacing: 1px;
+}
+.o-hud__nusxa .o-hud__ball {
+  color: #ffc800;
+}
+.o-hud--toliq [class$='__chiplar'] {
+  flex-wrap: wrap;
+  max-width: calc(100% - 70px);
+}

@@ -359,6 +359,18 @@ export function oyinHud(ildiz, sahna, { tanla, rang = JAVOB_RANG, rejimFn } = {}
   const panel = h('div.o-hud__panel', kichik, katta, joy, ekran, chiq);
   sahna.append(savolP, javoblar, panel);
 
+  // to'liq ekranda sahifa sarlavhasidagi jon (❤) va ball ko'rinmaydi — nusxasi o'yin chiplari qatorida
+  const asl = document.querySelector('.o-yuqori .o-hud');
+  const nusxa = h('span.o-hud__nusxa');
+  const nusxala = () => nusxa.replaceChildren(...[...(asl?.childNodes || [])].map(n => n.cloneNode(true)));
+  nusxala();
+  const kuzat = asl ? new MutationObserver(nusxala) : null;
+  kuzat?.observe(asl, { childList: true, subtree: true, characterData: true });
+  const chiplar = sahna.querySelector('[class$=__chiplar]');
+  (chiplar || sahna).append(nusxa);
+  // savol paneli chiplar ostidan boshlansin (telefonda chiplar ikki qatorga tushishi mumkin)
+  const joyla = () => chiplar && (savolP.style.top = Math.max(52, chiplar.offsetTop + chiplar.offsetHeight + 8) + 'px');
+
   // ----- to'liq ekran: CSS bilan (Telegram iOS'da Fullscreen API div uchun ishlamaydi).
   // Ota elementlarda transform bo'lishi mumkin (position: fixed buziladi) — shuning uchun o'ram body'ga ko'chiriladi,
   // o'rnida belgi qoladi; sahifa almashsa (belgi uzilsa) o'yin buni joyda() orqali biladi va tozalanadi.
@@ -405,11 +417,13 @@ export function oyinHud(ildiz, sahna, { tanla, rang = JAVOB_RANG, rejimFn } = {}
     );
     savolP.hidden = false;
     javoblar.hidden = false;
+    joyla();
   };
   const vaqt = (qoldi, sek) => {
     const u = Math.max(0, qoldi / sek);
     chiziq.style.transform = `scaleX(${u})`;
     chiziq.classList.toggle('kam', u < 0.3);
+    joyla();
   };
   const yaqin = j => {
     javoblar.querySelectorAll('.o-hud__javob').forEach((b, n) => b.classList.toggle('yaqin', n === j));
@@ -428,6 +442,7 @@ export function oyinHud(ildiz, sahna, { tanla, rang = JAVOB_RANG, rejimFn } = {}
     bormi: () => !!joriy,
     joyda: () => !belgi || belgi.isConnected,
     yop: () => {
+      kuzat?.disconnect();
       document.documentElement.classList.remove('o-hud-band');
       uy?.remove();
       belgi?.remove();
