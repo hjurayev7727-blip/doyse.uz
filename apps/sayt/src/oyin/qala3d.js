@@ -13,7 +13,6 @@ import {
   Box3,
   BoxGeometry,
   CanvasTexture,
-  CapsuleGeometry,
   CatmullRomCurve3,
   CircleGeometry,
   ConeGeometry,
@@ -21,7 +20,7 @@ import {
   DirectionalLight,
   DoubleSide,
   ExtrudeGeometry,
-  Fog,
+  FogExp2,
   Group,
   InstancedMesh,
   Matrix4,
@@ -60,7 +59,7 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
-import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { mergeGeometries, mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { h, mount } from '../core/dom.js';
 import { ovozlar } from './ovoz.js';
 import { savolOram, boshqaruv, oyinHud, JAVOB_RANG, HARF, sigdir, kanvasTex, matnChiz, matoIzi } from './yurish.js';
@@ -100,7 +99,7 @@ function kanvas(w, hh, chiz) {
 /** Xiva majolikasi: firuza, ko'k, oq — 8 qirrali yulduz va romblar. */
 const koshinTex = () =>
   kanvas(256, 256, (g, w) => {
-    g.fillStyle = '#0f5e8c';
+    g.fillStyle = '#1c3a66';
     g.fillRect(0, 0, w, w);
     const yul = (x, y, r, rang) => {
       g.beginPath();
@@ -115,11 +114,11 @@ const koshinTex = () =>
     };
     for (let y = 0; y <= 2; y++)
       for (let x = 0; x <= 2; x++) {
-        yul(x * 128, y * 128, 50, '#3fb6b0');
-        yul(x * 128, y * 128, 30, '#f4f1e6');
-        yul(x * 128, y * 128, 14, '#0f5e8c');
+        yul(x * 128, y * 128, 50, '#2f8682');
+        yul(x * 128, y * 128, 30, '#e3d4b2');
+        yul(x * 128, y * 128, 14, '#1c3a66');
       }
-    g.fillStyle = '#f4f1e6';
+    g.fillStyle = '#e3d4b2';
     for (let y = 0; y < 2; y++)
       for (let x = 0; x < 2; x++) {
         const cx = x * 128 + 64;
@@ -130,16 +129,16 @@ const koshinTex = () =>
         g.lineTo(cx, cy + 26);
         g.lineTo(cx - 26, cy);
         g.fill();
-        g.fillStyle = '#d89e00';
+        g.fillStyle = '#b4842c';
         g.fillRect(cx - 6, cy - 6, 12, 12);
-        g.fillStyle = '#f4f1e6';
+        g.fillStyle = '#e3d4b2';
       }
   });
 
 /** Kalta minor yo'llari: firuza, ko'k, oq belbog'lar. */
 const minorTex = () =>
   kanvas(64, 256, (g, w, hh) => {
-    const r = ['#3fb6b0', '#f4f1e6', '#0f5e8c', '#d7b47c', '#3fb6b0', '#0f5e8c', '#f4f1e6', '#d7b47c'];
+    const r = ['#2f8682', '#e3d4b2', '#1c3a66', '#c4a172', '#2f8682', '#1c3a66', '#e3d4b2', '#c4a172'];
     for (let i = 0; i < 8; i++) {
       g.fillStyle = r[i];
       g.fillRect(0, (i * hh) / 8, w, hh / 8);
@@ -212,6 +211,20 @@ const bayroqTex = (asos, belgi) =>
     g.fill();
   });
 
+/** 22.12: devor tishi — tepasi yumaloq to'g'ri burchakli paxsa bo'lak (Xiva devorlaridagidek), markazi kapsula bilan bir joyda. */
+function tishlaGeo() {
+  const s = new Shape();
+  s.moveTo(-0.32, -0.3);
+  s.lineTo(0.32, -0.3);
+  s.lineTo(0.32, 0.32);
+  s.quadraticCurveTo(0.3, 0.52, 0, 0.54);
+  s.quadraticCurveTo(-0.3, 0.52, -0.32, 0.32);
+  s.lineTo(-0.32, -0.3);
+  const g = new ExtrudeGeometry(s, { depth: 0.56, bevelEnabled: true, bevelSize: 0.04, bevelThickness: 0.04, bevelSegments: 1, curveSegments: 6 });
+  g.translate(0, 0, -0.28);
+  return g;
+}
+
 /** UV'ni geometriya o'lchamiga moslab cho'zish (teksturaning takrorlanishi). */
 function uvOlcham(geo, sx, sy) {
   const uv = geo.attributes.uv;
@@ -246,12 +259,12 @@ export function qala3d(X, n, opt) {
         () => res(null),
       ),
     );
-  const RN = ['fon', 'devor', 'yer2', 'qalqon-biz', 'qalqon-yov', 'adras', 'mato-yov', 'barg', 'ot-utlar'];
+  const RN = ['fon', 'devor', 'yer2', 'qalqon-biz', 'qalqon-yov', 'adras', 'mato-yov', 'barg', 'ot-utlar', 'paxsa', 'paxsa-n'];
   return Promise.all([yukla(), ...RN.map(f => rasm(f + '.webp'))]).then(([A, ...t]) => {
     if (!X.el.isConnected) return;
-    const [fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar] = t;
-    for (const x of [qalqonBiz, qalqonYov, adras, matoYov, barg, utlar]) if (x) x.colorSpace = SRGBColorSpace;
-    jang(X, n, opt, A, { fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar });
+    const [fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa, paxsaN] = t;
+    for (const x of [qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa]) if (x) x.colorSpace = SRGBColorSpace;
+    jang(X, n, opt, A, { fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa, paxsaN });
   });
 }
 
@@ -262,11 +275,11 @@ export function qala3d(X, n, opt) {
 export function qalaDoska(boshla) {
   const tex = new TextureLoader();
   const rasm = f => new Promise(res => tex.load(YOL + f, res, undefined, () => res(null)));
-  const RN = ['fon', 'devor', 'yer2', 'qalqon-biz', 'qalqon-yov', 'adras', 'mato-yov', 'barg', 'ot-utlar'];
+  const RN = ['fon', 'devor', 'yer2', 'qalqon-biz', 'qalqon-yov', 'adras', 'mato-yov', 'barg', 'ot-utlar', 'paxsa', 'paxsa-n'];
   return Promise.all([yukla(), ...RN.map(f => rasm(f + '.webp'))]).then(([A, ...t]) => {
-    const [fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar] = t;
-    for (const x of [qalqonBiz, qalqonYov, adras, matoYov, barg, utlar]) if (x) x.colorSpace = SRGBColorSpace;
-    return jang({ el: document.createElement('div'), take: () => [] }, 0, { doska: boshla }, A, { fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar });
+    const [fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa, paxsaN] = t;
+    for (const x of [qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa]) if (x) x.colorSpace = SRGBColorSpace;
+    return jang({ el: document.createElement('div'), take: () => [] }, 0, { doska: boshla }, A, { fon, devor, yer, qalqonBiz, qalqonYov, adras, matoYov, barg, utlar, paxsa, paxsaN });
   });
 }
 
@@ -320,12 +333,13 @@ function jang(X, n, _opt, A, R) {
     g.fillStyle = gr;
     g.fillRect(0, 0, w, hh);
   });
-  scene.fog = new Fog('#e8ae7c', 60, 210);
+  // 22.12 (Sultan: «o'yin shunaqa real bo'lsin»): chang-to'zonli iliq havo — uzoq qismlar xiralashadi (Flow kadridagidek)
+  scene.fog = new FogExp2('#d8ab80', 0.0072);
   const kamera = new PerspectiveCamera(50, 1, 0.5, 400);
 
-  scene.add(new HemisphereLight('#ffe0c0', '#7a5a3e', 1.2));
-  const quyosh = new DirectionalLight('#ffc98a', 3.1);
-  quyosh.position.set(34, 20, -34); // past shom quyoshi — devorlar oltin rangda yonadi
+  scene.add(new HemisphereLight('#ffdcb8', '#6a4c34', 0.85));
+  const quyosh = new DirectionalLight('#ffc485', 3.8);
+  quyosh.position.set(40, 15, -28); // past shom quyoshi — devorlar oltin rangda yonadi
   quyosh.target.position.set(0, 0, -6);
   quyosh.castShadow = kuchli;
   quyosh.shadow.mapSize.set(2048, 2048);
@@ -365,13 +379,15 @@ function jang(X, n, _opt, A, R) {
 
   // ---------- Materiallar ----------
   const koshin = koshinTex();
+  koshin.repeat.set(2.6, 2.6); // 22.12: mayda naqsh — haqiqiy majolika kabi
   const M = {
     yer: new MeshStandardMaterial(R.yer ? { map: tex(R.yer, 48, 48), color: '#e6c48a', roughness: 1 } : { color: '#b9a374', roughness: 1 }),
     barg: new MeshStandardMaterial(R.barg ? { map: R.barg, alphaTest: 0.45, side: DoubleSide, roughness: 0.8 } : { color: '#5f8a35', side: DoubleSide }),
     utlar: new MeshStandardMaterial(R.utlar ? { map: R.utlar, alphaTest: 0.4, side: DoubleSide, roughness: 1 } : { color: '#9a9a5a', side: DoubleSide }),
     yol: new MeshStandardMaterial({ map: yolTex(), roughness: 1 }),
-    devor: new MeshStandardMaterial(R.devor ? { map: tex(R.devor, 1, 1), roughness: 0.95 } : { color: '#d2b07a', roughness: 0.95 }),
-    paxsa: new MeshStandardMaterial({ color: '#cfa978', roughness: 1 }),
+    // 22.12: g'isht o'rniga Xivadagidek silliq paxsa suvoq (somonli loy) — bo'rtma xarita bilan
+    devor: new MeshStandardMaterial(R.paxsa ? { map: tex(R.paxsa), normalMap: tex(R.paxsaN), roughness: 0.97 } : R.devor ? { map: tex(R.devor, 1, 1), roughness: 0.95 } : { color: '#d2b07a', roughness: 0.95 }),
+    paxsa: new MeshStandardMaterial(R.paxsa ? { map: tex(R.paxsa, 0.25, 0.25), roughness: 1 } : { color: '#cfa978', roughness: 1 }),
     koshin: new MeshStandardMaterial({ map: koshin, roughness: 0.45 }),
     minor: new MeshStandardMaterial({ map: minorTex(), roughness: 0.5 }),
     gumbaz: new MeshStandardMaterial({ color: '#2fa7a0', roughness: 0.35 }),
@@ -401,7 +417,7 @@ function jang(X, n, _opt, A, R) {
     quti: new BoxGeometry(1, 1, 1),
     shar: new SphereGeometry(1, 12, 8),
     silindr: new CylinderGeometry(1, 1, 1, 12),
-    tishla: new CapsuleGeometry(0.3, 0.42, 3, 8),
+    tishla: tishlaGeo(),
   };
   const mesh = (geo, mat, x = 0, y = 0, z = 0, ota) => {
     const m = soyali(new Mesh(geo, mat));
@@ -462,7 +478,7 @@ function jang(X, n, _opt, A, R) {
     mesh(geo, M.devor, s * 17.4, DH / 2, 10, qala);
   }
   // 22.12 (Sultan: «muqovadagi qasrdek vau»): baland yumaloq burjlar — ravoqli derazalar qatori, koshin belbog'
-  const derazaGeo = new BoxGeometry(0.5, 1.15, 0.5);
+  const derazaGeo = new BoxGeometry(0.2, 1.05, 0.5);
   const derazaM = new MeshStandardMaterial({ color: '#2a1a10', roughness: 1 });
   const burj = (x, z, rr, hh, deraza = true) => {
     const geo = uvOlcham(new CylinderGeometry(rr * 0.82, rr, hh, 28), (rr * 6) / 4, hh / 4);
@@ -481,15 +497,16 @@ function jang(X, n, _opt, A, R) {
     const n = Math.round(rr * 6.5);
     for (let k = 0; k < n; k++) {
       const a = (k / n) * Math.PI * 2;
-      mesh(G.tishla, M.paxsa, x + Math.cos(a) * rr * 0.8, hh + 0.36, z + Math.sin(a) * rr * 0.8, qala);
+      mesh(G.tishla, M.paxsa, x + Math.cos(a) * rr * 0.8, hh + 0.36, z + Math.sin(a) * rr * 0.8, qala).rotation.y = Math.PI / 2 - a;
     }
   };
-  burj(-17, 1.4, 3.3, 9.6);
-  burj(17, 1.4, 3.3, 9.6);
-  burj(-11.8, 0.6, 2.1, 7.6);
-  burj(11.8, 0.6, 2.1, 7.6);
-  burj(-6.4, 0.5, 2.3, 9);
-  burj(6.4, 0.5, 2.3, 9);
+  // 22.12: derazasiz — Xiva burjlari yaxlit paxsa (reeldagidek)
+  burj(-17, 1.4, 3.3, 9.6, false);
+  burj(17, 1.4, 3.3, 9.6, false);
+  burj(-11.8, 0.6, 2.1, 7.6, false);
+  burj(11.8, 0.6, 2.1, 7.6, false);
+  burj(-6.4, 0.5, 2.3, 9, false);
+  burj(6.4, 0.5, 2.3, 9, false);
   // darvoza yonida ikki ingichka firuza koshin minora (muqovadagidek), tepasida tishli shox va gumbazcha
   for (const sx of [-1, 1]) {
     const x = sx * 3.15;
@@ -497,7 +514,7 @@ function jang(X, n, _opt, A, R) {
     mesh(new CylinderGeometry(1.22, 1.0, 0.6, 24), M.paxsa, x, 11.9, 0.2, qala);
     for (let k = 0; k < 10; k++) {
       const a = (k / 10) * Math.PI * 2;
-      mesh(G.tishla, M.koshin, x + Math.cos(a) * 1.05, 12.5, 0.2 + Math.sin(a) * 1.05, qala);
+      mesh(G.tishla, M.koshin, x + Math.cos(a) * 1.05, 12.5, 0.2 + Math.sin(a) * 1.05, qala).rotation.y = Math.PI / 2 - a;
     }
     const g = mesh(new SphereGeometry(0.75, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.gumbaz, x, 12.2, 0.2, qala);
     g.scale.y = 1.4;
@@ -864,7 +881,7 @@ function jang(X, n, _opt, A, R) {
       g.computeVertexNormals();
       m.geometry = g;
     } catch {}
-    if (!otMat.has(m.material)) otMat.set(m.material, new MeshStandardMaterial({ vertexColors: !!m.geometry.attributes.color, color: '#9a6a48', roughness: 0.5, metalness: 0.05 }));
+    if (!otMat.has(m.material)) otMat.set(m.material, new MeshStandardMaterial({ color: '#3a2a1f', roughness: 0.6, metalness: 0.02 }));
     m.material = otMat.get(m.material);
   });
   function ot(egar = M.adras) {
@@ -1171,6 +1188,71 @@ function jang(X, n, _opt, A, R) {
     b.umr = b.t = 1.6 + Math.random() * 0.8;
     b.s.position.set(x + (Math.random() - 0.5), 0.6, z + (Math.random() - 0.5));
     b.s.visible = true;
+  };
+
+  // 22.12 (Sultan: «video kerakmas, o'yin shunaqa real bo'lsin»): Flow kadridagidek dalada ikki tomonda saf tortgan
+  // katta qo'shin — bitta InstancedMesh (gavda+bosh+dubulg'a) va nayzalar; har askarga o'z rangi. Telefonda kamroq.
+  {
+    const gavda = new CylinderGeometry(0.15, 0.3, 1.1, 7); // to'n — pastga kengayadi
+    gavda.translate(0, 0.55, 0);
+    const yelka = new SphereGeometry(0.24, 7, 4);
+    yelka.scale(1, 0.45, 0.7);
+    yelka.translate(0, 1.1, 0);
+    const bosh = new SphereGeometry(0.13, 7, 5);
+    bosh.translate(0, 1.32, 0);
+    const dub = new ConeGeometry(0.16, 0.3, 7);
+    dub.translate(0, 1.5, 0);
+    const qalqon = new CylinderGeometry(0.3, 0.3, 0.05, 10);
+    qalqon.rotateX(Math.PI / 2);
+    qalqon.translate(-0.12, 0.85, 0.3);
+    const askarGeo = mergeGeometries([gavda, yelka, bosh, dub, qalqon].map(g => g.toNonIndexed()));
+    const nayzaGeo = new CylinderGeometry(0.018, 0.018, 2.6, 3);
+    nayzaGeo.translate(0.26, 1.3, 0);
+    const SON = kuchli ? 420 : 160;
+    const askarlar = new InstancedMesh(askarGeo, new MeshStandardMaterial({ roughness: 0.85 }), SON);
+    const nayzalar = new InstancedMesh(nayzaGeo, M.qoraYogoch, SON);
+    const ranglar = ['#4a3a2e', '#6b5440', '#3b3f45', '#7a6248', '#5a2a22', '#8a7a62', '#2f3a3c', '#6e3a2a'].map(c => new Color(c));
+    const m4 = new Matrix4();
+    const q = new Quaternion();
+    const v = new Vector3();
+    const sc = new Vector3();
+    const yUq = new Vector3(0, 1, 0);
+    for (let k = 0; k < SON; k++) {
+      // ikki to'p: chapda va o'ngda, yo'lni ochiq qoldirib; zich qatorlar + biroz tartibsizlik
+      const s = k % 2 ? 1 : -1;
+      const j = k >> 1;
+      const qator = j % 19;
+      const ustun = Math.floor(j / 19);
+      const x = s * (12 + qator * 0.95 + (Math.random() - 0.5) * 0.5);
+      const z = -3 - ustun * 1.05 + (Math.random() - 0.5) * 0.5;
+      v.set(x, 0, z);
+      q.setFromAxisAngle(yUq, -s * 0.9 + (Math.random() - 0.5) * 0.5); // yo'lga (o'rtaga) qarab turadi
+      const b = 0.92 + Math.random() * 0.16;
+      sc.set(b, b, b);
+      m4.compose(v, q, sc);
+      askarlar.setMatrixAt(k, m4);
+      askarlar.setColorAt(k, ranglar[(Math.random() * ranglar.length) | 0]);
+      if (Math.random() < 0.55) nayzalar.setMatrixAt(k, m4);
+      else nayzalar.setMatrixAt(k, m4.makeScale(0, 0, 0));
+    }
+    askarlar.castShadow = kuchli;
+    askarlar.receiveShadow = kuchli;
+    scene.add(askarlar, nayzalar);
+  }
+  // havodagi chang pardasi: yerga yaqin katta, xira, sekin suzuvchi bulutlar (reeldagi to'zon)
+  const parda = Array.from({ length: kuchli ? 26 : 12 }, () => {
+    const s = new Sprite(new SpriteMaterial({ map: changTex, transparent: true, depthWrite: false, opacity: 0.16 + Math.random() * 0.12, color: '#e6c296' }));
+    s.position.set((Math.random() - 0.5) * 60, 1.2 + Math.random() * 1.6, -8 - Math.random() * 40);
+    s.scale.set(10 + Math.random() * 10, 3.5 + Math.random() * 2.5, 1);
+    s.userData.v = 0.4 + Math.random() * 0.5;
+    scene.add(s);
+    return s;
+  });
+  const pardaYangila = dt => {
+    for (const s of parda) {
+      s.position.x += s.userData.v * dt;
+      if (s.position.x > 34) s.position.x = -34;
+    }
   };
 
   // ---------- Effektlar ----------
@@ -1798,6 +1880,7 @@ function jang(X, n, _opt, A, R) {
       }
     }
     todaYangila(dt);
+    pardaYangila(dt);
     // dushmanlar
     for (let k = yovlar.length - 1; k >= 0; k--) {
       const b = yovlar[k];
