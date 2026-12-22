@@ -289,3 +289,36 @@
 .o-l3-qah__ik {
   font-size: 22px;
 }
+/* 22.12: javoblar endi pastdagi umumiy panelda (oyinHud) — eski pastki yozuv kerak emas */
+.o-l3 .o-l3__yaqin {
+  display: none;
+}
+.o-l3__ildiz {
+  position: relative;
+}
+
+/* 22.12: ovoz tugmasi (Qal'a bilan bir xil) */
+.o-l3__ovoz { position: absolute; top: 10px; right: 10px; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .35); background: rgba(15, 23, 42, .55); color: #fff; font-size: 18px; display: grid; place-items: center; cursor: pointer; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.o-l3__ovoz:hover { background: rgba(15, 23, 42, .75); }
+.o-l3 .o-hud__panel { right: 58px; }
+
+/* 22.12 (Sultan: burchakda kichik xarita; tanga va kalitlar) */
+.o-l3__xarita { position: absolute; top: 58px; right: 10px; z-index: 2; width: 99px; height: 132px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .35); pointer-events: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+.o-l3__hisob { background: rgba(15, 23, 42, .72); color: #ffc800; font-weight: 800; }
+.o-l3__hisob.urildi { animation: l3-urildi .35s ease-out; }
+@keyframes l3-urildi { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 100% { transform: scale(1); } }
+@media (max-width: 700px) {
+  /* telefonda savol tepani egallaydi — xarita chap o'rtada (o'ngda A−/A+ tugmalari) */
+  .o-l3__xarita { top: 50%; left: 8px; right: auto; transform: translateY(-50%); width: 78px; height: 104px; }
+}
+
+/* 22.12: yashirin xonadagi bonus savol */
+.o-l3__bonus { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; padding: 16px; background: rgba(15, 23, 42, .55); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.o-l3__bonus-k { width: min(640px, 100%); max-height: 100%; overflow: auto; padding: 18px; border-radius: 18px; background: #fbf3df; border: 3px solid #ffc800; box-shadow: 0 18px 50px rgba(0, 0, 0, .45); }
+.o-l3__bonus-t { margin: 0 0 6px; color: #8a6a00; font-weight: 800; font-size: 14px; }
+.o-l3__bonus-s { margin: 0 0 14px; color: #0f172a; font-weight: 800; font-size: clamp(16px, 2.4vw, 21px); line-height: 1.35; }
+.o-l3__bonus-js { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+.o-l3__bonus-j { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 0; border-radius: 12px; background: var(--r); color: #fff; font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.o-l3__bonus-j b { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--r); }
+.o-l3__bonus-j.togri { outline: 4px solid #22c55e; outline-offset: 2px; }
+.o-l3__bonus-j.xato { opacity: .45; }

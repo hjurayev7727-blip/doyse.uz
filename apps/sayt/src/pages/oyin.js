@@ -244,6 +244,12 @@ export async function o_ynat(ildiz, { m, MAV, zanjir, D: tayyorD, son, natijada,
           // 3 ta jon tugadi — o'yin shu yerda tugaydi
           if (H.jon <= 0) X.later(() => X.fin(H.togri / Math.max(1, H.javob), H.javob), 900);
         },
+        // 22.12 (Sultan karta: tangalar qo'shimcha ball beradi): yakka o'yinda ballga qo'shimcha
+        bonus: b => {
+          if (!yakka || tugadi || !(b > 0)) return;
+          H.ball += b;
+          hudChiz();
+        },
         fin: (ulush, son) => {
           if (tugadi) return;
           tugadi = true;

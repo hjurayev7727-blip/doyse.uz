@@ -107,7 +107,7 @@ export function taxta(s, pick) {
 
 /** N14: o'z tezligida — har o'yinchining yo'lagi (i/n), marraga yetganlar bayroq bilan. */
 export function poygaQator(pl, n) {
-  return pl.map(x => ({ n: x.n, s: x.s || 0, v: Math.min(1, (x.i || 0) / (n || 1)), d: (x.i || 0) >= n, t: x.ok, x: x.no }));
+  return pl.map(x => ({ n: x.n, s: x.s || 0, v: Math.min(1, (x.i || 0) / (n || 1)), d: (x.i || 0) >= n, t: x.ok, x: x.no, ...(x.qh ? { qh: x.qh } : {}) }));
 }
 
 /** Kichik avatar qatori: kim javob berdi (N23 pult paneli ham shuni ishlatadi). */
