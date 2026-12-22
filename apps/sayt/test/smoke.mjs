@@ -307,7 +307,8 @@ if (kerak('oyin'))
         // savol (yoki karta, harf, qator) ko'rindi va bosiladigan narsa bor
         const tayyor = await p
           .waitForFunction(q => {
-            const s = document.querySelector('.o-sahna-ichi');
+            // 22.12: 3D o'yinlar to'liq ekranda body'ga ko'chiriladi (.o-hud-uy)
+            const s = document.querySelector('.o-hud-uy') || document.querySelector('.o-sahna-ichi');
             if (!s || s.innerText.trim().length < 5) return false;
             const kor = [...s.querySelectorAll('button, [role=button], li, .o-karta')].filter(e => e.offsetWidth && !e.disabled);
             // 21.12 (Sultan): 3D o'yinlarda (Qal'a, Labirint) savol va javoblar o'yin dunyosida — tugma emas, qahramon yuradi;

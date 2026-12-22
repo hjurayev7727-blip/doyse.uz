@@ -214,3 +214,16 @@
 .o-q3__maslahat.yoq {
   opacity: 0;
 }
+/* 22.12: javoblar pastdagi umumiy panelda (oyinHud); panel ovoz tugmasi yonida */
+.o-q3 .o-q3__yaqin {
+  display: none;
+}
+.o-q3 .o-hud__panel {
+  right: 58px;
+}
+.o-q3__ildiz {
+  position: relative;
+}
+.o-hud--toliq .o-q3__qurish {
+  padding: 0 8px 6px;
+}

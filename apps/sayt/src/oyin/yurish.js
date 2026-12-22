@@ -295,3 +295,158 @@ export function savolOram(g, w, hh, q, qoldi, sek) {
   g.roundRect(x0 + 40, y1 - 40, Math.max(12, (x1 - x0 - 80) * u), 12, 6);
   g.fill();
 }
+
+// ---------------------------------------------------------------------------
+// 22.12 (Sultan: «savollarni ham, javoblarni ham o'qib bo'lmaydi — to'liq ekranga, o'ynovchi xohlagandek
+// kattalashtira olsin»). Umumiy o'yin paneli (HUD): to'liq ekran (avtomatik + tugma), A−/A+ matn o'lchami,
+// savol ekran tepasida (yoki qahramon tepasida — o'yinchi tanlaydi), pastda 4 ta katta javob.
+const HUD_K = [0.85, 1, 1.2, 1.45, 1.75];
+const xotira = (k, d) => {
+  try {
+    return localStorage.getItem(k) ?? d;
+  } catch {
+    return d;
+  }
+};
+const saqla = (k, v) => {
+  try {
+    localStorage.setItem(k, String(v));
+  } catch {}
+};
+
+/**
+ * ildiz — to'liq ekranga yoyiladigan o'ram (sahna + o'yin tugmalari), sahna — canvas qatlami.
+ * tanla(k) — pastdagi javob bosilganda (o'yin qahramonni o'sha javobga yurgizadi).
+ * Qaytaradi: { savol(q), vaqt(qoldi, sek), yaqin(k), yashir(), rejim() → 'tepa' | 'qahramon', yop() }.
+ */
+export function oyinHud(ildiz, sahna, { tanla, rang = JAVOB_RANG, rejimFn } = {}) {
+  const toxta = e => e.stopPropagation();
+  let k = Math.max(0, Math.min(HUD_K.length - 1, +xotira('dy_hud_k', 1) || 1));
+  let rejim = xotira('dy_hud_savol', 'tepa') === 'qahramon' ? 'qahramon' : 'tepa';
+  const olcham = () => ildiz.style.setProperty('--hk', HUD_K[k]);
+  olcham();
+
+  const savolMatn = h('p.o-hud__savol-matn');
+  const chiziq = h('i.o-hud__chiziq');
+  const savolP = h('div.o-hud__savol', { hidden: true }, savolMatn, h('span.o-hud__vaqt', chiziq));
+  const javoblar = h('div.o-hud__javoblar', { hidden: true });
+  const tugma = (belgi, nom, fn) => h('button.o-hud__t', { type: 'button', 'aria-label': nom, title: nom, onpointerdown: toxta, onclick: fn }, belgi);
+  const kichik = tugma('A−', 'Matnni kichraytirish', () => {
+    k = Math.max(0, k - 1);
+    saqla('dy_hud_k', k);
+    olcham();
+  });
+  const katta = tugma('A+', 'Matnni kattalashtirish', () => {
+    k = Math.min(HUD_K.length - 1, k + 1);
+    saqla('dy_hud_k', k);
+    olcham();
+  });
+  const joy = tugma('', 'Savol joyi', () => {
+    rejim = rejim === 'tepa' ? 'qahramon' : 'tepa';
+    saqla('dy_hud_savol', rejim);
+    joyYoz();
+    rejimFn?.(rejim);
+  });
+  const joyYoz = () => {
+    joy.replaceChildren(rejim === 'tepa' ? '📌' : '🧍', h('span.o-hud__joy-matn', rejim === 'tepa' ? ' Tepada' : ' Qahramonda'));
+    ildiz.classList.toggle('o-hud--qahramon', rejim === 'qahramon');
+  };
+  joyYoz();
+  const ekran = tugma('', 'To‘liq ekran', () => toliq(!ildiz.classList.contains('o-hud--toliq')));
+  // to'liq ekranda sahifaning ✕ tugmasi ostida qoladi — o'zimizdagi ✕ o'shani bosadi
+  const chiq = tugma('✕', 'O‘yindan chiqish', () => document.querySelector('.o-yop')?.click());
+  chiq.classList.add('o-hud__chiq');
+  const panel = h('div.o-hud__panel', kichik, katta, joy, ekran, chiq);
+  sahna.append(savolP, javoblar, panel);
+
+  // to'liq ekranda sahifa sarlavhasidagi jon (❤) va ball ko'rinmaydi — nusxasi o'yin chiplari qatorida
+  const asl = document.querySelector('.o-yuqori .o-hud');
+  const nusxa = h('span.o-hud__nusxa');
+  const nusxala = () => nusxa.replaceChildren(...[...(asl?.childNodes || [])].map(n => n.cloneNode(true)));
+  nusxala();
+  const kuzat = asl ? new MutationObserver(nusxala) : null;
+  kuzat?.observe(asl, { childList: true, subtree: true, characterData: true });
+  const chiplar = sahna.querySelector('[class$=__chiplar]');
+  (chiplar || sahna).append(nusxa);
+  // savol paneli chiplar ostidan boshlansin (telefonda chiplar ikki qatorga tushishi mumkin)
+  const joyla = () => chiplar && (savolP.style.top = Math.max(52, chiplar.offsetTop + chiplar.offsetHeight + 8) + 'px');
+
+  // ----- to'liq ekran: CSS bilan (Telegram iOS'da Fullscreen API div uchun ishlamaydi).
+  // Ota elementlarda transform bo'lishi mumkin (position: fixed buziladi) — shuning uchun o'ram body'ga ko'chiriladi,
+  // o'rnida belgi qoladi; sahifa almashsa (belgi uzilsa) o'yin buni joyda() orqali biladi va tozalanadi.
+  let uy = null;
+  let belgi = null;
+  const kochir = yoq => {
+    if (yoq && !uy) {
+      belgi = document.createComment('o-hud');
+      ildiz.before(belgi);
+      uy = h('div.o-hud-uy');
+      uy.className = (belgi.parentElement?.className || '') + ' o-hud-uy';
+      uy.append(ildiz);
+      document.body.append(uy);
+    } else if (!yoq && uy) {
+      if (belgi.isConnected) belgi.replaceWith(ildiz);
+      uy.remove();
+      uy = belgi = null;
+    }
+  };
+  const toliq = yoq => {
+    kochir(yoq);
+    ildiz.classList.toggle('o-hud--toliq', yoq);
+    document.documentElement.classList.toggle('o-hud-band', yoq);
+    ekran.textContent = yoq ? '⤡' : '⛶';
+    ekran.title = yoq ? 'Kichraytirish' : 'To‘liq ekran';
+    if (yoq) globalThis.Telegram?.WebApp?.expand?.();
+    saqla('dy_hud_toliq', yoq ? 1 : 0);
+  };
+  toliq(xotira('dy_hud_toliq', '1') !== '0');
+
+  let joriy = null;
+  const savol = q => {
+    joriy = q;
+    savolMatn.textContent = q.q;
+    javoblar.replaceChildren(
+      ...q.o.map((o, j) =>
+        h(
+          'button.o-hud__javob',
+          { type: 'button', style: { '--jr': rang[j % rang.length] }, onpointerdown: toxta, onclick: () => tanla?.(j) },
+          h('b', HARF[j]),
+          h('span', o),
+        ),
+      ),
+    );
+    savolP.hidden = false;
+    javoblar.hidden = false;
+    joyla();
+  };
+  const vaqt = (qoldi, sek) => {
+    const u = Math.max(0, qoldi / sek);
+    chiziq.style.transform = `scaleX(${u})`;
+    chiziq.classList.toggle('kam', u < 0.3);
+    joyla();
+  };
+  const yaqin = j => {
+    javoblar.querySelectorAll('.o-hud__javob').forEach((b, n) => b.classList.toggle('yaqin', n === j));
+  };
+  const yashir = () => {
+    joriy = null;
+    savolP.hidden = true;
+    javoblar.hidden = true;
+  };
+  return {
+    savol,
+    vaqt,
+    yaqin,
+    yashir,
+    rejim: () => rejim,
+    bormi: () => !!joriy,
+    joyda: () => !belgi || belgi.isConnected,
+    yop: () => {
+      kuzat?.disconnect();
+      document.documentElement.classList.remove('o-hud-band');
+      uy?.remove();
+      belgi?.remove();
+      uy = belgi = null;
+    },
+  };
+}
