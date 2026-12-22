@@ -886,6 +886,37 @@ function jang(X, n, _opt, A, R) {
     };
     return { o: ich, mix: { update: yangila }, ijro, s };
   }
+  /** Odamni Idle pozasida qotirib, skeletsiz geometriyalarga aylantiradi (olomon uchun InstancedMesh). */
+  function pishir(tur) {
+    const u = odam(tur);
+    u.ijro('Idle');
+    u.mix.update(0.35);
+    u.o.updateMatrixWorld(true);
+    const ildizTeskari = new Matrix4().copy(u.o.matrixWorld).invert();
+    const qismlar = [];
+    const p = new Vector3();
+    u.o.traverse(m => {
+      if (!m.isMesh) return;
+      const g = m.geometry.clone();
+      g.deleteAttribute('skinIndex');
+      g.deleteAttribute('skinWeight');
+      const mw = new Matrix4().multiplyMatrices(ildizTeskari, m.matrixWorld);
+      if (m.isSkinnedMesh) {
+        const pos = g.attributes.position;
+        const yangi = new Float32Array(pos.count * 3);
+        for (let i = 0; i < pos.count; i++) {
+          m.getVertexPosition(i, p).applyMatrix4(mw);
+          yangi[i * 3] = p.x;
+          yangi[i * 3 + 1] = p.y;
+          yangi[i * 3 + 2] = p.z;
+        }
+        g.setAttribute('position', new BufferAttribute(yangi, 3));
+        g.computeVertexNormals();
+      } else g.applyMatrix4(mw);
+      qismlar.push({ geo: g, mat: m.material });
+    });
+    return qismlar;
+  }
   // ot: Horse.glb tekis (low-poly) yuzli — uchlarini birlashtirib silliq normallar hisoblanadi.
   // 22.12 (Sultan: «real bo'lsin»): asl qizil rang o'rniga yorqinlik niqobi (gavda 1, yol/dum/tuyoq qoramtir, tumshuq ochroq)
   // va har otga haqiqiy tus: to'riq, qora, jiyron, kulrang, bo'z.
@@ -1241,12 +1272,19 @@ function jang(X, n, _opt, A, R) {
     const SON = kuchli ? 420 : 160;
     const askarlar = new InstancedMesh(askarGeo, new MeshStandardMaterial({ roughness: 0.85 }), SON);
     const nayzalar = new InstancedMesh(nayzaGeo, M.qoraYogoch, SON);
-    const ranglar = ['#4a3a2e', '#6b5440', '#3b3f45', '#7a6248', '#5a2a22', '#8a7a62', '#2f3a3c', '#6e3a2a'].map(c => new Color(c));
+    // uzoq siluetlar ham o'z qo'shini rangida: sarbozlar — firuza va oq, yov — qora sovut
+    const rangBiz = ['#2f6f6a', '#3d817b', '#d9cdb4', '#2a5a57', '#5a4a38'].map(c => new Color(c));
+    const rangYov = ['#2a2a2e', '#3a3a40', '#1e1e22', '#4a3a30', '#5a2a22'].map(c => new Color(c));
     const m4 = new Matrix4();
     const q = new Quaternion();
     const v = new Vector3();
     const sc = new Vector3();
     const yUq = new Vector3(0, 1, 0);
+    // 22.12 (Sultan: askarlar ham real bo'lsin): yo'lga yaqin qatorlarda haqiqiy 3D askarlar (chapda sarbozlar, o'ngda yov) —
+    // har tur bir marta Idle pozasida «pishiriladi» (skelet hisobi CPU'da), keyin InstancedMesh bilan ko'paytiriladi.
+    // Uzoqroq qatorlar chang ichida — oddiy siluetlar. Telefonda faqat birinchi qator.
+    const YAQIN = kuchli ? 3 : 1;
+    const real = { knight: [], barbarian: [] };
     for (let k = 0; k < SON; k++) {
       // ikki to'p: chapda va o'ngda, yo'lni ochiq qoldirib; zich qatorlar + biroz tartibsizlik
       const s = k % 2 ? 1 : -1;
@@ -1260,14 +1298,33 @@ function jang(X, n, _opt, A, R) {
       const b = 0.92 + Math.random() * 0.16;
       sc.set(b, b, b);
       m4.compose(v, q, sc);
+      if (qator < YAQIN) {
+        real[s < 0 ? 'knight' : 'barbarian'].push(m4.clone());
+        if (Math.random() < 0.5) nayzalar.setMatrixAt(k, m4);
+        else nayzalar.setMatrixAt(k, m4.makeScale(0, 0, 0));
+        askarlar.setMatrixAt(k, m4.makeScale(0, 0, 0));
+        askarlar.setColorAt(k, rangYov[0]);
+        continue;
+      }
       askarlar.setMatrixAt(k, m4);
-      askarlar.setColorAt(k, ranglar[(Math.random() * ranglar.length) | 0]);
+      const rl = s < 0 ? rangBiz : rangYov;
+      askarlar.setColorAt(k, rl[(Math.random() * rl.length) | 0]);
       if (Math.random() < 0.55) nayzalar.setMatrixAt(k, m4);
       else nayzalar.setMatrixAt(k, m4.makeScale(0, 0, 0));
     }
     askarlar.castShadow = kuchli;
     askarlar.receiveShadow = kuchli;
     scene.add(askarlar, nayzalar);
+    for (const [tur, ml] of Object.entries(real)) {
+      if (!ml.length) continue;
+      for (const { geo, mat } of pishir(tur)) {
+        const im = new InstancedMesh(geo, mat, ml.length);
+        ml.forEach((m, k) => im.setMatrixAt(k, m));
+        im.castShadow = kuchli;
+        im.receiveShadow = kuchli;
+        scene.add(im);
+      }
+    }
   }
   // havodagi chang pardasi: yerga yaqin katta, xira, sekin suzuvchi bulutlar (reeldagi to'zon)
   const parda = Array.from({ length: kuchli ? 26 : 12 }, () => {
