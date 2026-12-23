@@ -75,6 +75,7 @@ import { PUBLIC_HUB, contestHourly, chAnnounce, chGoAnnounce, chSertAward } from
 import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
+import { kanalBitta } from './kanalbitta.mjs';
 import { kanalTugma } from './kanaltugma.mjs';
 import { kanalChemp } from './kanalchemp.mjs';
 import { chempAplus } from './chempaplus.mjs';
@@ -829,6 +830,7 @@ const app = {
           ['kc2012', s => kanalChemp(s)], // 20.12 18:00: chempionat posti (albom + tugma)
           ['kt876', s => kanalTugma(s)], // 20.12: BAHOR posti tugmasi Mini App ga
           ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
+          ['kb2312', s => kanalBitta(s)], // 23.12 13:00: «bahorda faqat bitta imtihon» posti
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
           ['chSert', s => chSertAward(s)], // 29.11 zaxira: so'rov bo'lmasa ham 20:30 da navbatga
