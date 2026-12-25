@@ -14,7 +14,7 @@ const KI = 'dy_ig_ok';
 const SOAT = 3600e3;
 const KUT = 5;
 export const KANAL = 'https://t.me/huquq_juraev';
-export const INSTAGRAM = 'https://www.instagram.com/huquq_juraev';
+export const INSTAGRAM = 'https://www.instagram.com/doyse.uz';
 
 const eslandi = () => Date.now() - Number(localStorage.getItem(K) || 0) < SOAT;
 const igBor = () => !!localStorage.getItem(KI);

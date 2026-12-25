@@ -15,7 +15,7 @@ export const IX = {
   perSecond: 20,
   budgetMs: 15_000,
 };
-export const IX_INSTA = "https://www.instagram.com/huquq_juraev";
+export const IX_INSTA = "https://www.instagram.com/doyse.uz";
 export const IX_MATN =
   "📸 <b>Doyse endi Instagramda!</b>\n\nHuquqdan qisqa videodarslar, imtihon sirlari va test tahlillari — har kuni.\n\nKuzatib boring va <b>+3 kun Premium</b> bonusini bepul oling 🎁";
 export const IX_KB = {
