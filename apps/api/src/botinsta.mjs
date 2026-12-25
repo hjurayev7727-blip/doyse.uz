@@ -66,7 +66,14 @@ export async function botInsta2(S, t = now()) {
   const kb = ixKb(env);
   const items = results.map(u => ({
     m: 'sendMessage',
-    p: { chat_id: u.tg, text: IX_MATN, parse_mode: 'HTML', disable_web_page_preview: true, disable_notification: true, reply_markup: kb },
+    p: {
+      chat_id: u.tg,
+      text: IX_MATN,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+      disable_notification: true,
+      reply_markup: kb,
+    },
   }));
   await navbatga(S, items);
   await S.set(IX2.belgi + '_rep', { t, all: results.length, navbat: items.length });
