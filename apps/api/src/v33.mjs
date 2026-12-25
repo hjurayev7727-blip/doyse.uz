@@ -14,6 +14,7 @@
 //   sim_<pk>  simulyator sessiyasi; simr_<pk> oxirgi natija; simw_<hafta>_<pk> bepul haftalik belgi
 //   ji3_<pk> / jc3_<kod> — juft taklif kodi; jr3_<pk> {id, w}; jp3_<id> {a, b, ts, d{kun: bitlar}}  (sr_/pa_ prefikslari band — series.mjs, tg callback)
 import { now, dayTK, rnd, rateOk, miniUrl, kvUpdate } from './util.mjs';
+import { botInsta } from './botinsta.mjs';
 import { fmtSrc } from './manba.mjs';
 import { rng, shuf, seenOrder, seenAdd } from './gameq.mjs';
 import { whoAuth, premiumOf, grantDays, planOf, priceFor, offerOf, salePrice, PLAN_DEF } from './premium.mjs';
@@ -1229,6 +1230,7 @@ async function chnCoinTick(S, pk, t) {
   const cm = u?.tg ? await tgApi(S.env, 'getChatMember', { chat_id: CHN, user_id: u.tg }).catch(() => null) : null;
   return cm?.ok ? chnCoin(S, pk, t, chnMember(cm)) : 0; // tekshirib bo'lmasa — keyingi ochilishda
 }
+let biTekshirildi = false;
 export const CHN = '-1003824613070'; // @huquq_juraev — raqamli id: username o'zgarsa ham ishlaydi
 const SERK = (F, pk) => (F.id === 'jh' ? 'ser4_' : 'ser3_') + pk; // 13.10 (QARORLAR-QUIZ-NURPAY 103): JH serial = NurPay — yangi kalit, eski progress ser3_ da   // markaziy kanal (13.10: huquq_klubi o'rniga)
 export const PUBLIC_V33 = {
@@ -1236,6 +1238,7 @@ export const PUBLIC_V33 = {
     const w = await auth(S, b);
     if (!w) return { err: 'auth' };
     await chnCoinTick(S, w.pk, now()).catch(() => 0);
+    if (!biTekshirildi) (biTekshirildi = true), S.later?.(botInsta(S).catch(() => 0)); // 25.12: deploydan keyin darhol
     return home(S, w, b);
   },
 

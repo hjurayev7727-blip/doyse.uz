@@ -1,6 +1,6 @@
 import "server-only";
 // 25.12.2026 (Sultan: «Botlardan ham instagramda kuzatib boring va bonuslarga ega chiqing degan xabarlar yubor»):
-// @aplushuquq_bot foydalanuvchilariga BIR MARTA, 19:00 Toshkent (Doyse bot bilan bir vaqtda, apps/api/src/botinsta.mjs).
+// @aplushuquq_bot foydalanuvchilariga BIR MARTA, deploydan keyin (Doyse bot bilan bir vaqtda, apps/api/src/botinsta.mjs).
 // Namuna — bahor-xabar.ts. Takror yo'q: bot_notices `insta2512:<tg>`. Holat — app_settings.insta_xabar. To'xtatish: value.stop = true.
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { BotApiError, type BotApi } from "@/lib/bot/api";
@@ -9,15 +9,15 @@ export type InstaXabar = { cursor?: number; sent?: number; blocked?: number; fai
 
 const KEY = "insta_xabar";
 export const IX = {
-  dan: Date.parse("2026-12-25T14:00:00Z"),
-  gacha: Date.parse("2026-12-25T17:00:00Z"), // 22:00 Toshkent — jim soatlardan oldin to'xtaydi
+  dan: Date.parse("2026-12-25T17:00:00Z"), // 25.12 22:18 Sultan: «botdan ham hozir yubor» — ovozsiz (jim soat)
+  gacha: Date.parse("2026-12-26T06:00:00Z"),
   batch: 300,
   perSecond: 20,
   budgetMs: 15_000,
 };
 export const IX_INSTA = "https://www.instagram.com/doyse.uz";
 export const IX_MATN =
-  "📸 <b>Doyse endi Instagramda!</b>\n\nHuquqdan qisqa videodarslar, imtihon sirlari va test tahlillari — har kuni.\n\nKuzatib boring va <b>+3 kun Premium</b> bonusini bepul oling 🎁";
+  "📸 <b>Doyse endi Instagramda!</b>\n\nHuquqdan qisqa videodarslar, imtihon sirlari va test tahlillari.\n\nKuzatib boring va <b>+3 kun Premium</b> bonusini bepul oling 🎁";
 export const IX_KB = {
   inline_keyboard: [
     [{ text: "📸 Instagramda kuzatish", url: IX_INSTA }],
@@ -57,7 +57,7 @@ export async function instaXabar(api: BotApi | null, t = Date.now(), sleep = (ms
       continue; // allaqachon yuborilgan
     }
     try {
-      await api.call("sendMessage", { chat_id: tg, text: IX_MATN, parse_mode: "HTML", disable_web_page_preview: true, reply_markup: IX_KB });
+      await api.call("sendMessage", { chat_id: tg, text: IX_MATN, parse_mode: "HTML", disable_web_page_preview: true, disable_notification: true, reply_markup: IX_KB });
       v.sent = (v.sent ?? 0) + 1;
     } catch (e) {
       if (e instanceof BotApiError && e.retryAfter) {

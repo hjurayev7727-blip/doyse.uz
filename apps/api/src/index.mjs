@@ -849,6 +849,7 @@ const app = {
       } else {
         await closeStale(S);
         for (const [k, f] of [
+          ['bi2512h', s => botInsta(s)], // 25.12: Instagram xabari — soatlik zaxira (kv belgisi bir marta)
           ['grow', growHourly],
           ['payEsl', payEslat],
           ['engage', engageHourly],
