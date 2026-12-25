@@ -1623,6 +1623,16 @@ dialog.kod-oyna::backdrop { background: rgba(16, 24, 40, 0.45); }
   background: #e8f4fd;
   color: #229ed9;
 }
+/* 25.12 (Sultan): Instagram qadami */
+.darvoza__ik--ig {
+  background: linear-gradient(135deg, #feda75, #fa7e1e 35%, #d62976 65%, #962fbf);
+  color: #fff;
+}
+.darvoza__qadam {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--matn-2, #64748b);
+}
 
 /* S13 (12.12): PIN — 6 ta alohida katak, markazda */
 .kod-kataklar {
