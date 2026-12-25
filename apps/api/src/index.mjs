@@ -76,7 +76,7 @@ import { kanalBahor } from './kanalbahor.mjs';
 import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
 import { kanalBitta } from './kanalbitta.mjs';
-import { botInsta } from './botinsta.mjs';
+import { botInsta, botInsta2 } from './botinsta.mjs';
 import { kanalTugma } from './kanaltugma.mjs';
 import { kanalChemp } from './kanalchemp.mjs';
 import { chempAplus } from './chempaplus.mjs';
@@ -832,6 +832,7 @@ const app = {
           ['kt876', s => kanalTugma(s)], // 20.12: BAHOR posti tugmasi Mini App ga
           ['so2012', s => kanalSotuv(s)], // 20.12 22:00: sotuv ochildi posti
           ['kb2312', s => kanalBitta(s)], // 23.12 13:00: «bahorda faqat bitta imtihon» posti
+          ['bi2512b', s => botInsta2(s)],
           ['bi2512', s => botInsta(s)], // 25.12 19:00: «Instagramda kuzating» — Doyse bot foydalanuvchilariga
           ['ks2012', s => kanalSeriya(s)], // 20.12: Doyse imkoniyatlari seriyasi (21–25.12 19:00)
           ['kp2012', s => kanalBahor(s)], // 20.12: zaxira — so'rov bo'lmasa ham
@@ -849,6 +850,7 @@ const app = {
       } else {
         await closeStale(S);
         for (const [k, f] of [
+          ['bi2512h2', s => botInsta2(s)], // 25.12: qolgan 3.5k (OB_MAX)
           ['bi2512h', s => botInsta(s)], // 25.12: Instagram xabari — soatlik zaxira (kv belgisi bir marta)
           ['grow', growHourly],
           ['payEsl', payEslat],
