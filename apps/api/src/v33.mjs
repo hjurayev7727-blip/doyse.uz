@@ -1196,6 +1196,7 @@ async function home(S, w, b) {
 const auth = (S, b) => whoAuth(S, b);
 // 25.10 (Huquq oilasi, 12-poll): kanal a'zoligi uchun +3 kun Premium — Telegram akkauntiga bir marta (ko'p fanli profil takror olmaydi)
 export const CHN_BONUS_DAYS = 3;
+export const IG_BONUS_DAYS = 3; // 25.12 (Sultan): Instagramda kuzatgani uchun, bir marta
 async function chnBonus(S, pk, tg) {
   const bk = 'chnb_' + tg;
   if (await S.get(bk)) return 0;
@@ -1445,17 +1446,34 @@ export const PUBLIC_V33 = {
     const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(w.pk).first();
     // Q5 (12.12): yangi sayt (hammaga=1) — Telegram'siz hisob ham to'xtatiladi: avval Telegram ulanadi, keyin a'zolik tekshiriladi
     if (!u?.tg) return b.hammaga ? { ok: 1, sub: 0, notg: 1 } : { ok: 1, sub: 1 };
-    if (c && c.s && t - c.t < CHN_TTL) return { ok: 1, sub: 1, bonus: await chnBonus(S, w.pk, u.tg) };
-    if (!rateOk('chn:' + w.pk, 20)) return { ok: 1, sub: 0 };
+    const ig = (await S.get('igb_' + u.tg)) ? 1 : 0; // 25.12: Instagram qadami (ig.ok)
+    if (c && c.s && t - c.t < CHN_TTL) return { ok: 1, sub: 1, ig, bonus: await chnBonus(S, w.pk, u.tg) };
+    if (!rateOk('chn:' + w.pk, 20)) return { ok: 1, sub: 0, ig };
     const cm = await tgApi(S.env, 'getChatMember', { chat_id: CHN, user_id: u.tg }).catch(() => null);
-    if (!cm?.ok) return { ok: 1, sub: 1 };
+    if (!cm?.ok) return { ok: 1, sub: 1, ig };
     const sub = chnMember(cm);
     if (sub) await S.set(k, { s: 1, t });
     else if (c) await S.del(k);
     const bonus = sub ? await chnBonus(S, w.pk, u.tg) : 0;
     // left: bonusni olib chiqib ketgan — darvoza «qaytib keling» matni bilan, coinsiz (29.11 egasi)
     const left = sub ? 0 : (await S.get('chnb_' + u.tg)) ? 1 : 0;
-    return { ok: 1, sub, bonus, left, coin: await chnCoin(S, w.pk, t, sub) };
+    return { ok: 1, sub, ig, bonus, left, coin: await chnCoin(S, w.pk, t, sub) };
+  },
+
+  // ---------- 25.12 (Sultan): Instagram qadami ----------
+  // Instagram obunani bildirmaydi — «Kuzatdim» ga ishoniladi; bonus Telegram akkauntiga bir marta (igb_<tg>).
+  async 'ig.ok'(S, b) {
+    const w = await auth(S, b);
+    if (!w) return { err: 'auth' };
+    if (!rateOk('ig:' + w.pk, 6)) return { err: 'slow' };
+    const u = await S.db.prepare('SELECT tg FROM tgu WHERE pk = ?').bind(w.pk).first();
+    const key = u?.tg ? 'igb_' + u.tg : 'igp_' + w.pk;
+    if (await S.get(key)) return { ok: 1, bonus: 0 };
+    await S.set(key, now());
+    await kvUpdate(S, 'ig_soni', 0, n => (Number(n) || 0) + 1).catch(() => {});
+    if (!u?.tg || isKo(w.pk)) return { ok: 1, bonus: 0 }; // bonus faqat Telegram hisobiga (ko'p akkaunt bilan yig'ishga qarshi)
+    await grantDays(S, w.pk, IG_BONUS_DAYS, 'ig');
+    return { ok: 1, bonus: IG_BONUS_DAYS };
   },
 
   // ---------- serial ----------

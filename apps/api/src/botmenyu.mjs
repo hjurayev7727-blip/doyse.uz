@@ -20,8 +20,13 @@ export const BUYRUQLAR = [
   ['yordam', 'Yordam va savollar'],
 ];
 
+// 25.12 (Sultan): «hammasiga a'zo bo'lish» — /start menyusida kanal va Instagram, bonus mini app /instagram da
+export const KANAL_URL = 'https://t.me/huquq_juraev';
+export const INSTAGRAM_URL = 'https://www.instagram.com/huquq_juraev';
+
 export const soddaMatn =
-  '👋 <b>Doyse</b> — yuristlar uchun ta’lim platformasi: sertifikat tayyorgarligi, 29 fan, kurslar va o‘yinlar.\n\nKerakli bo‘limni tanlang:';
+  '👋 <b>Doyse</b> — yuristlar uchun ta’lim platformasi: sertifikat tayyorgarligi, 29 fan, kurslar va o‘yinlar.\n\n' +
+  '📢 Kanalimizga a’zo bo‘ling va 📸 Instagramda kuzating — har biri uchun <b>+3 kun Premium</b> 🎁\n\nKerakli bo‘limni tanlang:';
 
 export const soddaKb = env => ({
   inline_keyboard: [
@@ -31,6 +36,11 @@ export const soddaKb = env => ({
       { text: '📚 Kitoblar', callback_data: 'm_kb' },
     ],
     [{ text: '❓ Yordam', callback_data: 'm_yo' }],
+    [
+      { text: '📢 Kanal', url: KANAL_URL },
+      { text: '📸 Instagram', url: INSTAGRAM_URL },
+    ],
+    [{ text: '🎁 Bonusni olish', web_app: { url: miniUrl(env, '/instagram') } }],
   ],
 });
 

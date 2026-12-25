@@ -20,6 +20,7 @@ import { doyseKochish, menyuSinx } from "@/lib/doyse-kochish";
 import { doyseAdminTekshir, doyseWebhookYangila } from "@/lib/doyse-guruh";
 import { bahorTick } from "@/lib/bahor";
 import { bahorXabar } from "@/lib/bahor-xabar";
+import { instaXabar } from "@/lib/insta-xabar";
 
 export const maxDuration = 60;
 
@@ -68,7 +69,9 @@ export async function POST(request: NextRequest) {
   const bahor = new Date().getMinutes() === 13 ? await bahorTick().catch((e) => recordFailure("bahor", e)) : null;
   // 20.12 (Sultan): A+ BAHOR 2027 sotuv e'loni A+ bot foydalanuvchilariga bir marta, 22:00 Toshkentdan (src/lib/bahor-xabar.ts)
   const bahorX = await bahorXabar(api).catch((e) => recordFailure("bahor_xabar", e));
+  // 25.12 (Sultan): «Instagramda kuzating, bonus oling» — A+ bot foydalanuvchilariga bir marta, 19:00 Toshkent (src/lib/insta-xabar.ts)
+  const instaX = await instaXabar(api).catch((e) => recordFailure("insta_xabar", e));
   // 11.12 (APL-0008): GIPER material, quiz, test, kalit va natija. Oxirida: quiz to'lqini ~30 s oladi, boshqa ishlar kutmasin
   const giper = await giperTick(api).catch((e) => recordFailure("giper", e));
-  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu, doyseAdmin, webhook, bahor, bahorX });
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts, giper, kochish, menyu, doyseAdmin, webhook, bahor, bahorX, instaX });
 }

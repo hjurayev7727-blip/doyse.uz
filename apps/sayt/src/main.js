@@ -57,6 +57,7 @@ yol('/sertifikat/dars/:m', SM('dars'), { ichki: true });
 yol('/sertifikat/giper/:n?', SM('giper'), { ichki: true });
 yol('/sertifikat/oyin', darvozali(SM('oyin')), { ichki: true, toliq: true });
 yol('/sertifikat/oyin-tanla', SM('oyin-tanla'), { ichki: true });
+yol('/instagram', () => import('./pages/instagram.js'), { ichki: true }); // 25.12: bot xabari «Bonusni olish»
 yol('/kitob/:id', () => import('./pages/kitob.js'), { ichki: true, toliq: true });
 // 18.12 (Sultan 5-punkt): chempionat — bitta sahifa; eski oraliq sahifa (/sertifikat/chempionat) shu yerga
 yol('/chempionat', () => import('./pages/chempionat.js'), { ichki: true });
