@@ -77,6 +77,7 @@ import { kanalSeriya } from './kanalseriya.mjs';
 import { kanalSotuv } from './kanalsotuv.mjs';
 import { kanalBitta } from './kanalbitta.mjs';
 import { botInsta, botInsta2 } from './botinsta.mjs';
+import { igSahifa } from './igsahifa.mjs';
 import { kanalTugma } from './kanaltugma.mjs';
 import { kanalChemp } from './kanalchemp.mjs';
 import { chempAplus } from './chempaplus.mjs';
@@ -597,6 +598,7 @@ const app = {
     if (req.method === 'GET' && u.pathname.startsWith('/api/mus/')) return musGet(req, env, u.pathname.slice(9));
     if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S); // 15.11: taqdimot PDF/rasm yuklash (R2)
     if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
+    if (req.method === 'GET' && u.pathname === '/api/ig') return igSahifa(env, ctx, S); // 26.12: Instagram ilovasini ochish
     if (req.method === 'GET' && u.pathname === '/api/kr') return kanalRasm(u); // 13.12 (M1): kanal rasmlari proksi
     if (req.method === 'GET' && u.pathname.startsWith('/api/av/')) return avGet(env, u.pathname.slice(8)); // 27.11: profil rasmi
     if (req.method === 'GET' && u.pathname.startsWith('/api/story/')) return cardGet(env, u.pathname.slice(11)); // 28.11: story kartasi

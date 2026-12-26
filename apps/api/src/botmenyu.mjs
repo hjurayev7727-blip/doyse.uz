@@ -22,7 +22,7 @@ export const BUYRUQLAR = [
 
 // 25.12 (Sultan): «hammasiga a'zo bo'lish» — /start menyusida kanal va Instagram, bonus mini app /instagram da
 export const KANAL_URL = 'https://t.me/huquq_juraev';
-export const INSTAGRAM_URL = 'https://www.instagram.com/doyse.uz';
+export const INSTAGRAM_URL = 'https://doyse.uz/api/ig'; // 26.12: ichki brauzer o'rniga Instagram ilovasi (igsahifa.mjs)
 
 export const soddaMatn =
   '👋 <b>Doyse</b> — yuristlar uchun ta’lim platformasi: sertifikat tayyorgarligi, 29 fan, kurslar va o‘yinlar.\n\n' +
